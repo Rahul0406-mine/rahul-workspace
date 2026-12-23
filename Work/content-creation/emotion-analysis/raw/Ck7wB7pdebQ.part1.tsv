@@ -1,0 +1,225 @@
+1	00:00	Jev is a new AI that seems kind of dumb at first.	Start:-	Hook:curiosity gap	named person or brand	confident	curious	3	seems kind of dumb at first	-
+2	00:03	It can't call tools, it can't search the web, it can't even talk,	Continue:add	Hook:curiosity gap	rule of three or repetition	matter-of-fact	curious	2	it can't even talk	-
+3	00:03	but everyone is freaking out about it.	Reverse:twist	Hook:bold claim	-	excited	surprised	3	everyone is freaking out about it	-
+4	00:08	Shoot, everyone is copying it.	Escalate:sharper claim	Hook:bold claim	-	excited	surprised	2	everyone is copying it	-
+5	00:08	And that's how you know something is good.	Judge:verdict	Claim:generalization	-	confident	impressed	2	that's how you know something is good	-
+6	00:08	Decisions API from OpenAI, Claude from Cloudflare, even Ollama.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	impressed	1	Decisions API from OpenAI	-
+7	00:15	And to add to your confusion, here it is right now playing Doom insanely fast, also ordering a Domino's pizza in seconds.	Escalate:sharper claim	Hook:result first	named person or brand	excited	impressed	3	playing Doom insanely fast	-
+8	00:22	What is this?	Pivot:zoom out	Hook:question	unanswered question	curious	curious	2	What is this?	-
+9	00:22	Let's figure it out.	Continue:add	Hook:outcome promise	participation	excited	curious	2	Let's figure it out	-
+10	00:22	How can you automate anything if you get like Einstein 95% of the time and Mr.	Pivot:zoom in	Hook:question	specific number; named person or brand	skeptical	curious	2	Einstein 95% of the time	Caption breaks this sentence mid-name; it ends on line 11.
+11	00:29	Bean the other 5%?	Continue:add	Hook:question	specific number	skeptical	amused	2	Bean the other 5%	Completes the sentence begun on line 10.
+12	00:29	In this video, we'll talk about what Jev is and what a decision model is and how can you use it or even if you should.	Pivot:zoom out	Hook:outcome promise	tease of what's coming; direct you	calm teacher	curious	2	or even if you should	-
+13	00:37	Is this for you?	Continue:add	Hook:call-out	direct you; unanswered question	curious	curious	2	Is this for you?	-
+14	00:37	Also, I am literally using Jev right now, like as we speak or as I speak.	Pivot:digression	Hook:curiosity gap	open loop	excited	curious	2	literally using Jev right now	-
+15	00:43	It's amazing.	Judge:praise	Aside:demo reaction	-	excited	curious	2	It's amazing	-
+16	00:43	You'll see.	Continue:add	Hook:curiosity gap	tease of what's coming; direct you	confident	curious	2	You'll see	-
+17	00:43	So, get your coffee ready.	Pivot:new topic	Connect:greeting or series intro	signature phrase or ritual	excited	motivated	1	get your coffee ready	-
+18	00:43	It's time to learn about some system one models.	Continue:add	Setup:context	tease of what's coming	excited	curious	1	learn about some system one models	-
+19	00:51	So, Jev can't talk and that's one of its biggest selling points.	Callback:returns to the hook	Hook:contrarian	superlative	confident	surprised	3	one of its biggest selling points	-
+20	00:51	What?	Doubt:disbelief	Viewer voice:voices an objection	short punch line after a long one	amused	amused	2	What?	-
+21	00:56	You see, when you talk to an LLM like ChatGPT or Claude, you input words and it will output words.	Continue:explain	Setup:context	named person or brand; direct you	calm teacher	informed	1	you input words and it will output words	-
+22	01:01	We're used to this,	Continue:add	Setup:context	-	calm teacher	validated	1	We're used to this	-
+23	01:01	but when you talk to Jev, you do input words,	Pivot:zoom in	Contrast:old way vs new way	direct you	calm teacher	curious	1	when you talk to Jev	-
+24	01:01	but the output is not words.	Reverse:twist	Contrast:old way vs new way	delayed reveal	confident	surprised	2	the output is not words	-
+25	01:07	It's a decision, which I know, it sounds weird.	Answer:closes a question	Solution:reveal	-	empathetic	curious	2	It's a decision	-
+26	01:07	You just have to try it.	Continue:add	Teach:tip	direct you	confident	motivated	1	You just have to try it	-
+27	01:10	Let's try it together.	Continue:add	Teach:step	participation	excited	motivated	1	Let's try it together	-
+28	01:10	We'll open the Jev playground, which is now open to everyone.	Continue:add	Solution:price or free or access	named person or brand	matter-of-fact	informed	1	now open to everyone	-
+29	01:10	For a while, they had it closed because it was so popular.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	because it was so popular	-
+30	01:16	And we'll ask it a simple question.	Pivot:back to main topic	Proof:demo	-	calm teacher	informed	1	ask it a simple question	-
+31	01:16	Is this YouTube comment spam?	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	curious	1	Is this YouTube comment spam?	Demo dialogue: the creator's question to Jev.
+32	01:16	And we'll put that right in here in the question box.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	in the question box	-
+33	01:22	But what YouTube comment?	Continue:add	Setup:rhetorical question	unanswered question	amused	curious	1	But what YouTube comment?	-
+34	01:22	This one right here.	Answer:answers own question	Proof:demo	-	matter-of-fact	informed	1	This one right here	-
+35	01:22	This is a real one.	Continue:add	Proof:example	-	sincere	informed	1	This is a real one	-
+36	01:22	Straight from my comment section.	Continue:add	Proof:example	-	matter-of-fact	informed	1	Straight from my comment section	-
+37	01:26	By the way, if you do want to use this example, I have it all in the description below.	Pivot:to CTA	CTA:link	direct you	matter-of-fact	informed	1	in the description below	-
+38	01:26	And notice we're putting this in the state box.	Pivot:back to main topic	Proof:demo	direct you	calm teacher	informed	1	notice we're putting this in the state box	-
+39	01:30	Now, let's run it.	Continue:add	Proof:demo	participation	excited	curious	1	let's run it	-
+40	01:30	Here's the run button down here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Here's the run button	-
+41	01:30	Ready, set, Jev.	Continue:add	Proof:demo	signature phrase or ritual	excited	amused	2	Ready, set, Jev	-
+42	01:30	Boom.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Boom	-
+43	01:34	No, I didn't speed it up.	Disagree:rebut	Viewer voice:voices an objection	-	confident	surprised	2	I didn't speed it up	-
+44	01:34	It was that fast.	Continue:add	Proof:demo	-	confident	impressed	2	It was that fast	-
+45	01:34	And if I scooch this over, you'll see this is how long it took.	Continue:add	Proof:demo	direct you	matter-of-fact	impressed	1	this is how long it took	-
+46a	01:39	And it was like, "Yeah, it's about 92% true that that comment is spam."	Continue:add	Proof:demo	specific number	amused	impressed	2	about 92% true	Split at the sentence end; creator voices Jev's output.
+46b	01:39	Now, at the top here, if we switch over to JSON, this is exactly what Jev is delivering to us.	Continue:explain	Proof:demo	-	calm teacher	informed	1	exactly what Jev is delivering to us	-
+47	01:48	It's not talking to us.	Continue:explain	Contrast:reframe	-	calm teacher	informed	1	It's not talking to us	-
+48	01:48	It's just giving us a decision.	Continue:add	Contrast:reframe	-	confident	informed	2	just giving us a decision	-
+49	01:48	But what does that mean?	Pivot:zoom out	Setup:rhetorical question	unanswered question; open loop	curious	curious	2	what does that mean?	Not answered right away; the answer comes after the sponsor block (lines 108-109, 147-148).
+50	01:52	What's the difference?	Continue:add	Setup:rhetorical question	unanswered question; open loop	curious	curious	2	What's the difference?	-
+51	01:52	Why should we care?	Continue:add	Setup:rhetorical question	open loop; rule of three or repetition	curious	curious	2	Why should we care?	-
+52	01:52	And before we do that, I have one very important question to ask Jev.	Pivot:to offer or sponsor	Re-hook:tease ahead	open loop; delayed reveal	amused	curious	2	one very important question to ask Jev	-
+53	01:56	And this question's actually on behalf of you.	Continue:add	Re-hook:tease ahead	direct you	amused	curious	1	on behalf of you	-
+54	01:56	Watch.	Continue:add	Re-hook:tease ahead	direct you	confident	curious	1	Watch	-
+55	01:56	The state is I want my AI agents to reach a few things from my network, my home lab, from anywhere,	Continue:add	Proof:demo	-	matter-of-fact	curious	1	I want my AI agents to reach	Demo dialogue: creator typing the state into Jev, voicing the viewer's need.
+56	02:05	but I don't want to give them access to everything, and I don't want to open any ports.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	I don't want to open any ports	Demo dialogue continues; the line names the pain the sponsor solves.
+57	02:12	This is you, right?	Pivot:zoom out	Re-hook:mid-video call-out	direct you	amused	called out	2	This is you, right?	-
+58	02:12	You got some cool stuff running in your lab, and you want to give stuff access to it, and you're tempted just to open a port.	Continue:explain	Problem:mistake	direct you; rule of three or repetition	empathetic	called out	2	you're tempted just to open a port	-
+59	02:18	And here's the question, is Twinkate a good fit for this person?	Continue:add	Proof:demo	named person or brand; unanswered question	amused	curious	2	is Twinkate a good fit for this person?	Demo dialogue: question to Jev that names the sponsor.
+60	02:18	Yeah, you guessed it, Twinkate is a sponsor of this video.	Pivot:to offer or sponsor	Solution:sponsor read	named person or brand; direct you	amused	amused	2	Twinkate is a sponsor of this video	-
+61	02:23	That was my attempt to integrate this ad and not make you want to skip it.	Continue:explain	Aside:self-talk or meta	direct you	amused	amused	2	my attempt to integrate this ad	-
+62	02:26	Don't do it, please.	Continue:add	Aside:self-talk or meta	direct you	amused	amused	1	Don't do it, please	Plea not to skip the ad; works as a light retention ask.
+63	02:26	How did I do?	Continue:add	Aside:self-talk or meta	direct you	amused	amused	1	How did I do?	-
+64	02:26	I mean, for real, this is probably going to help you because you are probably this person trying to open up ports.	Callback:returns to an earlier point	Solution:benefit	direct you	sincere	called out	2	this is probably going to help you	-
+65	02:32	You're doing some cool stuff, I get it.	Agree:concede	Viewer voice:empathy	direct you	empathetic	validated	1	I get it	-
+66	02:32	Don't expose it.	Disagree:correct	Teach:warning	direct you; short punch line after a long one	confident	called out	2	Don't expose it	-
+67	02:32	Let me give Jeff some context.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	give Jeff some context	"Jeff" is Jev (caption spelling).
+68	02:36	Here's what Twinkate is.	Continue:add	Solution:sponsor read	named person or brand	matter-of-fact	informed	1	Here's what Twinkate is	-
+69	02:36	Secure remote access with no open ports.	Continue:explain	Solution:feature	-	matter-of-fact	informed	1	no open ports	-
+70	02:41	Give a person, a device, or AI agents access to only the exact things you choose.	Continue:add	Solution:feature	rule of three or repetition; direct you	matter-of-fact	wanting	1	only the exact things you choose	-
+71	02:48	You can't do that with VPN, by the way.	Continue:add	Contrast:them vs us	direct you	confident	impressed	2	You can't do that with VPN	-
+72	02:48	This is free for home labs.	Continue:add	Solution:price or free or access	-	matter-of-fact	wanting	2	free for home labs	-
+73	02:52	I hope it understands the extra ease.	Pivot:back to main topic	Aside:self-talk or meta	-	amused	amused	1	I hope it understands	-
+74	02:52	We'll see what Jeff says.	Continue:add	Proof:demo	delayed reveal	amused	curious	1	We'll see what Jeff says	-
+75	02:52	Should you use it?	Continue:add	Proof:demo	unanswered question; direct you	curious	curious	1	Should you use it?	Demo dialogue: question to Jev.
+76	02:56	Dude, you got to listen to Jeff.	Judge:verdict	Aside:demo reaction	direct you	excited	amused	2	you got to listen to Jeff	-
+77	02:56	85% true.	Answer:closes a question	Proof:number	specific number; short punch line after a long one	excited	impressed	2	85% true	-
+78	02:56	That means you have to use it.	Judge:verdict	Payoff:conclusion	direct you	amused	amused	2	you have to use it	-
+79	03:00	It's a decision model, and it made that decision for you.	Continue:explain	Claim:assertion	direct you	amused	amused	1	made that decision for you	-
+80	03:00	Now, this AI agent thing is a true story here.	Pivot:zoom in	Proof:personal story	-	sincere	curious	1	a true story here	-
+81	03:04	I've been playing with Grok Bot, and this is a cloud-only agent.	Continue:add	Proof:personal story	named person or brand	matter-of-fact	informed	1	playing with Grok Bot	-
+82	03:04	It lives up somewhere in Elon Musk's house, and I wanted to give Grok Bot access to some stuff I have inside my network, not everything.	Continue:add	Proof:personal story	named person or brand	amused	amused	1	somewhere in Elon Musk's house	-
+83	03:13	I'm not crazy,	Continue:add	Aside:self-talk or meta	-	amused	amused	1	I'm not crazy	-
+84	03:13	but I have some custom apps that I don't expose to the internet,	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	I don't expose to the internet	-
+85	03:13	but I want a Grok Bot to use it, and Twinkate gives the most amazing way to do this.	Answer:closes a question	Solution:benefit	named person or brand; superlative	excited	wanting	2	the most amazing way to do this	-
+86	03:21	They have this thing called a service account, and when I set it up, I can say you can only access this one custom app and nothing else in my network.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	this thing called a service account	-
+87	03:29	And when I give this to Grok Bot, that's all it can access.	Continue:add	Solution:how it works	named person or brand	matter-of-fact	informed	1	that's all it can access	-
+88	03:29	But, it's so sick because my cloud-based AI agent can access one thing inside my home network, and that's stinking it.	Judge:praise	Solution:benefit	-	excited	impressed	2	it's so sick	"stinking it" is likely a caption error.
+89	03:38	And to set it up is stupid easy.	Continue:add	Solution:benefit	-	excited	wanting	2	stupid easy	-
+90	03:38	All you need is one thing running inside your network.	Continue:explain	Solution:how it works	direct you	matter-of-fact	informed	1	All you need is one thing	-
+91	03:43	It can be a Raspberry Pi, it can be something on your NAS.	Continue:example-of	Solution:feature	named person or brand	matter-of-fact	informed	1	It can be a Raspberry Pi	-
+92	03:43	A Twinkate connector can run on anything, pretty much.	Escalate:sharper claim	Solution:feature	named person or brand	confident	impressed	1	can run on anything	-
+93	03:48	Yeah, pretty much anything.	Agree:confirm	Aside:self-talk or meta	rule of three or repetition	amused	amused	1	pretty much anything	-
+94	03:48	And once you have that running, Twinkate takes care of the rest.	Continue:add	Solution:benefit	named person or brand; direct you	confident	relieved	1	Twinkate takes care of the rest	-
+95	03:51	This is like an enterprise-level way to secure yourself, and it's free for home labs.	Escalate:sharper claim	Solution:price or free or access	rule of three or repetition	confident	wanting	2	enterprise-level way to secure yourself	Repeats "free for home labs" from line 72.
+96	03:57	Jeff said you have to use it.	Callback:returns to an earlier point	Payoff:conclusion	direct you	amused	amused	2	Jeff said you have to use it	-
+97	03:57	The decision's already been made.	Continue:add	Payoff:conclusion	short punch line after a long one	amused	amused	2	The decision's already been made	-
+98	03:57	Check the link in the description.	Pivot:to CTA	CTA:link	direct you	matter-of-fact	motivated	1	Check the link in the description	-
+99	04:01	Well, let's paste the same thing inside ChatGPT.	Pivot:back to main topic	Proof:demo	named person or brand; participation	curious	curious	1	paste the same thing inside ChatGPT	-
+100	04:01	I put this into a custom interface, by the way.	Continue:add	Setup:context	-	matter-of-fact	informed	1	a custom interface	-
+101	04:05	Ready, set, go.	Continue:add	Proof:demo	signature phrase or ritual	excited	curious	1	Ready, set, go	-
+102	04:05	2 seconds.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	2 seconds	-
+103	04:09	Said it was spam.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Said it was spam	-
+104	04:09	But over here in Jev again, go.	Continue:add	Proof:demo	-	excited	curious	1	over here in Jev again	-
+105	04:09	17 seconds, 91% sure.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	17 seconds, 91% sure	"17 seconds" conflicts with ChatGPT's 2 seconds and the next line; likely a caption error for a sub-second time.
+106	04:15	The speed difference is kind of crazy.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	kind of crazy	-
+107	04:15	And I'm using GPT-6 Luna instant.	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1	GPT-6 Luna instant	-
+108	04:19	Why is it faster?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	1	Why is it faster?	-
+109	04:19	Because Jev is making a decision instead of giving us a long drawn-out answer.	Answer:answers own question	Contrast:old way vs new way	-	calm teacher	informed	2	making a decision instead of	-
+110	04:24	He literally cannot talk to you the same way that ChatGPT and Claude do.	Continue:explain	Contrast:them vs us	named person or brand	calm teacher	informed	1	literally cannot talk to you	-
+111	04:28	He's actually limited to these three response types.	Continue:add	Solution:feature	specific number	calm teacher	curious	1	three response types	-
+112	04:28	Nul, which we just saw.	Continue:example-of	Solution:feature	list counter	matter-of-fact	informed	1	Nul, which we just saw	"Nul" is likely a caption error (bool or null type).
+113	04:32	Essentially, yes or no and how confident it is on that yes or no.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	yes or no and how confident	-
+114	04:35	We could actually ask more than one question at once.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	more than one question at once	-
+115	04:35	So, look at all these nuls I have asking.	Continue:example-of	Proof:demo	direct you	matter-of-fact	informed	1	look at all these nuls	-
+116	04:40	Ready, set, go.	Continue:add	Proof:demo	signature phrase or ritual; rule of three or repetition	excited	curious	1	Ready, set, go	Repeats line 101 word for word.
+117	04:40	See how fast that was?	Judge:praise	Aside:demo reaction	direct you	excited	impressed	2	See how fast that was?	-
+118	04:40	Another one is choice.	Continue:add	Solution:feature	list counter	matter-of-fact	informed	1	Another one is choice	-
+119	04:44	Multiple choice.	Continue:explain	Solution:feature	-	matter-of-fact	informed	1	Multiple choice	-
+120	04:44	Asking the question with these options.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	with these options	-
+121	04:44	Let's try it out.	Continue:add	Proof:demo	participation	excited	curious	1	Let's try it out	-
+122	04:49	And pretty much instantly it told us that it was trying to promote something, 98% sure.	Continue:add	Proof:demo	specific number	matter-of-fact	impressed	2	pretty much instantly	-
+123	04:54	And the third one is score.	Continue:add	Solution:feature	list counter	matter-of-fact	informed	1	the third one is score	-
+124	04:54	How positive is the comment?	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	How positive is the comment?	Demo dialogue: question to Jev.
+125	04:54	Negative, neutral, or positive?	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Negative, neutral, or positive?	-
+126	04:58	Let's run it.	Continue:add	Proof:demo	participation	excited	curious	1	Let's run it	-
+127	04:58	And it rated the comment as positive.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	rated the comment as positive	-
+128	05:05	So, what?	Doubt:rhetorical really?	Viewer voice:voices an objection	-	skeptical	doubtful	2	So, what?	-
+129	05:05	Jev is giving us a simple answer.	Continue:explain	Viewer voice:voices an objection	-	skeptical	doubtful	1	a simple answer	-
+130	05:05	Can't ChatGPT just give us a yes or no answer back?	Doubt:rhetorical really?	Viewer voice:voices an objection	named person or brand	skeptical	doubtful	2	Can't ChatGPT just give us	-
+131	05:10	Wouldn't that be faster?	Continue:add	Viewer voice:voices an objection	unanswered question	skeptical	doubtful	2	Wouldn't that be faster?	-
+132	05:10	Let's try it.	Continue:add	Proof:demo	participation	confident	curious	1	Let's try it	-
+133	05:10	Back to my custom interface.	Callback:returns to an earlier point	Proof:demo	-	matter-of-fact	informed	1	Back to my custom interface	-
+134	05:10	Let's try ChatGPT.	Continue:add	Proof:demo	named person or brand	matter-of-fact	curious	1	Let's try ChatGPT	-
+135	05:16	Oh, yikes.	Judge:criticize	Aside:demo reaction	pattern break	amused	amused	2	Oh, yikes	-
+136	05:16	That was slow.	Judge:criticize	Proof:demo	-	amused	amused	2	That was slow	-
+137	05:16	Yes.	Continue:add	Proof:demo	short punch line after a long one	matter-of-fact	informed	1	Yes	ChatGPT's answer read out.
+138	05:16	And then Jev again.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Jev again	-
+139	05:21	So, I I think you see it.	Judge:verdict	Payoff:conclusion	direct you	confident	validated	2	I think you see it	-
+140	05:21	And this really becomes powerful when you think about not just classifying one comment,	Escalate:raise stakes	Claim:assertion	direct you	confident	curious	2	this really becomes powerful	-
+141	05:21	but like what if we had to do a lot?	Escalate:bigger number	Claim:hypothetical	unanswered question	excited	curious	2	what if we had to do a lot?	-
+142	05:27	Like what if we did 100 real comments for my channel?	Escalate:bigger number	Claim:hypothetical	specific number	excited	curious	2	100 real comments	-
+143	05:27	Let's try it out.	Continue:add	Proof:demo	participation; rule of three or repetition	excited	curious	1	Let's try it out	Repeats line 121 word for word.
+144	05:27	100 comments, ready, set, go.	Continue:add	Proof:demo	specific number; signature phrase or ritual	excited	curious	2	100 comments, ready, set, go	-
+145	05:33	Come on.	Continue:add	Aside:demo reaction	-	amused	amused	1	Come on	-
+146	05:33	Still waiting.	Continue:add	Aside:demo reaction	-	amused	amused	1	Still waiting	-
+147	05:39	So, right off the bat, we notice two things, right?	Pivot:zoom out	Payoff:lesson	specific number; open loop	calm teacher	curious	2	we notice two things	-
+148	05:42	Speed and cost.	Answer:closes a question	Payoff:lesson	short punch line after a long one	confident	informed	2	Speed and cost	-
+149	05:42	ChatGPT, Claude, and all these other LLMs like it were built to respond to us with natural language.	Pivot:zoom out	Setup:context	named person or brand	calm teacher	informed	1	built to respond to us with natural language	-
+150	05:49	That's what they were optimized for.	Continue:add	Setup:context	-	matter-of-fact	informed	1	what they were optimized for	-
+151	05:49	But Jev, it was built different.	Pivot:zoom in	Contrast:them vs us	short punch line after a long one	confident	curious	2	it was built different	-
+152	05:49	They were auto-completes.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	They were auto-completes	Speaker likely changes to the guest (Diogo Almeida, named at line 171); interview clip runs to about line 170.
+153	05:54	Ben, ChatGPT made them incredible at being an assistant.	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1	incredible at being an assistant	"Ben" is likely a caption error for "Then".
+154	05:54	And like a weird kind of like doing an orthogonal jump where instead of making it incredible at like assistant, we're making Jev at like running the background automation.	Pivot:zoom in	Contrast:old way vs new way	-	confident	informed	2	running the background automation	Dropped a [snorts] marker from the line text (tag-system section 1).
+155	06:06	Like do like the boring work type tasks.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	the boring work type tasks	-
+156	06:06	Jev isn't talking to you.	Callback:repeats a phrase	Contrast:reframe	direct you	confident	informed	2	Jev isn't talking to you	Echoes line 47.
+157	06:10	It's talking to code.	Continue:add	Contrast:reframe	short punch line after a long one	confident	informed	2	It's talking to code	-
+158	06:10	People would sit there and they would think of it like a chatbot, like a chat GPT.	Pivot:zoom out	Contrast:myth vs truth	named person or brand	matter-of-fact	informed	1	think of it like a chatbot	Guest speaking (interview clip).
+159a	06:17	And they would go, "Okay, so now that this is in my life, what questions do I have for Jev?"	Continue:example-of	Contrast:myth vs truth	-	amused	informed	1	what questions do I have for Jev?	Split at the sentence end; guest voices how people misread Jev.
+159b	06:17	And it's like no, it it won't be used that way.	Disagree:myth-bust	Contrast:myth vs truth	-	confident	informed	2	it won't be used that way	-
+160	06:25	Like it's you're not going to ask it like is this a good idea for me to do?	Continue:explain	Contrast:myth vs truth	direct you	confident	informed	1	is this a good idea for me	-
+161	06:29	Is you're not you're not going to like go to it and ask it like it's an oracle.	Continue:add	Contrast:myth vs truth	rule of three or repetition; direct you	confident	informed	1	ask it like it's an oracle	-
+162	06:29	It is going to be used inside code.	Disagree:correct	Contrast:myth vs truth	-	confident	informed	2	used inside code	-
+163	06:35	And that's what Jev is optimized for.	Continue:add	Claim:assertion	-	confident	informed	1	what Jev is optimized for	-
+164	06:35	Well, I think Type-Safe is here to correct.	Pivot:new topic	Claim:assertion	named person or brand	confident	curious	1	Type-Safe is here to correct	Unclear what "correct" refers to; the interview clip seems cut here.
+165	06:40	I will say and I don't blame any single person except for the AI labs.	Judge:criticize	Problem:status quo	-	sincere	curious	2	except for the AI labs	-
+166	06:45	I think that over promise under deliver has been a massive issue.	Continue:explain	Problem:status quo	-	frustrated	validated	2	over promise under deliver	-
+167	06:50	It is not anyone who believes them because like what what better do you know?	Agree:concede	Viewer voice:empathy	direct you	empathetic	validated	1	what better do you know?	-
+168	06:54	But like there's many shapes of AI.	Pivot:zoom out	Claim:assertion	-	sincere	curious	1	many shapes of AI	-
+169	06:54	AI is like just a interesting super awesome technology and there's so many more ways to expose it to the world than simply like building a machine god in a data center and having it be like the next species on Earth.	Continue:explain	Contrast:reframe	-	sincere	curious	2	building a machine god in a data center	-
+170	07:09	That is the real closing that's happening cuz we actually want AI to be reliable.	Judge:verdict	Payoff:conclusion	-	sincere	hopeful	2	we actually want AI to be reliable	"closing" is likely a caption error.
+171	07:14	And by the way, this is Diogo Almeida, co-founder of Type-Safe.	Pivot:digression	Setup:credential	named person or brand	matter-of-fact	informed	1	co-founder of Type-Safe	Creator speaking again; names the guest.
+172	07:14	He actually worked at OpenAI on Instruct GPT, the research that led to ChatGPT.	Continue:add	Setup:credential	named person or brand	matter-of-fact	impressed	2	the research that led to ChatGPT	-
+173	07:22	And he left OpenAI because he thought AI could do more.	Continue:add	Setup:context	named person or brand	sincere	informed	1	he thought AI could do more	-
+174	07:22	And by the way, this is the more he was talking about.	Callback:repeats a phrase	Payoff:reveal	-	confident	impressed	2	this is the more he was talking about	-
+175	07:27	And the funny thing is we don't really know what makes Jev better at this.	Reverse:twist	Claim:assertion	unanswered question	amused	curious	2	we don't really know what makes Jev better	-
+176	07:31	It's closed weights and we don't know what data it was trained on.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	It's closed weights	-
+177	07:31	And that is kind of the secret sauce of Jev.	Judge:verdict	Claim:assertion	-	matter-of-fact	curious	1	the secret sauce of Jev	-
+178	07:35	All that we do know is that it was optimized to do this one thing, make decisions.	Continue:add	Claim:assertion	-	confident	informed	1	optimized to do this one thing	-
+179	07:39	They call this a system one model.	Answer:delivers a promise	Setup:definition	-	calm teacher	informed	1	a system one model	Pays off line 18 ("learn about some system one models").
+180	07:39	It's an idea from Daniel Kahneman's book.	Continue:explain	Proof:authority or quote	named person or brand	calm teacher	informed	1	Daniel Kahneman's book	-
+181	07:43	It's called Thinking Fast and Slow.	Continue:add	Proof:authority or quote	named person or brand	calm teacher	informed	1	Thinking Fast and Slow	-
+182	07:43	System two is slow, step-by-step reasoning.	Continue:explain	Setup:definition	-	calm teacher	informed	1	slow, step-by-step reasoning	-
+183	07:48	System one is that instant gut call, like yes.	Continue:add	Setup:definition	-	calm teacher	informed	1	that instant gut call	-
+184	07:48	Don't think about it, just do it.	Continue:example-of	Setup:definition	-	amused	amused	1	Don't think about it, just do it	-
+185	07:52	And I'm sure you guessed by now that most LLMs are kind of meant and built to be system two type things.	Pivot:zoom out	Claim:generalization	direct you	calm teacher	validated	1	I'm sure you guessed by now	-
+186	07:58	They think longer, they reason.	Continue:explain	Claim:generalization	rule of three or repetition	matter-of-fact	informed	1	They think longer, they reason	-
+187	07:58	And that's good for a lot of stuff.	Agree:concede	Claim:assertion	-	matter-of-fact	informed	1	good for a lot of stuff	-
+188	07:58	But the thing is you really don't need system two for basic quick decisions.	Disagree:correct	Claim:rule	direct you	confident	informed	2	you really don't need system two	-
+189	08:05	Like is password123 a good password?	Continue:example-of	Proof:example	unanswered question	amused	amused	1	is password123 a good password?	-
+190	08:05	It'd be like using a chainsaw to slice a piece of bread.	Continue:explain	Proof:analogy	-	amused	amused	2	a chainsaw to slice a piece of bread	-
+191	08:10	We don't need something that heavy.	Continue:add	Claim:assertion	-	confident	informed	1	We don't need something that heavy	-
+192	08:10	But like all new things, um not everyone's a fan.	Pivot:new topic	Claim:generalization	-	matter-of-fact	curious	2	not everyone's a fan	-
+193a	08:14	Not everyone was like, "Oh, yeah, Jev is awesome."	Continue:add	Claim:assertion	-	amused	amused	1	Oh, yeah, Jev is awesome	Split at the sentence end.
+193b	08:14	Many claim that it's just like an AI-powered if statement.	Continue:explain	Viewer voice:voices an objection	-	matter-of-fact	doubtful	2	just like an AI-powered if statement	-
+194	08:19	And you know what?	Continue:add	Setup:rhetorical question	delayed reveal	confident	curious	1	And you know what?	-
+195	08:19	They're not exactly wrong.	Agree:concede	Claim:assertion	-	sincere	surprised	2	They're not exactly wrong	-
+196	08:19	A way to think about TypeChat, especially when trying to explain it to somebody brand new, is to think of it as like smart if statements or smart switch statements, right?	Agree:yes-and	Proof:analogy	-	calm teacher	informed	1	smart if statements or smart switch statements	Speaker likely the guest again (interview clip); "TypeChat" is probably a caption error.
+197	08:28	Like AI-infused logic gates.	Continue:add	Proof:analogy	-	calm teacher	informed	1	AI-infused logic gates	-
+198	08:33	In fact, it was my kid, my 11-year-old, that I was trying to explain what our like model is to them a week before we launched.	Continue:example-of	Proof:personal story	-	sincere	curious	1	my kid, my 11-year-old	Guest speaking.
+199	08:41	And when I like explained it in a much longer thing, they're like, "Oh, so it's like a logic gate.	Continue:add	Proof:personal story	-	amused	amused	2	Oh, so it's like a logic gate	The quoted sentence runs on into line 200 (caption break).
+200a	08:45	Like it's like a logic gate that uses AI to decide which path to go."	Continue:add	Proof:personal story	rule of three or repetition	amused	informed	1	uses AI to decide which path to go	Split at the sentence end; closes the quote from line 199.
+200b	08:45	Let's take our password example with password 123.	Callback:returns to an earlier point	Proof:example	participation	calm teacher	informed	1	our password example	Creator speaking again; returns to line 189.
+201	08:51	You might use code to determine if that was a strong enough password for your user.	Continue:explain	Setup:context	direct you	calm teacher	informed	1	a strong enough password for your user	-
+202	08:55	That could be an if statement.	Continue:add	Setup:context	-	calm teacher	informed	1	That could be an if statement	-
+203	08:55	It might look like this.	Continue:add	Proof:demo	-	calm teacher	informed	1	It might look like this	-
+204	08:55	If it's over eight characters and has an uppercase, and has a number, and has a symbol, it's a strong password.	Continue:example-of	Proof:example	rule of three or repetition	calm teacher	informed	1	over eight characters	-
+205	09:02	I think you and I both know that's not a strong password.	Disagree:rebut	Problem:obstacle	direct you	amused	validated	2	that's not a strong password	-
+206	09:02	So in this case, we might use something else called a classifier.	Pivot:new topic	Solution:reveal	-	calm teacher	informed	1	something else called a classifier	-
+207	09:07	In our example, it could be a specialized machine learning model trained on weak passwords.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	trained on weak passwords	-
+208	09:11	And this would actually be really great at detecting it as a bad password.	Continue:add	Solution:benefit	-	calm teacher	informed	1	really great at detecting it	-
+209	09:15	And as you can see here, Jev can do the same thing.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	Jev can do the same thing	-
+210	09:15	Not a strong password.	Continue:add	Proof:demo	short punch line after a long one	matter-of-fact	informed	1	Not a strong password	-
+211	09:15	So yeah, Jev and the classifier are doing the same job.	Judge:verdict	Payoff:conclusion	-	matter-of-fact	informed	1	doing the same job	-
+212	09:21	So how are they different?	Pivot:zoom in	Setup:rhetorical question	unanswered question	curious	curious	2	how are they different?	-
+213	09:21	Why do we need Jev?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	2	Why do we need Jev?	-
+214	09:21	We already had classifiers, these machine learning things.	Continue:explain	Viewer voice:voices an objection	-	skeptical	doubtful	1	We already had classifiers	-
+215	09:26	Well, the classifier only knows one question.	Answer:answers own question	Contrast:old way vs new way	-	calm teacher	informed	2	only knows one question	-
+216	09:26	We would have to train it on new data to ask a different question.	Continue:explain	Problem:obstacle	-	calm teacher	informed	1	train it on new data	-
+217	09:31	With Jev, it doesn't have to be trained again.	Answer:closes a question	Contrast:old way vs new way	-	confident	impressed	2	doesn't have to be trained again	-
+218	09:31	You can simply just ask it another question.	Continue:explain	Solution:benefit	direct you	confident	wanting	1	simply just ask it another question	-
+219	09:36	It'll be just as fast and nearly as accurate as a classifier without needing a machine learning engineer to set up the data set for you and everything.	Escalate:sharper claim	Solution:benefit	direct you	confident	impressed	2	without needing a machine learning engineer	-
+220	09:43	I love calling Jev a classifier.	Pivot:digression	Claim:assertion	-	amused	curious	1	I love calling Jev a classifier	-
+221	09:43	People think it's an insult,	Continue:explain	Contrast:myth vs truth	open loop	amused	curious	1	People think it's an insult	Sentence continues into the next chunk.

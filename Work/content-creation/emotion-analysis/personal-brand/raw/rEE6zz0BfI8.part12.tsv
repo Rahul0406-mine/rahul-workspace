@@ -1,0 +1,250 @@
+2839	2:38:39	So, while we wait for that, we can start setting up the campaign.	Pivot:zoom out	Teach:step	tease of what's coming	matter-of-fact	informed	1	start setting up the campaign	-
+2840	2:38:40	We do that by going inside of campaigns right here.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	going inside of campaigns	-
+2841	2:38:44	And now I'm actually going to duplicate the other campaign that's running right now.	Continue:add	Teach:step	-	matter-of-fact	informed	1	duplicate the other campaign	-
+2842	2:38:48	Because we already have our ads inside of here, I can just click duplicate, remove this recommendation, click continue.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	I can just click duplicate	-
+2843	2:38:53	And this is basically going to take an exact copy of the campaign we've already set up.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	exact copy of the campaign	-
+2844	2:38:58	And it's just going to create another one of them.	Continue:add	Solution:how it works	-	matter-of-fact	informed	1	create another one of them	-
+2845	2:38:59	So we can click duplicate.	Continue:add	Teach:step	-	matter-of-fact	informed	1	we can click duplicate	-
+2846	2:39:01	And now you can see we have broad campaign one August 18th with the copy.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	broad campaign one August 18th	-
+2847	2:39:05	So we can remove copy right here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	remove copy right here	-
+2848	2:39:05	And instead of broad, I'm going to call it followers campaign one.	Continue:add	Teach:step	-	matter-of-fact	informed	1	call it followers campaign one	-
+2849	2:39:09	Same thing under the adset.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Same thing under the adset	-
+2850	2:39:11	We're going just going to call it followers campaign one.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	call it followers campaign one	-
+2851	2:39:13	And then the date.	Continue:add	Teach:step	-	matter-of-fact	informed	1	And then the date	-
+2852	2:39:15	It's going to be the exact same setup.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	exact same setup	-
+2853	2:39:16	So it's going to be get conversions from all audience.	Continue:example-of	Teach:step	-	matter-of-fact	informed	1	get conversions from all audience	-
+2854	2:39:18	It's going to be conversion location.	Continue:add	Teach:step	-	matter-of-fact	informed	1	conversion location	-
+2855	2:39:20	It's going to be website.	Continue:add	Teach:step	-	matter-of-fact	informed	1	It's going to be website	-
+2856	2:39:21	All of this is going to be the same.	Callback:recap	Teach:step	-	matter-of-fact	informed	1	All of this is going to be the same	-
+2857	2:39:22	For the location, we're also going to keep it very broad for all of these countries.	Continue:add	Teach:step	-	matter-of-fact	informed	1	keep it very broad	-
+2858	2:39:26	But we're going to click on this button right here that says further limit the reach of your ads.	Continue:add	Teach:step	-	matter-of-fact	informed	1	further limit the reach of your ads	-
+2859	2:39:31	And then it's going to give a recommendation right here not to do it.	Continue:add	Setup:context	-	matter-of-fact	informed	1	give a recommendation right here not to do it	-
+2860	2:39:34	But that's just because Facebook likes to have it broad because they think that most people don't know what they're doing.	Disagree:rebut	Claim:assertion	named person or brand	confident	amused	2	most people don't know what they're doing	-
+2861	2:39:38	So we're still going to click further limit the reach of the ads.	Continue:add	Teach:step	-	confident	informed	1	still going to click further limit	-
+2862	2:39:39	And then click continue.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click continue	-
+2863	2:39:41	This gives us some more settings like the custom audience right here that we can click on.	Continue:explain	Solution:feature	-	matter-of-fact	informed	1	custom audience right here	-
+2864	2:39:44	And now we can add our existing audience that we created, which is this one right here, IG followers, Elbert Algard.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	IG followers, Elbert Algard	-
+2865	2:39:50	And now it's going to say that your estimated audience size is small.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	estimated audience size is small	-
+2866	2:39:53	That's fine.	Judge:verdict	Viewer voice:permission	short punch line after a long one	calm teacher	relieved	1	That's fine	-
+2867	2:39:55	That's what we want it to be.	Agree:confirm	Claim:assertion	-	confident	informed	1	That's what we want it to be	-
+2868	2:39:55	We only want to retarget the people that already follow us.	Continue:explain	Claim:rule	-	matter-of-fact	informed	1	only want to retarget the people	-
+2869	2:39:58	So right here you can see custom audience include people who are at least one of the following and then the followers right here.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	custom audience include people	-
+2870	2:40:03	And again, we keep everything else broad.	Callback:returns to an earlier point	Teach:step	-	matter-of-fact	informed	1	we keep everything else broad	-
+2871	2:40:04	Same with the placement.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Same with the placement	-
+2872	2:40:06	Same with everything else.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	Same with everything else	-
+2873	2:40:08	The only change that we have inside of this campaign is that we are only running it to our followers.	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	only running it to our followers	-
+2874	2:40:13	Another thing that I'll be changing is our budget.	Pivot:new topic	Teach:step	-	matter-of-fact	informed	1	Another thing that I'll be changing	-
+2875	2:40:14	I'm going to go back to the campaign and then I'm going to set this to something like $20 in the start instead of $30 because these $20 will go much further.	Continue:explain	Teach:tip	specific number	confident	informed	2	$20 will go much further	-
+2876	2:40:22	It's a much more engaged audience.	Continue:explain	Claim:assertion	-	confident	informed	1	much more engaged audience	-
+2877	2:40:24	So, we don't need to be spending as much.	Continue:explain	Payoff:conclusion	-	matter-of-fact	informed	1	we don't need to be spending as much	-
+2878	2:40:25	And I'm going to use the exact same ads as we had before.	Pivot:new topic	Teach:step	-	matter-of-fact	informed	1	exact same ads as we had before	-
+2879	2:40:29	However, I'm going to be adding way more ads.	Reverse:twist	Teach:step	-	confident	curious	2	adding way more ads	-
+2880	2:40:31	And I'm going to explain to you why in just a second.	Continue:add	Re-hook:tease ahead	open loop; tease of what's coming	confident	curious	2	explain to you why in just a second	-
+2881	2:40:33	So, all of the ads that we have right here, I'm going to be adding all of them.	Continue:add	Teach:step	-	matter-of-fact	informed	1	adding all of them	-
+2882	2:40:36	So, just like before, I'm just going to click quickly duplicate.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click quickly duplicate	-
+2883	2:40:39	Going to call this ad 11.	Continue:add	Teach:step	-	matter-of-fact	informed	1	call this ad 11	-
+2884	2:40:39	And this is one of the videos.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	one of the videos	-
+2885	2:40:42	So, I'm going to choose more of these videos right here, like this one right here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	choose more of these videos	-
+2886	2:40:45	Maybe this change post.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Maybe this change post	-
+2887	2:40:47	Paste in this.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Paste in this	-
+2888	2:40:47	We get this one right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We get this one right here	-
+2889	2:40:49	Select it.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Select it	-
+2890	2:40:49	Click continue.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Click continue	-
+2891	2:40:51	And it's the exact same thing that we did before.	Callback:returns to an earlier point	Teach:step	-	matter-of-fact	informed	1	exact same thing that we did before	-
+2892	2:40:52	I'm just going to add way more ads to this ad set.	Callback:repeats a phrase	Teach:step	rule of three or repetition	matter-of-fact	informed	1	add way more ads to this ad set	-
+2893	2:40:54	And I'm going to add all of the images.	Continue:add	Teach:step	-	matter-of-fact	informed	1	add all of the images	-
+2894	2:40:56	I'm going to add all of the carousels and all of the videos.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	all of the carousels and all of the videos	-
+2895	2:40:59	So, let me do that and then I'll be right back.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	I'll be right back	-
+2896	2:41:01	There we go.	Pivot:back to main topic	Aside:demo reaction	pattern break	matter-of-fact	informed	1	There we go	-
+2897	2:41:02	In total, I've now added 22 different ads.	Continue:add	Proof:number	specific number	confident	impressed	2	added 22 different ads	-
+2898	2:41:05	You can see it's much higher than the 10 ads we had in the other campaign.	Escalate:bigger number	Contrast:before/after	specific number	confident	informed	2	much higher than the 10 ads	-
+2899	2:41:08	And I'll explain to you why.	Callback:returns to an earlier point	Re-hook:tease ahead	open loop	confident	curious	2	I'll explain to you why	-
+2900	2:41:10	However, one thing that I noticed that Facebook does by default when I quickly duplicate these ads is that it turns on this optimize website destination.	Pivot:digression	Problem:obstacle	named person or brand	matter-of-fact	informed	2	turns on this optimize website destination	-
+2901	2:41:18	We need that off.	Continue:explain	Teach:warning	short punch line after a long one	confident	informed	2	We need that off	-
+2902	2:41:20	Especially if you want a platform like school or W or whatever.	Continue:example-of	Teach:warning	named person or brand	matter-of-fact	informed	1	platform like school or W	-
+2903	2:41:22	You don't want to send traffic to other destinations on a site because that might be another group that you actually don't own.	Continue:explain	Stakes:cost of not acting	direct you	matter-of-fact	anxious or FOMO	2	another group that you actually don't own	-
+2904	2:41:28	So, I'm just going to go through all of these posts and just make sure that this optimized website destination is not on on any of them.	Continue:add	Teach:step	-	matter-of-fact	informed	1	make sure ... is not on	-
+2905	2:41:35	Very important to double check this.	Escalate:sharper claim	Teach:warning	-	urgent	informed	2	Very important to double check this	-
+2906	2:41:37	I'll also recommend that you turn browser add-ons off.	Continue:add	Teach:tip	direct you	matter-of-fact	informed	1	turn browser add-ons off	-
+2907	2:41:39	You don't want that on either.	Continue:explain	Teach:warning	direct you	matter-of-fact	informed	1	You don't want that on either	-
+2908	2:41:41	You don't want people to call you if your funnel is to send people to an about page.	Continue:explain	Stakes:cost of not acting	direct you	matter-of-fact	informed	1	You don't want people to call you	-
+2909	2:41:45	So, this all looks good.	Judge:verdict	Aside:self-talk or meta	-	matter-of-fact	relieved	1	this all looks good	-
+2910	2:41:48	I think I've checked everyone now.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	I've checked everyone now	-
+2911	2:41:49	Yes.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yes	-
+2912	2:41:49	Now, we can again just click preview to publish.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click preview to publish	-
+2913	2:41:51	This is going to pull this up.	Continue:add	Teach:step	-	matter-of-fact	informed	1	This is going to pull this up	-
+2914	2:41:53	We can publish the campaign.	Continue:add	Teach:step	-	matter-of-fact	informed	1	publish the campaign	-
+2915	2:41:54	And there we have it.	Answer:delivers a promise	Aside:demo reaction	-	excited	relieved	1	there we have it	-
+2916	2:41:54	They are now, if we give it a quick refresh up here, now they will now start processing.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	now start processing	-
+2917	2:42:00	And then this campaign will be live as well.	Continue:add	Payoff:conclusion	-	matter-of-fact	informed	1	this campaign will be live as well	-
+2918	2:42:02	Let me explain to you why it's smart to have these two types of campaigns.	Callback:returns to an earlier point	Re-hook:tease ahead	tease of what's coming; direct you	confident	curious	2	why it's smart to have these two types	-
+2919	2:42:06	Why it performs extremely well when you run ads like this with organic content.	Continue:add	Re-hook:tease ahead	superlative	confident	curious	2	performs extremely well	-
+2920	2:42:10	I'm going to give you all of the source.	Continue:add	Re-hook:best part coming	-	sincere	wanting	1	give you all of the source	-
+2921	2:42:12	Let's talk about what we have just set up.	Pivot:zoom out	Setup:context	-	calm teacher	informed	1	Let's talk about what we have just set up	-
+2922	2:42:13	The way that our entire funnel is going to work now is that we are going to have a bunch of content going out organically.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	our entire funnel is going to work	-
+2923	2:42:18	And of course, this is going to drive sales directly to whatever your product is.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	drive sales directly	-
+2924	2:42:24	However, we're also going to take our winning content, the content that performed well, and we're going to run that as ads.	Continue:add	Solution:how it works	-	calm teacher	informed	2	run that as ads	-
+2925	2:42:28	Because we are paying now, we can force to a cold audience.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	force to a cold audience	-
+2926	2:42:31	This is our campaign one, right?	Continue:explain	Setup:context	-	calm teacher	informed	1	This is our campaign one, right?	-
+2927	2:42:34	We're going to call it campaign one right here.	Continue:add	Setup:context	-	matter-of-fact	informed	1	call it campaign one	-
+2928	2:42:36	This will now go out to another cold audience.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	another cold audience	-
+2929	2:42:39	It's going to show our video to even more people and that will increase our sales further.	Continue:explain	Solution:benefit	-	confident	hopeful	2	increase our sales further	-
+2930	2:42:42	That's why it works so well with content we are posting anyways.	Answer:closes a question	Payoff:conclusion	-	confident	informed	2	why it works so well	-
+2931	2:42:46	We might as well take our winning content and post them as ads as well and run that to get even more sales.	Continue:explain	Claim:rule	-	confident	motivated	2	take our winning content and post them as ads	-
+2932	2:42:52	On top of that, we also running our second campaign right here, which is again ads,	Continue:add	Solution:how it works	-	calm teacher	informed	1	our second campaign right here	-
+2933	2:42:57	but it's not going out to a cold audience.	Continue:explain	Contrast:them vs us	-	calm teacher	informed	1	not going out to a cold audience	-
+2934	2:42:59	It's going out to our already existing followers.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	already existing followers	-
+2935	2:43:01	So, the people that have followed from our content, they become a follower, right?	Continue:explain	Setup:context	-	calm teacher	informed	1	they become a follower, right?	-
+2936	2:43:07	We are now running ads directly to them, which again is also just going to increase sales.	Continue:add	Solution:benefit	-	confident	informed	1	increase sales	-
+2937	2:43:11	So, most media businesses, most companies that are posting content, most creators, they only have this in place right here.	Pivot:zoom out	Contrast:them vs us	-	confident	called out	2	most creators, they only have this	-
+2938	2:43:17	But when you add this second layer to it, you basically just increase the amount of sales that you make without that much more work.	Disagree:correct	Solution:benefit	-	confident	wanting	2	without that much more work	-
+2939	2:43:24	You can then scale this part up if you wanted to.	Continue:add	Solution:benefit	direct you	confident	hopeful	1	scale this part up	-
+2940	2:43:26	You can start spending more money and creating even more ads.	Continue:explain	Solution:benefit	direct you	matter-of-fact	informed	1	spending more money and creating even more ads	-
+2941	2:43:29	But this is a very natural setup to have if you are creating content to also set up ads that goes out to your already existing audience and that uses your winning content already to push that out to a cold audience as well.	Callback:recap	Payoff:conclusion	-	calm teacher	informed	2	a very natural setup to have	-
+2942	2:43:41	But let's talk about why the content works so well as ads.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	2	why the content works so well as ads	-
+2943	2:43:43	The reason for that is that think about what they are incentivized to show.	Continue:explain	Setup:rhetorical question	-	calm teacher	curious	1	what they are incentivized to show	-
+2944	2:43:47	They want the experience for the user when they are scrolling on their phone to be as good as possible.	Answer:answers own question	Claim:assertion	-	calm teacher	informed	1	experience for the user	-
+2945	2:43:53	And in order to do that, they don't want ads on the platform to ruin the experience.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	don't want ads ... to ruin the experience	-
+2946	2:43:57	So the best possible ads are actually ads that are similar to content.	Continue:explain	Payoff:lesson	superlative	confident	surprised	2	best possible ads are ... similar to content	-
+2947	2:44:01	And that's why it works so well to run your content as ads is because it is content.	Answer:closes a question	Payoff:conclusion	rule of three or repetition	confident	informed	2	because it is content	-
+2948	2:44:05	Facebook likes to push the things that seems like content.	Continue:add	Claim:assertion	named person or brand	confident	informed	1	Facebook likes to push	-
+2949	2:44:10	That's why like UGC ads of influencers reviewing a product like where it doesn't feel like an ad are usually the videos that actually performs the best.	Continue:example-of	Proof:example	-	confident	informed	2	doesn't feel like an ad	-
+2950	2:44:17	So, let's see how these ads perform and I'll show you the real raw results of running ads.	Pivot:back to main topic	Re-hook:tease ahead	tease of what's coming	confident	curious	2	real raw results of running ads	-
+2951	2:44:21	One thing I will say though is that many people think that ads are just like, okay, you run some image and all of a sudden you're going to get results.	Pivot:digression	Viewer voice:voices an objection	-	calm teacher	called out	2	many people think that ads are just like	-
+2952	2:44:29	In order to get real profitable ads, you need to find the winners.	Disagree:myth-bust	Claim:rule	-	confident	informed	2	you need to find the winners	-
+2953	2:44:32	Nine out of 10 ads that you create will probably not be a good ad.	Continue:explain	Claim:generalization	specific number	matter-of-fact	surprised	2	Nine out of 10 ads	-
+2954	2:44:37	So, it's not going to perform well.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	not going to perform well	-
+2955	2:44:39	But the one out of 10, that's where the real money is made.	Reverse:twist	Claim:assertion	specific number	confident	hopeful	2	that's where the real money is made	-
+2956	2:44:40	But that also means that on the nine out of 10 ads, you're actually losing money.	Reverse:twist	Stakes:cost of not acting	-	matter-of-fact	anxious or FOMO	2	you're actually losing money	-
+2957	2:44:45	You're testing an ad, it doesn't work, and you're losing money.	Continue:explain	Problem:pain	rule of three or repetition	matter-of-fact	anxious or FOMO	1	you're losing money	-
+2958	2:44:46	And that's why volume is such a key thing.	Answer:closes a question	Payoff:lesson	-	confident	informed	2	volume is such a key thing	-
+2959	2:44:48	We will get a decent rorowass right off the bat.	Continue:add	Claim:prediction	-	confident	hopeful	1	decent rorowass right off the bat	caption "rorowass" is likely ROAS (return on ad spend)
+2960	2:44:50	But in order to scale that, bro, we need to create even more ads and we need to just make sure that it's the winners that are actually spending the most amount of money.	Escalate:raise stakes	Teach:tip	-	confident	informed	2	create even more ads	-
+2961	2:44:58	Cool.	Judge:verdict	Aside:self-talk or meta	-	matter-of-fact	informed	1	Cool	-
+2962	2:44:58	All we can do now is literally just wait for our ads to be finished.	Pivot:to CTA	Setup:context	-	matter-of-fact	informed	1	literally just wait	-
+2963	2:45:02	So, I'll keep you guys updated on how the campaign goes.	Continue:add	Re-hook:tease ahead	cliffhanger before cut	sincere	curious	1	I'll keep you guys updated	-
+2964	2:45:03	It is now the next morning, server.	Pivot:new topic	Setup:scene	pattern break	matter-of-fact	curious	1	It is now the next morning	-
+2965	2:45:05	I sound a little tired.	Continue:add	Aside:self-talk or meta	-	vulnerable	amused	1	I sound a little tired	-
+2966	2:45:07	It's 6:00 a.m. and our campaign is going pretty decently.	Continue:add	Payoff:reveal	-	matter-of-fact	hopeful	2	campaign is going pretty decently	-
+2967	2:45:09	You can see that per purchase we are at $641.	Continue:example-of	Proof:number	specific number	matter-of-fact	informed	2	per purchase we are at $641	figures likely caption errors (later lines say $2.77 and $12.51 per purchase)
+2968	2:45:11	We can sell to maximum in the top right corner.	Continue:add	Aside:tangent	-	matter-of-fact	confused	1	sell to maximum in the top right corner	garbled caption, likely about the settings shown on screen
+2969	2:45:17	And you can see on the followers campaign we have spent $17 and so far no sales has come in.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	spent $17 and so far no sales	-
+2970	2:45:21	But on the broad campaign, so the completely cold campaign, we have actually already gotten free purchases which is pretty good.	Reverse:twist	Proof:number	specific number	confident	impressed	2	already gotten free purchases	"free" likely "three" in caption
+2971	2:45:28	We can also see how many people have actually clicked.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	how many people have actually clicked	-
+2972	2:45:30	So I can see a lot of people are clicking from the other campaign but it doesn't seem like they are signing up.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	doesn't seem like they are signing up	-
+2973	2:45:34	And overall, our metrics right here, our clickthrough rate, our cost per landing page, all looks are very, very healthy.	Reverse:twist	Proof:number	-	confident	relieved	2	very, very healthy	-
+2974	2:45:39	We can also click in to see what ads are the ones that are performing best.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	ads are the ones that are performing best	-
+2975	2:45:43	And you can see the majority of the spend right now going to these two ads right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	majority of the spend	-
+2976	2:45:49	This one is getting $2.77 per purchase.	Continue:example-of	Proof:number	specific number	matter-of-fact	impressed	2	$2.77 per purchase	-
+2977	2:45:52	And this one is getting $12.51.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	$12.51	-
+2978	2:45:55	So, it seems like this ad right here is the one that's by far performing the best.	Judge:verdict	Payoff:conclusion	superlative	confident	informed	2	by far performing the best	-
+2979	2:45:59	And it has barely spent anything on a bunch of the ads.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	barely spent anything	-
+2980	2:46:00	It has not spent anything yet.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	It has not spent anything yet	-
+2981	2:46:02	So, we just need to run this campaign.	Continue:explain	Teach:tip	-	matter-of-fact	informed	1	just need to run this campaign	-
+2982	2:46:04	It is still learning, so it's still gathering data.	Continue:explain	Setup:context	-	calm teacher	informed	1	still gathering data	-
+2983	2:46:06	But so far, the cost per result, $641, especially right off the bat, is really, really healthy.	Judge:praise	Proof:number	specific number	confident	impressed	2	really, really healthy	-
+2984	2:46:13	We are still at an extremely low spend.	Agree:concede	Claim:assertion	-	humble	informed	1	extremely low spend	-
+2985	2:46:15	So, if this is going to hold, we have no idea,	Doubt:disbelief	Claim:prediction	-	humble	doubtful	1	we have no idea	-
+2986	2:46:17	but so far so good.	Reverse:twist	Payoff:conclusion	-	matter-of-fact	hopeful	1	but so far so good	-
+2987	2:46:17	I want to show you the numbers behind it.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	confident	curious	2	show you the numbers behind it	-
+2988	2:46:20	So, the traffic is going to our large school group, this one right here, with 165,000 members.	Continue:explain	Setup:context	specific number	matter-of-fact	informed	1	165,000 members	-
+2989	2:46:24	The community is $7 a month,	Continue:add	Setup:context	specific number	matter-of-fact	informed	1	$7 a month	-
+2990	2:46:28	but it has a free trial.	Reverse:twist	Solution:price or free or access	-	matter-of-fact	informed	1	it has a free trial	-
+2991	2:46:28	So it starts with a free trial and about 33% signs up after the free trial and becomes a paying member and from paying members they usually stay in the community for around like 6 months.	Continue:explain	Proof:number	specific number	calm teacher	informed	1	about 33% signs up	-
+2992	2:46:39	So in order to break even right now we are paying around $6 for our free trial sign up.	Continue:explain	Proof:number	specific number	calm teacher	informed	1	around $6 for our free trial sign up	-
+2993	2:46:46	Then a third of those actually convert into a paying member.	Continue:explain	Proof:number	-	calm teacher	informed	1	a third of those actually convert	-
+2994	2:46:48	So we just got to multiply this with free.	Continue:explain	Teach:step	-	calm teacher	informed	1	multiply this with free	"free" likely "three" in caption
+2995	2:46:50	That means that per paying member we are paying $18.	Answer:closes a question	Proof:number	specific number	calm teacher	informed	2	per paying member we are paying $18	-
+2996	2:46:53	This is how much it cost us in ads in order to get a paying member inside of our school community.	Continue:explain	Proof:number	-	calm teacher	informed	1	how much it cost us in ads	-
+2997	2:46:58	And how much is a paying member worth?	Pivot:zoom in	Setup:rhetorical question	unanswered question	calm teacher	curious	2	how much is a paying member worth?	-
+2998	2:47:00	Well, that's very easy to calculate.	Answer:answers own question	Setup:context	-	calm teacher	informed	1	very easy to calculate	-
+2999	2:47:02	You just multiply $7 a month, which is the cost of the community.	Continue:explain	Teach:step	specific number	calm teacher	informed	1	multiply $7 a month	-
+3000	2:47:06	You multiply that with how long they stay, which is 6 months.	Continue:add	Teach:step	specific number	calm teacher	informed	1	how long they stay, which is 6 months	-
+3001	2:47:10	And then 6 * 7, that's $42, right?	Answer:delivers a promise	Proof:number	specific number	calm teacher	informed	2	6 * 7, that's $42, right?	-
+3002	2:47:10	So, so far so good.	Judge:verdict	Payoff:conclusion	rule of three or repetition	matter-of-fact	hopeful	1	so far so good	-
+3003	2:47:14	If this holds, this means that when I put $18 into ads, I get $42 back after 6 months, which is a little over a 2x rorowass.	Callback:recap	Proof:number	specific number	confident	impressed	2	$18 into ads, I get $42 back	"rorowass" likely ROAS
+3004	2:47:22	However, something very important is that this is not the entire funnel.	Reverse:twist	Re-hook:best part coming	topper	confident	curious	2	this is not the entire funnel	-
+3005	2:47:27	My goal with this is actually not to get a rorowass on this.	Disagree:correct	Claim:assertion	-	confident	surprised	2	actually not to get a rorowass	-
+3006	2:47:31	My goal is literally just to break even, which is going pretty well because we have back-end offers.	Continue:explain	Claim:assertion	-	confident	informed	2	just to break even	-
+3007	2:47:35	We have our $97 a month community that people automatically go into.	Continue:example-of	Solution:price or free or access	specific number	matter-of-fact	informed	1	$97 a month community	-
+3008	2:47:39	We also have a closer group that's $4,000 where we work more hands-on with people.	Escalate:bigger number	Solution:price or free or access	specific number	matter-of-fact	impressed	2	closer group that's $4,000	-
+3009	2:47:44	And then we even have onetoone which is around 10K.	Escalate:bigger number	Solution:price or free or access	specific number	confident	impressed	2	onetoone which is around 10K	-
+3010	2:47:48	So we have a bunch of upsells from this free community.	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	a bunch of upsells	-
+3011	2:47:50	So the entire goal of this part right here is actually just to break even right now.	Callback:returns to an earlier point	Payoff:conclusion	-	calm teacher	informed	1	just to break even right now	-
+3012	2:47:55	And that's the power of ads.	Judge:praise	Payoff:lesson	short punch line after a long one	confident	impressed	3	that's the power of ads	-
+3013	2:47:56	We actually getting paid to acquire leads and customers and let people know about our stuff.	Continue:explain	Claim:assertion	-	confident	surprised	2	getting paid to acquire leads	-
+3014	2:48:01	And this is just like the initial campaign.	Continue:add	Setup:context	-	humble	informed	1	just like the initial campaign	-
+3015	2:48:02	Meta has absolutely no data.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	Meta has absolutely no data	-
+3016	2:48:04	This is a pretty new ad account.	Continue:add	Setup:context	-	matter-of-fact	informed	1	pretty new ad account	-
+3017a	2:48:06	So hopefully this holds.	Continue:add	Claim:prediction	-	humble	hopeful	1	hopefully this holds	split: two sentences in one caption line
+3017b	2:48:06	we can break even at a much higher ad spend as well.	Escalate:raise stakes	Claim:prediction	-	confident	hopeful	1	break even at a much higher ad spend	-
+3018	2:48:11	This is the way that you should be thinking.	Pivot:zoom out	Payoff:lesson	direct you	confident	informed	2	This is the way that you should be thinking	-
+3019	2:48:12	You should try and have some kind of intro offer that's low ticket.	Continue:explain	Teach:tip	direct you	calm teacher	informed	2	intro offer that's low ticket	-
+3020	2:48:16	The reason it needs to be low ticket is that no one is going to sign up to a 10K package if they don't know nothing about you.	Continue:explain	Claim:rule	specific number	confident	informed	2	no one is going to sign up to a 10K package	-
+3021	2:48:21	However, if they come through and they get some cheap resource first, like $7 a month with a free trial is extremely easy to sign up to.	Reverse:twist	Contrast:expectation vs reality	specific number	calm teacher	informed	1	cheap resource first	-
+3022	2:48:27	Doesn't require much for most.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	Doesn't require much	-
+3023	2:48:29	Then they slowly completely normal go through the funnel.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	slowly ... go through the funnel	-
+3024	2:48:33	Maybe they want this, maybe they want this.	Continue:add	Solution:how it works	rule of three or repetition	calm teacher	informed	1	Maybe they want this, maybe they want this	-
+3025	2:48:34	Maybe some of them are going to take a one-to-one calls and all of a sudden our row ads looks more like 10x.	Escalate:bigger number	Solution:benefit	specific number	confident	wanting	3	row ads looks more like 10x	"row ads" likely ROAS
+3026	2:48:40	And if you take a look at everyone else whose main acquisition is paid ads, you're almost always going to see they're either going to have some like webinar VIP ticket funnel where they try to break even on the VIP ticket price or they're going to have some community or some resource basically something up front that makes them break even because then all of this is basically just free revenue, right?	Pivot:zoom out	Proof:example	direct you	confident	informed	2	everyone else whose main acquisition is paid ads	-
+3027	2:48:59	If you're breaking even on this right here where you can just like spend and spend and spend and spend and spend, then all of the revenue that's generated on the higher tier packages is just additional free money.	Escalate:sharper claim	Payoff:lesson	rule of three or repetition	confident	wanting	3	just additional free money	-
+3028	2:49:09	What should you do with this information?	Pivot:to CTA	Setup:rhetorical question	-	calm teacher	curious	2	What should you do with this information?	-
+3029	2:49:10	Well, now you know how to create content.	Callback:recap	Payoff:conclusion	direct you	confident	validated	2	now you know how to create content	-
+3030	2:49:12	You know how to create insane skills that really helps with that process that you can either install into your own personal brand or someone else's personal brand and get paid for it.	Callback:recap	Payoff:conclusion	direct you	confident	validated	2	install into your own personal brand	-
+3031	2:49:19	You can do the exact same thing with ads.	Continue:add	Claim:assertion	direct you	confident	motivated	2	exact same thing with ads	-
+3032	2:49:21	You can say, well, I can also take care of your ads and then get paid to do that or do it for yourself.	Continue:explain	Solution:benefit	direct you	confident	motivated	2	get paid to do that	-
+3033	2:49:24	But most people think that paid ads is just like something additional. and I can do it in an afternoon, then it's just running.	Pivot:digression	Viewer voice:voices an objection	-	calm teacher	called out	2	I can do it in an afternoon	-
+3034	2:49:30	But just like any acquisition channel, there's way more behind it than you actually think.	Disagree:myth-bust	Claim:generalization	-	confident	informed	2	way more behind it than you actually think	-
+3035	2:49:33	And this is a quite simple ad setup.	Continue:add	Claim:assertion	-	humble	informed	1	quite simple ad setup	-
+3036	2:49:35	There are people that have some insane ad setups with retargeting campaigns on different stages.	Escalate:raise stakes	Contrast:them vs us	-	matter-of-fact	impressed	1	some insane ad setups	-
+3037	2:49:40	However, you get the best results by just breaking even on some kind of intro offer and then upselling after that.	Reverse:twist	Payoff:lesson	superlative	confident	informed	2	you get the best results by just breaking even	-
+3038	2:49:46	Congratulations on watching all the way to this point in the video.	Pivot:to CTA	Connect:gratitude	-	sincere	validated	2	Congratulations on watching all the way	-
+3039	2:49:51	You've done better than probably 95% of people that clicked on this video and started watching.	Escalate:bigger number	Connect:care or values	specific number; superlative	sincere	validated	2	better than probably 95% of people	-
+3040	2:49:56	And for that, you should be proud of yourself.	Continue:add	Connect:care or values	direct you	sincere	moved	2	you should be proud of yourself	-
+3041	2:49:57	It is not everyone that can do this these days where dopamine is all around us.	Continue:explain	Claim:generalization	-	sincere	validated	1	dopamine is all around us	-
+3042	2:50:00	But you might still be in a situation where you have now seen all of this stuff,	Reverse:twist	Viewer voice:empathy	direct you	empathetic	called out	2	you might still be in a situation	-
+3043	2:50:05	but you're still on the edge.	Continue:add	Viewer voice:empathy	-	empathetic	called out	2	you're still on the edge	-
+3044	2:50:06	Is this something you should start?	Continue:add	Viewer voice:reads a viewer question	unanswered question	empathetic	curious	2	Is this something you should start?	-
+3045	2:50:08	Is this something you should prioritize on learning even more about and building it up?	Continue:add	Viewer voice:reads a viewer question	rule of three or repetition	empathetic	curious	2	should prioritize on learning even more	-
+3046	2:50:12	And the only way that you can really know if it is worth it or not, going allin on content is to think about, okay, how valuable is it going to be in the future.	Answer:closes a question	Claim:rule	-	calm teacher	curious	2	how valuable is it going to be in the future	-
+3047	2:50:21	I would say there are two things that have greatly improved my life.	Pivot:zoom out	Connect:personal backstory	list counter	sincere	curious	2	two things that have greatly improved my life	-
+3048	2:50:25	The first one is AI.	Continue:add	Connect:personal backstory	list counter	sincere	informed	1	The first one is AI	-
+3049	2:50:25	I built an AI agency.	Continue:explain	Connect:personal backstory	-	matter-of-fact	informed	1	I built an AI agency	-
+3050	2:50:27	I scaled it to $40,000 a month that allowed me to travel the world while working.	Escalate:bigger number	Proof:personal story	specific number	confident	impressed	2	$40,000 a month ... travel the world	-
+3051	2:50:31	But the second thing is content.	Continue:add	Connect:personal backstory	list counter	sincere	curious	2	the second thing is content	-
+3052	2:50:34	Content does so much more than just making you money.	Escalate:sharper claim	Claim:assertion	-	sincere	curious	2	so much more than just making you money	-
+3053	2:50:36	It is attention that you can fall into a product.	Continue:explain	Claim:assertion	-	confident	informed	1	attention that you can fall into a product	"fall" likely "funnel"
+3054	2:50:38	Yes, and that makes you money.	Agree:concede	Claim:assertion	short punch line after a long one	matter-of-fact	informed	1	Yes, and that makes you money	-
+3055	2:50:40	But it also helps you acquire talent.	Continue:add	Claim:assertion	-	confident	informed	1	helps you acquire talent	-
+3056	2:50:42	It helps you show your vision to more people that get them to join your team.	Continue:explain	Claim:assertion	-	confident	informed	1	show your vision to more people	-
+3057	2:50:46	On top of that, you also create a massive impact.	Escalate:raise stakes	Claim:assertion	-	sincere	hopeful	2	create a massive impact	-
+3058	2:50:49	If you provide a lot of value and people start following you from that value, you will either directly or indirectly change lives as well.	Continue:explain	Claim:assertion	direct you	sincere	moved	2	change lives	-
+3059	2:50:58	You should see some of the messages that people have sent me based on the videos that I've made.	Continue:example-of	Proof:personal story	direct you	sincere	moved	2	messages that people have sent me	-
+3060	2:51:01	And sometimes it's very easy to forget that that's actually the impact that you make.	Continue:add	Connect:care or values	-	vulnerable	moved	2	very easy to forget	-
+3061	2:51:06	95% of people that see your content and that you help in some kind of way will never end up having a conversation with you, will never end up paying you.	Escalate:bigger number	Claim:generalization	specific number	sincere	moved	2	95% of people ... will never end up paying you	-
+3062	2:51:14	They're just going to take a small part of it or big part of it and that's going to change their life without you even knowing about it.	Continue:explain	Claim:assertion	-	sincere	moved	3	change their life without you even knowing	-
+3063	2:51:18	And on top of that, having a personal brand also connects you with a lot of other people in the same space.	Continue:add	Claim:assertion	-	sincere	hopeful	1	connects you with a lot of other people	-
+3064	2:51:23	We now have a group of AI founders where we meet two times every single year.	Continue:example-of	Proof:personal story	specific number	sincere	impressed	2	group of AI founders	-
+3065	2:51:28	And I'm only in that group because I started providing value for free and started posting about my journey.	Continue:explain	Proof:personal story	-	humble	motivated	2	only in that group because I started providing value	-
+3066	2:51:34	So there are much more to content than just posting and making money from it.	Callback:recap	Payoff:conclusion	-	sincere	informed	2	much more to content than just posting	-
+3067	2:51:38	We also have to talk about the future in a world where you can create any product with AI already.	Pivot:new topic	Setup:context	-	calm teacher	curious	2	talk about the future	-
+3068	2:51:44	Now you can say okay I'm going to build this thing and with AI you will have a working prototype in literally weeks.	Continue:explain	Claim:assertion	-	confident	impressed	2	working prototype in literally weeks	-
+3069	2:51:50	This was unheard of just like a year ago.	Escalate:sharper claim	Contrast:before/after	-	awed	surprised	2	unheard of just like a year ago	-
+3070	2:51:53	So think about 5 years think about 10 years into the future.	Escalate:raise stakes	Claim:hypothetical	direct you; specific number	confident	curious	2	think about 10 years into the future	-
+3071	2:51:55	How good AI is going to be at building products and starting businesses.	Continue:explain	Claim:prediction	-	confident	curious	1	How good AI is going to be	-
+3072	2:51:59	The thing that will actually matter and I mentioned this earlier in the course as well will be your ability to distribute those products.	Callback:returns to an earlier point	Claim:prediction	-	confident	informed	3	your ability to distribute those products	-
+3073	2:52:07	Either your own products or someone else's products it doesn't matter.	Continue:add	Claim:assertion	-	confident	informed	1	it doesn't matter	-
+3074	2:52:10	If you learn the skill of distribution, then you will never be broke.	Escalate:sharper claim	Stakes:gain	direct you	confident	motivated	3	you will never be broke	-
+3075	2:52:14	But this also means that we have a ticking clock in front of us right now.	Reverse:twist	Stakes:urgency	-	urgent	anxious or FOMO	3	ticking clock in front of us	-
+3076	2:52:18	In a world where AI can also generate content, which it basically can already now, if you don't build a personal brand or learn the skill of building someone else's personal brand so you can help them before that happens, even if you don't know how to utilize these tools as well, then it's going to be impossible.	Escalate:raise stakes	Stakes:fear	direct you	urgent	anxious or FOMO	3	it's going to be impossible	-
+3077	2:52:31	If you're not a known figure in a space, it's going to be really hard to start when there's so much AI slop on the platforms.	Continue:explain	Stakes:fear	direct you	urgent	anxious or FOMO	2	so much AI slop on the platforms	-
+3078	2:52:37	So, as a final word, if you're thinking about starting a content business and using these skills and using these things that I've shown you throughout this course, then now is the time.	Pivot:to CTA	Stakes:urgency	direct you	urgent	motivated	3	now is the time	-
+3079	2:52:46	You can either say that you're going to do it or that you're not going to do it.	Continue:explain	Claim:assertion	direct you	confident	motivated	2	going to do it or ... not going to do it	-
+3080	2:52:49	However, the one thing that I don't want you to say is that I'm going to do it later.	Reverse:twist	Stakes:urgency	short punch line after a long one	defiant	called out	3	I'm going to do it later	-
+3081	2:52:52	Thank you so much for watching all the way to the end of this course.	Pivot:to CTA	Connect:gratitude	-	sincere	validated	2	Thank you so much for watching	-
+3082	2:52:55	I really hope you found it valuable and I really hope that it helps on whatever it is that you're trying to build.	Continue:add	Connect:care or values	-	sincere	moved	2	I really hope you found it valuable	-
+3083	2:53:00	I want to make AI education free for everyone.	Continue:add	Connect:care or values	-	sincere	moved	2	make AI education free for everyone	-
+3084	2:53:02	So, if you haven't already, make sure to subscribe, like the video so you don't miss my next video.	Pivot:to CTA	CTA:subscribe	direct you	sincere	wanting	2	subscribe, like the video	two CTAs (subscribe, then like); like has no sub-tag so tagged subscribe
+3085	2:53:07	Again, thank you so much for watching.	Callback:repeats a phrase	Connect:gratitude	rule of three or repetition	sincere	validated	1	thank you so much for watching	-
+3086	2:53:09	I am rooting for you.	Continue:add	Connect:care or values	-	sincere	moved	2	I am rooting for you	-
+3087	2:53:11	Have a wonderful rest of your day.	Continue:add	Connect:sign-off	-	sincere	moved	1	Have a wonderful rest of your day	-

@@ -1,0 +1,8 @@
+1	00:00	A former McKinsey consultant just built a Claude tool that does entire consulting projects for you.	Start:-	Hook:bold claim	named person or brand	excited	surprised	3	does entire consulting projects for you	-
+2	00:04	It's called Hire Your MCK, and he put the full source code on GitHub totally free.	Continue:explain	Solution:price or free or access	named person or brand	excited	wanting	2	full source code on GitHub totally free	-
+3	00:08	Just give Claude a business problem, and it'll research the market using public data, just like a real consulting team.	Continue:explain	Solution:how it works	direct you	matter-of-fact	informed	1	just like a real consulting team	-
+4	00:13	Then it builds a full strategy presentation with editable PowerPoint charts, plus an Excel sheet showing the source for every number.	Continue:add	Solution:feature	named person or brand	matter-of-fact	impressed	2	editable PowerPoint charts, plus an Excel sheet	-
+5	00:18	And if it can't find reliable data, it'll tell you what's missing instead of making things up.	Continue:add	Solution:benefit	-	confident	relieved	2	instead of making things up	-
+6	00:22	You can use it to analyze competition, check out new markets, or even prepare board presentations in minutes.	Continue:add	Solution:benefit	direct you; rule of three or repetition	confident	wanting	2	board presentations in minutes	-
+7	00:26	And right now it works with both Claude and Claude code.	Continue:add	Solution:price or free or access	named person or brand	matter-of-fact	informed	1	works with both Claude and Claude code	-
+8	00:29	So if you want to try it, just comment deck below and I'll send it to you.	Pivot:to CTA	CTA:comment keyword	direct you	matter-of-fact	wanting	2	just comment deck below	-

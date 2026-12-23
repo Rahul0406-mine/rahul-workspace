@@ -1,0 +1,2291 @@
+# Personal-brand set: other notes and flagged lines
+
+## FIXED (only Rahul changes this)
+- Every short AND every long script is analyzed line by line. No sampling. (Rahul, Dec 20)
+- For each line: what the line does compared with the line before (continuing, judging, agreeing, disagreeing, disbelief, etc.), what the creator is saying and feeling, and what the viewer might feel hearing it. (Rahul, Dec 20)
+- Per script: count how many different emotions, statements, contradictions and agreements it has. (Rahul, Dec 20)
+- Also produce: a list of every short-form hook, and the patterns that keep viewers watching to the end, naming the words and sentences doing the job. (Rahul, Dec 20)
+- Tags and sub-tags are locked by Rahul before any analysis runs. (Rahul, Dec 20)
+- Agents and subagents doing this work run on Opus 5.5. (Rahul, Dec 20)
+
+## Lines tagged `other` (46)
+
+- Matt Gray `j_WEwjmzCIU` line 40: "[>>] Cuz where do you live now in this area?" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 70: "[>>] You You the area?" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions; garbled caption
+- Matt Gray `j_WEwjmzCIU` line 75: "[>>] Cuz what was that?" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 76: "Like it just felt like you were performing?" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 78: "[>>] Or it just felt" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions; fragment cut off by an interjection
+- Matt Gray `j_WEwjmzCIU` line 80: "[>>] Like you're just tired of being filmed all the time kind of thing?" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 105: "[>>] How do you How How How was that for you with like your content?" — Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 106: "Do you feel like there's been like a lot of switches throughout the journey and different approaches." — Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 137a: "Like how do you how do you feel about that and what advice would you" — Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 138: "And actually be curious to hear more about how you feel about that" — Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 181: "How do you see it?" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions; line holds the end of the previous sentence and this question, tagged by the question
+- Matt Gray `j_WEwjmzCIU` line 183: "[>>] You' see it sort of similar." — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 206: "[>>] or something like that?" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Matt Gray `j_WEwjmzCIU` line 222: "[>>] And then when you think about like doing your personal brand in 2027 like the right way, like what criteria do you have for that or what are some of like the ways that you're like thinking about it?" — Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions; the question that matches the video title
+- Matt Gray `j_WEwjmzCIU` line 239: "What about you?" — Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 492: "[>>] Okay." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 506: "[>>] Yeah." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 511: "[>>] Mhm." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 516: "[>>] yeah." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 518: "[>>] Mhm." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 519: "[>>] [clears throat]" — Marker-only line with no spoken words; kept because every input line must be output
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 538: "[>>] Right." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 545: "[>>] Right." — Chris Do backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 558: "[>>] Mhm." — Chris Do backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 560: "[>>] Mhm." — Chris Do backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 564: "[>>] Right." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 583: "[>>] Yeah." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 589: "[>>] Yeah." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 596: "[>>] Yes, it is." — Chris Do short confirmation; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 605: "[>>] Okay." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 608: "[>>] Mhm." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 619: "Okay." — Speaker unclear (Chris Do or Nathan Barry); backchannel, no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 621: "[>>] Yeah." — Nathan Barry (host) backchannel, likely; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 629: "[>>] Mhm." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 633: "[>>] Right." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 658: "[>>] Yeah." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 667: "Yeah." — Chris Do backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 669: "Okay." — Speaker unclear, likely Chris Do; backchannel, no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 677: "[>>] Mhm." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 686: "[>>] Yeah." — Chris Do backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 687: "[>>] like" — Filler-only fragment by Nathan Barry (host); no spoken content to tag
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 717: "[>>] Right." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 725: "[>>] Mhm." — Nathan Barry (host) backchannel; no Function sub-tag fits
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 726: "[>>] [clears throat]" — Marker-only line with no spoken words; kept because every input line must be output
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 773: "[>>] [clears throat]" — Non-speech marker only (likely host); no content to tag.
+- Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` line 1168: "[>>] [clears throat]" — Non-speech marker only (throat clear), no words to tag
+
+## Tag gaps the taggers flagged (for Rahul to decide; not added as tags)
+
+- **Interview format, host asks the guest a question:** no Function sub-tag. Tagged `other` in Matt Gray part 1 (15 lines); other chunks forced these into Setup or Viewer voice.
+- **Listener backchannels** ("Mhm", "Yeah", "Right"): no Function sub-tag. Tagged `other` in Chris Do part 3 (26 lines); elsewhere `Agree:confirm` + `Aside:demo reaction`. This inflates Agree counts in the two interviews.
+- **Like, hype button, Super Thanks CTAs:** still no sub-tag (same gap as the first run).
+- **Two-option comparison** (full-time vs contractor, Caleb Ralston): forced into `Contrast:them vs us`.
+- **"Stick with me" re-hook:** closest fit `Re-hook:tease ahead`.
+- **Playback of the creator's own reels or AI-made videos inside a course** (Albert Olgaard): tagged `Proof:demo` with the in-reel function in the note.
+- **Non-speech lines** ("[clears throat]") and filler ("Okay?", "Right?", very common in Caleb Ralston): kept because every line had to be tagged; filler-only lines are mostly `Aside:self-talk or meta`.
+- One row had a Hook sub-tag ("story drop-in") in the device column (Diandra Escobar `vXNrzWe5cNI` line 31); removed in the merge.
+
+## All tagger notes, by video
+
+### Alex Hormozi `5rOIS7GHD5Y` (11)
+
+- 22: Caption likely garbled; reads as a name for the do-epic idea.
+- 32: Includes a side joke that younger viewers may not know what CliffNotes is.
+- 53: Opens as a definition of positive; ends on the rule, which is tagged.
+- 60a: Herozi is the caption's spelling of Hormozi.
+- 115: Opens by acting out the imagined marketing meeting and the backlash; ends on the question, which is tagged.
+- 123: Voices the public's complaint about the ad, not the viewer's.
+- 173: Voices the Red Bull customer's inner thought.
+- 185: Caption garbles robotaxis and Optimus bots.
+- 214a: Voices the future customer's thought.
+- 224: A TV show title used as an example, not a question to the viewer.
+- 227: Opens as a tip to create stakes; ends on the fear, which is tagged.
+
+### Diandra Escobar `Bkx6G_4zX6M` (25)
+
+- 23: Voices the profile visitor's inner question, not the viewer's.
+- 73: Also a verdict on the headline; the consultant callback comes last in the line.
+- 96: Reading an example headline aloud.
+- 106: Reading an example headline aloud.
+- 115: Reading an example headline aloud; the first person is the example's owner, not the creator.
+- 127: Caption looks garbled ("S EV").
+- 155: Filler-only transition word kept as its own input line.
+- 156: Opens with a call-out (if you want to see this done well); the product reveal comes last.
+- 160: Filler-only transition word kept as its own input line.
+- 171: Pays off the services-section tease from the hook.
+- 199: "waste up" is the caption's spelling of waist-up; kept as given.
+- 202a: Split: the input line holds two sentences.
+- 208: Holds list items two and three (proof point and pointer) in one sentence; not split.
+- 213: "layout know" is likely the caption for "layout note".
+- 231: Defines the hook, then warns; tagged by the warning at the end.
+- 235: Holds two list items (proof and CTA); tagged by the CTA item at the end.
+- 245: The creator speaks as a viewer addressing her by name; caption spells it Deandra.
+- 255: The template listed adds up to 8 lines, not 10.
+- 261: Also pays off line 195 ("we'll get into that later").
+- 271: Lists three featured-section options, then the ownership claim; tagged by the claim at the end.
+- 305: "Jasmine" is likely a caption error for the profile shown.
+- 327: Reads the link text on Jake's profile.
+- 328: Reads the link text on Jake's profile.
+- 358: Caption likely garbled; probably "six stops for the human".
+- 366: "The Styntiva" is likely the caption's spelling of the creator's agency name.
+
+### Caleb Ralston `Ch4Sl0POBhU` (379)
+
+- 7: Opens as a call-out (If you're on path number one) and ends on the outcome promise.
+- 78a: Caleb voicing Alice in the story.
+- 78b: Caleb voicing the cat in the story.
+- 78c: Caleb voicing Alice in the story.
+- 79: Caleb quoting the cat (caption likely garbles the quote).
+- 89: Repeats line 87 word for word (likely a second take left in the edit).
+- 90: Near repeat of line 88 (likely a second take left in the edit).
+- 91: Rston is the caption spelling of Ralston, his firm.
+- 98: Opens as a re-hook (this next part is far more important) and ends on the step.
+- 102: deliluding is likely a caption error for diluting.
+- 104: Echoes line 51.
+- 117: Speaks of himself in the third person; Rston is the caption spelling of Ralston.
+- 119: Caption seems to drop a word after sketchy (likely people).
+- 136: Holds his decision (won't go on the show) then the lesson; tagged by the lesson that ends the line.
+- 150: Caption likely garbles the question (Who are the people...); it runs on into line 151.
+- 177: Profanity muted in the captions.
+- 181b: Caption fragment (the story ... would be far more compelling).
+- 186: Opens with a call-out (for those of you who have made content online).
+- 188: Caleb voicing his viewers' own audience.
+- 189: Caleb voicing a skeptical audience member.
+- 190: Caleb voicing a skeptical audience member.
+- 191: Caleb voicing a skeptical audience member.
+- 192: Caleb voicing a skeptical audience member.
+- 193: Caleb voicing a skeptical audience member.
+- 194: Caleb voicing a skeptical audience member.
+- 199: Analogy to a sales letter (VSSL, likely VSL) then the instruction; tagged by the instruction.
+- 206: Names a struggle first (Problem) then empathizes; tagged by the empathy.
+- 231: Caleb voicing people who met her.
+- 232a: Caleb voicing people who met her.
+- 233: Echoes line 230.
+- 236: Echoes line 170.
+- 244: Same words as line 206.
+- 247a: Profanity muted in the captions.
+- 266: Profanity muted in the captions.
+- 267: Ties back to the listen-to-your-audience tip (22:04).
+- 268a: The creator corrects their own previous words.
+- 277: Still inside the "it wasn't like" case the creator is ruling out.
+- 289: Near repeat of line 287.
+- 290: "Long-anticipated" pays off an earlier tease.
+- 320: Same words as line 305.
+- 344: Returns to the praise questions around 23:05.
+- 345: Returns to the creator's Zoom-call example (23:30).
+- 351: Echoes the wording of line 319.
+- 352: Third part of the framework, said right after a third question also labelled number three.
+- 357: Gary is presumably Gary Vaynerchuk.
+- 372: Repeats the creator's branding definition from 01:15; also the next item (core truth) of the self example.
+- 377: Profanity muted in the captions.
+- 388: Transition word only; marks the section change.
+- 390: Voices the common viewer question rather than reading a specific one.
+- 400: Near repeat of line 398.
+- 401: Sets the specialist friend against the generalist friend.
+- 416: Ties back to "start narrow" (33:37).
+- 426: Spoken in the viewer's voice.
+- 427: Spoken in the viewer's voice.
+- 428: Spoken in the viewer's voice.
+- 451: The creator corrects their own word mid-line.
+- 458b: Includes the creator's aside about growing up with Crayola.
+- 469: Profanity muted in the captions.
+- 484: Turns the advice so far into guidelines rather than rules.
+- 490: Profanity muted in the captions (an "f*** it").
+- 492: Restates lines 484 to 486.
+- 495a: Quotes what strategists say; the turn follows in 495b.
+- 496: Trevor is likely a teammate or collaborator.
+- 555: Unclear whose intersection this is (possibly the creator himself or a hypothetical creator).
+- 579: Caption break: sentence continues on the next line (Mr. Beast).
+- 580: Continues the sentence from the previous caption line.
+- 607: psych is likely a caption error for site.
+- 614: Filler-only caption line, tagged because every input line is kept.
+- 638: Opens with a callback to the course opening, ends with permission.
+- 651: Line also holds an encouragement to take on video; tagged by the gain it ends on.
+- 676: Trevor is the camera operator behind the shot.
+- 681: Voices the realization of people he has seen try a podcast first.
+- 683: Voices the viewer's inner thought.
+- 698: Line ends on a concession (there are short shows) that the next line turns.
+- 704: Caption is garbled; reads as point one of how to sound engaging.
+- 736: Phrasing unclear; compare may be a caption error for combine.
+- 755: Line opens with permission to pick one medium and ends on the Ronnie Coleman callback.
+- 756: Caption break: sentence continues on the next line (Mr. Beast).
+- 757: Continues the sentence from the previous caption line.
+- 769: "wonderful" is ironic.
+- 774: Self-corrects mid-line; a muted swear word is missing from the captions.
+- 777: Pre-empts the objection that he predicts app bans.
+- 785: Returns to the advice given just before the chunk (lines 761-763).
+- 806: Returns to "how am I going about this?" (line 793).
+- 814: A muted swear word is missing after "that".
+- 827: Sets long form against short form from the line before.
+- 830: Opens with a call-out to viewers choosing between long and short form.
+- 831: Also refers back to "build that habit" (line 815-820).
+- 836: Also opens the Harley-Davidson example with a call-out to buyers; tagged by the last part.
+- 842: Pays off the "very interesting tactic" (line 837).
+- 843: Voices the buyer's thought.
+- 848: Repeats line 812.
+- 864: Slight jab at "thought leaders" on LinkedIn.
+- 869a: Split: two list items in one caption line; a muted swear word ends part a.
+- 872: A muted swear word is missing.
+- 880a: Split: two sentences in one caption line.
+- 883: A muted swear word is missing after "fat as".
+- 889: A muted swear word is missing after "gives a".
+- 899: A muted swear word is missing in "inner up voice".
+- 900: Two muted swear words are missing.
+- 910: Line restarts mid-sentence.
+- 913: Number shifts from 10,000 to 5,000 in speech.
+- 915: A muted swear word is missing after "gives a".
+- 921: Sentence is unfinished in speech.
+- 936: A muted swear word is missing after "see your".
+- 947: Transition word closing the section.
+- 965: A muted swear word is missing after "give a".
+- 975a: Split: two questions in one caption line.
+- 977: A muted swear word is missing after "the fancy".
+- 979: Emphatic dismissal; a muted swear word is missing.
+- 989: "mana" is likely a caption error.
+- 1010a: Split: comma splice joins two sentences.
+- 1018: Also turns the story (looked at the data); tagged by the closing tip.
+- 1020: Line is cut off mid-sentence at the chunk end.
+- 1044: A word looks dropped from the captions after "what they're".
+- 1062: A word looks dropped from the captions (likely profanity).
+- 1081: Caleb voices an imagined viewer objection addressed to himself.
+- 1091a: A word looks dropped from the captions after "a lot of".
+- 1101a: A word looks dropped from the captions (likely profanity); the phrase is cut off.
+- 1105: "Postit" is the caption's spelling of "posted".
+- 1109: A word looks dropped from the captions before "that".
+- 1136: Unclear: says YouTube for a newsletter summary post; may be a slip (LinkedIn?).
+- 1141: Trevor is presumably the course's editor.
+- 1189: "I of Sauron" is the caption's spelling of "Eye of Sauron".
+- 1219: Caleb voices an imagined viewer objection addressed to himself.
+- 1220: Still the imagined viewer's voice.
+- 1230: Caption breaks "Mr. Beast" across two lines.
+- 1255: A word looks dropped from the captions (likely profanity).
+- 1275: "lading up" is likely the caption's spelling of "laddering up".
+- 1290: The captions split "Mr. Beast" across lines 1290 and 1291.
+- 1333: The creator voices the viewer's own inner critic.
+- 1352: The creator voices the talent's thought.
+- 1353: The creator voices the talent's thought.
+- 1354a: The creator voices the talent's thought.
+- 1360a: A word looks muted in the captions after "some good".
+- 1361a: A word looks muted in the captions after "boring as".
+- 1391b: A word looks muted in the captions after "You never want to".
+- 1437a: The creator voices the audience's replies.
+- 1452: A word looks muted in the captions after "going to".
+- 1483: The trailing "you." looks like a caption fragment.
+- 1516: Start of a self-promo break for the creator's own newsletter.
+- 1517: The "advertisement" is for the creator's own newsletter, not a third-party sponsor.
+- 1521: A word looks muted in the captions after "dope".
+- 1526: The captions split "Mr. Beast" across lines 1526 and 1527.
+- 1576: Spoken as a sample contrarian hook, not as the creator's own claim here.
+- 1577a: Caption runs the sample hook into the commentary; the sample is cut off here.
+- 1583a: Quotes Gary Vaynerchuk inside the story.
+- 1583b: Quotes Gary Vaynerchuk inside the story.
+- 1597: Part of a sample story the creator is modelling.
+- 1639: Finishes the teacher's name split across caption lines.
+- 1653: Voices an unmoved viewer.
+- 1654a: Voices an unmoved viewer.
+- 1669: Sample CTA wording, not a real CTA to this video's viewers.
+- 1674: Sample CTA wording inside the lesson, not a real CTA.
+- 1685a: Voices the creator talking to their own content team.
+- 1695a: A word after "crazy" looks dropped from the captions.
+- 1716: Imagined viewer's thought.
+- 1717: Imagined viewer's thought.
+- 1718: Imagined viewer's thought.
+- 1719a: Imagined viewer's thought.
+- 1734a: A word after "hot" looks dropped from the captions.
+- 1756: Rhetorical question left for the viewer to answer.
+- 1760: Quotes the agency owner.
+- 1761a: Quotes the agency owner.
+- 1775a: A word after "same" looks dropped from the captions.
+- 1801: Concession half of a turn; the next line holds the but.
+- 1826a: Creator quoting what seminar attendees said.
+- 1826b: Creator still voicing the seminar attendees.
+- 1827: Spoken from the attendee's point of view.
+- 1844: The but here is a self-correction, not a turn, so the line is not split.
+- 1849: Short praise line tagged per the decision rule, though not a demo.
+- 1852: One-word interjection; may be the creator's self-talk or a reply to someone off camera.
+- 1888: Creator voicing commenters on Gary's posts.
+- 1889a: Creator still voicing a commenter.
+- 1906: UC is likely a caption error for UGC.
+- 1940: Creator voicing an example call to action.
+- 1941: Creator still voicing the example call to action.
+- 1942a: End of the example call to action the creator is voicing.
+- 2010: Filler check-in, kept because every input line is tagged.
+- 2021: Angela appears to be a hypothetical editor in the example.
+- 2022: Filler check-in, kept because every input line is tagged.
+- 2031: Filler acknowledgement inside the example.
+- 2050: Line first voices the viewer's lingering doubt, then teases the reasons.
+- 2052: Caption drops a censored word after give a.
+- 2059: Sentence restarts mid-way in the caption.
+- 2074: Creator speaks as a follower to illustrate the point.
+- 2087a: Creator quotes editors he has led.
+- 2087b: Still quoting an editor.
+- 2091: Framed as the question the viewer might be wondering.
+- 2096: Filler-only line, kept because it is an input line.
+- 2138: Filler-only line, kept because it is an input line.
+- 2157: Part of the sample team talk.
+- 2161: Caption drops a censored word twice.
+- 2187: Unclear whether tool means the multiplier sheet or the YouTube tools.
+- 2212: Caption drops a censored word before it.
+- 2234: Filler-only line, kept because it is an input line.
+- 2243: Points back to an earlier section of this same course.
+- 2244: Creator says he is batching this course right now.
+- 2268: Filler-only line, kept because it is an input line.
+- 2269a: Creator quotes Gary Vaynerchuk's instruction to the team.
+- 2293a: Caption drops a censored word after trying new.
+- 2340: short praise line, no new information
+- 2344: first half of a turn; the but comes in the next line
+- 2346a: end of the sentence begun in 2345; caption drops a word after new
+- 2372: repeats 2370
+- 2403: also holds a short re-hook (I'll get into this further)
+- 2408: ends on a concession (brand content is super important) that sets up the but in 2409
+- 2410: voices what people who give up on a team say
+- 2416: filler transition line
+- 2418: filler check-in line
+- 2419: repeats 2417
+- 2424: caption garbled (you need this D)
+- 2432a: voices an idle editor; caption drops a word
+- 2448: caption drops a word (what the to actually film)
+- 2456: echoes 2450
+- 2475: filler check-in line
+- 2479: first half of a turn; the but comes in the next line
+- 2485a: voices what other people say
+- 2497: Rston is likely the creator's company name as captioned
+- 2549: filler transition line
+- 2554: A word appears dropped from the captions (likely a bleeped swear).
+- 2566: Read aloud from the sample job description.
+- 2567: Read aloud from the sample job description.
+- 2568: Read aloud from the sample job description.
+- 2570: Filler-only transition line; tagged because every input line must be kept.
+- 2575: A retention ask with no exact Re-hook sub-tag; tease ahead is the closest.
+- 2577a: Read aloud from the sample job description.
+- 2577b: Read aloud from the sample job description.
+- 2578a: Read aloud from the sample job description.
+- 2578b: Read aloud from the sample job description.
+- 2585: Read aloud from the sample job description.
+- 2586a: Read aloud from the sample job description.
+- 2586b: Read aloud from the sample job description.
+- 2597: Points to an on-screen download icon.
+- 2600: Read aloud from the sample job description.
+- 2601: Read aloud from the sample job description.
+- 2602: Read aloud from the sample job description.
+- 2603: Read aloud from the sample job description.
+- 2622: Voices an imagined candidate's answer.
+- 2623: Filler-only transition line; tagged because every input line must be kept.
+- 2665: Meaning: a CV shows no personality (continues into the next line).
+- 2695: Sarah is a made-up example candidate name.
+- 2715: Voiced as the interviewer's prompt to the candidate.
+- 2716: Voiced as the interviewer's prompt to the candidate.
+- 2717: Voiced as the interviewer's prompt to the candidate.
+- 2739: The list jumps from number two to number four; this line is probably the unspoken number three.
+- 2773: A word appears dropped from the captions (likely a bleeped swear).
+- 2783a: Sentence is cut off in the captions (likely a bleeped word at the end).
+- 2784: Sample interview question.
+- 2785: Sample interview question.
+- 2786: Sample interview question.
+- 2787: Sample interview question.
+- 2788: Sample interview question.
+- 2791: Filler-only tag question; tagged because every input line must be kept.
+- 2802: Filler-only transition line; tagged because every input line must be kept.
+- 2809: Filler-only check-in kept because it is an input line.
+- 2821: Garbled caption fragment (a word seems missing).
+- 2836: Filler-only check-in kept because it is an input line.
+- 2847: Filler-only transition word kept because it is an input line.
+- 2861: Profanity muted in the captions.
+- 2862a: Profanity muted in the captions; Caleb correcting his own implication.
+- 2862b: Profanity muted in the captions.
+- 2873: Caption fragment finishing the previous line's sentence.
+- 2878: Caleb quoting the email's instructions.
+- 2879: Caleb quoting the email's instructions.
+- 2880: Caleb quoting the email's instructions.
+- 2914: Sentence finishes in line 2916.
+- 2936: Caleb addressing Jason directly, not the viewer.
+- 2942a: Ends with Caleb voicing a typical director.
+- 2942b: Caleb voicing a typical director.
+- 2943: Caleb voicing a typical director.
+- 2989a: False start before he restarts the point.
+- 2998a: Profanity muted in the captions.
+- 2998b: Profanity muted in the captions.
+- 3002: Profanity muted in the captions.
+- 3060b: Chunk ends mid-analogy.
+- 3061a: Analogy is cut off mid-sentence, likely an edit cut.
+- 3076: Filler-only check-in line, kept because every input line is tagged.
+- 3078: Filler-only check-in line, kept because every input line is tagged.
+- 3109: Filler-only check-in line, kept because every input line is tagged.
+- 3112: Full-time vs contractor comparison tagged them vs us, the closest Contrast sub-tag.
+- 3161: Filler-only check-in line, kept because every input line is tagged.
+- 3162: Filler-only line repeating the one before, kept because every input line is tagged.
+- 3170: Censored profanity leaves gaps in the caption.
+- 3171: Censored profanity; the advice direction (full-time) is unclear and may be a slip.
+- 3178a: Caption likely drops a censored word after all that.
+- 3181: Filler-only check-in line, kept because every input line is tagged.
+- 3200: Caption likely drops a censored word in really, really around.
+- 3218: Implied offer of his own hands-on consulting.
+- 3231: Filler-only check-in line, kept because every input line is tagged.
+- 3257: Filler-only check-in line, kept because every input line is tagged.
+- 3265: Filler-only check-in line, kept because every input line is tagged.
+- 3271a: Caption likely drops a censored word after valuable as.
+- 3289: Standalone reset word, likely an edit point back into the course.
+- 3294: Filler-only check-in line, kept because every input line is tagged.
+- 3307: Filler-only check-in line, kept because every input line is tagged.
+- 3311: Filler-only check-in line, kept because every input line is tagged.
+- 3322: "a sauna" is a caption error for the tool Asana.
+- 3350: Transition filler before the 60-day phase.
+- 3377: Filler-only check-in line, kept because every input line is tagged.
+- 3387: Role-play of what the manager says to the new hire.
+- 3415: Line opens with the mentor's benefit and ends on the hire's fear, which is tagged.
+- 3462: Means that avoiding all overlap is impossible.
+- 3480: Filler-only check-in line, kept because every input line is tagged.
+- 3515: A censored word is missing from the caption.
+- 3519: A censored verb is missing from the caption (roughly "that messes them up").
+- 3568: Filler-only check-in line, kept because every input line is tagged.
+- 3570: Question is answered after this chunk ends.
+- 3594a: Exclamation with a censored word dropped from the captions.
+- 3651: A censored word is missing from the captions (check out).
+- 3710a: A censored word is missing from the captions.
+- 3713: YouTube here means the long-form team.
+- 3736: Name split across lines (Mr. / Beast).
+- 3839: Caleb quoting what the youth pastor said to him.
+- 3840: Still the youth pastor's words as Caleb recalls them.
+- 3886: Second item under transparency.
+- 3889: Caleb mimicking a leader covering a mistake.
+- 3890a: Caleb mimicking a leader covering a mistake.
+- 3890b: A word is censored out of the captions after "your".
+- 3892: A censored word is missing after "Don't".
+- 3894: "That" seems to mean brushing a mistake off, not owning it.
+- 3900: A censored word is missing after "When I".
+- 3902: A censored word is missing in "I this up".
+- 3903: Caleb voicing what he says to his team.
+- 3904: Caleb voicing what he says to his team.
+- 3905a: Caleb voicing what he says to his team.
+- 3922: "Prest" is likely Pret (caption error).
+- 3948: Caption seems garbled at "loyal as to you".
+- 3958: Short throwaway praise before a "but"; not a demo.
+- 3959: Short throwaway praise before a "but"; not a demo.
+- 3964: Caleb voicing the question he asks new hires.
+- 3971: A censored word is missing after "makers get".
+- 3975: Caleb voicing a manager's inner thought.
+- 3976: Caleb voicing a manager's inner thought.
+- 3991: A censored word is missing in "get done".
+- 3997: Caleb voicing editors and creatives.
+- 3998: Caleb voicing editors and creatives.
+- 3999a: Caleb voicing editors and creatives.
+- 3999b: Continues the editors' gripe in Caleb's voice.
+- 4039: Points to an on-screen icon for a resource.
+- 4091: Comprehension check-in, no content.
+- 4114: Also says collaboration can hurt productivity; tagged the transition that ends the line.
+- 4119a: Trails off mid-thought at 'or some'.
+- 4129: Starts on 'the downside', then switches to the benefit; Dkirk and Drock are named VaynerMedia colleagues.
+- 4136: Comprehension check-in, no content.
+- 4141: Voices a self-aware employee.
+- 4142: Still voicing the self-aware employee.
+- 4159: Comprehension check-in, no content.
+- 4165: Comprehension check-in, no content.
+- 4177: Voices the commenters who would say people have gotten soft.
+- 4178: Garbled caption; reads as cutting the commenters' argument short.
+- 4181: Trails off at 'cuz you kind of get right?'.
+- 4205: Comprehension check-in, no content.
+- 4219: Opens 'if you move to El Paso', a thought finished in 4222; tagged the disclaimer that ends the line.
+- 4225: Voices the pitch to a candidate.
+- 4243: Sample check-in question for the team.
+- 4244: Sample check-in question for the team.
+- 4245: Sample check-in question for the team.
+- 4246: Sample check-in question for the team.
+- 4247: Sample check-in question for the team.
+- 4248: Sample check-in question for the team.
+- 4249: Sample check-in question for the team.
+- 4253: Comprehension check-in, no content.
+- 4260: Quoted employee.
+- 4261: Quoted employee.
+- 4266: 'co' is the caption's cut of covid.
+- 4311: Refers to the course worksheet the viewer downloaded.
+- 4319: Comprehension check-in, no content.
+- 4320: Calls back to the course's own definition of branding.
+- 4330: Caption seems to drop a word in 'move the on'.
+- 4334: Caption drops a word after 'when you'.
+- 4359: Trevor is named; a behind-the-scenes story used to empathize.
+- 4364a: Voices the viewer's inner wish in their words.
+- 4413: Caption likely garbled ("high-trust"?).
+- 4446: Contrast is free knowledge vs paid execution.
+- 4504: Sample copy (John case) inside the line.
+- 4505: Part of the sample post copy, not a real CTA.
+- 4552: End of course content; outro begins.
+- 4566b: Caption "Rston" is likely Ralston.
+
+### Joanna Wiebe `G4jMW7zapoQ` (16)
+
+- 10a: Split from line 10 (three sentences in one caption line).
+- 10b: "Joe" is likely the caption spelling of "Jo" (Joanna).
+- 23a: Split from line 23 (quote ends, then a new question).
+- 36: [>>] is a caption break mid-sentence; speaker is still Joanna Wiebe.
+- 47: [>>] is a caption break mid-sentence; speaker is still Joanna Wiebe.
+- 60: "Weeb Way" is likely the caption spelling of "Wiebe Way".
+- 69a: Split from line 69 (quote ends, then a new sentence).
+- 77: [>>] is a caption break mid-sentence; speaker is still Joanna Wiebe.
+- 91: Same turn phrase as line 15.
+- 127: [>>] is a caption break mid-sentence; speaker is still Joanna Wiebe.
+- 135: Repeats the wording of line 130.
+- 140: [>>] is a caption break mid-sentence; speaker is still Joanna Wiebe.
+- 148: [>>] starts a line Joanna voices herself in the example, not a new speaker.
+- 151a: Split from line 151 (quote ends, then a new sentence).
+- 153a: Split from line 153 (quote ends, then a turn).
+- 157: Repeats the wording of line 145.
+
+### Dan Koe `HA6XxtGNOm0` (18)
+
+- 17b: Quoted speech is the creator retelling his co-workers.
+- 38: Line opens as backstory (the agency job) and ends on the claim tagged.
+- 40: Hedges mid-line (I know there's exceptions).
+- 45: Opens with a meta aside (to keep this brief).
+- 72: Creator reads a quote from Naval.
+- 82: Echoes "second 9 to5" from line 49.
+- 87: Concedes the viewer's likely objection without stating it.
+- 165: Voices an imagined follower's thought.
+- 166: Voices an imagined follower's thought.
+- 167: Voices an imagined follower's thought.
+- 209: Two things in one line: link CTA (link in the description) then meta lead-in to the challenge; tagged the last.
+- 255: Voices an imagined scroller's thought.
+- 256: Voices an imagined scroller's thought.
+- 257: Sentence breaks off mid-thought in the captions.
+- 283: Unclear fragment; likely refers to an award or win not named in the captions.
+- 287: Reads like a sponsor plug but no disclosure is spoken.
+- 289: Includes a quoted follower question asked of John.
+- 301: Two CTAs (like, subscribe); tagged the last.
+
+### Diandra Escobar `Zc4E_K48v48` (33)
+
+- 1: Opens on credential framed as hook (3 years, paying clients); Setup:credential also fits.
+- 5: At 00:34 still in hook window but this line opens the body, so tagged Setup.
+- 11: [>>] mid-script; same speaker (Diandra), likely a caption artifact.
+- 22: Mentions her other videos in passing.
+- 27: [>>] mid-script; same speaker (Diandra), likely a caption artifact.
+- 47: Introduces the example given in the next lines.
+- 48: Sentence continues in line 49 (caption break).
+- 49: [>>] mid-sentence; same speaker (Diandra), caption artifact.
+- 51: Sentence continues in line 52 (caption break).
+- 52: [>>] mid-sentence; same speaker (Diandra), caption artifact.
+- 57: On-screen example not in transcript.
+- 58: Breaks down the on-screen example.
+- 66: On-screen example not in transcript.
+- 70: On-screen example not in transcript.
+- 71: [>>] mid-script; same speaker (Diandra), likely a caption artifact.
+- 80: Sentence continues in line 81-82.
+- 81: Sentence continues in line 82 (caption break).
+- 82: [>>] mid-sentence; same speaker (Diandra), caption artifact.
+- 93: On-screen example not in transcript.
+- 97: Sentence continues in line 98 (caption break).
+- 98: [>>] mid-sentence; same speaker (Diandra), caption artifact.
+- 102: Sentence continues in line 103 (caption break).
+- 103: [>>] mid-sentence; same speaker (Diandra), caption artifact.
+- 107: On-screen example not in transcript.
+- 120: On-screen example not in transcript.
+- 121: Reads the shape of the on-screen example.
+- 122: [>>] mid-script; same speaker (Diandra), likely a caption artifact.
+- 127: On-screen example not in transcript.
+- 137: Chunk ends here; cliffhanger leads into the next part.
+- 239: Creator reads out a generated stacked hook.
+- 240: Generated hook read aloud; caption looks garbled.
+- 241: Generated hook read aloud.
+- 265: Lead magnet is gated behind an email sign-up.
+
+### Diandra Escobar `_ZFncQNrOhw` (29)
+
+- 19: Names the problem (authority paradox) then ends on the claim about two currencies; tagged by the last part.
+- 25a: Split from line 25 at the sentence break.
+- 25b: Caption seems to drop a word before "of them" (likely "One"); text kept as given.
+- 46: Named concept rather than a brand; device used for the named effect.
+- 59: Quoted example of a generic AI comment, not the creator's own view.
+- 60: Quoted example of a generic AI comment, not the creator's own view.
+- 69: Opens with the headline point, ends on the tease; tagged by the tease.
+- 73: Voices the prospect's inner question, not the viewer's.
+- 74: Voices the prospect's inner question.
+- 75: Voices the prospect's inner question.
+- 97a: Split from line 97 at "even though".
+- 109: Also calls back to the ad and landing page analogy.
+- 114: Echoes the earlier "full room" image.
+- 121a: Split from line 121: captions run two sentences together.
+- 123a: Split from line 123: list fragment, then a new sentence.
+- 123b: States the claim first, ends on the tip; tagged by the tip.
+- 155: Caption likely garbles a creator's name ("One") and Anthropic ("Tropic").
+- 171: Line also carries a light credential (three years posting); tagged the closing result.
+- 184: Contrasts the fifth format with the first four.
+- 198: Device stands for the named concept "authority paradox" from earlier in the video.
+- 199: Opens with a recap of profile, comment system and formats.
+- 205: Single-word transition line kept as given.
+- 209: Caption garbled ("a A seconds"); the number of seconds is missing.
+- 217: Says "all five" right after listing four hook formats.
+- 228: Starts with a tip-like claim (hook hides inside the post), ends on the reframe.
+- 251: Question is left for the viewer to answer, not answered by the creator.
+- 252: Question is left for the viewer to answer.
+- 260: Quotes an imagined DM from the stranger.
+- 262: "a reserved post" is likely a caption error for reshared or reposted.
+
+### Matt Gray `j_WEwjmzCIU` (706)
+
+- 1: Speaker: Daniel Dalen (guest), inferred; clip from 08:23
+- 2: Matt Gray clip from 09:00
+- 7: Matt Gray voiceover intro
+- 15: Speaker: Daniel Dalen (guest), inferred
+- 19: Speaker: Daniel Dalen (guest), inferred
+- 22a: split at the turn to the invitation
+- 34: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 35: Speaker: Daniel Dalen (guest), inferred; short praise line
+- 37: Speaker: Daniel Dalen (guest), inferred
+- 38: backchannel acknowledgement, adds no information
+- 40: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 41: Speaker: Daniel Dalen (guest), inferred
+- 42: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 43: Speaker: Daniel Dalen (guest), inferred
+- 44: Speaker: Daniel Dalen (guest), inferred
+- 45: Speaker: Daniel Dalen (guest), inferred
+- 46: Speaker: Daniel Dalen (guest), inferred
+- 47: Speaker: Daniel Dalen (guest), inferred
+- 48: Speaker: Daniel Dalen (guest), inferred
+- 49: backchannel acknowledgement, adds no information
+- 50: Speaker: Daniel Dalen (guest), inferred
+- 51: Speaker: Daniel Dalen (guest), inferred
+- 52: backchannel acknowledgement, adds no information
+- 53: Speaker: Daniel Dalen (guest), inferred
+- 54: Speaker: Daniel Dalen (guest), inferred
+- 55: Speaker: Daniel Dalen (guest), inferred
+- 56: Speaker: Daniel Dalen (guest), inferred; filler-only caption line
+- 57: Speaker: Daniel Dalen (guest), inferred; speaker unclear
+- 58: garbled caption, speaker unclear (likely Matt Gray)
+- 59: Speaker: Daniel Dalen (guest), inferred; fragment cut off by an interjection
+- 60: garbled caption, speaker unclear (likely Matt Gray)
+- 61: speaker unclear (likely Matt Gray)
+- 62: Speaker: Daniel Dalen (guest), inferred
+- 63: Speaker: Daniel Dalen (guest), inferred
+- 64: Speaker: Daniel Dalen (guest), inferred
+- 65: Speaker: Daniel Dalen (guest), inferred
+- 66: Speaker: Daniel Dalen (guest), inferred
+- 67: Speaker: Daniel Dalen (guest), inferred
+- 68: Speaker: Daniel Dalen (guest), inferred
+- 69: Speaker: Daniel Dalen (guest), inferred
+- 70: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions; garbled caption
+- 71: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 72: Speaker: Daniel Dalen (guest), inferred
+- 73: Speaker: Daniel Dalen (guest), inferred
+- 74: Speaker: Daniel Dalen (guest), inferred; cut off by the host's question
+- 75: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 76: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 77: Speaker: Daniel Dalen (guest), inferred; filler-only caption line
+- 78: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions; fragment cut off by an interjection
+- 79: Speaker: Daniel Dalen (guest), inferred; filler-only caption line
+- 80: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 81: filler-only caption line
+- 82: Speaker: Daniel Dalen (guest), inferred
+- 83: backchannel acknowledgement, adds no information
+- 84: Speaker: Daniel Dalen (guest), inferred; fragment cut off by an interjection
+- 85: reacting to the view
+- 86: Speaker: Daniel Dalen (guest), inferred
+- 87: Speaker: Daniel Dalen (guest), inferred
+- 88: Speaker: Daniel Dalen (guest), inferred; answers the host's question from 04:51
+- 89: backchannel acknowledgement, adds no information
+- 90: Speaker: Daniel Dalen (guest), inferred
+- 91: backchannel acknowledgement, adds no information
+- 92: Speaker: Daniel Dalen (guest), inferred
+- 93: backchannel acknowledgement, adds no information
+- 94: Speaker: Daniel Dalen (guest), inferred
+- 95: Speaker: Daniel Dalen (guest), inferred
+- 96: backchannel acknowledgement, adds no information
+- 97: Speaker: Daniel Dalen (guest), inferred
+- 98a: Speaker: Daniel Dalen (guest), inferred; split at the turn to the advice story
+- 98b: Speaker: Daniel Dalen (guest), inferred
+- 99: Speaker: Daniel Dalen (guest), inferred
+- 100: Speaker: Daniel Dalen (guest), inferred
+- 101: Speaker: Daniel Dalen (guest), inferred
+- 102: backchannel acknowledgement, adds no information
+- 103: Speaker: Daniel Dalen (guest), inferred
+- 104: backchannel acknowledgement, adds no information
+- 105: Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 106: Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 113: filler-only caption line
+- 114: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 116: Speaker: Daniel Dalen (guest), inferred
+- 117: backchannel acknowledgement, adds no information
+- 118: Speaker: Daniel Dalen (guest), inferred
+- 119: Speaker: Daniel Dalen (guest), inferred; line also holds the fresh-mindset point, tagged by its last part
+- 120: Speaker: Daniel Dalen (guest), inferred
+- 121: short praise line
+- 126: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 128: Speaker: Daniel Dalen (guest), inferred
+- 129: Speaker: Daniel Dalen (guest), inferred
+- 130: Speaker: Daniel Dalen (guest), inferred
+- 131: backchannel acknowledgement, adds no information
+- 132: Speaker: Daniel Dalen (guest), inferred; fragment cut off by an interjection
+- 133: Speaker: Daniel Dalen (guest), inferred
+- 134: Speaker: Daniel Dalen (guest), inferred
+- 135: backchannel acknowledgement, adds no information
+- 136: Speaker: Daniel Dalen (guest), inferred; source of the cold-open line at 00:00
+- 137a: Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 137b: Speaker: Daniel Dalen (guest), inferred
+- 138: Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 139: backchannel acknowledgement, adds no information
+- 140: Speaker: Daniel Dalen (guest), inferred
+- 141: Speaker: Daniel Dalen (guest), inferred
+- 142: backchannel acknowledgement, adds no information
+- 143: Speaker: Daniel Dalen (guest), inferred
+- 145: source of the cold-open line at 00:03
+- 150a: split at the turn to advice
+- 151: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 153: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 156: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 157: fragment cut off by an interjection
+- 158: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 160: fragment cut off by an interjection
+- 161: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 163: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 167: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 171: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 174: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 176: caption marks a speaker change mid-sentence; likely still Matt Gray
+- 177: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 179: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 181: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions; line holds the end of the previous sentence and this question, tagged by the question
+- 182: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 183: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 184: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 185: Speaker: Daniel Dalen (guest), inferred
+- 186: Speaker: Daniel Dalen (guest), inferred
+- 187: Speaker: Daniel Dalen (guest), inferred
+- 188: Speaker: Daniel Dalen (guest), inferred
+- 189: Speaker: Daniel Dalen (guest), inferred
+- 190: Speaker: Daniel Dalen (guest), inferred
+- 191: Speaker: Daniel Dalen (guest), inferred
+- 192: Speaker: Daniel Dalen (guest), inferred
+- 193: Speaker: Daniel Dalen (guest), inferred
+- 194: Speaker: Daniel Dalen (guest), inferred
+- 195: Speaker: Daniel Dalen (guest), inferred
+- 196: Speaker: Daniel Dalen (guest), inferred
+- 197: Speaker: Daniel Dalen (guest), inferred
+- 198: Speaker: Daniel Dalen (guest), inferred; filler-only caption line
+- 199: Speaker: Daniel Dalen (guest), inferred
+- 200: Speaker: Daniel Dalen (guest), inferred
+- 201: Speaker: Daniel Dalen (guest), inferred
+- 202a: Speaker: Daniel Dalen (guest), inferred; split where an interjection cuts in
+- 202b: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 203: Speaker: Daniel Dalen (guest), inferred; fragment cut off by an interjection
+- 204: backchannel acknowledgement, adds no information
+- 205: Speaker: Daniel Dalen (guest), inferred
+- 206: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 207: Speaker: Daniel Dalen (guest), inferred
+- 208: Speaker: Daniel Dalen (guest), inferred
+- 209: backchannel acknowledgement, adds no information
+- 211: Speaker: Daniel Dalen (guest), inferred
+- 212: Speaker: Daniel Dalen (guest), inferred
+- 213: backchannel acknowledgement, adds no information
+- 214: Speaker: Daniel Dalen (guest), inferred
+- 215: Speaker: Daniel Dalen (guest), inferred
+- 216: backchannel acknowledgement, adds no information
+- 217a: Speaker: Daniel Dalen (guest), inferred; split at the sentence break; also praises loyalty first
+- 217b: Speaker: Daniel Dalen (guest), inferred
+- 218: completes the guest's sentence
+- 219: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 220: Speaker: Daniel Dalen (guest), inferred; short praise line
+- 221: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 222: Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions; the question that matches the video title
+- 223: Speaker: Daniel Dalen (guest), inferred
+- 224: Speaker: Daniel Dalen (guest), inferred
+- 225: Speaker: Daniel Dalen (guest), inferred
+- 226: Speaker: Daniel Dalen (guest), inferred
+- 227: Speaker: Daniel Dalen (guest), inferred
+- 228: Speaker: Daniel Dalen (guest), inferred
+- 229: short praise line
+- 230: Speaker: Daniel Dalen (guest), inferred
+- 231: Speaker: Daniel Dalen (guest), inferred
+- 232: Speaker: Daniel Dalen (guest), inferred; voices the audience's thought
+- 233: Speaker: Daniel Dalen (guest), inferred
+- 234: Speaker: Daniel Dalen (guest), inferred
+- 235: completes the guest's sentence
+- 236: Speaker: Daniel Dalen (guest), inferred
+- 237: backchannel acknowledgement, adds no information
+- 238: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 239: Speaker: Daniel Dalen (guest), inferred; Function other: interviewer question to the other speaker; no Function sub-tag covers interview questions
+- 241: Speaker: Daniel Dalen (guest), inferred; backchannel acknowledgement, adds no information
+- 245: Speaker: guest Daniel Daylen; listener backchannel.
+- 246: Line completes Matt's sentence from 244 after Daniel's interjection.
+- 247: Speaker: guest Daniel Daylen; listener backchannel.
+- 251: Speaker: guest Daniel Daylen; listener backchannel.
+- 252: Completes 250; caption reads 'better', likely meant 'harder' or that having someone is better.
+- 256: Speaker: guest Daniel Daylen; asks the question the viewer would ask.
+- 259: Speaker: guest Daniel Daylen; listener backchannel.
+- 261: Speaker: guest Daniel Daylen; listener backchannel.
+- 265: Speaker: guest Daniel Daylen; listener backchannel.
+- 266: Speaker: guest Daniel Daylen; listener backchannel.
+- 267: Completes Matt's sentence from 264.
+- 268: Speaker: guest Daniel Daylen.
+- 269: Speaker: guest Daniel Daylen.
+- 270: Speaker: guest Daniel Daylen; filler-only caption line kept because input lines must not be merged.
+- 271: Speaker: guest Daniel Daylen.
+- 272: Speaker: guest Daniel Daylen.
+- 273: Speaker: guest Daniel Daylen.
+- 274: Speaker: guest Daniel Daylen.
+- 275: Speaker: guest Daniel Daylen.
+- 276: Matt completes Daniel's sentence.
+- 277: Speaker: guest Daniel Daylen.
+- 278: Speaker: guest Daniel Daylen.
+- 279: Speaker: guest Daniel Daylen; refers to the quality of this very video.
+- 280: Speaker: guest Daniel Daylen.
+- 281: listener backchannel.
+- 282: Speaker: guest Daniel Daylen.
+- 283: Speaker: guest Daniel Daylen.
+- 286: Memo is a member of Daniel's team mentioned earlier.
+- 288: Speaker: guest Daniel Daylen (best inference).
+- 294: Speaker: guest Daniel Daylen; listener backchannel.
+- 297: Speaker: guest Daniel Daylen; listener backchannel.
+- 300: Speaker: guest Daniel Daylen; listener backchannel.
+- 304: Speaker: guest Daniel Daylen; listener backchannel.
+- 307: Speaker: guest Daniel Daylen; listener backchannel.
+- 310: Speaker: guest Daniel Daylen; listener backchannel.
+- 313: Speaker: guest Daniel Daylen; listener backchannel.
+- 315: Speaker: guest Daniel Daylen.
+- 316: Speaker: guest Daniel Daylen.
+- 317: Speaker: guest Daniel Daylen.
+- 318: Speaker: guest Daniel Daylen.
+- 319: Speaker: guest Daniel Daylen.
+- 320: Speaker: guest Daniel Daylen; sentence finished by Matt in 321.
+- 321: Matt finishes Daniel's sentence.
+- 322: Speaker: guest Daniel Daylen.
+- 323: Speaker: guest Daniel Daylen.
+- 324: Speaker: guest Daniel Daylen.
+- 325: Speaker: guest Daniel Daylen.
+- 326: Speaker: guest Daniel Daylen; describes a hypothetical acquaintance.
+- 327: Speaker: guest Daniel Daylen.
+- 328: Speaker: guest Daniel Daylen.
+- 329: Speaker: guest Daniel Daylen.
+- 330: Speaker: guest Daniel Daylen, asking Matt.
+- 331: Speaker: guest Daniel Daylen; question cut off.
+- 334: Speaker: guest Daniel Daylen; listener backchannel.
+- 337: Speaker: guest Daniel Daylen; listener backchannel.
+- 339: Speaker: guest Daniel Daylen; listener backchannel.
+- 341: Speaker: guest Daniel Daylen; listener backchannel.
+- 343: Speaker: guest Daniel Daylen; listener backchannel.
+- 345: Quotes Bob Dylan's attitude.
+- 346: Speaker: guest Daniel Daylen; listener backchannel.
+- 348: Paraphrases Bob Dylan.
+- 349: Paraphrases Bob Dylan.
+- 350: Paraphrases Bob Dylan.
+- 354: Speaker: guest Daniel Daylen.
+- 355: listener backchannel.
+- 356: Speaker: guest Daniel Daylen.
+- 357: listener backchannel.
+- 358: Speaker: guest Daniel Daylen.
+- 359: Speaker: guest Daniel Daylen; ties back to his line 223.
+- 360: Speaker: guest Daniel Daylen.
+- 361: Speaker: guest Daniel Daylen.
+- 362: Speaker: guest Daniel Daylen.
+- 363: Speaker: guest Daniel Daylen.
+- 364: Speaker: guest Daniel Daylen.
+- 365: listener backchannel.
+- 366: Speaker: guest Daniel Daylen.
+- 370: Speaker: guest Daniel Daylen; listener backchannel.
+- 372: Speaker: guest Daniel Daylen; listener backchannel.
+- 373: Speaker: guest Daniel Daylen (best inference); scene cut to a hike at the Peak.
+- 375: Line text keeps the [singing and music] marker as given in the input.
+- 376: Speaker: guest Daniel Daylen.
+- 377: Speaker: guest Daniel Daylen.
+- 378: Speaker: guest Daniel Daylen.
+- 379: Speaker: guest Daniel Daylen.
+- 380: Speaker: guest Daniel Daylen.
+- 381: Speaker: guest Daniel Daylen.
+- 382: Speaker: guest Daniel Daylen.
+- 383: Speaker: guest Daniel Daylen.
+- 384: listener backchannel.
+- 385: Speaker: guest Daniel Daylen.
+- 387: Speaker: guest Daniel Daylen; completes 385.
+- 388: Speaker: guest Daniel Daylen.
+- 389: Speaker: guest Daniel Daylen.
+- 390: listener reaction.
+- 391: Speaker: guest Daniel Daylen.
+- 392: Speaker: guest Daniel Daylen.
+- 393: Speaker: guest Daniel Daylen.
+- 394: listener backchannel.
+- 395: Speaker: guest Daniel Daylen.
+- 398: Speaker: guest Daniel Daylen.
+- 399: Speaker: guest Daniel Daylen; trails off.
+- 402: Speaker: guest Daniel Daylen.
+- 403: Speaker: guest Daniel Daylen.
+- 404: Speaker: guest Daniel Daylen.
+- 407: Speaker: guest Daniel Daylen (best inference); hiking banter.
+- 408: Speaker: guest Daniel Daylen (best inference); hiking banter.
+- 409: Hiking banter.
+- 410: Hiking banter.
+- 411: Speaker: guest Daniel Daylen; backchannel.
+- 414: Speaker: guest Daniel Daylen.
+- 415: Speaker: guest Daniel Daylen.
+- 416: Speaker: guest Daniel Daylen.
+- 417: Speaker: guest Daniel Daylen.
+- 418: Speaker: guest Daniel Daylen.
+- 419: Speaker: guest Daniel Daylen.
+- 420: Speaker: guest Daniel Daylen.
+- 421: Speaker: guest Daniel Daylen.
+- 422: Speaker: guest Daniel Daylen.
+- 423: Speaker: guest Daniel Daylen.
+- 424: Speaker: guest Daniel Daylen.
+- 425: Speaker: guest Daniel Daylen.
+- 426: Speaker: guest Daniel Daylen.
+- 427: Speaker: guest Daniel Daylen.
+- 431: Speaker: guest Daniel Daylen; listener backchannel.
+- 434: Speaker: guest Daniel Daylen; listener backchannel.
+- 436: Speaker: guest Daniel Daylen.
+- 439: Speaker: guest Daniel Daylen; listener backchannel.
+- 442: Speaker: guest Daniel Daylen; interjection.
+- 445: Caption marks a speaker change, but the words complete Matt's 444.
+- 451: Speaker: guest Daniel Daylen.
+- 452: Speaker: guest Daniel Daylen.
+- 453: Speaker: guest Daniel Daylen.
+- 454: Speaker: guest Daniel Daylen.
+- 455: Speaker: guest Daniel Daylen.
+- 456: listener backchannel.
+- 457: Speaker: guest Daniel Daylen.
+- 461: Speaker: guest Daniel Daylen.
+- 462: Speaker: guest Daniel Daylen.
+- 466: Speaker: guest Daniel Daylen.
+- 467: Speaker: guest Daniel Daylen.
+- 468: Speaker: guest Daniel Daylen.
+- 469: Speaker: guest Daniel Daylen.
+- 470: Speaker: guest Daniel Daylen.
+- 471: Speaker: guest Daniel Daylen.
+- 472: Speaker: guest Daniel Daylen.
+- 473: Speaker: guest Daniel Daylen.
+- 474: Speaker: guest Daniel Daylen.
+- 475: Speaker: guest Daniel Daylen.
+- 476: Speaker: guest Daniel Daylen.
+- 477: Speaker: guest Daniel Daylen.
+- 478: Speaker: guest Daniel Daylen.
+- 479: Speaker: guest Daniel Daylen.
+- 480: Speaker: guest Daniel Daylen.
+- 481: Speaker: guest Daniel Daylen.
+- 482: listener backchannel.
+- 483: Speaker: guest Daniel Daylen.
+- 484: Speaker: guest Daniel Daylen.
+- 486: back-channel by the guest (Hong Kong-based creator)
+- 487: guest (Hong Kong-based creator) speaking
+- 488: guest (Hong Kong-based creator) speaking
+- 489: guest (Hong Kong-based creator) speaking
+- 490: guest (Hong Kong-based creator) speaking
+- 491: guest (Hong Kong-based creator) speaking
+- 492: guest (Hong Kong-based creator) speaking
+- 493: guest (Hong Kong-based creator) speaking
+- 494: guest (Hong Kong-based creator) speaking
+- 495: guest (Hong Kong-based creator) speaking
+- 496: guest (Hong Kong-based creator) speaking
+- 497: guest (Hong Kong-based creator) speaking
+- 498: guest (Hong Kong-based creator) speaking
+- 499: guest (Hong Kong-based creator) speaking
+- 500: guest (Hong Kong-based creator) speaking
+- 502: guest (Hong Kong-based creator) speaking
+- 503: guest (Hong Kong-based creator) speaking
+- 504: Matt Gray finishes the guest's sentence
+- 505: guest (Hong Kong-based creator) speaking
+- 506: guest (Hong Kong-based creator) speaking
+- 507: Matt Gray finishes the guest's sentence
+- 508: guest (Hong Kong-based creator) speaking
+- 509: guest (Hong Kong-based creator) speaking
+- 510: guest (Hong Kong-based creator) speaking
+- 511: guest (Hong Kong-based creator) speaking
+- 512: guest (Hong Kong-based creator) speaking
+- 513: guest (Hong Kong-based creator) speaking
+- 514: guest (Hong Kong-based creator) speaking
+- 515: guest (Hong Kong-based creator) speaking
+- 516: guest (Hong Kong-based creator) speaking
+- 517: guest (Hong Kong-based creator) speaking
+- 518: guest (Hong Kong-based creator) speaking
+- 519: guest (Hong Kong-based creator) speaking
+- 520: guest (Hong Kong-based creator) speaking
+- 522: back-channel by the guest (Hong Kong-based creator)
+- 528: back-channel by the guest (Hong Kong-based creator)
+- 537: back-channel by the guest (Hong Kong-based creator)
+- 539: back-channel by the guest (Hong Kong-based creator)
+- 541: back-channel by the guest (Hong Kong-based creator)
+- 544: back-channel by the guest (Hong Kong-based creator)
+- 545: guest (Hong Kong-based creator) speaking
+- 546: guest (Hong Kong-based creator) asks Matt Gray
+- 547: guest (Hong Kong-based creator) speaking
+- 549: guest (Hong Kong-based creator) speaking
+- 557: back-channel by the guest (Hong Kong-based creator)
+- 565: back-channel by the guest (Hong Kong-based creator)
+- 568: back-channel by the guest (Hong Kong-based creator)
+- 570: back-channel by the guest (Hong Kong-based creator)
+- 572: guest (Hong Kong-based creator) speaking
+- 573: guest (Hong Kong-based creator) speaking
+- 574: guest (Hong Kong-based creator) speaking
+- 575: guest (Hong Kong-based creator) speaking
+- 576: guest (Hong Kong-based creator) speaking
+- 577: guest (Hong Kong-based creator) speaking
+- 578: guest (Hong Kong-based creator) speaking
+- 579: guest (Hong Kong-based creator) speaking
+- 581: guest (Hong Kong-based creator) speaking
+- 582: guest (Hong Kong-based creator) speaking
+- 583: guest (Hong Kong-based creator) speaking
+- 584: guest (Hong Kong-based creator) speaking
+- 585: guest (Hong Kong-based creator) speaking
+- 586: guest (Hong Kong-based creator) speaking
+- 587: guest (Hong Kong-based creator) speaking
+- 588: guest (Hong Kong-based creator) speaking
+- 589: guest (Hong Kong-based creator) speaking
+- 590: guest (Hong Kong-based creator) speaking
+- 591: Matt Gray finishing the guest's sentence; caption unclear
+- 592: guest (Hong Kong-based creator) speaking
+- 593: guest (Hong Kong-based creator) speaking; corrects his own word character flaws
+- 595: guest (Hong Kong-based creator) interjecting; caption unclear
+- 599: back-channel by the guest (Hong Kong-based creator)
+- 607: back-channel by the guest (Hong Kong-based creator)
+- 610: guest (Hong Kong-based creator) speaking
+- 620: back-channel by the guest (Hong Kong-based creator)
+- 621: an unrelated scene or clip with other people; speakers unclear
+- 622: an unrelated scene or clip with other people; speakers unclear
+- 623: an unrelated scene or clip with other people; speakers unclear
+- 624: an unrelated scene or clip with other people; speakers unclear
+- 625: an unrelated scene or clip with other people; speakers unclear
+- 626: an unrelated scene or clip with other people; speakers unclear
+- 627: an unrelated scene or clip with other people; speakers unclear
+- 628: an unrelated scene or clip with other people; speakers unclear
+- 629: an unrelated scene or clip with other people; speakers unclear
+- 630: an unrelated scene or clip with other people; speakers unclear
+- 631: an unrelated scene or clip with other people; speakers unclear
+- 632: an unrelated scene or clip with other people; speakers unclear
+- 633: an unrelated scene or clip with other people; speakers unclear
+- 635: guest (Hong Kong-based creator) speaking
+- 636: guest (Hong Kong-based creator) speaking
+- 637: guest (Hong Kong-based creator) speaking
+- 638: guest (Hong Kong-based creator) speaking
+- 639: guest (Hong Kong-based creator) speaking
+- 640: guest (Hong Kong-based creator) speaking
+- 641: guest (Hong Kong-based creator) speaking
+- 643: guest (Hong Kong-based creator) speaking
+- 644: guest (Hong Kong-based creator) speaking
+- 645: guest (Hong Kong-based creator) speaking
+- 646: guest (Hong Kong-based creator) speaking
+- 648: guest (Hong Kong-based creator) speaking
+- 649: guest (Hong Kong-based creator) speaking
+- 651: guest (Hong Kong-based creator) speaking
+- 653: guest (Hong Kong-based creator) speaking
+- 654: Matt Gray finishes the guest's sentence
+- 656: back-channel by the guest (Hong Kong-based creator)
+- 657: guest (Hong Kong-based creator) speaking
+- 658: guest (Hong Kong-based creator) speaking
+- 660: guest (Hong Kong-based creator) speaking
+- 661: guest (Hong Kong-based creator) speaking
+- 663: guest (Hong Kong-based creator) speaking
+- 664: guest (Hong Kong-based creator) speaking
+- 665: guest (Hong Kong-based creator) speaking
+- 666: guest (Hong Kong-based creator) speaking
+- 667: guest (Hong Kong-based creator) speaking
+- 668: guest (Hong Kong-based creator) speaking
+- 669: guest (Hong Kong-based creator) speaking
+- 670: guest (Hong Kong-based creator) speaking
+- 671: guest (Hong Kong-based creator) speaking
+- 672: guest (Hong Kong-based creator) speaking
+- 673: guest (Hong Kong-based creator) speaking
+- 674: Matt Gray adds a detail; caption unclear
+- 675: guest (Hong Kong-based creator) speaking
+- 676: back-channel by the guest (Hong Kong-based creator)
+- 687: back-channel by the guest (Hong Kong-based creator)
+- 690: guest (Hong Kong-based creator) speaking
+- 692: guest (Hong Kong-based creator) speaking
+- 694: guest (Hong Kong-based creator) speaking
+- 696: back-channel by the guest (Hong Kong-based creator)
+- 697: guest (Hong Kong-based creator) teasing Matt Gray (best inference)
+- 698: back-channel by the guest (Hong Kong-based creator)
+- 699: guest (Hong Kong-based creator) speaking
+- 702: guest (Hong Kong-based creator) filler interjection
+- 705: guest (Hong Kong-based creator) speaking
+- 707: guest (Hong Kong-based creator) speaking
+- 709: guest (Hong Kong-based creator) speaking
+- 710: back-channel by the guest (Hong Kong-based creator)
+- 712: speaker unclear (likely Matt Gray or the guest)
+- 713: back-channel by the guest (Hong Kong-based creator)
+- 714: guest (Hong Kong-based creator) speaking
+- 716: guest (Hong Kong-based creator) speaking
+- 717: guest (Hong Kong-based creator) speaking
+- 718: guest (Hong Kong-based creator) speaking
+- 720: back-channel by the guest (Hong Kong-based creator)
+- 722: guest (Hong Kong-based creator) speaking
+- 727: guest (founder based in Hong Kong) speaking gym story
+- 728: guest (founder based in Hong Kong) speaking
+- 729: guest (founder based in Hong Kong) speaking
+- 730: guest (founder based in Hong Kong) speaking
+- 731: guest (founder based in Hong Kong) speaking
+- 732: Matt Gray (host) or crew, backchannel
+- 733: Matt Gray (host) or crew joking
+- 734: likely a crew member (videographer) joking
+- 735: guest (founder based in Hong Kong) speaking, backchannel
+- 736: speaker unclear (host or crew)
+- 737: guest (founder based in Hong Kong) speaking
+- 738: guest (founder based in Hong Kong) speaking
+- 739: guest (founder based in Hong Kong) speaking
+- 740: guest (founder based in Hong Kong) speaking
+- 741: guest (founder based in Hong Kong) speaking
+- 742: guest (founder based in Hong Kong) speaking
+- 743: guest (founder based in Hong Kong) speaking
+- 744: host or crew, backchannel
+- 745: host or crew joking (figurative)
+- 746: Matt Gray (host) asks the guest; no speaker marker in captions
+- 747: Matt Gray (host)
+- 748: guest (founder based in Hong Kong) speaking
+- 749: guest (founder based in Hong Kong) speaking, false start
+- 750: guest (founder based in Hong Kong) speaking
+- 751: guest (founder based in Hong Kong) speaking
+- 752: Matt Gray (host), backchannel
+- 753: guest (founder based in Hong Kong) speaking
+- 754: guest (founder based in Hong Kong) speaking showing his app
+- 755: guest (founder based in Hong Kong) speaking
+- 756: guest (founder based in Hong Kong) speaking
+- 757: guest (founder based in Hong Kong) speaking
+- 758: guest (founder based in Hong Kong) speaking
+- 759: guest (founder based in Hong Kong) speaking
+- 760: guest (founder based in Hong Kong) speaking
+- 761: guest (founder based in Hong Kong) speaking
+- 762: guest (founder based in Hong Kong) speaking
+- 763: guest (founder based in Hong Kong) speaking
+- 764: Matt Gray (host) asks a clarifying question
+- 765: guest (founder based in Hong Kong) speaking
+- 766: guest (founder based in Hong Kong) speaking
+- 767: guest (founder based in Hong Kong) speaking
+- 768: guest (founder based in Hong Kong) speaking
+- 769: guest (founder based in Hong Kong) speaking
+- 770: guest (founder based in Hong Kong) speaking
+- 771: guest (founder based in Hong Kong) speaking
+- 772: guest (founder based in Hong Kong) speaking
+- 773: guest (founder based in Hong Kong) speaking
+- 774: guest (founder based in Hong Kong) speaking
+- 775: guest (founder based in Hong Kong) speaking
+- 776: guest (founder based in Hong Kong) speaking
+- 777: interruption: G greets a passer-by (speaker unclear)
+- 778: passer-by encounter, speaker unclear
+- 779: passer-by encounter, speaker unclear
+- 780: passer-by encounter, speaker unclear
+- 781: passer-by encounter, speaker unclear
+- 782: passer-by encounter, speaker unclear
+- 783: passer-by encounter, speaker unclear
+- 784: passer-by encounter, speaker unclear
+- 785: guest (founder based in Hong Kong) speaking explains who the passer-by is
+- 786: Matt Gray (host) reacts
+- 787: guest (founder based in Hong Kong) speaking
+- 788: guest (founder based in Hong Kong) speaking
+- 789: Matt Gray (host), backchannel
+- 790: guest (founder based in Hong Kong) speaking
+- 791: Matt Gray (host), likely
+- 792: backchannel, speaker unclear
+- 793: guest (founder based in Hong Kong) speaking
+- 794: guest (founder based in Hong Kong) speaking
+- 795: guest (founder based in Hong Kong) speaking
+- 796: guest (founder based in Hong Kong) speaking
+- 797: guest (founder based in Hong Kong) speaking
+- 798: guest (founder based in Hong Kong) speaking
+- 799: guest (founder based in Hong Kong) speaking
+- 800: guest (founder based in Hong Kong) speaking
+- 801: guest (founder based in Hong Kong) speaking
+- 802a: guest (founder based in Hong Kong) speaking; split at the sentence break
+- 802b: guest (founder based in Hong Kong) speaking
+- 803: guest (founder based in Hong Kong) speaking
+- 806: guest (founder based in Hong Kong) speaking reacts
+- 807: likely Matt Gray (host) resuming
+- 811: guest (founder based in Hong Kong) speaking, backchannel
+- 812: completes the sentence from line 810
+- 814: guest (founder based in Hong Kong) speaking, backchannel
+- 820: guest (founder based in Hong Kong) speaking, backchannel
+- 821: Matt Gray (host) or a team member; refers to filming in LA
+- 822: same speaker as 821
+- 823a: same speaker as 821; split at the sentence break
+- 823b: same speaker as 821
+- 824: same speaker as 821
+- 825: same speaker as 821
+- 826: guest (founder based in Hong Kong) speaking
+- 827: guest (founder based in Hong Kong) speaking
+- 828: guest (founder based in Hong Kong) speaking
+- 829: guest (founder based in Hong Kong) speaking
+- 830: guest (founder based in Hong Kong) speaking
+- 831: guest (founder based in Hong Kong) speaking
+- 832: guest (founder based in Hong Kong) speaking
+- 833: guest (founder based in Hong Kong) speaking
+- 834: guest (founder based in Hong Kong) speaking
+- 835: guest (founder based in Hong Kong) speaking
+- 836: guest (founder based in Hong Kong) speaking
+- 837: guest (founder based in Hong Kong) speaking
+- 838: guest (founder based in Hong Kong) speaking; trailing word cut off by next speaker
+- 839: likely Matt Gray (host)
+- 843: filler fragment
+- 849: guest (founder based in Hong Kong) speaking, backchannel
+- 850: guest (founder based in Hong Kong) speaking, backchannel
+- 851: completes line 848
+- 852: guest (founder based in Hong Kong) speaking
+- 853: guest (founder based in Hong Kong) speaking; caption unclear, may be a mis-captioned name
+- 854: guest (founder based in Hong Kong) speaking
+- 855: guest (founder based in Hong Kong) speaking
+- 856: guest (founder based in Hong Kong) speaking
+- 857: guest (founder based in Hong Kong) speaking
+- 858: guest (founder based in Hong Kong) speaking
+- 859: guest (founder based in Hong Kong) speaking
+- 860: guest (founder based in Hong Kong) speaking
+- 861: guest (founder based in Hong Kong) speaking
+- 862: other speaker (likely Matt Gray) offers a word
+- 863: guest (founder based in Hong Kong) speaking finishes line 861
+- 864: guest (founder based in Hong Kong) speaking
+- 865: guest (founder based in Hong Kong) speaking
+- 866: guest (founder based in Hong Kong) speaking
+- 867: guest (founder based in Hong Kong) speaking
+- 868: guest (founder based in Hong Kong) speaking
+- 869: guest (founder based in Hong Kong) speaking
+- 870: guest (founder based in Hong Kong) speaking
+- 871: guest (founder based in Hong Kong) speaking
+- 872: guest (founder based in Hong Kong) speaking
+- 873: guest (founder based in Hong Kong) speaking
+- 874: guest (founder based in Hong Kong) speaking
+- 875: guest (founder based in Hong Kong) speaking
+- 876: guest (founder based in Hong Kong) speaking
+- 877: guest (founder based in Hong Kong) speaking
+- 878: guest (founder based in Hong Kong) speaking
+- 879: guest (founder based in Hong Kong) speaking
+- 880: guest (founder based in Hong Kong) speaking
+- 881: guest (founder based in Hong Kong) speaking
+- 882: guest (founder based in Hong Kong) speaking
+- 883: guest (founder based in Hong Kong) speaking
+- 884: guest (founder based in Hong Kong) speaking
+- 885: other speaker answers, likely Matt Gray (host) or a team member
+- 886: same speaker as 885
+- 887: guest (founder based in Hong Kong) speaking credits the host
+- 888: guest (founder based in Hong Kong) speaking
+- 889: speaker of 885 resumes
+- 890: speaker of 885
+- 891: speaker of 885
+- 892: guest (founder based in Hong Kong) speaking
+- 893: speaker of 885
+- 894: speaker of 885
+- 895: guest (founder based in Hong Kong) speaking; concedes 100% then reframes, tagged by the reframe
+- 896: guest (founder based in Hong Kong) speaking
+- 897: guest (founder based in Hong Kong) speaking
+- 898: guest (founder based in Hong Kong) speaking
+- 899: guest (founder based in Hong Kong) speaking
+- 900: guest (founder based in Hong Kong) speaking
+- 901: guest (founder based in Hong Kong) speaking
+- 902: guest (founder based in Hong Kong) speaking
+- 903: guest (founder based in Hong Kong) speaking
+- 904: scene change: host meets an older man on the street
+- 905: likely Matt Gray (host) asking the older man
+- 906: older man on the street
+- 907: older man
+- 908: likely the older man asking about the filming
+- 909: host
+- 910: host joking
+- 911: host
+- 912: host
+- 913: host
+- 914: host
+- 915: older man
+- 916: speaker unclear
+- 917: host, likely
+- 918: host, likely
+- 919: host asks the older man
+- 920: older man
+- 921: host
+- 922: joking guess, speaker unclear
+- 923: guess, speaker unclear
+- 924: older man
+- 925: guess, speaker unclear
+- 926: older man; caption unclear
+- 927: speaker unclear
+- 928: guesses, speaker unclear
+- 929: older man reveals his age
+- 930: host or crew reacts
+- 931: host or crew reacts
+- 932: host or crew reacts
+- 933: older man
+- 934: host, likely
+- 935: host, likely
+- 936: guest (founder based in Hong Kong) speaking, back with the guest after the encounter
+- 937: guest (founder based in Hong Kong) speaking
+- 938: guest (founder based in Hong Kong) speaking
+- 939: guest (founder based in Hong Kong) speaking
+- 940: Matt Gray (host), backchannel
+- 941: guest (founder based in Hong Kong) speaking
+- 942: guest (founder based in Hong Kong) speaking
+- 943: guest (founder based in Hong Kong) speaking
+- 944: Matt Gray (host), backchannel
+- 945: guest (founder based in Hong Kong) speaking
+- 946: guest (founder based in Hong Kong) speaking
+- 947: guest (founder based in Hong Kong) speaking
+- 948: guest (founder based in Hong Kong) speaking
+- 949: guest (founder based in Hong Kong) speaking; trails off
+- 950: Matt Gray (host) finishes the sentence
+- 951: guest (founder based in Hong Kong) speaking
+- 952: guest (founder based in Hong Kong) speaking
+- 953: guest (founder based in Hong Kong) speaking
+- 954: guest (founder based in Hong Kong) speaking
+- 955: guest (founder based in Hong Kong) speaking
+- 956: guest (founder based in Hong Kong) speaking
+- 957: guest (founder based in Hong Kong) speaking
+- 958: wrap-up of the meeting, speaker unclear
+- 959: speaker unclear
+- 960: speaker unclear
+- 961: speaker unclear
+- 962: speaker unclear
+- 963: guest (founder based in Hong Kong) speaking, likely
+- 964: guest (founder based in Hong Kong) speaking, likely
+- 965: Matt Gray (host), likely
+- 966: speaker unclear
+- 967: speaker unclear
+- 968: speaker unclear
+
+### Albert Olgaard `rEE6zz0BfI8` (482)
+
+- 2: Speaker change: likely a news clip anchor
+- 3: Speaker change back to the creator (Albert Olgaard)
+- 6: Speaker change: likely a clip of another speaker (possibly Gary Vaynerchuk)
+- 7: Likely the same clip speaker as line 6
+- 8: Likely the same clip speaker
+- 9a: Likely the same clip speaker; caption cut mid-sentence
+- 9b: Speaker unclear, likely a different clip spliced in
+- 10: Likely a clip speaker
+- 11: Likely a clip speaker (style suggests Gary Vaynerchuk)
+- 12: Likely a clip speaker
+- 13: Likely a clip speaker
+- 14: Likely a clip speaker
+- 15: Likely a clip speaker
+- 16: Likely back to the creator
+- 97: "claw skills" is likely a caption error for Claude skills
+- 107: Two CTAs: subscribe and save; tagged the last (save)
+- 109: "source" likely a caption error for "sauce"
+- 123: Caption wording garbled; he still places Twitter under text based
+- 155a: Voices a beginner's thinking
+- 173: "source" likely "sauce" and "claw" likely "Claude" (caption errors)
+- 184: "Brain Rod" likely a caption error for "brain rot"
+- 189: Refers back to the intro call-out (line 48)
+- 193b: Fragment that runs into line 194
+- 201: "rule" likely a caption error for "reel"
+- 212: Caption breaks the name "Mr. Beast" across lines 212 and 213
+- 215: Caption breaks the name "Mr. Beast" across lines 215 and 216
+- 220: "form" likely a caption error for "format"
+- 238: "concept" likely a caption error for "content"
+- 239: Line ends with a garbled caption fragment ("up.")
+- 258: Line is cut at the end of this chunk
+- 274: claw = Claude in the captions.
+- 282: Voices the viewer's objection in first person.
+- 283: shamed is likely a caption error for changed.
+- 292: plot = Claude in the captions.
+- 295: plot skulls = Claude skills in the captions.
+- 306: cla = Claude in the captions.
+- 325: Demo prompt to Claude; sets a comment-keyword CTA.
+- 331: Demo prompt to Claude.
+- 352: hickfield is likely Higgsfield in the captions.
+- 355: Brand name likely garbled in captions.
+- 362: Repeated word for word.
+- 376: Demo prompt to Claude.
+- 377: Demo prompt to Claude.
+- 383: Creator reads the slide text.
+- 396: connected likely a caption error for completed.
+- 402: Creator reads the slide text.
+- 405: Creator reads the slide text.
+- 406: Creator reads the slide text (garbled captions).
+- 407: Creator reads the slide text.
+- 408: Creator reads the slide text.
+- 409: Creator reads the slide text.
+- 412: Demo prompt to Claude.
+- 419: Creator reads the slide header.
+- 422: Creator reads the slide text.
+- 424: Demo prompt to Claude.
+- 428: Creator rereads the slide text.
+- 429: Creator reads the slide text.
+- 430: Creator reads the slide text.
+- 431: Creator reads the slide text (garbled captions).
+- 433: Creator reads the slide text.
+- 436: Creator reads the slide text.
+- 437: Creator reads the slide text.
+- 438: Creator reads the slide text (garbled captions).
+- 439: Creator reads the slide text (garbled captions).
+- 442: Creator reads the slide text.
+- 443: Creator reads the slide text.
+- 444: Creator reads the slide text.
+- 445: Creator reads the slide text.
+- 446: Repeats line 444.
+- 448: Repeated word for word (third time).
+- 449: Demo prompt to Claude.
+- 450: Demo prompt to Claude.
+- 451: Creator reads the slide text.
+- 452: Creator reads the slide text.
+- 454: Creator reads the slide text.
+- 455: Creator reads the slide text.
+- 456: Creator reads the slide text.
+- 457: Creator reads the slide text.
+- 458: Creator reads the slide text.
+- 459: Creator reads the slide text (garbled captions).
+- 460: Creator reads the slide's comment-keyword CTA (Comment YOUTUBE).
+- 462: Demo prompt to Claude.
+- 463: Demo prompt to Claude.
+- 468a: Split: two sentences in one caption line.
+- 486: Demo prompt to Claude.
+- 488: plaud = Claude in the captions.
+- 493: Repeats the advice of line 482.
+- 500: Module transition inside the course, not the video's end.
+- 502: Proof (this video edited by AI) plus access; tagged the last part.
+- 514: Demo prompt to Claude.
+- 515: Demo prompt to Claude.
+- 532: Creator dictating the prompt to Claude.
+- 533: Creator dictating the prompt to Claude.
+- 535: Creator dictating the prompt to Claude.
+- 572: Creator dictating the prompt to Claude.
+- 578: Creator dictating the prompt to Claude.
+- 585: Creator dictating the prompt to Claude.
+- 586: Creator dictating the prompt to Claude.
+- 587: Creator dictating the prompt to Claude.
+- 596: Line also holds a Re-hook (best part coming: wait till you see the result); tagged by the old-way contrast that ends it.
+- 604: Playback of the edited reel (creator's own short).
+- 605: Playback of the edited reel (creator's own short).
+- 606: Playback of the edited reel.
+- 607: Playback of the edited reel.
+- 608: Playback of the edited reel.
+- 609: Playback of the edited reel.
+- 610: Playback of the edited reel.
+- 611: Playback of the edited reel.
+- 612: Playback of the edited reel.
+- 613: Playback of the edited reel; the reel's own comment-keyword CTA.
+- 618: Creator dictating feedback to Claude.
+- 619: Creator dictating feedback to Claude.
+- 620: Creator dictating feedback to Claude.
+- 621: Creator dictating feedback to Claude.
+- 622: Creator dictating feedback to Claude.
+- 627: Playback of the edited reel.
+- 629: Creator dictating feedback to Claude.
+- 630: Creator addressing Claude by a nickname in the dictated prompt.
+- 632: Playback of the edited reel.
+- 633: Playback of the reel while scrubbing.
+- 634: Playback of the reel while scrubbing.
+- 635: Garbled mix of reel playback and creator dictating feedback.
+- 637: Creator dictating feedback to Claude.
+- 638: Playback of the reel.
+- 641: Playback of the edited reel.
+- 642a: Playback of the edited reel.
+- 643: Creator dictating feedback to Claude.
+- 644: Playback of the edited reel.
+- 645: Playback of the edited reel.
+- 646a: Playback of the edited reel.
+- 647: Creator dictating feedback to Claude.
+- 648: Creator dictating feedback to Claude.
+- 651: Playback of the edited reel.
+- 652: Playback of the reel while scrubbing.
+- 653: Creator dictating feedback to Claude.
+- 654: Creator dictating feedback to Claude.
+- 655: Creator dictating feedback to Claude.
+- 656: Playback of the edited reel.
+- 657: Playback of the edited reel.
+- 671: Playback of the second edited reel (creator's own short).
+- 672: Playback of the second edited reel.
+- 673: Playback of the second edited reel.
+- 674: Playback of the second edited reel.
+- 675: Playback of the second edited reel.
+- 676: Playback of the second edited reel.
+- 677: Playback of the second edited reel.
+- 678: Playback of the second edited reel.
+- 679: Playback of the second edited reel.
+- 680a: Playback of the second reel; the reel's own comment-keyword CTA.
+- 683: Creator dictating feedback to Claude, mixed with playback.
+- 684: Creator dictating feedback to Claude.
+- 685: Creator dictating feedback to Claude.
+- 686: Creator dictating feedback to Claude.
+- 689: Playback of the second edited reel.
+- 690: Playback of the reel while scrubbing.
+- 691: Playback of the second edited reel.
+- 692: Playback then creator's comment.
+- 693: Creator dictating feedback to Claude.
+- 694: Creator dictating feedback to Claude.
+- 695: Creator dictating feedback to Claude.
+- 696: Playback of the second edited reel.
+- 697: Playback of the second edited reel.
+- 698: Playback of the reel while scrubbing.
+- 699: Playback of the reel while scrubbing.
+- 700: Playback of the reel while scrubbing.
+- 702: Creator dictating feedback to Claude.
+- 703: Creator dictating feedback to Claude.
+- 704: Playback of the reel (garbled caption).
+- 705a: Playback of the second edited reel.
+- 706: Creator dictating feedback to Claude.
+- 707: Creator dictating feedback to Claude.
+- 708a: Playback of the second edited reel.
+- 709: Creator dictating feedback to Claude.
+- 710: Creator dictating feedback to Claude.
+- 711: Creator dictating feedback to Claude (CCA = CTA).
+- 712: Creator dictating feedback to Claude.
+- 713a: Playback of the second edited reel.
+- 713b: Creator dictating feedback to Claude.
+- 714: Creator dictating feedback to Claude.
+- 727: Playback of the re-edited first reel.
+- 728: Playback of the re-edited first reel.
+- 729a: Playback of the re-edited first reel.
+- 733: Creator dictating feedback to Claude.
+- 734: Creator dictating feedback to Claude.
+- 735: Creator dictating feedback to Claude.
+- 739: Playback of the re-edited first reel.
+- 740: Playback of the re-edited first reel.
+- 743: Creator dictating feedback to Claude.
+- 744: Creator dictating feedback to Claude.
+- 745: Creator dictating feedback to Claude.
+- 748: Creator dictating feedback to Claude.
+- 749: Creator dictating feedback to Claude.
+- 750: Garbled mix of creator comment and reel playback.
+- 752: Creator dictating feedback to Claude.
+- 754: Playback of the re-edited first reel.
+- 755: Playback of the re-edited first reel.
+- 756: Playback of the re-edited first reel.
+- 757a: Playback of the re-edited first reel.
+- 758: Creator dictating feedback to Claude.
+- 759: Creator dictating feedback to Claude.
+- 760: Creator dictating feedback to Claude.
+- 761: Mix of reel playback and creator dictating feedback.
+- 766: Playback of the re-edited first reel.
+- 767: Playback of the re-edited first reel.
+- 768: Playback of the reel while scrubbing.
+- 769: Playback of the reel while scrubbing.
+- 770: Playback of the re-edited first reel from the start.
+- 771: Playback of the re-edited first reel.
+- 772: Playback of the re-edited first reel.
+- 773: Playback of the re-edited first reel.
+- 774: Playback of the reel restarting.
+- 775: Reel playback of Albert's generated reel (in-reel contrarian hook).
+- 776: Creator cuts off the playback.
+- 781: Reel playback (in-reel call-out hook).
+- 782a: Reel playback, cut off mid-sentence.
+- 782b: Creator dictating edit feedback to Claude.
+- 783: Creator dictating edit feedback to Claude.
+- 784: Creator dictating edit feedback to Claude.
+- 785: Creator dictating edit feedback to Claude.
+- 790: Reel playback resumes.
+- 791: Reel playback (in-reel problem).
+- 792: Reel playback.
+- 793: Reel playback.
+- 794: Reel playback.
+- 795: Reel playback.
+- 796: Reel playback.
+- 797: Reel playback (in-reel comment-keyword CTA).
+- 807: Reel playback of the final version (repeats the earlier reel hook).
+- 808: Reel playback (in-reel contrarian hook).
+- 809: Reel playback.
+- 810: Reel playback (in-reel teach step).
+- 811: Reel playback.
+- 812: Reel playback.
+- 813: Reel playback (in-reel punch line).
+- 814: Reel playback (in-reel comment-keyword CTA).
+- 817: Reel playback of the second final version.
+- 818: Reel playback.
+- 819: Reel playback.
+- 820: Reel playback.
+- 821: Reel playback.
+- 822: Reel playback.
+- 823: Reel playback.
+- 824: Reel playback (in-reel comment-keyword CTA).
+- 860: Reel playback on his phone (Albert in the reel).
+- 861: Reel playback.
+- 862: Reel playback, cut off mid-line.
+- 863: Speaker change back to Albert live.
+- 865: Reel playback on his phone.
+- 866a: Reel playback, cut off.
+- 876: Likely the start of another creator's video playing in his feed (captions split "Watch [>>] this").
+- 877: Another creator's video playing in his feed (inferred).
+- 878: Another creator's video playing in his feed (inferred).
+- 879: Speaker change back to Albert.
+- 897: Creator dictating a prompt to Claude.
+- 898: Creator dictating a prompt to Claude.
+- 899: Creator dictating a prompt to Claude.
+- 900: Creator dictating a prompt to Claude.
+- 907: Creator dictating a prompt to Claude.
+- 908: Creator dictating a prompt to Claude.
+- 911: Creator re-dictating the skill name.
+- 919: Creator answering Claude's question.
+- 936: Ends with the start of a dictated prompt to Claude.
+- 937: Creator dictating a prompt to Claude.
+- 938: Creator dictating a prompt to Claude.
+- 939a: Creator dictating a prompt to Claude.
+- 951: Playback of the generated tier-list reel (in-reel contrarian hook).
+- 952: Reel playback.
+- 953: Reel playback.
+- 954: Reel playback.
+- 955: Reel playback.
+- 956: Reel playback.
+- 957: Reel playback.
+- 958: Reel playback.
+- 959: Reel playback.
+- 960: Reel playback.
+- 961: Reel playback.
+- 962: Reel playback.
+- 963: Reel playback.
+- 964: Reel playback.
+- 965: Reel playback.
+- 966: Reel playback (in-reel comment-keyword CTA).
+- 1000: Also says he will give the skills in the folder.
+- 1005: Creator dictating a prompt to Claude.
+- 1006: Creator dictating a prompt to Claude.
+- 1013: Creator reading Claude's question on screen.
+- 1014: Creator answering Claude's question.
+- 1015: Creator reading Claude's question on screen.
+- 1016: Creator answering Claude's question.
+- 1017: Creator reading Claude's next heading on screen.
+- 1018: Creator reading Claude's question on screen.
+- 1019: Creator answering Claude's question.
+- 1033: Likely the generated IG story's own voiceover or an inserted ad clip, not the creator's narration
+- 1034: Story or clip voice, not the main creator
+- 1035: Story or clip voice, not the main creator
+- 1036: Story or clip voice, not the main creator
+- 1037: Story or clip voice, not the main creator
+- 1038: Main creator narrating over the demo; 'LA see' likely mis-captioned 'Let's see'
+- 1040: Story or clip voice, not the main creator
+- 1041: Story or clip voice, not the main creator
+- 1042: Story or clip voice; 'air tools' likely 'AI tools'
+- 1043: Story or clip voice, not the main creator
+- 1044: Garbled caption of the story or clip text
+- 1045: Story or clip voice, not the main creator
+- 1046: The story's own DM-keyword call to action, shown as demo output
+- 1047: Story or clip voice, not the main creator
+- 1048: Story or clip voice, not the main creator
+- 1049: Story or clip voice, not the main creator
+- 1050: Story or clip voice, not the main creator
+- 1088a: Split: line held two sentences
+- 1090a: Split: line held two sentences
+- 1097: 'mini channel' likely 'ManyChat'
+- 1101: Caption drops a word ('if you [mess] any of these stages up')
+- 1163: Likely an edit transition word
+- 1166: 'source' likely 'sauce'
+- 1181: Creator voices the viewer's inner thought
+- 1182: Creator voices the viewer's inner thought
+- 1192: 'Minihat' is ManyChat (caption error)
+- 1212: Reads out the DM text from the workflow
+- 1244a: Split: line held four thoughts
+- 1244c: 'me' likely 'Meta'
+- 1255: Caption garbled mid-sentence
+- 1264a: Split: run-on line; reads out their own DM script
+- 1276a: Split: run-on line into four thoughts
+- 1278: Reads out the automated message text
+- 1285: 'free' likely 'three'
+- 1290: Self-correction of the previous line
+- 1298: Comments on something he drew on screen.
+- 1305: Disclosure that the affiliate mention is not a sponsorship.
+- 1325: Reads the on-screen text of his own old reel.
+- 1326: On-screen text of his old reel, read aloud.
+- 1327: On-screen text of his old reel, read aloud.
+- 1361: Also contrasts links with DMs (old way vs new way).
+- 1425: "YouTube 1%" is likely a caption error for "100%".
+- 1451: Name likely a caption error for Alex Hormozi.
+- 1488: Clip of his old YouTube video playing (his younger self).
+- 1491: Clip of his old YouTube video.
+- 1492: Clip of his old YouTube video.
+- 1493: Clip of his old YouTube video.
+- 1494: Clip of his old YouTube video.
+- 1495: Present-day commentary over the clip.
+- 1496a: Present-day commentary over the clip.
+- 1496b: Clip of his old YouTube video resuming.
+- 1497: Clip of his old YouTube video.
+- 1498: Present-day commentary over the clip.
+- 1523: Reads the tool's on-screen description.
+- 1576a: quoted sub hook from earlier in the course
+- 1576b: quoted sub hook from earlier in the course
+- 1583: caption splits the outline mid-name; continues on next line
+- 1584: line starts with the end of a name split from the line before
+- 1599: quoted sub hook from his Instagram section
+- 1600: quoted sub hook from his Instagram section
+- 1616a: caption joins the quoted objection with his rebuttal
+- 1653: start of the AI-edited sample clip, which replays this course's own intro (creator speaking in the clip)
+- 1654: AI-edited sample clip playing (the course intro)
+- 1655: AI-edited sample clip playing (the course intro)
+- 1656: AI-edited sample clip playing (the course intro)
+- 1657: AI-edited sample clip playing (the course intro)
+- 1658: AI-edited sample clip playing (the course intro)
+- 1659: AI-edited sample clip playing (the course intro)
+- 1660: AI-edited sample clip playing (the course intro)
+- 1661: AI-edited sample clip playing (the course intro)
+- 1662: AI-edited sample clip playing (the course intro)
+- 1663: AI-edited sample clip playing (the course intro)
+- 1664: AI-edited sample clip playing (the course intro)
+- 1665: AI-edited sample clip playing (the course intro)
+- 1666: AI-edited sample clip playing (the course intro)
+- 1667: AI-edited sample clip playing (the course intro)
+- 1668: AI-edited sample clip playing (the course intro)
+- 1669: AI-edited sample clip playing (the course intro)
+- 1670: AI-edited sample clip playing (the course intro)
+- 1671: AI-edited sample clip playing (the course intro)
+- 1672: AI-edited sample clip playing (the course intro)
+- 1673: AI-edited sample clip playing (the course intro)
+- 1674: AI-edited sample clip playing (the course intro)
+- 1675: AI-edited sample clip playing (the course intro)
+- 1676: AI-edited sample clip playing (the course intro)
+- 1677: AI-edited sample clip playing (the course intro)
+- 1678: AI-edited sample clip playing (the course intro)
+- 1679: AI-edited sample clip playing (the course intro)
+- 1680: AI-edited sample clip playing (the course intro)
+- 1681: AI-edited sample clip playing (the course intro)
+- 1682: AI-edited sample clip playing (the course intro)
+- 1683: AI-edited sample clip playing (the course intro)
+- 1684: AI-edited sample clip playing (the course intro); clip ends here
+- 1685: back from the clip to the live demo
+- 1741: title of an example video on screen
+- 1747: title of an example video on screen
+- 1748: title of an example video on screen
+- 1764: repeats the time from two lines earlier
+- 1818: Creator reads out the report Claude produced in the demo.
+- 1819: Reading Claude's report aloud.
+- 1821: Demo dialogue: creator typing a prompt to Claude.
+- 1822: Demo dialogue: creator's prompt to Claude.
+- 1823: Demo dialogue: creator's prompt to Claude.
+- 1824: Demo dialogue: creator's prompt to Claude.
+- 1825: Demo dialogue: creator's prompt to Claude.
+- 1826: Demo dialogue: creator's prompt to Claude.
+- 1831: Reads Claude's answer to the GLM question asked in the demo.
+- 1832: Reading Claude's answer.
+- 1833: Reading Claude's suggested title.
+- 1834: Reading Claude's answer.
+- 1835: Reading Claude's answer.
+- 1836: Reading Claude's answer.
+- 1841: Voices the question the creator asks Claude; not a viewer question.
+- 1864: Questions for the viewer to ask about their own idea.
+- 1880: Reads the title of his own video.
+- 1881: Second half of the video title being read.
+- 1888: Reads the title of his own video.
+- 1917: Filler transition between sections.
+- 1933: Sentence breaks off and quotes a sample rehook line from his own scripts; tagged by the quoted rehook.
+- 1989: Probably the end of his quoted in-video CTA segment, said as in his usual videos.
+- 2015a: Captions likely mean "now going to call it"; he is naming the combined course.
+- 2084: probably business.facebook.com mis-captioned
+- 2102: reading the on-screen button label
+- 2103: holds two sentences (popup blocked, then logging in); tagged the last
+- 2106: reading on-screen text
+- 2187: reading a video title
+- 2214: reading on-screen text of a post
+- 2215: reading on-screen text of a post
+- 2217: reading a carousel title
+- 2218: likely mis-captioned "this one is winning", since he copies it next
+- 2229: reading a carousel title
+- 2235: likely reading a carousel title
+- 2281: reading the ad's on-screen text
+- 2282: reading the ad's on-screen text
+- 2291: reading the ad's on-screen text
+- 2292: reading the ad's on-screen text
+- 2302: reading the ad headline aloud
+- 2304: voices the ad viewer, then reads ad text
+- 2310: reading the ad's on-screen text, mis-captioned
+- 2327: Reads ad copy then sums up; not split because the second part is a fragment.
+- 2329: Reads ad copy on screen.
+- 2332: Reads ad copy on screen.
+- 2333: Reads ad copy on screen.
+- 2344: Reads ad copy on screen.
+- 2345: Restates the previous ad line in fuller form.
+- 2357: Repeats line 2355 word for word.
+- 2368: Sums the three counts before.
+- 2386: Skool is the community platform.
+- 2394: Voices Facebook's algorithm.
+- 2395: Voices Facebook's algorithm.
+- 2396: Voices Facebook's algorithm.
+- 2423: Second option; ends with its downside (fewer leads).
+- 2427: ROAS (return on ad spend), mis-captioned.
+- 2434: Turn follows on the next line.
+- 2462: Long unpunctuated run of settings.
+- 2469: Corrects where the name goes.
+- 2505: Garbled caption, likely reading the on-screen warning.
+- 2507: Garbled caption.
+- 2523: Ad one (caption spells add).
+- 2526: Repeats line 2523 word for word.
+- 2546: Turn follows on the next line.
+- 2562: Turn follows on the next line.
+- 2563: Reads his ad copy.
+- 2564: Reads his ad copy.
+- 2565: Reads ad copy then notes it needs updating.
+- 2566: Reads his ad copy.
+- 2567: Reads his ad copy.
+- 2570: Reads his ad copy.
+- 2571: Reads his ad copy.
+- 2572: Reads his ad copy.
+- 2574: Turn follows on the next line.
+- 2598: Reading the ad's own primary text aloud.
+- 2599: Reading the ad's own primary text aloud.
+- 2608: Names a Meta ads setting on screen.
+- 2656: "app" is likely a caption error for "ad".
+- 2730a: Split: two sentences in one caption line.
+- 2763: Sentence continues on the next caption line after "but".
+- 2790: "MEA" is a caption error for Meta.
+- 2801a: Split: caption line holds two sentences.
+- 2832: Reads the on-screen confirmation.
+- 2836: "th00and" is a caption error for thousand.
+- 2959: caption "rorowass" is likely ROAS (return on ad spend)
+- 2967: figures likely caption errors (later lines say $2.77 and $12.51 per purchase)
+- 2968: garbled caption, likely about the settings shown on screen
+- 2970: "free" likely "three" in caption
+- 2994: "free" likely "three" in caption
+- 3003: "rorowass" likely ROAS
+- 3017a: split: two sentences in one caption line
+- 3025: "row ads" likely ROAS
+- 3053: "fall" likely "funnel"
+- 3084: two CTAs (subscribe, then like); like has no sub-tag so tagged subscribe
+
+### Chris Do (The Nathan Barry Show) `uAsAs8MoW9U` (458)
+
+- 1: Chris Do, cold-open clip.
+- 2: Chris Do, cold-open clip.
+- 3: Nathan Barry (host) narrating the intro.
+- 4: Nathan Barry (host) narrating the intro.
+- 5: Chris Do, clip.
+- 8: Nathan Barry (host) asks.
+- 10: Speaker inferred as Chris Do.
+- 11: Chris Do asking Nathan Barry (host).
+- 12: Nathan Barry (host) hesitating; filler-only caption line.
+- 13: Speaker inferred as Chris Do.
+- 14: Nathan Barry (host).
+- 15: Nathan Barry (host) narrating.
+- 16: Chris Do, clip.
+- 17: Nathan Barry (host).
+- 18: Chris Do, clip.
+- 19: Nathan Barry (host) narrating.
+- 20: Chris Do, clip.
+- 21: Nathan Barry (host); filler-only caption line.
+- 22: Chris Do, clip.
+- 23: Chris Do, clip.
+- 24: Chris Do, clip.
+- 25: Speaker inferred as Chris Do, clip.
+- 27: Speaker inferred as Chris Do thanking the host, clip.
+- 28: Nathan Barry (host), clip.
+- 29: Chris Do, clip.
+- 30: Nathan Barry (host); interview starts.
+- 32: Nathan Barry (host).
+- 33: Chris Do, backchannel; adds no information.
+- 34: Nathan Barry (host).
+- 35: Chris Do, backchannel; adds no information.
+- 36: Nathan Barry (host).
+- 37: Chris Do, backchannel; adds no information.
+- 38: Nathan Barry (host) asks the guest.
+- 44a: Split: input line 44 holds two sentences.
+- 47a: Split: input line 47 holds two sentences.
+- 58: Nathan Barry (host), backchannel; adds no information.
+- 69: Caption says unbrand; likely the unbland phrase from line 36.
+- 70: Nathan Barry (host).
+- 71: Nathan Barry (host).
+- 72: Nathan Barry (host).
+- 73a: Nathan Barry (host); split: input line 73 holds two sentences.
+- 73b: Nathan Barry (host).
+- 74a: Nathan Barry (host); split: input line 74 holds three sentences.
+- 74b: Nathan Barry (host).
+- 74c: Nathan Barry (host).
+- 75: Nathan Barry (host).
+- 76: Chris Do, backchannel; adds no information.
+- 77: Chris Do asks the host.
+- 81: Nathan Barry (host) answers.
+- 82: Chris Do, backchannel; adds no information.
+- 84: Nathan Barry (host).
+- 91: Nathan Barry (host), backchannel; adds no information.
+- 101: Nathan Barry (host), backchannel; adds no information.
+- 103: Nathan Barry (host), backchannel; adds no information.
+- 111a: Split: input line 111 holds two sentences.
+- 119: Nathan Barry (host), backchannel; adds no information.
+- 125: Nathan Barry (host) asks the guest.
+- 127: Nathan Barry (host), backchannel; adds no information.
+- 129: Nathan Barry (host) repeats the answer, inferred.
+- 132: Nathan Barry (host), backchannel; adds no information.
+- 135: Nathan Barry (host), backchannel; adds no information.
+- 140a: Split: input line 140 holds three sentences.
+- 143a: Split: input line 143 holds two sentences.
+- 144a: Split: input line 144 holds two sentences.
+- 149: Nathan Barry (host), backchannel; adds no information.
+- 151a: Split: input line 151 holds two sentences.
+- 161: Nathan Barry (host), backchannel; adds no information.
+- 163: Nathan Barry (host).
+- 164: Nathan Barry (host).
+- 165: Chris Do, backchannel; adds no information.
+- 166: Nathan Barry (host).
+- 167: Nathan Barry (host).
+- 168: Nathan Barry (host).
+- 176: Nathan Barry (host), backchannel; adds no information.
+- 183: Nathan Barry (host), backchannel; adds no information.
+- 184: Nathan Barry (host).
+- 185: Nathan Barry (host), talking about his company Kit.
+- 186: Nathan Barry (host).
+- 187: Nathan Barry (host).
+- 188: Nathan Barry (host).
+- 189: Nathan Barry (host); tag question.
+- 190: Nathan Barry (host).
+- 191: Nathan Barry (host); tag question.
+- 192: Nathan Barry (host).
+- 193: Nathan Barry (host).
+- 194: Nathan Barry (host).
+- 195: Chris Do, backchannel; adds no information.
+- 203: Chris Do starts the five whys on the host.
+- 204: Nathan Barry (host) answering in the live exercise.
+- 205: Chris Do, live exercise.
+- 206: Chris Do, live exercise.
+- 207: Nathan Barry (host), live exercise.
+- 208: Nathan Barry (host), live exercise.
+- 209: Chris Do, backchannel; adds no information.
+- 210: Speaker unclear, likely Nathan Barry (host).
+- 211: Chris Do, backchannel; adds no information.
+- 212: Chris Do, live exercise.
+- 213: Chris Do, live exercise.
+- 214: Nathan Barry (host); filler-only caption line.
+- 215: Chris Do, live exercise.
+- 216: Nathan Barry (host); filler-only caption line.
+- 220: Trailing caption fragment, speaker cut off.
+- 221: Nathan Barry (host) repeats the guest's phrase.
+- 222: Nathan Barry (host).
+- 223: Chris Do, backchannel; adds no information.
+- 225: Nathan Barry (host), backchannel; adds no information.
+- 228: Nathan Barry (host).
+- 229: Chris Do, backchannel; adds no information.
+- 230: Nathan Barry (host), inferred; backchannel before he continues.
+- 231: Nathan Barry (host).
+- 232: Chris Do, backchannel; adds no information.
+- 234: Nathan Barry (host), backchannel; adds no information.
+- 236: Nathan Barry (host), backchannel; adds no information.
+- 240: Tag question.
+- 241: Nathan Barry (host).
+- 242: Nathan Barry (host).
+- 243: Spoken by Nathan Barry (host).
+- 245: Spoken by Nathan Barry (host).
+- 246: Spoken by Nathan Barry (host), backchannel.
+- 252: Spoken by Nathan Barry (host).
+- 254: Spoken by Nathan Barry (host).
+- 261: Spoken by Nathan Barry (host).
+- 268: Spoken by Nathan Barry (host).
+- 272: Spoken by Nathan Barry (host).
+- 291: Spoken by Nathan Barry (host).
+- 292: Spoken by Nathan Barry (host).
+- 293: Spoken by Nathan Barry (host), quoting Chris.
+- 295: Spoken by Nathan Barry (host).
+- 296: Spoken by Nathan Barry (host).
+- 297: Spoken by Nathan Barry (host).
+- 304: Signposts the example; Teach chosen as nearest fit.
+- 326: Spoken by Nathan Barry (host), interjecting.
+- 338: Spoken by Nathan Barry (host).
+- 339: Spoken by Nathan Barry (host), cut off.
+- 342: Spoken by Nathan Barry (host).
+- 343: Spoken by Nathan Barry (host).
+- 346: Spoken by Nathan Barry (host).
+- 349: Caption marks a speaker change, but the joke fits Chris Do continuing.
+- 354: Asked to the host, not answered by Chris himself.
+- 355: Spoken by Nathan Barry (host), hesitating.
+- 357: Spoken by Nathan Barry (host).
+- 359: Josh is likely someone off camera on the crew.
+- 360: Spoken by Nathan Barry (host).
+- 362: Spoken by Nathan Barry (host).
+- 363: Spoken by Nathan Barry (host).
+- 364: Spoken by Nathan Barry (host).
+- 365: Spoken by Nathan Barry (host).
+- 366: Spoken by Nathan Barry (host).
+- 367: Spoken by Nathan Barry (host).
+- 370: Asked to the host.
+- 372: Spoken by Nathan Barry (host).
+- 374: Spoken by Nathan Barry (host).
+- 375: Spoken by Nathan Barry (host).
+- 376: Spoken by Nathan Barry (host).
+- 380: Asked to the host.
+- 381: Spoken by Nathan Barry (host).
+- 382: Spoken by Nathan Barry (host).
+- 383: Spoken by Nathan Barry (host), trailing off.
+- 384: Joking interjection about the host's age.
+- 386: Spoken by Nathan Barry (host).
+- 388: Spoken by Nathan Barry (host).
+- 389: Spoken by Nathan Barry (host).
+- 390: Spoken by Nathan Barry (host).
+- 391: Spoken by Nathan Barry (host).
+- 392: Spoken by Nathan Barry (host).
+- 393: Spoken by Nathan Barry (host).
+- 394: Spoken by Nathan Barry (host).
+- 395: Spoken by Nathan Barry (host).
+- 396: Spoken by Nathan Barry (host).
+- 397: Spoken by Nathan Barry (host).
+- 398: Spoken by Nathan Barry (host).
+- 399: Spoken by Nathan Barry (host).
+- 400: Spoken by Nathan Barry (host).
+- 401: Spoken by Nathan Barry (host).
+- 402: Spoken by Nathan Barry (host).
+- 404: Spoken by Nathan Barry (host).
+- 406: Spoken by Nathan Barry (host).
+- 413: Spoken by Nathan Barry (host).
+- 415: Spoken by Nathan Barry (host), finishing Chris's thought.
+- 416: Spoken by Nathan Barry (host).
+- 421: Spoken by Nathan Barry (host).
+- 426: Spoken by Nathan Barry (host).
+- 428: Spoken by Nathan Barry (host), cut off.
+- 430: Likely Nathan Barry (host); Chris Do resumes on the next line.
+- 450: Likely Nathan Barry (host); bracket text kept as given.
+- 466: Starts with the praise "Damn", ends on the contrast that is tagged.
+- 468: Line ends on the duty of parents, so tagged Teach; "that's his gift" is the payoff.
+- 474: Spoken by Nathan Barry (host).
+- 475: Spoken by Nathan Barry (host).
+- 478: Spoken by Nathan Barry (host).
+- 480: Spoken by Nathan Barry (host).
+- 487: Nathan Barry (host) asks the guest a question
+- 492: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 506: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 511: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 513: Nathan Barry (host) restates the guest's point
+- 514: Nathan Barry (host)
+- 516: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 518: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 519: Marker-only line with no spoken words; kept because every input line must be output
+- 538: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 539: Nathan Barry (host)
+- 540: Nathan Barry (host)
+- 541: Nathan Barry (host)
+- 542: Nathan Barry (host)
+- 543: Nathan Barry (host); fragment, sentence completes in 544 and 546
+- 544: Nathan Barry (host), likely; the speaker marker looks like caption noise
+- 545: Chris Do backchannel; no Function sub-tag fits
+- 546: Nathan Barry (host)
+- 547: Nathan Barry (host)
+- 548: Nathan Barry (host)
+- 549: Nathan Barry (host)
+- 550: Nathan Barry (host)
+- 551: Nathan Barry (host)
+- 552: Nathan Barry (host)
+- 553: Nathan Barry (host)
+- 554: Nathan Barry (host)
+- 555a: Nathan Barry (host)
+- 555b: Nathan Barry (host)
+- 556: Nathan Barry (host)
+- 557a: Nathan Barry (host)
+- 557b: Nathan Barry (host)
+- 558: Chris Do backchannel; no Function sub-tag fits
+- 559: Nathan Barry (host)
+- 560: Chris Do backchannel; no Function sub-tag fits
+- 564: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 583: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 589: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 590: Nathan Barry (host)
+- 591: Nathan Barry (host)
+- 592: Nathan Barry (host)
+- 593: Nathan Barry (host)
+- 594: Nathan Barry (host)
+- 595: Nathan Barry (host)
+- 596: Chris Do short confirmation; no Function sub-tag fits
+- 597: Nathan Barry (host)
+- 598: Nathan Barry (host)
+- 599: Nathan Barry (host)
+- 600: Nathan Barry (host)
+- 601: Nathan Barry (host)
+- 602: Nathan Barry (host) asks the guest a question
+- 603: Nathan Barry (host)
+- 605: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 608: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 611: Speaker unclear (no marker); likely Chris Do
+- 617: Nathan Barry (host)
+- 619: Speaker unclear (Chris Do or Nathan Barry); backchannel, no Function sub-tag fits
+- 620: Speaker unclear from markers; likely Chris Do
+- 621: Nathan Barry (host) backchannel, likely; no Function sub-tag fits
+- 629: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 633: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 653: Nathan Barry (host); fragment, likely asking whether it resonates as much without an enemy
+- 658: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 664: Nathan Barry (host)
+- 667: Chris Do backchannel; no Function sub-tag fits
+- 668: Speaker unclear; likely Nathan Barry (host)
+- 669: Speaker unclear, likely Chris Do; backchannel, no Function sub-tag fits
+- 677: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 679: Nathan Barry (host)
+- 680: Chris Do repeats the host's answer word for word
+- 684: Nathan Barry (host)
+- 685: Nathan Barry (host)
+- 686: Chris Do backchannel; no Function sub-tag fits
+- 687: Filler-only fragment by Nathan Barry (host); no spoken content to tag
+- 707: Speaker unclear (no marker); likely Chris Do
+- 714: Nathan Barry (host)
+- 717: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 725: Nathan Barry (host) backchannel; no Function sub-tag fits
+- 726: Marker-only line with no spoken words; kept because every input line must be output
+- 727: Nathan Barry (host) asks.
+- 734: Nathan Barry (host) back-channel.
+- 739: Nathan Barry (host) back-channel.
+- 742: Chris Do asks the host (caption speaker marks unclear).
+- 743: Nathan Barry (host) answers.
+- 744: Chris Do repeats the host's answer.
+- 745: Nathan Barry (host).
+- 746: Likely Nathan Barry (host).
+- 750: Nathan Barry (host) answers.
+- 752: Nathan Barry (host) back-channel.
+- 753: Fragment, likely "make it real simple".
+- 755: Nathan Barry (host) back-channel.
+- 757: Nathan Barry (host) back-channel.
+- 758: Likely Nathan Barry (host) completing the line.
+- 763: Nathan Barry (host) back-channel.
+- 768: Also holds the last podcast question; tagged by what comes last.
+- 773: Non-speech marker only (likely host); no content to tag.
+- 778: Nathan Barry (host) back-channel.
+- 780: Nathan Barry (host) asks.
+- 782: Nathan Barry (host) joking back.
+- 783: Overlapping banter, speaker unclear.
+- 784: Likely Nathan Barry (host).
+- 788: Addressed to someone off camera.
+- 789: Nathan Barry (host).
+- 790: Nathan Barry (host).
+- 791: Nathan Barry (host).
+- 792: Nathan Barry (host); "pi" likely "pie in the sky" or "apple pie".
+- 793: Nathan Barry (host).
+- 794: Nathan Barry (host).
+- 795: Nathan Barry (host).
+- 796: Nathan Barry (host).
+- 797: Nathan Barry (host); cut off.
+- 799: Nathan Barry (host).
+- 800: Nathan Barry (host).
+- 801: Nathan Barry (host).
+- 805: Nathan Barry (host).
+- 838: Nathan Barry (host).
+- 839: Nathan Barry (host).
+- 840: Nathan Barry (host).
+- 841: Speaker unclear, likely Chris Do back-channel.
+- 842: Nathan Barry (host).
+- 843: Nathan Barry (host).
+- 844: Nathan Barry (host).
+- 845: Asked to the host.
+- 846: Nathan Barry (host).
+- 855: Nathan Barry (host) back-channel.
+- 864: Nathan Barry (host) back-channel.
+- 866: Nathan Barry (host).
+- 867: Chris Do back-channel.
+- 868: Nathan Barry (host).
+- 869: Nathan Barry (host).
+- 870: Nathan Barry (host).
+- 871: Nathan Barry (host) quoting Jason Fried.
+- 872: Nathan Barry (host).
+- 873: Nathan Barry (host).
+- 874: Nathan Barry (host).
+- 875: Nathan Barry (host).
+- 876: Nathan Barry (host).
+- 877: Chris Do back-channel.
+- 878: Nathan Barry (host).
+- 879: Nathan Barry (host); cut off.
+- 880: Chris Do interrupts the host to ask for his notebook.
+- 881: Chris Do asks for the host's notebook.
+- 884: Nathan Barry (host).
+- 886: Likely Chris Do voicing the host's thought as a joke.
+- 889: Likely meant "ignore"; caption may be garbled.
+- 890: Nathan Barry (host).
+- 891: Nathan Barry (host).
+- 892: Nathan Barry (host).
+- 893: Nathan Barry (host).
+- 894: Nathan Barry (host).
+- 895: Nathan Barry (host).
+- 896: Nathan Barry (host).
+- 897: Nathan Barry (host).
+- 898: Nathan Barry (host).
+- 899: Nathan Barry (host).
+- 900: Nathan Barry (host).
+- 901: Nathan Barry (host).
+- 902: Nathan Barry (host).
+- 903: Nathan Barry (host).
+- 904: Nathan Barry (host).
+- 905: Nathan Barry (host).
+- 906: Nathan Barry (host).
+- 907: Nathan Barry (host).
+- 908: Nathan Barry (host).
+- 909: Nathan Barry (host).
+- 910: Nathan Barry (host).
+- 912: Asked to the host.
+- 913: Nathan Barry (host).
+- 915: Nathan Barry (host).
+- 918: Nathan Barry (host).
+- 920: Nathan Barry (host).
+- 921: Nathan Barry (host).
+- 923: Nathan Barry (host).
+- 924: Nathan Barry (host).
+- 926: Nathan Barry (host).
+- 927: Nathan Barry (host); "die" is likely a caption error.
+- 928: Nathan Barry (host).
+- 929: Nathan Barry (host).
+- 930: Nathan Barry (host).
+- 931: Nathan Barry (host).
+- 932: Nathan Barry (host).
+- 933: Chris Do back-channel.
+- 934: Nathan Barry (host).
+- 935: Nathan Barry (host).
+- 938: Nathan Barry (host).
+- 939: Nathan Barry (host).
+- 940: Speaker unclear.
+- 946: Speaker unclear, possibly Nathan Barry (host).
+- 947: Speaker unclear, joke.
+- 952: Nathan Barry (host).
+- 956: Line also holds the therapist's question; tagged by the answer that comes last.
+- 959: Quoting his therapist.
+- 965: Nathan Barry (host) back-channel.
+- 970: Nathan Barry (host) backchannel
+- 978: Spoken by Nathan Barry (host), answering about himself
+- 979: Spoken by Nathan Barry (host); unfinished, completed at 981
+- 980: Chris Do interjects mid-sentence
+- 981: Spoken by Nathan Barry (host)
+- 991: Nathan Barry (host) backchannel
+- 1001: Nathan Barry (host) backchannel
+- 1008: Nathan Barry (host) backchannel
+- 1009: Spoken by Nathan Barry (host), repeating the phrase to try it on
+- 1010: Chris Do backchannel
+- 1021: Spoken by Nathan Barry (host)
+- 1022: Spoken by Nathan Barry (host)
+- 1023: Spoken by Nathan Barry (host)
+- 1024: Spoken by Nathan Barry (host)
+- 1025: Spoken by Nathan Barry (host)
+- 1026: Spoken by Nathan Barry (host)
+- 1027: Spoken by Nathan Barry (host)
+- 1028: Spoken by Nathan Barry (host)
+- 1029: Spoken by Nathan Barry (host)
+- 1030: Spoken by Nathan Barry (host)
+- 1031a: Chris Do backchannel
+- 1031b: Nathan Barry (host) finishing 1030 (captions overlap)
+- 1032: Speaker unclear, likely Chris Do backchannel
+- 1034: Speaker unclear after the marker (Chris Do or Nathan Barry), garbled caption
+- 1037: Nathan Barry (host) backchannel
+- 1040: Nathan Barry (host) backchannel
+- 1042: Nathan Barry (host) backchannel
+- 1044: Nathan Barry (host) backchannel
+- 1047: Nathan Barry (host) backchannel
+- 1052: Nathan Barry (host) backchannel
+- 1053: Chris Do voicing a friend
+- 1054: Chris Do voicing a friend
+- 1055: Unfinished, completed at 1057
+- 1056: Speaker unclear: Nathan Barry interjecting or Chris Do acting out his reaction
+- 1060: Opens with the problem (men find it hard to receive help), ends on the rule
+- 1062: Nathan Barry (host) backchannel
+- 1063: Likely Chris Do continuing despite the caption marker
+- 1065: Spoken by Nathan Barry (host), setting up his closing question
+- 1066: Chris Do backchannel
+- 1067: Spoken by Nathan Barry (host)
+- 1068: Chris Do backchannel
+- 1069: Spoken by Nathan Barry (host)
+- 1070: Spoken by Nathan Barry (host)
+- 1071: Spoken by Nathan Barry (host)
+- 1072: Spoken by Nathan Barry (host); filler only
+- 1073: Spoken by Nathan Barry (host), interview question to the guest
+- 1100: Nathan Barry (host) backchannel
+- 1110b: Meaning unclear in captions
+- 1126: Unfinished, completed at 1127
+- 1127: Likely Nathan Barry (host) completing Chris Do's sentence
+- 1129: Speaker unclear, possibly Nathan Barry backchannel
+- 1131: Spoken by Nathan Barry (host), interview question to the guest
+- 1167: Nathan Barry (host) backchannel
+- 1168: Non-speech marker only (throat clear), no words to tag
+- 1169: Speaker unclear after the marker, likely Chris Do
+- 1170: Likely Nathan Barry (host), reacting to the pairing
+- 1171: Likely Nathan Barry (host)
+- 1172: Likely Chris Do
+- 1174: Nathan Barry (host) backchannel
+- 1181: Nathan Barry (host) backchannel
+- 1184: Spoken by Nathan Barry (host)
+- 1187: Nathan Barry (host) backchannel
+- 1191: Spoken by Nathan Barry (host)
+- 1194: Spoken by Nathan Barry (host)
+- 1195: Spoken by Nathan Barry (host)
+- 1198: Spoken by Nathan Barry (host)
+- 1199: Spoken by Nathan Barry (host)
+- 1201: Chris Do teasing Nathan Barry for getting emotional (inferred)
+- 1202: Spoken by Nathan Barry (host)
+- 1203: Likely Chris Do
+- 1204: Likely Chris Do
+- 1205: Spoken by Nathan Barry (host), outro voice-over
+- 1206: Spoken by Nathan Barry (host), outro; backs the watch-next CTA
+- 1207: Spoken by Nathan Barry (host), outro; like request (no like sub-tag)
+- 1208: Spoken by Nathan Barry (host), outro; also a subscribe CTA before the sign-off
+
+### Diandra Escobar `vXNrzWe5cNI` (29)
+
+- 4: Appears to be the first of the promised words; the rest arrive later.
+- 12: In the first 60 seconds, but pulls forward mid-hook rather than opening; tagged Re-hook.
+- 13: Starts at 00:43, inside the hook window; Re-hook chosen because it tees up the next section.
+- 22: Spoken over a visual (whiteboard-style explanation likely).
+- 23: Refers to an on-screen drawing ("this person right here").
+- 29: Line also contrasts with a sob story; that part comes last but the main job is proof.
+- 31: device "story drop-in" (not a device) removed in merge
+- 47: Line holds an "and"; not split since no clear turn.
+- 60: Refers to an on-screen drawing.
+- 62: Repeats the "Growth" label from line 4.
+- 67: Speaker marker probably a caption artefact; likely still Diandra Escobar.
+- 68: GASP = growth, authority, sales, personal.
+- 74: Voices the buyer's inner thought, not the viewer's objection.
+- 75: Buyer's inner voice.
+- 76: Buyer's inner voice.
+- 77: Returns to the fractional CMO from line 31.
+- 83: Caption says "trend writing"; later called "trend riding" (line 140).
+- 114: Caption seems garbled ("that gives gets nothing").
+- 123: "Peter Steinberg" is likely Peter Steinberger, as captioned.
+- 131: Borrowed phrase (Austin Kleon book title).
+- 140: Recaps format one before moving on.
+- 148: Likely Anthropic, as captioned.
+- 165a: Split from 165 at the second example.
+- 187: Spoken as a short wry beat.
+- 188: Caption wording garbled; meaning is the recognised brand did the work.
+- 226: Caption wording garbled ("the fourth thing on the list of feeling").
+- 256: Unclear caption: she seems to quote a post she made herself.
+- 282: Refers to an example from before this chunk.
+- 291a: Split from 291 at "and all personal".
+

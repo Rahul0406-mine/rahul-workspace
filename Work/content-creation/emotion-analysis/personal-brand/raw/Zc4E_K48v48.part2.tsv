@@ -1,0 +1,141 @@
+138	09:25	Every one of these formats does the same psychological thing.	Answer:delivers a promise	Claim:generalization	-	confident	curious	2	does the same psychological thing	-
+139	09:29	It opens a gap between what the reader expects and what you are claiming.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	opens a gap	-
+140	09:35	That gap is called curiosity.	Continue:explain	Setup:definition	-	calm teacher	informed	1	That gap is called curiosity	-
+141	09:37	Curiosity is the click.	Escalate:sharper claim	Claim:assertion	short punch line after a long one	confident	impressed	2	Curiosity is the click	-
+142	09:40	The format is just packaging.	Continue:add	Contrast:reframe	rule of three or repetition	confident	informed	2	The format is just packaging	-
+143	09:42	The gap is the engine.	Continue:add	Contrast:reframe	short punch line after a long one	confident	impressed	3	The gap is the engine	-
+144	09:42	If your hook doesn't open a gap, no format will save it.	Escalate:raise stakes	Claim:rule	direct you	confident	called out	2	no format will save it	-
+145	09:47	If your hook opens a real gap, even a weak format will work.	Continue:add	Claim:rule	direct you	confident	hopeful	2	even a weak format will work	-
+146	09:53	Now, last format.	Pivot:back to main topic	Setup:context	list counter	matter-of-fact	informed	1	Now, last format	-
+147	09:53	Format number five, hybrid custom.	Continue:add	Teach:framework name	list counter	matter-of-fact	informed	1	Format number five, hybrid custom	-
+148	10:00	Once you've internalized the four core formats, your hand learns what each one feels like.	Continue:explain	Claim:assertion	direct you	calm teacher	informed	1	your hand learns what each one feels	-
+149	10:07	You stop thinking in templates and start thinking in tension.	Continue:explain	Contrast:old way vs new way	-	calm teacher	informed	2	stop thinking in templates	-
+150	10:11	We don't recommend living here as a beginner.	Judge:verdict	Teach:warning	-	sincere	informed	2	We don't recommend living here	-
+151	10:13	Master the four first, then start breaking the rules.	Continue:explain	Teach:step	-	calm teacher	motivated	2	Master the four first	-
+152	10:15	Okay, now.	Pivot:to offer or sponsor	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay, now	-
+153	10:15	The part I promised at the start.	Callback:returns to the hook	Re-hook:best part coming	delayed reveal	excited	curious	2	The part I promised at the start	-
+154	10:18	I built a Claude skill that writes hooks in all four core formats for any post you paste in.	Answer:delivers a promise	Solution:reveal	named person or brand	excited	wanting	3	I built a Claude skill	-
+155	10:25	It's free.	Escalate:sharper claim	Solution:price or free or access	short punch line after a long one	excited	wanting	3	It's free	-
+156	10:25	It's trained on the same 131 hooks I just walked you through some of them.	Continue:add	Solution:feature	specific number	confident	impressed	2	trained on the same 131 hooks	-
+157a	10:30	It uses the same pixel width logic so your hook actually fits above see more on mobile	Continue:add	Solution:feature	direct you	confident	wanting	2	fits above see more on mobile	-
+157b	10:30	and it won't replace your judgment.	Agree:concede	Claim:assertion	-	sincere	validated	2	won't replace your judgment	-
+158	10:37	You know your audience.	Continue:explain	Viewer voice:empathy	direct you	sincere	validated	2	You know your audience	-
+159	10:39	You know your voice.	Continue:add	Viewer voice:empathy	rule of three or repetition; direct you	sincere	validated	2	You know your voice	-
+160	10:41	AI thinks inside the box.	Continue:explain	Contrast:them vs us	short punch line after a long one	confident	validated	2	AI thinks inside the box	-
+161	10:41	Your job is to think outside it.	Continue:add	Contrast:them vs us	direct you	confident	motivated	2	Your job is to think outside it	-
+162	10:43	But for 80% of posts, it gets you a stronger starting point than a blank page ever will.	Reverse:twist	Solution:benefit	specific number	confident	hopeful	2	stronger starting point than a blank page	-
+163	10:49	So, let me show you what it actually looks like.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	excited	curious	2	let me show you	-
+164	10:52	Okay, so if we go into my Claude, there is going to be a section here under settings that is called capabilities.	Continue:explain	Teach:step	named person or brand	matter-of-fact	informed	1	section here under settings	-
+165	10:59	Oh, it says skills have moved to customize.	Disagree:correct	Aside:demo reaction	-	amused	amused	1	skills have moved to customize	-
+166	11:04	[>>] It used to be capabilities.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	It used to be capabilities	-
+167	11:04	You go into customize and you'll have all the skills you have.	Continue:add	Teach:step	direct you	matter-of-fact	informed	1	go into customize	-
+168	11:09	At the moment in this specific Claude account, I have other things, my LinkedIn newsjacking one which is in another video.	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1	my LinkedIn newsjacking one	-
+169	11:16	Go ahead to watch that one.	Pivot:to CTA	CTA:watch next video	direct you	matter-of-fact	curious	1	Go ahead to watch that one	-
+170	11:18	And some things about YouTube.	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	some things about YouTube	-
+171	11:21	[>>] So, here you'll find the LinkedIn hook writer skill.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	LinkedIn hook writer skill	-
+172	11:23	I'm going to put in the descriptions the link where I'm going to walk you through exactly how to do this with the exact copy and paste prompts and things you need to do.	Pivot:to CTA	CTA:link	direct you	sincere	wanting	2	put in the descriptions the link	-
+173	11:33	So, it's going to be super easy for you guys.	Continue:add	Solution:benefit	direct you	excited	relieved	2	super easy for you guys	-
+174	11:35	In the description, you guys will find all of this to be able to easily copy and paste.	Callback:repeats a phrase	CTA:link	rule of three or repetition; direct you	matter-of-fact	wanting	1	In the description	-
+175	11:40	Cuz you need all of this prompt to be able to create your own LinkedIn hook writing skill.	Continue:explain	Claim:assertion	direct you	matter-of-fact	informed	1	you need all of this prompt	-
+176	11:50	You'll also find the references of the different hook examples.	Continue:add	Solution:feature	direct you	matter-of-fact	wanting	1	references of the different hook examples	-
+177	11:52	So, again, dense, There's a lot of dense, punchy and contexts, etc., right?	Callback:returns to an earlier point	Proof:demo	-	matter-of-fact	informed	1	dense, punchy and contexts	-
+178	12:02	Stacked.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Stacked	-
+179	12:05	You find all these examples of	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	all these examples	-
+180	12:08	[>>] different types of hooks that actually performed and are outliers.	Continue:explain	Proof:demo	-	confident	impressed	2	actually performed and are outliers	-
+181	12:10	So, let me show you guys how this works in theory.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	let me show you guys how this works	-
+182	12:15	If you've seen my video on	Callback:to another video	Setup:context	direct you	matter-of-fact	informed	1	If you've seen my video on	-
+183	12:19	[>>] the best LinkedIn content strategy in 2026, you should already have your own Claude project.	Continue:add	Setup:context	named person or brand; direct you	matter-of-fact	called out	1	you should already have your own Claude project	-
+184	12:25	If you don't have your own Claude project, please watch that video, build it for yourself.	Continue:add	CTA:watch next video	direct you	sincere	called out	2	please watch that video	-
+185	12:31	Very, very important.	Escalate:sharper claim	Claim:assertion	rule of three or repetition	urgent	motivated	2	Very, very important	-
+186	12:33	I'm not going to go through it because that was in another video,	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	that was in another video	-
+187	12:36	but basically we're going to go into our own project that has all of our information, the right instruction files, and we're going to use the hook writing skill.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	go into our own project	-
+188	12:44	So, what I'm going to do is I'm going to go into my profile, and I'm going to look for a post that didn't do too well.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	a post that didn't do too well	-
+189a	12:50	What I'm going to do is grab that post, copy and paste it into my Claude project, and tell Claude, "Please use the LinkedIn hook writing skill and give me hook options for this post."	Continue:explain	Teach:step	-	calm teacher	informed	1	give me hook options for this post	-
+189b	12:50	You can do this for a post that flopped that you really liked or like, "The insight was really good.	Continue:add	Teach:tip	direct you	empathetic	validated	2	a post that flopped that you really liked	-
+190	13:09	Like, I know it would have been a good post.	Continue:add	Viewer voice:empathy	-	empathetic	validated	1	I know it would have been a good post	-
+191a	13:11	Maybe it flopped cuz I didn't do well enough with the hook or the formatting or something, and you want to redo it."	Continue:add	Viewer voice:empathy	direct you	empathetic	validated	2	Maybe it flopped	-
+191b	13:11	We can use the LinkedIn hook writing skill.	Answer:closes a question	Solution:benefit	named person or brand	confident	hopeful	1	We can use the LinkedIn hook writing skill	-
+192	13:18	Or if you're about to post something in your drafts and you're ready to post something for tomorrow, for next week, also feel free to use that.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	about to post something in your drafts	-
+193	13:25	Okay, so we're in my profile.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	we're in my profile	-
+194	13:27	Let's go look for a post that hasn't done too well.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	a post that hasn't done too well	-
+195	13:30	We are going to use this post specifically.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	use this post specifically	-
+196	13:32	As you can see, the post after that one did extremely well.	Continue:explain	Proof:example	-	matter-of-fact	curious	1	the post after that one did extremely well	-
+197	13:40	76 likes, 566 comments, 99,000 impressions.	Escalate:bigger number	Proof:number	specific number	confident	impressed	2	99,000 impressions	-
+198	13:45	But the post before it	Reverse:twist	Contrast:before/after	-	matter-of-fact	curious	1	But the post before it	-
+199	13:47	[>>] got 2,790 impressions, which is a huge difference.	Continue:explain	Proof:number	specific number	matter-of-fact	surprised	2	2,790 impressions, which is a huge difference	-
+200	13:52	This one did really bad.	Judge:verdict	Problem:pain	short punch line after a long one	vulnerable	validated	2	This one did really bad	-
+201	13:52	Wasn't expecting it to be a growth content.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	Wasn't expecting it to be a growth content	-
+202	13:53	If you watch my video, you know the difference between an actual growth content, which this one would be, very optimized to getting big numbers, versus a conversion one,	Callback:to another video	Setup:definition	-	matter-of-fact	informed	1	growth content ... versus a conversion one	-
+203	14:04	[>>] versus a personal one, authority again.	Continue:add	Setup:definition	rule of three or repetition	matter-of-fact	informed	1	versus a personal one, authority	-
+204	14:07	If you haven't watched that video, please watch it.	Pivot:to CTA	CTA:watch next video	direct you	sincere	called out	1	please watch it	-
+205	14:08	But this post wasn't meant to get a lot of impressions,	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	wasn't meant to get a lot of impressions	-
+206	14:13	but still, I could have maybe done something different.	Agree:concede	Problem:mistake	-	humble	validated	2	I could have maybe done something different	-
+207	14:15	So, I'm going to grab and I'm going to copy and paste this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	grab and I'm going to copy and paste	-
+208	14:19	And I am going to tell my Claude project, "Please use the LinkedIn hook writing skill and give me multiple LinkedIn hooks for this post."	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	give me multiple LinkedIn hooks	-
+209	14:38	[>>] So, now we click enter and we wait.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	now we click enter and we wait	-
+210	14:41	There we go.	Continue:add	Aside:demo reaction	-	excited	relieved	1	There we go	-
+211	14:42	It's working.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	It's working	-
+212	14:42	Again, important to build your own project because	Callback:returns to an earlier point	Claim:assertion	-	confident	called out	2	important to build your own project	-
+213	14:46	[>>] it checked project knowledge for the workflow.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	checked project knowledge for the workflow	-
+214	14:48	It knows what the workflow is.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	It knows what the workflow is	-
+215	14:50	It knows	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	It knows	-
+216	14:51	[>>] um my own context.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	my own context	-
+217	14:52	And because it has enough context, it's able to analyze the post a lot better to identify hookable elements.	Continue:explain	Solution:how it works	-	confident	impressed	2	analyze the post a lot better	-
+218	14:59	Perfect.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	Perfect	-
+219	14:59	So, here we have it.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	here we have it	-
+220	15:02	In this case, it gave me a dense hook, another dense hook, a punchy plus context one, another punchy plus context, more of those, a single-line bomb, a stacked one in the format of before-and-after timeline, dense ones, etc.	Continue:explain	Proof:demo	rule of three or repetition	matter-of-fact	impressed	2	a single-line bomb, a stacked one	-
+221	15:23	So, what we're going to do is we're going to grab the hook examples that the skill gave us, and we're going to put them into Cleo's LinkedIn and text formatting tool.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	Cleo's LinkedIn and text formatting tool	-
+222	15:37	So, basically what this tool does is	Continue:explain	Solution:how it works	-	matter-of-fact	curious	1	what this tool does is	-
+223	15:40	[>>] it helps you easily see how it's going to look visually.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	easily see how it's going to look	-
+224	15:42	Because something that happens when we write on a Notion, on a doc, or anything that's blank is that the spacing and the way it looks is very different, and when you're actually going to go and post it on LinkedIn, it doesn't look as good.	Continue:explain	Problem:obstacle	named person or brand	matter-of-fact	validated	2	it doesn't look as good	-
+225	15:56	It is way too long.	Continue:add	Problem:obstacle	short punch line after a long one	matter-of-fact	validated	1	It is way too long	-
+226	15:56	It is way too short.	Continue:add	Problem:obstacle	rule of three or repetition	matter-of-fact	validated	1	It is way too short	-
+227	15:58	Like, it is good to be able to use, for example, this tool to be able to see the post preview and how it's actually going to look like.	Continue:explain	Solution:benefit	-	calm teacher	informed	1	see the post preview	-
+228	16:05	So, I always recommend, again, in another video I mentioned to you guys how to use my Notion content calendar framework to write your post,	Callback:to another video	Teach:tip	named person or brand	calm teacher	informed	1	my Notion content calendar framework	-
+229	16:11	but I'd always recommend before you actually post, so copy and paste it into a post previewer and text formatter.	Continue:add	Teach:tip	direct you	calm teacher	informed	2	copy and paste it into a post previewer	-
+230	16:17	So, in this case, we're going to look at these hooks.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	we're going to look at these hooks	-
+231a	16:20	So, I was like, "Okay."	Continue:add	Aside:self-talk or meta	-	amused	amused	1	I was like, Okay	-
+231b	16:20	Put it right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Put it right here	-
+232	16:23	So, as you can see, it's a dense format because it There is no line break.	Continue:explain	Proof:demo	-	calm teacher	informed	1	There is no line break	-
+233	16:28	It just keeps going with in any format, it ends up being pretty long.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	it ends up being pretty long	-
+234	16:34	I always will just look at mobile because if it's optimized for mobile, it's optimized for desktop.	Continue:add	Teach:tip	-	confident	informed	2	optimized for mobile, it's optimized for desktop	-
+235	16:41	[>>] Same thing with this punchy plus contacts, as you guys can see here, it does that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Same thing with this punchy plus contacts	-
+236	16:48	It gives us punchy, space line, and then context.	Continue:explain	Proof:demo	-	calm teacher	informed	1	punchy, space line, and then context	-
+237	16:53	And same thing for everything else.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	same thing for everything else	-
+238	16:53	The single line bomb one, or the stacked one.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	single line bomb one, or the stacked one	-
+239	17:00	2025, we declare war on AI FOMO.	Continue:example-of	Proof:demo	specific number	matter-of-fact	curious	1	we declare war on AI FOMO	Creator reads out a generated stacked hook.
+240	17:00	2026, the noise has 70 times.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	the noise has 70 times	Generated hook read aloud; caption looks garbled.
+241	17:03	We are taking a break.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We are taking a break	Generated hook read aloud.
+242	17:06	Super good.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Super good	-
+243	17:06	Again, please use your judgment.	Callback:returns to an earlier point	Teach:warning	-	sincere	validated	2	please use your judgment	-
+244	17:10	This We took a long time building this, making sure it was the best LinkedIn hook writing skill you could use on Claude in this case as your AI writing tool,	Continue:add	Claim:assertion	superlative	confident	impressed	2	the best LinkedIn hook writing skill	-
+245	17:22	but at the end of the day, you have judgment and you can change things around, do your own, play around with multiple.	Agree:concede	Viewer voice:permission	direct you	sincere	validated	2	you have judgment	-
+246	17:28	Maybe you like the first line of one,	Continue:example-of	Viewer voice:permission	-	calm teacher	validated	1	Maybe you like the first line of one	-
+247	17:30	but then the line of the other one and then you grab this one and then you grab that one, totally fine.	Continue:add	Viewer voice:permission	direct you	calm teacher	relieved	1	totally fine	-
+248	17:35	And yeah, that is about it.	Pivot:zoom out	Aside:self-talk or meta	-	matter-of-fact	informed	1	that is about it	-
+249	17:38	As you guys can see, this is the result I got from that one.	Continue:add	Payoff:conclusion	-	matter-of-fact	informed	1	this is the result I got	-
+250	17:43	Again, links in the description where I will send you everything specifically on how you can build this yourself.	Pivot:to CTA	CTA:link	direct you	sincere	wanting	2	links in the description	-
+251	17:50	And the hook writing skill is really cool because it also shows us what are the hookable elements in the post.	Pivot:back to main topic	Solution:feature	-	excited	impressed	2	shows us what are the hookable elements	-
+252	17:56	So, we're giving them a context.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	we're giving them a context	-
+253	17:58	The more context you give it, the more of the full post.	Continue:add	Teach:tip	-	calm teacher	informed	1	The more context you give it	-
+254	18:00	Don't just tell it write me a hook about this or anything.	Continue:explain	Teach:warning	direct you	calm teacher	called out	2	Don't just tell it write me a hook	-
+255	18:04	Like give it enough context, it's going to be able to try to analyze and identify what are those things that are worth being on the top that are actually going to build that curiosity.	Continue:explain	Teach:tip	-	calm teacher	informed	1	give it enough context	-
+256	18:12	They're going to make someone want to click see more.	Continue:explain	Solution:benefit	-	matter-of-fact	wanting	1	want to click see more	-
+257	18:13	And then actually gives you the examples.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	actually gives you the examples	-
+258	18:15	And at the end of the day, you know your audience better, you have judgment.	Callback:repeats a phrase	Viewer voice:empathy	direct you	sincere	validated	2	you know your audience better	-
+259	18:18	This is at the end just AI.	Continue:add	Claim:assertion	short punch line after a long one	sincere	validated	2	This is at the end just AI	-
+260	18:21	AI can only think within a box,	Callback:repeats a phrase	Claim:assertion	rule of three or repetition	confident	validated	2	AI can only think within a box	-
+261	18:23	but we have made sure to make it the best skill on Claude for writing hooks possible.	Reverse:twist	Claim:assertion	superlative	confident	impressed	2	the best skill on Claude for writing hooks	-
+262	18:29	If you use Claude as your AI writing tool, if not, you could probably build the same thing on GPT.	Continue:add	Teach:tip	named person or brand	matter-of-fact	relieved	1	build the same thing on GPT	-
+263	18:34	And I will make sure in the link in the description to give you everything.	Pivot:to CTA	CTA:link	direct you	sincere	wanting	2	in the link in the description	-
+264	18:38	The document with the examples, the copy and paste of the actual prompt, how do if you don't know how to set up a Claude skill, how to set it up.	Continue:add	Solution:feature	rule of three or repetition	matter-of-fact	wanting	1	the copy and paste of the actual prompt	-
+265	18:47	You just need to put your email and you will receive a a Loom video of me explaining the exact documents to just copy and paste.	Continue:explain	CTA:link	direct you	matter-of-fact	wanting	2	You just need to put your email	Lead magnet is gated behind an email sign-up.
+266	18:55	If you've watched this far, two more things.	Pivot:to offer or sponsor	Re-hook:tease ahead	specific number; direct you	matter-of-fact	curious	2	If you've watched this far, two more things	-
+267	18:58	There are two ways to work with me from here.	Continue:explain	Solution:reveal	specific number	confident	curious	2	two ways to work with me	-
+268	19:00	If you want to build this yourself, join the LinkedIn engine.	Continue:add	Solution:reveal	named person or brand; direct you	confident	wanting	2	join the LinkedIn engine	-
+269	19:04	It's a $99 a month school community where you get the four-week boot camp, content foundation, the flywheel framework, growth management, repurposing, also get live profile audits, live Q&As, open claw, an AI newsjacking agent that sends post drafts to you daily.	Continue:explain	Solution:price or free or access	specific number; rule of three or repetition	excited	wanting	2	$99 a month school community	-
+270	19:22	And you can post and roast my post or ask DeAndre anytime.	Continue:add	Solution:feature	named person or brand	excited	wanting	1	ask DeAndre anytime	-
+271	19:26	If you'd rather skip the building and have my team run it for you, that's Distinctive Ava.	Continue:add	Solution:reveal	named person or brand; direct you	confident	wanting	2	have my team run it for you	-
+272	19:29	We do done-for-you LinkedIn, newsletter, and YouTube content for founders, CMOs, executives, business owners, etc.	Continue:explain	Solution:feature	rule of three or repetition	matter-of-fact	informed	1	done-for-you LinkedIn, newsletter, and YouTube	-
+273	19:38	Both links are in the description.	Pivot:to CTA	CTA:link	-	matter-of-fact	wanting	1	Both links are in the description	-
+274	19:38	See you in the next one.	Continue:add	Connect:sign-off	-	sincere	informed	1	See you in the next one	-

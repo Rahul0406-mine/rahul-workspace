@@ -1,0 +1,264 @@
+259	09:08	Tell me that scary story.	Continue:example-of	Proof:demo	-	amused	curious	1	Tell me that scary story	Demo dialogue: creator prompting the agent Robert.
+260	09:08	Three words.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Three words	Demo dialogue; unclear if this is the creator's prompt or the agent's reply.
+261	09:08	That's not bad and also kind of scary.	Judge:praise	Aside:demo reaction	-	amused	amused	1	not bad and also kind of scary	-
+262	09:12	Let's hit control B again, G.	Pivot:back to main topic	Teach:step	participation	calm teacher	informed	1	Let's hit control B again	-
+263	09:12	Now, instead of D, we're going to hit B.	Continue:add	Teach:step	-	calm teacher	informed	1	instead of D, we're going to hit B	-
+264	09:17	B is for blocked or any agent that's waiting on you.	Continue:explain	Solution:feature	direct you	matter-of-fact	informed	1	B is for blocked	-
+265	09:17	It has some questions for you.	Continue:explain	Solution:feature	direct you	matter-of-fact	informed	1	It has some questions for you	-
+266	09:21	And Zenga has some questions.	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	informed	1	Zenga has some questions	-
+267	09:21	Let's go check it out.	Continue:add	Proof:demo	participation	matter-of-fact	curious	1	Let's go check it out	-
+268	09:21	That's a little cursed.	Judge:criticize	Aside:demo reaction	-	amused	amused	1	a little cursed	-
+269	09:21	Let's make it spooky.	Continue:add	Proof:demo	-	amused	amused	1	Let's make it spooky	Demo dialogue: creator prompting the agent.
+270	09:26	How sick is that though?	Judge:praise	Aside:demo reaction	-	excited	impressed	2	How sick is that though	-
+271	09:26	Ooh, it made it spooky.	Continue:add	Aside:demo reaction	-	excited	amused	1	Ooh, it made it spooky	-
+272	09:26	Make four more versions.	Continue:add	Proof:demo	specific number	amused	amused	1	Make four more versions	Demo dialogue: creator prompting the agent.
+273	09:30	Now, if I hit control B, G once more, and then filter off of W, just hitting W, I can see which agents are working.	Pivot:back to main topic	Solution:how it works	-	calm teacher	informed	1	I can see which agents are working	-
+274	09:37	Notice the status right here.	Continue:add	Proof:demo	direct you	calm teacher	informed	1	Notice the status right here	-
+275	09:37	And they're done.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	they're done	-
+276	09:37	It made a possessed one.	Continue:add	Proof:demo	-	amused	amused	1	It made a possessed one	-
+277	09:41	That's scary.	Judge:verdict	Aside:demo reaction	-	amused	amused	1	That's scary	-
+278	09:41	Don't do that.	Continue:add	Aside:joke	-	amused	amused	1	Don't do that	Creator joking at the agent.
+279	09:41	Did it incorporate that story from earlier, the behind you?	Callback:returns to an earlier point	Aside:self-talk or meta	-	curious	amused	1	that story from earlier	-
+280	09:46	Claude, you're being creepy again.	Judge:criticize	Aside:joke	named person or brand	amused	amused	2	you're being creepy again	Creator addressing Claude directly.
+281	09:46	Control B, G once more.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	Control B, G once more	-
+282	09:53	Our other filters are I for idle.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	I for idle	-
+283	09:53	So, agents just kind of chilling.	Continue:explain	Solution:feature	-	amused	informed	1	agents just kind of chilling	-
+284	09:57	And A for all.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	A for all	-
+285	09:57	This is by far my favorite thing.	Judge:praise	Claim:assertion	superlative	excited	wanting	2	by far my favorite thing	-
+286	09:57	I use it all the stinking time.	Continue:add	Proof:personal story	-	excited	impressed	2	I use it all the stinking time	-
+287	10:01	And I know you're sold right now.	Continue:add	Viewer voice:empathy	direct you	confident	validated	2	I know you're sold right now	-
+288	10:01	Like that was enough to make me switch,	Continue:add	Proof:personal story	-	confident	impressed	1	enough to make me switch	-
+289	10:01	but that's not even the coolest stuff.	Escalate:raise stakes	Re-hook:best part coming	topper	excited	curious	3	that's not even the coolest stuff	-
+290	10:06	We have two amazing things coming up.	Continue:add	Re-hook:tease ahead	tease of what's coming; specific number	excited	curious	2	two amazing things coming up	-
+291a	10:06	The last one, I just can't	Continue:add	Re-hook:best part coming	open loop	excited	curious	2	The last one, I just can't	Split: caption holds a broken-off sentence and a new one.
+291b	10:06	It's a bit too early right now.	Continue:add	Aside:joke	-	amused	amused	1	a bit too early right now	Likely sets up the coffee-sip ritual in the next line.
+292	10:10	You and I, let's sip it right now together.	Continue:add	Aside:tangent	signature phrase or ritual; participation	amused	amused	1	let's sip it right now together	Coffee-sip ritual; builds rapport but Connect has no ritual sub-tag.
+293	10:10	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	Filler-only line, kept because input lines may not be dropped.
+294	10:15	Next section, let's go.	Pivot:new topic	Aside:self-talk or meta	-	excited	curious	1	Next section, let's go	-
+295	10:15	Now, this is actually a fairly new feature.	Continue:add	Setup:context	-	matter-of-fact	curious	1	a fairly new feature	-
+296	10:21	I just started using this, and it's amazing.	Judge:praise	Claim:assertion	-	excited	curious	2	it's amazing	-
+297	10:21	It's remote Herder.	Answer:delivers a promise	Solution:reveal	named person or brand; delayed reveal	excited	curious	2	It's remote Herder	-
+298	10:21	So, right now we're on Terry.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	right now we're on Terry	-
+299	10:26	This is our current Herder session.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	our current Herder session	-
+300	10:26	But, my main computer is actually a Mac Studio, and it's also running Herder.	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1	my main computer is actually a Mac Studio	-
+301	10:32	I can add this Herder on my Mac as a remote Herder session on Terry.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	as a remote Herder session on Terry	-
+302	10:37	And it's so stinking easy.	Judge:praise	Claim:assertion	-	excited	wanting	2	it's so stinking easy	-
+303	10:37	Watch this.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	Watch this	-
+304	10:37	First, the other machine has to already have Herder, and it has to be accessible via SSH.	Continue:add	Teach:step	list counter	calm teacher	informed	1	it has to be accessible via SSH	-
+305	10:43	Let's do it real quick.	Continue:add	Aside:self-talk or meta	participation	matter-of-fact	informed	1	Let's do it real quick	-
+306	10:43	It's so easy.	Callback:repeats a phrase	Claim:assertion	rule of three or repetition	confident	hopeful	1	It's so easy	-
+307	10:43	Herder machine list.	Continue:add	Teach:step	-	calm teacher	informed	1	Herder machine list	-
+308	10:43	I've got no machines.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I've got no machines	-
+309	10:47	Now, I can do Herder machine add.	Continue:add	Teach:step	-	calm teacher	informed	1	Herder machine add	-
+310	10:47	I'll label it with {dash} {dash} label, call it Big Mac.	Continue:add	Teach:step	-	amused	informed	1	call it Big Mac	-
+311	10:53	And then just like SSH, my username plus the machine's IP address.	Continue:add	Teach:step	-	calm teacher	informed	1	my username plus the machine's IP address	-
+312	10:53	So, network Chuck at 10.77.14.204.	Continue:example-of	Teach:step	specific number	matter-of-fact	informed	1	network Chuck at 10.77.14.204	-
+313	11:00	And add.	Continue:add	Teach:step	-	matter-of-fact	informed	1	And add	-
+314	11:00	My Herder session on that Mac just showed up right here.	Answer:delivers a promise	Proof:demo	-	excited	impressed	2	just showed up right here	-
+315	11:04	Notice Terry now has a local label, and then over here we have Big Mac with all his existing Herder sessions.	Continue:explain	Proof:demo	direct you; named person or brand	calm teacher	informed	1	Big Mac with all his existing Herder sessions	-
+316	11:10	And look at that.	Continue:add	Aside:demo reaction	direct you	excited	curious	1	look at that	-
+317	11:10	I'm already getting notifications from that remote Herder.	Continue:add	Proof:demo	-	excited	impressed	2	already getting notifications	-
+318	11:10	Everything just works.	Judge:verdict	Claim:assertion	short punch line after a long one	confident	impressed	2	Everything just works	-
+319	11:15	Control B G, it's all there.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it's all there	-
+320	11:15	I can switch right to it.	Continue:add	Solution:benefit	-	matter-of-fact	informed	1	I can switch right to it	-
+321	11:15	Are you starting to see how powerful this tool is?	Judge:praise	Claim:assertion	direct you	excited	impressed	2	how powerful this tool is	Rhetorical question used to state a claim.
+322	11:21	It's crazy.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	It's crazy	Also answers the previous line's question.
+323	11:21	Oh, by the way, what I'm showing you, there's a lot to remember.	Pivot:digression	Problem:obstacle	direct you	empathetic	validated	1	there's a lot to remember	-
+324	11:21	So, if you hit control B, you can hit question mark and see all the prefixes and key binds you can press forward slash to search.	Continue:explain	Teach:tip	direct you	calm teacher	relieved	1	hit question mark and see all the prefixes	-
+325	11:30	Like close, workspace tab, whatever.	Continue:example-of	Teach:tip	-	matter-of-fact	informed	1	close, workspace tab, whatever	-
+326	11:34	You can learn it all right there.	Continue:add	Teach:tip	direct you	calm teacher	relieved	1	You can learn it all right there	-
+327	11:34	Oh, also one thing I forgot to show you.	Pivot:digression	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	one thing I forgot to show you	-
+328	11:34	Bonus.	Continue:add	Re-hook:best part coming	short punch line after a long one	excited	curious	2	Bonus	-
+329	11:34	So, of course we have the filter options, DFW, whatever.	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	of course we have the filter options	-
+330	11:40	Blocked.	Continue:add	Setup:context	-	matter-of-fact	informed	1	Blocked	-
+331	11:40	But, you can also do forward slash and search.	Continue:add	Solution:feature	direct you	matter-of-fact	informed	1	you can also do forward slash and search	-
+332	11:40	So, I can search for baptize.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	I can search for baptize	-
+333	11:46	And I had a session where I was talking about baptism, and I can jump right there.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I can jump right there	-
+334	11:46	I think it searches like the session name and the contents and everything.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	searches like the session name and the contents	-
+335	11:52	But, now for the best feature of all time.	Pivot:new topic	Re-hook:best part coming	superlative; tease of what's coming	excited	curious	3	the best feature of all time	-
+336	11:52	Watching the agents control Herder.	Answer:delivers a promise	Solution:reveal	-	excited	curious	2	Watching the agents control Herder	-
+337	11:56	And also talk to each other.	Continue:add	Solution:reveal	-	excited	surprised	2	also talk to each other	-
+338	11:56	It's so good it doesn't make any sense.	Judge:praise	Claim:assertion	-	awed	curious	2	so good it doesn't make any sense	-
+339	12:03	Okay, so first your agent can control Herder.	Continue:add	Solution:feature	list counter; direct you	matter-of-fact	informed	1	first your agent can control Herder	-
+340	12:03	What do I mean?	Continue:explain	Setup:rhetorical question	-	calm teacher	curious	1	What do I mean	-
+341	12:07	Watch this.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	Watch this	-
+342a	12:07	I'll start a new session and I'll say, "Hey Morpheus."	Continue:add	Proof:demo	named person or brand	matter-of-fact	curious	1	Hey Morpheus	Split: demo dialogue, creator to his AI Morpheus.
+342b	12:07	By the way, that's my AI's name.	Pivot:digression	Aside:tangent	-	amused	informed	1	that's my AI's name	-
+343	12:12	I'm showing off Herder right now in the Herder video.	Pivot:back to main topic	Proof:demo	-	amused	amused	1	showing off Herder right now	Demo dialogue: creator to Morpheus.
+344	12:12	Real quick, I want you to open up five panes with Herder right now.	Continue:add	Proof:demo	specific number	matter-of-fact	curious	1	open up five panes with Herder	Demo dialogue: creator to Morpheus.
+345	12:18	So, what's happening here is that Herder has a skill, which allows it to interact with its API, and I believe it has a CLI as well.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	Herder has a skill	-
+346	12:26	There's all kinds of crazy stuff going on.	Continue:add	Claim:assertion	-	excited	curious	1	all kinds of crazy stuff going on	-
+347	12:26	Essentially, your agents can interact.	Continue:explain	Solution:benefit	direct you	matter-of-fact	informed	1	your agents can interact	-
+348	12:26	And boom, it just did it like right in front of us.	Answer:delivers a promise	Proof:demo	pattern break	excited	impressed	2	boom, it just did it	-
+349	12:30	How sick is that?	Judge:praise	Aside:demo reaction	-	excited	impressed	2	How sick is that	-
+350	12:30	Okay, now close them.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	now close them	Demo dialogue: creator to Morpheus.
+351	12:30	Isn't that awesome?	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Isn't that awesome	-
+352	12:34	So, that's a skill you can just give to any one of your agents.	Continue:explain	Solution:benefit	direct you	matter-of-fact	wanting	1	give to any one of your agents	-
+353	12:34	They'll know They'll know where they are.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	They'll know where they are	-
+354	12:38	But, it's not just that.	Escalate:raise stakes	Re-hook:best part coming	topper	excited	curious	2	it's not just that	-
+355	12:38	Herder can be used for agents to talk to each other.	Answer:delivers a promise	Solution:feature	-	excited	curious	2	agents to talk to each other	-
+356	12:41	Watch this.	Continue:add	Re-hook:tease ahead	tease of what's coming; rule of three or repetition	excited	curious	2	Watch this	-
+357	12:41	I love this so much.	Judge:praise	Aside:demo reaction	-	excited	curious	1	I love this so much	-
+358	12:41	Morpheus, I want to show off the power of Herder, so here's what I want you to do.	Continue:add	Proof:demo	named person or brand	matter-of-fact	curious	1	here's what I want you to do	Demo dialogue: creator to Morpheus.
+359	12:46	I want you to open up four panes right where we are.	Continue:add	Proof:demo	specific number	matter-of-fact	curious	1	open up four panes	Demo dialogue: creator to Morpheus.
+360	12:46	One with Codex, one with Grok, one with anti-gravity, and one with with another Claude session.	Continue:explain	Proof:demo	named person or brand	excited	curious	1	Codex, one with Grok, one with anti-gravity	-
+361	12:55	Make them look really nice and even.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	really nice and even	-
+362	12:55	And I want to do a coding session together.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	do a coding session together	-
+363	13:00	What I want you to have them do is code together an ASCII art scene.	Continue:explain	Proof:demo	-	excited	curious	1	code together an ASCII art scene	-
+364	13:04	Each a different scene from Harry Potter and the Prisoner of Azkaban.	Continue:add	Proof:demo	named person or brand	excited	amused	2	Harry Potter and the Prisoner of Azkaban	-
+365	13:04	And I want them them to play that here in the terminal.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	play that here in the terminal	-
+366	13:10	Um Make it a 3-minute job.	Continue:add	Proof:demo	specific number	matter-of-fact	curious	1	Make it a 3-minute job	-
+367	13:10	Like they have to move quickly.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	they have to move quickly	-
+368	13:10	Go for it.	Continue:add	Proof:demo	-	excited	curious	1	Go for it	-
+369	13:13	You ready for this?	Continue:add	Re-hook:tease ahead	direct you	excited	curious	2	You ready for this	-
+370	13:13	Go.	Continue:add	Proof:demo	short punch line after a long one	excited	curious	1	Go	-
+371	13:13	And notice, a few of these have dialogues.	Continue:add	Proof:demo	direct you	calm teacher	informed	1	a few of these have dialogues	-
+372	13:22	And they He just took care of it.	Continue:add	Proof:demo	-	excited	impressed	2	He just took care of it	-
+373	13:22	Morpheus was able to see their dialogue and answer it.	Continue:explain	Proof:demo	named person or brand	matter-of-fact	impressed	2	able to see their dialogue and answer it	-
+374	13:27	They're all running now.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	They're all running now	-
+375	13:27	Look at them go.	Continue:add	Aside:demo reaction	direct you	excited	impressed	1	Look at them go	-
+376	13:27	Now, what's amazing about this is that there's hooks built in, so this main Claude code session right here has hooks ready to go, waiting for their answers.	Continue:explain	Solution:how it works	-	excited	impressed	2	there's hooks built in	-
+377	13:35	And as soon as any one of these suckers finishes or has a question or anything, they will talk back to him.	Continue:explain	Solution:how it works	-	excited	informed	1	they will talk back to him	-
+378	13:42	They can talk back to each other.	Continue:add	Solution:benefit	-	excited	impressed	1	talk back to each other	-
+379	13:42	They're all situationally aware of what's happening.	Continue:add	Solution:benefit	-	confident	impressed	2	all situationally aware	-
+380	13:46	It is amazing.	Judge:praise	Aside:demo reaction	-	awed	impressed	2	It is amazing	-
+381	13:46	Now, looks like Claude, Codex, anti-gravity, and Gemini all finished.	Pivot:back to main topic	Proof:demo	named person or brand	matter-of-fact	informed	1	Claude, Codex, anti-gravity, and Gemini all finished	-
+382	13:51	Grok is always slow on this.	Judge:criticize	Claim:assertion	named person or brand	amused	amused	1	Grok is always slow	-
+383	13:51	Not dumb,	Agree:concede	Contrast:reframe	-	amused	amused	1	Not dumb	-
+384	13:51	but slow.	Disagree:rebut	Contrast:reframe	short punch line after a long one	amused	amused	2	but slow	-
+385	13:51	While they're making that, I do want to show you a basic example of how they talk to each other.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; direct you	calm teacher	curious	1	a basic example of how they talk	-
+386	13:58	So, we'll just set up a new session here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	set up a new session here	-
+387	13:58	Um I want you to set up a quick Codex session to show off Herder um in a tab or not a tab, a pane right next to you.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	set up a quick Codex session	Demo dialogue: creator to Morpheus.
+388	14:06	And um simply ask him a few questions and have him answer back to you.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	have him answer back to you	Demo dialogue: creator to Morpheus.
+389	14:10	I want you to have a convo back and forth.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	have a convo back and forth	Demo dialogue: creator to Morpheus.
+390	14:10	And watching them talk.	Continue:add	Proof:demo	-	excited	curious	1	watching them talk	-
+391	14:14	Look at this.	Continue:add	Aside:demo reaction	direct you	excited	curious	1	Look at this	-
+392	14:14	Codex answered, pulling its reply from the pane now.	Continue:add	Proof:demo	named person or brand	matter-of-fact	impressed	1	pulling its reply from the pane	-
+393	14:14	Oh, notice Look what he did.	Continue:add	Aside:demo reaction	direct you	excited	curious	2	Look what he did	-
+394	14:19	I didn't even tell him to do this.	Escalate:sharper claim	Proof:demo	-	awed	surprised	2	I didn't even tell him	-
+395	14:19	He renamed it.	Answer:closes a question	Proof:demo	short punch line after a long one	excited	impressed	2	He renamed it	-
+396	14:19	Okay, Gorak is taking too long again.	Callback:returns to an earlier point	Aside:joke	named person or brand	amused	amused	1	taking too long again	Gorak is the caption's spelling of Grok.
+397	14:23	You got to hurry this guy up.	Continue:add	Aside:joke	-	amused	amused	1	hurry this guy up	-
+398	14:23	There they go.	Continue:add	Aside:demo reaction	-	excited	curious	1	There they go	-
+399	14:23	I love it.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	I love it	-
+400	14:28	He did the Marauder's map down there?	Continue:add	Proof:demo	named person or brand	excited	impressed	2	the Marauder's map	-
+401	14:28	That's sick.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	That's sick	-
+402	14:28	Oh, that's so fun.	Judge:praise	Aside:demo reaction	-	excited	amused	1	that's so fun	-
+403	14:31	Expecto Patronum.	Continue:add	Aside:joke	named person or brand	amused	amused	1	Expecto Patronum	-
+404	14:31	I'm nerding out right now.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	I'm nerding out right now	-
+405a	14:31	Sorry.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Sorry	Split; [snorts] marker dropped.
+405b	14:31	Not sorry.	Reverse:twist	Aside:joke	short punch line after a long one	amused	amused	2	Not sorry	-
+406	14:36	Now, Herder can also be aware of work trees.	Pivot:new topic	Solution:feature	-	matter-of-fact	curious	1	aware of work trees	-
+407	14:36	Check this out.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	1	Check this out	-
+408	14:36	Back over here, I'll say, "Hey Morpheus, I want to show off Herder's ability to create work trees.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	Herder's ability to create work trees	Demo dialogue: creator to Morpheus.
+409	14:44	So, I want you to create just like a dumb sample coding project with Gemini, Claude, and Codex using work trees.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	Gemini, Claude, and Codex using work trees	Demo dialogue: creator to Morpheus.
+410	14:51	Make that happen right now with Herder, please.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Make that happen right now	Demo dialogue: creator to Morpheus.
+411a	14:51	Go."	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Go	Split: end of the quoted prompt, then narration.
+411b	14:51	And there it goes.	Continue:add	Proof:demo	-	excited	curious	1	there it goes	-
+412	14:51	But notice right here, work trees created.	Continue:add	Proof:demo	direct you	matter-of-fact	impressed	1	work trees created	-
+413	14:57	And we get a nice visual for what's happening.	Continue:add	Solution:benefit	-	matter-of-fact	informed	1	a nice visual	-
+414	14:57	If I hit control B and G, I can see them doing their thing down here.	Continue:add	Solution:how it works	-	matter-of-fact	informed	1	I can see them doing their thing	-
+415	15:03	All three finished.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	All three finished	-
+416	15:03	He's committing the branch.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	committing the branch	-
+417	15:03	And I think it was some joke thing it made.	Continue:add	Aside:tangent	-	amused	amused	1	some joke thing it made	-
+418	15:07	One more thing I want to show you with how Herder or agents can control Herder.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; direct you	matter-of-fact	curious	1	One more thing I want to show you	-
+419	15:07	If I go back up to my local machine, so on Terry, I'll launch Hermes.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	I'll launch Hermes	-
+420	15:14	I'm going to teach him the Herder skill.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	teach him the Herder skill	-
+421	15:14	"Hey, set up the Herder skill for you.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	set up the Herder skill for you	Demo dialogue: creator to Hermes.
+422	15:17	Right now you're in a Herder pane inside Herder.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	in a Herder pane inside Herder	Demo dialogue: creator to Hermes.
+423a	15:17	Install the Herder skill, please."	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Install the Herder skill, please	Split: end of the quoted prompt, then narration.
+423b	15:17	Done.	Answer:delivers a promise	Proof:demo	short punch line after a long one	matter-of-fact	impressed	1	Done	-
+424	15:24	Now, I can't believe this is possible,	Escalate:raise stakes	Re-hook:best part coming	-	awed	curious	2	I can't believe this is possible	-
+425	15:24	but watch this.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	but watch this	-
+426	15:24	I'm going to ask Terry to do this.	Continue:add	Proof:demo	named person or brand	matter-of-fact	curious	1	ask Terry to do this	-
+427	15:28	"Hey Terry, I want you to use Herder to talk to Morpheus.	Continue:add	Proof:demo	named person or brand	matter-of-fact	curious	1	use Herder to talk to Morpheus	Demo dialogue: creator to Terry.
+428a	15:28	And inside the toilet workspace, I want you to ask him about the toilet video to get a status update."	Continue:add	Proof:demo	-	amused	curious	1	ask him about the toilet video	Split: end of the quoted prompt to Terry, then narration.
+428b	15:28	Now, what this should do is Terry from his local Herder situation is going to reach out to the remote Herder situation over here on my Mac and talk in the toilet session to Morpheus.	Continue:explain	Solution:how it works	named person or brand	calm teacher	curious	1	reach out to the remote Herder situation	-
+429	15:46	Ready, set, go.	Continue:add	Proof:demo	rule of three or repetition	excited	curious	1	Ready, set, go	-
+430	15:46	There it goes.	Continue:add	Proof:demo	-	excited	curious	1	There it goes	-
+431	15:50	He's talking to him.	Continue:add	Proof:demo	-	excited	impressed	1	He's talking to him	-
+432	15:50	Let's go look in there.	Continue:add	Proof:demo	participation	matter-of-fact	curious	1	Let's go look in there	-
+433	15:50	Oh, he's answering.	Continue:add	Proof:demo	-	excited	impressed	1	he's answering	-
+434	15:50	Hey, Terry, whatever, whatever, blah, blah, blah.	Continue:example-of	Proof:demo	-	amused	amused	1	whatever, whatever, blah, blah, blah	Creator loosely paraphrasing the agent's reply.
+435	15:54	And he's waiting on his answer.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	waiting on his answer	-
+436	15:54	Oh, Morpheus just finished.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	Morpheus just finished	-
+437	15:54	He got his answer.	Answer:delivers a promise	Proof:demo	-	matter-of-fact	impressed	1	He got his answer	-
+438	15:54	And that's that.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	that's that	-
+439	15:59	So, what just happened there is crazy.	Judge:praise	Payoff:conclusion	-	awed	impressed	2	what just happened there is crazy	-
+440	15:59	One Herder situation talking to another.	Continue:explain	Payoff:conclusion	-	awed	impressed	2	One Herder situation talking to another	-
+441	16:03	One agent on one machine talking to another agent on another machine.	Continue:explain	Payoff:conclusion	rule of three or repetition	awed	impressed	2	another agent on another machine	-
+442	16:03	And it was kind of seamless.	Judge:praise	Payoff:conclusion	-	confident	impressed	1	kind of seamless	-
+443	16:08	And finally, one last thing I want to show you is let's get out of Herder.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	one last thing I want to show you	-
+444	16:08	So, we'll do control B, Q to quit.	Continue:add	Teach:step	-	calm teacher	informed	1	control B, Q to quit	-
+445	16:14	Oh, I'm going to stop the server.	Continue:add	Teach:step	-	matter-of-fact	informed	1	stop the server	-
+446	16:14	So, Herder server stop.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Herder server stop	-
+447	16:14	And that should stop everything.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	that should stop everything	-
+448	16:18	And then I'll just type in Herder to get back in there and watch what happens.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	watch what happens	-
+449	16:18	It's resuming everything.	Answer:delivers a promise	Proof:demo	-	excited	impressed	2	It's resuming everything	-
+450	16:24	Because when you're chatting with your AI agents, it's just text.	Continue:explain	Solution:how it works	direct you	calm teacher	informed	1	it's just text	-
+451	16:24	So, it immediately resumed every single one of my sessions like I never left.	Continue:explain	Proof:demo	-	excited	impressed	2	like I never left	-
+452	16:31	So, laptop closes, your PC reboots, or whatever, you're still there.	Continue:explain	Solution:benefit	direct you; rule of three or repetition	confident	relieved	2	you're still there	-
+453	16:35	You're still talking.	Continue:add	Solution:benefit	direct you; rule of three or repetition	confident	relieved	1	You're still talking	-
+454	16:35	You're still chatting.	Continue:add	Solution:benefit	direct you; rule of three or repetition	confident	relieved	1	You're still chatting	-
+455	16:35	Isn't that amazing?	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Isn't that amazing	-
+456	16:35	Okay, so Herder, time to land this plane.	Pivot:zoom out	Aside:self-talk or meta	-	matter-of-fact	informed	1	time to land this plane	-
+457	16:43	What do you think?	Continue:add	CTA:comment	direct you	curious	motivated	1	What do you think	-
+458	16:43	I haven't even thought about Tmux until this video when I had to compare it.	Pivot:digression	Proof:personal story	named person or brand	sincere	informed	1	haven't even thought about Tmux	-
+459	16:48	This isn't a comparison, right?	Disagree:correct	Aside:self-talk or meta	-	amused	amused	1	This isn't a comparison, right	-
+460	16:48	I have never looked back.	Continue:add	Proof:personal story	-	confident	wanting	2	I have never looked back	-
+461	16:48	Herder, almost said Tmux, Herder is amazing.	Judge:verdict	Payoff:conclusion	named person or brand	excited	impressed	2	Herder is amazing	Contains a self-correcting slip (almost said Tmux).
+462	16:54	What do you think?	Callback:repeats a phrase	CTA:comment	direct you; rule of three or repetition	curious	motivated	1	What do you think	-
+463	16:54	Are you going to try and use it?	Continue:add	CTA:soft CTA	direct you	curious	motivated	1	Are you going to try and use it	-
+464	16:54	Comment below.	Continue:add	CTA:comment	direct you	matter-of-fact	motivated	1	Comment below	-
+465	16:54	Again, I almost went full GUI.	Callback:returns to an earlier point	Proof:personal story	-	sincere	informed	1	I almost went full GUI	-
+466	16:59	Herder brought me back to the terminal.	Continue:add	Payoff:conclusion	named person or brand	sincere	informed	1	brought me back to the terminal	-
+467	16:59	And I'm happy.	Continue:add	Payoff:conclusion	-	sincere	informed	1	I'm happy	-
+468	16:59	I legit have been using this every single day since I found it like 3 months ago.	Continue:add	Proof:personal story	specific number	sincere	impressed	2	every single day since I found it	-
+469	17:07	And I love love being able to jump in and just start my AI stuff or resume it from any device I have.	Continue:add	Solution:benefit	-	excited	wanting	2	resume it from any device I have	-
+470	17:14	Including I found an app that does this well on my phone.	Continue:add	Proof:personal story	open loop	excited	curious	1	I found an app that does this	-
+471	17:14	It's probably another video though.	Callback:to another video	CTA:watch next video	tease of what's coming	matter-of-fact	curious	1	probably another video though	Points to a future video, not one that exists yet.
+472	17:19	Anyways, that's all I got.	Pivot:new topic	Connect:sign-off	signature phrase or ritual	matter-of-fact	informed	1	that's all I got	-
+473	17:19	I'll catch you guys next time.	Continue:add	Connect:sign-off	signature phrase or ritual	matter-of-fact	informed	1	I'll catch you guys next time	-
+474	17:19	Hey, you made it to the end of my video.	Pivot:new topic	Connect:greeting or series intro	direct you; signature phrase or ritual	sincere	validated	1	made it to the end of my video	Opens the post-sign-off prayer segment.
+475	17:24	At the end of my videos I like to pray for you, my audience.	Continue:explain	Connect:care or values	signature phrase or ritual; direct you	sincere	moved	2	I like to pray for you	-
+476	17:24	And actually, I want to address something that I saw yesterday.	Continue:add	Setup:context	-	sincere	curious	1	address something that I saw yesterday	-
+477	17:31	It was this tweet or X post about hackers being very depressed about potentially their work going away.	Continue:explain	Problem:pain	named person or brand	empathetic	anxious or FOMO	2	hackers being very depressed	-
+478	17:40	All the skills they built up over the years are now becoming I'm just saying this is what they're thinking, are becoming useless and they're having like this crisis.	Escalate:raise stakes	Problem:pain	-	empathetic	anxious or FOMO	2	becoming useless and they're having like this crisis	-
+479	17:49	I think many people in IT are collectively starting to feel this or at least have already felt that.	Escalate:raise stakes	Claim:generalization	-	empathetic	validated	2	many people in IT are collectively starting	-
+480	17:58	I know I I went through a phase where I was waking up at 3:00 in the morning like what's going to happen to what we do?	Agree:confirm	Connect:personal backstory	specific number	vulnerable	validated	2	waking up at 3:00 in the morning	-
+481	18:06	So, I know that many of you are probably feeling this way.	Continue:add	Viewer voice:empathy	direct you	empathetic	validated	2	many of you are probably feeling this way	-
+482	18:06	I'm going to pray for you.	Continue:add	Connect:care or values	direct you	sincere	moved	2	I'm going to pray for you	-
+483	18:12	Pray for this, pray for your anxiety, all of it.	Continue:add	Connect:care or values	rule of three or repetition; direct you	sincere	moved	2	pray for your anxiety	-
+484	18:12	Let's do it right now.	Continue:add	Connect:care or values	participation	sincere	moved	1	Let's do it right now	-
+485	18:12	God, I thank you for the person on the other side of this camera, the screen.	Continue:add	Connect:gratitude	-	sincere	moved	2	the person on the other side	-
+486	18:19	Um wherever they are, who they are, if they're feeling the stress and the anxiety of AI and how it's going to impact their jobs.	Continue:add	Connect:care or values	-	empathetic	moved	2	the stress and the anxiety of AI	-
+487	18:28	Oh, give them a peace, God.	Continue:add	Connect:care or values	-	sincere	moved	2	give them a peace, God	-
+488	18:28	Give them a peace.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	Give them a peace	-
+489	18:33	Give them optimism.	Continue:add	Connect:care or values	rule of three or repetition	sincere	hopeful	2	Give them optimism	-
+490	18:33	I have adopted the idea, the mentality of relentless optimism.	Pivot:digression	Connect:personal backstory	-	sincere	hopeful	2	relentless optimism	-
+491	18:39	And Lord, I pray that that that idea will fill them right now.	Pivot:back to main topic	Connect:care or values	-	sincere	hopeful	2	that idea will fill them right now	-
+492	18:42	Just fill their their life, their bones, everything.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	their life, their bones, everything	-
+493	18:46	Just let them feel relieved and excited and not stressed about AI.	Continue:add	Connect:care or values	-	sincere	relieved	2	feel relieved and excited and not stressed	-
+494	18:52	I pray that you would reveal to them a path forward for their family, for them.	Continue:add	Connect:care or values	-	sincere	hopeful	2	a path forward for their family	-
+495	18:57	Reveal to them that they're valuable and amazing and that they are so much more than what they were doing, than their skills that they have been developing.	Escalate:raise stakes	Connect:care or values	-	sincere	moved	3	they're valuable and amazing	-
+496	19:06	And those skills are still valuable,	Agree:concede	Claim:assertion	-	sincere	validated	2	those skills are still valuable	-
+497	19:06	but they are more than that.	Callback:returns to an earlier point	Contrast:reframe	short punch line after a long one	sincere	moved	2	they are more than that	-
+498	19:12	And that what's coming with AI, I mean, no one really knows,	Agree:concede	Claim:assertion	-	humble	validated	1	no one really knows	-
+499	19:12	but what's coming is going to be good.	Disagree:rebut	Claim:prediction	-	sincere	hopeful	3	what's coming is going to be good	-
+500	19:17	And just like everything we encounter in tech, we're going to adapt.	Continue:add	Claim:prediction	-	confident	hopeful	2	we're going to adapt	-
+501	19:21	So, Father, I ask in your name that you just bless them right now.	Continue:add	Connect:care or values	-	sincere	moved	2	bless them right now	-
+502	19:21	Fill them with that optimism and peace and a path forward.	Callback:recap	Connect:care or values	rule of three or repetition	sincere	hopeful	2	optimism and peace and a path forward	-
+503	19:30	I ask this in your name, Jesus.	Continue:add	Connect:care or values	-	sincere	moved	1	I ask this in your name, Jesus	-
+504	19:30	And also, I ask in your name that they will know you, Jesus, that you will impress upon their hearts right now how real you are and that you love them and you care for them and that they are wonderfully and fearfully made and that they may have found satisfaction and have been looking for something to give them value and meaning in their work and that may be kind of fading a bit.	Continue:add	Connect:care or values	-	sincere	moved	2	wonderfully and fearfully made	-
+505	19:58	And I pray that they would find their meaning and their identity in you, Jesus, because only complete happiness and joy can be found in you.	Continue:add	Connect:care or values	superlative	sincere	moved	2	find their meaning and their identity in you	-
+506	20:06	I ask this in your name.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	I ask this in your name	-
+507	20:06	Amen.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	Amen	-
+508	20:11	Hey.	Pivot:new topic	Connect:care or values	pattern break	sincere	informed	1	Hey	Single-word turn from the prayer back to the viewer.
+509	20:11	Thank you for letting me do that.	Continue:add	Connect:gratitude	direct you	sincere	moved	2	Thank you for letting me do that	-
+510	20:11	I know it's kind of weird.	Continue:add	Viewer voice:voices an objection	-	humble	validated	1	I know it's kind of weird	-
+511	20:11	I know you may not agree with everything I'm saying.	Continue:add	Viewer voice:voices an objection	direct you	humble	validated	2	you may not agree with everything	-
+512	20:18	Uh that's okay.	Agree:concede	Viewer voice:permission	-	empathetic	relieved	1	that's okay	-
+513	20:18	We can disagree.	Continue:explain	Viewer voice:permission	-	empathetic	relieved	1	We can disagree	-
+514	20:18	Uh but I want you to know that I care for you, and if you need anything, if you need to talk or anything at all, let me know.	Continue:add	Connect:care or values	direct you	sincere	moved	3	I want you to know that I care	-
+515	20:27	That's all I got.	Callback:repeats a phrase	Connect:sign-off	signature phrase or ritual; rule of three or repetition	matter-of-fact	informed	1	That's all I got	-
+516	20:27	I'll catch you guys next time.	Callback:repeats a phrase	Connect:sign-off	signature phrase or ritual; rule of three or repetition	sincere	informed	1	I'll catch you guys next time	-

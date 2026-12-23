@@ -1,0 +1,12 @@
+1	00:00	Everyone's using Claude code like it's a magic wand.	Start:-	Hook:contrarian	named person or brand	skeptical	called out	3	like it's a magic wand	-
+2	00:00	They say make me a meditation app and wonder why the output still feels like slop.	Continue:example-of	Problem:mistake	-	sarcastic	called out	2	output still feels like slop	-
+3	00:05	Here's what you need to do instead.	Disagree:correct	Hook:curiosity gap	tease of what's coming; direct you	confident	curious	3	what you need to do instead	-
+4	00:05	First, use the ask user question tool by copy pasting this prompt.	Answer:delivers a promise	Teach:step	list counter; direct you	calm teacher	informed	1	First, use the ask user question tool	-
+5	00:11	This will force Claude to interrogate you about every single technical detail, trade-off and edge case before writing a single piece of code.	Continue:explain	Solution:how it works	rule of three or repetition; direct you	confident	impressed	2	interrogate you about every single technical detail	-
+6	00:16	Now that Claude knows what you want, don't simply say build me an app.	Continue:add	Teach:warning	list counter; direct you	calm teacher	called out	2	don't simply say build me an app	Echoes the 'make me a meditation app' mistake from line 2.
+7a	00:22	Instead, break it into feature A, B, and c	Continue:explain	Teach:step	rule of three or repetition	calm teacher	informed	1	break it into feature A, B, and c	Split from unpunctuated caption line 7.
+7b	00:22	build and test each feature independently before moving on to the next	Continue:add	Teach:step	-	calm teacher	informed	1	test each feature independently	-
+7c	00:22	finally watch your context window	Continue:add	Teach:step	list counter; direct you	calm teacher	informed	1	finally watch your context window	-
+7d	00:22	even if the model allows 200 000 tokens	Continue:explain	Setup:context	specific number	matter-of-fact	informed	1	the model allows 200 000 tokens	Concession half of an 'even if' turn, split as a turn.
+7e	00:22	ai starts for getting your instructions at around 50	Reverse:twist	Contrast:expectation vs reality	specific number	confident	surprised	2	starts for getting your instructions	'for getting' is a caption error for 'forgetting'.
+7f	00:22	so whenever you hit the 40 to 50 mark start a new session and continue building feature by feature until you have a final product.	Continue:add	Teach:step	specific number; direct you	calm teacher	hopeful	2	start a new session	-

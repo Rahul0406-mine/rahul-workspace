@@ -1,0 +1,259 @@
+4336	6:03:09	They're not trying to ruin your brand.	Continue:explain	Viewer voice:empathy	-	empathetic	validated	1	not trying to ruin your brand	-
+4337	6:03:12	They're not trying to up the process or lose the company money.	Continue:add	Viewer voice:empathy	rule of three or repetition	empathetic	validated	1	not trying to	-
+4338	6:03:17	Be empathetic to all that they have going on.	Continue:add	Teach:tip	direct you	empathetic	informed	1	Be empathetic	-
+4339	6:03:19	A lot of times these people have lives outside of their job.	Continue:explain	Claim:generalization	-	empathetic	informed	1	lives outside of their job	-
+4340a	6:03:25	Crazy, crazy concept.	Judge:criticize	Aside:joke	-	sarcastic	amused	2	Crazy, crazy concept.	-
+4340b	6:03:25	and their lives outside of the job affect their job.	Continue:add	Claim:assertion	-	empathetic	informed	1	lives outside of the job affect their job	-
+4341	6:03:28	I truly believe that if you show up on a daily basis as an empathetic leader, your team is going to stick with you and fight for you and show up for you in a way that you could never imagine.	Escalate:raise stakes	Stakes:gain	superlative	sincere	motivated	2	fight for you and show up for you	-
+4342	6:03:42	Lead your team with empathy, not fear.	Callback:repeats a phrase	Teach:tip	rule of three or repetition	confident	informed	2	empathy, not fear	-
+4343	6:03:45	If you lead your team with empathy rather than fear, creativity will flourish rather than be stifled.	Continue:explain	Contrast:old way vs new way	-	confident	motivated	2	creativity will flourish rather than be stifled	-
+4344	6:03:53	Culture isn't created in the words that you say.	Continue:add	Contrast:reframe	-	confident	informed	2	Culture isn't created in the words	-
+4345	6:03:56	It's created in the actions that you choose to do every single day.	Continue:explain	Contrast:reframe	-	confident	informed	2	created in the actions	-
+4346	6:04:00	If you're intentional about it, you won't just have employees.	Continue:add	Claim:prediction	-	confident	hopeful	1	you won't just have employees	-
+4347	6:04:05	You'll have a team that's fully locked in and ready to build something much bigger than the individual.	Escalate:sharper claim	Payoff:conclusion	-	confident	motivated	2	fully locked in	-
+4348	6:04:12	All right, y'all.	Pivot:new topic	Connect:greeting or series intro	-	excited	informed	1	All right, y'all.	-
+4349	6:04:12	We have gotten to the final section.	Continue:add	Setup:context	-	excited	informed	2	the final section	-
+4350	6:04:14	We've gone over brand.	Callback:recap	Setup:context	rule of three or repetition	matter-of-fact	informed	1	We've gone over brand	-
+4351	6:04:17	We've gone over content.	Continue:add	Setup:context	rule of three or repetition	matter-of-fact	informed	1	We've gone over content	-
+4352	6:04:17	And we've gone over building out your team.	Continue:add	Setup:context	rule of three or repetition	matter-of-fact	informed	1	building out your team	-
+4353	6:04:21	And we are at the final piece of the puzzle, which is monetize.	Continue:add	Setup:context	tease of what's coming	matter-of-fact	curious	2	final piece of the puzzle, which is monetize	-
+4354	6:04:23	And we're going to start with trust before transactions.	Pivot:zoom in	Teach:framework name	-	calm teacher	informed	1	trust before transactions	-
+4355	6:04:27	Now, most people make the mistake of trying to monetize too early.	Continue:explain	Problem:mistake	-	calm teacher	called out	2	monetize too early	-
+4356	6:04:32	They push offers before trust is built and then they wonder why no one buys.	Continue:explain	Problem:mistake	-	calm teacher	called out	2	wonder why no one buys	-
+4357	6:04:37	The reality is trust is the currency that preeds the transaction.	Continue:explain	Claim:rule	-	confident	informed	2	trust is the currency	-
+4358	6:04:40	Now, before we dive in, I want to just say I understand this position to be in.	Pivot:digression	Viewer voice:empathy	-	empathetic	validated	1	I understand this position	-
+4359	6:04:45	Last night after filming for a full 12-hour day, Trevor and I were sitting at the Airbnb and we were actually debating and going back and forth just looking at what could we charge for this course and how many people do we think we could buy and we were running the numbers and I will tell you it is unbelievably tempting.	Continue:example-of	Proof:personal story	named person or brand	vulnerable	validated	2	unbelievably tempting	Trevor is named; a behind-the-scenes story used to empathize.
+4360	6:05:02	So, I want to empathize with you if you are in a position where maybe you did try to monetize too early.	Continue:add	Viewer voice:empathy	direct you	empathetic	validated	2	I want to empathize with you	-
+4361	6:05:07	Maybe you did try and get transactions before you built trust.	Continue:add	Viewer voice:empathy	direct you	empathetic	called out	1	Maybe you did try	-
+4362	6:05:11	I understand it completely.	Agree:concede	Viewer voice:empathy	-	empathetic	validated	1	I understand it completely.	-
+4363	6:05:13	Maybe you're in the position right now where you're building your brand and you haven't made any asks,	Continue:add	Viewer voice:empathy	direct you	empathetic	validated	1	you haven't made any asks	-
+4364a	6:05:16	but you're still early in the process and you're like, "Fuck, I really want to make a little bit of money off of this."	Continue:add	Viewer voice:voices an objection	direct you	empathetic	validated	2	I really want to make a little bit of money	Voices the viewer's inner wish in their words.
+4364b	6:05:16	I get it.	Agree:concede	Viewer voice:empathy	-	empathetic	validated	1	I get it.	-
+4365	6:05:24	And off top, we got bills to pay and mouths to feed.	Agree:yes-and	Viewer voice:empathy	-	empathetic	validated	2	bills to pay and mouths to feed	-
+4366	6:05:27	So, if that is the case, then you got to do what you got to do.	Continue:add	Viewer voice:permission	-	empathetic	relieved	2	you got to do what you got to do	-
+4367	6:05:32	What I'm about to walk through is the best case scenario.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	the best case scenario	-
+4368	6:05:33	But I understand there are realities that we live in, and so you have to do what you got to do and take care of your family.	Callback:repeats a phrase	Viewer voice:permission	rule of three or repetition	empathetic	relieved	2	take care of your family	-
+4369	6:05:41	But with that, before you ever try to monetize, I believe that your brand should do these three things.	Pivot:back to main topic	Teach:framework name	tease of what's coming	confident	curious	2	these three things	-
+4370	6:05:46	Provide an unbelievable amount of value upfront.	Answer:delivers a promise	Teach:step	superlative	confident	informed	2	unbelievable amount of value upfront	-
+4371	6:05:52	Your audience should feel like they're winning and getting so much value before they ever even spend a dollar.	Continue:explain	Teach:step	-	confident	informed	1	before they ever even spend a dollar	-
+4372	6:05:55	Number two is demonstrate credibility and expertise.	Continue:add	Teach:step	list counter	calm teacher	informed	1	Number two	-
+4373	6:05:59	You need to become the go-to authority in your industry.	Continue:explain	Teach:step	direct you	confident	motivated	2	the go-to authority	-
+4374	6:06:01	And thirdly, establish a relationship with your audience.	Continue:add	Teach:step	list counter	calm teacher	informed	1	thirdly, establish a relationship	-
+4375	6:06:06	Engagement actually matters.	Continue:explain	Claim:assertion	-	confident	informed	1	Engagement actually matters.	-
+4376	6:06:09	If people feel like they know you, sales become effortless.	Continue:explain	Claim:rule	-	confident	hopeful	2	sales become effortless	-
+4377	6:06:11	You're not having to push, convince, inject all this scarcity and urgency, they trust you.	Continue:explain	Contrast:old way vs new way	-	confident	informed	2	they trust you	-
+4378	6:06:17	They believe that what you are offering is of actual value because what you've offered for free has been worth more than what they've invested.	Continue:explain	Claim:assertion	-	confident	informed	1	worth more than what they've invested	-
+4379	6:06:26	And so this leads us to defining your monetization model.	Pivot:new topic	Teach:framework name	-	calm teacher	informed	1	defining your monetization model	-
+4380	6:06:32	Now, to be clear, I don't believe that all brands should monetize the same.	Continue:explain	Claim:assertion	-	confident	informed	1	all brands should monetize the same	-
+4381	6:06:35	Your monetization strategy should line up with your strengths, what you're providing, the value that you bring in your content, and more importantly, what your audience actually needs.	Continue:explain	Teach:tip	-	calm teacher	informed	1	what your audience actually needs	-
+4382	6:06:45	So, here are five primary paths that you can take with your monetization model.	Continue:add	Setup:context	list counter; specific number	calm teacher	informed	1	five primary paths	-
+4383	6:06:50	Number one is services.	Continue:add	Teach:step	list counter	calm teacher	informed	1	Number one is services	-
+4384	6:06:51	Think agency life, think consulting, think coaching.	Continue:example-of	Proof:example	rule of three or repetition	matter-of-fact	informed	1	think consulting, think coaching	-
+4385	6:06:55	This is ideal for hightouch direct impact with your clients.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	hightouch direct impact	-
+4386	6:07:00	You'll find this works well if you have deep expertise and people are already asking for your advice.	Continue:explain	Teach:tip	-	calm teacher	informed	1	people are already asking for your advice	-
+4387	6:07:07	Number two is products.	Continue:add	Teach:step	list counter	calm teacher	informed	1	Number two is products	-
+4388	6:07:07	This is digital or physical.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	digital or physical	-
+4389	6:07:09	Some examples of digital are ebooks, templates, playbooks, courses.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	ebooks, templates, playbooks, courses	-
+4390	6:07:14	One thing to note here is these are also very high margin and so your profitability will be through the roof if you do this correctly.	Continue:add	Claim:assertion	-	excited	wanting	2	profitability will be through the roof	-
+4391	6:07:22	Now, a couple examples for physical are like a physical book or you could sell apparel.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	physical book or you could sell apparel	-
+4392	6:07:26	There's many different versions of this,	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	many different versions	-
+4393	6:07:28	but you're going to find that digital is higher margins.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	digital is higher margins	-
+4394	6:07:31	And so, I would encourage you to explore this and probably lean into more digital products earlier on so that you're able to scale.	Continue:explain	Teach:tip	-	calm teacher	informed	1	lean into more digital products earlier on	-
+4395	6:07:38	Number three is affiliates and sponsorships.	Continue:add	Teach:step	list counter	calm teacher	informed	1	affiliates and sponsorships	-
+4396	6:07:40	If you've put the effort into building the trust, you're going to be able to monetize through very intentional and strategic partnerships with people that align with your brand.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	intentional and strategic partnerships	-
+4397	6:07:50	Now, what I would recommend you do is don't shill out tools and programs or software that you don't actually use.	Continue:add	Teach:warning	-	confident	informed	2	don't shill out tools	-
+4398	6:07:58	Make sure that you're always pushing stuff that you actually actually use and believe in.	Continue:explain	Teach:tip	-	sincere	informed	1	actually actually use and believe in	-
+4399	6:08:03	Your brand is your most valuable asset.	Continue:explain	Claim:assertion	superlative	confident	informed	2	your most valuable asset	-
+4400a	6:08:05	And if you end up pushing out a bunch of products that you don't believe in or use and that are actually garbage for your community, that pairing done consistently will create a bad brand effect for you.	Escalate:raise stakes	Stakes:cost of not acting	-	confident	anxious or FOMO	2	create a bad brand effect	-
+4400b	6:08:05	people will start to associate you with the shitty product.	Continue:explain	Stakes:fear	-	confident	anxious or FOMO	2	associate you with the shitty product	-
+4401	6:08:21	So, make sure whatever you are pushing or promoting is something that you truly believe in and you know will be valuable for your audience.	Continue:add	Teach:tip	-	sincere	informed	1	something that you truly believe in	-
+4402	6:08:28	Number four is community and memberships.	Continue:add	Teach:step	list counter	calm teacher	informed	1	community and memberships	-
+4403	6:08:30	This can create recurring revenue for you via exclusive content, masterminds, online groups, or even paid newsletters.	Continue:explain	Solution:benefit	-	calm teacher	informed	1	recurring revenue	-
+4404	6:08:37	The list goes on and on.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	The list goes on and on.	-
+4405	6:08:39	There's many different options for you in this realm.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	many different options	-
+4406	6:08:42	And the beauty of this is it's a great hub for your super fans and for you to go deeper with those fans and build a tighter connection and build greater loyalty with that audience.	Continue:add	Solution:benefit	-	excited	wanting	2	great hub for your super fans	-
+4407	6:08:51	And number five is ads and content monetization.	Continue:add	Teach:step	list counter	calm teacher	informed	1	ads and content monetization	-
+4408	6:08:57	This looks like YouTube ad revenue, podcast sponsorships or even newsletter ads.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	YouTube ad revenue	-
+4409	6:09:02	This is a very popular route to go,	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	a very popular route	-
+4410	6:09:04	but what I would encourage you to do is pair this with one of the other monetization models.	Disagree:correct	Teach:tip	-	calm teacher	informed	2	pair this with one of the other	-
+4411	6:09:08	Typically, in the beginning, you're not going to be earning that much in sponsorships or ad revenue,	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	not going to be earning that much	-
+4412	6:09:13	but it is a nice thing to be able to potentially cover costs of production for your content.	Continue:add	Solution:benefit	-	matter-of-fact	informed	1	cover costs of production	-
+4413	6:09:17	This is especially effective for the hightra long-term brand.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	hightra long-term brand	Caption likely garbled ("high-trust"?).
+4414	6:09:22	So, like I said in the beginning, you're not going to see much traction on this monetization model.	Callback:returns to an earlier point	Claim:prediction	-	matter-of-fact	informed	1	like I said in the beginning	-
+4415	6:09:28	This is kind of like a nice to have or an add-on to an already established, more effective and consistent monetization model.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	nice to have or an add-on	-
+4416	6:09:34	Now, a pro tip here is if you're not sure where to start, I would encourage you to look at your email and your DMs and your comments.	Pivot:zoom in	Teach:tip	direct you	calm teacher	informed	2	pro tip	-
+4417	6:09:43	More than likely, you can see what your audience is already asking for and then you can serve them what they already have identified they need.	Continue:explain	Teach:tip	-	calm teacher	informed	1	what your audience is already asking for	-
+4418	6:09:49	This will make it a lot easier to get conversions to occur.	Continue:add	Solution:benefit	-	calm teacher	hopeful	1	a lot easier to get conversions	-
+4419	6:09:53	Next is share the knowledge, sell the execution.	Pivot:new topic	Teach:framework name	-	calm teacher	informed	2	share the knowledge, sell the execution	-
+4420	6:09:57	If you give away value freely, people will still pay for the help.	Continue:explain	Claim:rule	-	confident	informed	2	people will still pay for the help	-
+4421	6:10:01	A lot of people, and I I completely understand why, fear sharing way too much of their information for free.	Continue:add	Viewer voice:empathy	-	empathetic	validated	1	fear sharing way too much	-
+4422a	6:10:07	They think, "If I share everything I know, why would anybody ever pay me?"	Continue:explain	Viewer voice:voices an objection	-	empathetic	called out	2	why would anybody ever pay me?	-
+4422b	6:10:07	But the reality is is the more value you give, the more demand you create.	Disagree:rebut	Contrast:myth vs truth	-	confident	surprised	2	the more value you give, the more demand	-
+4423	6:10:14	The more value you give, the more trust you build.	Continue:add	Claim:rule	rule of three or repetition	confident	informed	2	the more trust you build	-
+4424	6:10:20	The more trust you have, the more likely someone is to convert.	Escalate:sharper claim	Claim:rule	rule of three or repetition	confident	informed	2	the more likely someone is to convert	-
+4425	6:10:23	So, here's the formula.	Continue:add	Setup:context	tease of what's coming	calm teacher	curious	1	here's the formula	-
+4426	6:10:25	Share the knowledge, sell the execution.	Callback:repeats a phrase	Teach:framework name	rule of three or repetition	confident	informed	2	Share the knowledge, sell the execution.	-
+4427	6:10:28	Your best content should be so valuable that people feel compelled to act.	Continue:explain	Teach:tip	-	calm teacher	informed	1	people feel compelled to act	-
+4428	6:10:32	But then when they go to act, they realize that the execution is overwhelming and they might not have the tools, resources or knowledge to implement what you have told them to do.	Continue:explain	Problem:obstacle	-	calm teacher	informed	1	execution is overwhelming	-
+4429	6:10:43	This is where the monetization comes into play.	Answer:delivers a promise	Payoff:reveal	-	confident	informed	2	This is where the monetization comes into play.	-
+4430	6:10:45	And as an example, I have modified my Harley-Davidsons like an insane amount.	Pivot:digression	Proof:personal story	named person or brand	amused	curious	2	modified my Harley-Davidsons like an insane amount	-
+4431	6:10:52	One of my bikes, it's a Harley-Davidson Road King special.	Continue:add	Proof:personal story	named person or brand	matter-of-fact	curious	1	Road King special	-
+4432	6:10:54	And I have done so much to it, you wouldn't even recognize it as a Road King.	Continue:add	Proof:personal story	-	amused	amused	1	wouldn't even recognize it	-
+4433	6:10:59	Now, when I went to upgrade my exhaust pipe, for example, I watched probably a hundred different videos on YouTube on how to change the exhaust pipe.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	a hundred different videos on YouTube	-
+4434	6:11:07	I just wanted to have the knowledge.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	I just wanted to have the knowledge.	-
+4435	6:11:09	I wanted to see what kind of pipes that I should choose between, what the best one was for my model.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	what the best one was for my model	-
+4436	6:11:14	I consumed enough content to know exactly what to do.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	know exactly what to do	-
+4437	6:11:17	Now, if you know me, you know I'm not very mechanically inclined, like at all.	Reverse:twist	Aside:joke	-	amused	amused	2	not very mechanically inclined, like at all	-
+4438	6:11:21	And so in watching it, what it actually showed me was this is far too complicated and way too expensive of a vehicle for me to up.	Continue:explain	Proof:personal story	-	humble	amused	2	far too complicated	-
+4439	6:11:30	So what am I going to do?	Continue:add	Setup:rhetorical question	unanswered question	amused	curious	1	So what am I going to do?	-
+4440	6:11:32	I'm going to go to the Harley-Davidson dealership that put content out for free showing me how I could go about doing that.	Answer:answers own question	Proof:personal story	named person or brand	matter-of-fact	informed	2	put content out for free	-
+4441	6:11:38	And that's what I did.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	that's what I did	-
+4442	6:11:40	I ended up going and paying Harley to install the pipe.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	paying Harley to install the pipe	-
+4443	6:11:42	I didn't do it myself.	Continue:add	Proof:personal story	short punch line after a long one	matter-of-fact	informed	1	I didn't do it myself.	-
+4444	6:11:44	And so they gave me all the knowledge and then they sold the execution.	Answer:delivers a promise	Payoff:lesson	-	confident	informed	2	gave me all the knowledge and then they sold the execution	-
+4445	6:11:49	Another example is maybe you give away a framework that helps people land their first client.	Continue:example-of	Proof:example	direct you	calm teacher	informed	1	land their first client	-
+4446	6:11:53	The knowledge is free but the execution requires additional guidance templates.	Continue:explain	Contrast:before/after	-	calm teacher	informed	1	The knowledge is free but the execution	Contrast is free knowledge vs paid execution.
+4447	6:11:58	That is what you sell.	Continue:add	Payoff:conclusion	short punch line after a long one	confident	informed	2	That is what you sell.	-
+4448	6:12:00	The execution of the knowledge.	Continue:explain	Payoff:conclusion	-	confident	informed	1	The execution of the knowledge.	-
+4449	6:12:03	So the takeaway here is that the knowledge is free but you charge for the execution.	Callback:recap	Payoff:lesson	-	confident	informed	2	the knowledge is free but you charge	-
+4450	6:12:08	And now we're going to build your offer stack.	Pivot:new topic	Teach:framework name	-	calm teacher	informed	1	build your offer stack	-
+4451	6:12:10	A oneizefits-all approach definitely will not work.	Continue:explain	Claim:assertion	-	confident	informed	1	oneizefits-all approach definitely will not work	-
+4452	6:12:14	We need something that is custom and tailored to each of us and what we are providing to the marketplace.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	custom and tailored	-
+4453	6:12:21	Now, the best brands have multiple revenue streams.	Continue:add	Claim:generalization	-	matter-of-fact	informed	1	multiple revenue streams	-
+4454	6:12:25	But guess what?	Continue:add	Setup:rhetorical question	pattern break	amused	curious	2	But guess what?	-
+4455	6:12:25	They didn't start that way.	Reverse:reveal	Claim:assertion	short punch line after a long one	confident	surprised	2	They didn't start that way.	-
+4456	6:12:27	Start with one offer, refine it, and then begin to expand.	Continue:explain	Teach:step	rule of three or repetition	calm teacher	informed	2	Start with one offer, refine it	-
+4457	6:12:32	Don't start with five different offers.	Continue:add	Teach:warning	specific number	confident	informed	1	Don't start with five different offers.	-
+4458	6:12:33	You're going to confuse your audience.	Continue:explain	Stakes:cost of not acting	direct you	confident	informed	1	confuse your audience	-
+4459	6:12:35	Make it very simple.	Continue:add	Teach:tip	-	calm teacher	informed	1	Make it very simple.	-
+4460	6:12:35	Make it something you can track and something that you can refine over time before you go about expanding.	Continue:explain	Teach:tip	-	calm teacher	informed	1	something you can track	-
+4461	6:12:41	So, here's a simple offer progression.	Continue:add	Teach:framework name	-	calm teacher	informed	1	simple offer progression	-
+4462	6:12:43	One, you put out free content.	Continue:add	Teach:step	list counter	calm teacher	informed	1	you put out free content	-
+4463	6:12:45	This builds trust and awareness.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	builds trust and awareness	-
+4464	6:12:47	Two, create a lead magnet.	Continue:add	Teach:step	list counter	calm teacher	informed	1	create a lead magnet	-
+4465	6:12:49	Think miniourse, SOP, checklist, playbook.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	miniourse, SOP, checklist, playbook	-
+4466	6:12:52	This allows you to capture emails and phone numbers so that you're not just beholden to the algorithms of these platforms serving your content,	Continue:explain	Solution:benefit	-	calm teacher	informed	1	capture emails and phone numbers	-
+4467	6:12:59	but you have a direct line of access to your customers.	Continue:explain	Solution:benefit	-	calm teacher	informed	1	direct line of access	-
+4468	6:13:01	Number three is you have your low ticket offer.	Continue:add	Teach:step	list counter	calm teacher	informed	1	low ticket offer	-
+4469	6:13:03	This is usually somewhere between $10 and $100.	Continue:explain	Setup:definition	specific number	matter-of-fact	informed	1	between $10 and $100	-
+4470	6:13:05	Think ebooks, mini courses, or templates.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	ebooks, mini courses, or templates	-
+4471	6:13:07	And what this does is it removes the barrier of entry.	Continue:explain	Solution:benefit	-	calm teacher	informed	1	removes the barrier of entry	-
+4472	6:13:13	Number four is a mid-t offer.	Continue:add	Teach:step	list counter	calm teacher	informed	1	mid-t offer	-
+4473	6:13:16	Now, this is anywhere from $500 to $5,000.	Continue:explain	Setup:definition	specific number	matter-of-fact	informed	1	$500 to $5,000	-
+4474	6:13:18	I know that's a wide range,	Agree:concede	Aside:self-talk or meta	-	matter-of-fact	informed	1	I know that's a wide range	-
+4475	6:13:18	but it depends on what you're offering.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	depends on what you're offering	-
+4476	6:13:21	Think group coaching, memberships to your community, or even really in-depth courses.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	group coaching, memberships	-
+4477	6:13:25	These are for your highly committed buyers.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	highly committed buyers	-
+4478	6:13:27	And lastly, number five is your high ticket offer.	Continue:add	Teach:step	list counter	calm teacher	informed	1	high ticket offer	-
+4479	6:13:29	Think $10,000 plus.	Continue:explain	Setup:definition	specific number	matter-of-fact	wanting	2	$10,000 plus	-
+4480	6:13:31	This is your one-on-one consulting, your agency services, or any done for you service that you can provide.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	one-on-one consulting, your agency services	-
+4481	6:13:39	And these are your very high ROI clients.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	very high ROI clients	-
+4482	6:13:42	Most successful brands don't start with their high ticket offer first.	Continue:add	Claim:generalization	-	confident	informed	2	don't start with their high ticket offer first	-
+4483	6:13:46	They establish trust and build awareness before ever offering that to the marketplace.	Continue:explain	Claim:generalization	-	confident	informed	1	establish trust and build awareness	-
+4484	6:13:51	There are some unique scenarios where maybe you have demand before you ever start making public content.	Agree:concede	Claim:assertion	-	matter-of-fact	informed	1	some unique scenarios	-
+4485	6:13:56	But that is very very rare and the majority of you consuming this if you're in the early stages, you are not at that point yet.	Disagree:correct	Claim:assertion	direct you	confident	called out	2	you are not at that point yet	-
+4486	6:14:03	You need to build more trust with your audience and get more people to be aware of who you are and what you offer before bringing a high ticket offer into the marketplace.	Continue:explain	Teach:tip	-	calm teacher	informed	1	You need to build more trust	-
+4487	6:14:13	Next, we're going to let our content do the selling for us.	Pivot:new topic	Teach:framework name	-	calm teacher	informed	1	let our content do the selling	-
+4488	6:14:16	Sales should feel natural, not forced.	Continue:explain	Contrast:reframe	-	confident	informed	2	natural, not forced	-
+4489	6:14:19	People hate feeling sold to,	Continue:explain	Claim:generalization	-	confident	validated	2	People hate feeling sold to	-
+4490	6:14:22	but they love buying from someone they trust.	Reverse:twist	Contrast:expectation vs reality	-	confident	informed	2	they love buying from someone they trust	-
+4491	6:14:25	That's why your brand should bridge the gap between value and monetization.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	bridge the gap between value and monetization	-
+4492	6:14:30	So, how do we do this?	Continue:add	Setup:rhetorical question	unanswered question	calm teacher	curious	1	So, how do we do this?	-
+4493	6:14:32	Well, here is how you can let your content sell for you.	Answer:answers own question	Teach:framework name	tease of what's coming	calm teacher	informed	1	let your content sell for you	-
+4494	6:14:35	One, teach a valuable lesson and maybe end it with a soft CTA.	Continue:add	Teach:step	list counter	calm teacher	informed	1	end it with a soft CTA	-
+4495	6:14:41	Number two is share client success stories.	Continue:add	Teach:step	list counter	calm teacher	informed	1	share client success stories	-
+4496	6:14:44	Showcase how your offer helped them improve.	Continue:explain	Teach:tip	-	calm teacher	informed	1	how your offer helped them improve	-
+4497	6:14:46	Number three, document your process.	Continue:add	Teach:step	list counter	calm teacher	informed	1	document your process	-
+4498	6:14:48	Show the behind the scenes of what you do and what you offer.	Continue:explain	Teach:tip	-	calm teacher	informed	1	behind the scenes	-
+4499	6:14:53	Number four, address common objections.	Continue:add	Teach:step	list counter	calm teacher	informed	1	address common objections	-
+4500	6:14:55	Answer the unspoken concerns that are holding people back.	Continue:explain	Teach:tip	-	calm teacher	informed	1	unspoken concerns	-
+4501	6:14:57	Number five, use lead magnets to capture data.	Continue:add	Teach:step	list counter	calm teacher	informed	1	use lead magnets to capture data	-
+4502	6:15:02	Offer something valuable like a checklist, a playbook, a miniourse, or a full in-depth course in exchange for an email so that you have direct access to your customers.	Continue:explain	Teach:tip	-	calm teacher	informed	1	in exchange for an email	-
+4503	6:15:12	Here's an example.	Continue:add	Setup:context	-	calm teacher	curious	1	Here's an example.	-
+4504	6:15:14	Instead of saying, "Buy my ebook on personal branding," try, "I helped John go from 0 to 10k followers in 4 and 1/2 months using this exact strategy." If you want the full system, I break it down in my ebook.	Answer:delivers a promise	Contrast:old way vs new way	named person or brand; specific number	confident	informed	2	0 to 10k followers in 4 and 1/2 months	Sample copy (John case) inside the line.
+4505	6:15:23	There's a link in my bio.	Continue:add	Proof:example	-	matter-of-fact	informed	1	There's a link in my bio.	Part of the sample post copy, not a real CTA.
+4506	6:15:25	Do you see the difference there?	Continue:add	Setup:rhetorical question	direct you	calm teacher	curious	1	Do you see the difference there?	-
+4507	6:15:27	It's far more compelling if you share the results that you are getting for your clients and for your customers than if you're just encouraging people to go buy the book based on what it is.	Answer:answers own question	Payoff:lesson	-	confident	informed	2	far more compelling	-
+4508	6:15:35	And finally, I'm sure you've probably gotten this theme throughout.	Pivot:new topic	Aside:self-talk or meta	-	amused	amused	1	you've probably gotten this theme throughout	-
+4509	6:15:39	Play the long game.	Continue:add	Teach:framework name	-	confident	informed	2	Play the long game.	-
+4510	6:15:42	We want to monetize without losing trust.	Continue:explain	Claim:assertion	-	confident	informed	1	monetize without losing trust	-
+4511	6:15:45	A lot of people approach monetization backwards.	Continue:add	Problem:mistake	-	confident	called out	2	approach monetization backwards	-
+4512	6:15:48	They think about how to make money first, then build content to try and drive sales.	Continue:explain	Problem:mistake	-	calm teacher	called out	1	make money first	-
+4513	6:15:51	But the brands that actually win, they're not chasing short-term revenue.	Disagree:correct	Contrast:them vs us	-	confident	informed	2	the brands that actually win	-
+4514	6:15:55	They're building long-term trust.	Continue:add	Contrast:them vs us	-	confident	informed	2	building long-term trust	-
+4515	6:15:57	If you end up doing this right, your audience isn't going to just buy from you once.	Continue:add	Claim:prediction	-	confident	hopeful	1	isn't going to just buy from you once	-
+4516	6:16:02	They will keep coming back.	Escalate:sharper claim	Stakes:gain	short punch line after a long one	confident	hopeful	2	They will keep coming back.	-
+4517	6:16:03	And this is how you build a brand that doesn't just make money, it stands the test of time.	Escalate:raise stakes	Payoff:conclusion	-	confident	motivated	2	stands the test of time	-
+4518	6:16:08	So here is how we are going to execute this strategy.	Continue:add	Setup:context	tease of what's coming	calm teacher	curious	1	how we are going to execute this strategy	-
+4519	6:16:13	Number one is to deliver so much value that people feel guilty not buying.	Continue:add	Teach:step	list counter	confident	surprised	2	people feel guilty not buying	-
+4520	6:16:18	Instead of following what everyone else in the industry is doing, give away your best insights for free.	Continue:explain	Teach:tip	-	confident	informed	2	give away your best insights for free	-
+4521	6:16:24	Don't do the watered down version, not some teaser of what they can then go and purchase.	Continue:explain	Teach:warning	-	confident	informed	1	not some teaser	-
+4522	6:16:28	You want to give the actual frameworks, strategies, and knowledge that people would traditionally be paying for.	Continue:explain	Teach:tip	-	confident	informed	1	the actual frameworks, strategies, and knowledge	-
+4523	6:16:33	Ultimately, the reaction that we want to build within our audience is if this is what they're giving away for free, what the are they charging for?	Escalate:sharper claim	Payoff:conclusion	-	excited	motivated	2	what the are they charging for?	-
+4524a	6:16:40	When your free content drives real results, your audience isn't just going to be open to buying from you.	Continue:explain	Claim:prediction	-	confident	hopeful	2	open to buying from you	-
+4524b	6:16:40	they're going to feel compelled to buy from you.	Escalate:sharper claim	Claim:prediction	-	confident	motivated	2	feel compelled to buy from you	-
+4525	6:16:48	Number two is build a system where people continue to come back.	Continue:add	Teach:step	list counter	calm teacher	informed	1	people continue to come back	-
+4526	6:16:53	Create a recurring content format.	Continue:explain	Teach:tip	-	calm teacher	informed	1	recurring content format	-
+4527	6:16:55	I'm talking like challenges, weekly breakdowns, anything that gets your audience to keep returning.	Continue:example-of	Proof:example	-	calm teacher	informed	1	challenges, weekly breakdowns	-
+4528	6:16:59	You also want to make sure that your content is easy to find and easy to binge.	Continue:add	Teach:tip	-	calm teacher	informed	1	easy to find and easy to binge	-
+4529	6:17:02	Put together playlists.	Continue:add	Teach:tip	-	calm teacher	informed	1	Put together playlists.	-
+4530	6:17:05	Categorize it by topic.	Continue:add	Teach:tip	-	calm teacher	informed	1	Categorize it by topic.	-
+4531	6:17:08	Make sure it's easy for your audience to consume this highly valuable free content you're putting out.	Continue:explain	Teach:tip	-	calm teacher	informed	1	easy for your audience to consume	-
+4532	6:17:13	The goal is to focus on long-term retention.	Continue:explain	Claim:rule	-	calm teacher	informed	1	long-term retention	-
+4533	6:17:17	How can we keep people engaged over months, not just days?	Continue:add	Setup:rhetorical question	-	calm teacher	curious	1	months, not just days	-
+4534	6:17:19	Rather than thinking about a one-hit viral video, think more like Netflix, a series that you continue to come back to day after day, month after month.	Answer:answers own question	Contrast:old way vs new way	named person or brand	confident	informed	2	think more like Netflix	-
+4535	6:17:29	And number three, and this is the most important one, protect your reputation at all costs.	Continue:add	Teach:step	list counter; superlative	urgent	informed	3	protect your reputation at all costs	-
+4536	6:17:37	It is way harder to rebuild trust than it is to maintain trust.	Continue:explain	Claim:rule	-	confident	informed	2	way harder to rebuild trust	-
+4537	6:17:41	Every short-term cash grab that you do comes with a significant long-term cost.	Escalate:raise stakes	Stakes:cost of not acting	-	confident	anxious or FOMO	2	significant long-term cost	-
+4538	6:17:46	You need to be obsessive with who and what you pair your brand with because these are the associations that your audience is going to make when they hear of your brand.	Continue:explain	Teach:warning	-	urgent	informed	2	obsessive with who and what you pair	-
+4539	6:17:58	A great question that I would encourage you to ask yourself before you make any moves for a monetization play are, will this increase trust with my audience or decrease trust?	Continue:add	Teach:tip	direct you	calm teacher	informed	1	increase trust with my audience or decrease	-
+4540	6:18:07	Will this make my audience trust me more or trust me less?	Continue:explain	Teach:tip	rule of three or repetition	calm teacher	informed	1	trust me more or trust me less?	-
+4541	6:18:12	And if the answer is that it's less, I promise you it is not worth it.	Judge:verdict	Payoff:conclusion	-	sincere	informed	2	I promise you it is not worth it	-
+4542	6:18:19	Period.	Escalate:sharper claim	Payoff:conclusion	short punch line after a long one	defiant	informed	3	Period.	-
+4543	6:18:19	To summarize, obviously monetization is extremely important.	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	To summarize	-
+4544	6:18:20	We have to make money in order to pay our bills, in order to be able to fund projects like this, for example.	Continue:explain	Claim:assertion	-	sincere	validated	1	fund projects like this	-
+4545	6:18:25	But the reality is is if you try to make that play too early, you're going to burn your audience and degrade trust.	Disagree:correct	Stakes:cost of not acting	-	confident	anxious or FOMO	2	burn your audience and degrade trust	-
+4546	6:18:31	You need to make sure that you establish immense amount of trust before you start monetizing your audience.	Continue:explain	Teach:tip	-	confident	informed	2	establish immense amount of trust	-
+4547	6:18:36	This is going to make that monetization season, that play, so much easier for you and will allow you to continue to monetize down the road.	Continue:add	Stakes:gain	-	confident	hopeful	1	so much easier for you	-
+4548	6:18:48	The ones who are trying to make a short-term cash grab, what they're doing is feeding themselves today,	Continue:example-of	Contrast:them vs us	-	confident	informed	2	feeding themselves today	-
+4549	6:18:52	but what they don't realize is they're making it difficult to feed themselves tomorrow.	Reverse:twist	Stakes:cost of not acting	-	confident	anxious or FOMO	2	difficult to feed themselves tomorrow	-
+4550	6:18:55	What you want to do is build a brand that allows you to continue to feed yourself day after day after day.	Continue:add	Teach:tip	rule of three or repetition	confident	motivated	2	day after day after day	-
+4551	6:19:02	But this only comes when you establish trust first.	Continue:add	Payoff:lesson	-	confident	informed	2	establish trust first	-
+4552	6:19:07	All right, that is exactly what I would do if I were building a brand from scratch.	Pivot:zoom out	Payoff:conclusion	-	confident	informed	2	exactly what I would do	End of course content; outro begins.
+4553	6:19:13	I hope you got a lot of value out of this and I hope you plan on taking action.	Continue:add	Connect:care or values	-	sincere	motivated	1	I hope you plan on taking action	-
+4554	6:19:16	So, in the spirit of taking action, please make sure that you download all the playbooks that we've given you throughout this entire course.	Pivot:to CTA	CTA:link	-	sincere	motivated	2	download all the playbooks	-
+4555	6:19:25	It is my only goal that you not only consume this,	Continue:explain	Connect:care or values	-	sincere	motivated	2	my only goal	-
+4556	6:19:28	but that you actually take action.	Continue:add	Connect:care or values	-	sincere	motivated	2	you actually take action	-
+4557	6:19:30	That's what makes this whole time that you've invested worth it.	Continue:explain	Claim:assertion	-	sincere	motivated	1	makes this whole time that you've invested worth it	-
+4558	6:19:32	It's pretty wild how much we were able to cover.	Judge:praise	Aside:self-talk or meta	-	awed	impressed	1	pretty wild how much we were able to cover	-
+4559	6:19:35	So, here's a quick refresher to remind you of every little thing that we went through.	Callback:recap	Setup:context	tease of what's coming	calm teacher	informed	1	quick refresher	-
+4560	6:19:40	First, we started with what brand is and isn't.	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	what brand is and isn't	-
+4561	6:19:42	Then, we went to defining your brand, then positioning your brand.	Continue:add	Payoff:conclusion	-	matter-of-fact	informed	1	defining your brand, then positioning	-
+4562	6:19:46	Then, we went to picking your topics, choosing your content medium, choosing the right platforms, determining your posting cadence, utilizing storytelling in your content, having your community drive your content.	Continue:add	Payoff:conclusion	rule of three or repetition	matter-of-fact	informed	1	picking your topics, choosing your content medium	-
+4563	6:19:57	Then we went to scaling your content, creating space for experimentation with content hackathons, why your team is everything, defining your needs before hiring, streamlining your hiring process, hiring for culture, training for skills, starting lean, growing intentionally, full-time employees versus contractors and agencies, onboarding your team properly, developing and retaining your high performing team.	Continue:add	Payoff:conclusion	rule of three or repetition	matter-of-fact	informed	1	why your team is everything	-
+4564	6:20:16	Building a strong team culture, building trust before you transact. defining your monetization model, sharing the knowledge, selling the execution, building your offer stack, letting your content do the selling, tracking and scaling, and last but not least, playing the long game.	Continue:add	Payoff:conclusion	-	matter-of-fact	informed	1	last but not least, playing the long game	-
+4565	6:20:30	Now, like I said, it's your turn to execute.	Callback:repeats a phrase	CTA:soft CTA	-	confident	motivated	2	it's your turn to execute	-
+4566a	6:20:32	But for some of you, you may look at this entire course and be like, "Holy this is way too much for me and my team to be able to execute alone."	Continue:add	Viewer voice:voices an objection	-	empathetic	validated	2	way too much for me and my team	-
+4566b	6:20:32	And that's where my team, Rston, is here to help.	Pivot:to offer or sponsor	Solution:reveal	named person or brand	confident	wanting	2	my team, Rston, is here to help	Caption "Rston" is likely Ralston.
+4567	6:20:43	We provide the direction and guidance along the way to help you take this plan and build a strategy that drives real results and leads to actual brand scale.	Continue:explain	Solution:how it works	-	confident	wanting	1	drives real results	-
+4568	6:20:50	And so if you are interested in potentially partnering with us, you can go to caleb rston.com, hit the application button, and see if you qualify to be one of our partners.	Continue:add	CTA:link	named person or brand	confident	wanting	2	hit the application button	-
+4569	6:21:01	We would be incredibly stoked to partner with you and help you scale your brand.	Continue:add	Connect:care or values	-	excited	wanting	1	incredibly stoked to partner with you	-
+4570	6:21:04	Now, the reality is is the majority of you watching this, we will never have the opportunity to partner with.	Reverse:twist	Viewer voice:empathy	-	sincere	validated	1	we will never have the opportunity	-
+4571	6:21:10	And that's okay.	Agree:confirm	Viewer voice:permission	short punch line after a long one	sincere	relieved	1	And that's okay.	-
+4572	6:21:10	That's why we made this course completely free for you.	Continue:explain	Solution:price or free or access	-	sincere	validated	2	completely free for you	-
+4573	6:21:15	My goal is to help you, whether we ever work together or not, scale your brand and see the results and create the life and the company and the business and whatever you're trying to build that you have dreamed of.	Continue:explain	Connect:care or values	-	sincere	moved	2	whether we ever work together or not	-
+4574	6:21:27	If you got value out of it, consider maybe sending it to your team on Slack or texting it to a friend that you know is trying to build their brand.	Pivot:to CTA	CTA:share	named person or brand	sincere	motivated	2	sending it to your team on Slack	-
+4575	6:21:34	It's free and available for anyone.	Continue:explain	Solution:price or free or access	-	sincere	informed	1	free and available for anyone	-
+4576	6:21:36	Share it with anyone you think would get value out of it.	Continue:add	CTA:share	-	sincere	motivated	1	Share it with anyone	-
+4577	6:21:38	And last but not least, if you made it this far, thank you.	Pivot:new topic	Connect:gratitude	-	sincere	moved	2	if you made it this far, thank you	-
+4578	6:21:42	My team and I put an incredible amount of effort into this project and it's just our second video that we've put out and I can't tell you how much your attention means to me.	Continue:explain	Connect:personal backstory	-	vulnerable	moved	2	just our second video	-
+4579	6:21:50	I know this was a very long piece of content here.	Continue:add	Aside:self-talk or meta	-	humble	amused	1	a very long piece of content	-
+4580	6:21:55	And so you dedicating your time, there's a lot of different things that you could spend your time on.	Continue:add	Connect:gratitude	-	sincere	moved	1	you dedicating your time	-
+4581	6:22:02	And the fact that you spent it here with me, I'll never be able to explain to you how much that means.	Escalate:sharper claim	Connect:gratitude	-	sincere	moved	2	I'll never be able to explain	-
+4582	6:22:08	So, I just want to say from the bottom of my heart, thank you.	Continue:add	Connect:gratitude	-	sincere	moved	3	from the bottom of my heart, thank you	-
+4583	6:22:12	Thank you for paying attention, for consuming, and thank you for taking action on this.	Continue:add	Connect:gratitude	rule of three or repetition	sincere	moved	2	thank you for taking action	-
+4584	6:22:15	Please let me know how it goes.	Continue:add	CTA:comment	-	sincere	motivated	1	Please let me know how it goes.	-
+4585	6:22:17	Keep me updated.	Continue:add	CTA:comment	-	sincere	motivated	1	Keep me updated.	-
+4586	6:22:17	I want to hear about how your brand is scaling.	Continue:explain	Connect:care or values	-	sincere	motivated	1	I want to hear about how your brand is scaling	-
+4587	6:22:20	And with that, that is how to build a brand.	Callback:returns to the hook	Connect:sign-off	signature phrase or ritual	sincere	informed	2	that is how to build a brand	-
+4588	6:22:25	Thank you so much.	Continue:add	Connect:sign-off	-	sincere	moved	1	Thank you so much.	-

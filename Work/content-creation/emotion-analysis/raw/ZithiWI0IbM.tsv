@@ -1,0 +1,15 @@
+1a	00:00	I was talking to someone I met on on the internet who just randomly dm me	Start:-	Hook:story drop-in	-	matter-of-fact	curious	2	someone I met on on the internet	Split from unpunctuated caption line 1.
+1b	00:00	he worked at mcdonald's	Continue:add	Setup:scene	named person or brand	matter-of-fact	curious	1	he worked at mcdonald's	-
+1c	00:00	he saved up enough money to go buy a rental property	Continue:add	Setup:scene	-	matter-of-fact	curious	1	saved up enough money	-
+1d	00:00	he's like i think 22 23	Continue:add	Setup:scene	specific number	matter-of-fact	informed	1	i think 22 23	-
+1e	00:00	had been working there for five or six years	Continue:add	Setup:scene	specific number	matter-of-fact	informed	1	five or six years	-
+1f	00:00	and he was like should i go should i go and basically dump all this money buying this rental property	Continue:add	Setup:scene	unanswered question	matter-of-fact	curious	2	dump all this money	-
+1g	00:00	or should i go and build you know an app a piece of software	Continue:add	Setup:scene	unanswered question	matter-of-fact	curious	2	build you know an app	-
+1h	00:00	and i was like you can build like a small tiny business that like you know	Answer:closes a question	Claim:assertion	direct you	confident	hopeful	2	you can build like a small tiny business	-
+1i	00:00	with token costs stuff like that we're talking 200 a month	Continue:explain	Proof:number	specific number	matter-of-fact	informed	1	we're talking 200 a month	-
+1j	00:00	and you know like not financial advice or whatever	Pivot:digression	Aside:self-talk or meta	-	humble	amused	1	not financial advice or whatever	Disclaimer aside.
+1k	00:00	but like putting all your money into this one rental property i think we're wired to think like well real estate is safe right	Pivot:back to main topic	Problem:status quo	-	skeptical	called out	2	we're wired to think	Voices the common belief that real estate is safe, to push against it.
+1l	00:00	and and it's not going anywhere.	Continue:add	Problem:status quo	-	skeptical	called out	1	it's not going anywhere	Still voicing the belief, not the creator's own view.
+2	00:56	And these things are like, you see tweets of like, Sass is dead.	Continue:add	Viewer voice:voices an objection	direct you	skeptical	doubtful	2	Sass is dead	-
+3	00:59	And you know, Anthropic's gonna eat your lunch or whatever it is.	Continue:add	Viewer voice:voices an objection	named person or brand	sarcastic	anxious or FOMO	2	Anthropic's gonna eat your lunch	-
+4	01:04	And I was like, just before you dump all your money, go and build a few tiny automated businesses.	Disagree:rebut	Payoff:lesson	direct you	confident	motivated	3	go and build a few tiny automated businesses	Also answers the should-I question from lines 1f-1g.

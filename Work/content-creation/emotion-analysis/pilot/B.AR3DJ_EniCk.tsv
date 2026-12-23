@@ -1,0 +1,140 @@
+1	00:00	This video is sponsored by Amazon.	Start:-	Solution:sponsor read	named person or brand	matter-of-fact	informed	1	sponsored by Amazon	Sponsor disclosure, not a full read.
+2	00:00	Listen, I've always thought that tablets had a bit of an identity crisis.	Pivot:new topic	Hook:contrarian	-	confident	curious	3	tablets had a bit of an identity crisis	-
+3	00:05	We all have our phones, right?	Continue:explain	Setup:context	-	matter-of-fact	validated	1	We all have our phones, right?	-
+4	00:05	We have our laptops, and somehow, when you think about it, tablets are supposed to live somewhere in between.	Continue:add	Setup:context	-	matter-of-fact	informed	1	supposed to live somewhere in between	-
+5	00:13	But just like Android phones, when you think about it, Android tablets open up a whole new world of proper computing.	Disagree:rebut	Claim:assertion	named person or brand	confident	hopeful	2	a whole new world of proper computing	-
+6	00:23	And this this right here is Amazon's response to that.	Continue:add	Solution:reveal	named person or brand	excited	curious	2	Amazon's response to that	-
+7	00:28	Amazon is bringing its own approach to the table with the new Amazon Alexa Tablet 12 Pro.	Continue:explain	Solution:reveal	named person or brand	matter-of-fact	informed	1	the new Amazon Alexa Tablet 12 Pro	-
+8	00:34	And this is very much the fastest tablet Amazon has ever made.	Escalate:sharper claim	Claim:assertion	superlative	confident	impressed	2	the fastest tablet Amazon has ever made	-
+9	00:39	It comes from Panos Panay's team at Amazon, which is the same guy who was responsible at Microsoft for the Surface for years, actually.	Continue:add	Setup:credential	named person or brand	matter-of-fact	impressed	1	responsible at Microsoft for the Surface	-
+10	00:48	This is an all-new lineup with all-new hardware.	Continue:add	Solution:feature	rule of three or repetition	matter-of-fact	informed	1	all-new lineup with all-new hardware	-
+11	00:52	So you kind of know that the hardware was going to be like a big focus.	Continue:explain	Setup:context	direct "you"	matter-of-fact	informed	1	going to be like a big focus	-
+12	00:52	But that's not really what caught my attention after using it for a few days.	Reverse:twist	Hook:curiosity gap	open loop	confident	curious	3	that's not really what caught my attention	-
+13	01:00	It's actually how many things Amazon is trying to make this thing do.	Answer:closes a question	Contrast:reframe	delayed reveal	confident	curious	2	how many things Amazon is trying	Starts exactly at 01:00, the edge of the hook window.
+14	01:22	Actually, I unboxed this like a like a week ago, and I have been using it ever since, especially for things like keeping up with my server.	Pivot:zoom in	Proof:personal story	-	matter-of-fact	informed	1	I have been using it ever since	-
+15	01:39	It's pretty cool.	Judge:praise	Aside:demo reaction	-	excited	informed	1	It's pretty cool.	-
+16	01:39	As you guys can see, I'm like using the Unify app and just like making sure that my network and and everything is working properly.	Continue:explain	Proof:demo	named person or brand; direct "you"	matter-of-fact	informed	1	I'm like using the Unify app	-
+17	01:45	This is literally like my little server tablet, especially because with File Manager Plus, which man, Android file system is so much better than the competition.	Continue:add	Proof:personal story	named person or brand	excited	informed	2	so much better than the competition	-
+18	01:54	But with a proper file management system, I am literally connected to the at the office.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	I am literally connected	"But" here resumes after an interjection, not a real turn.
+19	02:01	Look at this and I can take a look at all the stuff I kind of need to take a look while I'm not at the office.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	while I'm not at the office	-
+20	02:06	Sadly, I wasn't able to make it to the New York release.	Pivot:digression	Connect:personal backstory	-	sincere	informed	1	make it to the New York release	-
+21	02:06	I had to send Jan for that because I had personal stuff to take care of like this this thing right here.	Continue:explain	Connect:personal backstory	named person or brand	sincere	informed	1	I had to send Jan for that	"this thing right here" points at something on screen not in the transcript.
+22	02:14	But anyways, I'm very happy that now this is kind of my home tablet for networking stuff and work.	Pivot:back to main topic	Claim:assertion	-	excited	informed	1	this is kind of my home tablet	-
+23	02:21	Okay, look, right out of the box, there's actually a lot I'm enjoying here.	Pivot:new topic	Claim:assertion	tease of what's coming	confident	curious	1	there's actually a lot I'm enjoying here	-
+24	02:25	Starting with this 12-in display, it's an aluminum body, very well crafted, and it's only 6.5 mm thin.	Continue:example-of	Solution:feature	specific number; rule of three or repetition	matter-of-fact	informed	1	it's only 6.5 mm thin	-
+25	02:33	Plus, you add the keyboard and the pen and it starts looking more like a little computer than a tablet, which I really enjoy.	Continue:add	Solution:benefit	-	excited	wanting	1	more like a little computer than a tablet	-
+26	02:40	And going back to the display, well, you guys will realize that this has a nano matte display.	Callback:repeats a phrase	Solution:feature	direct "you"	matter-of-fact	informed	1	this has a nano matte display	Returns to the display from line 24.
+27	02:45	At least my unit has one.	Agree:concede	Setup:context	-	matter-of-fact	informed	1	At least my unit has one.	-
+28	02:45	And if you guys have been watching the channel, you guys know that I enjoy these type of matte displays.	Continue:add	Connect:personal backstory	direct "you"	sincere	validated	1	if you guys have been watching the channel	-
+29	02:52	Instead of a coating on top, Amazon etches the texture at the pixel level.	Pivot:back to main topic	Solution:how it works	named person or brand	matter-of-fact	informed	1	etches the texture at the pixel level	-
+30	02:58	So technically, you get less glare, deeper blacks, more accurate colors, and text that almost looks printed on the glass.	Continue:explain	Solution:benefit	rule of three or repetition	confident	impressed	2	text that almost looks printed on the glass	-
+31	03:06	And you will notice it.	Continue:add	Claim:prediction	direct "you"	confident	impressed	2	And you will notice it.	-
+32	03:06	You will notice it.	Continue:add	Claim:prediction	rule of three or repetition; direct "you"	confident	impressed	2	You will notice it.	Exact repeat of the line before, for emphasis.
+33	03:06	It's also got 280 pixels per inch, 120 Hz display.	Continue:add	Solution:feature	specific number	matter-of-fact	informed	1	280 pixels per inch, 120 Hz display	-
+34	03:14	Yeah, pretty nice with a 3x2 aspect ratio, making it obviously great for like reading, multitasking with multiple windows, which is what I've been doing with this, or getting work done with a keyboard, which I'll talk about in a bit.	Continue:add	Solution:benefit	tease of what's coming; specific number	matter-of-fact	informed	1	which I'll talk about in a bit	-
+35	03:28	Plus, I really like the fact that look, when you have all your apps, okay, properly set up within landscape mode, right?	Continue:add	Solution:feature	direct "you"	sincere	informed	1	properly set up within landscape mode	-
+36	03:35	And you actually take the tablet and you rotate it, the same layout pretty much stays.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	the same layout pretty much stays	-
+37	03:42	I really like that.	Judge:praise	Aside:demo reaction	-	sincere	informed	1	I really like that.	-
+38	03:42	It's like I always have the same workflow out of the box no matter what.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	the same workflow out of the box	-
+39	03:50	Honestly, I just I just love Android.	Judge:praise	Connect:care or values	-	sincere	validated	1	I just I just love Android	-
+40	03:50	Now, obviously Amazon, they know a thing or two about e-readers.	Pivot:new topic	Setup:context	named person or brand	confident	informed	1	they know a thing or two about e-readers	-
+41	03:56	I'm sure you guys know about that.	Agree:confirm	Aside:self-talk or meta	direct "you"	matter-of-fact	validated	1	I'm sure you guys know about that	-
+42	03:56	When you open Kindle, the whole screen kind of transforms with it.	Continue:explain	Solution:feature	named person or brand	matter-of-fact	informed	1	the whole screen kind of transforms with it	-
+43	04:02	So you got this entire Kindle animation right in front of you.	Continue:explain	Solution:feature	direct "you"	excited	impressed	1	this entire Kindle animation	-
+44	04:05	You see that?	Continue:add	Aside:demo reaction	direct "you"; participation	excited	curious	2	You see that?	-
+45	04:05	Check this up.	Continue:add	Aside:demo reaction	participation	excited	curious	1	Check this up.	-
+46	04:05	Let me click on it again.	Continue:add	Proof:demo	-	excited	curious	1	Let me click on it again.	-
+47	04:05	Bam.	Continue:add	Aside:demo reaction	pattern break	excited	amused	2	Bam.	-
+48	04:10	That is so freaking cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	That is so freaking cool.	-
+49	04:10	And the matte display just helps a lot like a ton.	Continue:add	Solution:benefit	-	excited	informed	1	helps a lot like a ton	-
+50	04:16	It is incredible really.	Escalate:sharper claim	Claim:assertion	-	awed	impressed	2	It is incredible really.	-
+51	04:16	With the Nano matte display it almost starts feeling like this giant Kindle and and the pen makes a lot of sense here when you think about it because you can highlight, underline, leave sticky notes and it all syncs to your Kindle library and Kindle Scribe.	Continue:explain	Solution:benefit	rule of three or repetition; named person or brand	matter-of-fact	wanting	1	highlight, underline, leave sticky notes	-
+52	04:33	Dynamic tab brings together Prime Video, Kindle, Audible, Amazon Music and Amazon Luna based on what you're actually into.	Pivot:new topic	Solution:feature	named person or brand	matter-of-fact	informed	1	Dynamic tab brings together Prime Video	-
+53	04:42	This I find kind of really nice because I'm a big Amazon Prime guy.	Judge:praise	Connect:personal backstory	-	sincere	informed	1	I'm a big Amazon Prime guy	-
+54	04:47	I'm really into their platform.	Continue:add	Connect:personal backstory	-	sincere	informed	1	I'm really into their platform.	-
+55	04:47	So, for me this is definitely like a big feature.	Judge:verdict	Payoff:conclusion	-	confident	informed	1	definitely like a big feature	-
+56	04:52	Now, Amazon obviously they want you to use this to work on it.	Pivot:new topic	Setup:context	direct "you"	matter-of-fact	informed	1	they want you to use this to work	-
+57	04:57	You guys know me, right?	Pivot:zoom in	Connect:personal backstory	direct "you"	sincere	validated	1	You guys know me, right?	-
+58	04:57	I am primarily an Android user.	Continue:explain	Setup:credential	-	confident	informed	1	I am primarily an Android user	-
+59	04:57	I know what I need.	Continue:add	Setup:credential	rule of three or repetition	confident	informed	1	I know what I need.	-
+60	05:02	I know what I like and I know how to use this to make it work for me.	Continue:add	Setup:credential	rule of three or repetition	confident	informed	2	I know how to use this	-
+61	05:07	For example, I have WireGuard to connect to my network at the office from anywhere really.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	I have WireGuard to connect to my network	-
+62	05:12	I also have File Manager Plus which to me is the best file manager for Android.	Continue:add	Proof:example	superlative; named person or brand	confident	informed	1	the best file manager for Android	-
+63	05:18	I use it to connect to my servers so I can sort footage, assets, photos and whatnot.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	sort footage, assets, photos and whatnot	-
+64	05:24	I also have this app that allows me to send like files, send texts, send photos from any device and vice versa.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	send like files, send texts, send photos	-
+65	05:31	It's actually pretty cool.	Judge:praise	Aside:demo reaction	-	excited	informed	1	It's actually pretty cool.	Throwaway praise with no demo on screen; tagged Aside:demo reaction as the closest fit.
+66	05:31	And so having the Pro keyboard snap on magnetically with that in mind makes all of this like a great addition to my workflow.	Pivot:new topic	Solution:benefit	-	confident	wanting	1	a great addition to my workflow	-
+67	05:39	And the keyboard has like no Bluetooth, no pairing, no setup required.	Continue:explain	Solution:feature	rule of three or repetition	confident	relieved	2	no Bluetooth, no pairing, no setup required	-
+68	05:46	Plus it's almost like a full-sized keyboard with a trackpad.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	almost like a full-sized keyboard with a trackpad	-
+69	05:46	It genuinely makes me feel like I can carry this anywhere I go without me being glued to a laptop.	Continue:add	Solution:benefit	-	sincere	wanting	2	without me being glued to a laptop	-
+70	05:55	And check this up.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	excited	curious	2	And check this up.	-
+71	05:55	Parsec.	Answer:delivers a promise	Solution:reveal	named person or brand; short punch line after a long one	excited	curious	2	Parsec.	-
+72	05:59	I can literally use Parsec to connect to any machine I need to operate within our network.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	connect to any machine I need to operate	-
+73	06:06	It's amazing.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	It's amazing.	-
+74	06:06	So, if I need to edit in DaVinci, right?	Continue:example-of	Setup:context	named person or brand	matter-of-fact	informed	1	if I need to edit in DaVinci	-
+75	06:06	With like saved footage I transfer from my phone to the tablet using WireGuard and then File Manager Plus, I can quickly hop on a machine and literally edit from there.	Continue:explain	Proof:example	named person or brand	matter-of-fact	impressed	1	quickly hop on a machine and literally edit	-
+76	06:21	For emails, writing, planning, this is way more than enough.	Continue:add	Claim:assertion	rule of three or repetition	confident	informed	1	this is way more than enough	-
+77	06:25	It really is.	Agree:confirm	Claim:assertion	-	confident	informed	1	It really is.	-
+78	06:25	Plus, unlike previous models, you've got access to the full Google Play Store.	Continue:add	Solution:feature	named person or brand	matter-of-fact	informed	1	access to the full Google Play Store	-
+79	06:32	So, that's nice.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	So, that's nice.	-
+80	06:32	It actually just opens up a whole new world of possibilities.	Callback:repeats a phrase	Solution:benefit	-	excited	hopeful	2	opens up a whole new world of possibilities	Echoes "a whole new world" from line 5.
+81	06:36	I feel like this very much needed that.	Judge:verdict	Claim:assertion	-	sincere	validated	1	this very much needed that	-
+82	06:36	And for taking notes, I mean, there's the Pro Pen, right?	Pivot:new topic	Solution:feature	named person or brand	matter-of-fact	informed	1	there's the Pro Pen, right?	-
+83	06:43	With 4,096 levels of pressure sensitivity, tilt detection, and it docks magnetically to charge, which is good because I would lose this thing immediately.	Continue:explain	Solution:feature	specific number	amused	amused	2	I would lose this thing immediately	-
+84	06:51	However, there's like this app they have.	Disagree:rebut	Solution:reveal	open loop	matter-of-fact	curious	1	there's like this app they have	-
+85	06:57	It's called Find My Pen, which allows for the pen to beep in order for you to find it.	Answer:delivers a promise	Solution:how it works	named person or brand	matter-of-fact	informed	1	It's called Find My Pen	-
+86	07:04	It's actually pretty cool.	Judge:praise	Aside:demo reaction	-	excited	informed	1	It's actually pretty cool.	-
+87	07:04	And Amazon says that the 12 Pro has nearly three times faster CPU and nine times faster GPU performance than the previous generation.	Pivot:new topic	Claim:assertion	specific number; superlative	matter-of-fact	impressed	2	nine times faster GPU performance	-
+88	07:13	And for the most part, that performance, well, comes through in everyday use.	Agree:confirm	Proof:personal story	-	matter-of-fact	informed	1	comes through in everyday use	-
+89	07:19	I'd say the experience generally feels fluid, although I will say there are still a few areas in the UI that I'd love to see refined for a more consistent experience across the board.	Judge:criticize	Claim:assertion	-	sincere	informed	2	I'd love to see refined	Unsplit turn inside the line at "although" (praise then criticism).
+90	07:28	It's a really promising start though, and I'm interested to see how the experience continues to evolve with future software updates.	Judge:verdict	Claim:prediction	-	sincere	hopeful	1	It's a really promising start though	-
+91	07:37	Listen, desktop mode, this is so freaking cool.	Pivot:new topic	Re-hook:best part coming	pattern break	excited	curious	2	desktop mode, this is so freaking cool	-
+92	07:42	This is what makes this thing feel like a little computer with all the apps that you can open and all the windows you can open within this same screen.	Continue:explain	Solution:benefit	-	excited	wanting	1	feel like a little computer	-
+93	07:51	Also, with the keyboard folded, as you guys can see, I'm clicking and clacking on the keyboard and nothing's happening, so that works really well.	Continue:add	Proof:demo	direct "you"	matter-of-fact	informed	1	clicking and clacking on the keyboard	-
+94	07:58	And desktop mode works really well if we flip this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	desktop mode works really well	-
+95	07:58	You see?	Continue:add	Aside:demo reaction	direct "you"; participation	excited	curious	1	You see?	-
+96	07:58	That's pretty freaking nice.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	That's pretty freaking nice.	-
+97	08:03	Now, very important, okay, disclaimer, this is not a review.	Pivot:digression	Contrast:reframe	pattern break	sincere	informed	2	disclaimer, this is not a review	-
+98	08:03	This is an overview of this device and what it's capable of doing.	Continue:explain	Contrast:reframe	-	matter-of-fact	informed	1	This is an overview of this device	-
+99	08:10	I would still have to spend quite a lot of time with it in order for me to like deliver a proper review.	Continue:explain	Connect:care or values	-	humble	informed	1	deliver a proper review	-
+100	08:16	If that's something that you guys want, let me know.	Pivot:to CTA	CTA:comment	direct "you"	sincere	motivated	1	let me know	-
+101	08:16	This looks very promising and I feel like it could just be the tablet for the house, especially for the tinkering I like doing with servers and stuff.	Pivot:back to main topic	Claim:prediction	-	sincere	hopeful	1	the tablet for the house	-
+102	08:25	Okay, so this guys, it's called the Alexa tablet for a reason.	Pivot:new topic	Setup:context	open loop	confident	curious	2	it's called the Alexa tablet for a reason	-
+103	08:32	And that reason is because well, Alexa Plus is now embedded into the tablet itself instead of being a separate app.	Answer:closes a question	Solution:reveal	named person or brand	matter-of-fact	informed	1	Alexa Plus is now embedded into the tablet	-
+104	08:40	Alexa Plus can actually understand what's on your screen when you ask it for help.	Continue:add	Solution:feature	direct "you"	confident	impressed	2	understand what's on your screen	-
+105	08:46	You know what?	Pivot:zoom in	Aside:self-talk or meta	pattern break	excited	curious	1	You know what?	-
+106	08:46	Let me actually show you a proper demo.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct "you"	excited	curious	2	Let me actually show you a proper demo	-
+107	08:46	Can you summarize the article?	Answer:delivers a promise	Proof:demo	-	matter-of-fact	curious	1	Can you summarize the article?	Spoken to Alexa inside the demo, not to the viewer.
+108	08:50	Micron stock was trading at $878.84 down about 5.6% that day.	Continue:explain	Proof:demo	specific number; named person or brand	matter-of-fact	informed	1	Micron stock was trading at $878.84	Demo dialogue; likely Alexa's answer.
+109	08:57	So there's a possibility that the stock goes up because of this buyback.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	the stock goes up because of this buyback	Demo dialogue; likely the creator's follow-up to Alexa.
+110	09:01	You're right.	Agree:confirm	Proof:demo	-	matter-of-fact	informed	1	You're right.	Demo dialogue; Alexa's reply.
+111	09:01	That's a real possibility.	Agree:confirm	Proof:demo	-	matter-of-fact	informed	1	That's a real possibility.	Demo dialogue; Alexa's reply.
+112	09:01	A buyback can lift a stock by shrinking the share count, boosting earnings per share.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	boosting earnings per share	Demo dialogue; Alexa's reply.
+113	09:07	It's cool because like I didn't have to explain what I was reading or copy paste or anything like that.	Judge:praise	Solution:benefit	-	excited	impressed	2	I didn't have to explain	-
+114	09:12	It already had the context when I asked it as long as on screen intelligence is enabled and Alexa is engaged.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	It already had the context	-
+115	09:19	And from there, you can keep talking to Alexa without repeating the wake word.	Continue:add	Solution:feature	direct "you"	matter-of-fact	informed	1	without repeating the wake word	-
+116	09:24	And it's cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	And it's cool.	-
+117	09:24	It's not confusing at all because an on screen indicator will let you know that Alexa is kind of with you and she's taking a look at what's going on on your screen.	Continue:explain	Solution:how it works	direct "you"	matter-of-fact	relieved	1	It's not confusing at all	-
+118	09:33	This is what Amazon means when they say that they're trying to make this tablet more personal.	Judge:verdict	Payoff:conclusion	named person or brand	matter-of-fact	informed	1	trying to make this tablet more personal	-
+119	09:41	Listen, I know we've been doing lots of workflows that primarily target working,	Callback:recap	Setup:context	-	sincere	validated	1	we've been doing lots of workflows	-
+120	09:41	but at the end of the day when you think about it, well, this is a tablet.	Reverse:twist	Contrast:reframe	-	confident	validated	2	at the end of the day	-
+121	09:49	Sometimes you just want to like take up the keyboard, throw on a show and enjoy that 12 inch display.	Continue:explain	Viewer voice:empathy	direct "you"	empathetic	validated	1	Sometimes you just want to	-
+122	09:54	That's like absolutely normal.	Agree:confirm	Viewer voice:permission	-	empathetic	validated	2	That's like absolutely normal.	-
+123	09:54	You can also jump into a game on Amazon Luna and with quad speakers and that 120 Hz screen, it's just a really nice way to chill on a sofa.	Continue:add	Solution:benefit	named person or brand; specific number	matter-of-fact	wanting	1	a really nice way to chill	-
+124	10:03	Battery life, I feel like it's super hard to judge with an overview.	Pivot:new topic	Setup:context	-	humble	informed	1	super hard to judge with an overview	-
+125	10:16	This does have a 9,000 milliamp hour battery rated up to 16 hours of video playback.	Continue:add	Solution:feature	specific number	matter-of-fact	informed	1	rated up to 16 hours of video playback	-
+126	10:25	So far with more or less the workflow I have, you know, work and some video consumption, I get about 12-ish hours of battery life.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	I get about 12-ish hours of battery life	-
+127	10:34	This is how I personally use my tablets and devices,	Continue:explain	Setup:context	-	humble	informed	1	how I personally use my tablets	-
+128	10:34	but obviously usage will differ from person to person,	Agree:concede	Claim:generalization	-	humble	informed	1	usage will differ from person to person	-
+129	10:34	but at least I guess it gives you more or less a baseline of what you can expect, right?	Disagree:rebut	Payoff:conclusion	-	humble	informed	1	more or less a baseline	-
+130	10:47	I just want to say there's also Alexa Tablet 8 and the Alexa Tablet 11 and while this is obviously the 12 Pro, they start at 229, 329, 499, and obviously 549.99 for the 12 Pro matte version.	Pivot:new topic	Solution:price or free or access	specific number; named person or brand	matter-of-fact	informed	1	they start at 229, 329, 499	-
+131	11:03	That's really what Amazon is going for here, a tablet built for practically everything.	Pivot:zoom out	Payoff:conclusion	-	confident	informed	2	a tablet built for practically everything	-
+132	11:10	And so I would say it's kind of the one thing I keep reaching for around the house and the studio now that I have it.	Continue:add	Proof:personal story	-	sincere	wanting	1	the one thing I keep reaching for	-
+133	11:18	I can get work done with a keyboard and pen, read, watch something, or ask Alexa Plus for help whether I'm on the go or just using it around the house, you know.	Callback:recap	Solution:benefit	rule of three or repetition	matter-of-fact	informed	1	work done with a keyboard and pen, read	-
+134	11:26	This time you've got the whole Google Play Store and if you're already into Kindle, Prime Video, Audible, and Alexa Plus, this thing kind of feels like it was just built around you.	Continue:add	Solution:benefit	direct "you"; named person or brand	confident	wanting	2	it was just built around you	-
+135	11:38	So is this the everything tablet?	Callback:returns to the hook	Setup:rhetorical question	unanswered question	curious	curious	2	So is this the everything tablet?	-
+136	11:38	For me, it's pretty close, although it doesn't replace my phone,	Answer:answers own question	Payoff:conclusion	-	sincere	informed	2	For me, it's pretty close	Unsplit turn inside the line at "although".
+137	11:38	but you guys know me.	Pivot:zoom in	Connect:personal backstory	direct "you"	sincere	validated	1	but you guys know me	-
+138	11:44	I like to tinker with tech a lot, especially, you know, the networking projects I have going on and the server-sided stuff, which I feel like this is able to control very well.	Continue:explain	Connect:personal backstory	-	sincere	informed	1	I like to tinker with tech a lot	-
+139	11:53	Link is down below if you want to give it a try.	Pivot:to CTA	CTA:link	direct "you"	matter-of-fact	wanting	1	Link is down below	-
+140	11:53	Let me know what you guys think and I'll see you in the next one.	Continue:add	Connect:sign-off	direct "you"	sincere	informed	1	I'll see you in the next one	Line also holds a comment CTA ("Let me know what you guys think").

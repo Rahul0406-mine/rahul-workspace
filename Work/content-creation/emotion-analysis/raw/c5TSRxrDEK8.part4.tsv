@@ -1,0 +1,250 @@
+754	28:25	It's going to close issue number one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	close issue number one	-
+755	28:25	And that's kind of the the way that people do it now.	Pivot:zoom out	Claim:generalization	-	calm teacher	informed	1	the way that people do it now	-
+756	28:29	You start with the issue.	Continue:explain	Teach:step	-	calm teacher	informed	1	You start with the issue	-
+757	28:29	You create a branch and work the issue.	Continue:add	Teach:step	-	calm teacher	informed	1	create a branch and work the issue	-
+758	28:29	And with the issue fixed, you then create a PR, pull request, saying, hey, I fixed this.	Continue:add	Teach:step	-	calm teacher	informed	1	create a PR, pull request	-
+759	28:36	Can we add it to the sacred timeline?	Continue:explain	Aside:joke	signature phrase or ritual	amused	amused	1	the sacred timeline	-
+760	28:36	And I do want to see it in GitHub.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	I do want to see it in GitHub	-
+761	28:36	Let's just take a look.	Continue:add	Proof:demo	participation	matter-of-fact	informed	1	Let's just take a look	-
+762	28:40	There it is.	Answer:delivers a promise	Aside:demo reaction	-	matter-of-fact	informed	1	There it is	-
+763	28:40	And notice, we do have the option to merge it right here inside GitHub.	Continue:add	Solution:feature	-	calm teacher	informed	1	option to merge it right here	-
+764	28:44	I know you're tempted.	Continue:add	Viewer voice:empathy	direct you	amused	called out	2	I know you're tempted	-
+765	28:44	Don't do it yet because we're getting back to command line.	Disagree:correct	Teach:warning	direct you	confident	curious	2	Don't do it yet	-
+766	28:44	I do want to show you one cool thing before we merge this.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	one cool thing before we merge this	-
+767	28:50	You might see this term a lot actually.	Continue:add	Re-hook:tease ahead	open loop; direct you	calm teacher	curious	1	You might see this term a lot	The term is not named until line 770 (GH PR checkout).
+768	28:50	We're going to get back to our main repo, which was git-good.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	get back to our main repo	-
+769	28:54	Earlier we used git-fetch to take a look at that alternate reality,	Callback:returns to an earlier point	Setup:context	-	calm teacher	informed	1	Earlier we used git-fetch	-
+770	28:54	but with the PR already created, we can also use the command GH PR checkout.	Continue:add	Solution:feature	named person or brand	calm teacher	informed	1	use the command GH PR checkout	-
+771a	29:02	We can check out a PR like checking out a book at the library,	Continue:explain	Proof:analogy	-	amused	informed	1	like checking out a book at the library	-
+771b	29:02	except not like that at all.	Reverse:twist	Aside:joke	short punch line after a long one	amused	amused	2	except not like that at all	-
+772	29:05	And it was number three, right?	Pivot:back to main topic	Aside:self-talk or meta	-	curious	informed	1	it was number three, right?	-
+773	29:05	Three.	Answer:answers own question	Proof:demo	-	matter-of-fact	informed	1	Three	-
+774	29:05	And what that did is it grabbed that state of our code.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	grabbed that state of our code	-
+775	29:11	It's doing the same thing we just did with git-fetch,	Callback:returns to an earlier point	Solution:how it works	-	calm teacher	informed	1	same thing we just did with git-fetch	-
+776	29:11	but it fetched it and now we're switched into it.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	now we're switched into it	-
+777	29:15	If I do git log - - one line, here's where we currently are like Kappa Zombie Story.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	here's where we currently are	-
+778	29:20	It has the new line.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	It has the new line	-
+779	29:20	Now let's get back to the main branch.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	get back to the main branch	-
+780	29:20	Git switch main.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Git switch main	-
+781	29:23	And it's time to merge this PR.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it's time to merge this PR	-
+782	29:23	And I want to do that from the web because it's it's just a fun way to do it.	Continue:explain	Aside:self-talk or meta	-	excited	informed	1	it's just a fun way to do it	-
+783	29:28	So here we are at the pull request.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	here we are at the pull request	-
+784	29:28	Add a line to the Zombie Story number three.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Add a line to the Zombie Story	Reads the pull request title on screen.
+785	29:28	And then we'll click on merge pull request.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	click on merge pull request	-
+786	29:33	The message is fine.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	The message is fine	-
+787	29:33	Confirm merge.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Confirm merge	-
+788	29:33	And it's doing it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it's doing it	-
+789	29:33	And it's done.	Answer:closes a question	Aside:demo reaction	-	matter-of-fact	informed	1	it's done	-
+790	29:37	Pull request successfully merged and closed.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	successfully merged and closed	-
+791	29:37	And the issue one add a line branch can be safely deleted.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	can be safely deleted	-
+792	29:43	Now let's delete it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	let's delete it	-
+793	29:43	Delete the branch.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Delete the branch	-
+794	29:43	And now if we go back to our main page, everything's good.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	everything's good	-
+795	29:48	If we look at Zombie Story, has that new line.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	has that new line	-
+796	29:48	And if we get back to our CLI, obviously Zombie Story currently does not have the newest one because we haven't pulled it down yet.	Continue:explain	Setup:context	-	calm teacher	informed	1	we haven't pulled it down yet	-
+797	29:56	Let's do a git pull.	Continue:add	Teach:step	-	calm teacher	informed	1	Let's do a git pull	-
+798	29:56	Now it does.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	Now it does	-
+799	29:56	If we do a git log one line, we made it.	Continue:add	Proof:demo	-	excited	informed	1	we made it	-
+800	30:02	All of our changes are now on the sacred timeline.	Continue:add	Payoff:conclusion	signature phrase or ritual	excited	motivated	2	now on the sacred timeline	-
+801	30:02	That PR has been merged.	Continue:add	Payoff:conclusion	-	matter-of-fact	informed	1	That PR has been merged	-
+802	30:06	Now real quick, I'm going to have it do issue number two.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	have it do issue number two	-
+803	30:06	We'll switch back to our main thing.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	switch back to our main thing	-
+804	30:06	We'll switch back to the agent's workspace.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	switch back to the agent's workspace	-
+805	30:12	Work issue two.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Work issue two	Demo dialogue: creator giving the AI agent its task.
+806	30:12	On a branch.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	On a branch	Demo dialogue: creator giving the AI agent its task.
+807	30:12	Create a PR.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Create a PR	Demo dialogue: creator giving the AI agent its task.
+808	30:17	Now this is the Zombie Japanese one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	the Zombie Japanese one	-
+809	30:17	Oh, I love it.	Judge:praise	Aside:demo reaction	-	amused	amused	2	Oh, I love it	-
+810	30:17	Let's get back to our main repo where we work.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	get back to our main repo	-
+811	30:22	Let's say the agent just told us, hey, the PR is good.	Continue:add	Setup:scene	-	matter-of-fact	informed	1	Let's say the agent just told us	-
+812	30:22	Think it was number four.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Think it was number four	-
+813	30:22	Let do a GH PR checkout.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	GH PR checkout	-
+814	30:26	That was number four.	Answer:answers own question	Aside:self-talk or meta	-	matter-of-fact	informed	1	That was number four	-
+815	30:26	Let's LS.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Let's LS	-
+816	30:26	There's that new Zombie Story.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There's that new Zombie Story	-
+817	30:26	Let's cat it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Let's cat it	-
+818	30:31	So cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	So cool	-
+819	30:31	Awesome.	Continue:add	Aside:demo reaction	rule of three or repetition	excited	impressed	1	Awesome	-
+820	30:31	So let's say we like it.	Continue:add	Setup:scene	-	matter-of-fact	informed	1	let's say we like it	-
+821	30:31	We want to merge it.	Continue:add	Setup:scene	-	matter-of-fact	informed	1	We want to merge it	-
+822	30:34	Let's get back to main.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	get back to main	-
+823	30:34	And we can actually merge it via the GitHub CLI.	Continue:add	Solution:feature	named person or brand	calm teacher	informed	1	merge it via the GitHub CLI	-
+824	30:34	So gh pr merge this four and we'll do dash dash merge.	Continue:explain	Teach:step	-	calm teacher	informed	1	gh pr merge this four	-
+825	30:42	Ready, set, done.	Continue:add	Proof:demo	signature phrase or ritual	excited	informed	1	Ready, set, done	-
+826	30:42	Type in ls.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Type in ls	-
+827	30:42	It's not there because we merged it remotely.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	because we merged it remotely	-
+828	30:48	We refresh up it up here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We refresh	-
+829	30:48	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+830	30:48	Zombie story's part of the main timeline.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	part of the main timeline	-
+831	30:52	Main.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Main	One-word fragment, likely naming the branch on screen.
+832	30:52	Then if we get pull down here to pull down the latest stuff from GitHub, we now have it.	Continue:add	Teach:step	-	calm teacher	informed	1	pull down the latest stuff from GitHub	-
+833	30:57	Get log one line.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Get log one line	-
+834	30:57	We're on the main timeline, the sacred timeline.	Continue:add	Payoff:conclusion	signature phrase or ritual; rule of three or repetition	confident	informed	2	the main timeline, the sacred timeline	-
+835	30:57	Now you've seen Spider-Man, you've seen Loki.	Pivot:new topic	Setup:context	named person or brand; direct you	amused	curious	2	you've seen Spider-Man, you've seen Loki	-
+836	31:03	When you get alternate universes, different dimensions, things can go wrong.	Continue:explain	Claim:generalization	-	calm teacher	curious	2	things can go wrong	-
+837	31:07	What happens when things go wrong here?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	2	What happens when things go wrong here?	-
+838	31:07	What happens when there's a conflict?	Continue:add	Setup:rhetorical question	rule of three or repetition	curious	curious	2	What happens when there's a conflict?	-
+839	31:07	And a conflict conflicts do happen.	Answer:answers own question	Problem:obstacle	-	matter-of-fact	curious	1	conflicts do happen	-
+840	31:11	Let's create one.	Continue:add	Re-hook:tease ahead	participation	excited	curious	2	Let's create one	-
+841	31:11	So back in our repo, we are in the main local repo that we started in.	Continue:add	Setup:context	-	matter-of-fact	informed	1	the main local repo that we started in	-
+842	31:16	But let's switch to the agents repo, his computer where he works.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	switch to the agents repo	-
+843	31:16	We'll make sure it's up to date with the git pull.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	make sure it's up to date	-
+844	31:22	And we'll create a new issue.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	create a new issue	-
+845	31:22	We'll make a change to our zombie website.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	make a change to our zombie website	-
+846	31:22	Cool.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+847	31:22	Created our issue.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Created our issue	-
+848	31:26	We'll have our agent work issue number five on a new branch and create a new PR.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	work issue number five on a new branch	Demo dialogue: creator giving the AI agent its task.
+849	31:26	Go.	Continue:add	Proof:demo	-	excited	informed	1	Go	Demo dialogue: creator telling the AI agent to start.
+850	31:31	So the agent created a new branch that solved the issue and it's now PR number six.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it's now PR number six	-
+851	31:34	That's ready to be merged, assuming we like it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	ready to be merged, assuming we like it	-
+852	31:34	But now at the same time on our computer, we're going to get back to it, the repo we're working in.	Pivot:new topic	Setup:scene	-	matter-of-fact	curious	1	at the same time on our computer	-
+853	31:40	Let's say we make some changes.	Continue:add	Setup:scene	-	matter-of-fact	informed	1	Let's say we make some changes	-
+854	31:40	Let's make a change to our website.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	make a change to our website	-
+855	31:40	We'll just say the best zombie website ever.	Continue:add	Proof:demo	superlative	amused	amused	1	the best zombie website ever	-
+856	31:46	And that's it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	And that's it	-
+857	31:46	Just something simple.	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1	Just something simple	-
+858	31:46	We'll stage it, commit it, and then push it.	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	stage it, commit it, and then push it	-
+859	31:51	Now what I just did there is I pushed that to main.	Continue:explain	Setup:context	-	calm teacher	informed	1	I pushed that to main	-
+860	31:51	That change is now on the sacred timeline,	Continue:add	Setup:context	signature phrase or ritual	calm teacher	informed	1	now on the sacred timeline	-
+861	31:51	but this is the time travel issue we just are experiencing right now because watch this.	Reverse:plot turn	Problem:obstacle	tease of what's coming; direct you	excited	curious	2	the time travel issue	-
+862	31:59	Let's do git fetch.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Let's do git fetch	-
+863	31:59	We're going to fetch that branch.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	fetch that branch	-
+864	31:59	Type in git branch dash a.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	git branch dash a	-
+865	32:05	There it is.	Answer:closes a question	Aside:demo reaction	-	matter-of-fact	informed	1	There it is	-
+866	32:05	We can actually look at it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We can actually look at it	-
+867	32:05	Let's switch to that branch and see what he did.	Continue:add	Proof:demo	-	curious	informed	1	see what he did	-
+868	32:09	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	Filler-only line; kept because input lines are never merged or dropped.
+869	32:09	It's done a lot of stuff.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	It's done a lot of stuff	-
+870	32:09	Let's get a visual on it actually.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	get a visual on it	-
+871	32:09	I'm curious.	Continue:explain	Aside:self-talk or meta	-	curious	curious	1	I'm curious	-
+872	32:09	Open index.html.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Open index.html	-
+873	32:17	Here it is.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	Here it is	-
+874	32:17	Read the story.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Read the story	-
+875	32:17	Hey, this is actually pretty sick.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	this is actually pretty sick	-
+876	32:17	It's nice.	Continue:add	Aside:demo reaction	-	excited	impressed	1	It's nice	-
+877	32:22	We're getting distracted.	Pivot:back to main topic	Aside:self-talk or meta	pattern break	amused	amused	1	We're getting distracted	-
+878	32:22	We have a problem here, a problem in the timeline.	Continue:add	Problem:obstacle	rule of three or repetition	amused	curious	2	a problem in the timeline	-
+879	32:22	Timeline cops, Loki, help us.	Escalate:raise stakes	Aside:joke	named person or brand	amused	amused	2	Timeline cops, Loki, help us	-
+880	32:28	Okay, let's get back to main.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	let's get back to main	-
+881	32:28	Git switch main.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Git switch main	-
+882	32:28	Time travel.	Continue:add	Aside:joke	-	amused	amused	1	Time travel	-
+883	32:28	And now let's try and merge this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	let's try and merge this	-
+884	32:33	Merge six dash dash merge.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Merge six dash dash merge	-
+885	32:33	Should merge in no problem, right?	Continue:add	Setup:rhetorical question	delayed reveal	amused	curious	2	Should merge in no problem, right?	-
+886	32:37	No.	Reverse:reveal	Contrast:expectation vs reality	short punch line after a long one	amused	surprised	3	No	-
+887	32:37	We got a timeline crime.	Continue:explain	Problem:obstacle	-	amused	amused	2	We got a timeline crime	-
+888	32:37	It's not mergeable.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	It's not mergeable	-
+889	32:37	Quick recap of why this is a timeline crime.	Callback:recap	Setup:context	-	calm teacher	informed	1	Quick recap of why	-
+890	32:42	We were at main, the sacred timeline.	Continue:explain	Setup:context	signature phrase or ritual	calm teacher	informed	1	main, the sacred timeline	-
+891	32:42	We asked our agent to make a change over here on his computer, who is also at main.	Continue:add	Setup:context	-	calm teacher	informed	1	asked our agent to make a change	-
+892	32:48	He branched off of main, which is essentially is just making a copy of it, and he made his zombie website changes.	Continue:add	Setup:context	-	calm teacher	informed	1	just making a copy of it	-
+893	32:53	This PR, ready to go, can be merged with this main, no problem.	Continue:add	Claim:assertion	-	calm teacher	informed	1	can be merged with this main, no problem	-
+894	32:57	But there is a problem.	Reverse:twist	Problem:obstacle	-	confident	curious	2	But there is a problem	-
+895	32:57	We broke the timeline.	Continue:explain	Problem:obstacle	-	confident	curious	2	We broke the timeline	-
+896	32:57	While he was making changes, we also made a change, and we committed those changes to the main timeline, the sacred timeline.	Continue:explain	Problem:mistake	signature phrase or ritual	calm teacher	informed	1	we also made a change	-
+897	33:05	Zombie web can merge with the previous main,	Continue:explain	Contrast:before/after	-	calm teacher	informed	1	can merge with the previous main	-
+898	33:05	but the new main?	Continue:add	Contrast:before/after	delayed reveal	calm teacher	curious	1	but the new main?	-
+899	33:05	No.	Answer:closes a question	Contrast:before/after	short punch line after a long one	confident	informed	2	No	-
+900	33:05	That's a commit ahead.	Continue:explain	Setup:context	-	calm teacher	informed	1	That's a commit ahead	-
+901	33:10	It has changes he doesn't know about.	Continue:explain	Problem:obstacle	-	calm teacher	informed	1	changes he doesn't know about	-
+902	33:10	There's conflicts.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	There's conflicts	-
+903	33:10	How do we solve that?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	2	How do we solve that?	-
+904	33:10	Conflict resolution.	Answer:answers own question	Solution:reveal	-	confident	hopeful	2	Conflict resolution	-
+905	33:14	Let's do it.	Continue:add	Re-hook:tease ahead	participation	excited	motivated	2	Let's do it	-
+906	33:14	It's actually not that bad.	Continue:add	Viewer voice:empathy	-	empathetic	relieved	1	It's actually not that bad	-
+907	33:14	Actually, I want to show you this from GitHub.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	I want to show you this from GitHub	-
+908	33:14	We go to our site, and we go to up here where it says pull request.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	where it says pull request	-
+909	33:21	We can see our open pull request.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We can see our open pull request	-
+910	33:21	This is the one our agent just made.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	the one our agent just made	-
+911	33:21	We can see Zombie Story website sitting right there for us to review.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	sitting right there for us to review	-
+912	33:27	Let's click on it, and notice it has a check.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	notice it has a check	-
+913	33:27	It's like, dude, this branch has conflicts.	Continue:explain	Problem:obstacle	-	amused	amused	1	dude, this branch has conflicts	-
+914	33:31	They have to be resolved.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	They have to be resolved	-
+915	33:31	And we could resolve them right here.	Continue:add	Solution:feature	-	calm teacher	informed	1	we could resolve them right here	-
+916	33:31	Click on resolve conflicts, and what will it do?	Continue:add	Setup:rhetorical question	-	curious	curious	1	what will it do?	-
+917	33:35	It's actually going to take us to the editor, and we will choose what we want to keep.	Answer:answers own question	Solution:how it works	-	calm teacher	informed	1	we will choose what we want to keep	-
+918	33:35	If we scroll down a little bit here, we'll see that we have the current change for issue five zombie website, and it's all the website goodness that it designed for us.	Continue:add	Proof:demo	-	calm teacher	informed	1	the current change for issue five	-
+919	33:43	And at the very bottom, we have that one little change we made on main, the best zombie website ever.	Callback:returns to an earlier point	Proof:demo	superlative	matter-of-fact	informed	1	the best zombie website ever	-
+920	33:51	That's also an incoming change.	Continue:explain	Setup:definition	-	calm teacher	informed	1	That's also an incoming change	-
+921	33:51	And we and we have the option to click.	Continue:add	Solution:feature	-	calm teacher	informed	1	we have the option to click	-
+922	33:51	Do I want to accept the current change, accept the incoming change, or accept both changes?	Continue:explain	Setup:rhetorical question	rule of three or repetition	calm teacher	informed	1	or accept both changes?	-
+923	33:57	The current change is this website.	Continue:explain	Setup:definition	-	calm teacher	informed	1	The current change is this website	-
+924	33:57	I like that one, so I'm going to accept the current change.	Answer:answers own question	Proof:demo	-	matter-of-fact	informed	1	I'm going to accept the current change	-
+925	34:01	And that edited it to where it's just the website, not our thing we did.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	just the website, not our thing	-
+926	34:01	We could have merged both.	Continue:add	Teach:tip	-	calm teacher	informed	1	We could have merged both	-
+927	34:05	And actually, can I just refresh that and do it again?	Continue:add	Aside:self-talk or meta	-	curious	informed	1	refresh that and do it again?	-
+928	34:05	I want to do both.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I want to do both	-
+929	34:11	Accept both changes.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Accept both changes	-
+930	34:11	And now it keeps both in there.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	it keeps both in there	-
+931	34:11	And we have the best zombie website ever at the bottom.	Continue:add	Proof:demo	superlative	matter-of-fact	informed	1	the best zombie website ever at the bottom	-
+932	34:15	And we can say mark as resolved at the top right and commit the merge.	Continue:add	Teach:step	-	calm teacher	informed	1	mark as resolved	-
+933	34:15	No conflicts with base branch.	Answer:closes a question	Proof:demo	-	matter-of-fact	relieved	2	No conflicts with base branch	-
+934	34:21	Now we can merge the pull request.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Now we can merge the pull request	-
+935	34:21	Go.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Go	-
+936	34:21	Confirm merge.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Confirm merge	-
+937	34:21	So now we can safely get back to our repo, get pull it.	Continue:add	Teach:step	-	calm teacher	informed	1	get back to our repo, get pull it	-
+938	34:27	We have the latest stuff.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We have the latest stuff	-
+939	34:27	Let do git log one line.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	git log one line	-
+940	34:27	It's getting pretty busy on this timeline, and we are on the latest commit from the merge pull request for number six, the network check zombie website.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	It's getting pretty busy on this timeline	-
+941	34:35	Now hold on.	Pivot:new topic	Re-hook:tease ahead	pattern break	urgent	curious	2	Now hold on	-
+942	34:35	What if that website's terrible?	Continue:add	Viewer voice:voices an objection	-	amused	doubtful	2	What if that website's terrible?	-
+943	34:35	What if it's bad?	Continue:add	Viewer voice:voices an objection	rule of three or repetition	amused	doubtful	2	What if it's bad?	-
+944	34:39	What if it's you hate it?	Continue:add	Viewer voice:voices an objection	rule of three or repetition; direct you	amused	doubtful	2	What if it's you hate it?	-
+945	34:39	How do you undo it?	Continue:add	Setup:rhetorical question	direct you	calm teacher	curious	2	How do you undo it?	-
+946	34:39	We can undo the merge.	Answer:answers own question	Solution:reveal	-	confident	relieved	2	We can undo the merge	-
+947	34:39	Don't worry.	Continue:add	Viewer voice:empathy	-	empathetic	relieved	2	Don't worry	-
+948	34:43	It's fine.	Continue:add	Viewer voice:empathy	-	empathetic	relieved	1	It's fine	-
+949	34:43	Why are you freaking out?	Continue:add	Aside:joke	direct you	amused	amused	2	Why are you freaking out?	-
+950	34:43	We can go to our our pull request in GitHub.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	our pull request in GitHub	-
+951	34:47	Remove the filter so we can see all of them.	Continue:add	Teach:step	-	calm teacher	informed	1	Remove the filter	-
+952	34:47	We'll filter off of closed.	Continue:add	Teach:step	-	calm teacher	informed	1	filter off of closed	-
+953	34:51	There's that merge.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There's that merge	-
+954	34:51	And right here we can actually click on revert.	Continue:add	Solution:feature	-	calm teacher	informed	1	click on revert	-
+955	34:51	This will create a new pull request to revert the changes.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	create a new pull request to revert	-
+956	34:59	I'll merge it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I'll merge it	-
+957	34:59	Confirm merge.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Confirm merge	-
+958	34:59	And now that change has been reverted.	Answer:closes a question	Proof:demo	-	matter-of-fact	relieved	1	that change has been reverted	-
+959	35:06	And it's just a basic website again.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	just a basic website again	-
+960	35:06	And if we get pull down here, we can see a lot was removed.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	a lot was removed	-
+961	35:11	And our website is back to normal.	Continue:add	Payoff:conclusion	-	matter-of-fact	relieved	1	our website is back to normal	-
+962	35:11	We just covered a ton about Git.	Callback:recap	Payoff:conclusion	-	confident	informed	2	We just covered a ton about Git	-
+963	35:15	And not only Git,	Escalate:sharper claim	Payoff:conclusion	-	confident	impressed	2	And not only Git	-
+964	35:15	but like GitHub.	Continue:add	Payoff:conclusion	named person or brand	confident	impressed	2	but like GitHub	-
+965	35:15	You're a Git master.	Escalate:sharper claim	Payoff:conclusion	direct you	excited	motivated	2	You're a Git master	-
+966	35:15	Now you get it.	Continue:add	Aside:joke	short punch line after a long one; direct you	amused	amused	2	Now you get it	Pun on Git and get.
+967	35:20	Sorry.	Judge:criticize	Aside:joke	-	amused	amused	1	Sorry	Mock apology for the pun.
+968	35:20	That's all I got.	Continue:add	Aside:joke	signature phrase or ritual	amused	amused	1	That's all I got	-
+969	35:20	Part two of this is coming where we're not going to rely on GitHub.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; series marker	excited	curious	2	Part two of this is coming	Teases a future part two, not a later point in this video.
+970	35:24	GitHub always goes down.	Continue:explain	Problem:pain	named person or brand	frustrated	validated	2	GitHub always goes down	-
+971	35:24	We're going to self-host our sucker with Git T.	Continue:add	Solution:reveal	named person or brand	excited	curious	2	self-host our sucker with Git T	-
+972	35:24	And that's actually what I use for my organization.	Continue:add	Proof:personal story	-	confident	informed	1	what I use for my organization	-
+973	35:30	It's amazing.	Judge:praise	Claim:assertion	-	excited	wanting	2	It's amazing	-
+974	35:30	All right, I'll get you guys next time.	Pivot:new topic	Connect:sign-off	-	matter-of-fact	informed	1	I'll get you guys next time	-
+975	35:30	Hey, you made it to the end of my video.	Continue:add	Connect:care or values	signature phrase or ritual; direct you	sincere	validated	2	you made it to the end	-
+976	35:34	At the end of my videos, I like to pray for you, my audience.	Continue:explain	Connect:care or values	signature phrase or ritual	sincere	moved	2	I like to pray for you	-
+977	35:34	I know it's weird.	Continue:add	Viewer voice:voices an objection	-	humble	validated	1	I know it's weird	-
+978	35:37	Just go with it.	Continue:add	Viewer voice:permission	direct you	humble	amused	1	Just go with it	-
+979	35:37	You made it to the end.	Callback:repeats a phrase	Connect:care or values	rule of three or repetition; direct you	sincere	validated	1	You made it to the end	-
+980	35:37	1 2 3 pray.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	amused	1	1 2 3 pray	-
+981	35:37	God, I thank you for the person on the other side of the screen.	Continue:add	Connect:gratitude	-	sincere	moved	2	the other side of the screen	-
+982	35:44	Thank you for who they are.	Continue:add	Connect:gratitude	-	sincere	moved	2	Thank you for who they are	-
+983	35:44	And I ask them right now that you or asking your name that you bless them right now.	Continue:add	Connect:care or values	-	sincere	moved	2	that you bless them right now	-
+984	35:49	That you feel them with your presence.	Continue:add	Connect:care or values	-	sincere	moved	1	feel them with your presence	-
+985	35:49	You feel them with your spirit.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	1	You feel them with your spirit	-
+986	35:49	And as they're learning about Git right now, as they're um learning a foundational skill in IT, that I think those things still matter, that you just encourage them in that.	Continue:add	Connect:care or values	-	sincere	moved	2	a foundational skill in IT	-
+987	35:58	That you would um let it give them ideas for their jobs, for their life.	Continue:add	Connect:care or values	-	sincere	hopeful	1	give them ideas for their jobs	-
+988	36:08	And just equip them to be able to do things well.	Continue:add	Connect:care or values	-	sincere	hopeful	1	able to do things well	-
+989	36:08	In the age of AI, there's so much opportunity.	Pivot:zoom out	Claim:generalization	-	sincere	hopeful	2	there's so much opportunity	-
+990	36:14	And we can be tempted to take shortcuts and not do the right things.	Continue:add	Problem:mistake	-	sincere	called out	2	tempted to take shortcuts	-
+991	36:19	Git is one of those things that will make your code better, make your projects better.	Continue:explain	Claim:assertion	rule of three or repetition	sincere	motivated	2	make your code better, make your projects better	-
+992	36:23	So God, just equip them with this.	Continue:add	Connect:care or values	-	sincere	moved	1	equip them with this	-
+993	36:23	Help them to master it.	Continue:add	Connect:care or values	-	sincere	motivated	1	Help them to master it	-
+994	36:23	And let this turn into an amazing job for them.	Escalate:raise stakes	Connect:care or values	-	sincere	hopeful	2	an amazing job for them	-
+995	36:29	Or amazing opportunities, amazing businesses.	Continue:add	Connect:care or values	rule of three or repetition	sincere	hopeful	2	amazing opportunities, amazing businesses	-
+996	36:29	God, bless them indeed right now.	Continue:add	Connect:care or values	-	sincere	moved	2	bless them indeed right now	-
+997	36:35	Bless their families.	Continue:add	Connect:care or values	-	sincere	moved	1	Bless their families	-
+998	36:35	And if they're dealing with any hurt or pain or frustration right now or just they're depressed, I ask your the that you lift this them right now, Jesus.	Continue:add	Connect:care or values	-	empathetic	moved	3	dealing with any hurt or pain	-
+999	36:43	It's in your holy name I pray.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	in your holy name I pray	-
+1000	36:43	Amen.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	Amen	-
+1001	36:48	Hey, thank you for letting me do that.	Pivot:new topic	Connect:gratitude	signature phrase or ritual; direct you	sincere	moved	2	thank you for letting me do that	-
+1002	36:48	I'll catch you guys next time.	Callback:repeats a phrase	Connect:sign-off	signature phrase or ritual; rule of three or repetition	sincere	informed	1	I'll catch you guys next time	-

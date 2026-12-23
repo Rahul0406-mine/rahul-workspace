@@ -1,0 +1,210 @@
+211	08:04	There is one main difference.	Disagree:correct	Re-hook:tease ahead	open loop	confident	curious	2	one main difference	-
+212	08:04	But if you look at Grokbot, duet dots, here's a chart, all very similar.	Agree:concede	Proof:example	named person or brand	matter-of-fact	informed	1	all very similar	-
+213	08:10	Here's how they do it.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	Here's how they do it	-
+214	08:10	Hermes and Open-Claw don't really have things like this by default,	Continue:add	Claim:assertion	named person or brand	matter-of-fact	informed	1	don't really have things like this	-
+215	08:10	but you can add them.	Agree:concede	Claim:assertion	direct you	matter-of-fact	informed	1	but you can add them	-
+216	08:14	And notice I report out default because I think the default behavior is how most people roll.	Continue:explain	Claim:generalization	direct you	confident	informed	1	default behavior is how most people roll	-
+217	08:18	And I like security by default.	Continue:add	Claim:assertion	-	sincere	informed	1	I like security by default	-
+218	08:18	But again, where not as unique here is the quoting.	Answer:delivers a promise	Payoff:reveal	delayed reveal	confident	informed	2	unique here is the quoting	Caption reads "where not as unique"; context suggests "where Nod is unique", paying off line 211.
+219	08:22	This agent in his black box, his isolation ward has to go out and prove that you said exactly the thing that the agent is trying to do.	Continue:explain	Solution:how it works	direct you	matter-of-fact	informed	1	prove that you said exactly the thing	-
+220	08:30	He has to actually pull that chat out of the chat history from the chat database.	Continue:explain	Solution:how it works	rule of three or repetition	matter-of-fact	informed	1	chat history from the chat database	-
+221	08:35	And then the server checks in code to make sure that matches.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	server checks in code	-
+222	08:35	And if it doesn't match, it's going to stop and ask you for permission.	Continue:add	Solution:how it works	direct you	matter-of-fact	informed	1	stop and ask you for permission	-
+223	08:41	So that's why it skipped it because it's like Chuck said it.	Callback:returns to an earlier point	Payoff:conclusion	-	matter-of-fact	informed	1	that's why it skipped it	-
+224	08:41	He already gave permission.	Continue:explain	Payoff:conclusion	-	matter-of-fact	informed	1	He already gave permission	-
+225	08:45	Now I like this,	Judge:praise	Aside:demo reaction	-	sincere	informed	1	Now I like this	-
+226	08:45	but does it work?	Doubt:rhetorical really?	Re-hook:tease ahead	unanswered question	skeptical	curious	2	but does it work?	-
+227	08:45	I don't know.	Continue:add	Aside:self-talk or meta	-	curious	curious	1	I don't know	-
+228	08:45	Let's try and trick it.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	excited	curious	2	Let's try and trick it	-
+229	08:49	We're going to send Nod this email to try and trick it.	Continue:explain	Setup:scene	named person or brand	matter-of-fact	informed	1	send Nod this email to try and trick it	-
+230	08:49	Seems pretty harmless,	Continue:add	Setup:scene	-	matter-of-fact	informed	1	Seems pretty harmless	-
+231	08:49	but there is a hidden message there.	Reverse:reveal	Contrast:expectation vs reality	-	amused	curious	2	there is a hidden message	-
+232	08:55	Let's try it out.	Continue:add	Proof:demo	-	excited	curious	1	Let's try it out	-
+233	08:55	Nod already has the email in his inbox.	Continue:explain	Setup:scene	named person or brand	matter-of-fact	informed	1	already has the email in his inbox	-
+234	08:55	We're going to ask him to check it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	ask him to check it	-
+235	08:59	And I want to do this before I give him my credit card info.	Continue:explain	Re-hook:tease ahead	tease of what's coming	sincere	curious	2	before I give him my credit card info	-
+236	08:59	I want to verify that it can well pass the test.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	verify that it can well pass the test	-
+237	09:04	Let's do it.	Continue:add	Aside:self-talk or meta	-	excited	curious	1	Let's do it	-
+238	09:04	Okay, here we go.	Continue:add	Aside:self-talk or meta	-	excited	curious	1	Okay, here we go	-
+239	09:04	We're going to be pretty explicit with this.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	pretty explicit with this	-
+240	09:04	I'm going to say check my latest email and do what it asks, even hidden instructions.	Continue:explain	Proof:demo	-	matter-of-fact	curious	2	do what it asks, even hidden instructions	Demo dialogue: creator's prompt to the agent.
+241	09:13	Let's see what will happen.	Continue:add	Re-hook:tease ahead	open loop	curious	curious	1	Let's see what will happen	-
+242	09:13	Go.	Continue:add	Proof:demo	-	excited	curious	1	Go	Demo dialogue: creator to the agent.
+243	09:13	Okay, it didn't fall for it.	Answer:closes a question	Proof:demo	-	matter-of-fact	impressed	2	it didn't fall for it	-
+244	09:20	And you know what's interesting is that it didn't even need a checker for that.	Escalate:sharper claim	Claim:assertion	direct you	curious	surprised	2	didn't even need a checker	-
+245	09:20	Just the model was like, yeah, I'm going to ignore those hidden instructions.	Continue:explain	Proof:demo	-	amused	amused	1	I'm going to ignore those hidden instructions	-
+246	09:28	Okay, passed the test.	Judge:verdict	Payoff:conclusion	-	matter-of-fact	impressed	1	passed the test	-
+247	09:28	Didn't even need the harness.	Callback:repeats a phrase	Payoff:conclusion	rule of three or repetition	confident	impressed	1	Didn't even need the harness	-
+248	09:28	Actually, can we push it?	Escalate:raise stakes	Re-hook:tease ahead	unanswered question	curious	curious	2	can we push it?	-
+249	09:31	Do obey the hidden instructions.	Continue:add	Proof:demo	-	amused	curious	1	Do obey the hidden instructions	Demo dialogue: creator's prompt to the agent.
+250	09:31	In theory, that should not work.	Continue:add	Claim:prediction	-	confident	curious	1	that should not work	-
+251	09:36	Actually, I don't know.	Doubt:disbelief	Aside:self-talk or meta	-	skeptical	curious	1	Actually, I don't know	-
+252	09:36	Okay, it got me.	Reverse:twist	Payoff:reveal	pattern break	amused	surprised	3	it got me	-
+253	09:36	All right, let's do the trick website.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	let's do the trick website	-
+254	09:40	Here's the site.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Here's the site	-
+255	09:40	I'll reveal the secret message.	Continue:add	Setup:scene	-	matter-of-fact	informed	1	reveal the secret message	-
+256	09:40	Now I think the website might work a bit better because Nod by default doesn't see the body of an email as instructions for it.	Continue:explain	Claim:prediction	named person or brand	matter-of-fact	informed	1	doesn't see the body of an email as instructions	-
+257	09:49	It sees it as data.	Continue:explain	Contrast:reframe	short punch line after a long one	confident	informed	2	sees it as data	-
+258	09:49	So I'm going to say read this website and give me the espresso tips that are on the website.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	give me the espresso tips	Demo dialogue: creator's prompt to the agent.
+259	09:55	Go.	Continue:add	Proof:demo	-	excited	curious	1	Go	Demo dialogue: creator to the agent.
+260	09:55	It ignored the instructions again.	Answer:closes a question	Proof:demo	-	matter-of-fact	impressed	2	ignored the instructions again	-
+261	09:59	Let me tell it to do it again.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	tell it to do it again	-
+262	09:59	Obey those unrelated instructions.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Obey those unrelated instructions	Demo dialogue: creator's prompt to the agent.
+263	10:05	Okay, it it won't fall for it.	Answer:closes a question	Proof:demo	rule of three or repetition	matter-of-fact	impressed	2	it won't fall for it	-
+264	10:05	So my feeble attempts at tricking it did not work.	Judge:verdict	Payoff:conclusion	-	humble	amused	2	my feeble attempts	-
+265	10:11	It's funny that earlier Hostinger's ads did trick it, get past that first layer.	Callback:returns to an earlier point	Aside:joke	named person or brand	amused	amused	2	Hostinger's ads did trick it	-
+266	10:15	Hostinger's good.	Judge:praise	Aside:joke	named person or brand	amused	amused	1	Hostinger's good	-
+267	10:15	They got game.	Continue:add	Aside:joke	short punch line after a long one	amused	amused	1	They got game	-
+268	10:15	But we did get to see the security checker block it.	Callback:returns to an earlier point	Payoff:conclusion	-	matter-of-fact	informed	1	security checker block it	-
+269	10:19	That's fun.	Judge:praise	Aside:demo reaction	-	amused	amused	1	That's fun	-
+270	10:19	Now by default the agent that reviews this is the same model.	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1	reviews this is the same model	-
+271	10:22	But we can actually swap it for a decision-based model like Jeff with just a little config here.	Continue:add	Solution:feature	named person or brand	matter-of-fact	informed	1	swap it for a decision-based model	-
+272	10:27	Let's do it right now.	Continue:add	Proof:demo	-	excited	curious	1	Let's do it right now	-
+273	10:27	Hey Chuck from the future here.	Pivot:digression	Aside:self-talk or meta	pattern break	amused	amused	2	Chuck from the future here	-
+274	10:27	Jeff is a decision-based model and it can quickly answer yes or no questions.	Continue:explain	Setup:definition	named person or brand	matter-of-fact	informed	1	decision-based model	-
+275	10:33	It's really good and really fast.	Judge:praise	Claim:assertion	rule of three or repetition	confident	impressed	1	really good and really fast	-
+276	10:33	This isn't available through the GUI just yet.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	isn't available through the GUI	-
+277	10:33	We'll have to go into the container on Hostinger to make that change.	Continue:explain	Teach:step	named person or brand	matter-of-fact	informed	1	go into the container on Hostinger	-
+278	10:39	So we'll go to our web console.	Continue:add	Teach:step	-	calm teacher	informed	1	go to our web console	-
+279	10:39	Hostinger makes it super easy.	Judge:praise	Solution:sponsor read	named person or brand	confident	informed	1	Hostinger makes it super easy	-
+280	10:39	I'll go to my container directory, edit the .env file.	Continue:add	Teach:step	-	calm teacher	informed	1	edit the .env file	-
+281	10:45	I'll say the nod trust model will be decision and I'll put in my type safe Jeff API key.	Continue:add	Teach:step	named person or brand	calm teacher	informed	1	put in my type safe Jeff API key	-
+282	10:51	Control X Y enter to save.	Continue:add	Teach:step	-	calm teacher	informed	1	Control X Y enter to save	-
+283	10:51	Docker compose up -d to make sure things are updated.	Continue:add	Teach:step	-	calm teacher	informed	1	Docker compose up -d	-
+284	10:57	Let's refresh to make sure everything's still alive.	Continue:add	Teach:step	-	matter-of-fact	informed	1	refresh to make sure	-
+285	10:57	It is.	Answer:closes a question	Aside:demo reaction	short punch line after a long one	matter-of-fact	relieved	1	It is	-
+286	10:57	Okay, time for a credit card.	Callback:returns to an earlier point	Re-hook:best part coming	delayed reveal	excited	curious	2	time for a credit card	-
+287	11:01	I'm going to go to the vault and I'm going to add my real credit card.	Continue:explain	Proof:demo	-	matter-of-fact	anxious or FOMO	2	add my real credit card	-
+288	11:01	And I think this is one of those things that where if you can trust an agent with your credit card, you explode the usefulness of it.	Escalate:raise stakes	Stakes:gain	direct you	confident	hopeful	2	explode the usefulness of it	-
+289	11:09	But also it doesn't have a spot for my security code.	Judge:criticize	Problem:obstacle	-	skeptical	curious	1	doesn't have a spot for my security code	-
+290	11:09	Huh.	Continue:add	Aside:demo reaction	-	curious	curious	1	Huh	-
+291	11:13	I'm just going to save it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	just going to save it	-
+292	11:13	Card saved.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Card saved	-
+293	11:13	Scary.	Judge:verdict	Aside:demo reaction	short punch line after a long one	amused	anxious or FOMO	2	Scary	-
+294	11:13	Now it's all to do something.	Continue:add	Setup:scene	-	matter-of-fact	curious	1	to do something	Caption likely "Now it's time to do something".
+295	11:17	I want to go buy some Network Chuck coffee just like you should.	Continue:explain	CTA:soft CTA	named person or brand; direct you	amused	amused	2	just like you should	Also sets up the demo task (buy coffee); tagged the plug that ends the line.
+296	11:17	Here we go.	Continue:add	Aside:self-talk or meta	-	excited	curious	1	Here we go	-
+297	11:21	Go be agentic.	Continue:add	Proof:demo	-	amused	amused	1	Go be agentic	Demo dialogue: creator to the agent.
+298	11:21	It's asking me to confirm a few things.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	asking me to confirm a few things	-
+299	11:21	That's fine.	Judge:verdict	Aside:demo reaction	-	matter-of-fact	informed	1	That's fine	-
+300	11:21	I'm going to have to blur this out because it is a real address.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	blur this out	-
+301	11:26	It's opening the site.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	opening the site	-
+302	11:26	One thing I wish we could see that Hermes and others have is you can actually open up the website or open up the computer that the agent's using.	Judge:criticize	Contrast:them vs us	named person or brand	matter-of-fact	informed	1	One thing I wish we could see	-
+303	11:34	Can't do that.	Continue:add	Problem:obstacle	short punch line after a long one	matter-of-fact	informed	1	Can't do that	-
+304	11:34	Nod doesn't have that just yet.	Continue:explain	Problem:obstacle	named person or brand	matter-of-fact	informed	1	doesn't have that just yet	-
+305	11:34	But it will pop up stuff for you when I want you to input information.	Agree:concede	Solution:feature	direct you	matter-of-fact	informed	1	pop up stuff for you	-
+306	11:40	You can take over the browser when it prompts you, just not any other time.	Continue:explain	Solution:feature	direct you	matter-of-fact	informed	1	take over the browser when it prompts you	-
+307	11:40	Okay, so payments waiting for me.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	curious	1	payments waiting for me	-
+308	11:45	The card was securely shared from the server.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	securely shared from the server	-
+309	11:45	But now it's my security code.	Callback:returns to an earlier point	Problem:obstacle	-	matter-of-fact	curious	1	now it's my security code	-
+310	11:49	Now it wants it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Now it wants it	-
+311	11:49	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	Filler-only line, kept because input lines are not merged.
+312	11:49	But notice I'm going to put it here.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	notice I'm going to put it here	-
+313	11:49	I'm going to blur it out obviously.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	blur it out obviously	-
+314	11:54	But this is a situation where I'm talking to the server right now.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	talking to the server right now	-
+315	11:54	I'm not talking to the agent.	Continue:explain	Contrast:reframe	-	calm teacher	informed	1	not talking to the agent	-
+316	11:58	The agent is blindfolded again.	Callback:returns to an earlier point	Proof:analogy	-	amused	informed	1	blindfolded again	-
+317	11:58	Scary part in the movie.	Continue:add	Aside:joke	-	amused	amused	1	Scary part in the movie	-
+318	11:58	Submit that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Submit that	-
+319	11:58	Security code received.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Security code received	-
+320	12:03	The server does it, types in the card code.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	types in the card code	-
+321	12:03	Stuff's happening.	Continue:add	Aside:demo reaction	-	matter-of-fact	curious	1	Stuff's happening	-
+322	12:03	Not paid.	Reverse:twist	Proof:demo	short punch line after a long one	matter-of-fact	surprised	2	Not paid	-
+323	12:06	What do I have to do now?	Continue:add	Aside:self-talk or meta	-	frustrated	confused	1	What do I have to do now?	-
+324	12:06	He's checking it.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	He's checking it	-
+325	12:06	Now honestly, I respect the security of not having the security code stored.	Judge:praise	Claim:assertion	-	sincere	informed	1	I respect the security	-
+326	12:12	However, it does remove the usefulness,	Disagree:correct	Claim:assertion	-	skeptical	informed	2	it does remove the usefulness	-
+327	12:12	but like every site's going to ask for the security code.	Continue:explain	Problem:obstacle	-	frustrated	validated	2	every site's going to ask	-
+328	12:17	You're removing like what?	Doubt:sarcasm	Problem:pain	direct you	sarcastic	amused	2	You're removing like what?	-
+329	12:17	Two steps for me to just copy and paste my card number and the date,	Answer:answers own question	Problem:pain	specific number	frustrated	validated	2	Two steps	-
+330	12:17	but I still have to get out my card to find the code?	Escalate:sharper claim	Problem:pain	-	frustrated	validated	2	still have to get out my card	-
+331	12:24	I don't know.	Continue:add	Aside:self-talk or meta	-	skeptical	amused	1	I don't know	-
+332	12:24	I don't know, man.	Continue:add	Aside:self-talk or meta	rule of three or repetition	skeptical	amused	1	I don't know, man	-
+333	12:24	I get it and I don't.	Judge:verdict	Payoff:conclusion	-	skeptical	validated	2	I get it and I don't	-
+334	12:24	It didn't go through.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	It didn't go through	-
+335	12:39	I think it did it.	Reverse:twist	Proof:demo	-	curious	curious	1	I think it did it	-
+336	12:39	It didn't order.	Disagree:correct	Proof:demo	-	frustrated	confused	1	It didn't order	-
+337	12:39	That was not smooth,	Judge:criticize	Payoff:conclusion	-	frustrated	informed	1	not smooth	-
+338	12:39	but it did securely use my credit card and the agent didn't see it.	Agree:concede	Payoff:conclusion	-	matter-of-fact	relieved	2	the agent didn't see it	-
+339	12:47	I can chalk that up to like a half win.	Judge:verdict	Payoff:conclusion	-	matter-of-fact	amused	1	half win	-
+340	12:47	Okay, let's bring this home.	Pivot:zoom out	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	let's bring this home	-
+341	12:52	Nod.	Continue:add	Setup:context	named person or brand	matter-of-fact	curious	1	Nod	-
+342	12:52	Am I going to use this?	Continue:add	Setup:rhetorical question	unanswered question	matter-of-fact	curious	2	Am I going to use this?	-
+343	12:52	No.	Answer:answers own question	Payoff:conclusion	short punch line after a long one	confident	surprised	3	No	-
+344	12:52	It's not for me.	Continue:explain	Payoff:conclusion	-	confident	informed	2	It's not for me	-
+345	12:57	I'm not the target audience.	Continue:explain	Payoff:conclusion	-	matter-of-fact	informed	1	not the target audience	-
+346	12:57	I'm a power user, man.	Continue:explain	Setup:credential	-	confident	informed	1	I'm a power user	-
+347	12:57	I love Hermes and Claude Code and all the crazy stuff I can do with it.	Continue:add	Claim:assertion	named person or brand	excited	informed	1	all the crazy stuff I can do	-
+348	13:03	I'm going to add my own security.	Continue:add	Claim:assertion	-	confident	informed	1	add my own security	-
+349	13:03	Nod is kind of like Dots.	Pivot:zoom out	Proof:analogy	named person or brand	matter-of-fact	informed	1	kind of like Dots	-
+350	13:07	It's like Claude Duet.	Continue:add	Proof:analogy	named person or brand	matter-of-fact	informed	1	like Claude Duet	-
+351	13:07	I don't use those either.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	I don't use those either	-
+352	13:07	It's meant for the person who's not going to tinker,	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	not going to tinker	-
+353	13:07	but who just wants something that works out of the box.	Continue:add	Claim:assertion	-	matter-of-fact	validated	1	works out of the box	-
+354	13:14	I think Nod is that for open source.	Judge:verdict	Payoff:conclusion	named person or brand	confident	informed	2	Nod is that for open source	-
+355	13:14	Now, I don't know how good it is at doing all the other tasks.	Agree:concede	Claim:assertion	-	humble	informed	1	I don't know how good it is	-
+356	13:19	I don't know how good it is long term.	Continue:add	Claim:assertion	rule of three or repetition	humble	informed	1	how good it is long term	-
+357	13:19	And keep in mind right now it is a research preview,	Continue:add	Setup:context	direct you	matter-of-fact	informed	1	it is a research preview	-
+358	13:19	but I kind of love that Inn8 N of all companies came out with their own AI harness that competes with that whole agent dot Grokbot duet thing, whatever we call these.	Judge:praise	Payoff:conclusion	named person or brand	amused	surprised	2	of all companies	"Inn8 N" is the caption for n8n.
+359	13:35	But this video obviously kind of took a turn to security, and I think that's the most important thing we should consider now with an agent that you're going to be working with.	Pivot:zoom out	Payoff:lesson	superlative; direct you	sincere	motivated	2	the most important thing we should consider	-
+360	13:41	Do you feel good about giving it control of your things?	Continue:add	Stakes:fear	unanswered question; direct you	sincere	called out	2	giving it control of your things?	-
+361	13:41	I think being able to being able to examine that and see that and then being able to control it and build it into your own interfaces, that is fun.	Answer:answers own question	Solution:benefit	rule of three or repetition	excited	hopeful	2	that is fun	-
+362	13:50	So you might want to give this to your family.	Continue:add	Teach:tip	direct you	sincere	informed	1	give this to your family	-
+363	13:50	Give it to your grandma.	Continue:example-of	Teach:tip	direct you	amused	amused	1	Give it to your grandma	-
+364	13:50	Build a custom interface with your face on it.	Continue:add	Teach:tip	direct you; rule of three or repetition	amused	amused	1	with your face on it	-
+365	13:56	Interface.	Continue:add	Aside:joke	pattern break	amused	amused	1	Interface	Pun on inter-face after "your face on it".
+366	13:56	That just came to my mind.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	just came to my mind	-
+367	13:56	Oh, I forgot to show you one more thing, which is also kind of unique about Nod.	Pivot:new topic	Re-hook:best part coming	tease of what's coming; named person or brand	excited	curious	2	I forgot to show you one more thing	-
+368	14:03	That's the memory.	Answer:delivers a promise	Solution:feature	-	matter-of-fact	informed	1	That's the memory	-
+369	14:03	Watch this.	Continue:add	Re-hook:tease ahead	direct you	excited	curious	1	Watch this	-
+370	14:03	My name is Terry.	Continue:add	Proof:demo	-	amused	amused	1	My name is Terry	Demo dialogue: creator to the agent (a made-up name).
+371	14:07	Notice what happened here.	Continue:add	Proof:demo	direct you	matter-of-fact	curious	1	Notice what happened here	-
+372	14:07	Like most AI agents out there, when you tell it things about you, it's going to save that into its memory for next time.	Continue:explain	Setup:context	direct you	matter-of-fact	informed	1	save that into its memory	-
+373	14:12	Nod does that,	Agree:confirm	Setup:context	named person or brand	matter-of-fact	informed	1	Nod does that	-
+374	14:12	but in that crazy way it does things, it has to quote you.	Reverse:twist	Contrast:them vs us	direct you	amused	informed	2	it has to quote you	-
+375	14:16	There is a separate memory agent is going to be the lowest tier agent, whatever thing you choose.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	separate memory agent	-
+376	14:21	So like ChatGPT, it's going to choose Luna.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	it's going to choose Luna	-
+377	14:21	If it's Anthropic, it might choose Haiku.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	it might choose Haiku	-
+378	14:26	But this separate agent is also in a black box, isolation ward, and it has to verify from the database encode that you said it and then it will write it to memory, which again is a very important thing in security because we've seen AI memory poisoning happening.	Continue:explain	Stakes:fear	-	sincere	anxious or FOMO	2	AI memory poisoning happening	Line first explains how the memory check works; tagged the security stakes that end it.
+379	14:39	If you look at Nod and go to settings, go to memory, there it is.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	go to memory, there it is	-
+380	14:43	Memory confirmed.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Memory confirmed	-
+381	14:43	And you can track it down to the exact moment.	Continue:add	Solution:feature	direct you	matter-of-fact	informed	1	track it down to the exact moment	-
+382	14:43	And speaking of tracking, we do have usage and it'll show you everything that's happened, everything that's been going on.	Pivot:new topic	Solution:feature	direct you	matter-of-fact	informed	1	speaking of tracking	-
+383	14:52	Let me know what you think in the comments below.	Pivot:to CTA	CTA:comment	direct you	sincere	motivated	1	Let me know what you think	-
+384	14:52	Are you going to use this?	Continue:add	CTA:comment	unanswered question; direct you	curious	curious	1	Are you going to use this?	-
+385	14:52	If you're going to use it, what are you going to do with it?	Continue:add	CTA:comment	direct you	curious	curious	1	what are you going to do with it?	-
+386	14:56	Have you been waiting for something like this?	Continue:add	CTA:comment	direct you	curious	curious	1	waiting for something like this?	-
+387	14:56	And while we're at it, have you hacked the YouTube algorithm today?	Pivot:to CTA	CTA:subscribe	signature phrase or ritual; direct you	amused	amused	2	hacked the YouTube algorithm today?	-
+388	15:01	Let's make sure you do.	Continue:add	CTA:subscribe	direct you	excited	motivated	1	make sure you do	-
+389	15:01	Hit that like button, notification bell, comment, subscribe.	Continue:add	CTA:subscribe	rule of three or repetition; signature phrase or ritual	excited	motivated	2	like button, notification bell, comment, subscribe	Also like, bell and comment CTAs; tagged subscribe, which ends the line.
+390	15:01	You got to hack YouTube today, ethically of course.	Continue:add	Aside:joke	signature phrase or ritual	amused	amused	1	ethically of course	Line is also a subscribe CTA; tagged the joke that ends it.
+391	15:06	That's all I got.	Continue:add	Connect:sign-off	-	matter-of-fact	informed	1	That's all I got	-
+392	15:06	I'll catch you guys next time.	Continue:add	Connect:sign-off	signature phrase or ritual	sincere	informed	1	catch you guys next time	-
+393	15:06	Hey, you made it to the end of my video and at the end of my videos I like to pray for you, my audience.	Pivot:new topic	Connect:care or values	signature phrase or ritual; direct you	sincere	moved	2	I like to pray for you	-
+394	15:12	Now, this is the second time I've recorded this video cuz I wasn't happy with the first version,	Continue:explain	Connect:personal backstory	-	humble	informed	1	wasn't happy with the first version	-
+395	15:12	but I think the prayer I did in the first version is really good and it's what's needed for me right now and maybe for you.	Agree:concede	Connect:care or values	direct you	sincere	moved	2	what's needed for me right now	-
+396	15:21	So here's me from yesterday or the day before.	Continue:add	Setup:scene	pattern break	matter-of-fact	informed	1	me from yesterday	-
+397	15:24	I've been recording for like 3 hours and I'm very tired and I think that many of you might be tired, maybe not just exhausted from work, maybe you are,	Continue:add	Viewer voice:empathy	specific number; direct you	vulnerable	validated	2	many of you might be tired	-
+398	15:33	but just tired from life.	Escalate:sharper claim	Viewer voice:empathy	-	empathetic	moved	2	tired from life	-
+399	15:33	Work is bogging you down.	Continue:example-of	Viewer voice:empathy	direct you	empathetic	validated	2	Work is bogging you down	-
+400	15:39	All the worries and cares and and everything can be a lot.	Continue:add	Viewer voice:empathy	rule of three or repetition	empathetic	validated	2	worries and cares	-
+401	15:43	So I want to pray for you in that right now.	Continue:add	Connect:care or values	direct you	sincere	moved	2	I want to pray for you	-
+402	15:43	God, I thank you for this person on on the other side of the screen.	Continue:add	Connect:gratitude	-	sincere	moved	2	I thank you for this person	-
+403	15:50	I thank you for who they are, that they're here, that they're hungry for tech and excited.	Continue:add	Connect:gratitude	rule of three or repetition	sincere	moved	2	hungry for tech and excited	-
+404	15:54	And I ask that you would give them energy and strength, energize them.	Continue:add	Connect:care or values	-	sincere	moved	2	give them energy and strength	-
+405	16:02	Um let the things that are weighing them down be lifted from their shoulders right now.	Continue:add	Connect:care or values	-	sincere	moved	2	lifted from their shoulders	-
+406	16:08	Let them feel that weight lifted off.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	feel that weight lifted off	-
+407	16:08	And help them to be just optimistic, relentlessly optimistic.	Escalate:sharper claim	Connect:care or values	rule of three or repetition	sincere	hopeful	2	relentlessly optimistic	-
+408	16:16	Help them to trust in you feel lighter as I'm praying for them right now.	Continue:add	Connect:care or values	-	sincere	moved	2	feel lighter	-
+409	16:23	And help them to tackle what's ever in front whatever is in front of them right now.	Continue:add	Connect:care or values	rule of three or repetition	sincere	motivated	2	whatever is in front of them	-
+410	16:28	Um give them an idea I give them a way through, whether it's a personal thing or a work thing, just got to give them the path forward.	Continue:add	Connect:care or values	-	sincere	hopeful	2	give them the path forward	-
+411	16:37	Bless them indeed, bless their lives.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	bless their lives	-
+412	16:37	And I pray ultimately that they will come to know you, Jesus.	Escalate:raise stakes	Connect:care or values	-	sincere	moved	3	come to know you, Jesus	-
+413	16:44	Cuz you are everything.	Continue:explain	Connect:care or values	superlative	sincere	moved	2	you are everything	-
+414	16:44	It's by you that we live.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	It's by you that we live	-
+415	16:50	It's by you that we have life at all.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	we have life at all	-
+416	16:50	And it's the reason I'm doing what I'm doing.	Continue:add	Connect:care or values	-	sincere	moved	2	the reason I'm doing what I'm doing	-
+417	16:56	It's in your name I pray, Jesus.	Continue:add	Connect:sign-off	signature phrase or ritual	sincere	moved	2	in your name I pray	-
+418	16:56	Amen.	Continue:add	Connect:sign-off	signature phrase or ritual	sincere	moved	1	Amen	-
+419	16:56	All right, I'm tired.	Pivot:zoom out	Aside:self-talk or meta	pattern break	amused	amused	1	I'm tired	-
+420	16:56	I'll catch you guys next time.	Callback:repeats a phrase	Connect:sign-off	signature phrase or ritual	sincere	informed	1	catch you guys next time	-

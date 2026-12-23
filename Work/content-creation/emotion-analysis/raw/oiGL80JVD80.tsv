@@ -1,0 +1,19 @@
+1	00:00	I just gave Claude 100 real freelance job postings from $10 all the way up to $15,000, and then I had a second Claude who played the picky client that only pays if the project is perfect.	Start:-	Hook:story drop-in	specific number; named person or brand	excited	curious	3	100 real freelance job postings	-
+2	00:08	So this one's 400 customer records that are stuck in a PDF, and Claude typed them into Excel, cleaned them up, and wrote the report in about 11 minutes, and this one was paid in full.	Continue:example-of	Proof:example	specific number; rule of three or repetition	matter-of-fact	impressed	2	this one was paid in full	-
+3	00:17	Here's a $140 freelance job, a tractor-pulling game, and Claude built a physics sim that you can actually drive, paid in full.	Continue:add	Proof:example	specific number; rule of three or repetition	matter-of-fact	impressed	2	a physics sim that you can actually drive	-
+4	00:21	Now what about a $1,250 freelance job?	Escalate:bigger number	Setup:rhetorical question	specific number; unanswered question	curious	curious	2	what about a $1,250 freelance job?	-
+5	00:21	An Unreal Engine game,	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	An Unreal Engine game	-
+6	00:26	but Claude never got Unreal running, so the client couldn't even press play and Claude did not get paid for this one.	Reverse:twist	Proof:example	pattern break	matter-of-fact	surprised	3	Claude did not get paid for this one	-
+7	00:29	And here we have a $15,000 freelance job, which was for a business website.	Escalate:bigger number	Setup:context	specific number	matter-of-fact	curious	2	a $15,000 freelance job	-
+8	00:34	Claude said that it tested it on the smallest phones,	Continue:add	Setup:context	-	matter-of-fact	informed	1	tested it on the smallest phones	-
+9	00:34	but it never actually did.	Reverse:reveal	Problem:mistake	short punch line after a long one	skeptical	surprised	3	it never actually did	-
+10	00:34	And the menu button hangs off the edge of the screen.	Continue:example-of	Proof:example	-	matter-of-fact	amused	1	hangs off the edge of the screen	-
+11	00:38	So Claude did not get paid for this one.	Continue:explain	Payoff:conclusion	rule of three or repetition	matter-of-fact	informed	2	did not get paid for this one	-
+12	00:38	So all 20 of the cheapest jobs got paid and only one of the top 20 did.	Pivot:zoom out	Payoff:reveal	specific number	matter-of-fact	surprised	3	only one of the top 20 did	-
+13	00:42	Overall, Claude got paid on 61 out of the 100 jobs for $12,564 total.	Continue:add	Payoff:reveal	specific number	matter-of-fact	impressed	2	61 out of the 100 jobs	-
+14	00:47	And it cost about 555 bucks to actually run all this.	Continue:add	Claim:assertion	specific number	matter-of-fact	informed	1	about 555 bucks	-
+15	00:47	And every big job that didn't pay came back as a fix this first type of feedback because Claude only got one shot.	Continue:add	Claim:generalization	-	matter-of-fact	informed	1	Claude only got one shot	-
+16	00:59	And what that shows me is that Claude alone can do a lot of freelance work,	Judge:verdict	Payoff:lesson	named person or brand	sincere	hopeful	2	Claude alone can do a lot	-
+17	00:59	but in order to really get paid, you have to apply your expertise and your human skills on top of that.	Reverse:twist	Payoff:lesson	direct you	confident	motivated	3	apply your expertise and your human skills	-
+18	01:02	But then of course, actually getting hired and handling the client is still on you.	Escalate:raise stakes	Problem:obstacle	direct you	matter-of-fact	anxious or FOMO	2	still on you	-
+19	01:06	So comment hired and I'll send you my first client SOP, which is the exact steps to land your first AI automation client.	Pivot:to CTA	CTA:comment keyword	direct you	confident	wanting	2	comment hired	Keyword is 'hired'.

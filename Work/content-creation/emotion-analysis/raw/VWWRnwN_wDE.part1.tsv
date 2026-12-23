@@ -1,0 +1,182 @@
+1a	00:00	and that's really what's propelling the industry.	Start:-	Hook:cold open	open loop	confident	curious	3	what's propelling the industry	Split from line 1; opens mid-sentence, likely a clip from later in the video.
+1b	00:00	$80 million.	Pivot:new topic	Hook:curiosity gap	specific number; short punch line after a long one	confident	curious	3	$80 million.	Split from line 1.
+2	00:00	That's how much Nvidia spends on research and development every single day.	Answer:closes a question	Hook:bold claim	specific number; named person or brand	confident	surprised	3	every single day	-
+3a	00:09	In the last three months alone, Nvidia brought in $116 billion.	Escalate:bigger number	Claim:assertion	specific number; named person or brand	confident	impressed	2	brought in $116 billion	Split from line 3.
+3b	00:09	from data centers, $108 billion.	Continue:add	Claim:assertion	specific number	matter-of-fact	informed	2	from data centers, $108 billion	Split from line 3.
+4	00:15	The other $8 billion is everything else, including people like us, the ones buying their graphics cards, their gaming laptops, even the chip inside the Nintendo Switch too.	Continue:add	Contrast:them vs us	specific number; named person or brand	matter-of-fact	surprised	2	including people like us	-
+5	00:28	But now there's something new, RTX Spark, Nvidia's first real shot at what Apple did with Apple Silicon, a CPU and a GPU on one chip sharing one pool of memory.	Pivot:new topic	Solution:reveal	named person or brand	excited	curious	3	Nvidia's first real shot at what Apple did	-
+6	00:41	And this, this is one of the first laptops to have it, the ASUS ProArt P14.	Pivot:zoom in	Solution:reveal	named person or brand	excited	curious	2	one of the first laptops to have it	-
+7	00:48	ASUS sent it over and sponsored the video and have been using it as my main computer for the past month for this video.	Pivot:to offer or sponsor	Solution:sponsor read	named person or brand	matter-of-fact	informed	1	sent it over and sponsored the video	Also gives a month of daily use as a credential; tagged the sponsor disclosure.
+8	00:56	And I think Nvidia is coming for Apple.	Pivot:back to main topic	Hook:bold claim	named person or brand; short punch line after a long one	confident	curious	3	Nvidia is coming for Apple	-
+9	01:08	You see, here's what's interesting.	Continue:explain	Re-hook:tease ahead	open loop; direct you	confident	curious	2	here's what's interesting	-
+10	01:08	We all know Nvidia doesn't sell chips anymore, right?	Continue:explain	Setup:context	direct you; named person or brand	confident	validated	1	We all know	Probably means Nvidia doesn't only sell chips; tagged as spoken.
+11	01:14	In fact, it's actually giving its models away as well, fully open like weights, data, how they trained it, like even butt hugging face, uh, the place where people download most of these models.	Escalate:sharper claim	Claim:assertion	named person or brand	confident	surprised	2	giving its models away as well	-
+12	01:26	Because what Nvidia seems to want is to run these models on your desk instead of the cloud.	Continue:explain	Claim:assertion	direct you	confident	curious	2	on your desk instead of the cloud	-
+13	01:33	And if that's going to happen, well, guess what?	Continue:explain	Setup:rhetorical question	open loop; direct you	confident	curious	2	well, guess what?	-
+14	01:33	They want you to run them on their chips.	Answer:answers own question	Payoff:conclusion	direct you; short punch line after a long one	confident	informed	2	run them on their chips	-
+15	01:41	If you guys enjoy the passion and heart we pour on these videos, please consider subscribing.	Pivot:to CTA	CTA:subscribe	direct you	sincere	motivated	1	please consider subscribing	-
+16	01:45	We're trying to hit that 700,000 subscriber mark.	Continue:explain	CTA:subscribe	specific number	sincere	motivated	1	700,000 subscriber mark	-
+17	01:49	I hope you guys enjoy the show.	Continue:add	Connect:greeting or series intro	direct you	sincere	informed	1	enjoy the show	-
+18	01:49	The P14 is a byproduct of data centers, the byproduct of a $108 billion data center business.	Callback:returns to an earlier point	Claim:assertion	specific number; rule of three or repetition	confident	curious	2	a byproduct of data centers	Returns to the $108 billion data-center figure from line 3b.
+19	01:58	This is a I've been using for a while now, running 24/7 connected to some of the most expensive equipment I own, powering a full desk setup that never sleeps, Hermes.	Pivot:zoom in	Proof:personal story	specific number; named person or brand	matter-of-fact	impressed	1	running 24/7	Caption garbled; Hermes seems to name what the laptop runs.
+20	02:12	But to understand how a laptop like this even exists, think about Formula One.	Pivot:zoom out	Proof:analogy	named person or brand; open loop	calm teacher	curious	2	think about Formula One	-
+21	02:18	Some of the smartest engineers on the planet, budgets in the hundreds of millions, all to make one car a few tenths of a second faster.	Continue:explain	Proof:analogy	superlative; specific number	awed	impressed	2	a few tenths of a second faster	-
+22	02:28	Hybrid engines, energy recovery, cooling, materials, software.	Continue:example-of	Proof:analogy	rule of three or repetition	matter-of-fact	informed	1	Hybrid engines, energy recovery, cooling	-
+23	02:33	But over time, it finds its way down.	Continue:explain	Proof:analogy	-	calm teacher	curious	1	it finds its way down	-
+24	02:33	The Mercedes AMG One runs an engine derived straight from its Formula One car.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	impressed	1	derived straight from its Formula One car	-
+25	02:41	And smaller pieces of that engineering end up eventually in the cars the rest of us drive.	Continue:add	Proof:analogy	direct you	calm teacher	informed	1	the cars the rest of us drive	-
+26	02:49	And so Nvidia, Nvidia kind of works the same way, except the racetrack is a data center, building some of the most powerful computers on Earth.	Answer:closes a question	Payoff:conclusion	superlative; named person or brand	confident	informed	2	the racetrack is a data center	Closes the analogy opened in line 20.
+27	02:57	And this is the part most people don't realize.	Continue:add	Re-hook:tease ahead	open loop	confident	curious	2	the part most people don't realize	-
+28	03:03	Nvidia doesn't just sell one piece of the data center.	Answer:delivers a promise	Claim:assertion	named person or brand	confident	curious	2	doesn't just sell one piece	-
+29	03:03	They sell the GPUs, the CPUs, the networking that connects thousands of them together, entire server racks built, cooled, and ready to plug in.	Continue:explain	Proof:example	rule of three or repetition	confident	impressed	2	entire server racks built, cooled	-
+30	03:17	I mean, one single rack can hold 72 GPUs that work together like one giant computer.	Escalate:bigger number	Proof:number	specific number	awed	impressed	2	one single rack can hold 72 GPUs	-
+31	03:25	And on top of all that hardware, the software.	Continue:add	Claim:assertion	topper	confident	curious	1	on top of all that hardware	-
+32	03:25	CUDA, almost 20 years of tools that developers and AI companies build everything on.	Continue:explain	Proof:example	named person or brand; specific number	matter-of-fact	impressed	1	almost 20 years of tools	-
+33	03:34	Sounds familiar?	Pivot:zoom out	Setup:rhetorical question	direct you; short punch line after a long one	confident	curious	2	Sounds familiar?	-
+34	03:34	It's exactly what Apple does with people like you and me.	Answer:answers own question	Proof:analogy	named person or brand; direct you	confident	validated	2	exactly what Apple does	-
+35	03:40	Apple makes the chip, the hardware, the software.	Continue:explain	Proof:analogy	rule of three or repetition; named person or brand	matter-of-fact	informed	1	the chip, the hardware, the software	-
+36	03:40	So once you're in, you don't really want to leave.	Continue:explain	Claim:generalization	direct you	confident	validated	2	you don't really want to leave	-
+37	03:48	Nvidia did the same thing with data centers.	Callback:returns to an earlier point	Claim:assertion	named person or brand	confident	informed	1	Nvidia did the same thing	-
+38	03:48	Once a company builds on CUDA, switching isn't just buying different chips, it's rebuilding everything.	Escalate:raise stakes	Contrast:reframe	named person or brand	confident	impressed	2	it's rebuilding everything	-
+39	03:57	And to make those racks work, Nvidia had to solve the hard part, getting a CPU and GPU to share data fast without wasting power.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	solve the hard part	-
+40	04:05	RTX Spark takes that same idea, the same gray CPU and black well GPU designs and shrinks it into a laptop.	Callback:returns to an earlier point	Solution:how it works	named person or brand	confident	impressed	2	shrinks it into a laptop	Returns to RTX Spark from line 5; gray CPU and black well are likely Grace and Blackwell misheard.
+41a	04:18	All of that practically ended up in here.	Continue:add	Payoff:conclusion	-	confident	impressed	2	practically ended up in here	Split from line 41.
+41b	04:18	quick first impressions of this laptop.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	quick first impressions	Split from line 41.
+42	04:25	The trackpad is nice and big and it's haptic.	Continue:example-of	Solution:feature	-	excited	informed	1	nice and big and it's haptic	-
+43	04:25	Like it has haptic feedback when you click on it.	Continue:explain	Solution:feature	direct you	matter-of-fact	informed	1	haptic feedback when you click	-
+44	04:31	It's not like a mechanical thing from what I can see.	Continue:explain	Solution:feature	-	matter-of-fact	informed	1	not like a mechanical thing	-
+45	04:31	Very nice.	Judge:praise	Aside:demo reaction	short punch line after a long one	excited	impressed	1	Very nice.	-
+46	04:31	I really really like this.	Continue:add	Aside:demo reaction	rule of three or repetition	excited	impressed	1	I really really like this	-
+47	04:37	This is a good start.	Judge:verdict	Aside:demo reaction	-	excited	curious	1	This is a good start	-
+48	04:37	I don't know if you guys can hear it,	Pivot:digression	Aside:self-talk or meta	direct you	matter-of-fact	curious	1	if you guys can hear it	-
+49	04:37	but It's also insane uh the whole workflow I've been able to build across the years.	Pivot:new topic	Claim:assertion	-	excited	impressed	2	It's also insane	-
+50	04:46	Like I already have access to my server at the office right now.	Continue:example-of	Proof:demo	-	excited	impressed	1	access to my server at the office	-
+51	04:51	It's pretty freaking crazy.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	pretty freaking crazy	-
+52	04:51	I love it.	Continue:add	Aside:demo reaction	short punch line after a long one	excited	impressed	1	I love it	-
+53	04:51	Now you guys see this?	Pivot:zoom in	Proof:demo	direct you	matter-of-fact	curious	1	you guys see this?	-
+54	04:55	Uh this is my main computer at home.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	my main computer at home	-
+55	04:55	I would need to pretty much replicate the same workflow on this basic scene.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	replicate the same workflow	-
+56	05:02	So that's what I'm going to do because this is the exact same workflow I have at the studio now here at home and now I'm going to have it in this RTX Spark.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	have it in this RTX Spark	-
+57	05:10	This is what everyone has been talking about, the latest and greatest when it comes down to hardware powering a laptop.	Pivot:zoom out	Claim:assertion	superlative	excited	impressed	2	the latest and greatest	-
+58	05:17	This has been a laptop that well I've been using like any other cuz truthfully as exciting as this new tech sounds, nothing has changed within my main workflow.	Reverse:twist	Contrast:expectation vs reality	-	sincere	surprised	2	nothing has changed within my main workflow	-
+59	05:26	I mean for the sake of understanding this new architecture, I did use it a lot.	Agree:concede	Proof:personal story	-	sincere	informed	1	I did use it a lot	-
+60	05:33	I mean the first day I was glued to it.	Continue:add	Proof:personal story	-	excited	informed	1	I was glued to it	-
+61	05:33	This here is a laptop that weighs 1.48 kilos.	Pivot:new topic	Solution:feature	specific number	matter-of-fact	informed	1	weighs 1.48 kilos	-
+62	05:39	It's a 13.9 mm thin at its thinnest.	Continue:add	Solution:feature	specific number	matter-of-fact	informed	1	13.9 mm thin	-
+63	05:43	The whole body is CNC machined metal, not much flex,	Continue:add	Solution:feature	-	matter-of-fact	informed	1	CNC machined metal, not much flex	-
+64	05:43	but some weird alignment I discovered a few days ago.	Reverse:twist	Problem:mistake	open loop	sincere	curious	2	some weird alignment I discovered	-
+65	05:50	I'll I'll talk about that later.	Continue:add	Re-hook:tease ahead	tease of what's coming; open loop	matter-of-fact	curious	2	talk about that later	The alignment issue is not paid off within this chunk.
+66	05:50	I think its strongest suit though is the panel.	Pivot:new topic	Claim:assertion	superlative	confident	curious	2	strongest suit though is the panel	-
+67	05:56	Acer make one of the best OLED panels out there.	Continue:explain	Proof:authority or quote	named person or brand; superlative	confident	informed	1	one of the best OLED panels	Caption says Acer; likely ASUS.
+68	06:00	A 14 in 3K OLED display pushing 120 Hz and up to 1,600 nits in HDR.	Continue:example-of	Proof:number	specific number	matter-of-fact	impressed	2	up to 1,600 nits in HDR	-
+69	06:08	It offers touch, stylus, you know, the whole thing.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	touch, stylus, you know, the whole thing	-
+70	06:12	And the haptic touchpad is big and feels great.	Callback:returns to an earlier point	Solution:feature	rule of three or repetition	excited	informed	1	haptic touchpad is big and feels great	Repeats the trackpad point from line 42.
+71	06:12	And unlike a lot of thin laptops, it didn't give up its ports, you know?	Pivot:new topic	Contrast:them vs us	direct you	confident	impressed	2	didn't give up its ports	-
+72	06:20	Because here, uh well, this is what actually allowed me to really power up my entire desk setup I built a few weeks ago.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	power up my entire desk setup	-
+73	06:29	Three USB four, um a USB-A, a full-sized HDMI, and a full SD card reader.	Continue:example-of	Solution:feature	specific number; rule of three or repetition	matter-of-fact	informed	1	Three USB four	-
+74	06:35	All of it is powered by a 90 watt hour battery.	Continue:add	Solution:feature	specific number	matter-of-fact	informed	1	90 watt hour battery	-
+75	06:35	And to test RTX Spark, I did quite a few battery life tests.	Pivot:zoom in	Setup:context	named person or brand	matter-of-fact	curious	1	quite a few battery life tests	-
+76	06:43	So I'm just doing this whole project right now.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	doing this whole project right now	-
+77	06:43	I'm almost done.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I'm almost done	-
+78	06:43	Computer is currently at 38%.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	currently at 38%	-
+79	06:48	It's 9:37 AM on this computer.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	9:37 AM on this computer	-
+80	06:48	Uh I have to change the time really because the real time is 12:37.	Disagree:correct	Aside:self-talk or meta	specific number	amused	amused	1	the real time is 12:37	-
+81	06:55	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yeah.	Filler-only line; kept because input lines are never merged.
+82	06:55	So I think if I do the math, I think I started working at like 6:00 AM.	Continue:explain	Proof:demo	specific number	matter-of-fact	informed	1	started working at like 6:00 AM	-
+83	06:59	Uh so 3 hours and a half, I've eaten about uh 52% 60 %.	Continue:explain	Proof:number	specific number	matter-of-fact	informed	1	3 hours and a half	-
+84	07:06	Yeah, 62 %.	Disagree:correct	Proof:number	specific number; short punch line after a long one	matter-of-fact	informed	1	62 %	Self-correction of the figure in line 83.
+85	07:06	And note that I've been keeping brightness at medium to high.	Continue:add	Setup:context	-	matter-of-fact	informed	1	brightness at medium to high	-
+86	07:10	Also keyboard brightness, it's been at low.	Continue:add	Setup:context	-	matter-of-fact	informed	1	keyboard brightness, it's been at low	-
+87	07:10	And let's take a look right here.	Continue:add	Proof:demo	participation	matter-of-fact	curious	1	let's take a look right here	-
+88	07:14	Power mode set to balance.	Continue:add	Setup:context	-	matter-of-fact	informed	1	Power mode set to balance	-
+89	07:14	Apparently with my current usage, uh my estimated time remaining is 2 hours and 18 minutes.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	2 hours and 18 minutes	-
+90	07:22	It makes sense.	Judge:verdict	Aside:self-talk or meta	-	matter-of-fact	informed	1	It makes sense	-
+91	07:22	I mean, these are the apps I'm I'm currently using.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	the apps I'm I'm currently using	-
+92	07:25	From 100 % to 30 % I often saw 4 hours of use,	Pivot:zoom out	Proof:number	specific number	matter-of-fact	informed	1	I often saw 4 hours of use	-
+93	07:25	but I mean, that was the first week I really started using it.	Disagree:correct	Proof:personal story	-	sincere	informed	1	that was the first week	-
+94	07:33	As the days went by, this easily became my daily laptop, the laptop I used to get work done.	Continue:add	Proof:personal story	-	sincere	informed	1	easily became my daily laptop	-
+95	07:39	I used it a lot with Codex to develop some websites, little projects I have going on with Anki Motors.	Continue:example-of	Proof:personal story	named person or brand	matter-of-fact	informed	1	used it a lot with Codex	-
+96	07:45	And I was always checking the time because really guys, I think we can all agree that power efficiency is the main issue with Windows laptops.	Pivot:zoom out	Problem:pain	direct you; named person or brand	confident	validated	2	power efficiency is the main issue	-
+97	07:52	No matter what you do, a Windows laptop with a very regular workflow, like it could be the most admin workflow ever, lightweight without asking too much of it, most of them struggle to get through a full work day.	Escalate:sharper claim	Problem:status quo	direct you	frustrated	validated	2	struggle to get through a full work day	-
+98	08:06	So does RTX Spark fix that?	Continue:explain	Setup:rhetorical question	open loop; named person or brand	curious	curious	2	does RTX Spark fix that?	-
+99	08:06	Um, honestly, not really.	Answer:answers own question	Payoff:conclusion	short punch line after a long one	sincere	surprised	3	honestly, not really	-
+100	08:11	It's not worse than other Windows laptops, which is already impressive with this much power inside,	Agree:concede	Claim:assertion	-	sincere	informed	1	already impressive with this much power	-
+101	08:11	but it's not MacBook level either.	Disagree:correct	Contrast:them vs us	named person or brand	sincere	informed	2	not MacBook level either	-
+102	08:19	This is first generation hardware, so I'd expect the next one to hopefully do better.	Continue:explain	Claim:prediction	-	sincere	hopeful	1	expect the next one to hopefully do better	-
+103	08:25	That's a bet, not a promise.	Disagree:correct	Contrast:reframe	short punch line after a long one	sincere	informed	2	a bet, not a promise	Creator hedges his own prediction from line 102.
+104	08:25	Anyways, look, this is a laptop I brought everywhere with me, my own little data center in the car, which is impressive.	Pivot:new topic	Proof:personal story	-	excited	impressed	1	my own little data center in the car	-
+105	08:34	It also chilled in my kitchen island for for days.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	chilled in my kitchen island	-
+106	08:34	I used it a lot to listen to podcasts while I cooked.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	listen to podcasts while I cooked	-
+107	08:42	I'm in no way saying I don't appreciate I I our viewers are freaking incredible.	Pivot:digression	Connect:gratitude	direct you	sincere	amused	1	our viewers are freaking incredible	Playful aside about listening to other podcasts; caption is garbled.
+108	08:46	I'm just saying like The the the the podcast that like the business guys go on are like, you know The speakers are better than most thin laptops,	Pivot:back to main topic	Claim:assertion	-	matter-of-fact	informed	1	better than most thin laptops	Caption garbled at the start.
+109	08:46	but six speakers, two tweeters, and four woofers with Dolby Atmos, they still aren't punchy enough to fill an open room like my kitchen.	Disagree:correct	Problem:obstacle	specific number; named person or brand	sincere	informed	2	still aren't punchy enough	-
+110	09:04	This laptop, however, I think is the best Windows machine I've ever had the pleasure of connecting to a full desk setup with the right control panel settings, the right Thunderbolt 4 cables, um and the the right displays.	Reverse:twist	Claim:assertion	superlative	confident	impressed	3	the best Windows machine I've ever had	-
+111	09:18	I discovered throughout the weeks that this can easily power up my peripherals, including my audio setup and connect to my server at 10 gigabit speeds.	Continue:explain	Proof:personal story	specific number	confident	impressed	2	10 gigabit speeds	-
+112	09:27	So, there goes the P14 powering the entire desk setup.	Continue:example-of	Proof:demo	named person or brand	excited	impressed	2	powering the entire desk setup	-
+113	09:32	Right now, I'm actually going to download Starfield.	Pivot:new topic	Re-hook:tease ahead	named person or brand	excited	curious	2	going to download Starfield	-
+114	09:32	I'm going to download that quickly cuz I actually want to try it out.	Continue:explain	Setup:context	-	matter-of-fact	curious	1	I actually want to try it out	-
+115	09:38	I've noticed that um DaVinci with both of these dual monitors running at 120 Hz runs buttery smooth.	Pivot:digression	Proof:personal story	named person or brand; specific number	excited	impressed	2	runs buttery smooth	-
+116	09:46	DaVinci runs buttery smooth.	Continue:add	Proof:personal story	rule of three or repetition	excited	impressed	1	DaVinci runs buttery smooth	Near-repeat of line 115.
+117	09:46	It's actually very, very nice, so I actually want to take a look at Starfield.	Pivot:back to main topic	Setup:context	named person or brand	excited	curious	1	take a look at Starfield	Praise plus intent in one line; tagged the closing intent to try Starfield.
+118	09:52	So, I'm going to download that, install it, and now we'll take a look at it together.	Continue:add	Re-hook:tease ahead	participation; rule of three or repetition	excited	curious	2	we'll take a look at it together	-
+119	09:59	Those those are the fans.	Pivot:zoom in	Proof:demo	-	matter-of-fact	informed	1	those are the fans	-
+120	09:59	I just changed the power mode to best performance cuz I'm connected to the desk setup, so I kind of want to get like full performance.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	changed the power mode to best performance	-
+121	10:07	I also changed uh my what's it called?	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	what's it called?	-
+122	10:11	The screen sleep and timeout stuff.	Answer:answers own question	Proof:demo	-	matter-of-fact	informed	1	screen sleep and timeout stuff	-
+123	10:11	I never wanted to turn off it's connected to the desk setup.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	never wanted to turn off	-
+124	10:20	So I got that going.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	I got that going	-
+125	10:20	But the fans are pretty loud right now.	Disagree:correct	Problem:obstacle	-	sincere	informed	2	fans are pretty loud right now	-
+126	10:23	Although this I can easily tweak the fan curves so it doesn't get too too hot like that.	Disagree:rebut	Solution:feature	-	matter-of-fact	relieved	1	easily tweak the fan curves	-
+127	10:29	Anyways, um Starfield is ready to play.	Pivot:back to main topic	Proof:demo	named person or brand	excited	curious	1	Starfield is ready to play	-
+128	10:29	So let's actually click play.	Continue:add	Proof:demo	participation	excited	curious	1	let's actually click play	-
+129	10:35	And let's take a look at this together.	Continue:add	Proof:demo	participation	excited	curious	1	take a look at this together	-
+130	10:35	Oh.	Judge:praise	Aside:demo reaction	pattern break	awed	surprised	2	Oh.	-
+131	10:35	Yes.	Continue:add	Aside:demo reaction	short punch line after a long one	excited	impressed	1	Yes.	-
+132	10:40	The beauty of RTX Spark is that it isn't just Apple Silicon for Windows.	Callback:returns to the hook	Contrast:reframe	named person or brand	confident	curious	2	isn't just Apple Silicon for Windows	Returns to the Apple Silicon comparison from line 5.
+133	10:45	It's still RTX.	Answer:closes a question	Payoff:reveal	short punch line after a long one; named person or brand	confident	impressed	3	It's still RTX.	-
+134	10:45	I can run Starfield on high settings, DLSS on balanced with no frame generation and enjoy some proper AAA gaming on a laptop like this with graphics that are getting pushed into literally dual ROG OLED ultrawides at 3440 by 1440p.	Continue:example-of	Proof:demo	specific number; named person or brand	excited	impressed	2	proper AAA gaming on a laptop	-
+135	11:03	Spark generates uh you know anywhere from 30 to 80 frames per second depending on what's on the screen and the game looks absolutely stunning.	Continue:add	Proof:number	specific number	excited	impressed	2	absolutely stunning	-
+136	11:12	Stutter free for the most part,	Judge:praise	Claim:assertion	-	matter-of-fact	informed	1	Stutter free for the most part	-
+137	11:12	but again it all depends on the scenes it needs to render.	Disagree:correct	Claim:assertion	-	sincere	informed	1	it all depends on the scenes	-
+138	11:20	The bigger the world, the less the FPS.	Continue:explain	Claim:rule	short punch line after a long one	calm teacher	informed	1	The bigger the world, the less the FPS	-
+139	11:24	But uh yeah, I think that what really surprised me here was thermals because really at the end of the day I was expecting this to get incredibly hot like every other gaming laptop I've owned.	Reverse:twist	Contrast:expectation vs reality	-	awed	curious	3	what really surprised me here was thermals	-
+140	11:38	Damn.	Judge:praise	Aside:demo reaction	pattern break	awed	surprised	2	Damn.	-
+141	11:38	Okay, I'm actually extremely I'm actually extremely impressed with the way it's handling it.	Judge:praise	Aside:demo reaction	rule of three or repetition	awed	impressed	2	actually extremely impressed	-
+142	11:44	Um I'm in high settings like I said.	Callback:repeats a phrase	Proof:demo	-	matter-of-fact	informed	1	high settings like I said	-
+143	11:44	It uh drops below 30 frames per second depending on the scenes.	Agree:concede	Proof:number	specific number	sincere	informed	1	drops below 30 frames per second	-
+144	11:52	It's not as bad as uh I thought it would be.	Judge:verdict	Contrast:expectation vs reality	-	sincere	relieved	2	not as bad as uh I thought	-
+145	11:57	Like I've been literally playing Starfield for the past hour and uh thermally as well like that's even a word,	Continue:explain	Proof:personal story	named person or brand	matter-of-fact	informed	1	playing Starfield for the past hour	-
+146	11:57	but you know what I mean.	Continue:add	Aside:self-talk or meta	direct you	amused	amused	1	you know what I mean	-
+147	12:06	Very nice.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	Very nice.	-
+148	12:06	The computer's not that hot actually.	Continue:explain	Proof:demo	-	matter-of-fact	impressed	1	not that hot actually	-
+149	12:06	Let me just Maybe let me just disconnect this whole thing.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	disconnect this whole thing	-
+150	12:14	Wow, yeah.	Judge:praise	Aside:demo reaction	pattern break	awed	surprised	2	Wow, yeah.	-
+151	12:14	It's not as hot as it should be getting.	Continue:explain	Proof:demo	-	matter-of-fact	impressed	1	not as hot as it should be getting	-
+152	12:14	Uh wow.	Continue:add	Aside:demo reaction	rule of three or repetition	awed	impressed	1	Uh wow.	-
+153	12:18	Okay, that's nice.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	that's nice	-
+154	12:18	Game also resumes like right away.	Continue:add	Proof:demo	-	matter-of-fact	impressed	1	resumes like right away	-
+155	12:18	Um that's also very very cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	very very cool	-
+156	12:23	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yeah.	Filler-only line; kept because input lines are never merged.
+157	12:23	This display, by the way, gorgeous.	Pivot:new topic	Claim:assertion	-	excited	impressed	2	This display, by the way, gorgeous	-
+158	12:23	It's also touch.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	It's also touch	-
+159	12:23	Um this is a lot like the MacBook Pro.	Continue:add	Claim:assertion	named person or brand	confident	impressed	2	a lot like the MacBook Pro	-
+160	12:30	Like I mentioned before, this here is a 14-in 3K OLED display pushing 120 Hz and in a game like Starfield, I mean an OLED like this makes space actually look like space.	Callback:repeats a phrase	Solution:benefit	specific number; named person or brand	excited	impressed	2	makes space actually look like space	Repeats the display specs from line 68.
+161	12:38	Even though this is an extremely glossy display, I I find that the brightness is plenty, so it actually helps.	Agree:concede	Solution:benefit	-	matter-of-fact	informed	1	the brightness is plenty	-
+162	12:47	The border though could be a little bit less chunky,	Judge:criticize	Problem:obstacle	-	sincere	informed	1	could be a little bit less chunky	-
+163	12:47	but I guess that's okay.	Agree:concede	Aside:self-talk or meta	-	sincere	informed	1	I guess that's okay	-
+164	12:54	For video editing, which I'm sure many of you don't really care about,	Pivot:new topic	Viewer voice:empathy	direct you	humble	validated	1	many of you don't really care about	-
+165	12:54	but RTX Spark keeps up with my MacBook for my workflow like very damn well.	Disagree:rebut	Claim:assertion	named person or brand	confident	impressed	2	keeps up with my MacBook	-
+166	13:02	I will go ahead and put that statement out there actually,	Continue:add	Re-hook:tease ahead	open loop	confident	curious	2	put that statement out there	-
+167	13:02	but this has been performing better than my Windows PC at the office with an RTX 5080, which is directly connected to the server I stole my footage in.	Escalate:sharper claim	Claim:assertion	named person or brand; specific number	confident	surprised	3	performing better than my Windows PC	Stole is likely stored misheard.
+168	13:16	It lags less for some reason and I mean I'm at home editing footage that lives somewhere else.	Continue:explain	Proof:personal story	-	matter-of-fact	impressed	1	It lags less for some reason	-
+169	13:22	Uh actually, the past three videos have been edited on this machine and those were big projects.	Escalate:sharper claim	Proof:personal story	specific number	confident	impressed	2	the past three videos have been edited	-
+170	13:28	So I'm finally connected to 10 gigabit Ethernet speeds through USB-C because of a Ethernet dongle I actually got from Unifi.	Continue:explain	Proof:example	specific number; named person or brand	matter-of-fact	informed	1	10 gigabit Ethernet speeds through USB-C	-
+171	13:36	So yeah, that's how this baby is connected to that.	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1	that's how this baby is connected	-
+172	13:40	Through Thunderbolt 3 I believe because of a Unifi adapter I got for the P14.	Continue:explain	Proof:example	named person or brand	matter-of-fact	informed	1	Through Thunderbolt 3 I believe	-
+173	13:46	Today is November 18th.	Pivot:new topic	Setup:scene	specific number	matter-of-fact	informed	1	Today is November 18th	-
+174	13:46	Been using [snorts] this laptop every single day as my work laptop or actually uh work computer really.	Continue:add	Proof:personal story	-	sincere	informed	1	every single day as my work laptop	-
+175	13:55	Yeah, like literally the work computer.	Continue:add	Proof:personal story	rule of three or repetition	sincere	informed	1	literally the work computer	-
+176	13:55	And weirdly enough, I wasn't expecting this from my Windows PC,	Continue:add	Contrast:expectation vs reality	delayed reveal	sincere	curious	2	I wasn't expecting this	-
+177	13:55	but it's been stutter-free for the most part.	Reverse:twist	Claim:assertion	rule of three or repetition	confident	impressed	2	stutter-free for the most part	Repeats the stutter-free phrase from line 136.
+178	14:02	Now it's currently 6:49 a.m.	Pivot:new topic	Setup:scene	specific number	matter-of-fact	informed	1	currently 6:49 a.m.	-
+179	14:02	I have a no wheel change to a 10 at 7:15 a.m. and I'm probably going to stay and wait for my car because I have a laptop.	Continue:explain	Proof:personal story	specific number	matter-of-fact	informed	1	stay and wait for my car	Caption garbled; no wheel change is likely a tire change.

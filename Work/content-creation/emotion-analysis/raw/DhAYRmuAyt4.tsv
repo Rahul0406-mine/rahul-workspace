@@ -1,0 +1,9 @@
+1	00:00	This new GitHub repo just killed the need for paid APIs, because it can now turn any website into its own API, even if it doesn't have one.	Start:-	Hook:bold claim	named person or brand; open loop	excited	surprised	3	just killed the need for paid APIs	-
+2	00:04	It's called Reverse API Engineer, and it's totally free to use.	Continue:add	Solution:price or free or access	named person or brand	excited	wanting	2	totally free to use	Also names the tool (Solution:reveal); tagged the last part per the two-things rule.
+3	00:09	Normally, to get data off of a website, you either have to pay for a scraping tool or hope that the site has its own built-in API.	Pivot:zoom out	Problem:status quo	direct you	matter-of-fact	validated	1	either have to pay for a scraping tool	-
+4	00:12	With this, just give it the site and tell it what data you want.	Pivot:back to main topic	Solution:how it works	direct you	confident	relieved	2	just give it the site	-
+5	00:16	Then an AI agent will browse the site and work out how to talk to its own backend for you.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	AI agent will browse the site	-
+6	00:21	From that, it builds you a clean API, so you can pull data from almost any site for free.	Continue:explain	Solution:benefit	direct you	confident	wanting	2	pull data from almost any site for free	-
+7	00:26	Even restricted sites work like LinkedIn, Instagram, and Reddit.	Escalate:sharper claim	Proof:example	named person or brand; rule of three or repetition	excited	impressed	2	Even restricted sites work	-
+8	00:26	And it doesn't break when the site changes its design.	Continue:add	Solution:feature	-	confident	impressed	1	doesn't break when the site changes	-
+9	00:29	So if you want to repo, just comment API down below and I'll send it to you.	Pivot:to CTA	CTA:comment keyword	direct you	matter-of-fact	wanting	2	just comment API down below	-

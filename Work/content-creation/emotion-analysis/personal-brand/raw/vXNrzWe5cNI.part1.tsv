@@ -1,0 +1,152 @@
+1	00:00	Every post that went viral for our clients this year was written for people who had never heard of that.	Start:-	Hook:result first	superlative	confident	curious	3	Every post that went viral	-
+2	00:04	Same move every time, and it's so simple.	Continue:add	Hook:curiosity gap	open loop	confident	curious	3	Same move every time, so simple	-
+3	00:07	It's kind of annoying, and six words are responsible for it.	Continue:add	Hook:number promise	specific number; open loop	amused	curious	3	six words are responsible for it	-
+4	00:15	Growth.	Answer:delivers a promise	Teach:framework name	delayed reveal; short punch line after a long one	matter-of-fact	curious	2	Growth.	Appears to be the first of the promised words; the rest arrive later.
+5	00:15	Someone who doesn't follow you doesn't care about you.	Continue:explain	Claim:generalization	direct you	matter-of-fact	called out	2	doesn't follow you doesn't care about you	-
+6	00:17	They care about four things.	Continue:add	Claim:assertion	specific number; open loop	matter-of-fact	curious	1	They care about four things	-
+7	00:20	News in their industry, people they already follow, brands they recognize, and anything that makes them feel something.	Answer:closes a question	Teach:framework name	rule of three or repetition	calm teacher	informed	1	News, people, brands, feel something	-
+8	00:25	Growth content borrows one of those four and attaches your thinking to it.	Continue:explain	Solution:how it works	-	calm teacher	informed	2	borrows one of those four	-
+9	00:30	That's the whole mechanic, and it assumes nobody has seen you before.	Continue:add	Claim:rule	-	confident	informed	2	That's the whole mechanic	-
+10	00:33	You don't need a following to run it.	Continue:add	Solution:benefit	direct you	confident	hopeful	2	You don't need a following	-
+11	00:35	The post works because they've never heard of you, and then it actually fixes that.	Continue:explain	Claim:assertion	-	confident	surprised	2	works because they've never heard of you	-
+12	00:39	It feels like cheating, which is exactly why we don't do it, and I'll get to that.	Reverse:twist	Re-hook:tease ahead	open loop; tease of what's coming	amused	curious	3	exactly why we don't do it	In the first 60 seconds, but pulls forward mid-hook rather than opening; tagged Re-hook.
+13	00:43	And here is why it works now more than ever.	Pivot:zoom out	Re-hook:tease ahead	tease of what's coming	confident	curious	2	why it works now more than ever	Starts at 00:43, inside the hook window; Re-hook chosen because it tees up the next section.
+14	00:48	LinkedIn used to be a network-based feed.	Continue:explain	Contrast:old way vs new way	named person or brand	matter-of-fact	informed	1	used to be a network-based feed	-
+15	00:49	You posted and your connections saw it.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	your connections saw it	-
+16	00:51	If you had 200 connections, your post reached those 200 people and then maybe people in their network.	Continue:example-of	Proof:example	specific number	calm teacher	informed	1	200 connections, reached those 200	-
+17	00:56	You were always dependent on your connections and your connections' connections.	Continue:add	Problem:status quo	direct you	matter-of-fact	informed	1	always dependent on your connections	-
+18	00:59	Now it's an interest-based feed.	Reverse:plot turn	Contrast:old way vs new way	short punch line after a long one	confident	informed	2	Now it's an interest-based feed	-
+19	01:01	LinkedIn shows your post to people who care about the topic, whether they follow you or not.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	whether they follow you or not	-
+20	01:04	Every social platform went this way.	Continue:add	Claim:generalization	-	matter-of-fact	informed	1	Every social platform went this way	-
+21	01:06	TikTok made it normal, and everyone followed.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	TikTok made it normal	-
+22	01:09	So now, instead of working with a network-based feed, we are working with a interest-based feed.	Callback:recap	Contrast:old way vs new way	-	calm teacher	informed	1	instead of network-based, interest-based	Spoken over a visual (whiteboard-style explanation likely).
+23	01:19	Now you don't need all these connections so that this person right here that you are trying to reach actually sees your post.	Continue:explain	Claim:assertion	direct you	calm teacher	informed	1	you don't need all these connections	Refers to an on-screen drawing ("this person right here").
+24	01:29	Now LinkedIn can directly send you to this person.	Continue:add	Solution:how it works	-	calm teacher	hopeful	2	LinkedIn can directly send you to this person	-
+25	01:35	So, unfortunately, going viral is this easy now.	Judge:verdict	Payoff:conclusion	-	amused	surprised	2	unfortunately, going viral is this easy	-
+26	01:38	It doesn't matter how many followers you have.	Continue:add	Claim:assertion	-	confident	hopeful	2	doesn't matter how many followers	-
+27	01:39	One of our clients came with us with 202 connections and zero posts.	Continue:example-of	Proof:case study	specific number	confident	curious	2	202 connections and zero posts	-
+28	01:42	Her first post with us did 132,355 impressions.	Escalate:bigger number	Proof:number	specific number	confident	impressed	3	132,355 impressions	-
+29	01:48	Her exact buyers were in the comments from day one of working with us, and it wasn't a sad sob cringe story.	Escalate:sharper claim	Proof:case study	-	confident	impressed	2	exact buyers were in the comments	Line also contrasts with a sob story; that part comes last but the main job is proof.
+30	01:53	It was a hot take about her industry that actually showed her expertise.	Continue:explain	Contrast:myth vs truth	-	confident	informed	2	hot take that showed her expertise	-
+31	01:55	I had a call this week with fractional CMO.	Pivot:new topic	Proof:personal story	-	matter-of-fact	curious	1	a call this week with fractional CMO	device "story drop-in" (not a device) removed in merge
+32	01:59	Sharp, referral business, big retainers.	Continue:add	Setup:scene	-	matter-of-fact	informed	1	Sharp, referral business, big retainers	-
+33	02:01	The moment she started posting technical content, cloud code demos, platform reviews, her reach collapsed.	Reverse:plot turn	Problem:mistake	-	matter-of-fact	surprised	2	her reach collapsed	-
+34	02:07	And the followers she did get were never going to buy.	Escalate:raise stakes	Problem:pain	-	matter-of-fact	anxious or FOMO	2	were never going to buy	-
+35	02:09	3 years into this, working with some of the biggest personal brands in B2B, this is the pattern that shows up every time an expert starts posting.	Continue:add	Setup:credential	named person or brand	confident	called out	2	the pattern that shows up every time	-
+36	02:16	We post what we know,	Continue:explain	Problem:status quo	-	empathetic	validated	1	We post what we know	-
+37	02:18	but then nobody new shows up.	Reverse:twist	Problem:pain	short punch line after a long one	empathetic	called out	2	nobody new shows up	-
+38	02:18	So this video is the fix.	Answer:delivers a promise	Re-hook:outcome promise	-	confident	hopeful	2	this video is the fix	-
+39	02:20	Six formats that are broad by nature.	Continue:add	Re-hook:outcome promise	specific number; list counter	confident	curious	2	Six formats that are broad	-
+40	02:22	Four them already in a video I did before,	Callback:to another video	Setup:context	-	matter-of-fact	informed	1	already in a video I did before	-
+41	02:25	but two are new.	Reverse:twist	Re-hook:tease ahead	tease of what's coming	confident	curious	2	but two are new	-
+42	02:26	And the sixth one I only added this month, and I'll show you why.	Escalate:sharper claim	Re-hook:tease ahead	tease of what's coming; open loop	excited	curious	2	only added this month, I'll show you why	-
+43	02:29	And no, don't worry, I'm not going to turn you into that cringe influencer you're scared of becoming.	Pivot:zoom out	Viewer voice:empathy	direct you	amused	relieved	2	not going to turn you into that cringe influencer	-
+44	02:34	But I will challenge a belief I know you haven't challenged yet, and it's the reason your LinkedIn content is going nowhere.	Reverse:twist	Re-hook:tease ahead	open loop; direct you	defiant	called out	3	challenge a belief you haven't challenged	-
+45	02:39	In this video, I'm going to teach you how to get the knowledge that the content creator has.	Continue:explain	Re-hook:outcome promise	direct you	confident	wanting	2	get the knowledge that the content creator has	-
+46	02:44	You know the one.	Continue:add	Viewer voice:empathy	direct you	amused	validated	1	You know the one.	-
+47	02:46	You keep seeing them, and you know they have half your expertise,	Continue:explain	Contrast:them vs us	direct you	sarcastic	validated	2	half your expertise	Line holds an "and"; not split since no clear turn.
+48	02:48	but they've cracked the code on social media.	Reverse:twist	Contrast:them vs us	-	matter-of-fact	anxious or FOMO	2	cracked the code on social media	-
+49	02:51	They know how to go viral.	Continue:add	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	They know how to go viral	-
+50	02:51	They know hooks.	Continue:add	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	They know hooks	-
+51	02:53	They know the formats that are broad by nature.	Continue:add	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	formats that are broad by nature	-
+52	02:55	They know how to do growth posts.	Continue:add	Claim:assertion	rule of three or repetition	matter-of-fact	informed	2	They know how to do growth posts	-
+53	02:57	And you get all of that while keeping what makes you the expert.	Reverse:twist	Solution:benefit	direct you	confident	hopeful	2	while keeping what makes you the expert	-
+54	03:02	Your authority, your expertise, your deep knowledge.	Continue:explain	Solution:benefit	rule of three or repetition	confident	validated	2	Your authority, your expertise, your deep knowledge	-
+55	03:05	That's what turns you into a thought leader.	Continue:add	Payoff:conclusion	-	confident	motivated	2	turns you into a thought leader	-
+56	03:08	Someone who takes their expertise and turns it into content that actually gets the eyeballs.	Continue:explain	Setup:definition	-	calm teacher	wanting	1	turns it into content that gets the eyeballs	-
+57	03:13	What I need you to remember from this video is called the gasp framework.	Pivot:new topic	Teach:framework name	direct you; signature phrase or ritual	confident	curious	3	called the gasp framework	-
+58	03:18	The gasp funnel is my most precious creation because it's what has allowed me to teach experts how to actually make their authority visible.	Continue:add	Setup:credential	superlative	sincere	impressed	2	my most precious creation	-
+59	03:29	So listen up.	Continue:add	Aside:self-talk or meta	direct you; short punch line after a long one	confident	curious	1	So listen up.	-
+60	03:29	It looks like something like this.	Continue:add	Setup:context	-	calm teacher	curious	1	It looks like something like this	Refers to an on-screen drawing.
+61	03:33	What we have here on the top is what this video is about.	Continue:explain	Teach:framework name	-	calm teacher	informed	1	what this video is about	-
+62	03:38	Growth.	Callback:returns to an earlier point	Teach:framework name	short punch line after a long one	calm teacher	informed	2	Growth.	Repeats the "Growth" label from line 4.
+63	03:41	Then we move into authority content.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	authority content	-
+64	03:47	Next up, sales.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	Next up, sales.	-
+65	03:51	Conversion content.	Continue:explain	Teach:framework name	-	calm teacher	informed	1	Conversion content.	-
+66	03:53	And last but not least, the bucket that I know you there watching this video are going to push back on the most.	Escalate:sharper claim	Re-hook:tease ahead	direct you; delayed reveal	amused	defensive	2	you are going to push back on the most	-
+67	04:05	[>>] Personal content.	Answer:delivers a promise	Teach:framework name	delayed reveal; short punch line after a long one	confident	surprised	2	[>>] Personal content.	Speaker marker probably a caption artefact; likely still Diandra Escobar.
+68	04:05	Every post we write falls into one of these four buckets, growth, authority, sales, or personal.	Callback:recap	Teach:framework name	rule of three or repetition	calm teacher	informed	2	growth, authority, sales, or personal	GASP = growth, authority, sales, personal.
+69	04:12	The rule to make sure your growth content is broad enough is to make sure it is one step ahead of your buyer's knowledge, never two, never three, because if you go too far up, they are going to feel dumb.	Pivot:zoom in	Teach:step	direct you	calm teacher	informed	2	one step ahead, never two, never three	-
+70	04:28	They won't even to understand what you are talking about.	Continue:explain	Stakes:cost of not acting	-	calm teacher	informed	1	won't even understand	-
+71	04:31	And nobody keeps reading something that makes them feel dumb or that they don't even understand, especially on social media.	Escalate:raise stakes	Claim:generalization	-	confident	validated	2	nobody keeps reading something that makes them feel dumb	-
+72	04:39	But if you stay at the same level as them, they're going to think this person doesn't know anything I don't already know.	Reverse:twist	Stakes:cost of not acting	-	calm teacher	called out	2	doesn't know anything I don't already know	-
+73	04:45	One step up is the sweet spot.	Answer:closes a question	Teach:tip	short punch line after a long one	confident	informed	2	One step up is the sweet spot	-
+74	04:45	She knows something I don't.	Continue:explain	Viewer voice:empathy	-	calm teacher	wanting	1	She knows something I don't	Voices the buyer's inner thought, not the viewer's objection.
+75	04:48	I need to talk to her,	Continue:add	Viewer voice:empathy	-	calm teacher	wanting	2	I need to talk to her	Buyer's inner voice.
+76	04:50	but I can still understand every word.	Reverse:twist	Viewer voice:empathy	-	calm teacher	informed	1	I can still understand every word	Buyer's inner voice.
+77	04:51	That fractional CMO I mentioned earlier, she went four steps up.	Callback:returns to an earlier point	Proof:case study	specific number	matter-of-fact	surprised	2	she went four steps up	Returns to the fractional CMO from line 31.
+78	04:56	Her buyer is a CEO who wants pipeline.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	a CEO who wants pipeline	-
+79	04:58	She was posting for people who want to learn cloud code, two different rooms.	Continue:add	Contrast:expectation vs reality	-	matter-of-fact	informed	2	two different rooms	-
+80	05:02	So what do you actually post?	Pivot:back to main topic	Setup:rhetorical question	-	calm teacher	curious	2	So what do you actually post?	-
+81	05:04	Six formats.	Answer:answers own question	Solution:reveal	specific number	calm teacher	informed	1	Six formats.	-
+82	05:04	And the first one is the one you'll probably resist the most.	Continue:add	Re-hook:tease ahead	direct you	amused	defensive	2	the one you'll probably resist the most	-
+83	05:08	Format number one, trend writing.	Continue:add	Teach:framework name	list counter	calm teacher	informed	2	Format number one, trend writing	Caption says "trend writing"; later called "trend riding" (line 140).
+84	05:11	A format is going viral on LinkedIn, a hook, a one-pager, a chart.	Continue:explain	Setup:definition	rule of three or repetition	calm teacher	informed	1	a hook, a one-pager, a chart	-
+85	05:15	You take the shape and pour your expertise into it.	Continue:explain	Teach:step	direct you	calm teacher	informed	2	pour your expertise into it	-
+86	05:17	My boyfriend Cam has a post called SaaS is dead.	Continue:example-of	Proof:example	named person or brand	amused	curious	1	My boyfriend Cam has a post	-
+87	05:19	It's a chart going up and to the right and the argument that AI agents are the engine inside SaaS now.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	AI agents are the engine inside SaaS	-
+88	05:25	So SaaS is very much alive and evolving.	Continue:explain	Contrast:reframe	-	matter-of-fact	informed	1	SaaS is very much alive	-
+89	05:28	Thousands of likes.	Continue:add	Proof:number	short punch line after a long one	confident	impressed	2	Thousands of likes.	-
+90	05:28	He's posted it again.	Continue:add	Proof:example	-	amused	surprised	1	He's posted it again.	-
+91	05:30	He has posted that thing more times than I can count.	Escalate:sharper claim	Aside:joke	-	amused	amused	1	more times than I can count	-
+92	05:32	And it goes viral every single time.	Escalate:sharper claim	Proof:example	superlative	confident	impressed	2	goes viral every single time	-
+93	05:34	Last week he told me he's going to post it again and I nearly moved out,	Continue:add	Aside:joke	-	amused	amused	2	I nearly moved out	-
+94	05:39	but it works.	Reverse:twist	Payoff:lesson	short punch line after a long one	confident	impressed	2	but it works	-
+95	05:42	And it isn't his existing audience the one seeing it.	Continue:add	Claim:assertion	-	confident	curious	1	isn't his existing audience	-
+96	05:44	He always gets 90 plus percent out of network impressions, which means these are new people finding out about Cam's existence.	Continue:explain	Proof:number	specific number	confident	impressed	2	90 plus percent out of network	-
+97	05:52	A member of my community writing her own post took the same shape and did market research is dead.	Continue:example-of	Proof:case study	-	matter-of-fact	curious	2	market research is dead	-
+98	05:59	Everyone's been killing market research since the financial crisis, big data, social listening, now AI agents,	Continue:explain	Setup:context	rule of three or repetition	matter-of-fact	informed	1	Everyone's been killing market research	-
+99	06:03	but the sector actually went from 32 billion to 56 billion.	Disagree:myth-bust	Contrast:myth vs truth	specific number	confident	surprised	2	from 32 billion to 56 billion	-
+100	06:05	1,000 likes.	Continue:add	Proof:number	specific number; short punch line after a long one	confident	impressed	2	1,000 likes.	-
+101	06:05	And there are actually so many versions of the same post.	Escalate:sharper claim	Claim:generalization	-	matter-of-fact	informed	1	so many versions of the same post	-
+102	06:10	SEO is dead, email is dead, market research is dead, passwords are dead, the CFO is dead, SaaS is dead.	Continue:example-of	Proof:example	rule of three or repetition	amused	amused	2	SEO is dead, email is dead	-
+103	06:16	The shape was pre-validated before either of them touched it.	Judge:verdict	Payoff:lesson	-	confident	informed	2	pre-validated before either of them touched it	-
+104	06:18	It started in SEO.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	It started in SEO.	-
+105	06:20	Cam took it to AI.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	Cam took it to AI	-
+106	06:20	She took it to research.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	She took it to research	-
+107	06:23	Your job is in the substance inside it.	Pivot:zoom in	Teach:tip	direct you	calm teacher	motivated	2	Your job is in the substance	-
+108	06:25	And we've seen it work for clients in totally different industries.	Escalate:sharper claim	Proof:case study	-	confident	impressed	1	work for clients in totally different industries	-
+109	06:28	One client builds AI software.	Continue:example-of	Proof:case study	-	matter-of-fact	informed	1	builds AI software	-
+110	06:29	He took the same chart and made it about vibe coding is dead.	Continue:explain	Proof:example	-	matter-of-fact	amused	1	vibe coding is dead	-
+111	06:30	And this is just one example of a trend that works.	Judge:verdict	Payoff:conclusion	-	matter-of-fact	informed	1	just one example of a trend	-
+112	06:34	There are so many trends going around on LinkedIn and even other social media platforms.	Pivot:zoom out	Claim:generalization	-	matter-of-fact	informed	1	so many trends going around	-
+113	06:37	Two warnings.	Pivot:new topic	Teach:warning	specific number; short punch line after a long one	calm teacher	curious	2	Two warnings.	-
+114	06:37	Your version has to argue something because a chart with a caption that gives gets nothing.	Continue:add	Teach:warning	list counter	confident	called out	2	has to argue something	Caption seems garbled ("that gives gets nothing").
+115	06:45	And the window is short.	Continue:add	Teach:warning	list counter	calm teacher	anxious or FOMO	2	the window is short	-
+116	06:46	Once everyone's riding the trend, it can stop working.	Continue:explain	Stakes:urgency	-	calm teacher	anxious or FOMO	2	it can stop working	-
+117	06:48	So how do you catch a trend before the window closes?	Continue:add	Setup:rhetorical question	-	calm teacher	curious	2	catch a trend before the window closes	-
+118	06:51	You go to X.	Answer:answers own question	Teach:tip	short punch line after a long one; named person or brand	confident	surprised	2	You go to X.	-
+119	06:54	LinkedIn runs days behind X on almost every story.	Continue:explain	Claim:assertion	-	confident	informed	2	LinkedIn runs days behind X	-
+120	06:56	News, memes, and formats show up on X first and then they land on LinkedIn.	Continue:explain	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	show up on X first	-
+121	07:00	So when you are scanning X, you are probably reading LinkedIn's feed before it even exists.	Escalate:sharper claim	Solution:benefit	direct you	confident	wanting	2	reading LinkedIn's feed before it even exists	-
+122	07:05	So here's an example.	Pivot:zoom in	Setup:context	-	matter-of-fact	curious	1	here's an example	-
+123	07:05	Peter Steinberg tweeted his 1.3 million a month OpenAI bill.	Continue:example-of	Proof:example	named person or brand; specific number	matter-of-fact	impressed	2	1.3 million a month OpenAI bill	"Peter Steinberg" is likely Peter Steinberger, as captioned.
+124	07:09	Cam circled the number and added one line.	Continue:add	Proof:example	-	matter-of-fact	curious	1	circled the number and added one line	-
+125	07:11	He brought his own expertise into the post.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	brought his own expertise	-
+126	07:13	The format, circle the number, add one line, 168,226 impressions.	Escalate:bigger number	Proof:number	specific number	confident	impressed	3	168,226 impressions	-
+127	07:19	So you see what we're doing here.	Continue:add	Aside:self-talk or meta	direct you	calm teacher	curious	1	you see what we're doing here	-
+128	07:19	We're not copying the tweet.	Disagree:correct	Contrast:myth vs truth	-	confident	informed	2	We're not copying the tweet	-
+129	07:22	The tweet was the input.	Continue:explain	Contrast:reframe	-	confident	informed	2	The tweet was the input	-
+130	07:24	His opinion on top was the actual post.	Continue:add	Payoff:lesson	-	confident	informed	2	His opinion on top was the actual post	-
+131	07:27	This is how you steal like an artist.	Judge:verdict	Payoff:lesson	signature phrase or ritual	confident	motivated	2	steal like an artist	Borrowed phrase (Austin Kleon book title).
+132	07:31	You study your heroes until you see what they see.	Continue:explain	Teach:step	direct you	calm teacher	motivated	1	study your heroes	-
+133	07:33	You learn why a post works before you copy it.	Continue:add	Teach:step	direct you	calm teacher	informed	1	learn why a post works	-
+134	07:34	Do it long enough and you start spotting the trend before everyone else.	Escalate:raise stakes	Stakes:gain	direct you	confident	hopeful	2	spotting the trend before everyone else	-
+135	07:38	That's when you stop copying trends and you start seeing them.	Continue:explain	Payoff:conclusion	-	confident	motivated	2	stop copying trends and start seeing them	-
+136	07:42	But first you learn to see.	Continue:add	Teach:tip	short punch line after a long one	calm teacher	motivated	2	first you learn to see	-
+137	07:45	I recorded a complete Loom video where I take a post from X and turn it into a LinkedIn post start to finish.	Pivot:to offer or sponsor	Solution:price or free or access	-	matter-of-fact	wanting	2	a complete Loom video	-
+138	07:49	It comes with every post from this video, a template for each format, and all the X searches you can run every single morning.	Continue:add	Solution:feature	rule of three or repetition	matter-of-fact	wanting	2	a template for each format	-
+139	07:56	Links in the description.	Continue:add	CTA:link	-	matter-of-fact	wanting	1	Links in the description.	-
+140	07:56	Trend riding borrows a format.	Pivot:back to main topic	Payoff:conclusion	-	calm teacher	informed	1	Trend riding borrows a format	Recaps format one before moving on.
+141	07:59	The next three borrow something much harder to get.	Escalate:sharper claim	Re-hook:tease ahead	tease of what's coming	confident	curious	2	borrow something much harder to get	-
+142	08:03	Credibility you haven't earned yet.	Answer:delivers a promise	Claim:assertion	delayed reveal; short punch line after a long one	confident	curious	3	Credibility you haven't earned yet	-
+143	08:05	Formats two, three, and four, the Jacks.	Continue:add	Teach:framework name	list counter	confident	curious	2	the Jacks	-
+144	08:09	News jacking, brand jacking, name jacking.	Continue:explain	Teach:framework name	rule of three or repetition	calm teacher	informed	2	News jacking, brand jacking, name jacking	-
+145	08:11	Same mechanic, three sources.	Continue:explain	Claim:rule	specific number	calm teacher	informed	1	Same mechanic, three sources	-
+146	08:14	Nobody knew who Cam Tru was when he started,	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	Nobody knew who Cam Tru was	-
+147	08:16	but they know Elon Musk.	Reverse:twist	Contrast:them vs us	named person or brand	confident	informed	2	they know Elon Musk	-
+148	08:16	They know Entropic.	Continue:add	Proof:example	named person or brand; rule of three or repetition	matter-of-fact	informed	1	They know Entropic	Likely Anthropic, as captioned.
+149	08:18	They know what happened in their industry yesterday, or they'd want to know.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	what happened in their industry yesterday	-
+150	08:22	So you jack the credibility of the thing they already care about and attach your thinking to it.	Continue:explain	Teach:step	direct you	calm teacher	informed	2	jack the credibility	-
+151	08:28	They come for the name, they stay for what you said about it.	Continue:explain	Payoff:lesson	rule of three or repetition	confident	informed	2	come for the name, stay for what you said	-
+152	08:29	News jacking first because it's the one with the clock on it.	Pivot:zoom in	Re-hook:tease ahead	-	calm teacher	curious	2	the one with the clock on it	-
