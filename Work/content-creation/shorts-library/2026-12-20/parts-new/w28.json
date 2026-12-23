@@ -1,0 +1,892 @@
+{
+ "graphics": [
+  {
+   "id": "sh-logo-orbit",
+   "name": "App badges orbit a mascot",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-logo-orbit",
+   "desc": "Cream round face mascot in the centre, seven teal round app badges on a dotted ring turning around it over a pale diamond tile; then the camera pushes into the mascot and the frame splits with the face cam below",
+   "layout": "Centred in the upper half of a mint vertical frame; after the push the mascot fills the top half over the face cam",
+   "fonts": "none (icons only)",
+   "colours": {
+    "bg": "#e2f1ea",
+    "ink": "#1f3a33"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Ring of badges already turning around the mascot",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "Ring has turned about one badge step",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.08,
+     "what": "Cut: mascot huge in top half, face cam in bottom half",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "Small teal robot head peeks in at the right edge",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.58,
+     "what": "Cut to full face cam",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_0.5s_sh-logo-orbit.jpg",
+    "sh_DirGcMXm4zw_1.5s_sh-logo-orbit.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-seam-word-pill",
+   "name": "One-word caption in a dark pill",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-seam-word-pill",
+   "desc": "One or two words at a time in small light serif type inside a dark rounded pill; it sits on the seam of the split screen, later on the speaker chest when the face cam is full frame",
+   "layout": "Horizontally centred; on the split line (about 50 to 58 % down) or about 70 % down on full face cam",
+   "fonts": "Serif, regular and italic (closest: Lora / EB Garamond)",
+   "colours": {
+    "bg": "#2e2e2e",
+    "ink": "#cfe9dc"
+   },
+   "animation": [
+    {
+     "at_s": 4.62,
+     "what": "Pill shows \"All\" on the split seam",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.0,
+     "what": "Word swaps with speech (\"need\", \"do\", \"sign up\")",
+     "conf": "seen"
+    },
+    {
+     "at_s": 24.2,
+     "what": "Pill moves low over the chest on full face cam",
+     "conf": "seen"
+    },
+    {
+     "at_s": 25.79,
+     "what": "Pill sits inside the middle call tile",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_5.0s_sh-seam-word-pill.jpg",
+    "sh_DirGcMXm4zw_24.5s_sh-seam-word-pill.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 4.62
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 11.75
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 20.75
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 24.2
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 25.79
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 31.12
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 35.29
+    }
+   ]
+  },
+  {
+   "id": "sh-signup-flow-card",
+   "name": "Sign-up screen with cursor",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-signup-flow-card",
+   "desc": "Dark app sign-up screen: small mascot logo, \"Get started with Lindy\", an email field that types itself, a blue Sign up button a cursor clicks; slides left to a \"Connect your email and calendar account\" step with a blue button that is clicked",
+   "layout": "Top half of the split screen, face cam below",
+   "fonts": "Sans UI type (closest: Inter)",
+   "colours": {
+    "bg": "#2e2e2e",
+    "ink": "#f2f2f2"
+   },
+   "animation": [
+    {
+     "at_s": 4.62,
+     "what": "Screen on, email field starts typing",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.25,
+     "what": "Cursor reaches Sign up",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.5,
+     "what": "Click",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.25,
+     "what": "Slide left to the connect step",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.75,
+     "what": "Cursor clicks the connect button",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_5.25s_sh-signup-flow-card.jpg",
+    "sh_DirGcMXm4zw_6.5s_sh-signup-flow-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 4.62
+    }
+   ]
+  },
+  {
+   "id": "sh-3d-logo-carousel",
+   "name": "3D app logos slide and scatter",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.25,
+   "ui_id": "sh-3d-logo-carousel",
+   "desc": "Large glossy 3D app logos (mail, video call) slide in one after another on pale mint grid paper, then many small 3D logos fly outward with motion blur and settle into a loose ring of six",
+   "layout": "Centred in a full mint grid-paper frame",
+   "fonts": "none (logos only)",
+   "colours": {
+    "bg": "#e2f1ea",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 6.91,
+     "what": "Mail logo enters blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7.25,
+     "what": "Mail logo slides left out",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7.5,
+     "what": "Video-call logo slides in and holds",
+     "conf": "seen"
+    },
+    {
+     "at_s": 8.25,
+     "what": "Many small logos burst outward with motion blur",
+     "conf": "seen"
+    },
+    {
+     "at_s": 8.75,
+     "what": "Six logos settle in a loose ring",
+     "conf": "seen"
+    },
+    {
+     "at_s": 9.2,
+     "what": "Cut to face cam",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_7.5s_sh-3d-logo-carousel.jpg",
+    "sh_DirGcMXm4zw_8.75s_sh-3d-logo-carousel.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 6.91
+    }
+   ]
+  },
+  {
+   "id": "sh-split-push-down",
+   "name": "Face cam pushed down by a top panel",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 0.5,
+   "ui_id": "sh-split-push-down",
+   "desc": "Full-frame face cam slides down as a panel opens above it, turning the frame into a top graphic over bottom face cam split",
+   "layout": "Whole vertical frame; panel takes the top half",
+   "fonts": "none",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 11.25,
+     "what": "Face cam starts sliding down, white panel above",
+     "conf": "seen"
+    },
+    {
+     "at_s": 11.5,
+     "what": "Split settled",
+     "conf": "seen"
+    },
+    {
+     "at_s": 20.25,
+     "what": "Same move with a b-roll panel",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_11.25s_sh-split-push-down.jpg",
+    "sh_DirGcMXm4zw_20.25s_sh-split-push-down.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 11.25
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 20.25
+    }
+   ]
+  },
+  {
+   "id": "sh-imessage-bubbles",
+   "name": "iMessage bubbles slide in",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-imessage-bubbles",
+   "desc": "Blue chat bubbles with white text slide in from the right on a white panel, one per request (\"Lindy, organize my inbox.\", then \"Also schedule a meeting with Alex tomorrow afternoon.\")",
+   "layout": "Top white half of the split, bubbles right-aligned",
+   "fonts": "System sans (closest: SF Pro / Inter)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 11.75,
+     "what": "First bubble slides in from the right edge, blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 12.0,
+     "what": "First bubble settled",
+     "conf": "seen"
+    },
+    {
+     "at_s": 13.25,
+     "what": "Second bubble slides in below",
+     "conf": "seen"
+    },
+    {
+     "at_s": 14.0,
+     "what": "Panel starts to grow",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_13.5s_sh-imessage-bubbles.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 11.75
+    }
+   ]
+  },
+  {
+   "id": "sh-phone-chat-mockup",
+   "name": "Phone chat thread mockup",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-phone-chat-mockup",
+   "desc": "White phone mockup with a chat header (mascot avatar, \"lindy assistant\", video icon); the same blue bubbles sit in the thread and a grey reply bubble appears; later the phone slides up from the bottom on dark teal and new grey replies land blurred then sharp",
+   "layout": "Phone centred, about 70 % of frame height, soft shadow; on mint or on dark teal",
+   "fonts": "System sans (closest: SF Pro / Inter)",
+   "colours": {
+    "bg": "#e2f1ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 14.25,
+     "what": "Phone fills the frame from the expanding top panel",
+     "conf": "seen"
+    },
+    {
+     "at_s": 14.5,
+     "what": "Grey reply bubble appears under the blue ones",
+     "conf": "seen"
+    },
+    {
+     "at_s": 29.0,
+     "what": "Phone slides up from the bottom over dark teal",
+     "conf": "seen"
+    },
+    {
+     "at_s": 29.5,
+     "what": "Grey bubble \"I looked it up for you.\"",
+     "conf": "seen"
+    },
+    {
+     "at_s": 30.25,
+     "what": "Long grey bubble lands blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 30.5,
+     "what": "Bubble sharp",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_14.75s_sh-phone-chat-mockup.jpg",
+    "sh_DirGcMXm4zw_30.75s_sh-phone-chat-mockup.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 14.25
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 29.0
+    }
+   ]
+  },
+  {
+   "id": "sh-context-chip-pile",
+   "name": "Context chips pile up",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 1.75,
+   "ui_id": "sh-context-chip-pile",
+   "desc": "Teal 3D chips with dark serif labels (\"Meetings\", \"Notes\", \"Emails\", \"Message\") and icon chips (picture, waveform) fall in from the top with motion blur and pile up, tilted, until they fill the frame",
+   "layout": "Full mint frame, pile grows from the bottom",
+   "fonts": "Serif, regular and italic (closest: Lora / EB Garamond)",
+   "colours": {
+    "bg": "#e2f1ea",
+    "ink": "#1f3a33"
+   },
+   "animation": [
+    {
+     "at_s": 17.75,
+     "what": "Empty mint frame",
+     "conf": "seen"
+    },
+    {
+     "at_s": 18.0,
+     "what": "First chips drop in at the top, blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 18.75,
+     "what": "Pile reaches the top",
+     "conf": "seen"
+    },
+    {
+     "at_s": 19.25,
+     "what": "Chips settle",
+     "conf": "seen"
+    },
+    {
+     "at_s": 19.83,
+     "what": "Cut to face cam",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_18.75s_sh-context-chip-pile.jpg",
+    "sh_DirGcMXm4zw_19.5s_sh-context-chip-pile.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 18.0
+    }
+   ]
+  },
+  {
+   "id": "sh-broll-ui-overlay",
+   "name": "Stock b-roll with UI overlay",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "sh-broll-ui-overlay",
+   "desc": "Top half shows stock footage (person speaking into a phone; a laptop video call) with small UI on top: a white notification card with three lines, a white voice-message bar with a red dot, and a one-line white subtitle",
+   "layout": "Top half of the split, UI in the lower part of the footage; face cam below with the word pill on the seam",
+   "fonts": "Sans UI type (closest: Inter)",
+   "colours": {
+    "bg": "#7a6a58",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 20.25,
+     "what": "Panel pushes down with phone footage and notification card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 20.75,
+     "what": "Voice-message bar appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 21.83,
+     "what": "Cut to laptop call footage, subtitle \"Hey Jen, how was France?\"",
+     "conf": "seen"
+    },
+    {
+     "at_s": 24.0,
+     "what": "Subtitle changes",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_20.75s_sh-broll-ui-overlay.jpg",
+    "sh_DirGcMXm4zw_22.5s_sh-broll-ui-overlay.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 20.25
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 21.83
+    }
+   ]
+  },
+  {
+   "id": "sh-call-tile-stack",
+   "name": "Stacked call tiles",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-call-tile-stack",
+   "desc": "Near-black frame with three rounded video-call tiles stacked: top a dark tile with the cream mascot labelled \"lindy\", middle the host cam labelled \"greg\" (holds the word pill), bottom a black-and-white guest cam labelled \"flo\"; the human tiles then slide down and out and the mascot tile rises to centre",
+   "layout": "Three tiles centred, about 80 % width each, small lower-right labels",
+   "fonts": "Sans labels (closest: Inter)",
+   "colours": {
+    "bg": "#060807",
+    "ink": "#ecfbff"
+   },
+   "animation": [
+    {
+     "at_s": 25.79,
+     "what": "Cut to the three tiles",
+     "conf": "seen"
+    },
+    {
+     "at_s": 27.0,
+     "what": "Lower tiles start sliding down",
+     "conf": "seen"
+    },
+    {
+     "at_s": 27.75,
+     "what": "Human tiles gone, mascot tile rising",
+     "conf": "seen"
+    },
+    {
+     "at_s": 28.0,
+     "what": "Background turns dark teal",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_26.0s_sh-call-tile-stack.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 25.79
+    }
+   ]
+  },
+  {
+   "id": "sh-tile-pulse-rings",
+   "name": "Pulse rings around a tile",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "sh-tile-pulse-rings",
+   "desc": "Thin white concentric rings expand outward from a small dark mascot tile on a dark teal gradient, like it is listening",
+   "layout": "Tile centred, rings up to near frame width",
+   "fonts": "none",
+   "colours": {
+    "bg": "#192a22",
+    "ink": "#e8f4ee"
+   },
+   "animation": [
+    {
+     "at_s": 28.0,
+     "what": "One ring around the tile",
+     "conf": "seen"
+    },
+    {
+     "at_s": 28.5,
+     "what": "Second ring starts inside",
+     "conf": "seen"
+    },
+    {
+     "at_s": 29.0,
+     "what": "Phone mockup starts sliding up over it",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_28.5s_sh-tile-pulse-rings.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 28.0
+    }
+   ]
+  },
+  {
+   "id": "sh-task-list-card",
+   "name": "Task list card builds",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-task-list-card",
+   "desc": "A dark rounded bar grows into a tall dark card; white pill rows with dark serif labels drop in one by one, blurred then sharp, and a white italic serif title \"Week task\" fades in on top",
+   "layout": "Card centred on mint, about 70 % of frame height, soft shadow",
+   "fonts": "Serif, regular and italic (closest: Lora / EB Garamond)",
+   "colours": {
+    "bg": "#e0ede6",
+    "ink": "#1a1a1a"
+   },
+   "animation": [
+    {
+     "at_s": 32.7,
+     "what": "Dark bar appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 33.0,
+     "what": "Bar grows into the tall card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 33.25,
+     "what": "First row drops in blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 34.0,
+     "what": "All seven rows in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 34.5,
+     "what": "Title starts fading in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 34.75,
+     "what": "Title full",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_33.5s_sh-task-list-card.jpg",
+    "sh_DirGcMXm4zw_35.0s_sh-task-list-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 32.7
+    }
+   ]
+  },
+  {
+   "id": "sh-task-handoff-mascot",
+   "name": "Rows handed to the mascot",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-task-handoff-mascot",
+   "desc": "The recurring rows of the task card turn teal; the card tilts, the teal rows lift out, the card shrinks to a thin line and vanishes; the teal rows slide into the cream mascot that rolls in from the right, which ends alone in the centre with an italic serif label",
+   "layout": "Centred on mint; final mascot about 35 % frame width, label under it",
+   "fonts": "Serif, regular and italic (closest: Lora / EB Garamond)",
+   "colours": {
+    "bg": "#e0ede6",
+    "ink": "#1f3a33"
+   },
+   "animation": [
+    {
+     "at_s": 37.5,
+     "what": "Task card back, all rows white",
+     "conf": "seen"
+    },
+    {
+     "at_s": 37.75,
+     "what": "Rows 1, 3, 5, 7 turn teal",
+     "conf": "seen"
+    },
+    {
+     "at_s": 38.25,
+     "what": "Card tilts",
+     "conf": "seen"
+    },
+    {
+     "at_s": 38.5,
+     "what": "Teal rows lift out, card shrinks",
+     "conf": "seen"
+    },
+    {
+     "at_s": 39.0,
+     "what": "Card is a thin line, then gone",
+     "conf": "seen"
+    },
+    {
+     "at_s": 39.75,
+     "what": "Mascot rolls in from the right, rows slide into it",
+     "conf": "seen"
+    },
+    {
+     "at_s": 40.25,
+     "what": "Mascot alone, centred",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_37.75s_sh-task-handoff-mascot.jpg",
+    "sh_DirGcMXm4zw_39.0s_sh-task-handoff-mascot.jpg",
+    "sh_DirGcMXm4zw_40.5s_sh-task-handoff-mascot.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 37.5
+    }
+   ]
+  }
+ ],
+ "seen_in_existing": {
+  "sh-serif-stack-caption": [
+   {
+    "video": "DirGcMXm4zw",
+    "at_s": 3.0
+   },
+   {
+    "video": "DirGcMXm4zw",
+    "at_s": 9.5
+   },
+   {
+    "video": "DirGcMXm4zw",
+    "at_s": 16.25
+   }
+  ],
+  "sh-caption-blur-pop": [
+   {
+    "video": "DirGcMXm4zw",
+    "at_s": 16.5
+   },
+   {
+    "video": "DirGcMXm4zw",
+    "at_s": 30.25
+   },
+   {
+    "video": "DirGcMXm4zw",
+    "at_s": 33.25
+   }
+  ]
+ },
+ "transitions": [
+  {
+   "name": "Face cam pushed down by a top panel (split opens)",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DirGcMXm4zw at 11.25 s and 20.25 s"
+  },
+  {
+   "name": "Top panel grows to full frame (split closes into a phone mockup)",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DirGcMXm4zw at 14.0 s"
+  },
+  {
+   "name": "Hard cut between face cam and full-frame graphic",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "DirGcMXm4zw at 6.91 s, 17.58 s, 32.7 s, 37.5 s"
+  },
+  {
+   "name": "Sideways slide inside a UI card",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DirGcMXm4zw at 6.25 s"
+  }
+ ],
+ "face_cam_layouts": [
+  {
+   "name": "Graphic top, face cam bottom (half and half)",
+   "where": "top half graphic or UI, bottom half face cam, word pill on the seam",
+   "conf": "seen",
+   "frames": [
+    "sh_DirGcMXm4zw_5.0s_sh-seam-word-pill.jpg",
+    "sh_DirGcMXm4zw_1.5s_sh-logo-orbit.jpg"
+   ]
+  },
+  {
+   "name": "Full-frame face cam, black-and-white grade",
+   "where": "whole frame, used under the stacked serif caption",
+   "conf": "seen",
+   "frames": [
+    "sh_DirGcMXm4zw_3.5s_sh-serif-stack-caption.jpg"
+   ]
+  },
+  {
+   "name": "Full-frame face cam, colour, word pill on chest",
+   "where": "whole frame",
+   "conf": "seen",
+   "frames": [
+    "sh_DirGcMXm4zw_24.5s_sh-seam-word-pill.jpg"
+   ]
+  },
+  {
+   "name": "Three stacked call tiles (AI, host, guest)",
+   "where": "centred tiles on near-black",
+   "conf": "seen",
+   "frames": [
+    "sh_DirGcMXm4zw_26.0s_sh-call-tile-stack.jpg"
+   ]
+  }
+ ],
+ "editing_shorts": {
+  "DirGcMXm4zw": {
+   "caption_style": "One or two words at a time in a small dark pill with light serif type on the split seam or chest; for key lines, stacked serif words with one big teal italic word over the face cam",
+   "zooms": "camera push into the mascot at the cut at 1.08 s (seen); slow drifts on 3D graphics",
+   "camera_moves": "slides of panels and phone mockups; face cam is static",
+   "cuts": 15,
+   "cuts_per_min": 22.1,
+   "median_shot_s": 2.23,
+   "conf": "measured"
+  }
+ },
+ "sound_shorts": {
+  "DirGcMXm4zw": {
+   "lufs": -10.5,
+   "voice_minus_nonvoice_db": 4.3,
+   "sfx_like_hits": [
+    0.2,
+    3.5,
+    7.9,
+    8.3,
+    9.3,
+    29.4,
+    38.8
+   ],
+   "cuts_with_hit": 1,
+   "words_per_min": 205,
+   "conf": "measured"
+  }
+ },
+ "colours_shorts": {
+  "DirGcMXm4zw": [
+   [
+    "#d8f0f0",
+    0.177
+   ],
+   [
+    "#303030",
+    0.093
+   ],
+   [
+    "#181818",
+    0.083
+   ],
+   [
+    "#183030",
+    0.04
+   ],
+   [
+    "#f0f0f0",
+    0.04
+   ]
+  ]
+ },
+ "emphasis_methods": [
+  {
+   "method": "Key word set large in teal italic serif inside a stacked caption",
+   "conf": "seen"
+  },
+  {
+   "method": "Items recoloured teal to mark the ones to hand off",
+   "conf": "seen"
+  },
+  {
+   "method": "Face cam switched to black and white for a line, then back to colour",
+   "conf": "seen"
+  },
+  {
+   "method": "New text lands blurred and sharpens",
+   "conf": "seen"
+  }
+ ],
+ "fonts": [
+  {
+   "name": "Lora",
+   "role": "serif captions, word pill, chip and row labels, titles",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter",
+   "role": "UI screens and call tile labels",
+   "conf": "inferred"
+  }
+ ],
+ "not_rebuilt": [
+  "Host and guest camera footage",
+  "Stock b-roll footage (only a placeholder panel is drawn)",
+  "Glossy 3D look of the logos, chips and mascot is only approximated with flat shapes",
+  "Real brand logos drawn as plain coloured shapes"
+ ]
+}

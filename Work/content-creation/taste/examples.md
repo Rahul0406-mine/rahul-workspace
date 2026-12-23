@@ -1,6 +1,6 @@
 # Before and after: generic creator line vs Rahul's voice
 
-Status: draft v1, Dec 20, 2026. "Before" is the kind of line the analysed creators or AI writers produce. "After" is the same idea at the Cleaned level from `writing-rules.md`, built from his own phrasing. Under each, the source lines it rests on. These are examples for tuning, not finished posts, and nothing here has been checked by Rahul yet.
+Status: draft v1, Dec 20, 2026. "Before" is the kind of line the analysed creators or AI writers produce. "After" is the same idea at the Cleaned level from `writing-rules.md`, built from his own phrasing. Under each, the source lines it rests on. These are examples for tuning, not finished posts. Rahul's five voice answers and later requirements have been incorporated into the taste work, but he has not yet reviewed or approved these examples as a set.
 
 ## FIXED: Rahul's rules (only Rahul changes this section)
 

@@ -37,7 +37,7 @@ Three levels, pick one per piece:
 |---|---|---|
 | Raw | His own rough draft quoted inside a post (the `draft-post` rule) | Nothing. Every word kept. Never used for scripts. |
 | Cleaned (always for scripts) | Video scripts, long LinkedIn posts | Restarts, false starts and grammar slips go. His words, phrases and rhythm stay. Settled Dec 20, see below. |
-| Tight | Shorts under 60 seconds | Cleaned, then one idea per section and fewer check-ins. Still his words. |
+| Tight | Short posts or other non-script copy where Rahul asks for compression | A tighter edit of the source wording: one idea per section and fewer check-ins. Still his words. Not a separate script level: video scripts, including shorts, stay Cleaned (his Dec 20 answer). |
 
 X posts (settled Dec 20, "mix"): his typed look, lowercase and casual, but spelled right with apostrophes. Example: "every new ai I gave my pipeline to found new mistakes. so I built a handoff doc."
 
@@ -55,7 +55,7 @@ X posts (settled Dec 20, "mix"): his typed look, lowercase and casual, but spell
 
 6. **Keep check-ins low** (Rahul, Dec 20: "keep them low"). His raw rate: "actually" 14.5, "okay" 10.7, "right?" about 1 per 1,000 words. In a script: at most one "right?", "okay" or "actually" per 100 spoken words, and "actually" only where it means "in fact". Andres Vidoza, whose not-scripted feel he likes, keeps "right?" and "kind of" too. Evidence: trait 7, taste references.
 
-7. **Sentence length: mixed, mostly medium.** Median spoken sentence in Handy is about 21 words. Aim for 8 to 25, with an occasional long chain joined by "and then" or "so that means". Never chop into three-word fragments: the blind copy tests scored chopped "plain voice" 60 against 83 (`references/copywriting-learnings.md`). Evidence: trait 6.
+7. **Sentence length: mixed, mostly medium.** Median spoken sentence in Handy is about 21 words. Use 8 to 25 words as a guide, with occasional longer chains joined by "and then" or "so that means". Never chop into three-word fragments. Before handover, report the script's median sentence length and compare its spread with Rahul's spoken sample. If nearly every sentence is short or the median is materially below his sample, check whether the writing has been over-compressed. Do not pad sentences just to hit a number; read them aloud and revise only where the rhythm sounds unlike him. The blind copy tests scored chopped "plain voice" 60 against 83 (`references/copywriting-learnings.md`). Evidence: trait 6.
 
 8. **"I" for what he decided, did or got wrong; say when AI did the doing.** In private he says "we" (him and Claude). On camera "we" is unclear, so use "I" and name the AI: "I had Claude do the research, and then I...". This is his own framing: "I may not be the executor, but I can understand, I can strategize around my understanding ... AI will be the executor" (Handy, Nov 6). Evidence: trait 9, `.claude/docs/content-creation.md` honesty rules.
 
@@ -108,7 +108,9 @@ These come from other people's scripts. Take the structure, write it in his word
 - [ ] Every number is from his work and exact.
 - [ ] Says plainly what AI did and what he did.
 - [ ] Read out loud: nothing he would trip on.
-- [ ] Claude's sentences are marked if the script mixes in his raw lines.
+- [ ] Every factual, evaluative or generalising sentence has a source or is clearly marked as an unverified question for Rahul.
+- [ ] Claude's connective sentences are marked as Claude's and introduce no unsupported result, promise or generalisation.
+- [ ] Sentence-length median and spread checked against the roughly 21-word spoken median; no padding added to satisfy a metric.
 
 ## Settled with Rahul (Dec 20, 2026)
 

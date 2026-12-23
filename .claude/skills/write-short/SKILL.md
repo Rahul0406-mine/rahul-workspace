@@ -44,7 +44,7 @@ A script about GTM results only uses work done through the GTM pipeline (v2.1, `
 1. **Facts.** Get them from a real source: his work record, a repo file, his own message. No source, no script. Never invent results, clients or numbers. Say plainly what AI did and what he did.
 2. **His lines first.** Search `Work/content-creation/taste/sources/` and his chat messages for what he already said on the topic. Build from those and trim (Dec 20 test: lines built from his sentences sounded like him; fresh lines sounded scripted).
 3. **Pick the hook type** from short-form.md rule 2 (result first, story drop-in or contrarian), glued to his frame word.
-4. **Write 12 to 16 lines, 110 to 160 words,** on the frame in short-form.md. Cleaned level.
+4. **Write 12 to 16 lines, 110 to 160 words,** on the frame in short-form.md. Cleaned level, as for every video script (his Dec 20 answer). "Short" is the video format, not a different writing level.
 5. **Writing checklist** in `writing-rules.md`.
 6. **Check pass** in `check-pass.md`. Fix hits that are not on its clash list.
 7. **Hand over as a table:** line, whose words it rests on (quote and source, or "Claude"), and any clash flag. Then the flags as questions for Rahul, at most three.
