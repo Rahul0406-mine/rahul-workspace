@@ -55,3 +55,5 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 21:01,SIXvzGXWwPk,4-label,p31,44994,0,4867,44,0,46.0
 2026-12-23 21:01,SIXvzGXWwPk,4-label,p61,46269,0,5157,47,0,46.0
 2026-12-23 21:02,SIXvzGXWwPk,4-second,all,51336,0,1170,19,5.0,47.0
+2026-12-23 21:04,SIXvzGXWwPk,5-tag,p1,10089,0,16064,125,7.0,47.0
+2026-12-23 21:04,SIXvzGXWwPk,5-tag,p2,10602,0,19246,148,7.0,47.0
