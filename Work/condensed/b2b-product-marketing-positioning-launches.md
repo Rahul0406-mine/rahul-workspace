@@ -1,6 +1,6 @@
 # What great B2B product marketing looks like (condensed)
 
-Source: Exit Five, YouTube, 2026-11-10, 56:01. https://www.youtube.com/watch?v=Wnwr4UOdpjQ
+Source: Exit Five, YouTube, 2026-11-10, 56:01. https://www.youtube.com/watch?v=Wnwr4UOdpjQ (number not checked)
 What it is: an Exit Five Live panel on what B2B product marketing should own, differentiation, launches, measurement, sales support, one-pagers and hiring.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps. Speakers: Dave (Gerhardt, host), Natalie (Marcotullio), Jason (Oakley), Eric (Holland).
 
@@ -59,7 +59,7 @@ None yet.
 - Jason: first narrow who you sell to: company type, department within it, and people with a specific problem. [13:24, 13:37, 13:42]
 - Jason: going broad makes differentiation harder. [13:28, 13:35]
 - Jason: many companies will not narrow. [13:51]
-- Carl, in the chat: segmentation leads to differentiation. Jason agreed. [13:55, 13:59]
+- Carl, in the chat: segmentation leads to differentiation. Jason agreed (name not checked). [13:55, 13:59]
 - Jason: he sees product marketing voices on LinkedIn and startups focusing more on narrowing. [14:08, 14:15]
 - Jason: differentiation is knowing why someone should pick you over alternatives. [14:17]
 - Jason: it gets easier once the target is specific. [14:25]
@@ -87,7 +87,7 @@ None yet.
 - Natalie: the common pattern is a launch scramble: rushed positioning, a few "now live" LinkedIn posts, a blog post, then the next launch. [20:56, 21:05, 21:10]
 - Natalie: it is last minute, unplanned and not aligned with the product team. [21:12, 21:16]
 - Natalie: one extreme is putting out too much for every new feature. [21:20]
-- Gab, in the chat: PMM turns into an asset-shipping function. [21:24]
+- Gab, in the chat: PMM turns into an asset-shipping function (name not checked). [21:24]
 - Natalie: many product marketers say they feel like order takers, not part of strategy. [21:36, 21:39]
 - Natalie: the other extreme, which she did at Navattic, is too little product marketing, avoiding feature noise so much that the product was not woven into positioning. [21:43, 21:49, 21:55]
 - Natalie: customers tell Navattic they did not know about features it shipped. [22:07, 22:12]
@@ -101,7 +101,7 @@ None yet.
 - Jason: Clay publishes Claybooks of use cases. [23:14]
 - Jason: Chili Piper does the same with "spicy chili" use cases. [23:18]
 - Jason: Navattic runs customer showcases and has advisers, Jason included, making videos about customers. [23:22, 23:28]
-- Jeff, in the chat: keep talking about launched products; a launch does not start and end on day one. [23:40, 23:43]
+- Jeff, in the chat: keep talking about launched products; a launch does not start and end on day one (name not checked). [23:40, 23:43]
 
 ## Launches and marketable moments
 - Dave: launch marketing is great and underrated, though he understands why PMMs dislike it. [23:47, 23:50]
@@ -165,7 +165,7 @@ What Eric did instead, by day two of week three in his new role:
 | Deal support or influence | A field on the deal plus a pick list of how PMM helped | 35:16, 35:51, 35:58 |
 
 - Jason: not every product marketer wants to do deal support. [35:12]
-- Jason: Clara Smith (name not checked), in competitive intelligence at Slack, became the expert on Slack versus Teams and joined deals to strategise and create content. [35:18, 35:24, 35:31, 35:36]
+- Jason: Clara Smyth, in competitive intelligence at Slack, became the expert on Slack versus Teams and joined deals to strategise and create content. [35:18, 35:24, 35:31, 35:36]
 - Jason: she tied herself to each deal she supported and had a quarterly target. [35:44, 35:45]
 
 ## Tracking asset use
@@ -183,7 +183,7 @@ What Eric did instead, by day two of week three in his new role:
 - That speaker: after changing one or two deck slides, track their use and listen back for whether the messaging is used too. [39:33, 39:43, 39:47, 39:52]
 
 ## Who owns positioning: PMM or brand
-- Question from Sophia: how much of positioning and go-to-market strategy belongs to PMM versus brand. [40:40]
+- Question from Sophia: how much of positioning and go-to-market strategy belongs to PMM versus brand (name not checked). [40:40]
 - Dave: he has seen it done by both. [40:47]
 - Jason: brand teams at his companies never owned positioning or go-to-market. [40:50, 40:56]
 - Jason: brand supports, and PMM owns both. [41:02, 41:05]
@@ -209,7 +209,7 @@ What Eric did instead, by day two of week three in his new role:
 - Eric: look at both what sales needs and what makes it easier for the buyer to say yes. [47:42, 47:45]
 
 ## One-pagers and what replaces them
-- Question from Noel: nobody uses one-pagers, so what replaces them. [47:58, 48:03]
+- Question from Noel: nobody uses one-pagers, so what replaces them (name not checked). [47:58, 48:03]
 - Natalie: she told her team she will not make one-pagers. [48:15]
 - Natalie: the exception is enterprise or old-school sales to large buying committees, which expect polished formal one-pagers. [48:21, 48:29, 48:33]
 - Natalie: everything else should be dynamic content she can update quickly, not files that sit in a folder and go stale. [48:37, 48:44, 48:46]
@@ -256,7 +256,7 @@ Natalie's two interview questions:
 ## Left out
 - Cold open at 00:00: a clip of Jason's answer, merged with the full answer at 09:22.
 - Technical difficulties, greetings, chat roll call of locations, shoe-collection background, Canada and swag jokes, DeepSeek and intern jokes, poll ratings and sign-off: no information.
-- Speakers from 36:26 to 39:52 are not named and cannot be told apart with confidence, so they are written as "a speaker"; the Klue mention fits Jason, who names Klue at 43:29.
+- Speakers from 36:26 to 39:52 are not named and cannot be told apart with confidence, so they are written as "a speaker"; both Jason and Eric worked at Klue, so the Klue mention does not identify the speaker.
 - Captions say "Exit 5", written Exit Five.
 - Captions say "Neatic", "Nevada", "Navvada", "Navatic", "Nevadaic", "NATIC" and "Novatic", written Navattic.
 - Captions say "Nevada" at 37:01, written Navattic.

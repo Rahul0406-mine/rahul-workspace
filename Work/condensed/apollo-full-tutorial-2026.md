@@ -1,6 +1,6 @@
 # How To Use Apollo.io 2026, full tutorial (condensed)
 
-Source: Tim Yakubson, YouTube, 2026-02-09, 35:54. https://www.youtube.com/watch?v=9ZgJyU9OCx0
+Source: Tim Yakubson, YouTube, 2026-02-09, 35:54. https://www.youtube.com/watch?v=9ZgJyU9OCx0 (number not checked)
 What it is: a beginner walkthrough of Apollo.io covering deliverability setup, list building, AI research, sequences, calling, website visitors, CRM pipeline and workflows.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps.
 
@@ -139,7 +139,7 @@ None yet.
 - He recommends starting from scratch. [25:37]
 - Step 1 is usually an automatic email with subject and body or a pasted template. [25:48, 25:52, 25:56]
 - Variables such as first name or company name come from the curly bracket bottom right. [26:04, 26:11, 26:17]
-- Preview showed a first name filled in as "Christian". [26:25]
+- Preview showed a first name filled in as "Christian" (name not checked). [26:25]
 - Add test sets up an A/B test of two copy versions to find the better one. [26:27, 26:32, 26:39]
 - Check email, Analyze email flags spammy words such as free, buy now and the dollar sign. [26:43, 26:49, 26:56]
 - Extra step types: automatic emails, phone calls, LinkedIn messages and connection requests. [27:12, 27:16, 27:18]
@@ -160,7 +160,7 @@ None yet.
 ## Part 7: website visitors, tasks and pipeline
 - Website visitors capture contact details of site visitors who never fill a form. [29:58, 30:05]
 - Path: Inbound, Website visitors, Add website, paste the domain, Save. [30:12, 30:18, 30:28]
-- His example domain: unlock.com. [30:23]
+- His example domain: unlockclay.com (name not checked). [30:23]
 - Paste one code snippet from Apollo onto the site; visitors then appear in the Website visitors tab. [30:39, 30:44, 30:52]
 - Tasks path: Tools and automations, Tasks. [31:01, 31:03]
 - A task can link to a prospect, account, company or pipeline opportunity. [31:07, 31:12]

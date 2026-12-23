@@ -24,8 +24,8 @@ None yet.
 
 ## Actions and next steps
 - Brendan: read Krista's article on Grok Bot GTM use cases; he says it is near 3 million impressions. [00:01:34, 00:01:48]
-- Krista: will share her bots after the call; bots can be shared. [00:15:28]
-- Krista: dropped her Echo bot template in the chat. [00:21:19]
+- Krista: will share her bots after the call; bots can be shared (wording not checked). [00:15:28]
+- Krista: dropped her Echo bot template in the chat (name not checked). [00:21:19]
 - Brendan: anyone who posts a GTM template in chat gets a Grok Bot credit code from the SpaceXAI team. [00:20:59, 00:21:06]
 - Krista: share your templates on X so others can reuse them. [00:55:08]
 - Brendan: tag him, Krista and Eric on X when sharing templates. [00:55:14]
@@ -46,7 +46,7 @@ None yet.
 - Bots message each other, and the conversation between them can be read. [00:04:59, 00:09:40, 00:09:56]
 - Give a bot a database to keep it organised. [00:13:53]
 - She picks tools that work well with agents, such as Granola and Notion, because the bot uses her GTM tools for her. [00:16:47, 00:16:53, 00:16:56]
-- Her first plan, the "EG plan" (name not checked), returned links to 45-minute interviews, so she had the bot watch them instead. [00:16:11, 00:16:17, 00:16:21]
+- Her first plan, the "PG plan" (name not checked), returned links to 45-minute interviews, so she had the bot watch them instead. [00:16:11, 00:16:17, 00:16:21]
 - Think bigger: when an agent hands you a link, tell it to go watch it. [00:16:25, 00:16:28]
 - She told her bot never to send her a link again and to watch the content itself. [00:16:31]
 
@@ -90,7 +90,7 @@ None yet.
 - Plan contents: stakeholders, agendas, usage, open Slack questions, risks, meeting logs. [00:17:06, 00:17:09, 00:17:14, 00:17:18]
 - She never edits the plan by hand. [00:17:01]
 - She shares the plan internally, for example to prep a leader meeting the customer's CEO. [00:17:26, 00:17:30]
-- Travel: Non (name not checked) is connected, and she asks it for flights with Starlink. [00:17:41, 00:17:46]
+- Travel: Navan is connected, and she asks it for flights with Starlink. [00:17:41, 00:17:46]
 - Live deck: during a call Echo updates a mutual success plan or discovery recap deck to share at the end with pain points and next steps. [00:18:04, 00:18:08, 00:18:17]
 - She calls the live deck a wow moment for customers; it can also run as a routine after every call. [00:18:23, 00:18:25]
 - Translation: she has decks translated to Japanese for her customers in Japan. [00:18:38, 00:18:44]
@@ -127,7 +127,7 @@ None yet.
 | Lead floor | Every day, at least 100,000 leads loaded in the campaign | 00:27:29, 00:27:34 |
 | Noon send check | If too few emails sent by 12 noon, refill the campaign with leads automatically | 00:27:40, 00:27:45 |
 | Deliverability | Daily check for sharp drop-off on inboxes | 00:27:50, 00:27:53 |
-| Friday domain review | Domains with at least 200 sends and under 7 percent reply rate are cancelled; it also buys domains automatically | 00:27:58, 00:28:02, 00:28:05 |
+| Friday domain review | Domains with at least 200 sends and under 7 percent reply rate are cancelled; it also buys domains automatically (number not checked) | 00:27:58, 00:28:02, 00:28:05 |
 
 - Eric: he gave the bot credit cards, so it now makes purchases for him. [00:28:10]
 - Eric: a Supabase database holds about 950,000 leads ready for this customer. [00:28:27, 00:28:31]
@@ -135,7 +135,7 @@ None yet.
 - Eric: each sentence of each email is personalised from company age, description and recent coverage in major outlets. [00:28:51, 00:28:54, 00:29:02]
 - Eric: it also finds other contacts at the company to decide whether to ask for a referral. [00:29:05, 00:29:08]
 - Eric: Grok Bot set this workflow up too. [00:29:11]
-- Eric: it pulls the Smartlead API daily for all domain analytics and replies and kills domains under 7 percent. [00:30:45, 00:30:49, 00:30:56]
+- Eric: it pulls the Smartlead API daily for all domain analytics and replies and kills domains under 7 percent (number not checked). [00:30:45, 00:30:49, 00:30:56]
 - Eric: Grok Bot launched Tuesday August 11 and by Wednesday it had fixed everything; he says this doubled the customer's reply rate. [00:30:42, 00:31:01, 00:31:03]
 
 ## Eric: use case 2, custom audits
@@ -261,19 +261,19 @@ None yet.
 - Eric prefers direct response and dislikes enterprise sales. [00:22:44, 00:22:47]
 - Eric has used OpenClaw and Hermes and pays for all major AI subscriptions. [00:22:56, 00:22:58]
 - Eric is a sub-affiliate for firms buying business data to sell to frontier labs. [00:51:36, 00:51:42]
-- Eric presented with the SellBetter team the day before on fully autonomous AI campaigns. [00:50:55, 00:51:01]
-- Krista: people at SpaceX used to walk around with open laptops at quarter end, which shaped Grok Bot. [00:05:20, 00:05:26, 00:05:30]
+- Eric presented with the SellBetter team the day before on fully autonomous AI campaigns (name not checked). [00:50:55, 00:51:01]
+- Krista: people at SpaceXAI used to walk around with open laptops at quarter end, which shaped Grok Bot. [00:05:20, 00:05:26, 00:05:30]
 - Brendan and Eric want GTM talk to move to X from LinkedIn. [00:21:44, 00:21:51]
 
 ## Left out
 - Greetings, thanks, intro chatter and sign-offs: no information.
 - Brendan's praise of Eric as top outbound person: opinion, no information.
-- Krista points to her dog Olive on screen next to her chief of staff bot: no GTM information.
+- Krista points to her dog Olive on screen next to her chief of staff bot: no GTM information (name not checked).
 - Eric's wife's languages and her shows: personal aside, kept only as the dictation point.
-- Krista's example of Nvidia buying Hugging Face: a hypothetical she floated, not news.
+- Krista's example of Nvidia buying Hugging Face: real news (Nvidia agreed to buy Hugging Face, announced 3 Sep 2026), used only as an example of outside news customers ask about.
 - Eric's remark that the bot computer has about a terabyte and fast internet: unclear what he measured.
 - Eric's question on who has a Clay workspace number below 5561: a joke contest.
-- "Heathan on you" and "Chris" in the SellBetter shout-out, and the final "scrobbot for the latest" line: captions unclear.
+- "Heathan on you" and "Chris" in the SellBetter shout-out, and the final "scrobbot for the latest" line: captions unclear (name not checked) (wording not checked).
 - Screen directions and "wrong screen" remarks: only make sense on screen.
 - Captions say "Grockbot", "Grock bots", "Grothbot", "graphbot", "Crockpot", written Grok Bot.
 - Captions say "Christa", "Kristen", "Kristo", "Chris" (for Krista), written Krista.
@@ -291,4 +291,4 @@ None yet.
 - Captions say "Alli Miller", written Allie K. Miller.
 - Captions say "firecrawl", written Firecrawl; "rapid API", written RapidAPI.
 - Captions say "sell better guys", written SellBetter.
-- Captions say "Non", "Candle Wick Labs", "PG skill", "EG plan", "Potato": kept as heard with "(name not checked)".
+- Captions say "Candle Wick Labs", "PG skill", "PG plan" (captions: "EG plan"), "Potato": kept as heard with "(name not checked)".

@@ -87,7 +87,7 @@ None yet.
 - Bedard: Upcell shows customers where each step breaks down. [00:20:06, 00:20:12]
 - O'Connell: one outreach needs about five steps, each a separate point of failure. [00:20:27, 00:20:32]
 - O'Connell: failures include a record stuck before CRM and a missing email that keeps it out of the platform or sequence. [00:20:42, 00:20:46]
-- O'Connell: reps sourcing in bulk will not notice that 15% of a list is gone. [00:21:04, 00:21:10]
+- O'Connell: reps sourcing in bulk will not notice that 15% of a list is gone (number not checked). [00:21:04, 00:21:10]
 - O'Connell: catching it is an ops cadence. [00:21:12]
 - Volm: like screens in a product onboarding flow, every step adds drop-off. [00:21:38, 00:21:49]
 - Volm: assuming 100% lets a problem go unnoticed for a long time. [00:21:58, 00:22:24]
@@ -156,7 +156,7 @@ None yet.
 
 ## Connecting: correctness
 - Bedard: top-level connect metrics come easily from engagement tools. [00:41:24, 00:41:28]
-- Bedard: most RevOps people know email deliverability and call-to-connect rate, the latter from dialers like Nooks, Orum and Trellus. [00:41:39, 00:41:46, 00:41:52]
+- Bedard: a large portion of the team would know email deliverability and call-to-connect rate, the latter from dialers like Nooks, Orum and Trellus. [00:41:39, 00:41:46, 00:41:52]
 - Bedard: advice for this whole C is to make disposition reasons very specific and accurate, or the numbers mislead. [00:42:02, 00:42:14, 00:42:20]
 - Bedard: example, a 10% call-to-connect rate with 5% wrong numbers is really a 5% correct connect rate. [00:42:24, 00:42:34, 00:42:41]
 - Bedard: contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure. [00:42:55, 00:43:09, 00:43:11]
@@ -166,7 +166,7 @@ None yet.
 
 | Bucket (Bedard) | What it is | Example | Fix | Time |
 |---|---|---|---|---|
-| Correctness | Wrong phone or email, hard bounce, reaches someone else | Calling for O'Connell and getting Volm, a misassociation | Switch to a provider with higher correctness | 00:44:46, 00:44:53, 00:45:15 |
+| Correctness | Wrong phone or email, hard bounce, reaches someone else | Calling for O'Connell and getting Volm, a misassociation | Switch to a provider with higher correctness (name not checked) | 00:44:46, 00:44:53, 00:45:15 |
 | Freshness (currency) | Person left, moved company, was promoted or changed title | O'Connell moves security companies; CRM has the wrong company but his phone still works | A different approach (just-in-time refresh per Bedard) | 00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03 |
 
 - Bedard: the two problems need different solutions. [00:46:19]
