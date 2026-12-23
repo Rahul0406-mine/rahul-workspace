@@ -1,0 +1,3 @@
+time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,five_hour_percent,weekly_percent
+2026-12-23 16:40,h8u840Wm-BI,1-condense,all,9999,0,5540,48,46.0,42.0
+2026-12-23 16:42,h8u840Wm-BI,1-check,all,14136,0,9539,75,47.0,42.0
