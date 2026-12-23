@@ -41,7 +41,7 @@ None yet.
 | Item | What it does | Time |
 |---|---|---|
 | Cold email copy grader | Grades cold email copy; built on every campaign his agency ran in the past year | [00:03:25, 00:03:29] |
-| Domain setup | Handles Dynadot and Zapier (name not checked) edge cases, mostly API wording that confuses Claude when setting up inboxes; plug it in right away | [00:03:52, 00:03:56, 00:04:02] |
+| Domain setup | Handles Dynadot and Zapmail edge cases, mostly API wording that confuses Claude when setting up inboxes; plug it in right away | [00:03:52, 00:03:56, 00:04:02] |
 | Google Maps scrape | Scrapes Google Maps | [00:04:05] |
 | Prospeo search | Runs Prospeo searches | [00:04:07] |
 | List: US businesses | 12 million US businesses | [00:04:12] |
@@ -130,4 +130,4 @@ None yet.
 - Captions say "CloudCode", written Claude Code.
 - Captions say "DynaDot", written Dynadot.
 - Captions say "open AI", written OpenAI.
-- Captions say "Zapier" for an inbox setup API; kept as heard and marked not checked.
+- Captions say "Zapier" for the inbox setup API, written Zapmail.

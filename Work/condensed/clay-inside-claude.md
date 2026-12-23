@@ -38,7 +38,7 @@ None yet.
 | 5 | Multi-thread deals with full stakeholder intelligence | He finds the wording corny. The idea is to map every C-suite decision maker in one company, then message and call each one to raise the odds of closing | 02:34, 02:40, 02:43, 02:46, 02:49 |
 
 ## Demo: from research to email
-Example company: Strongest Group (name not checked), where he says he works. [03:09, 03:12, 03:14]
+Example company: Strongest Group, where he says he works. [03:09, 03:12, 03:14]
 
 1. Prompt: use Clay to find the 10 most recent hires at the company. [03:03, 03:05, 03:09]
 2. Result: a list of people with joining dates. [03:44, 03:47]
@@ -49,15 +49,15 @@ Example company: Strongest Group (name not checked), where he says he works. [03
 7. Prompt: find two decision makers at the company, looking for the CEO. [04:27, 04:30, 04:35]
 8. He ran the request a second time. [04:50]
 9. The second run worked, and fairly quickly. [04:55, 05:00]
-10. Result: Tony (name not checked), with his LinkedIn profile. [05:00, 05:03, 05:06]
+10. Result: Toni (Toni Heiskanen), with his LinkedIn profile. [05:00, 05:03, 05:06]
 11. Result: Tommy (name not checked), named as the CEO, also a good match. [05:06, 05:08]
-12. Missing from the result: the chief growth officer and co-founder, also heard as Tommy (name not checked). [05:10, 05:13, 05:16]
+12. Missing from the result: the chief growth officer and co-founder, Tomi Tolonen (captions: Tommy). [05:10, 05:13, 05:16]
 13. He rates the decision maker search as a great job overall. [05:16]
-14. Prompt: write Tony a personalised email that references the recent hiring in sales and growth, asks how he plans to ramp up and train the new people, and offers a free trial of the training tool as the pitch. [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52]
+14. Prompt: write Toni a personalised email that references the recent hiring in sales and growth, asks how he plans to ramp up and train the new people, and offers a free trial of the training tool as the pitch. [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52]
 15. Prompt: find the email address of the contact (captions unclear at this point). [07:11, 07:14, 07:18]
 16. Result: the email address came back, and he says it was correct; the address is shown on screen. [07:30, 07:34, 07:37]
 - He calls the finished chain a complete sequence: research, contact, email, address. [07:20, 07:22, 07:25, 07:28]
-- Later he refers to Tony as the CEO, which does not match the earlier result naming Tommy as CEO. [05:08, 06:57]
+- Later he refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:08, 06:57]
 - Description claim: research to a ready-to-send email in under 3 minutes. [description]
 - Description claim: the old workflow took 15 to 20 minutes and now takes 2 to 3. [description]
 
@@ -72,7 +72,7 @@ Example company: Strongest Group (name not checked), where he says he works. [03
 | Call to action | A free trial to test it with the new cohort, then asks if it is worth a look | Nice soft pitch; the free trial could be very valuable | 06:36, 06:37, 06:39, 07:02, 07:06 |
 
 - Overall he calls the email excellent because it references a specific trigger, heavy sales hiring. [06:41, 06:44, 06:47, 06:50]
-- He praises how it lays out the consequences Tony might face as a CEO hiring more people. [06:55, 06:57, 07:00]
+- He praises how it lays out the consequences Toni might face as a CEO hiring more people. [06:55, 06:57, 07:00]
 
 ## Side topics
 - The description lists affiliate links for Clay (3,000 free credits), Prospeo, Salesforge, Agent Frank, Leadsforge, Mailforge, Primeforge, Warmforge and Infraforge; he may earn commission on them. [description]
@@ -90,7 +90,7 @@ Example company: Strongest Group (name not checked), where he says he works. [03
 - Captions say "gamecher", written game changer.
 - Captions say "drop the email copy", written draft email copy.
 - Captions say "tap mo 10", written top 10.
-- Captions say "strongestify" and "strongest group", written Strongest Group (name not checked).
+- Captions say "strongestify" and "strongest group", written Strongest Group.
 - Captions say "CCU decision makers", written C-suite decision makers.
 - Captions say "poke the beer", written poke the bear.
 - Captions say "new hearts", written new hires.

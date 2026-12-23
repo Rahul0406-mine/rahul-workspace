@@ -10,7 +10,7 @@ None yet.
 ## Position
 - Christian: Daniel is a new ListKit customer and has never sent a cold email. [00:01, 00:05]
 - Christian: the aim is a full campaign from scratch in 15 to 20 minutes, covering inboxes, leads, verification, copy, settings and launch. [00:07, 00:13, 00:15]
-- Christian: the campaign could bring Daniel up to "a4 million" (figure not checked) in sales by year end. [00:25, 00:27]
+- Christian: the campaign could bring Daniel up to a quarter million ($250,000, as in the description) in sales by year end. [00:25, 00:27]
 - Christian: that outcome depends on Daniel keeping up with his inboxes and closing deals. [00:29, 00:31]
 - Daniel: his agency builds YouTube channels for coaches, consultants and agency owners so they win clients. [00:40, 00:43, 00:45]
 - Daniel: he wants to test whether cold email works for his agency. [00:47, 00:48]
@@ -149,10 +149,10 @@ None yet.
 ## Side topics
 - Phone numbers can be pulled from the same list for cold calling. [12:34, 12:39]
 - A phone number costs 3 credits and an email 1 credit. [12:39, 12:41, 12:42]
-- Christian speaks of ListKit as "we", so it appears to be his own company's product. [10:22, 10:36]
+- Christian speaks of ListKit as "we", and a podcast profile names him a ListKit co-founder. [10:22, 10:36]
 - Christian sells a setup call for the ListKit bundle. [10:38, 10:50]
 - Bundle includes domains, inboxes, leads, verification, sending, warm-up and the AI script writer. [10:45, 10:46, 10:48]
-- Bundle price: captions say "597 bundle" and "5.97 a month" (figure not checked). [10:42]
+- Bundle price: $597 a month (captions say "5.97 a month"). [10:42]
 - The description also sells a ListKit demo and a 15-minute cold email consulting call like this one. [description]
 - Closing asks viewers to like, subscribe, buy a bundle and book a demo. [13:08, 13:09, 13:11]
 
@@ -163,7 +163,7 @@ None yet.
 - Captions say "hold email", written cold email.
 - Captions say "a,000", written 1,000.
 - Captions say "twoe", written two-week.
-- Captions say "a4 million": kept as heard, source figure unclear.
+- Captions say "a4 million", written a quarter million ($250,000, as in the description).
 - Captions say "demorial": kept as heard, possibly demo or testimonial.
 - "new listing agency owners", "Just live stream", "Honestly, best case study" and "I call that": too garbled to use.
 - Title says $200,000 in 30 minutes and the description $250,000; the video says 15 to 20 minutes and then 16 minutes.

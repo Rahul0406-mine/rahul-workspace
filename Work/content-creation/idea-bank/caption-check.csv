@@ -1,0 +1,652 @@
+video_id,channel,minute,kind,item,status,old,new,source,checked_against_audio
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,person,Speaker's name spelled Eric Nowoslawski,confirmed,,,https://smartlead.ai/partner/eric-nowoslawski,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:34,person,Eric Nowoslawski runs the outbound agency Growth Engine X,confirmed,,,https://www.smartlead.ai/agency-partners/growth-engine-x,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:34,count,"Agency sends 8,000,000 emails a month for clients",confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Video length 11:53,confirmed,,,"same talk, 11:52: the last caption line starts at 11:52, which fits 713 s = 11:53",not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Publication date 2026-04-26,not settled,,,"No publication date in the title, description or captions; I did not look for one on the web",not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:03,tool,"Claude Code, the main tool of the video",confirmed,,,title,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:17,count,Four ways his agency uses Claude Code,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:20,tool,Skills used to share SOPs across the team,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:53,tool,ChatGPT and Claude web app as plain chatbots,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:01:12,meaning,Chat window is NOT connected to your computer's files,confirmed,,,"same talk, 01:17: 'Claude code though is connected to the files', said as the contrast with chat",not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:01:38,meaning,He has never coded a day in his life,not settled,,,No second statement in the talk and no outside source found,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:01:42,tool,"code.claude.com offers terminal, desktop, VS Code and JetBrains options",confirmed,,,https://code.claude.com/docs/en/overview,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:01:49,meaning,First-time users probably should NOT use VS Code or JetBrains,not settled,,,Only said once; this is his advice and the docs neither support nor contradict it,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:02:06,meaning,Asking the web chat about setup errors always works,not settled,,,Said once; no other proof,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:02:18,tool,Custom GPTs and fine-tuning as older ways to customise AI,confirmed,,,https://academy.openai.com/public/resources/custom-gpts,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:02:23,meaning,"Custom GPTs and fine-tuning worked okay, not fantastic",not settled,,,"His opinion, said once; no other proof",not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:19,tool,Cold outbound skills repository is his own,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:22,count,Repository currently holds four main skills,not settled,,,"README now lists 30 skills, probably added later, so it does not show the count at recording time: https://raw.githubusercontent.com/growthenginenowoslawski/coldoutboundskills/main/README.md",not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:29,time span,Copy grader based on every campaign from the last year,not settled,,,No time span found in the description or README,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:45,count,Grader's guessing loop ran over more than a thousand campaigns,confirmed,,,https://raw.githubusercontent.com/growthenginenowoslawski/coldoutboundskills/main/README.md,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:52,company,Dynadot used for domains in the domain setup skill,confirmed,,,https://www.typingmind.com/skills/growthenginenowoslawski-zapmail-domain-setup-public,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:52,company,"Inbox setup API in the domain skill is Zapmail, not Zapier",corrected,Zapier,Zapmail,https://www.typingmind.com/skills/growthenginenowoslawski-zapmail-domain-setup-public,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:05,tool,Google Maps scraping skill,not settled,,,I did not search for a Google Maps skill in the repo,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:07,tool,Prospeo (captions: Prospector) search and enrich for list building,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:12,count,List of 12 million US businesses,not settled,,,Not in the description; I did not find it in the README results,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:24,tool,Wispr Flow (captions: WhisperFlow) used for voice dictation,confirmed,,,https://wisprflow.ai/features,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:32,count,"Request for 1,000 marketing leaders",not settled,,,Said once; no other proof,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:36,count,Headcount filter between 10 and 100 employees,not settled,,,Said once; no other proof,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:57,time span,"Funding raised in the last 6 months, set to 180 days",confirmed,,,"same talk, 05:02: 'funding recency 180 days' is about 6 months",not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:05:39,meaning,Prospeo search endpoint does NOT return emails; enrich is needed,confirmed,,,https://prospeo.io/api-docs/search-person,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:06,meaning,Enrich endpoint usually returns the company description too,not settled,,,Search results did not show what the enrich response contains,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:13,tool,Sonnet sub agents used for SaaS checks and ICP filtering,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:49,company,OpenAI key used for the old direct API calls,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:54,price,$200 a month Claude plan,confirmed,,,https://support.claude.com/en/articles/11049744-how-much-does-the-max-plan-cost,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:07:24,meaning,"Sub agent work costs nothing extra, no extra tokens",confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:08:12,meaning,Phone numbers stayed masked because he did not pay extra,not settled,,,"Prospeo docs show mobile enrichment as a separate opt-in, but no page shows masking or the extra charge",not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:09:02,person,Auto research repository made by Andrej Karpathy,confirmed,,,https://github.com/karpathy/autoresearch,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:09:04,person,Karpathy is a leading AI researcher,confirmed,,,https://en.wikipedia.org/wiki/Andrej_Karpathy,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:09:36,tool,Google Ads bidding strategy as an example to optimise,confirmed,,,https://support.google.com/google-ads/answer/7065882?hl=en,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:10:16,meaning,Context rule: do NOT give services away free,not settled,,,Said once; 10:44 only mentions allowed offers in general,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:10:22,company,Smartlead as a sending tool that auto research plugs into,confirmed,,,https://www.smartlead.ai/university/smartlead-platform-overview,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:10:22,company,"Instantly named as a sending tool, or just the word 'instantly'",not settled,,,Captions 'SmartLead instantly' could be the adverb; nothing else in the talk or description settles it,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:11:25,count,Auto research installed for two enterprise customers,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:11:29,percentage,10% of customers' overall volume given to auto research,not settled,,,Not in the description; said once,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:11:34,meaning,Auto research starting to outperform human-written campaigns,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:11:34,count,Outperforming for one of the two customers,not settled,,,Description does not say for how many customers,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,company,"Clay referral link with 3,000 free credits after upgrade (description only)",confirmed,,,description (never said in the video; 00:00:00 is only a placeholder for the minute),not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,tool,Free campaign application form and social proof deck links (description only),confirmed,,,description (never said in the video; 00:00:00 is only a placeholder for the minute),not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,person,Speaker's name spelled Hlib Storchak,confirmed,,,https://www.salesforge.ai/author/hlib-storchak,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,Video length 08:34,confirmed,,,"same talk, 00:08:32: last caption at 8:32, and the 514 s in the metadata equals 8 min 34 s",not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,count,Upload date 2026-01-27,not settled,,,Looked for a publish date in the title or description; none given,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:06,meaning,News matters less to him as a GTM operator than to SDRs,confirmed,,,"same talk, 00:07:44: says it is not a big update for GTM agencies",not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:23,company,Clay announced Clay as a connector inside Claude,confirmed,,,https://www.clay.com/blog/clay-in-claude,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:52,tool,Connector described as a kind of MCP,confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:01:16,meaning,Press release use case: find email and phone details for ICP contacts,confirmed,,,https://university.clay.com/docs/using-clay-in-claude,not yet
+ko1iHUuk3vA,Hlib Storchak,00:01:49,meaning,"Press release use case: research a target account, including hiring signals",confirmed,,,https://university.clay.com/docs/using-clay-in-claude,not yet
+ko1iHUuk3vA,Hlib Storchak,00:02:14,meaning,Press release use case: draft email copy after account research,confirmed,,,https://university.clay.com/docs/using-clay-in-claude,not yet
+ko1iHUuk3vA,Hlib Storchak,00:02:21,meaning,Press release use case: map buying centers in target accounts,confirmed,,,https://www.clay.com/blog/clay-in-claude,not yet
+ko1iHUuk3vA,Hlib Storchak,00:02:32,meaning,Press release use case: multi-thread deals with stakeholder intelligence,confirmed,,,https://community.clay.com/x/announcements/msg_zyDiiEcC5SBF/clay-now-integrated-with-claude-for-end-to-end-pro,not yet
+ko1iHUuk3vA,Hlib Storchak,00:03:05,count,Prompt asks for the 10 most recent hires,not settled,,,Only 'tap mo 10' in the captions; no other moment gives the count,not yet
+ko1iHUuk3vA,Hlib Storchak,00:03:09,company,Example company is Strongest Group,confirmed,,,https://www.designrush.com/agency/profile/strongest-group,not yet
+ko1iHUuk3vA,Hlib Storchak,00:03:12,person,Speaker works at Strongest Group,confirmed,,,https://www.salesforge.ai/author/hlib-storchak,not yet
+ko1iHUuk3vA,Hlib Storchak,00:03:50,meaning,Some listed people did not join in January but changed role,confirmed,,,"same talk, 00:04:00: says they got into a new role instead",not yet
+ko1iHUuk3vA,Hlib Storchak,00:03:55,time span,Joining date shown as January,not settled,,,The date is on screen only; no other source,not yet
+ko1iHUuk3vA,Hlib Storchak,00:04:02,person,Name ESSA in the hires list,not settled,,,No public source found for this name,not yet
+ko1iHUuk3vA,Hlib Storchak,00:04:05,person,Names Hari and Milan as recent hires,not settled,,,No public source found for these names,not yet
+ko1iHUuk3vA,Hlib Storchak,00:04:05,meaning,"Some hires results were 'not bad', meaning good",confirmed,,,"same talk, 00:04:12: calls the results pretty okay",not yet
+ko1iHUuk3vA,Hlib Storchak,00:04:27,count,Prompt asks for two decision makers,confirmed,,,"same talk, 00:05:00-00:05:08: exactly two people come back",not yet
+ko1iHUuk3vA,Hlib Storchak,00:04:53,meaning,He admits the tool is not perfect,confirmed,,,"same talk, 00:04:50: he had to run the request again",not yet
+ko1iHUuk3vA,Hlib Storchak,00:05:00,person,"Contact name spelled Toni, not Tony (Toni Heiskanen)",corrected,Tony,Toni (Toni Heiskanen),https://search.vainu.com/company/2345082797/,not yet
+ko1iHUuk3vA,Hlib Storchak,00:06:57,person,Toni is the CEO of Strongest Group,confirmed,,,https://search.vainu.com/company/2345082797/,not yet
+ko1iHUuk3vA,Hlib Storchak,00:05:06,person,Second result heard as Tommy,not settled,,,"Sources name Toni Heiskanen as CEO, so who this second person is stays unclear",not yet
+ko1iHUuk3vA,Hlib Storchak,00:05:08,person,Second result's role given as CEO,not settled,,,"Sources disagree: Vainu says Toni is CEO, DesignRush says Tomi Tolonen is CEO",not yet
+ko1iHUuk3vA,Hlib Storchak,00:05:13,person,"Missing co-founder spelled Tomi Tolonen, not Tommy",corrected,Tommy,Tomi Tolonen,https://www.casestudies.com/company/seidat/case-study/the-growth-in-sales-has-been-amazing,not yet
+ko1iHUuk3vA,Hlib Storchak,00:05:13,person,Tomi's role: chief growth officer and co-founder,not settled,,,Seidat says Chief of Growth & Co-Founder; DesignRush says Co-Founder and CEO,not yet
+ko1iHUuk3vA,Hlib Storchak,00:06:05,count,Email says 17+ sales and GTM roles added in July,not settled,,,Generated on screen; no public hiring figure found,not yet
+ko1iHUuk3vA,Hlib Storchak,00:06:15,meaning,He says the opener is not a very good line,not settled,,,No other moment restates this verdict,not yet
+ko1iHUuk3vA,Hlib Storchak,00:07:34,meaning,He says the found email address was correct,not settled,,,Address is on screen only; the captions are garbled,not yet
+ko1iHUuk3vA,Hlib Storchak,00:07:44,meaning,Not a big update for GTM agencies,confirmed,,,"same talk, 00:00:06: says the news is not for someone running GTM like him",not yet
+ko1iHUuk3vA,Hlib Storchak,00:08:01,count,Teams with at least five to seven SDRs,not settled,,,Said once; no other proof,not yet
+ko1iHUuk3vA,Hlib Storchak,00:08:13,time span,Contact info and research in seconds,not settled,,,Said once; the description says 2-3 minutes instead,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description setup: Claude.ai on a Pro or Team plan (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description setup guide URL clay.com/blog/clay-in-claude (not spoken),confirmed,,,https://www.clay.com/blog/clay-in-claude,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,Description: research to ready email in under 3 minutes (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,"Description: old workflow 15-20 minutes, now 2-3 (not spoken)",confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,count,"Description: Clay affiliate offer of 3,000 free credits (not spoken)",confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Prospeo listed for emails and phone numbers (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Salesforge listed for multichannel sending (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Agent Frank listed as Salesforge's AI SDR (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Leadsforge listed for lead lists (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Mailforge listed for domains and mailboxes (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Primeforge listed for premium mailboxes (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Warmforge listed for inbox warmup (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Infraforge listed for cold email infrastructure (not spoken),confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,count,"Description: his team books 1,500+ sales calls a month (not spoken)",confirmed,,,description,not yet
+ko1iHUuk3vA,Hlib Storchak,00:00:00,meaning,Description says Claude.ai but title says Claude Code,confirmed,,,description,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:00:00,person,Speaker's name spelled Tim Yakubson,confirmed,,,description,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:00:00,time span,Video length 35:54 in the source line,confirmed,,,"metadata gives 2154 seconds, and 2154 s = 35 min 54 s",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:00:00,count,Upload date 2026-02-09 in the source line,not settled,,,No page found that shows the upload date,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:00:02,company,Apollo.io as the product being taught,confirmed,,,title,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:00:17,tool,Apollo deliverability suite with email warm-up and inbox ramp up,confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/26772718460045-Use-Inbox-Ramp-Up,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:01:10,count,Apollo does five things (five areas),confirmed,,,"same talk, 01:15–02:06 lists first, second, thirdly, fourth, last; 02:17 says 'one of these five'",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:02:21,meaning,Using only one area wastes most of the subscription's value,confirmed,,,"same talk, 02:25: urges viewers to learn the other features",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:02:41,price,Professional plan costs $79,confirmed,,,https://fullenrich.com/content/apollo-pricing,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:03:05,meaning,Top description link is an extended free trial for Apollo,confirmed,,,description,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:03:49,company,Connecting existing Gmail or Outlook mailboxes,not settled,,,Did not find an Apollo page listing the mailbox providers,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:03:55,tool,Buying domains and mailboxes inside Apollo,not settled,,,Searched Apollo deliverability pages; none mentioned buying domains,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:04:12,meaning,Do NOT send cold email from your main domain,confirmed,,,"same talk, 04:50: buy similar domains to protect the main inbox",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:04:22,count,20 to 30 emails per inbox per day gets domain flagged,not settled,,,No other statement or page found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:04:58,company,Main domain unlockclay.com,not settled,,,"Brand 'Unlock Clay' is confirmed, but no page showed the domain unlockclay.com",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:05:20,person,Tim Yakubson runs a Clay course (Unlock Clay),confirmed,,,https://www.clay.com/experts/profile/unlock-clay,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:05:24,company,Course website heard as notcllay.com,corrected,www.notcllay.com,www.unlockclay.com (domain itself not checked),"same talk, 05:00: he names his main domain unlock clay.com; his course brand is Unlock Clay per https://www.clay.com/experts/profile/unlock-clay",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:05:50,price,"About 1,500 Apollo credits per year for sending domains",not settled,,,No Apollo page on domain credit cost found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:07:09,meaning,Calculator sits behind the second description link,not settled,,,Second description link is the guide; nothing shows it contains the calculator,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:08:03,meaning,Warm-up builds reputation so mail does not land in spam,confirmed,,,"same talk, 07:56–08:00: providers learn to move your mail out of spam into the inbox",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:08:28,percentage,Switch to ramp up when deliverability reaches 100%,not settled,,,Apollo warm-up help page did not give a threshold,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:08:56,count,"Start at 10 emails per day, up to 2 per hour",not settled,,,No other statement or page found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:09:07,meaning,"Signature must NEVER have links, attachments or images",confirmed,,,"same talk, 09:12: 'please avoid putting any links in the signature'",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:09:41,meaning,"Disable open tracking, do not track opens",confirmed,,,"same talk, 09:43–09:54: tracking adds a pixel that hurts deliverability",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:10:05,time span,Warm inboxes at least 2 weeks before sending,not settled,,,No other statement or page found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:10:12,count,Not more than 20 emails per day per mailbox,not settled,,,No other statement or page found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:10:15,meaning,Guide with preferred settings is the second description link,confirmed,,,description,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:11:47,count,Employee filter example 100 to 500,not settled,,,Example value only; no proof found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:12:14,tool,Google Tag Manager as a technology signal,confirmed,,,https://marketingplatform.google.com/about/tag-manager/features/,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:12:24,price,Revenue bands 1–5 million and 5–10 million,not settled,,,Example values only; no proof found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:13:04,count,Thousands of selectable signals,not settled,,,No Apollo page giving a signal count found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:13:36,company,Cheesecake Factory as a chain for the retail locations filter,confirmed,,,https://s29.q4cdn.com/187116270/files/doc_downloads/2026/11/Locations-11-17-26.pdf,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:13:38,tool,Retail locations and market segments filters exist in Apollo,confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/4412665755661,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:14:13,count,Example search returned only 9 people,not settled,,,Only one mention; no proof possible,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:15:11,meaning,Requiring phone numbers sharply cuts results,confirmed,,,"same talk, 15:26: only one in 100 at best has a valid phone",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:15:29,count,At best 1 in 100 prospects have a valid mobile,not settled,,,No other statement or page found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:16:19,meaning,Most people have NOT heard of the SIC/NAICS filter,confirmed,,,"same talk, 17:23: 'another really cool filter which most people have not heard of'",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:16:22,tool,SIC and NAICS filter in Apollo,confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/4412665755661,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:16:27,meaning,NAICS stands for North American Industry Classification System,confirmed,,,https://www.census.gov/naics/,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:16:57,count,Metal cans code 3411 (an SIC code),confirmed,,,https://www.osha.gov/sic-manual/3411,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:17:59,tool,Company lookalikes filter in Apollo,confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/38277053309965-Lookalikes-Overview,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:18:25,company,"Nike lookalikes: Adidas, New Balance, Reebok returned",not settled,,,Speaker's example output; no page shows these results,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:18:27,company,'Pummer' written as Puma,confirmed,,,https://eu.puma.com/en/home,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:18:45,count,People lookalikes as Apollo's big bet for 2026,not settled,,,Help page calls it beta; nothing on 2026 strategy found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:18:52,meaning,People lookalikes input is a pasted LinkedIn profile,not settled,,,Apollo help says you pick up to three saved contacts; does not mention LinkedIn URLs,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:19:25,tool,"Scores: create score, excellent/good/fair, use as filter",confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/4877935868045-Create-a-Custom-Score,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:20:46,percentage,Top 0.01% of sales teams personalise in Clay,not settled,,,Rhetorical figure; no source found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:20:57,tool,Clay (clay.com) as enrichment and personalisation tool,confirmed,,,description,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:21:12,time span,Free training personalises outreach in about 15 minutes,not settled,,,No training page found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:21:20,meaning,His training helps more than Apollo's AI personalisation,confirmed,,,"same talk, 20:52–20:57: 'no better place to do that than clay.com'",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:22:28,count,Research with AI offers three options; Run custom AI prompt,not settled,,,Apollo help confirms Run custom AI prompt (https://knowledge.apollo.io/hc/en-us/articles/29436100461837) but not that there are three options,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:22:54,count,Icebreaker under 12 words ('sub2 word'),confirmed,,,"same talk, 24:05: suggests allowing 'more than 12 words', which implies a 12-word cap",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:23:26,count,3 rows cost 3 Apollo credits,not settled,,,Only one mention; no Apollo per-row credit page found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:23:39,person,Sample prospect name Sura,not settled,,,Name on screen only; nothing to check against,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:24:36,meaning,He suspects Apollo copied prompt structure from Clay,confirmed,,,"same talk, 24:34: 'very similar to Clay' said just before",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:24:55,count,AI custom field number 2716,not settled,,,Name on screen only,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:26:25,person,Preview first name Christian,not settled,,,Name on screen only,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:28:24,count,Area code example +1,not settled,,,Example only; no proof found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:29:22,tool,Call recording as MP3 with auto transcript,not settled,,,Apollo shows transcripts (https://www.apollo.io/product/sales-call-recording-software) but not MP3 format,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:29:34,tool,Apollo power dialer and parallel dialer recently released,confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/45479798484621,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:29:58,meaning,Website visitors captures contact details of any visitor,not settled,,,Apollo help shows company-level tracking (https://knowledge.apollo.io/hc/en-us/articles/20544185285389); person-level reportedly needs an add-on,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:30:23,company,Example website domain unlock.com,not settled,,,Likely meant unlockclay.com; no proof found,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:30:39,tool,Paste one code snippet to track website visitors,confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/20544185285389,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:31:24,tool,'Win deals' section with Deals pipelines,not settled,,,Searched Apollo deals pages; found nothing on pipeline setup,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:32:40,company,'Zapia' written as Zapier,confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/4415362778509-Integrate-Zapier-with-Apollo,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:32:54,tool,Workflow templates incl. no-show meeting via Explore all templates,confirmed,,,https://knowledge.apollo.io/hc/en-us/articles/4413804036109-Create-a-Workflow,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:33:41,company,Integration heard as 'r2b',corrected,"""r2b""",RB2B,https://support.rb2b.com/en/articles/9061641-setup-guide-apollo-io,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:33:47,tool,Clay integration with Apollo,confirmed,,,https://university.clay.com/fr/docs/apollo-io-integration-overview,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:33:55,tool,Google Sheets integration adds leads automatically,confirmed,,,https://www.apollo.io/insights/how-do-i-connect-apollo-to-google-sheets-without-manually-transferring-lead-records,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:35:05,price,Apollo is a 50 or $100 subscription,not settled,,,Third-party pricing pages vary by plan and billing period; the vague range isn't clearly confirmed,not yet
+9ZgJyU9OCx0,Tim Yakubson,00:35:09,meaning,Personalisation at scale was touched on only briefly,confirmed,,,"same talk, 20:28: Clay personalisation came up only as 'a quick pause'",not yet
+9ZgJyU9OCx0,Tim Yakubson,00:35:40,meaning,Full cold outreach training plan behind second description link,not settled,,,Second link is the freebies guide; nothing shows it includes the training plan,not yet
+N_HAfuyMlpM,Christian Bonnier,00:00,person,"Spelling of host's name, Christian Bonnier",confirmed,,,https://buzzsprout.com/2231856/14232739,not yet
+N_HAfuyMlpM,Christian Bonnier,10:22,person,"Christian's role: co-founder of ListKit (he calls it ""we"")",confirmed,,,https://buzzsprout.com/2231856/14232739,not yet
+N_HAfuyMlpM,Christian Bonnier,00:01,person,"Guest's name, Daniel (first name only)",not settled,,,Not in the title or description. Searched for Daniel with the agency name and found no match,not yet
+N_HAfuyMlpM,Christian Bonnier,00:03,person,Daniel's role: runs a YouTube agency,confirmed,,,"same talk, 00:40: Daniel says himself ""I run a YouTube agency""",not yet
+N_HAfuyMlpM,Christian Bonnier,00:01,company,"ListKit spelling, an all-in-one cold email platform",confirmed,,,https://www.listkit.io/,not yet
+N_HAfuyMlpM,Christian Bonnier,00:01,meaning,Daniel has never sent a cold email,confirmed,,,"same talk, 00:22 and 09:57: ""complete beginner launch his first cold email campaign""",not yet
+N_HAfuyMlpM,Christian Bonnier,00:07,time span,Campaign set up in 15 to 20 minutes,not settled,,,"The title says 30 minutes and 09:52 says 16 minutes, so the sources disagree",not yet
+N_HAfuyMlpM,Christian Bonnier,00:27,price,"Sales by year end, captions ""a4 million""",corrected,"""a4 million""","a quarter million ($250,000)",description,not yet
+N_HAfuyMlpM,Christian Bonnier,01:00,count,"One bundle sends 1,000 emails a day",confirmed,,,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include,not yet
+N_HAfuyMlpM,Christian Bonnier,01:04,count,22 sending days a month,not settled,,,No second statement or arithmetic in the talk,not yet
+N_HAfuyMlpM,Christian Bonnier,01:06,count,About 220 replies a month,not settled,,,No second statement or arithmetic in the talk,not yet
+N_HAfuyMlpM,Christian Bonnier,01:09,count,"11 positive replies, or qualified leads, a month",confirmed,,,"same talk, 01:15: ""you can generate 11 qualified leads""",not yet
+N_HAfuyMlpM,Christian Bonnier,01:11,count,"10,000 people reached a month",not settled,,,"Doesn't fit 1,000 x 22. Nothing else in the talk confirms it",not yet
+N_HAfuyMlpM,Christian Bonnier,01:17,count,4 of the 11 leads become meetings,not settled,,,No second statement in the talk,not yet
+N_HAfuyMlpM,Christian Bonnier,01:19,count,One client closed a month,confirmed,,,"same talk, 01:29: $18,000 signed ""every single month"" = 1 client x $3k x 6 months",not yet
+N_HAfuyMlpM,Christian Bonnier,01:23,price,"Client worth $3,000 a month (low end)",confirmed,,,"same talk, 01:29: $3,000 x 6 months = $18,000",not yet
+N_HAfuyMlpM,Christian Bonnier,01:23,price,"Client worth up to $5,000 a month (high end)",not settled,,,No arithmetic in the talk uses the $5k figure,not yet
+N_HAfuyMlpM,Christian Bonnier,01:25,time span,Clients stay six months,confirmed,,,"same talk, 01:29: $3k x 6 = $18,000",not yet
+N_HAfuyMlpM,Christian Bonnier,01:29,price,"About $18,000 lifetime value signed each month",confirmed,,,"same talk, 01:23 and 01:25: $3k x 6 months",not yet
+N_HAfuyMlpM,Christian Bonnier,01:33,price,"Over $100,000 to $200,000 in retainers a year",confirmed,,,"same talk, 01:32: 12 x $18,000 = $216,000; title also says $200,000",not yet
+N_HAfuyMlpM,Christian Bonnier,01:47,tool,ListKit pre-warmed domains versus branded domains,confirmed,,,https://docs.listkit.io/en/articles/16139818-what-are-listkit-s-pre-warmed-inboxes-and-how-do-i-set-them-up,not yet
+N_HAfuyMlpM,Christian Bonnier,01:58,meaning,"Pre-warmed: send day one at low volume, no two-week warm-up",confirmed,,,https://docs.listkit.io/en/articles/16139818-what-are-listkit-s-pre-warmed-inboxes-and-how-do-i-set-them-up,not yet
+N_HAfuyMlpM,Christian Bonnier,02:14,count,40 inboxes in the account,confirmed,,,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include,not yet
+N_HAfuyMlpM,Christian Bonnier,02:16,time span,Inbox setup takes 4 minutes,not settled,,,"ListKit docs say first send within minutes, sometimes up to 72 hours. No 4-minute figure",not yet
+N_HAfuyMlpM,Christian Bonnier,02:42,meaning,Agency owners more hesitant to invest in personal brand,not settled,,,No other moment in the talk restates it,not yet
+N_HAfuyMlpM,Christian Bonnier,02:50,price,"Target clients make at least $30,000 a month",not settled,,,No second statement in the talk,not yet
+N_HAfuyMlpM,Christian Bonnier,02:52,meaning,Revenue cannot be filtered in ListKit,not settled,,,Not found in ListKit docs or elsewhere in the talk,not yet
+N_HAfuyMlpM,Christian Bonnier,03:53,meaning,Fitness and life coaches don't want the service,confirmed,,,"same talk, 03:53 and 04:06: ""people we don't want is fitness coaches""; then they exclude fitness and life",not yet
+N_HAfuyMlpM,Christian Bonnier,05:04,meaning,Most successful clients do business consulting,confirmed,,,"same talk, 05:14: they then add business consulting as the first industry",not yet
+N_HAfuyMlpM,Christian Bonnier,05:32,count,"92,000 people after industry filter",not settled,,,Shown only on screen. Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,05:45,meaning,UK people less eager,not settled,,,No other moment in the talk restates it,not yet
+N_HAfuyMlpM,Christian Bonnier,05:51,count,"About 22,000 expected after US filter",not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,06:01,count,Usually selects the first 20 job titles,not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,06:29,count,"4,652 leads exported, about 4,600",confirmed,,,"same talk, 06:43: ""list of 4600 people""; 06:09: ""a few thousand""",not yet
+N_HAfuyMlpM,Christian Bonnier,06:39,meaning,ListKit lists need no separate verification or formatting,confirmed,,,"same talk, 11:57: ""you don't need to verify any emails, you don't need to format the spreadsheet""",not yet
+N_HAfuyMlpM,Christian Bonnier,06:59,tool,ListKit AI script writer generates the sequence,confirmed,,,https://docs.listkit.io/en/articles/16146916-how-do-i-use-the-ai-script-writer-to-write-my-cold-email-sequence,not yet
+N_HAfuyMlpM,Christian Bonnier,07:07,count,One video posted a week,confirmed,,,"same talk, 08:52: ""We post one video a week for you""",not yet
+N_HAfuyMlpM,Christian Bonnier,07:29,count,Strategy document with four videos,confirmed,,,"same talk, 08:01: ""four video YouTube series""",not yet
+N_HAfuyMlpM,Christian Bonnier,07:57,tool,"CTA type captioned ""demorial""",not settled,,,Checked ListKit script writer docs. No CTA type with that name found,not yet
+N_HAfuyMlpM,Christian Bonnier,08:15,meaning,No special industry language needed for YouTube,confirmed,,,"same talk, 08:16: ""That's not really super relevant for this""",not yet
+N_HAfuyMlpM,Christian Bonnier,08:34,count,Guarantee of at least five booked calls a month,not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,08:38,count,AI writes a three-step sequence,confirmed,,,https://docs.listkit.io/en/articles/16146916-how-do-i-use-the-ai-script-writer-to-write-my-cold-email-sequence,not yet
+N_HAfuyMlpM,Christian Bonnier,08:39,time span,Manual writing takes 15 to 30+ minutes,not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,08:44,time span,Takes Christian 20 minutes as an expert,not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,08:58,meaning,Christian would drop thumbnails from copy,confirmed,,,"same talk, 09:00: Daniel pushes back, ""We do send them thumbnails""",not yet
+N_HAfuyMlpM,Christian Bonnier,09:09,tool,Loom video as call to action and in replies,confirmed,,,https://www.atlassian.com/software/loom,not yet
+N_HAfuyMlpM,Christian Bonnier,09:18,percentage,AI copy gets 90% of the way there,not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,09:20,time span,Email 2 sent 3 days later,not settled,,,Said once. Not found in docs,not yet
+N_HAfuyMlpM,Christian Bonnier,09:44,company,"Daniel's agency name, YouTube to Clients",not settled,,,Searched the exact name with agency. No matching site found,not yet
+N_HAfuyMlpM,Christian Bonnier,09:52,time span,Beginner to campaign in 16 minutes,not settled,,,"Title says 30 minutes, 00:07 says 15 to 20, so the sources disagree",not yet
+N_HAfuyMlpM,Christian Bonnier,10:19,time span,Scripts written with AI in three minutes,not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,10:42,price,ListKit bundle price per month,corrected,"""597 bundle"" and ""5.97 a month""",$597 a month,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include,not yet
+N_HAfuyMlpM,Christian Bonnier,10:45,tool,"Bundle includes domains, inboxes, leads, sending, AI script writer",confirmed,,,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include,not yet
+N_HAfuyMlpM,Christian Bonnier,11:33,time span,List verification takes a few minutes,not settled,,,Not found in docs,not yet
+N_HAfuyMlpM,Christian Bonnier,11:46,tool,Import from order history feature,not settled,,,Not looked up in ListKit docs,not yet
+N_HAfuyMlpM,Christian Bonnier,12:20,time span,"10 to 15 minutes setup, 10 minutes a day",not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,12:29,time span,New campaign weekly or every other week,not settled,,,Said once,not yet
+N_HAfuyMlpM,Christian Bonnier,12:41,count,"Phone number 3 credits, email 1 credit",confirmed,,,https://docs.listkit.io/en/articles/16023743-what-are-listkit-credits-and-how-do-they-work,not yet
+N_HAfuyMlpM,Christian Bonnier,10:50,time span,15-minute cold email consulting call offered (booking link in description),confirmed,,,description,not yet
+paF4J941uqg,Cody Schneider,00:00:48,person,Speaker's name spelled Cody Schneider,confirmed,,,https://zerotoumm.riverside.com/e/cody-schneider-graphed-what-it-takes-to-build-ai-marketing-agents-that-work,not yet
+paF4J941uqg,Cody Schneider,00:00:48,person,Cody Schneider's role: co-founder of Graphed,confirmed,,,https://zerotoumm.riverside.com/e/cody-schneider-graphed-what-it-takes-to-build-ai-marketing-agents-that-work,not yet
+paF4J941uqg,Cody Schneider,00:00:49,company,"Captions' graph.com is Graphed, an AI data analyst at graphed.com",confirmed,,,description,not yet
+paF4J941uqg,Cody Schneider,00:00:51,time span,Over 15 years doing marketing,not settled,,,"Looked for a bio with this figure. One podcast page says 15+ years in internet business, not marketing: https://www.minterdial.com/2026/03/cody-schneider/",not yet
+paF4J941uqg,Cody Schneider,00:00:17,time span,Setup takes about 10 minutes,not settled,,,Spoken once; nothing else in the talk or the description gives the setup time,not yet
+paF4J941uqg,Cody Schneider,00:00:42,meaning,"""This isn't a skill, this is actual work""",not settled,,,Said once and the wording is odd; may be a caption error. No other moment restates it,not yet
+paF4J941uqg,Cody Schneider,00:00:01,tool,Claude Code is the main tool,confirmed,,,title,not yet
+paF4J941uqg,Cody Schneider,00:01:03,tool,Captions' Claude Co-work is Anthropic's Claude Cowork,confirmed,,,https://www.claude.com/cowork,not yet
+paF4J941uqg,Cody Schneider,00:01:03,tool,"Captions' 'in 8 n' is n8n, the workflow automation tool",confirmed,,,https://en.wikipedia.org/wiki/N8n,not yet
+paF4J941uqg,Cody Schneider,00:01:01,meaning,Start in Claude Code rather than Cowork or n8n; no reason given,confirmed,,,"title, and same talk: Cowork and n8n are never named again after 01:05, and every demo uses Claude Code",not yet
+paF4J941uqg,Cody Schneider,00:01:48,company,Clay (clay.com) first owned the GTM engineering label,confirmed,,,https://www.clay.com/blog/gtm-engineering?via=james-praise,not yet
+paF4J941uqg,Cody Schneider,00:03:08,tool,"Folder name 'Graft Growth Agents', written Graphed Growth Agents",not settled,,,"Private folder name, so there is no public page; it is only on screen",not yet
+paF4J941uqg,Cody Schneider,00:03:33,meaning,Claude.md tells Claude to add every new API key to the environment file,confirmed,,,"same talk, 04:58-05:05: the spoken prompt asks for the same instruction",not yet
+paF4J941uqg,Cody Schneider,00:03:47,meaning,He does not use the Claude desktop app; he uses the terminal,confirmed,,,"same talk, 03:49 and 03:56: says he works out of the terminal, then opens one",not yet
+paF4J941uqg,Cody Schneider,00:04:38,tool,"Dictation app Superwhisper, started with Option+Space",confirmed,,,https://superwhisper.com/docs/get-started/settings-shortcuts,not yet
+paF4J941uqg,Cody Schneider,00:04:39,person,"Shout-out to Neil, Superwhisper's founder Neil Chudleigh",confirmed,,,https://deepgram.com/podcast/aiminds-014-neil-chudleigh-creator-and-founder-of-superwhisper,not yet
+paF4J941uqg,Cody Schneider,00:05:20,count,Runs about five terminals at once,not settled,,,Said once; nothing else gives the number,not yet
+paF4J941uqg,Cody Schneider,00:05:37,time span,"Keyword research, writing and publishing done in about 5 minutes",not settled,,,Said once; no timer or second statement in the talk,not yet
+paF4J941uqg,Cody Schneider,00:05:50,tool,Keywords Everywhere API for keyword research,confirmed,,,https://keywordseverywhere.com/api-documentation.html,not yet
+paF4J941uqg,Cody Schneider,00:05:55,tool,"Looker Studio and Metabase, the BI tools in the keyword",confirmed,,,https://www.metabase.com/lp/metabase-vs-looker-studio,not yet
+paF4J941uqg,Cody Schneider,00:07:29,count,"Blog post length 1,500 words",confirmed,,,"same talk, 08:52: 'write that 1,500-word article', said as narration rather than as the prompt",not yet
+paF4J941uqg,Cody Schneider,00:07:49,meaning,Google's current page-one results signal what a good result looks like,confirmed,,,"same talk, 08:00-08:06: restated in different words",not yet
+paF4J941uqg,Cody Schneider,00:08:15,time span,AI interviews you for about 30 minutes,not settled,,,Said once; no other mention,not yet
+paF4J941uqg,Cody Schneider,00:08:38,meaning,The basic version is pretty good and will rank,not settled,,,08:40 ('take this further') backs 'pretty good' but nothing backs 'will rank',not yet
+paF4J941uqg,Cody Schneider,00:08:58,tool,"Strapi as the CMS, publishing through its API",confirmed,,,https://strapi.io/customizable-api,not yet
+paF4J941uqg,Cody Schneider,00:09:00,tool,Webflow as another CMS the process works with,confirmed,,,https://webflow.com/cms,not yet
+paF4J941uqg,Cody Schneider,00:09:02,tool,WordPress as another place to publish,confirmed,,,https://developer.wordpress.org/reference/functions/wp_publish_post/?output_format=md,not yet
+paF4J941uqg,Cody Schneider,00:09:34,meaning,He disagrees content is slop; calls it a skill issue from missing guardrails,confirmed,,,"same talk, 09:36: 'You can 100% get good content' fits the disagreement",not yet
+paF4J941uqg,Cody Schneider,00:09:46,meaning,Thinking your job will NOT be changed means you're fooling yourself,confirmed,,,"same talk, 09:52: 'this is going to affect every person' in growth roles",not yet
+paF4J941uqg,Cody Schneider,00:10:07,meaning,Critics are not refreshing or improving their content,confirmed,,,"same talk, 10:10: he then shows how to have it improve the content",not yet
+paF4J941uqg,Cody Schneider,00:10:16,tool,Google Search Console as the source for impressions and clicks,confirmed,,,https://support.google.com/webmasters/answer/7576553,not yet
+paF4J941uqg,Cody Schneider,00:10:38,tool,Graphed MCP works with Claude Code (captions say Graph MCP),confirmed,,,https://www.graphed.com/mcp,not yet
+paF4J941uqg,Cody Schneider,00:10:53,count,Pull the top five versus pages,confirmed,,,"same talk, 10:57 'those top five pages' and 11:38 'top five versus articles'",not yet
+paF4J941uqg,Cody Schneider,00:11:58,meaning,"Clicks are much lower than impressions, so clicks go on the right axis",confirmed,,,"same talk, 12:04: 'left side will be impressions, right side will be clicks'",not yet
+paF4J941uqg,Cody Schneider,00:12:32,count,Graphed free trial is 14 days and includes 10 seats,confirmed,,,https://www.graphed.com/page/ai-marketing-dashboard,not yet
+paF4J941uqg,Cody Schneider,00:06:57,company,Free course at gtmengineeringcourse.com,confirmed,,,description,not yet
+paF4J941uqg,Cody Schneider,00:00:00,tool,Graphed marketing skills repository on GitHub,confirmed,,,description,not yet
+paF4J941uqg,Cody Schneider,00:00:00,time span,Upload date 2026-03-06,not settled,,,"Not in the title, description or captions; no search done for the video page",not yet
+paF4J941uqg,Cody Schneider,00:00:00,time span,Video length 13:20,not settled,,,"Metadata says 800 s, which is not an allowed proof; the last caption at 13:18 fits but doesn't prove it",not yet
+DtiKujg-gfc,The Signal,00:00:11,person,Spelling of Krista Letz,confirmed,,,title,not yet
+DtiKujg-gfc,The Signal,00:01:27,person,Krista's role: enterprise GTM team at SpaceXAI,confirmed,,,title,not yet
+DtiKujg-gfc,The Signal,00:22:23,person,Spelling of Eric Nowoslawski,confirmed,,,title,not yet
+DtiKujg-gfc,The Signal,00:22:26,person,Eric's role: founder of agency GrowthEngineX,confirmed,,,title,not yet
+DtiKujg-gfc,The Signal,00:21:38,person,Host Brendan (Brendan Short) runs The Signal,confirmed,,,https://steepworks-website.vercel.app/insights/feed/07340d48-11b7-4ada-94ad-dfa381d44107,not yet
+DtiKujg-gfc,The Signal,00:00:18,tool,Product name Grok Bot,confirmed,,,title,not yet
+DtiKujg-gfc,The Signal,00:01:27,company,Company name SpaceXAI,confirmed,,,title,not yet
+DtiKujg-gfc,The Signal,00:01:46,count,Krista's Grok Bot GTM article near 3 million views,confirmed,,,https://gtmnow.com/grok-bot-for-gtm-teams/,not yet
+DtiKujg-gfc,The Signal,00:00:49,tool,Claude Code on Opus 4.6 around December/January,not settled,,,"Sources disagree: Anthropic dates Opus 4.6 to 5 Feb 2026, not Dec/Jan (https://anthropic.com/news/claude-opus-4-6). The speaker or the captions may mean Opus 4.5",not yet
+DtiKujg-gfc,The Signal,00:00:37,time span,Brendan had used Grok Bot for a couple of weeks,not settled,,,No proof; only the launch date (11 Aug) limits it,not yet
+DtiKujg-gfc,The Signal,00:00:55,tool,ChatGPT named as the earlier magical experience,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:01:07,tool,Codex named as a comparison tool and subscription,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:01:07,company,Cursor is part of SpaceXAI's Grok Bot offering,confirmed,,,https://stackfutures.com/blog/grok-bot-spacexai-cursor-office-agent-launch/,not yet
+DtiKujg-gfc,The Signal,00:03:56,tool,Glean as a semantic search or knowledge source,confirmed,,,https://x.ai/bot/guides/grok-bot-for-gtm,not yet
+DtiKujg-gfc,The Signal,00:08:46,tool,Salesforce as a source of account data for bots,confirmed,,,https://x.ai/bot/guides/grok-bot-for-gtm,not yet
+DtiKujg-gfc,The Signal,00:04:53,person,Krista's dog is named Olive,not settled,,,No source looked for; personal detail,not yet
+DtiKujg-gfc,The Signal,00:07:20,meaning,Recording a task on the bot's computer creates a routine,confirmed,,,https://docs.x.ai/grok-bot/skills-routines-and-automations,not yet
+DtiKujg-gfc,The Signal,00:08:10,meaning,Bot learns a task from one demonstration,confirmed,,,https://docs.x.ai/grok-bot/skills-routines-and-automations,not yet
+DtiKujg-gfc,The Signal,00:11:01,company,"Nvidia buying Hugging Face, a made-up example",not settled,,,Not searched; a hypothetical,not yet
+DtiKujg-gfc,The Signal,00:11:22,company,Amplitude's last product launch,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:11:31,company,Decagon's latest launch video,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:12:43,tool,"Name of the ""PG skill""",not settled,,,No public source; probably her own skill,not yet
+DtiKujg-gfc,The Signal,00:12:55,count,Five top accounts at a time,not settled,,,No second statement in the talk,not yet
+DtiKujg-gfc,The Signal,00:13:00,count,Five contacts per account,not settled,,,No second statement in the talk,not yet
+DtiKujg-gfc,The Signal,00:14:43,company,"Customer ""Candle Wick Labs""",not settled,,,"Searched; only a Tokyo design firm called Candlewick turned up, no match",not yet
+DtiKujg-gfc,The Signal,00:14:46,time span,Customer asked for the feature a month or two before,confirmed,,,"same talk, 00:15:01: 'asked me about this feature two months ago'",not yet
+DtiKujg-gfc,The Signal,00:15:04,tool,Tracks Linear tickets,not settled,,,"Found only third-party plugin lists, no URL to cite",not yet
+DtiKujg-gfc,The Signal,00:15:49,time span,Interview was an hour and a half long,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:16:04,count,17 movie recommendations,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:15:57,company,Films ranked by Rotten Tomatoes score,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:16:14,tool,"Name of the ""EG plan""",not settled,,,No public source,not yet
+DtiKujg-gfc,The Signal,00:16:20,time span,45-minute interviews,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:16:56,tool,Granola works well with agents (Grok Bot connector),confirmed,,,https://www.granola.ai/integrations,not yet
+DtiKujg-gfc,The Signal,00:16:59,tool,Notion as an agent-friendly tool for account plans,not settled,,,Plugin mentioned only in third-party summaries; no page cited,not yet
+DtiKujg-gfc,The Signal,00:17:43,company,"Travel tool ""Non"" connected for booking",not settled,,,Searched for a Navan link to Grok Bot; found none (only Sabre and Engine connectors),not yet
+DtiKujg-gfc,The Signal,00:17:49,company,Flights with Starlink,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:17:52,tool,Bot named Echo,not settled,,,Krista's marketplace bots show a 'Meeting Recap Deck' but no 'Echo' name,not yet
+DtiKujg-gfc,The Signal,00:17:59,tool,Gong used with her bots,confirmed,,,https://x.ai/bot/guides/grok-bot-for-gtm,not yet
+DtiKujg-gfc,The Signal,00:04:10,time span,Answer came in about 2 seconds,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:06:15,count,Three things the CTO mentioned,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:10:40,time span,LinkedIn and the news lag X by days or weeks,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:10:52,meaning,GTM people do not need to post on X,confirmed,,,"same talk, 00:10:54: 'but definitely like to keep up with the trends' contrasts with posting",not yet
+DtiKujg-gfc,The Signal,00:16:31,meaning,Told bot never to send her a link again,confirmed,,,"same talk, 00:16:33: 'Just like go and watch it for me'",not yet
+DtiKujg-gfc,The Signal,00:17:01,meaning,She never edits the account plan by hand,confirmed,,,"same talk, 00:17:03: 'My bot just like does it for me'",not yet
+DtiKujg-gfc,The Signal,00:20:59,meaning,People who post a template get Grok Bot credit codes,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:22:28,count,Eric was employee number 11 at Clay,not settled,,,Search summaries mention 'eleventh employee' but I couldn't tie it to a URL; Clay's directory says only 'former employee',not yet
+DtiKujg-gfc,The Signal,00:22:26,time span,Has run the agency for four years,not settled,,,Not found,not yet
+DtiKujg-gfc,The Signal,00:22:35,company,"Clients: Reddit, HubSpot, Intercom, Notion, Instantly.ai",not settled,,,Clay profile lists Instantly only; the Reddit hit was a different firm (GrowthX),not yet
+DtiKujg-gfc,The Signal,00:22:56,tool,"OpenClaw, an open-source agent",confirmed,,,https://techradar.com/pro/what-is-openclaw,not yet
+DtiKujg-gfc,The Signal,00:22:58,tool,Hermes agent with cron jobs,confirmed,,,https://hermes-agent.nousresearch.com/docs/user-guide/features/cron,not yet
+DtiKujg-gfc,The Signal,00:25:10,count,Checked six times before a Hermes cron job started,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:26:33,count,Six changes compared with earlier agents,confirmed,,,"same talk, 00:24:10 to 00:26:16: six points are listed one after another",not yet
+DtiKujg-gfc,The Signal,00:25:24,tool,"Cursor cloud agents on own computers, announced 'yesterday', Cloudflare/Vercel",not settled,,,Cursor changelog shows self-hosted cloud agents since 25 Mar 2026 (https://cursor.com/changelog/03-25-26); no announcement the day before and no Cloudflare/Vercel found,not yet
+DtiKujg-gfc,The Signal,00:25:42,tool,"Composer 2.5, Cursor's fast low-cost model",confirmed,,,https://cursor.com/blog/composer-2-5,not yet
+DtiKujg-gfc,The Signal,00:26:10,tool,"Grok Build CLI, SpaceXAI terminal coding agent",confirmed,,,https://x.ai/cli,not yet
+DtiKujg-gfc,The Signal,00:26:18,meaning,Secure handoff for API keys and credentials,confirmed,,,https://docs.x.ai/grok-bot/skills-routines-and-automations,not yet
+DtiKujg-gfc,The Signal,00:27:15,count,About 100 leads a day for this customer,confirmed,,,"same talk, 00:33:26: 'this customer gets anywhere from 80 to 100 leads a day'",not yet
+DtiKujg-gfc,The Signal,00:27:17,time span,Has done this for a year,not settled,,,Only repeated in the next caption line,not yet
+DtiKujg-gfc,The Signal,00:27:34,count,"Lead floor of 100,000 leads",confirmed,,,"same talk, 00:28:45: 'if we do not have 100,000 leads' starts the Clay workflow",not yet
+DtiKujg-gfc,The Signal,00:27:40,time span,Send check at 12 noon,confirmed,,,"same talk, 00:27:43: 'didn't send enough emails by noon'",not yet
+DtiKujg-gfc,The Signal,00:28:00,count,Domains reviewed once they have at least 200 emails,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:28:02,percentage,7% reply-rate cutoff for domains,confirmed,,,"same talk, 00:30:59: 'below like I said that 7% thing'",not yet
+DtiKujg-gfc,The Signal,00:28:31,count,"950,000 leads ready in the database",not settled,,,Shown on screen only,not yet
+DtiKujg-gfc,The Signal,00:28:27,tool,Supabase as the lead database,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:28:43,tool,Clay CLI used to run workflows,confirmed,,,https://developers.clay.com/cli/reference/tables-list,not yet
+DtiKujg-gfc,The Signal,00:29:56,count,"5,000 custom accessibility audit pages",not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:30:49,tool,Smartlead API gives campaign analytics and replies,confirmed,,,https://api.smartlead.ai/api-reference/analytics/campaign-performance.md,not yet
+DtiKujg-gfc,The Signal,00:31:03,time span,"Grok Bot launched Tuesday, August 11",confirmed,,,https://www.allthings-elon.com/articles/spacexai-grok-bot-ai-teammates-launch-2026-08-12,not yet
+DtiKujg-gfc,The Signal,00:23:31,percentage,Doubled the customer's reply rate,confirmed,,,"same talk, 00:30:42: 'what it did to double the reply rate for this customer'",not yet
+DtiKujg-gfc,The Signal,00:32:45,time span,Memory still held three weeks later,not settled,,,Fits the 11 Aug launch but nothing else states it,not yet
+DtiKujg-gfc,The Signal,00:32:50,count,Clay workspace number 5561,not settled,,,Repeated only in the joke at 00:32:52,not yet
+DtiKujg-gfc,The Signal,00:33:26,count,Clients range from 80–100 leads a day to two,not settled,,,The 'two a day' end is said only once,not yet
+DtiKujg-gfc,The Signal,00:34:07,tool,"Dr. Eggbot, a bot that designs other bots",confirmed,,,https://x.ai/bot/marketplace/bots/dr-eggbot-v2,not yet
+DtiKujg-gfc,The Signal,00:34:04,person,X user 'Potato' who shared Dr. Eggbot,not settled,,,mcp.so says Lauren Tan made it and mentions 'poteto mode'; her X handle not confirmed,not yet
+DtiKujg-gfc,The Signal,00:35:11,count,352 skills in his company,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:35:26,person,Spelling of Allie K. Miller,confirmed,,,https://en.wikipedia.org/wiki/Allie_K._Miller,not yet
+DtiKujg-gfc,The Signal,00:35:47,count,10 real-world stress-test scenarios,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:36:20,tool,Grok 4.6 model,confirmed,,,https://x.ai/news/grok-4-6,not yet
+DtiKujg-gfc,The Signal,00:36:09,meaning,He does not think about maintenance,confirmed,,,"same talk, 00:46:08: 'I just literally just don't think about this at all'",not yet
+DtiKujg-gfc,The Signal,00:37:19,tool,ClickUp skill and plugin for handoffs,not settled,,,"Only third-party connector lists found, no URL to cite",not yet
+DtiKujg-gfc,The Signal,00:39:22,tool,Webhook trigger to start a bot routine,confirmed,,,https://cursor.com/help/grok-bot/routines.md,not yet
+DtiKujg-gfc,The Signal,00:40:25,meaning,A year ago he skipped MCPs: models not smart enough,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:41:02,count,Three scenarios per benchmark task,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:41:56,count,Power goes out once a month in New Jersey,not settled,,,Personal claim; nothing to check it against,not yet
+DtiKujg-gfc,The Signal,00:42:14,tool,Fathom call recordings,not settled,,,No Grok Bot or Fathom source cited,not yet
+DtiKujg-gfc,The Signal,00:42:35,meaning,"Each Grok Bot sits on all company skills, unlike Hermes",confirmed,,,"same talk, 00:34:41: 'every single bot is sitting on every skill within the business'",not yet
+DtiKujg-gfc,The Signal,00:43:54,count,"Codex added 1,500 leads and deleted 9,000",not settled,,,Shown on screen only,not yet
+DtiKujg-gfc,The Signal,00:44:13,meaning,Grok Bot does not stall the way Codex did,confirmed,,,"same talk, 00:43:12: 'it just finishes tasks better'",not yet
+DtiKujg-gfc,The Signal,00:44:43,tool,SuperGrok Heavy plan,confirmed,,,https://cursor.com/help/grok-bot/supergrok-heavy,not yet
+DtiKujg-gfc,The Signal,00:44:48,meaning,He cannot switch from the Cursor team pool to SuperGrok Heavy,confirmed,,,"same talk, 00:44:59: 'why can I not like switch my usage pool'",not yet
+DtiKujg-gfc,The Signal,00:45:17,price,"$3,000–$4,000 a month on subscriptions",not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:45:26,price,"$6,000–$8,000 a month on inference for email copy",not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:45:58,count,"Context windows of 500,000 to 1 million tokens",not settled,,,No single source for the range,not yet
+DtiKujg-gfc,The Signal,00:46:00,count,1 million tokens is about the Bible,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:48:37,count,Limit of 50 bots per account,confirmed,,,https://smartscope.blog/en/blog/grok-bot-30-month-pricing-50-bot-creation-2026/,not yet
+DtiKujg-gfc,The Signal,00:46:43,meaning,Eric never uses channels and only talks to his taskmaster,confirmed,,,"same talk, 00:42:49: 'I could just go to one taskmaster and it just passes out all of the tasks'",not yet
+DtiKujg-gfc,The Signal,00:46:49,meaning,Krista rarely uses a taskmaster or chief of staff,confirmed,,,"same talk, 00:47:11: 'I'll use like the chief of staff once in a while'",not yet
+DtiKujg-gfc,The Signal,00:47:35,meaning,The standup runs among the bots without the owner,confirmed,,,"same talk, 00:47:37: 'It's just the bots like running the standup'",not yet
+DtiKujg-gfc,The Signal,00:49:29,tool,'Maps Data' API on RapidAPI for Google Maps,confirmed,,,https://cotera.co/docs/reference/tools/individual-tools/maps-data,not yet
+DtiKujg-gfc,The Signal,00:49:36,tool,Name of Eric's public repo,corrected,outbound skills,coldoutboundskills,https://www.sourcepulse.org/projects/30130168,not yet
+DtiKujg-gfc,The Signal,00:50:07,tool,Firecrawl for custom scraping,confirmed,,,https://www.firecrawl.dev/,not yet
+DtiKujg-gfc,The Signal,00:50:24,meaning,Grok Build is their version of Claude Code/Codex,confirmed,,,https://x.ai/cli,not yet
+DtiKujg-gfc,The Signal,00:50:55,company,"SellBetter team, presented with them the day before",not settled,,,Searched; found only an unrelated Shopify app called SellBetter,not yet
+DtiKujg-gfc,The Signal,00:50:57,person,'Heathan' and 'Chris' in the SellBetter shout-out,not settled,,,Not found,not yet
+DtiKujg-gfc,The Signal,00:51:39,meaning,Sub-affiliate for firms selling business data to frontier labs,not settled,,,Said only once; captions unclear,not yet
+DtiKujg-gfc,The Signal,00:51:08,meaning,A human still checks AI campaign suggestions,confirmed,,,"same talk, 00:52:24: 'you still just want to check them'",not yet
+DtiKujg-gfc,The Signal,00:53:24,meaning,They let underperformers go because the tools replace that work,confirmed,,,"same talk, 00:53:29: 'definitely seen it reduce our headcount'",not yet
+DtiKujg-gfc,The Signal,00:53:47,meaning,He does not yet see replacement,confirmed,,,"same talk, 00:54:06: 'I'm not really that worried about it'",not yet
+DtiKujg-gfc,The Signal,00:53:54,person,Elon Musk's view on the Joe Rogan podcast,not settled,,,Not searched,not yet
+DtiKujg-gfc,The Signal,00:54:40,meaning,Cursor Ultra and SuperGrok Heavy share a usage pool,confirmed,,,https://cursor.com/help/grok-bot/plans,not yet
+DtiKujg-gfc,The Signal,00:47:57,count,Top two or three things to focus on each day,not settled,,,Said only once,not yet
+DtiKujg-gfc,The Signal,00:24:42,count,Bot computer has about a terabyte,not settled,,,Unclear what he measured; not found,not yet
+DtiKujg-gfc,The Signal,00:00:00,company,"Weekly newsletter, Clay presents, seven supporters (description only, never spoken)",confirmed,,,description,not yet
+DtiKujg-gfc,The Signal,00:55:33,time span,Video length 55:37,confirmed,,,"same talk, 00:55:33 last caption; metadata 3337 s = 55 min 37 s",not yet
+Wnwr4UOdpjQ,Exit Five,55:46,time span,Publish date 2026-11-10 in source line,not settled,,,"Not in the title or description. Captions say 'here's to a great 2025' at 55:46 and mention DeepSeek, which points to a recording around early 2025",not yet
+Wnwr4UOdpjQ,Exit Five,55:51,time span,Video length 56:01,confirmed,,,Video metadata: length 3361 seconds = 56:01,not yet
+Wnwr4UOdpjQ,Exit Five,01:05,person,Spelling of LinkedIn Famous podcast host,corrected,Brad Zomic,Brad Zomick,https://www.buzzsprout.com/2434811/about,not yet
+Wnwr4UOdpjQ,Exit Five,01:10,company,LinkedIn Famous is Zomick's podcast and Dave was a guest,confirmed,,,https://www.buzzsprout.com/2434811/episodes/16667816-suck-it-up-buttercup-why-founders-must-post-on-linkedin-with-dave-gerhardt?t=0,not yet
+Wnwr4UOdpjQ,Exit Five,01:03,meaning,Hat promotion is not a paid plug,not settled,,,Said only once. Nothing found that shows the plug was or was not paid,not yet
+Wnwr4UOdpjQ,Exit Five,02:21,company,Dave Gerhardt runs Exit Five,confirmed,,,description,not yet
+Wnwr4UOdpjQ,Exit Five,02:39,count,Exit Five runs live sessions once a month,confirmed,,,https://discover.circle.so/products/exit-five,not yet
+Wnwr4UOdpjQ,Exit Five,03:02,meaning,Recent Exit Five live session covered event marketing,confirmed,,,https://exitfive.com/live/the-b2b-event-playbook-building-revenue-driving-events-in-2025/,not yet
+Wnwr4UOdpjQ,Exit Five,03:09,meaning,"Dave started in PR, then moved to product marketing",not settled,,,https://highalpha.com/recap/dave-gerhardt shows he started as a PR intern. No page found that shows a product marketing role,not yet
+Wnwr4UOdpjQ,Exit Five,05:49,person,Spelling Natalie Marcotullio,confirmed,,,description,not yet
+Wnwr4UOdpjQ,Exit Five,05:56,person,Natalie's title at Navattic,corrected,head of growth at Navattic,head of growth and product marketing at Navattic,description,not yet
+Wnwr4UOdpjQ,Exit Five,05:56,company,"Navattic spelling, interactive demo company",confirmed,,,description; https://www.stackforce.co/talent/692db4b6f6e69a7d1aba5644,not yet
+Wnwr4UOdpjQ,Exit Five,05:52,person,Natalie is based in New York,not settled,,,Only found that Navattic's HQ is in New York (builtinnyc). Nothing on where she lives,not yet
+Wnwr4UOdpjQ,Exit Five,06:00,meaning,Natalie says she is not a trained product marketer,confirmed,,,"same talk, 46:05: she says she is 'just learning' from Jason and Eric",not yet
+Wnwr4UOdpjQ,Exit Five,06:25,person,Spelling Jason Oakley,confirmed,,,description,not yet
+Wnwr4UOdpjQ,Exit Five,06:27,person,"Jason lives in Collingwood, Ontario",confirmed,,,https://world.productmarketingalliance.com/location/sanfrancisco/speaker/jasonoakley,not yet
+Wnwr4UOdpjQ,Exit Five,06:30,person,Jason has always been a founding PMM,confirmed,,,https://world.productmarketingalliance.com/location/sanfrancisco/speaker/jasonoakley,not yet
+Wnwr4UOdpjQ,Exit Five,06:36,company,"Productive PMM, Jason's business for founding PMMs",confirmed,,,description; https://world.productmarketingalliance.com/location/sanfrancisco/speaker/jasonoakley,not yet
+Wnwr4UOdpjQ,Exit Five,06:44,company,"DemoDash, interactive demo agency run by Jason and Eric",confirmed,,,description; https://exitfive.com/?p=378,not yet
+Wnwr4UOdpjQ,Exit Five,06:31,person,Spelling Eric Holland,confirmed,,,description,not yet
+Wnwr4UOdpjQ,Exit Five,06:54,person,"Eric lives in Carlisle, Pennsylvania",not settled,,,Searched for Eric Holland in Carlisle PA and found nothing,not yet
+Wnwr4UOdpjQ,Exit Five,07:00,time span,"About six years in PMM, half manufacturing, half tech",not settled,,,No bio found that gives his years or the split,not yet
+Wnwr4UOdpjQ,Exit Five,07:22,person,Eric is senior PMM at Betterworks,confirmed,,,description,not yet
+Wnwr4UOdpjQ,Exit Five,07:26,company,Eric's podcast We're Not Marketers,confirmed,,,https://www.mypodcastdata.com/podcast/show/were-not-marketers-gabriel-bujold-eric-holland-zach-rober-1l2l/episodes,not yet
+Wnwr4UOdpjQ,Exit Five,07:43,meaning,PMM is the most important marketing function,confirmed,,,description (timestamp 03:33 chapter title),not yet
+Wnwr4UOdpjQ,Exit Five,10:26,time span,Eric heard the line about two years ago,not settled,,,Said only once. Nothing else to check it against,not yet
+Wnwr4UOdpjQ,Exit Five,11:47,time span,Natalie three years at Navattic,not settled,,,Looked for her Navattic start date and found nothing reliable,not yet
+Wnwr4UOdpjQ,Exit Five,12:11,count,30 plus competitors in interactive demos,not settled,,,Alternatives lists name about 7 vendors each. No page gives a total,not yet
+Wnwr4UOdpjQ,Exit Five,12:47,person,"April Dunford, author of a positioning book",confirmed,,,https://www.goodreads.com/book/show/45166937,not yet
+Wnwr4UOdpjQ,Exit Five,13:55,person,"Carl, chat commenter",not settled,,,Chat handle. Nothing to check it against,not yet
+Wnwr4UOdpjQ,Exit Five,14:39,company,"Basecamp positioned on simplicity, fewer features",confirmed,,,https://proofhub.com/articles/basecamp-project-management,not yet
+Wnwr4UOdpjQ,Exit Five,15:26,company,"Freckle, Clay alternative for non-technical users",confirmed,,,https://www.promptloop.com/directory/what-does-freckle-freckle-io-do,not yet
+Wnwr4UOdpjQ,Exit Five,15:21,company,Fletch reworked Freckle's positioning,not settled,,,Fletch (Anthony Pierri) exists. No page found about a Freckle rework,not yet
+Wnwr4UOdpjQ,Exit Five,15:58,meaning,Exact Freckle headline wording,not settled,,,Searched for the exact phrase and did not find it. Third-party pages describe the same pitch,not yet
+Wnwr4UOdpjQ,Exit Five,17:45,company,Notion uses templates for specific use cases,confirmed,,,https://www.notion.com/templates/category/product-marketing,not yet
+Wnwr4UOdpjQ,Exit Five,18:17,company,Notion pitches against ClickUp to product marketers,not settled,,,https://www.notion.com/en-gb/compare-against/clickup is a general comparison. No pitch aimed at PMMs and no Notion partnership found,not yet
+Wnwr4UOdpjQ,Exit Five,18:32,person,"Spelling Jess Petrella, Notion templates for PMMs",confirmed,,,https://jesspetrella.gumroad.com/l/ai-for-product-marketers-v2,not yet
+Wnwr4UOdpjQ,Exit Five,19:09,person,Spelling Tas Bober,confirmed,,,https://www.exitfive.com/podcast/the-role-of-digital-marketing-b2b-website-mistakes-and-how-to-grow-your-salary-as-an-employee-with-tas-bober,not yet
+Wnwr4UOdpjQ,Exit Five,18:52,meaning,Figma still positions as tool for designers,confirmed,,,"same talk, 19:16: 'their positioning doesn't seem to change, still focused on designers'",not yet
+Wnwr4UOdpjQ,Exit Five,20:44,meaning,Natalie admits Navattic has not done PMM well,confirmed,,,"same talk, 21:43: 'what I've been doing poorly at Navattic'",not yet
+Wnwr4UOdpjQ,Exit Five,21:24,person,"Gab, chat commenter",not settled,,,Chat handle. Nothing to check it against,not yet
+Wnwr4UOdpjQ,Exit Five,23:14,tool,Clay's Claybooks of use cases,confirmed,,,https://university.clay.com/claybooks,not yet
+Wnwr4UOdpjQ,Exit Five,23:18,company,Chili Piper spicy chili use cases,confirmed,,,https://chilipiper.com/events/spicy-chili-use-case-webinar-full-bay-05-17-23,not yet
+Wnwr4UOdpjQ,Exit Five,23:28,person,Jason is a Navattic adviser,confirmed,,,https://www.stackforce.co/talent/692db4b6f6e69a7d1aba5644,not yet
+Wnwr4UOdpjQ,Exit Five,23:38,person,"Jeff, chat commenter",not settled,,,Chat handle. Nothing to check it against,not yet
+Wnwr4UOdpjQ,Exit Five,24:53,count,15 ways to use Clay,not settled,,,"Captions say 'five, you know, 15'. Said only once",not yet
+Wnwr4UOdpjQ,Exit Five,25:12,meaning,"Drift marketable moments: monthly launch, first Tuesday",confirmed,,,https://exitfive.com/newsletter/does-your-marketing-team-put-out-bangers-daves-newsletter/,not yet
+Wnwr4UOdpjQ,Exit Five,25:20,time span,Launch calendar fixed for a year,not settled,,,No page found that gives how long the calendar was fixed,not yet
+Wnwr4UOdpjQ,Exit Five,25:34,count,"January to June: three product items, three marketing slots",confirmed,,,"same talk, 25:12 to 25:49: one launch a month over January to June gives 6 slots, so 3 product plus 3 marketing",not yet
+Wnwr4UOdpjQ,Exit Five,26:04,person,Spelling Marc Benioff,not settled,,,Did not search for this name,not yet
+Wnwr4UOdpjQ,Exit Five,26:16,count,Salesforce repeats three or four messages,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,26:59,meaning,PMM charters don't work,confirmed,,,description (timestamp 22:33 chapter title),not yet
+Wnwr4UOdpjQ,Exit Five,27:09,time span,Eric is on day two of week three,not settled,,,"Same talk 07:18 says he just started, which is not the exact figure",not yet
+Wnwr4UOdpjQ,Exit Five,27:12,time span,About a week and a half to two weeks finding gaps,confirmed,,,"same talk, 27:48: 'don't spend your first two weeks building a deck'; Natalie at 28:16 says 'those two weeks'",not yet
+Wnwr4UOdpjQ,Exit Five,27:40,time span,Bring Eric work for next 60 to 90 days,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,28:10,meaning,Don't ask sales what they want; talk to customers,confirmed,,,"same talk, 28:32 to 28:43: she moved away from order-taking and puts customer input first",not yet
+Wnwr4UOdpjQ,Exit Five,28:40,count,Talked to 10 customers about a use case,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,30:56,percentage,Traffic up 47% hypothetical,not settled,,,"Said only once, as a hypothetical",not yet
+Wnwr4UOdpjQ,Exit Five,31:23,tool,"OKRPs: objectives, key results, projects",confirmed,,,"same talk, 31:26 to 31:39: he spells out objective, key results, then projects",not yet
+Wnwr4UOdpjQ,Exit Five,32:25,price,"Q1 key result $200,000 revenue or pipeline",not settled,,,"The repeat is in the same sentence, so it does not count as independent",not yet
+Wnwr4UOdpjQ,Exit Five,33:30,count,Booking 100 meetings in a segment,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,34:20,time span,Revenue target a quarter or 6 months after launch,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,35:21,person,Spelling Clara Smith,not settled,,,Searched for Clara Smith with Slack and competitive intelligence and found nothing,not yet
+Wnwr4UOdpjQ,Exit Five,35:24,person,"Clara Smith's CI role at Slack, Slack vs Teams",not settled,,,No page found,not yet
+Wnwr4UOdpjQ,Exit Five,37:01,tool,"Tracking tool inherited at Klue, captions 'Nevada'",corrected,"a tracking tool the captions call ""Nevada"" (name not checked)","Navattic (captions: ""Nevada"")","https://www.navattic.com/blog/customer-interview-series-building-a-demo-center-with-eric-holland (Eric used Navattic at Klue); same talk, 06:05 and 12:01: captions also render Navattic as 'Nevada'",not yet
+Wnwr4UOdpjQ,Exit Five,36:26,person,Which panelist worked at Klue from 36:26,not settled,,,Both Jason (https://sharebird.com/h/product-marketing/ama/klue-senior-director-of-product-marketing-jason-oakley-on-establishing-product-marketing) and Eric (https://exitfive.com/?p=421) worked at Klue,not yet
+Wnwr4UOdpjQ,Exit Five,37:07,time span,Used the tool for nearly a year,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,37:15,meaning,Speaker has not used deal rooms personally,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,38:20,percentage,Win rates up 17% after Q2 deck,not settled,,,"Said only once, as a hypothetical",not yet
+Wnwr4UOdpjQ,Exit Five,38:40,count,15 pieces of content,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,39:21,tool,Gong detects slides shown on calls,confirmed,,,https://help.gong.io/docs/review-what-happened-in-a-call.md,not yet
+Wnwr4UOdpjQ,Exit Five,40:40,person,"Sophia, chat question",not settled,,,Chat handle. Nothing to check it against,not yet
+Wnwr4UOdpjQ,Exit Five,40:52,meaning,Jason: brand teams never owned positioning,confirmed,,,"same talk, 41:05: 'product marketing owns both'",not yet
+Wnwr4UOdpjQ,Exit Five,41:15,meaning,Eric never saw brand team work with product or sales,confirmed,,,"same talk, 41:22: asks how cross-functional GTM works 'if it's just siloed to marketing'",not yet
+Wnwr4UOdpjQ,Exit Five,41:54,person,"Mark Huber, PMM who owned brand",confirmed,,,https://www.productmarketingalliance.com/the-relationship-between-brand-and-marketing-mark-huber-metadata-io/,not yet
+Wnwr4UOdpjQ,Exit Five,42:10,meaning,Dave ran the brand team late at Drift,confirmed,,,https://www.drift.com/press-releases/drift-appoints-dave-gerhardt-as-first-chief-brand-officer/,not yet
+Wnwr4UOdpjQ,Exit Five,43:31,person,"Dan Hamilton, VP competitive intelligence at Salesforce",confirmed,,,https://metacast.app/podcast/coffee-and-compete/pAEuZ6DC/74---salesforce-vp-of-competitive-intelligence-dan-hamilton/Ov7NIdpo,not yet
+Wnwr4UOdpjQ,Exit Five,43:37,person,Hamilton later moved to corporate strategy,not settled,,,No page found that shows a move to corporate strategy,not yet
+Wnwr4UOdpjQ,Exit Five,43:29,company,Jason worked at Klue,confirmed,,,https://sharebird.com/h/product-marketing/ama/klue-senior-director-of-product-marketing-jason-oakley-on-establishing-product-marketing,not yet
+Wnwr4UOdpjQ,Exit Five,44:58,price,$500 million cybersecurity SaaS company,not settled,,,Company not named,not yet
+Wnwr4UOdpjQ,Exit Five,45:44,count,Not a hundred pieces of collateral,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,47:17,meaning,At Betterworks every rep pitches differently,not settled,,,Said only once,not yet
+Wnwr4UOdpjQ,Exit Five,47:58,person,"Noel, chat question",not settled,,,Chat handle. Nothing to check it against,not yet
+Wnwr4UOdpjQ,Exit Five,48:15,meaning,Natalie won't make one-pagers for her team,confirmed,,,description (timestamp 43:07 'The death of one-pagers'),not yet
+Wnwr4UOdpjQ,Exit Five,49:21,tool,Highspot shows content usage,confirmed,,,https://www.highspot.com/blog/sales-content-analytics/,not yet
+Wnwr4UOdpjQ,Exit Five,51:36,meaning,Eric has never hired,confirmed,,,"same talk, 51:38: 'I can't come from that perspective'",not yet
+Wnwr4UOdpjQ,Exit Five,51:44,count,Eric's last two roles came without applications,confirmed,,,"same talk, 52:20: 'both of my last two processes'",not yet
+Wnwr4UOdpjQ,Exit Five,52:38,meaning,Jason: assignments gave him little,not settled,,,Caption wording is muddled and said only once,not yet
+Wnwr4UOdpjQ,Exit Five,55:29,meaning,Session becomes an Exit Five podcast episode,confirmed,,,https://www.castbox.fm/episode/The-Role-of-Product-Marketing-in-B2B%3A-Strategies%2C-Tools%2C-and-Metrics-for-Success-id4891596-id796588865,not yet
+Wnwr4UOdpjQ,Exit Five,55:35,company,Exit Five community is a paid membership,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:00:41,person,Spelling of Mark Bedard,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:00:41,person,Bedard is founder and CEO of Upcell,confirmed,,,description; https://www.upcell.io/resource-hub/how-to-evaluate-b2b-data-providers,not yet
+F1U-YNM3zoA,RevOps Co-op,00:00:43,company,Spelling of Upcell and upcell.io (captions say Upsell),confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:00:46,person,Spelling of Matt O'Connell,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:01:42,person,O'Connell is Head of Global Sales Development at Upwind Security,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:08:21,company,Upwind sells to security teams and is a fairly new company,confirmed,,,https://www.upwind.io/about (cloud security platform); https://sacra.com/chat/h/5da86d8d-211e-4c11-a6eb-3707bbd4ae6e/ (founded 2022),not yet
+F1U-YNM3zoA,RevOps Co-op,00:02:09,person,Spelling of Matt Volm (captions say Vulm),confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:27:29,person,Volm is CEO of RevOps Co-op,confirmed,,,description; https://www.revopscoop.com/who-we-are/team,not yet
+F1U-YNM3zoA,RevOps Co-op,00:01:20,person,Bedard used to be an executive at ZoomInfo and Cognism,confirmed,,,https://salestechstar.com/interviews/salestechstar-interview-with-mark-bedard-vice-president-of-global-sales-at-cognism/,not yet
+F1U-YNM3zoA,RevOps Co-op,00:01:20,company,Spelling of ZoomInfo and Cognism as data providers,confirmed,,,https://zoominfo.com/compare/cognism-vs-zoominfo,not yet
+F1U-YNM3zoA,RevOps Co-op,00:01:25,time span,Bedard has about 15 years in the data space,confirmed,,,"same talk, 00:33:22: says he's never seen a clean CRM in 15 years",not yet
+F1U-YNM3zoA,RevOps Co-op,00:01:28,time span,Upcell founded a couple of years ago,confirmed,,,https://tracxn.com/d/companies/upcell/__Hr60ADiRpdsLRsGvpZO-BD3MoeQamlK1r80WCR0jU0Y (founded 2023),not yet
+F1U-YNM3zoA,RevOps Co-op,00:01:32,meaning,O'Connell is an Upcell customer,confirmed,,,"same talk, 00:01:48: O'Connell calls himself an Upcell customer",not yet
+F1U-YNM3zoA,RevOps Co-op,00:01:51,meaning,O'Connell's career went from BDR to managing AEs to managing SDRs,not settled,,,looked for a public profile of his career history; none found,not yet
+F1U-YNM3zoA,RevOps Co-op,00:00:17,meaning,The session does not claim outbound is dead,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:03:07,meaning,Little tracking exists before the opportunity (captions say 'free opportunity'),confirmed,,,"same talk, 00:03:29: 'anything pre-opportunity'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:04:31,meaning,"Five C's: creating, capturing, contacting, connecting, converting",confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:04:53,meaning,Teams blame reps for not prospecting enough (captions say 'inspecting'),confirmed,,,"same talk, 00:04:54: not getting enough contacts into sequence",not yet
+F1U-YNM3zoA,RevOps Co-op,00:07:09,meaning,Manager check is to watch for days with zero sourcing,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:07:24,count,"Bursty example: 300 records, then gone for a week or two",not settled,,,one-time example; nothing else in the talk restates it,not yet
+F1U-YNM3zoA,RevOps Co-op,00:07:29,meaning,Steady daily sourcing beats bursts,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:08:17,count,Upwind aims for 20 to 30 contacts sourced per rep per day,confirmed,,,"same talk, 00:14:00: 'in the 20 to 30 range'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:08:50,count,"Sourcing block: one hour at 9 am, 25 contacts",not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:09:17,count,50 sourced a day per rep; 2 reps out of 20 struggle,not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:09:52,count,Spread means taking the first five people at an account,confirmed,,,"same talk, 00:09:56: 'Here's the next five'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:10:48,count,A rep worked 70 contacts at one large bank,not settled,,,one-time anecdote,not yet
+F1U-YNM3zoA,RevOps Co-op,00:11:52,meaning,Volm thinks win rate has only one correct way to measure,not settled,,,the caption is garbled and nothing else in the talk restates it,not yet
+F1U-YNM3zoA,RevOps Co-op,00:14:34,count,Bedard predicted most poll answers between 11 and 30,not settled,,,poll bands are not shown in the captions,not yet
+F1U-YNM3zoA,RevOps Co-op,00:15:15,count,10 versus 30 a day is only 20 more people,confirmed,,,"same talk, 00:15:19: arithmetic 30 - 10 = 20",not yet
+F1U-YNM3zoA,RevOps Co-op,00:17:46,percentage,"10% of exports fail, so 90% efficiency at best",confirmed,,,"same talk, 00:17:56: arithmetic 100 - 10 = 90",not yet
+F1U-YNM3zoA,RevOps Co-op,00:18:08,percentage,Target for records reaching CRM is the high 90s,confirmed,,,"same talk, 00:19:54: 'certainly into CRM should be in the 90s'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:18:20,tool,"Salesforce and HubSpot IDs, against SEPs keyed on email",confirmed,,,https://support.outreach.io/hc/en-us/articles/13067664181787 (Outreach removes duplicate prospects by email),not yet
+F1U-YNM3zoA,RevOps Co-op,00:19:49,percentage,70 to 80% of records reaching SEP and a sequence is fairly good,not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:20:06,tool,Upcell shows customers where each workflow step breaks,not settled,,,searched for Upcell product pages; none describe this view,not yet
+F1U-YNM3zoA,RevOps Co-op,00:20:27,count,One outreach needs about five steps,not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:21:10,percentage,Reps sourcing in bulk miss 15% of a list going missing,not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:21:54,percentage,Assuming 100% capture hides problems,confirmed,,,"same talk, 00:22:15: 'assuming that it'll be 100%'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:25:55,meaning,"Qualification belongs at opportunity creation, not CRM entry",confirmed,,,"same talk, 00:26:12: self-sourced contacts must go into CRM",not yet
+F1U-YNM3zoA,RevOps Co-op,00:26:23,meaning,"Poll: over half miss good-fit contacts, few feel covered",not settled,,,the caption 'Not a few feel' is unclear and poll numbers are not shown,not yet
+F1U-YNM3zoA,RevOps Co-op,00:30:53,time span,Records created in the last 90 days are not refreshed,confirmed,,,"same talk, 00:32:20: Volm repeats 'created in the last 90 days'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:30:58,time span,"High priority refreshed quarterly, the rest every other quarter",not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:33:05,meaning,Data must be current at engagement; the CRM is not that point,confirmed,,,"same talk, 00:34:26: the investment pays off only when sales engages",not yet
+F1U-YNM3zoA,RevOps Co-op,00:33:45,tool,"Upcell refreshes records just in time, when they are engaged",not settled,,,"third-party pages say real-time enrichment when a record is created, not at engagement",not yet
+F1U-YNM3zoA,RevOps Co-op,00:34:11,meaning,A quarterly refresh is fine if you can afford it,confirmed,,,"same talk, 00:34:22: 'If you can swing it, if you can afford it'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:35:14,time span,"Report window: this year, the past 2 to 3 months",not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:35:35,percentage,50 to 80% phone and email fill rate is normal,confirmed,,,"same talk, 00:35:55: '50 to 80% very normal'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:36:04,count,Reps exporting 25 contacts per day in the red-flag example,not settled,,,said only once here,not yet
+F1U-YNM3zoA,RevOps Co-op,00:36:07,percentage,Fill rate in the 90s is a red flag for filtering,confirmed,,,"same talk, 00:37:48: 'if you see 90s in general, they're filtering first'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:36:28,meaning,Reps filter by phone and email before choosing contacts,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:37:07,percentage,"50% provider fill halves TAM, cutting half of good-fit contacts",confirmed,,,"same talk, 00:37:01 and 00:37:15: 'sliced his TAM in half', 'eliminating 50%'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:39:34,count,Regionalized pattern uses two to four providers,confirmed,,,"same talk, 00:40:37: 'two to four camp'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:39:39,company,Apollo as a data provider,confirmed,,,https://www.apollo.io/,not yet
+F1U-YNM3zoA,RevOps Co-op,00:39:41,company,Lusha as a data provider (captions say Lucia),confirmed,,,https://linkedin.com/company/lushadata,not yet
+F1U-YNM3zoA,RevOps Co-op,00:39:59,count,"20-person org, five providers, three forgotten passwords",not settled,,,one-time anecdote,not yet
+F1U-YNM3zoA,RevOps Co-op,00:40:33,count,Poll: one respondent has 5+ providers; nobody said none,not settled,,,poll numbers are not shown,not yet
+F1U-YNM3zoA,RevOps Co-op,00:41:52,tool,Nooks as a dialer,confirmed,,,https://nooks.ai/ai-dialer,not yet
+F1U-YNM3zoA,RevOps Co-op,00:41:52,tool,Orum as a dialer,confirmed,,,https://www.orum.com/product,not yet
+F1U-YNM3zoA,RevOps Co-op,00:41:52,tool,Trellus as a dialer (captions say Trellis),confirmed,,,https://trellus.ai/,not yet
+F1U-YNM3zoA,RevOps Co-op,00:42:14,meaning,Disposition reasons must be accurate or connect rates mislead,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:42:24,percentage,10% connect rate minus 5% wrong numbers leaves 5% correct,confirmed,,,"same talk, 00:42:41: arithmetic 10 - 5 = 5",not yet
+F1U-YNM3zoA,RevOps Co-op,00:45:25,meaning,Correctness and freshness are separate problems,confirmed,,,description,not yet
+F1U-YNM3zoA,RevOps Co-op,00:48:08,percentage,Poll: 91% picked freshness; nobody picked no data problems,not settled,,,poll numbers are not shown,not yet
+F1U-YNM3zoA,RevOps Co-op,00:48:23,meaning,Bedard expects sellers would mostly say correctness,not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:49:37,percentage,About 30% of static-database exports are out of date,confirmed,,,"same talk, 00:49:40: 'about 30% of those records' at a prior job",not yet
+F1U-YNM3zoA,RevOps Co-op,00:50:46,meaning,Compare reps only after upstream metrics are fixed and equal,confirmed,,,"same talk, 00:51:29: 'equal playing field. Then you can start'",not yet
+F1U-YNM3zoA,RevOps Co-op,00:53:36,tool,Upcell team can be reached in the RevOps Co-op Slack,not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:53:57,count,Two-question feedback survey,not settled,,,said only once,not yet
+F1U-YNM3zoA,RevOps Co-op,00:00:20,company,LinkedIn,confirmed,,,description (LinkedIn profile links),not yet
+F1U-YNM3zoA,RevOps Co-op,00:11:24,person,"Attendee names Ro, Bart or Bird, Chris, Lisa",not settled,,,"attendees are not public, so the names can't be checked",not yet
+xcmKswWJSY0,Deepline,00:00:00,person,Speaker's name spelled Tom Bonagura (captions: Tom Bottegoni),confirmed,,,title,not yet
+xcmKswWJSY0,Deepline,00:00:02,person,Bonagura's role: GTM engineer,confirmed,,,https://www.linkedin.com/in/thomas-bonagura/,not yet
+xcmKswWJSY0,Deepline,00:00:02,company,"Bonagura's employer: Air.inc, not Carrot Fertility",corrected,Carrot Fertility (captions); company not settled,"Air.inc. The title, Deepline's published transcript, the Luma event page and his LinkedIn ('Thomas Bonagura - Air') all agree",https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
+xcmKswWJSY0,Deepline,00:00:17,tool,Zapier as a no-code automation tool,confirmed,,,https://www.zapier.com/blog/no-code-automation,not yet
+xcmKswWJSY0,Deepline,00:00:19,tool,"Clay as a no-code, table-based GTM tool",confirmed,,,https://genesysgrowth.com/glossary/clay-table,not yet
+xcmKswWJSY0,Deepline,00:00:30,count,One small change breaks three other things,not settled,,,Looked for this in write-ups; 05:14 only repeats the same words,not yet
+xcmKswWJSY0,Deepline,00:00:33,tool,Failed steps send no Slack alert,confirmed,,,"same talk, 04:58: says in other words that most people have no Slack or other notifications",not yet
+xcmKswWJSY0,Deepline,00:00:39,meaning,He was not proud of the old setup,not settled,,,Looked for this in Deepline's transcript and the write-ups; not found,not yet
+xcmKswWJSY0,Deepline,00:01:13,percentage,Meeting-booked rate on assigned accounts rose from 1% to over 6%,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:01:15,percentage,Rate above 7% at the time of the talk,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:01:25,meaning,Scoring calibrated against win-loss history (captions garbled),not settled,,,Looked for this in write-ups; not found,not yet
+xcmKswWJSY0,Deepline,00:01:49,meaning,Package never in two states or in none,confirmed,,,"same talk, 01:47: 'always in exactly one state' means it can't be in none",not yet
+xcmKswWJSY0,Deepline,00:01:53,meaning,"When something goes wrong, the package does not vanish",confirmed,,,"same talk, 01:56: it is held with a reason and rechecked instead",not yet
+xcmKswWJSY0,Deepline,00:02:11,company,Whiteboard team came from Toronto,not settled,,,Only found an Air intern post saying NYC or Toronto; nothing about the team,not yet
+xcmKswWJSY0,Deepline,00:02:15,time span,Whiteboard session lasted about 5 hours,not settled,,,Looked for this in write-ups; not found,not yet
+xcmKswWJSY0,Deepline,00:02:26,tool,Claude artifact (captions: 'cloud artifact'),confirmed,,,https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them,not yet
+xcmKswWJSY0,Deepline,00:02:29,tool,"Deepline (captions: 'Deepen'), a GTM platform that builds plays",confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
+xcmKswWJSY0,Deepline,00:02:29,meaning,Claude and Deepline built the system from his design,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:02:35,person,"Shout-out name Jai: Jai Toor, Deepline co-founder",confirmed,,,https://deepline.com/blog/jai-toor-april-tools-day,not yet
+xcmKswWJSY0,Deepline,00:02:35,person,Shout-out name Anand,not settled,,,"Searched Deepline's founders and team; only found Jai Toor, Chirag Toprani and 'Saf'",not yet
+xcmKswWJSY0,Deepline,00:02:37,tool,Deepline tool named after his 'outbound engine',not settled,,,"https://deepline.com/docs/plays/engines shows a product called Deepline Engines, but nothing on where the name came from",not yet
+xcmKswWJSY0,Deepline,00:02:43,meaning,Pointed Deepline at his internal spec (captions: 'respect'),not settled,,,Looked for this in Deepline's transcript text; not shown,not yet
+xcmKswWJSY0,Deepline,00:02:45,percentage,First pass produced 80% of database structure,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
+xcmKswWJSY0,Deepline,00:02:47,percentage,First pass wired 50% of states,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
+xcmKswWJSY0,Deepline,00:02:55,tool,Deepline builds steps as plays and creates Postgres tables,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
+xcmKswWJSY0,Deepline,00:02:59,tool,Central orchestration play (captions: 'plate'),confirmed,,,"same talk, 06:08: router 'acts like the orchestration play that calls the rest'",not yet
+xcmKswWJSY0,Deepline,00:03:35,meaning,CRM block-list check happens before any spend,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:03:53,time span,Triage re-enrichment every 60 days for too-small companies,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:04:14,count,"Around 10 scoring plays, each with its own provider",not settled,,,Looked for this in write-ups; not found,not yet
+xcmKswWJSY0,Deepline,00:04:36,time span,Contacts-exhausted accounts rechecked every 60 days,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:04:53,tool,Clay-like tools and Clay cells (captions: 'play'),confirmed,,,"same talk, 00:19: names Clay among no-code tables; cells and rows fit Clay tables",not yet
+xcmKswWJSY0,Deepline,00:05:10,meaning,He knows every reason a company did not reach scoring,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:05:24,meaning,Swapping one stage breaks nothing else,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:06:13,tool,Router calls a Salesforce eligibility check (captions: 'Salesforce key'),confirmed,,,"same talk, 03:32 (eligibility is the CRM block-list check) and 05:51 (CRM is Salesforce)",not yet
+xcmKswWJSY0,Deepline,00:06:25,meaning,A wrong version is reverted instantly,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:07:15,meaning,New vendor prompts fit almost perfectly every time,not settled,,,Looked for this in write-ups; not found,not yet
+xcmKswWJSY0,Deepline,00:08:04,meaning,Same team and same list size during the rise,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
+xcmKswWJSY0,Deepline,00:08:08,meaning,Copy has not changed once since the rise,not settled,,,Looked for this in write-ups; not found,not yet
+xcmKswWJSY0,Deepline,00:08:25,tool,"Ad data provider is Adyntel, not 'AdIntel'",corrected,AdIntel (name not checked),"Adyntel (Deepline's ad-intelligence provider, giving ad spend estimates and ad counts)",https://deepline.com/integrations/adyntel,not yet
+xcmKswWJSY0,Deepline,00:08:38,time span,Ad test compares 6 months ago with today,not settled,,,Looked for this in write-ups; not found,not yet
+xcmKswWJSY0,Deepline,00:08:43,time span,Tests run live for a week before revert,confirmed,,,"same talk, 09:21: 'if anything goes wrong within that week period, we revert'",not yet
+xcmKswWJSY0,Deepline,00:08:59,meaning,His evaluation is somewhat naive,confirmed,,,"same talk, 09:18: method is just move fast, test, revert, with no formal evals",not yet
+xcmKswWJSY0,Deepline,00:09:15,count,He is the only GTM engineer and has one intern,corrected,he is the only junior engineer,he is the only GTM engineer,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
+xcmKswWJSY0,Deepline,00:00:00,company,Deepline is the channel's company and the tool praised,confirmed,,,description,not yet
+xcmKswWJSY0,Deepline,00:00:00,time span,Recorded at GTM as Code NYC on 2026-09-22,confirmed,,,description,not yet
+xcmKswWJSY0,Deepline,00:00:00,time span,Video length 09:38,confirmed,,,same talk: metadata length 578 seconds = 9 min 38 s,not yet
+xcmKswWJSY0,Deepline,00:00:00,time span,Upload date 2026-09-24,not settled,,,Upload date is not in the metadata or description,not yet
+EWSGECVxbCc,Smartlead,00:00:29,company,Podcast name Cold to Close (captions say Close to Close),confirmed,,,description,not yet
+EWSGECVxbCc,Smartlead,00:00:35,person,Guest name spelled Alan D'Souza,confirmed,,,description,not yet
+EWSGECVxbCc,Smartlead,00:00:35,company,Alan's company heard as Outgrow Lab,corrected,Outgrow Lab,Outbox Labs,https://village.ai/person/alan-dsouza-MTQ0MzYwNg,not yet
+EWSGECVxbCc,Smartlead,00:00:35,person,Alan's role: founder and CEO of Zapmail,confirmed,,,description,not yet
+EWSGECVxbCc,Smartlead,00:00:39,person,Host name spelled Abhishek,confirmed,,,description,not yet
+EWSGECVxbCc,Smartlead,00:00:39,person,Abhishek's role as Smartlead host,not settled,,,Searched for the Cold to Close host. Smartlead pages list the episodes but never name a host.,not yet
+EWSGECVxbCc,Smartlead,00:00:48,price,50 million dollars ARR announced,confirmed,,,description,not yet
+EWSGECVxbCc,Smartlead,00:00:48,meaning,Whose 50M ARR: Zapmail alone or the Outbox Labs portfolio,not settled,,,"The description says Zapmail. https://www.arr.club/outbox/outbox-labs-hit-50m-arr-with-its-cold-outreach-saas-portfolio says Outbox Labs, a group of tools. The two sources disagree.",not yet
+EWSGECVxbCc,Smartlead,00:01:10,time span,27 to 28 months since starting,not settled,,,The description's 'under 30 months' fits but does not pin the number. I could not confirm the video date.,not yet
+EWSGECVxbCc,Smartlead,00:01:14,time span,Zapmail started June 2024,not settled,,,"The year matches the same talk at 11:36 ('2024'). I found no proof of the month, and https://getlatka.com/companies/zapmail/contacts gives April 2024 as his start.",not yet
+EWSGECVxbCc,Smartlead,00:01:23,price,10K ARR within first four or five days,not settled,,,Found no other source for early ARR,not yet
+EWSGECVxbCc,Smartlead,00:01:28,count,First 5 to 10 users asked for changes,not settled,,,Found nothing else on this,not yet
+EWSGECVxbCc,Smartlead,00:01:38,meaning,Alan personally still sits on the support queue,not settled,,,The description mentions a 'support-first product team' but not Alan himself,not yet
+EWSGECVxbCc,Smartlead,00:02:28,time span,Requested features appear within about 2 weeks,not settled,,,Found nothing else on this,not yet
+EWSGECVxbCc,Smartlead,00:03:02,meaning,Cheap is expensive,confirmed,,,description; also the same talk at 18:55 repeats 'cheap is expensive for this reason',not yet
+EWSGECVxbCc,Smartlead,00:03:28,tool,Saving on SMTP infrastructure is a false economy,confirmed,,,description ('cheap SMTP infra'),not yet
+EWSGECVxbCc,Smartlead,00:03:43,company,Google and Outlook as the main mailbox providers,confirmed,,,description (chapter 'Google and Outlook Mailboxes'),not yet
+EWSGECVxbCc,Smartlead,00:03:55,meaning,Warm-up is one of two key focus areas,confirmed,,,description (lists low-quality warmup pools among the cheap mistakes),not yet
+EWSGECVxbCc,Smartlead,00:04:15,count,Top five checks for choosing a provider,not settled,,,"Sources disagree: the description says 4 things, the question asks for five",not yet
+EWSGECVxbCc,Smartlead,00:05:09,percentage,97% of users get mailboxes within 22 minutes,not settled,,,"Only third-party reviews turned up, giving 5 to 30 minutes. None gives a 97% figure.",not yet
+EWSGECVxbCc,Smartlead,00:06:52,meaning,Educational and NGO licenses cost providers nothing,not settled,,,Did not find a page on license costs to resellers,not yet
+EWSGECVxbCc,Smartlead,00:07:04,tool,DKIM settings live in the Google admin panel,confirmed,,,https://knowledge.workspace.google.com/admin/security/set-up-dkim,not yet
+EWSGECVxbCc,Smartlead,00:07:28,count,"1,000 mailboxes on one dashboard",not settled,,,Found nothing else on this,not yet
+EWSGECVxbCc,Smartlead,00:07:47,meaning,Margin makes no difference; user trust comes first,confirmed,,,"same talk, 08:39: 'we've not cut corners'",not yet
+EWSGECVxbCc,Smartlead,00:07:55,meaning,Every mailbox on its own tenant,not settled,,,"The same talk at 07:59 and 08:26 says one tenant per domain, which clashes with this line",not yet
+EWSGECVxbCc,Smartlead,00:07:59,meaning,Every domain gets its own independent tenant,confirmed,,,"same talk, 08:26: 'individual tenants for each of the domains'",not yet
+EWSGECVxbCc,Smartlead,00:08:01,count,At most 5 mailboxes per tenant,not settled,,,"Only third-party mentions turned up, with no Zapmail page",not yet
+EWSGECVxbCc,Smartlead,00:08:31,meaning,"No magic, just not cutting corners",confirmed,,,"same talk, 08:39: 'We've not cut corners... done things that are right'",not yet
+EWSGECVxbCc,Smartlead,00:08:48,count,10x sends in the next 3 months,not settled,,,Hypothetical in the host's question; only said once,not yet
+EWSGECVxbCc,Smartlead,00:09:00,tool,Smartlead as a reliable sequencer,confirmed,,,"description (Smartlead, 'why your sequencer matters')",not yet
+EWSGECVxbCc,Smartlead,00:09:28,time span,Microsoft changed tenant limits in early September,not settled,,,"https://outreach2day.com/blog/microsoft-365-new-tenant-limits-cold-email says the rollout started September 14, 2026, which is mid-month rather than early",not yet
+EWSGECVxbCc,Smartlead,00:09:36,meaning,'Data limits' means Microsoft tenant limits,confirmed,,,description ('Microsoft's new tenant limits'),not yet
+EWSGECVxbCc,Smartlead,00:09:43,count,"Formula: 500 times licenses^0.7 plus 9,500",confirmed,,,https://techcommunity.microsoft.com/blog/exchange/introducing-exchange-online-tenant-outbound-email-limits/4372797,not yet
+EWSGECVxbCc,Smartlead,00:09:46,count,"Full quota for 3 mailboxes is 10,496",not settled,,,"Microsoft's formula with 3 licenses gives about 10,579. The same talk at 10:01 (1,049 = 10%) points to 10,496. The proofs disagree.",not yet
+EWSGECVxbCc,Smartlead,00:09:57,percentage,New tenants get 10% of quota in first month,confirmed,,,https://lazyadmin.nl/office-365/exchange-online-tightens-outbound-limits-for-new-trial-and-edu-tenants/,not yet
+EWSGECVxbCc,Smartlead,00:10:01,count,"1,049 emails allowed in first month",not settled,,,"10% of his 10,496 is 1,049, but 10% of the formula's 10,579 is about 1,058",not yet
+EWSGECVxbCc,Smartlead,00:10:08,count,About 30 to 35 emails a day,confirmed,,,"same talk, 10:01: 1,049 over 30 days is about 35 a day",not yet
+EWSGECVxbCc,Smartlead,00:10:27,count,Safe zone 35 to 40 emails a day with warm-up,confirmed,,,"same talk, 10:41: 15 cold plus 25 warm-up = 40, the top of the range",not yet
+EWSGECVxbCc,Smartlead,00:10:41,count,15 cold to 25 warm-up emails,confirmed,,,"same talk, 10:27: 15 + 25 = 40 matches the 35 to 40 safe zone",not yet
+EWSGECVxbCc,Smartlead,00:10:55,count,Up to 3 of 15 cold emails may be marked spam,not settled,,,Found nothing else on this,not yet
+EWSGECVxbCc,Smartlead,00:11:11,time span,"Reported domain life of 3 months, 6 months, a year",not settled,,,Host's anecdote; only said once,not yet
+EWSGECVxbCc,Smartlead,00:11:28,count,The long-lasting customer was user number 10,not settled,,,Found nothing else on this,not yet
+EWSGECVxbCc,Smartlead,00:11:36,time span,Zapmail's first day was in 2024,confirmed,,,"same talk, 01:14: 'we started in June 24'",not yet
+EWSGECVxbCc,Smartlead,00:11:43,meaning,That user sends in corporate gifting,not settled,,,Found nothing else on this,not yet
+EWSGECVxbCc,Smartlead,00:11:45,time span,Domains delivering for over two years,confirmed,,,"description ('last 2+ years'); also the same talk at 01:14, June 2024 start",not yet
+EWSGECVxbCc,Smartlead,00:12:14,time span,Unmanaged domains last 5 to 6 months,confirmed,,,description,not yet
+EWSGECVxbCc,Smartlead,00:12:20,meaning,"With right practices, time is not a constraint",confirmed,,,"description ('Done right, they last years')",not yet
+EWSGECVxbCc,Smartlead,00:12:47,meaning,AI agents lack a strong feedback loop,confirmed,,,description ('AI agents sending email at scale will struggle'),not yet
+EWSGECVxbCc,Smartlead,00:12:56,meaning,Agents 'constantly promoting' without feedback,not settled,,,Unclear word in the captions; found no other wording,not yet
+EWSGECVxbCc,Smartlead,00:13:16,meaning,'The cop was checking' read as receiving-side filters,not settled,,,Garbled phrase in the captions; found no other wording,not yet
+EWSGECVxbCc,Smartlead,00:13:34,meaning,Better results with copy that is not AI written,not settled,,,A missing 'not' would flip this; found nothing else on it,not yet
+EWSGECVxbCc,Smartlead,00:13:37,tool,Method heard as 'syntax',not settled,,,"Possibly spintax ('spin syntax', https://instantly.ai/blog/spin-syntax-prompts-cold-email/), but nothing confirms that is what he said",not yet
+EWSGECVxbCc,Smartlead,00:14:05,time span,Predictions for the next 1 year,confirmed,,,"same talk, 15:05: 'over the next year'",not yet
+EWSGECVxbCc,Smartlead,00:14:50,time span,Cold emailing since 2010,not settled,,,Found nothing else on this,not yet
+EWSGECVxbCc,Smartlead,00:15:34,company,Blacklist heard as Sorbel / Serbel,corrected,Sorbel,SURBL,https://help.salesforge.ai/en/articles/10333633-my-domain-is-on-the-surbl-blacklist-is-that-a-problem,not yet
+EWSGECVxbCc,Smartlead,00:15:39,meaning,"SURBL as minor list targeting similar names, timestamps, registrars",not settled,,,SURBL publishes no listing criteria; found no source on these signals,not yet
+EWSGECVxbCc,Smartlead,00:15:51,company,Mimecast and Proofpoint as secure email gateways,confirmed,,,https://help.salesforge.ai/en/articles/10175550-bounces-when-sending-to-certain-recipients,not yet
+EWSGECVxbCc,Smartlead,00:16:43,count,Four matching signals,confirmed,,,"same talk, 16:32–16:41 lists exactly four: names, forwarding, timestamp, registrar",not yet
+EWSGECVxbCc,Smartlead,00:16:56,company,"Heatwave blacklist, started early September",confirmed,,,https://www.spamresource.com/2026/09/new-from-validity-heatwave-domain.html,not yet
+EWSGECVxbCc,Smartlead,00:17:27,company,Spamhaus as a major blacklist,confirmed,,,https://www.spamhaus.org/dbl,not yet
+EWSGECVxbCc,Smartlead,00:17:30,meaning,"Don't worry about minor blacklists, only major ones",confirmed,,,"same talk, 17:37: you'll know a major listing from bounces; 'that's when you need to get worried'",not yet
+EWSGECVxbCc,Smartlead,00:17:41,percentage,90% bounce rate on a major blacklist,not settled,,,Found nothing else on this,not yet
+EWSGECVxbCc,Smartlead,00:18:46,meaning,'Warmer pools' means warm-up pools,confirmed,,,description ('warmup pools'),not yet
+EWSGECVxbCc,Smartlead,00:19:08,meaning,"If the product is free, you're the product",confirmed,,,"same talk, 19:18: 'you're paying for the service in some or the other form'",not yet
+EWSGECVxbCc,Smartlead,00:19:38,company,'Mailgun customers' means Zapmail customers,confirmed,,,"description (Alan is CEO of Zapmail); also the same talk at 19:32, 'our customers'",not yet
+EWSGECVxbCc,Smartlead,00:05:08,company,Product name spelled Zapmail,confirmed,,,description,not yet

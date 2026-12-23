@@ -176,12 +176,12 @@ None yet.
 - Example template: no-show meeting, for a replied lead who missed the meeting. [32:50, 32:54]
 - Preview, Create, then Launch workflow top right. [32:58, 33:00, 33:23]
 - Integrations path: settings, Integrations. [33:30, 33:34]
-- Integrations listed: Clay, "r2b" (name not checked), Zapier. [33:41]
+- Integrations listed: Clay, RB2B, Zapier. [33:41]
 - Searching "Clay" shows all Clay integrations. [33:47]
 - Connecting Google Sheets adds leads to a sheet automatically. [33:53, 33:58]
 
 ## Side topics
-- His own business: a course teaching Clay from zero to advanced, site heard as "www.notcllay.com" (name not checked). [05:21, 05:24]
+- His own business: a course teaching Clay from zero to advanced, site likely www.unlockclay.com (heard as "notcllay") (name not checked). [05:21, 05:24]
 - He says a strong Apollo list usually hits the same bottleneck: personalisation. [20:30, 20:36]
 - He claims the top 0.01% of teams personalise at scale in Clay. [20:46, 20:57]
 - His own offer: a free training on building an Apollo list, enriching it in Clay and personalising emails and LinkedIn messages in about 15 minutes. [20:59, 21:07, 21:12]

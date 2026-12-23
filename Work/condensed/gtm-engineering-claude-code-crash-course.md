@@ -100,7 +100,7 @@ None yet.
 ## Left out
 - Self-corrections, repeated prompt wording, laughter, his amazed reaction to the result and the sign-off: no information.
 - Screen actions such as dragging windows and clicking into charts: shown on screen.
-- Shout-out to "Neil" (name not checked) when naming Superwhisper: no information.
+- Shout-out to "Neil" when naming Superwhisper: no information.
 - Captions say "graph.com" and "Graph", written Graphed (graphed.com, per description).
 - Captions say "Graph MCP", written Graphed MCP.
 - Captions say "Graft Growth Agents", written Graphed Growth Agents (name not checked).

@@ -216,7 +216,7 @@ None yet.
 - Captions say "Vulm", written Volm.
 - Captions say "Zoom Info", written ZoomInfo.
 - Captions say "Lucia", written Lusha.
-- Captions say "Trellis", written Trellus (name not checked).
+- Captions say "Trellis", written Trellus.
 - Captions say "SCP", written SEP (sales engagement platform).
 - Captions say "AES", written AEs.
 - Captions say "not inspecting enough", written as not prospecting enough.

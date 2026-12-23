@@ -8,7 +8,7 @@ Condensed in Claude's words from the auto captions. Every claim and figure is th
 None yet.
 
 ## Position
-- Bonagura: he is a GTM engineer; the captions name his company as Carrot Fertility, the video title as Air.inc (company not settled). [00:00, 00:02]
+- Bonagura: he is a GTM engineer; he works at Air.inc (the captions' "Carrot Fertility" is a mis-transcription). [00:00, 00:02]
 - Bonagura: the talk covers how he built his company's outbound motion as a state machine. [00:04, 00:06, 00:07]
 - Bonagura: main claim is that GTM systems should all be built as modular code. [00:09, 00:11]
 - Bonagura: hypothesis is that outbound should run like a state machine. [00:55, 00:57, 00:59]
@@ -109,18 +109,18 @@ None yet.
 - Bonagura: copy has not changed once since the rise from 1% to 6%. [08:06, 08:08, 08:10]
 - Bonagura: the scoring algorithm helped a lot. [08:10, 08:13]
 - Bonagura: the main benefit is how fast he can iterate, including swapping providers. [08:17, 08:19, 08:22]
-- Bonagura: one main provider is AdIntel (name not checked), used for ad spend. [08:23, 08:25, 08:26]
+- Bonagura: one main provider is Adyntel, used for ad spend. [08:23, 08:25, 08:26]
 - Bonagura: example test went from counting the assets in an advertiser's ads to comparing 6 months ago with today. [08:33, 08:34, 08:38]
 - Bonagura: test method is push live, run a week, revert if the rate drops. [08:40, 08:43, 08:44]
 - Audience member: asked about deterministic plays for evals and how each step of each module is evaluated. [08:48, 08:51, 08:53]
 - Bonagura: he admits evaluation is somewhat naive. [08:57, 08:59]
 - Bonagura: he calls himself very results-driven. [09:11]
-- Bonagura: he is the only junior engineer and works with an intern. [09:13, 09:15]
+- Bonagura: he is the only GTM engineer and works with an intern. [09:13, 09:15]
 - Bonagura: method is move fast, test, revert if anything goes wrong within the week. [09:18, 09:20, 09:21]
 
 ## Side topics
 - Deepline is the channel's own company and its product is the tool praised in the talk. [02:33, 02:41]
-- Bonagura gives a shout-out to Jai and Anand (names not checked). [02:35]
+- Bonagura gives a shout-out to Jai (Jai Toor, Deepline co-founder) and Anand (name not checked). [02:35]
 - Bonagura says the tool is named after what he called his outbound engine. [02:37, 02:39]
 
 ## Left out
@@ -129,7 +129,7 @@ None yet.
 - His request to clarify "sequences" before the question was restated: no information. [07:30]
 - Partly garbled line about his background (software engineer, skills mainly in a field the captions spell "CSM"): unclear, not used. [09:02, 09:07, 09:09]
 - Captions say "Tom Bottegoni", written Tom Bonagura.
-- Captions say "Carrot Fertility" and "Carrot's", the title and description say Air.inc and Air. Both are named; which is right was not checked.
+- Captions say "Carrot Fertility" and "Carrot's", the title and description say Air.inc and Air. Air.inc is right: Deepline's transcript, the event page and his LinkedIn put him at Air.
 - Captions say "Deepen", written Deepline.
 - Captions say "Cloud", written Claude.
 - Captions say "Blaze", written plays.

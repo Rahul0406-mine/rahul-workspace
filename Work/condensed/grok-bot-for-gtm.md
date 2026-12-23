@@ -155,7 +155,7 @@ None yet.
 ## Eric: use case 4, crawling (chat question)
 - Eric: the task was every used car dealership in the US, a sitemap of each inventory page, average price and car count. [00:49:05, 00:49:10, 00:49:16]
 - Eric: Grok Bot crawled Google Maps with "Maps Data" on RapidAPI, which he calls very cheap. [00:49:25, 00:49:29]
-- Eric: it used a list of every US zip code from his public open-source repo, outbound skills. [00:49:33, 00:49:38]
+- Eric: it used a list of every US zip code from his public open-source repo, coldoutboundskills. [00:49:33, 00:49:38]
 - Eric: Grok Build then checked sitemaps for obvious inventory or used-cars paths and scraped what it could. [00:49:48, 00:49:52, 00:50:02]
 - Eric: Firecrawl took the remaining sites that needed custom scraping. [00:50:05, 00:50:07]
 
@@ -170,7 +170,7 @@ None yet.
 | Copywriting expert | | 00:33:56 |
 | Campaign strategy expert | | 00:33:58 |
 | Email deliverability expert | | 00:33:59 |
-| Dr. Eggbot (name not checked) | Shared on X by a user called Potato (name not checked); he recommends it | 00:34:01, 00:34:07 |
+| Dr. Eggbot | Shared on X by a user called Potato (name not checked); he recommends it | 00:34:01, 00:34:07 |
 | Gmail assistant | Can still build Clay tables because it knows all company skills | 00:42:41, 00:48:26 |
 
 - Eric: his clients range from 80 to 100 leads a day down to two a day, which is why some get their own bot. [00:33:26, 00:33:31]
@@ -255,7 +255,7 @@ None yet.
 - Krista works on the SpaceXAI enterprise GTM team that sells Grok Bot and Cursor, so she gains from the product. [00:01:27, 00:02:44]
 - The SpaceXAI team gave Brendan the credit codes handed out for templates. [00:20:59]
 - The Signal is a weekly AI and GTM newsletter; Clay is its presenting sponsor; Attention, Clarify, Clearskies, Nooks, Rox, Sumble and Terret support it. [description]
-- Eric runs GrowthEngineX, an agency of four years, and promotes his public outbound skills repo. [00:22:26, 00:49:36]
+- Eric runs GrowthEngineX, an agency of four years, and promotes his public coldoutboundskills repo. [00:22:26, 00:49:36]
 - Eric was employee 11 at Clay, and his workflows run on the Clay CLI. [00:22:28]
 - Eric's agency clients have included Reddit, HubSpot, Intercom, Notion and Instantly.ai. [00:22:33, 00:22:39]
 - Eric prefers direct response and dislikes enterprise sales. [00:22:44, 00:22:47]
@@ -278,7 +278,7 @@ None yet.
 - Captions say "Grockbot", "Grock bots", "Grothbot", "graphbot", "Crockpot", written Grok Bot.
 - Captions say "Christa", "Kristen", "Kristo", "Chris" (for Krista), written Krista.
 - Captions say "Eric Noslowski", written Eric Nowoslawski.
-- Captions say "Brendan" and "Brandon" for the host; written Brendan (name not checked, not in the description).
+- Captions say "Brendan" and "Brandon" for the host; written Brendan (Brendan Short, who runs The Signal).
 - Captions say "SpaceX AI", written SpaceXAI as in the title.
 - Captions say "Grock build", written Grok Build; "Grock 4.6" and "rock 4.6", written Grok 4.6.
 - Captions say "Super Grock" and "super gro heavy", written SuperGrok and SuperGrok Heavy.
@@ -291,4 +291,4 @@ None yet.
 - Captions say "Alli Miller", written Allie K. Miller.
 - Captions say "firecrawl", written Firecrawl; "rapid API", written RapidAPI.
 - Captions say "sell better guys", written SellBetter.
-- Captions say "Non", "Candle Wick Labs", "PG skill", "EG plan", "Dr. Eggbot", "Potato": kept as heard with "(name not checked)".
+- Captions say "Non", "Candle Wick Labs", "PG skill", "EG plan", "Potato": kept as heard with "(name not checked)".

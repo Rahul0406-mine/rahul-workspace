@@ -121,10 +121,10 @@ None yet.
 - Abhishek, agreeing: spray and pray is over; relevance and offer will be key. [00:15:24, 00:15:26]
 
 ## Blacklists
-- Alan: Sorbel (name not checked) is a minor blacklist hitting delivery to secure gateways such as Mimecast and Proofpoint. [00:15:37, 00:15:47, 00:15:51]
+- Alan: SURBL is a minor blacklist hitting delivery to secure gateways such as Mimecast and Proofpoint. [00:15:37, 00:15:47, 00:15:51]
 - Alan: example of the pattern it targets: main domain abc.com with sending domains like try abc, get abc and abc hq. [00:16:04, 00:16:08]
 
-| Sorbel signal | Time |
+| SURBL signal | Time |
 |---|---|
 | Similar domain names | 00:16:34 |
 | Forwarding to the same location | 00:16:35, 00:16:37 |
@@ -163,11 +163,11 @@ None yet.
 - Abhishek's comment that Alan has made this a pure science and his question wording: no information beyond the answers.
 - The answer on what breaks first when scaling: cut off in the video after its start.
 - Captions say "Close to Close", written Cold to Close.
-- Captions say "Outgrow Lab" for Alan's company; the description names him founder of Zapmail (Outgrow Lab not checked).
+- Captions say "Outgrow Lab"; this is Outbox Labs, the company Alan founded and the one behind Zapmail. The description names him founder of Zapmail.
 - Captions say "Zap Mail", written Zapmail.
 - Captions say "SmartLead", written Smartlead.
 - Captions say "data limits", written tenant limits, per the description.
-- Captions say "Sorbel" and the description "Serbel"; kept as heard (name not checked; it may be the SURBL list).
+- Captions say "Sorbel" and the description "Serbel"; written SURBL, the domain blacklist.
 - Captions say "heat wave", written Heatwave, per the description.
 - Captions say "warmer pools", written warm-up pools.
 - Captions say "Mailgun customers"; context is Alan's own customers, written Zapmail.

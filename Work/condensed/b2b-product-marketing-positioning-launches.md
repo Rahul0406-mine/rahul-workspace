@@ -19,7 +19,7 @@ None yet.
 ## Panel
 - Dave runs Exit Five. [02:21]
 - Dave started in PR, then moved into product marketing. [03:09]
-- Natalie is head of growth at Navattic. [05:56]
+- Natalie is head of growth and product marketing at Navattic. [05:56]
 - Natalie is based in New York. [05:52]
 - Natalie says she is not a trained product marketer and is taking on more product marketing this quarter. [06:00, 06:05]
 - Natalie set up the session partly to learn how to structure a product marketing function. [06:09, 06:17]
@@ -72,8 +72,8 @@ None yet.
 | Freckle | Eric | Reworked by Fletch; skipped the usual context setting and positioned straight against Clay, for non-technical users | 15:21, 15:26, 15:37 |
 | Freckle headline | Dave reads it | Clay with no learning curve, the Clay alternative for non-technical users, with simple enrichment, research and list cleanup templates | 15:58, 16:02 |
 | Notion | Jason | Makes a broad product easy to grasp through templates for specific use cases | 17:45, 17:56 |
-| Notion | Jason | Works with product marketers such as Jess Petrella (name not checked) on PMM templates and pitches itself against ClickUp for that audience, AI included | 18:06, 18:17, 18:28 |
-| Figma | Eric | Still positions as the tool for designers against Adobe, though non-designers such as Eric, Tas Bober (name not checked) and Fletch use it | 18:52, 19:01, 19:09, 19:14 |
+| Notion | Jason | Works with product marketers such as Jess Petrella on PMM templates and pitches itself against ClickUp for that audience, AI included | 18:06, 18:17, 18:28 |
+| Figma | Eric | Still positions as the tool for designers against Adobe, though non-designers such as Eric, Tas Bober and Fletch use it | 18:52, 19:01, 19:09, 19:14 |
 
 - Dave: Freckle is a good example of early-stage differentiation. [16:11]
 - Dave: as a company grows, investor and board pressure adds personas until it calls itself an all-in-one platform, where differentiation gets hard. [16:21, 16:28, 16:37]
@@ -171,7 +171,7 @@ What Eric did instead, by day two of week three in his new role:
 ## Tracking asset use
 - Chat question read by Dave: how to track that sales uses assets and tie collateral to revenue. [36:10, 36:20]
 - A speaker: in their experience it needs budget, for tools that plug into the CRM with RevOps. [36:29, 36:34, 36:44]
-- The same speaker: they inherited a tracking tool the captions call "Nevada" (name not checked) while at Klue, used it for nearly a year and stopped having to guess. [37:01, 37:07, 37:10]
+- The same speaker: they inherited Navattic (captions: "Nevada") while at Klue, used it for nearly a year and stopped having to guess. [37:01, 37:07, 37:10]
 - The same speaker: deal rooms let you load content and compare conversion or competitive win rate when reps use it. [37:13, 37:21, 37:27]
 - The same speaker: they have not used deal rooms themselves. [37:15]
 - Dave: at later stages the answer is to buy a tool. [37:48, 37:55]
@@ -188,14 +188,14 @@ What Eric did instead, by day two of week three in his new role:
 - Jason: brand teams at his companies never owned positioning or go-to-market. [40:50, 40:56]
 - Jason: brand supports, and PMM owns both. [41:02, 41:05]
 - Eric: he has never seen brand teams work with product, engineering or sales, so go-to-market would stay siloed in marketing. [41:13, 41:20, 41:25]
-- A speaker: people in the chat, such as Mark Huber (name not checked) and Jeff, have seen PMM own brand. [41:48, 41:54]
+- A speaker: people in the chat, such as Mark Huber and Jeff, have seen PMM own brand. [41:48, 41:54]
 - Dave: brand has two meanings, logo and look and feel, or the narrative. [41:58, 42:04]
 - Dave: late at Drift he ran the brand team to lead the story and visuals, working with a separate PMM team. [42:10, 42:16, 42:20]
 - Dave: there is no perfect team formula; it depends on the people, such as a strong storyteller on brand leading messaging. [42:30, 42:36, 42:41]
 
 ## Shining in a sales-led company
 - The question used "SLG"; the asker confirmed it means sales-led. [42:51, 43:07]
-- Jason: Dan Hamilton (name not checked), then VP of competitive intelligence at Salesforce and later corporate strategy, worked with Jason at Klue. [43:31, 43:37]
+- Jason: Dan Hamilton, then VP of competitive intelligence at Salesforce and later corporate strategy, worked with Jason at Klue. [43:31, 43:37]
 - Jason: Hamilton was invited to Benioff's executive meetings because he joined high-stakes deals and knew why they won or lost. [43:45, 43:57, 44:05]
 - Jason: get deep into sales: listen to calls, join deals, and be able to say why deals are won or lost and what prospects say. [44:26, 44:39, 44:45]
 - Jason: that does not mean jumping on every sales request. [44:31]
@@ -251,7 +251,7 @@ Natalie's two interview questions:
 - Jason says he is a Navattic adviser. [23:28]
 - Jason and Eric sell interactive demos through their agency DemoDash. [06:44, 07:30]
 - Jason sells services to founding PMMs through Productive PMM. [06:36]
-- Dave promotes the podcast LinkedIn Famous by Brad Zomic (name not checked) through a hat, and says it is not a paid plug. [01:03, 01:10]
+- Dave promotes the podcast LinkedIn Famous by Brad Zomick through a hat, and says it is not a paid plug. [01:03, 01:10]
 
 ## Left out
 - Cold open at 00:00: a clip of Jason's answer, merged with the full answer at 09:22.
@@ -259,7 +259,7 @@ Natalie's two interview questions:
 - Speakers from 36:26 to 39:52 are not named and cannot be told apart with confidence, so they are written as "a speaker"; the Klue mention fits Jason, who names Klue at 43:29.
 - Captions say "Exit 5", written Exit Five.
 - Captions say "Neatic", "Nevada", "Navvada", "Navatic", "Nevadaic", "NATIC" and "Novatic", written Navattic.
-- Captions say "Nevada" at 37:01 for a tracking tool, left as heard (name not checked).
+- Captions say "Nevada" at 37:01, written Navattic.
 - Captions say "Better Works", written Betterworks.
 - Captions say "Demo Dash", written DemoDash.
 - Captions say "Callingwood", written Collingwood.
@@ -274,4 +274,4 @@ Natalie's two interview questions:
 - Captions say "dong", written Gong.
 - Captions say "high spot", written Highspot.
 - Captions say "we're not marketers", written We're Not Marketers.
-- Captions say "Toss Bober", written Tas Bober (name not checked).
+- Captions say "Toss Bober", written Tas Bober.
