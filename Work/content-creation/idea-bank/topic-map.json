@@ -327,171 +327,36 @@
      "type": "claim",
      "kind": "prediction",
      "interest": "ListKit",
-     "text": "Christian says the campaign could bring Daniel up to a quarter million dollars in sales by year end [00:25, 00:27]",
+     "text": "Christian says the campaign could bring Daniel up to a quarter million dollars in sales by year end, and that this outcome depends on Daniel keeping up with his inboxes and closing deals [00:25, 00:27, 00:29, 00:31]",
      "quote": "the campaign could bring Daniel up to a quarter million ($250,000, as in the description) in sales by year end",
      "where": "Position, line 13",
      "source": "N_HAfuyMlpM"
     },
     {
      "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Christian says that sales outcome depends on Daniel keeping up with his inboxes and closing deals [00:29, 00:31]",
-     "quote": "that outcome depends on Daniel keeping up with his inboxes and closing deals",
-     "where": "Position, line 14",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
      "kind": "prediction",
      "interest": "ListKit",
-     "text": "Christian bases his campaign projection on a single ListKit bundle campaign [00:58]",
+     "text": "Christian bases his projection on a single ListKit bundle campaign: 1,000 sends a day over 22 sending days a month, reaching 10,000 people a month, about 220 replies and 11 positive replies a month, 11 qualified leads a month, which he calls a very conservative figure, meetings with 4 of the 11 and 1 client closed a month. He puts one of Daniel's clients at $3,000 to $5,000 a month, assumes a client stays 6 months, and projects about $18,000 a month in lifetime value signed and over $100,000 to $200,000 a year in retainers from one campaign [00:58, 01:02, 01:04, 01:06, 01:09, 01:11, 01:13, 01:15, 01:17, 01:19, 01:22, 01:23, 01:25, 01:27, 01:29, 01:32, 01:33, 01:35]",
      "quote": "A single ListKit bundle campaign",
      "where": "Numbers Christian gives for one campaign, line 28",
      "source": "N_HAfuyMlpM"
     },
     {
      "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects 1,000 sends a day over 22 sending days a month for one campaign [01:02, 01:04]",
-     "quote": "1,000 a day over 22 sending days a month",
-     "where": "Numbers Christian gives for one campaign, line 29",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects about 220 replies a month from one campaign [01:06]",
-     "quote": "About 220 a month",
-     "where": "Numbers Christian gives for one campaign, line 30",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects 11 positive replies a month from one campaign [01:09]",
-     "quote": "| Positive replies | 11 a month |",
-     "where": "Numbers Christian gives for one campaign, line 31",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects reaching 10,000 people a month with one campaign [01:11]",
-     "quote": "10,000 a month",
-     "where": "Numbers Christian gives for one campaign, line 32",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects 11 qualified leads a month and calls it a very conservative figure [01:13, 01:15]",
-     "quote": "11, called a very conservative figure",
-     "where": "Numbers Christian gives for one campaign, line 33",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects meetings with 4 of the 11 qualified leads [01:17]",
-     "quote": "4 of the 11",
-     "where": "Numbers Christian gives for one campaign, line 34",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects 1 client closed a month from one campaign [01:19]",
-     "quote": "| Clients closed | 1 a month |",
-     "where": "Numbers Christian gives for one campaign, line 35",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
      "kind": "unknown",
      "interest": "unknown",
-     "text": "Christian puts one of Daniel's clients at $3,000 to $5,000 a month [01:22, 01:23]",
-     "quote": "$3,000 to $5,000 a month",
-     "where": "Numbers Christian gives for one campaign, line 36",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian assumes a client stays 6 months [01:25, 01:27]",
-     "quote": "| Client stays | 6 months |",
-     "where": "Numbers Christian gives for one campaign, line 37",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects about $18,000 a month in lifetime value signed [01:27, 01:29]",
-     "quote": "About $18,000 a month",
-     "where": "Numbers Christian gives for one campaign, line 38",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "prediction",
-     "interest": "ListKit",
-     "text": "Christian projects over $100,000 to $200,000 a year in retainers from one campaign [01:32, 01:33, 01:35]",
-     "quote": "Over $100,000 to $200,000 in retainers",
-     "where": "Numbers Christian gives for one campaign, line 39",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "unknown",
-     "interest": "unknown",
-     "text": "Condenser's check: the $18,000 lifetime value matches the low end of $3,000 a month for 6 months [01:23, 01:29]",
+     "text": "Condenser's check: 1,000 sends a day for 22 days is 22,000 sends, and Christian does not say how that becomes 10,000 people; the $18,000 lifetime value matches the low end of $3,000 a month for 6 months, and 12 times $18,000 is $216,000 [01:04, 01:11, 01:23, 01:29, 01:32]",
      "quote": "$18,000 matches the low end of $3,000 a month for 6 months",
      "where": "Numbers Christian gives for one campaign, line 41",
      "source": "N_HAfuyMlpM"
     },
     {
      "type": "claim",
-     "kind": "unknown",
-     "interest": "unknown",
-     "text": "Condenser's check: 12 times $18,000 is $216,000 [01:29, 01:32]",
-     "quote": "12 times $18,000 is $216,000",
-     "where": "Numbers Christian gives for one campaign, line 42",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "unknown",
-     "interest": "unknown",
-     "text": "Condenser's check: 1,000 sends a day for 22 days is 22,000 sends, and Christian does not say how that becomes 10,000 people [01:04, 01:11]",
-     "quote": "1,000 a day for 22 days is 22,000 sends; he does not say how that becomes 10,000 people",
-     "where": "Numbers Christian gives for one campaign, line 43",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
      "kind": "result",
      "interest": "unknown",
-     "text": "Meeting booked rate on assigned accounts went from 1% to over 6%. [01:09, 01:13, 01:15]",
+     "text": "Meeting booked rate on assigned accounts went from 1% to over 6%, and is above 7% as of the talk. [01:09, 01:13, 01:15, 01:17]",
      "quote": "meeting booked rate on assigned accounts went from 1% to over 6%",
      "where": "Position, line 17",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "result",
-     "interest": "unknown",
-     "text": "The meeting booked rate is above 7% as of the talk. [01:15, 01:17]",
-     "quote": "the rate is above 7% as of the talk",
-     "where": "Position, line 18",
      "source": "xcmKswWJSY0"
     },
     {
@@ -516,18 +381,9 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "Team and list size stayed the same during the rise in meeting booked rate. [08:02, 08:04, 08:06]",
+     "text": "Team and list size stayed the same during the rise in meeting booked rate, and copy has not changed once since the rise from 1% to 6%. [08:02, 08:04, 08:06, 08:08, 08:10]",
      "quote": "team and list size stayed the same",
      "where": "Questions, line 108",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Copy has not changed once since the rise from 1% to 6%. [08:06, 08:08, 08:10]",
-     "quote": "copy has not changed once since the rise from 1% to 6%",
-     "where": "Questions, line 109",
      "source": "xcmKswWJSY0"
     }
    ],
@@ -765,7 +621,7 @@
     {
      "type": "example",
      "interest": "unknown",
-     "text": "They decided to test different calls to action across the variants [09:10, 09:12]",
+     "text": "Email variant 2 has a separate Loom call to action, as they decided to test different calls to action across the variants [09:06, 09:09, 09:10, 09:12]",
      "quote": "Decision: test different calls to action.",
      "where": "Step 3: email copy, line 120",
      "source": "N_HAfuyMlpM"
@@ -928,17 +784,9 @@
     {
      "type": "tool",
      "interest": "unknown",
-     "text": "The master inbox filters replies as interested, not interested and out of office [11:04, 11:06]",
+     "text": "The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11]",
      "quote": "Filters: interested, not interested, out of office.",
      "where": "Replies, line 141",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "Choosing the interested filter shows all positive replies [11:08, 11:11]",
-     "quote": "Choosing interested shows all positive replies.",
-     "where": "Replies, line 142",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -1187,18 +1035,9 @@
      "type": "claim",
      "kind": "product",
      "interest": "ListKit",
-     "text": "Christian says inbox setup takes 4 minutes: enter a name, confirm the sending profile, click confirm [02:16, 02:19, 02:21]",
+     "text": "Christian says inbox setup takes 4 minutes: enter a name, confirm the sending profile, click confirm, and ListKit then configures the inboxes to the account [02:16, 02:19, 02:21, 02:22, 02:24]",
      "quote": "setup takes 4 minutes: enter a name, confirm the sending profile, click confirm",
      "where": "Step 1: domains and inboxes, line 50",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "ListKit",
-     "text": "Christian says ListKit then configures the inboxes to the account [02:22, 02:24]",
-     "quote": "ListKit then configures the inboxes to the account",
-     "where": "Step 1: domains and inboxes, line 51",
      "source": "N_HAfuyMlpM"
     }
    ],
@@ -1419,18 +1258,9 @@
      "type": "claim",
      "kind": "product",
      "interest": "ListKit",
-     "text": "Christian says pre-warmed domains can send at low volume from day one and ramp to full speed [01:55, 01:58, 02:00]",
+     "text": "Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10]",
      "quote": "pre-warmed domains can send at low volume from day one and ramp to full speed",
      "where": "Step 1: domains and inboxes, line 47",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "ListKit",
-     "text": "Christian says pre-warmed domains skip the usual two-week warm-up, a hated but formerly needed step [02:00, 02:08, 02:10]",
-     "quote": "this skips the usual two-week warm-up, which he calls a hated but formerly needed step",
-     "where": "Step 1: domains and inboxes, line 48",
      "source": "N_HAfuyMlpM"
     }
    ],
@@ -1559,14 +1389,6 @@
      "source": "xLgUmmygR2I"
     },
     {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "Auto research connects to the sending tool, such as Smartlead or Instantly. [00:10:20, 00:10:22]",
-     "quote": "It connects to the sending tool, such as Smartlead or Instantly",
-     "where": "Use 4: auto research, line 96",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
      "type": "example",
      "interest": "unknown",
      "text": "A campaign named Coaches was created in the campaigns tab [06:49, 06:52, 06:54]",
@@ -1585,7 +1407,7 @@
     {
      "type": "example",
      "interest": "unknown",
-     "text": "To launch, all inboxes are selected, then review and publish, then launch [10:03, 10:07, 10:09]",
+     "text": "To launch, all inboxes are selected, then review and publish, then launch; the launch review covers campaign name, lead source, audience, scripts and inboxes, and clicking publish makes the campaign live [10:03, 10:07, 10:09, 12:44, 12:46, 12:57, 13:02]",
      "quote": "Select all inboxes, click review and publish, launch.",
      "where": "Step 4: launch, line 128",
      "source": "N_HAfuyMlpM"
@@ -1609,28 +1431,12 @@
      "source": "N_HAfuyMlpM"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The launch review covers campaign name, lead source, audience, scripts and inboxes [12:44, 12:46]",
-     "quote": "Review covers campaign name, lead source, audience, scripts and inboxes.",
-     "where": "Step 4: launch, line 134",
-     "source": "N_HAfuyMlpM"
-    },
-    {
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
      "text": "Christian's own campaign settings are preset: sending volume, gap between emails and time of day [12:48, 12:50, 12:52]",
      "quote": "his own settings are preset: sending volume, gap between emails and time of day",
      "where": "Step 4: launch, line 135",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "Clicking publish makes the campaign live [12:57, 13:02]",
-     "quote": "Click publish and the campaign is live.",
-     "where": "Step 4: launch, line 136",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -1812,47 +1618,15 @@
     {
      "type": "tool",
      "interest": "unknown",
-     "text": "His repository has a Google Maps scrape skill that scrapes Google Maps. [00:04:05]",
+     "text": "His repository has a Google Maps scrape skill that scrapes Google Maps and a Prospeo search skill that runs Prospeo searches, and includes a list of 12 million US businesses, a list of SaaS companies and a list of all US zip codes. [00:04:05, 00:04:07, 00:04:12, 00:04:16, 00:04:18]",
      "quote": "Scrapes Google Maps",
      "where": "His repository: cold outbound skills, line 45",
      "source": "RLHzU2_Xl5g"
     },
     {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "His repository has a Prospeo search skill that runs Prospeo searches. [00:04:07]",
-     "quote": "Runs Prospeo searches",
-     "where": "His repository: cold outbound skills, line 46",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "His repository includes a list of 12 million US businesses. [00:04:12]",
-     "quote": "12 million US businesses",
-     "where": "His repository: cold outbound skills, line 47",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "His repository includes a list of SaaS companies. [00:04:16]",
-     "quote": "A list of SaaS companies",
-     "where": "His repository: cold outbound skills, line 48",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "His repository includes a list of all US zip codes. [00:04:18]",
-     "quote": "All US zip codes",
-     "where": "His repository: cold outbound skills, line 49",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
      "type": "example",
      "interest": "unknown",
-     "text": "Example request: use the Prospeo search skill to build 1,000 US marketing leaders at companies of 10 to 100 staff that recently raised money. [00:04:27, 00:04:32, 00:04:36]",
+     "text": "Example request: use the Prospeo search skill to build 1,000 US marketing leaders at companies of 10 to 100 staff that recently raised money; he also asks Claude Code to open the finished CSV on his computer. [00:04:27, 00:04:32, 00:04:36, 00:05:10, 00:05:13]",
      "quote": "with the Prospeo search skill, build 1,000 US marketing leaders at companies of 10 to 100 staff that recently raised money.",
      "where": "Use 2: list building and enrichment by voice, line 58",
      "source": "RLHzU2_Xl5g"
@@ -1869,25 +1643,9 @@
     {
      "type": "example",
      "interest": "unknown",
-     "text": "In the demo Claude Code proposes filters: CMO, chief marketing officer, location, funding raised within the past 6 months, all stages. [00:04:49, 00:04:52, 00:04:57]",
+     "text": "In the demo Claude Code asks questions back before building the list, which he likes, proposing filters: CMO, chief marketing officer, location, funding raised within the past 6 months, all stages; he answers funding within 180 days, any stage, verified emails required, no industry filter. [00:04:49, 00:04:52, 00:04:57, 00:05:01, 00:05:02, 00:05:04, 00:05:09]",
      "quote": "It proposes filters: CMO, chief marketing officer, location, funding raised within the past 6 months, all stages.",
      "where": "Use 2: list building and enrichment by voice, line 60",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "His answers in the demo: funding within 180 days, any stage, verified emails required, no industry filter. [00:05:02, 00:05:04, 00:05:09]",
-     "quote": "funding within 180 days, any stage, verified emails required, no industry filter.",
-     "where": "Use 2: list building and enrichment by voice, line 62",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "He also asks Claude Code to open the finished CSV on his computer. [00:05:10, 00:05:13]",
-     "quote": "He also asks it to open the finished CSV on his computer.",
-     "where": "Use 2: list building and enrichment by voice, line 63",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -1902,7 +1660,7 @@
      "type": "claim",
      "kind": "product",
      "interest": "unknown",
-     "text": "Prospeo's search endpoint does not return emails; the enrich endpoint is needed for them. [00:05:39, 00:05:41, 00:05:43]",
+     "text": "Prospeo's search endpoint does not return emails; the enrich endpoint is needed for them, and he notes it usually returns the company description too. [00:05:39, 00:05:41, 00:05:43, 00:06:06, 00:06:08]",
      "quote": "Prospeo's search endpoint does not return emails; the enrich endpoint is needed.",
      "where": "Use 2: list building and enrichment by voice, line 66",
      "source": "RLHzU2_Xl5g"
@@ -1910,58 +1668,17 @@
     {
      "type": "example",
      "interest": "unknown",
-     "text": "His second request asks Claude Code to use the Prospeo enrich endpoint for all emails. [00:05:59, 00:06:01]",
+     "text": "His second request asks Claude Code to use the Prospeo enrich endpoint for all emails, to use a Sonnet sub agent to confirm each company is software or SaaS, with a prompt roughly like prove they are a SaaS company, and to keep only leads that meet the first criteria, have a valid email and are confirmed SaaS or software. [00:05:59, 00:06:01, 00:06:09, 00:06:13, 00:06:17, 00:06:21, 00:06:25, 00:07:09, 00:07:12]",
      "quote": "use the enrich endpoint for all emails.",
      "where": "Use 2: list building and enrichment by voice, line 67",
      "source": "RLHzU2_Xl5g"
     },
     {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "He notes the Prospeo enrich endpoint usually returns the company description too. [00:06:06, 00:06:08]",
-     "quote": "He notes the enrich endpoint usually returns the company description too.",
-     "where": "Use 2: list building and enrichment by voice, line 68",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
      "type": "example",
      "interest": "unknown",
-     "text": "His second request also asks for a Sonnet sub agent to confirm each company is software or SaaS. [00:06:09, 00:06:13]",
-     "quote": "confirm with a Sonnet sub agent that each company is software or SaaS.",
-     "where": "Use 2: list building and enrichment by voice, line 69",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "His second request also keeps only leads that meet the first criteria, have a valid email and are confirmed SaaS or software. [00:06:17, 00:06:21, 00:06:25]",
-     "quote": "keep only leads that meet the first criteria, have a valid email and are confirmed SaaS or software.",
-     "where": "Use 2: list building and enrichment by voice, line 70",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "Demo result: all contacts enriched with emails by voice, without him touching anything. [00:08:04, 00:08:06]",
+     "text": "On screen Claude Code classifies companies in batches, such as batch one and batch two as SaaS, by spinning up Sonnet agents; the result is all contacts enriched with emails by voice without him touching anything, with phone numbers left masked because he did not pay extra for them, and output columns including the company description, a SaaS yes or no, and the reasoning. [00:07:32, 00:07:34, 00:07:36, 00:08:04, 00:08:06, 00:08:10, 00:08:12, 00:08:18, 00:08:21, 00:08:24]",
      "quote": "all contacts enriched with emails by voice, without him touching anything.",
      "where": "Use 2: list building and enrichment by voice, line 71",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "Phone numbers stayed masked in the demo list because he did not pay extra for them. [00:08:10, 00:08:12]",
-     "quote": "Phone numbers stayed masked because he did not pay extra for them.",
-     "where": "Use 2: list building and enrichment by voice, line 72",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The output columns include the company description, a SaaS yes or no, and the reasoning. [00:08:18, 00:08:21, 00:08:24]",
-     "quote": "Output columns include the company description, a SaaS yes or no, and the reasoning.",
-     "where": "Use 2: list building and enrichment by voice, line 73",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -1975,15 +1692,6 @@
     },
     {
      "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Daniel says revenue cannot be filtered, so the list gets as close to the target as it can [02:52, 02:53]",
-     "quote": "revenue cannot be filtered, so they get as close as they can",
-     "where": "Step 2: lead list, line 56",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
      "kind": "advice",
      "interest": "ListKit",
      "text": "Christian says to start in the ListKit companies tab, then the keywords filter [02:29, 03:11]",
@@ -1992,110 +1700,20 @@
      "source": "N_HAfuyMlpM"
     },
     {
-     "type": "claim",
-     "kind": "advice",
+     "type": "example",
      "interest": "unknown",
-     "text": "Press Enter after each keyword when building the lead list [03:23, 03:24]",
+     "text": "When building the lead list, press Enter after each keyword. The keywords coach, consultant, consulting, leadership development, performance coach, sales coach, mindset coach and growth consulting, wording not checked, were included, and fitness and life were excluded [03:20, 03:22, 03:23, 03:24, 03:31, 03:37, 03:42, 03:46, 03:50, 03:57, 04:04]",
      "quote": "Press Enter after each keyword.",
      "where": "Step 2: lead list, line 58",
      "source": "N_HAfuyMlpM"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword coach was included in the lead search [03:20]",
-     "quote": "| coach | Include | 03:20 |",
-     "where": "Step 2: lead list, line 62",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword consultant was included in the lead search [03:20]",
-     "quote": "| consultant | Include | 03:20 |",
-     "where": "Step 2: lead list, line 63",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword consulting was included in the lead search [03:22]",
-     "quote": "| consulting | Include | 03:22 |",
-     "where": "Step 2: lead list, line 64",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword leadership development was included in the lead search [03:31]",
-     "quote": "| leadership development | Include | 03:31 |",
-     "where": "Step 2: lead list, line 65",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword performance coach was included in the lead search [03:37]",
-     "quote": "| performance coach | Include | 03:37 |",
-     "where": "Step 2: lead list, line 66",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword sales coach was included in the lead search [03:42]",
-     "quote": "| sales coach | Include | 03:42 |",
-     "where": "Step 2: lead list, line 67",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword mindset coach was included in the lead search [03:46]",
-     "quote": "| mindset coach | Include | 03:46 |",
-     "where": "Step 2: lead list, line 68",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword growth consulting was included in the lead search, wording not checked [03:50]",
-     "quote": "| growth consulting | Include (wording not checked) | 03:50 |",
-     "where": "Step 2: lead list, line 69",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword fitness was excluded from the lead search [03:57]",
-     "quote": "| fitness | Exclude | 03:57 |",
-     "where": "Step 2: lead list, line 70",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The keyword life was excluded from the lead search [04:04]",
-     "quote": "| life | Exclude | 04:04 |",
-     "where": "Step 2: lead list, line 71",
-     "source": "N_HAfuyMlpM"
-    },
-    {
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "Christian says keywords cast a wide net, pulling in any company with those words in its filters [04:15, 04:16, 04:20]",
+     "text": "Christian says keywords cast a wide net, pulling in any company with those words in its filters, so a keyword search also brings unrelated industries, such as a trucking firm and a financial services firm [04:15, 04:16, 04:20, 04:34, 04:37, 04:38]",
      "quote": "keywords cast a wide net, pulling in any company that has those words in its filters",
      "where": "Step 2: lead list, line 74",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Christian says a keyword search also brings unrelated industries, such as a trucking firm and a financial services firm [04:34, 04:37, 04:38]",
-     "quote": "a keyword search also brings unrelated industries, such as a trucking firm and a financial services firm",
-     "where": "Step 2: lead list, line 75",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -2136,7 +1754,7 @@
     {
      "type": "example",
      "interest": "unknown",
-     "text": "Business consulting and information technology were added as industries [05:14, 05:21, 05:25]",
+     "text": "Business consulting and information technology were added as industries, after which the list held 92,000 people [05:14, 05:21, 05:25, 05:32]",
      "quote": "Industries added: business consulting and information technology.",
      "where": "Step 2: lead list, line 81",
      "source": "N_HAfuyMlpM"
@@ -2148,14 +1766,6 @@
      "text": "Christian says information technology means software firms, which he expects to include good leads [05:25, 05:26]",
      "quote": "information technology means software firms, which he expects to include good leads",
      "where": "Step 2: lead list, line 82",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "After adding industries the list held 92,000 people [05:32]",
-     "quote": "Result after industries: 92,000 people.",
-     "where": "Step 2: lead list, line 83",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -2213,40 +1823,24 @@
     {
      "type": "tool",
      "interest": "unknown",
-     "text": "The list is exported with the blue download leads button, entering 4652 to take the whole list, then confirming [06:24, 06:29, 06:33]",
+     "text": "The list is exported with the blue download leads button, entering 4652 to take the whole list, then confirming, which gave a final list of about 4,600 people ready for a campaign [06:24, 06:29, 06:33, 06:43]",
      "quote": "Export: blue download leads button at top right, enter 4652 to take the whole list, confirm and export.",
      "where": "Step 2: lead list, line 91",
      "source": "N_HAfuyMlpM"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The final list held about 4,600 people ready for a campaign [06:43]",
-     "quote": "Result: about 4,600 people ready for a campaign.",
-     "where": "Step 2: lead list, line 93",
-     "source": "N_HAfuyMlpM"
-    },
-    {
      "type": "tool",
      "interest": "unknown",
-     "text": "Phone numbers can be pulled from the same lead list for cold calling [12:34, 12:39]",
+     "text": "Phone numbers can be pulled from the same lead list for cold calling; in ListKit a phone number costs 3 credits and an email 1 credit [12:34, 12:39, 12:41, 12:42]",
      "quote": "Phone numbers can be pulled from the same list for cold calling.",
      "where": "Side topics, line 150",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "In ListKit a phone number costs 3 credits and an email 1 credit [12:39, 12:41, 12:42]",
-     "quote": "A phone number costs 3 credits and an email 1 credit.",
-     "where": "Side topics, line 151",
      "source": "N_HAfuyMlpM"
     },
     {
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "In the Queued state, a script checks the CRM block list of customers, open deals and do not contact before any spend. [03:30, 03:32, 03:35, 03:37]",
+     "text": "In the Queued state, a script checks the CRM block list of customers, open deals and do not contact before any spend, and accounts blocked by this check go to the Held state. [03:30, 03:32, 03:35, 03:37, 03:39]",
      "quote": "Script checks the CRM block list (customers, open deals, do not contact) before any spend",
      "where": "The account states, line 63",
      "source": "xcmKswWJSY0"
@@ -2255,27 +1849,9 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "Accounts blocked by the CRM check go to the Held state. [03:39]",
-     "quote": "Blocked accounts go here",
-     "where": "The account states, line 64",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "In the Find contacts state, contacts are found for scored accounts. [04:28]",
+     "text": "In the Find contacts state, contacts are found for scored accounts; accounts with too few contacts go to Contacts exhausted and are rechecked every 60 days, hoping for a fitting new hire. [04:28, 04:30, 04:34, 04:36]",
      "quote": "Contacts are found from here",
      "where": "The account states, line 71",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "Accounts with too few contacts go to Contacts exhausted and are rechecked every 60 days, hoping for a fitting new hire. [04:30, 04:34, 04:36]",
-     "quote": "Too few contacts found; rechecked every 60 days, hoping for a fitting new hire",
-     "where": "The account states, line 72",
      "source": "xcmKswWJSY0"
     }
    ],
@@ -2427,7 +2003,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "Daniel's main target is coaches and consultants making at least $30,000 a month [02:47, 02:48, 02:50]",
+     "text": "Daniel's main target is coaches and consultants making at least $30,000 a month, but revenue cannot be filtered, so the list gets as close to the target as it can [02:47, 02:48, 02:50, 02:52, 02:53]",
      "quote": "main target is coaches and consultants making at least $30,000 a month",
      "where": "Step 2: lead list, line 55",
      "source": "N_HAfuyMlpM"
@@ -2598,7 +2174,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "His third use of Claude Code is a sub agent hack for ICP filtering and personalised lines. [00:00:29, 00:00:31]",
+     "text": "His old way of running AI fit checks on a company description, keyword or contact went through their OpenAI key, a prompt and a direct call; his third use of Claude Code, a sub agent hack he calls one of his favourite ICP filtering hacks, now uses Sonnet sub agents inside Claude Code for ICP filtering and personalised lines, skipping direct API calls. [00:00:29, 00:00:31, 00:06:39, 00:06:45, 00:06:49, 00:06:58, 00:07:03, 00:07:07, 00:08:38, 00:08:40]",
      "quote": "a sub agent hack for ICP filtering and personalised lines.",
      "where": "Position, line 15",
      "source": "RLHzU2_Xl5g"
@@ -2607,36 +2183,9 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "Claude Code differs from a chatbot because ChatGPT or Claude in the browser only answer questions, maybe with a web search. [00:00:52, 00:00:58, 00:01:00]",
+     "text": "Claude Code differs from a chatbot because ChatGPT or Claude in the browser only answer questions, maybe with a web search, while Claude Code can reach files on your computer, makes tool calls and API requests between two pieces of software, and stores data so an SOP written once keeps being used. [00:00:52, 00:00:58, 00:01:00, 00:01:07, 00:01:14, 00:01:17, 00:01:18, 00:01:20, 00:01:23, 00:01:25]",
      "quote": "ChatGPT or Claude in the browser only answer questions, maybe with a web search.",
      "where": "Position, line 17",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "Claude Code can reach files on your computer, which a chat window cannot. [00:01:07, 00:01:14, 00:01:17]",
-     "quote": "Claude Code reaches files on your computer, which a chat window cannot.",
-     "where": "Position, line 18",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "Claude Code makes tool calls and API requests between two pieces of software. [00:01:18, 00:01:20]",
-     "quote": "Claude Code makes tool calls and API requests between two pieces of software.",
-     "where": "Position, line 19",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "Claude Code stores data, so an SOP written once keeps being used. [00:01:23, 00:01:25]",
-     "quote": "Claude Code stores data, so an SOP written once keeps being used.",
-     "where": "Position, line 20",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -2652,36 +2201,9 @@
      "type": "claim",
      "kind": "advice",
      "interest": "unknown",
-     "text": "To install Claude Code, go to code.claude.com and pick terminal or desktop. [00:01:42, 00:01:46]",
+     "text": "To install Claude Code, go to code.claude.com and pick terminal or desktop; first-time users should probably avoid the VS Code and JetBrains options, and for terminal setup, which he uses himself, paste the command shown on the site into your terminal and it is ready. [00:01:42, 00:01:46, 00:01:49, 00:01:52, 00:01:53, 00:01:55]",
      "quote": "Go to code.claude.com and pick terminal or desktop.",
      "where": "Setup, line 25",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "unknown",
-     "text": "First-time Claude Code users should probably avoid the VS Code and JetBrains options. [00:01:49]",
-     "quote": "First-time users should probably avoid the VS Code and JetBrains options.",
-     "where": "Setup, line 26",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "He uses Claude Code in the terminal himself. [00:01:52]",
-     "quote": "He uses the terminal himself.",
-     "where": "Setup, line 27",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "unknown",
-     "text": "For terminal setup, paste the command shown on the Claude Code site into your terminal and it is ready. [00:01:53, 00:01:55]",
-     "quote": "paste the command shown on screen into your terminal and it is ready.",
-     "where": "Setup, line 28",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -2706,18 +2228,9 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "A Claude Code skill file is just a text file loaded into Claude Code that holds a workflow's steps. [00:02:26, 00:02:28, 00:02:35]",
+     "text": "A Claude Code skill file is just a text file loaded into Claude Code that holds a workflow's steps, rules, boundaries and guidelines, so you stop repeating the steps every time. [00:02:26, 00:02:28, 00:02:35, 00:02:40, 00:02:43]",
      "quote": "A skill file is just a text file loaded into Claude Code that holds a workflow's steps.",
      "where": "Use 1: skills, line 33",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "A skill holds the rules, boundaries and guidelines, so you stop repeating the steps every time. [00:02:40, 00:02:43]",
-     "quote": "It holds the rules, boundaries and guidelines, so you stop repeating the steps every time.",
-     "where": "Use 1: skills, line 34",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -2741,7 +2254,7 @@
     {
      "type": "tool",
      "interest": "unknown",
-     "text": "His cold outbound skills repository is still being built and currently holds four main skills. [00:03:19, 00:03:22]",
+     "text": "His own cold outbound skills repository, linked in the description (github.com/growthenginenowoslawski/coldoutboundskills), is still being built and currently holds four main skills. [00:03:19, 00:03:22]",
      "quote": "He is still building it up; it currently holds four main skills.",
      "where": "His repository: cold outbound skills, line 39",
      "source": "RLHzU2_Xl5g"
@@ -2765,64 +2278,11 @@
     },
     {
      "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "Claude Code asks questions back before building a list, which he likes. [00:05:01]",
-     "quote": "It asks questions back, which he likes.",
-     "where": "Use 2: list building and enrichment by voice, line 61",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
      "kind": "opinion",
      "interest": "unknown",
      "text": "His favourite part of voice control over Claude Code is cleaning up the data as well. [00:05:35, 00:05:37]",
      "quote": "His favourite part of voice control is cleaning up the data as well.",
      "where": "Use 2: list building and enrichment by voice, line 65",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "His old way of running AI fit checks on a company description, keyword or contact went through their OpenAI key, a prompt and a direct call. [00:06:39, 00:06:45, 00:06:49]",
-     "quote": "AI fit checks on a company description, keyword or contact went through their OpenAI key, a prompt and a direct call.",
-     "where": "Use 3: Sonnet sub agents instead of API calls, line 77",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "His new way uses Sonnet sub agents inside Claude Code for ICP filtering and personalised lines, skipping direct API calls. [00:06:58, 00:07:03, 00:07:07]",
-     "quote": "Sonnet sub agents inside Claude Code do the ICP filtering and personalised lines, skipping direct API calls.",
-     "where": "Use 3: Sonnet sub agents instead of API calls, line 78",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "He says the $200 a month Claude plan gives a lot of extra usage, which is why he uses sub agents. [00:06:54, 00:06:56]",
-     "quote": "he says the $200 a month plan gives a lot of extra usage.",
-     "where": "Use 3: Sonnet sub agents instead of API calls, line 79",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "Sub agent work runs inside his plan usage, with no extra token costs or other charges. [00:07:24, 00:07:41, 00:07:43]",
-     "quote": "the work runs inside his plan usage, with no extra token costs or other charges.",
-     "where": "Use 3: Sonnet sub agents instead of API calls, line 80",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "His sub agent prompt is roughly: prove they are a SaaS company, and use a Sonnet sub agent. [00:07:09, 00:07:12]",
-     "quote": "His prompt is roughly: prove they are a SaaS company, and use a Sonnet sub agent.",
-     "where": "Use 3: Sonnet sub agents instead of API calls, line 81",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -2835,35 +2295,19 @@
      "source": "RLHzU2_Xl5g"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "On screen Claude Code classifies companies in batches, such as batch one and batch two as SaaS, by spinning up Sonnet agents. [00:07:32, 00:07:34, 00:07:36]",
-     "quote": "On screen it classifies in batches, such as batch one and batch two as SaaS, by spinning up Sonnet agents.",
-     "where": "Use 3: Sonnet sub agents instead of API calls, line 83",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
      "type": "claim",
-     "kind": "opinion",
+     "kind": "product",
      "interest": "unknown",
-     "text": "He calls Sonnet sub agents one of his favourite ICP filtering hacks. [00:08:38, 00:08:40]",
-     "quote": "He calls it one of his favourite ICP filtering hacks.",
-     "where": "Use 3: Sonnet sub agents instead of API calls, line 84",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "The cold outbound skills repository is his own and is linked in the description (github.com/growthenginenowoslawski/coldoutboundskills). [00:03:19]",
-     "quote": "The cold outbound skills repository is his own, linked in the description",
-     "where": "Side topics, line 114",
+     "text": "He says the $200 a month Claude plan gives a lot of extra usage, which is why he uses sub agents, since sub agent work runs inside his plan usage with no extra token costs or other charges. [00:06:54, 00:06:56, 00:07:24, 00:07:41, 00:07:43]",
+     "quote": "he says the $200 a month plan gives a lot of extra usage.",
+     "where": "Use 3: Sonnet sub agents instead of API calls, line 79",
      "source": "RLHzU2_Xl5g"
     },
     {
      "type": "claim",
      "kind": "product",
      "interest": "Clay",
-     "text": "Clay is now a connector inside Claude, so users can chat with Claude to run enrichments and other actions in their Clay account [00:32, 00:39, 00:46]",
+     "text": "Clay is now a connector inside Claude, so users can chat with Claude to run enrichments and other actions in their Clay account. It works like an MCP: you ask in a chat window and Clay carries out the task. [00:32, 00:39, 00:46, 00:52, 00:57, 01:02]",
      "quote": "Clay is now a connector inside Claude",
      "where": "Position, line 11",
      "source": "ko1iHUuk3vA"
@@ -2872,7 +2316,7 @@
      "type": "claim",
      "kind": "opinion",
      "interest": "unknown",
-     "text": "The Clay in Claude news matters less to someone running GTM for B2B companies than to salespeople such as SDRs [00:06, 00:10, 00:19]",
+     "text": "The Clay in Claude news matters less to someone running GTM for B2B companies than to salespeople such as SDRs, and it is not a big update for GTM agencies. [00:06, 00:10, 00:19, 07:44, 07:47]",
      "quote": "the news matters less to him, as someone running GTM for B2B companies",
      "where": "Position, line 12",
      "source": "ko1iHUuk3vA"
@@ -2888,29 +2332,11 @@
     },
     {
      "type": "claim",
-     "kind": "product",
-     "interest": "Clay",
-     "text": "Clay in Claude works like an MCP: you ask in a chat window and Clay carries out the task [00:52, 00:57, 01:02]",
-     "quote": "you ask in a chat window and Clay carries out the task",
-     "where": "Position, line 14",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
      "kind": "opinion",
      "interest": "Clay",
-     "text": "The chain of research, contact and email is the top use case of Clay in Claude for salespeople [07:38, 07:42]",
+     "text": "The chain of research, contact and email is the top use case of Clay in Claude for salespeople, and he calls the finished chain of research, contact, email and address a complete sequence. [07:20, 07:22, 07:25, 07:28, 07:38, 07:42]",
      "quote": "the demo chain of research, contact and email as the top use case for salespeople",
      "where": "Position, line 15",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "opinion",
-     "interest": "unknown",
-     "text": "Clay in Claude is not a big update for GTM agencies [07:44, 07:47]",
-     "quote": "it is not a big update for GTM agencies",
-     "where": "Position, line 16",
      "source": "ko1iHUuk3vA"
     },
     {
@@ -2942,98 +2368,26 @@
     },
     {
      "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "Clay in Claude is not perfect: one request had to be run again [04:50, 04:53]",
-     "quote": "He admits it is not perfect after having to run one request again.",
-     "where": "Position, line 20",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
      "kind": "method",
      "interest": "Clay",
-     "text": "Add Clay as a connector tool in Claude through the connector directory [03:26, 03:28]",
+     "text": "To use Clay in Claude, use Claude.ai on a Pro or Team plan, add Clay as a connector tool through the connector directory (enable the Clay MCP integration), enable Clay in the Claude chat before running a request, allow Clay to act when Claude asks for permission, then use Clay commands in chats. A full setup guide is at https://www.clay.com/blog/clay-in-claude. [03:26, 03:28, 03:30, 03:33, 03:36, 04:43, description]",
      "quote": "Add Clay as a connector tool in Claude through the connector directory.",
      "where": "Actions, line 23",
      "source": "ko1iHUuk3vA"
     },
     {
      "type": "claim",
-     "kind": "method",
+     "kind": "result",
      "interest": "Clay",
-     "text": "Enable Clay in the Claude chat before running a request [03:30, 03:33]",
-     "quote": "Enable Clay in the chat before running a request.",
-     "where": "Actions, line 24",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "Clay",
-     "text": "Allow Clay to act when Claude asks for permission [03:36, 04:43]",
-     "quote": "Allow Clay to act when Claude asks for permission.",
-     "where": "Actions, line 25",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "Clay",
-     "text": "To use Clay in Claude, use Claude.ai on a Pro or Team plan [description]",
-     "quote": "use Claude.ai on a Pro or Team plan",
-     "where": "Actions, line 26",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "Clay",
-     "text": "Enable the Clay MCP integration in Claude, then use Clay commands in chats [description]",
-     "quote": "enable the Clay MCP integration, then use Clay commands in chats",
-     "where": "Actions, line 27",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "Clay",
-     "text": "A full setup guide for Clay in Claude is at https://www.clay.com/blog/clay-in-claude [description]",
-     "quote": "full guide at https://www.clay.com/blog/clay-in-claude",
-     "where": "Actions, line 28",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "Clay",
-     "text": "He calls the finished chain of research, contact, email and address a complete sequence [07:20, 07:22, 07:25, 07:28]",
-     "quote": "He calls the finished chain a complete sequence: research, contact, email, address.",
-     "where": "Demo: from research to email, line 59",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "Clay",
-     "text": "Clay in Claude goes from research to a ready-to-send email in under 3 minutes [description]",
+     "text": "The research to ready-to-send email workflow took 15 to 20 minutes before Clay in Claude and now takes 2 to 3, under 3 minutes. [description]",
      "quote": "research to a ready-to-send email in under 3 minutes",
      "where": "Demo: from research to email, line 61",
      "source": "ko1iHUuk3vA"
     },
     {
-     "type": "claim",
-     "kind": "result",
-     "interest": "Clay",
-     "text": "The research to email workflow took 15 to 20 minutes before Clay in Claude and now takes 2 to 3 [description]",
-     "quote": "the old workflow took 15 to 20 minutes and now takes 2 to 3",
-     "where": "Demo: from research to email, line 62",
-     "source": "ko1iHUuk3vA"
-    },
-    {
      "type": "tool",
      "interest": "unknown",
-     "text": "The sequence was created and then generated with the ListKit AI script writer [06:57, 06:59, 07:00]",
+     "text": "The sequence was created and then generated with the ListKit AI script writer, entering the offer as a done-for-you YouTube service posting one video a week, the audience as coaches, and the call to action types video, sample work and demorial, name not checked [06:57, 06:59, 07:00, 07:04, 07:07, 07:49, 07:50, 07:53, 07:55, 07:57]",
      "quote": "Create sequence, then generate with the AI script writer.",
      "where": "Step 3: email copy, line 98",
      "source": "N_HAfuyMlpM"
@@ -3131,7 +2485,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "Claude Code setup step 3: create an environment file that stores the API keys for your whole stack [03:27, 03:29]",
+     "text": "Claude Code setup steps 3 and 4: create an environment file that stores the API keys for your whole stack and a Claude.md file telling Claude to add every new API key to the environment file so keys build up for reuse. Cody Schneider asks Claude itself to create both files with the spoken prompt: make an environment file in this directory, add a Claude.md file, and send any API key received into the environment file for later use, explaining that \"directory\" means folder [03:27, 03:29, 03:33, 03:38, 03:42, 04:17, 04:20, 04:25, 04:44, 04:49, 04:53, 05:00]",
      "quote": "Create an environment file that stores the API keys for your whole stack.",
      "where": "Setup, line 35",
      "source": "paF4J941uqg"
@@ -3140,16 +2494,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "Claude Code setup step 4: create a Claude.md file telling Claude to add every new API key to the environment file so keys build up for reuse [03:33, 03:38, 03:42]",
-     "quote": "Create a Claude.md file telling Claude to add every new API key to the environment file, so keys build up and can be reused.",
-     "where": "Setup, line 36",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "Cody Schneider works in the terminal rather than the desktop app so he can keep several windows open and switch between them [03:45, 03:47, 03:49]",
+     "text": "Cody Schneider works in the terminal rather than the desktop app so he can keep several windows open and switch between them, running about five terminals at once and switching between agents [03:45, 03:47, 03:49, 05:18, 05:21, 05:25]",
      "quote": "He works in the terminal rather than the desktop app, so he can keep several windows open and switch between them.",
      "where": "Setup, line 38",
      "source": "paF4J941uqg"
@@ -3158,27 +2503,9 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "To start Claude Code in the terminal, open a terminal, move into the folder with cd documents/demo and type claude [03:56, 04:02, 04:12]",
+     "text": "To start Claude Code in the terminal, open a terminal, move into the folder with cd documents/demo and type claude; Cody Schneider explains that cd is a bash command for moving into a folder [03:56, 04:02, 04:07, 04:12]",
      "quote": "Terminal steps: open a terminal, move into the folder with cd documents/demo, type claude.",
      "where": "Setup, line 39",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Cody Schneider explains that cd is a bash command for moving into a folder [04:07]",
-     "quote": "cd is a bash command for moving into a folder.",
-     "where": "Setup, line 40",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "Cody Schneider asks Claude itself to create the environment and Claude.md files, with the instruction to log every new API key [04:17, 04:20, 04:25]",
-     "quote": "He asks Claude itself to create both files, with the instruction to log every new API key.",
-     "where": "Setup, line 41",
      "source": "paF4J941uqg"
     },
     {
@@ -3190,38 +2517,12 @@
      "source": "paF4J941uqg"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "Setup prompt Cody Schneider speaks: make an environment file in this directory, add a Claude.md file, and send any API key received into the environment file for later use [04:44, 04:53, 05:00]",
-     "quote": "Spoken prompt: make an environment file in this directory, add a Claude.md file, and instruct that any API key received goes into the environment file for later use.",
-     "where": "Setup, line 43",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Cody Schneider explains that \"directory\" means folder [04:49]",
-     "quote": "\"Directory\" means folder.",
-     "where": "Setup, line 44",
-     "source": "paF4J941uqg"
-    },
-    {
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
      "text": "Cody Schneider says the folder, environment file and Claude.md file are all the setup needed [05:11, 05:14]",
      "quote": "That is all the setup needed.",
      "where": "Setup, line 45",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "Cody Schneider runs about five terminals at once and switches between agents [05:18, 05:21, 05:25]",
-     "quote": "He then runs about five terminals at once and switches between agents.",
-     "where": "Setup, line 46",
      "source": "paF4J941uqg"
     },
     {
@@ -3254,36 +2555,18 @@
      "type": "claim",
      "kind": "method",
      "interest": "Deepline",
-     "text": "Claude and Deepline's infrastructure built the outbound system from the Claude artifact. [02:26, 02:29, 02:31]",
+     "text": "He pointed Deepline at his spec, and Claude and Deepline's infrastructure built the outbound system from the Claude artifact. [02:26, 02:29, 02:31, 02:41, 02:43]",
      "quote": "Claude and Deepline's infrastructure built it from there",
      "where": "How it was built, line 46",
      "source": "xcmKswWJSY0"
     },
     {
      "type": "claim",
-     "kind": "method",
-     "interest": "Deepline",
-     "text": "He pointed Deepline at his spec to build the system. [02:41, 02:43]",
-     "quote": "he pointed Deepline at his spec",
-     "where": "How it was built, line 47",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
      "kind": "result",
      "interest": "Deepline",
-     "text": "Deepline's first pass produced 80% of the database structure in one shot. [02:45, 02:47]",
+     "text": "Deepline's first pass produced 80% of the database structure in one shot and wired 50% of the states. [02:45, 02:47, 02:50]",
      "quote": "first pass produced 80% of the database structure in one shot",
      "where": "How it was built, line 48",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "result",
-     "interest": "Deepline",
-     "text": "Deepline's first pass wired 50% of the states. [02:47, 02:50]",
-     "quote": "first pass wired 50% of the states",
-     "where": "How it was built, line 49",
      "source": "xcmKswWJSY0"
     },
     {
@@ -3299,18 +2582,9 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "Adding a vendor or signal takes an API key and a prompt holding the context of every other state. [07:05, 07:09, 07:13]",
+     "text": "Adding a vendor or signal takes an API key and a prompt holding the context of every other state, and a vendor or signal added this way fits the system almost perfectly every time. [07:05, 07:09, 07:13, 07:15, 07:17]",
      "quote": "adding a vendor or signal takes an API key and a prompt holding the context of every other state",
      "where": "Where it stands, line 102",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "result",
-     "interest": "unknown",
-     "text": "A vendor or signal added this way fits the system almost perfectly every time. [07:15, 07:17]",
-     "quote": "the result fits the system almost perfectly every time",
-     "where": "Where it stands, line 103",
      "source": "xcmKswWJSY0"
     }
    ],
@@ -3422,6 +2696,26 @@
       "where": "His repository: cold outbound skills, line 44"
      }
     ],
+    "cold email copy": [
+     {
+      "source": "RLHzU2_Xl5g",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "cold email copy",
+      "reason": "Claude was used to build the copy grader by predicting campaign success from copy.",
+      "quote": "Claude predicted a campaign's success from job titles and copy, checked the real result, and adjusted its guesses.",
+      "where": "His repository: cold outbound skills, line 51"
+     },
+     {
+      "source": "N_HAfuyMlpM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "cold email copy",
+      "reason": "The email scripts were written with the AI script writer.",
+      "quote": "scripts were written with AI in three minutes with few changes",
+      "where": "Step 3: email copy, line 125"
+     }
+    ],
     "personalization": [
      {
       "source": "RLHzU2_Xl5g",
@@ -3442,26 +2736,6 @@
       "reason": "Claude Code runs the auto research loop repeatedly on its own.",
       "quote": "the gain is Claude Code running it repeatedly on its own.",
       "where": "Use 4: auto research, line 90"
-     }
-    ],
-    "cold email copy": [
-     {
-      "source": "RLHzU2_Xl5g",
-      "type": "tool-for",
-      "from": "ai assistants in outbound",
-      "to": "cold email copy",
-      "reason": "Claude was used to build the copy grader by predicting campaign success from copy.",
-      "quote": "Claude predicted a campaign's success from job titles and copy, checked the real result, and adjusted its guesses.",
-      "where": "His repository: cold outbound skills, line 51"
-     },
-     {
-      "source": "N_HAfuyMlpM",
-      "type": "tool-for",
-      "from": "ai assistants in outbound",
-      "to": "cold email copy",
-      "reason": "The email scripts were written with the AI script writer.",
-      "quote": "scripts were written with AI in three minutes with few changes",
-      "where": "Step 3: email copy, line 125"
      }
     ],
     "data enrichment": [
@@ -3937,27 +3211,9 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "The copy grader was trained by having Claude predict a campaign's success from job titles and copy, check the real result and adjust its guesses. [00:03:31, 00:03:35, 00:03:41]",
+     "text": "The copy grader was trained by having Claude predict a campaign's success from job titles and copy, check the real result and adjust its guesses, which he says ran more than a thousand times, so that it now knows what makes a campaign succeed. [00:03:31, 00:03:35, 00:03:41, 00:03:45, 00:03:48]",
      "quote": "Claude predicted a campaign's success from job titles and copy, checked the real result, and adjusted its guesses.",
      "where": "His repository: cold outbound skills, line 51",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "He says the copy grader training ran more than a thousand times. [00:03:45]",
-     "quote": "He says it ran this more than a thousand times.",
-     "where": "His repository: cold outbound skills, line 52",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "He says the copy grader now knows what makes a campaign succeed. [00:03:48]",
-     "quote": "He says it now knows what makes a campaign succeed.",
-     "where": "His repository: cold outbound skills, line 53",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -4037,22 +3293,6 @@
      "source": "N_HAfuyMlpM"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The audience entered in the script writer was coaches [07:49, 07:50]",
-     "quote": "Audience entered: coaches.",
-     "where": "Step 3: email copy, line 104",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The call to action types picked were video, sample work and demorial, name not checked [07:53, 07:55, 07:57]",
-     "quote": "Call to action types picked: video, sample work and \"demorial\" (name not checked).",
-     "where": "Step 3: email copy, line 105",
-     "source": "N_HAfuyMlpM"
-    },
-    {
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
@@ -4065,36 +3305,18 @@
      "type": "claim",
      "kind": "advice",
      "interest": "unknown",
-     "text": "Christian says to put just YouTube videos posted for you as the industry language [08:11, 08:13]",
+     "text": "Christian says to put just YouTube videos posted for you as the industry language, as no special industry language is needed for YouTube [08:11, 08:13, 08:15, 08:16, 08:17]",
      "quote": "for industry language, just put YouTube videos posted for you",
      "where": "Step 3: email copy, line 107",
      "source": "N_HAfuyMlpM"
     },
     {
      "type": "claim",
-     "kind": "opinion",
-     "interest": "unknown",
-     "text": "Christian says no special industry language is needed for YouTube [08:15, 08:16, 08:17]",
-     "quote": "no special industry language is needed for YouTube",
-     "where": "Step 3: email copy, line 108",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
      "kind": "unknown",
      "interest": "unknown",
-     "text": "Christian says writing an email sequence by hand takes 15 to 30 minutes or more [08:39, 08:42]",
+     "text": "Christian says writing an email sequence by hand takes 15 to 30 minutes or more, 20 minutes for him as an expert and longer for a beginner [08:39, 08:42, 08:44, 08:46]",
      "quote": "writing it by hand takes 15 to 30 minutes or more",
      "where": "Step 3: email copy, line 113",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "Christian says writing a sequence takes him 20 minutes as an expert, and a beginner longer [08:44, 08:46]",
-     "quote": "it takes him 20 minutes as an expert, and a beginner longer",
-     "where": "Step 3: email copy, line 114",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -4130,14 +3352,6 @@
      "text": "Daniel says his agency does send thumbnails and people love them [09:00, 09:02]",
      "quote": "they do send thumbnails and people love them",
      "where": "Step 3: email copy, line 118",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "Email variant 2 has a separate Loom call to action [09:06, 09:09]",
-     "quote": "Variant 2 has a separate Loom call to action.",
-     "where": "Step 3: email copy, line 119",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -4458,29 +3672,12 @@
      "source": "t2G1N1pS_dY"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The offer entered was a done-for-you YouTube service posting one video a week [07:04, 07:07]",
-     "quote": "Offer entered: done-for-you YouTube service posting one video a week.",
-     "where": "Step 3: email copy, line 99",
-     "source": "N_HAfuyMlpM"
-    },
-    {
      "type": "claim",
      "kind": "method",
      "interest": "Daniel's YouTube agency",
-     "text": "Daniel's front-end offer is a strategy document with four video ideas and scripts [07:23, 07:27, 07:29]",
+     "text": "Daniel's front-end offer is a strategy document with four video ideas and scripts, which he says his agency makes well with AI [07:23, 07:27, 07:29, 07:44, 07:46]",
      "quote": "his front-end offer is a strategy document with four video ideas and scripts",
      "where": "Step 3: email copy, line 101",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "Daniel's YouTube agency",
-     "text": "Daniel says his agency makes these strategy documents well with AI [07:44, 07:46]",
-     "quote": "they make these documents well with AI",
-     "where": "Step 3: email copy, line 102",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -4749,20 +3946,20 @@
     },
     {
      "type": "claim",
+     "kind": "product",
+     "interest": "Auto research installation",
+     "text": "His agency installs auto research for customers as a service, and it is what the agency is working on most right now for customers. [00:08:49, 00:08:50, 00:11:23]",
+     "quote": "His agency installs auto research for customers as a service.",
+     "where": "Side topics, line 116",
+     "source": "RLHzU2_Xl5g"
+    },
+    {
+     "type": "claim",
      "kind": "result",
      "interest": "Growth Engine X",
      "text": "He runs an outbound agency, Growth Engine X per the description, which says it sends 8,000,000 emails a month for clients. [00:06:34]",
      "quote": "He runs an outbound agency, Growth Engine X per the description, which says it sends 8,000,000 emails a month for clients.",
      "where": "Side topics, line 115",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "Auto research installation",
-     "text": "His agency installs auto research for customers as a service. [00:08:49, 00:11:23]",
-     "quote": "His agency installs auto research for customers as a service.",
-     "where": "Side topics, line 116",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -4803,7 +4000,7 @@
      "type": "claim",
      "kind": "product",
      "interest": "Done-for-you outbound system",
-     "text": "He sells a done-for-you outbound system built by his team, booked through a free discovery call [description]",
+     "text": "He sells a done-for-you outbound system built by his team, booked through a free discovery call, and at the end of the video invites viewers to get in touch about putting this in place for their business. [08:22, 08:25, 08:27, description]",
      "quote": "He sells a done-for-you outbound system built by his team, booked through a free discovery call.",
      "where": "Side topics, line 79",
      "source": "ko1iHUuk3vA"
@@ -4815,15 +4012,6 @@
      "text": "His team books more than 1,500 sales calls a month for clients [description]",
      "quote": "his team books more than 1,500 sales calls a month for clients",
      "where": "Side topics, line 80",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "Done-for-you outbound system",
-     "text": "At the end of the video he invites viewers to get in touch about putting this in place for their business [08:22, 08:25, 08:27]",
-     "quote": "invites viewers to get in touch about putting this in place for their business",
-     "where": "Side topics, line 81",
      "source": "ko1iHUuk3vA"
     },
     {
@@ -4846,17 +4034,9 @@
      "type": "claim",
      "kind": "product",
      "interest": "ListKit",
-     "text": "The ListKit bundle includes domains, inboxes, leads, verification, sending, warm-up and the AI script writer [10:45, 10:46, 10:48]",
+     "text": "The ListKit bundle includes domains, inboxes, leads, verification, sending, warm-up and the AI script writer, and is priced at $597 a month, captions saying 5.97 a month [10:42, 10:45, 10:46, 10:48]",
      "quote": "Bundle includes domains, inboxes, leads, verification, sending, warm-up and the AI script writer.",
      "where": "Side topics, line 154",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "example",
-     "interest": "ListKit",
-     "text": "The ListKit bundle is priced at $597 a month, captions saying 5.97 a month [10:42]",
-     "quote": "Bundle price: $597 a month",
-     "where": "Side topics, line 155",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -5056,38 +4236,11 @@
    "items": [
     {
      "type": "claim",
-     "kind": "method",
+     "kind": "opinion",
      "interest": "unknown",
-     "text": "His fourth use of Claude Code is a new category of lead generation research, which he calls the most important of the four. [00:00:36, 00:00:43]",
+     "text": "His fourth use of Claude Code is auto research, a new category of lead generation research that he calls the most important of the four, the most game-changing part of Claude Code and the biggest change to lead generation in a long time. [00:00:36, 00:00:43, 00:08:44, 00:08:57, 00:11:38]",
      "quote": "a new category of lead generation research, which he calls the most important of the four.",
      "where": "Position, line 16",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "opinion",
-     "interest": "unknown",
-     "text": "He calls auto research the biggest change to lead generation in a long time. [00:11:38]",
-     "quote": "He calls auto research the biggest change to lead generation in a long time.",
-     "where": "Position, line 21",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "opinion",
-     "interest": "unknown",
-     "text": "He calls auto research the most game-changing part of Claude Code. [00:08:44, 00:08:57]",
-     "quote": "He calls it the most game-changing part of Claude Code.",
-     "where": "Use 4: auto research, line 87",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "Auto research installation",
-     "text": "Auto research is what his agency is working on most right now for customers. [00:08:49, 00:08:50]",
-     "quote": "It is what his agency is working on most right now for customers.",
-     "where": "Use 4: auto research, line 88",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -5111,7 +4264,7 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "You give auto research context on your business or an experiment, plus one number to optimise, such as positive response rate or reply rate. [00:09:20, 00:09:25, 00:09:30]",
+     "text": "The only input auto research needs is context up front on your business or an experiment, such as do not give services away free, plus rules on allowed experiments and one number to optimise, such as positive response rate or reply rate. [00:09:20, 00:09:25, 00:09:30, 00:10:12, 00:10:16, 00:10:18]",
      "quote": "You give it context on your business or an experiment, plus one number to optimise, such as positive response rate or reply rate.",
      "where": "Use 4: auto research, line 91",
      "source": "RLHzU2_Xl5g"
@@ -5129,7 +4282,7 @@
      "type": "claim",
      "kind": "product",
      "interest": "unknown",
-     "text": "Auto research keeps running experiments without you and improves the result over time. [00:09:43, 00:09:48, 00:09:50]",
+     "text": "Auto research connects to the sending tool, such as Smartlead or Instantly, changes the copy and the lead list, and keeps running experiments without you, improving the result over time. [00:09:43, 00:09:48, 00:09:50, 00:10:20, 00:10:22, 00:10:24, 00:10:26]",
      "quote": "It then keeps running experiments without you and improves the result over time.",
      "where": "Use 4: auto research, line 93",
      "source": "RLHzU2_Xl5g"
@@ -5141,24 +4294,6 @@
      "text": "He says auto research works for marketing because marketing is really just testing under a fancier name. [00:10:05, 00:10:07]",
      "quote": "marketing is really just testing under a fancier name.",
      "where": "Use 4: auto research, line 94",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "The only input auto research needs is context up front, such as do not give services away free, plus rules on allowed experiments. [00:10:12, 00:10:16, 00:10:18]",
-     "quote": "The only input is context up front, such as do not give services away free, plus rules on allowed experiments.",
-     "where": "Use 4: auto research, line 95",
-     "source": "RLHzU2_Xl5g"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "Auto research changes the copy and the lead list and runs the experiments for you. [00:10:24, 00:10:26]",
-     "quote": "It changes the copy and the lead list and runs the experiments for you.",
-     "where": "Use 4: auto research, line 97",
      "source": "RLHzU2_Xl5g"
     },
     {
@@ -5372,7 +4507,7 @@
      "type": "claim",
      "kind": "unknown",
      "interest": "unknown",
-     "text": "Cody Schneider asks viewers to subscribe to his YouTube channel [07:09, 12:48]",
+     "text": "Cody Schneider asks viewers to subscribe to his YouTube channel, post questions as comments and follow him on Twitter and LinkedIn [07:09, 12:48, 12:54, 12:56, 12:59, 13:01]",
      "quote": "He asks viewers to subscribe to his YouTube channel.",
      "where": "Side topics, line 96",
      "source": "paF4J941uqg"
@@ -5381,25 +4516,7 @@
      "type": "claim",
      "kind": "unknown",
      "interest": "unknown",
-     "text": "Cody Schneider asks viewers to post questions as comments [12:54, 12:56]",
-     "quote": "He asks viewers to post questions as comments.",
-     "where": "Side topics, line 97",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "unknown",
-     "interest": "unknown",
-     "text": "Cody Schneider asks viewers to follow him on Twitter and LinkedIn [12:59, 13:01]",
-     "quote": "He asks viewers to follow him on Twitter and LinkedIn.",
-     "where": "Side topics, line 98",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "unknown",
-     "interest": "unknown",
-     "text": "Tom Bonagura is a GTM engineer who works at Air.inc. [00:00, 00:02]",
+     "text": "Tom Bonagura is a GTM engineer who works at Air.inc, where he is the only GTM engineer and works with an intern. [00:00, 00:02, 09:13, 09:15]",
      "quote": "he is a GTM engineer; he works at Air.inc",
      "where": "Position, line 11",
      "source": "xcmKswWJSY0"
@@ -5420,15 +4537,6 @@
      "text": "Tom Bonagura calls himself very results-driven. [09:11]",
      "quote": "he calls himself very results-driven",
      "where": "Questions, line 117",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "unknown",
-     "interest": "unknown",
-     "text": "Tom Bonagura is the only GTM engineer at his company and works with an intern. [09:13, 09:15]",
-     "quote": "he is the only GTM engineer and works with an intern",
-     "where": "Questions, line 118",
      "source": "xcmKswWJSY0"
     },
     {
@@ -5478,20 +4586,12 @@
      "source": "ko1iHUuk3vA"
     },
     {
-     "type": "example",
-     "interest": "Clay",
-     "text": "Demo prompt: find the email address of the contact [07:11, 07:14, 07:18]",
-     "quote": "find the email address of the contact",
-     "where": "Demo: from research to email, line 57",
-     "source": "ko1iHUuk3vA"
-    },
-    {
      "type": "claim",
      "kind": "product",
      "interest": "Clay",
-     "text": "Clay in Claude returned the contact's email address, and he says it was correct [07:30, 07:34, 07:37]",
-     "quote": "the email address came back, and he says it was correct",
-     "where": "Demo: from research to email, line 58",
+     "text": "Asked with the demo prompt to find the email address of the contact, Clay in Claude returned it, and he says it was correct. [07:11, 07:14, 07:18, 07:30, 07:34, 07:37]",
+     "quote": "find the email address of the contact",
+     "where": "Demo: from research to email, line 57",
      "source": "ko1iHUuk3vA"
     },
     {
@@ -5559,51 +4659,19 @@
     },
     {
      "type": "example",
-     "interest": "unknown",
-     "text": "The demo target company is Strongest Group, where he says he works [03:09, 03:12, 03:14]",
+     "interest": "Clay",
+     "text": "Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14]",
      "quote": "Example company: Strongest Group, where he says he works.",
      "where": "Demo: from research to email, line 41",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "example",
-     "interest": "Clay",
-     "text": "Demo prompt: use Clay to find the 10 most recent hires at the company [03:03, 03:05, 03:09]",
-     "quote": "Prompt: use Clay to find the 10 most recent hires at the company.",
-     "where": "Demo: from research to email, line 43",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The recent hires request returned a list of people with joining dates [03:44, 03:47]",
-     "quote": "Result: a list of people with joining dates.",
-     "where": "Demo: from research to email, line 44",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "Some recent hires results were wrong: people listed as joining in January had moved into a new role instead [03:50, 03:53, 03:55, 04:00, 04:02]",
-     "quote": "were listed as joining in January but had moved into a new role instead",
-     "where": "Demo: from research to email, line 45",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "Other recent hires results were right, such as people who joined recently [04:05, 04:08]",
-     "quote": "Other results were right, such as Hari and Milan (names not checked), who joined recently",
-     "where": "Demo: from research to email, line 46",
      "source": "ko1iHUuk3vA"
     },
     {
      "type": "claim",
      "kind": "product",
      "interest": "unknown",
-     "text": "He rates the recent hires list from Clay in Claude as okay [04:12]",
-     "quote": "He rates the hires list as okay.",
-     "where": "Demo: from research to email, line 47",
+     "text": "The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12]",
+     "quote": "Result: a list of people with joining dates.",
+     "where": "Demo: from research to email, line 44",
      "source": "ko1iHUuk3vA"
     }
    ],
@@ -5669,6 +4737,15 @@
      "type": "claim",
      "kind": "product",
      "interest": "Clay",
+     "text": "Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00]",
+     "quote": "He ran the request a second time.",
+     "where": "Demo: from research to email, line 50",
+     "source": "ko1iHUuk3vA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
      "text": "Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27]",
      "quote": "Map the buyer, technical evaluators and users",
      "where": "Use cases from Clay's press release, line 37",
@@ -5701,61 +4778,12 @@
      "source": "ko1iHUuk3vA"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "He had to run the decision maker request a second time [04:50]",
-     "quote": "He ran the request a second time.",
-     "where": "Demo: from research to email, line 50",
-     "source": "ko1iHUuk3vA"
-    },
-    {
      "type": "claim",
      "kind": "product",
      "interest": "Clay",
-     "text": "The second run of the decision maker request worked, and fairly quickly [04:55, 05:00]",
-     "quote": "The second run worked, and fairly quickly.",
-     "where": "Demo: from research to email, line 51",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The decision maker search returned Toni Heiskanen with his LinkedIn profile [05:00, 05:03, 05:06]",
+     "text": "The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57]",
      "quote": "Result: Toni (Toni Heiskanen), with his LinkedIn profile.",
      "where": "Demo: from research to email, line 52",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The decision maker search returned Tommy, named as the CEO, also a good match [05:06, 05:08]",
-     "quote": "Result: Tommy (name not checked), named as the CEO, also a good match.",
-     "where": "Demo: from research to email, line 53",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The decision maker search missed the chief growth officer and co-founder, Tomi Tolonen [05:10, 05:13, 05:16]",
-     "quote": "Missing from the result: the chief growth officer and co-founder, Tomi Tolonen",
-     "where": "Demo: from research to email, line 54",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "Clay",
-     "text": "He rates the Clay in Claude decision maker search as a great job overall [05:16]",
-     "quote": "He rates the decision maker search as a great job overall.",
-     "where": "Demo: from research to email, line 55",
-     "source": "ko1iHUuk3vA"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO [05:08, 06:57]",
-     "quote": "Later he refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO.",
-     "where": "Demo: from research to email, line 60",
      "source": "ko1iHUuk3vA"
     }
    ],
@@ -5805,18 +4833,9 @@
      "type": "claim",
      "kind": "product",
      "interest": "ListKit",
-     "text": "Christian says ListKit removes the work of setting everything up yourself and makes launching very simple [10:22, 10:26]",
+     "text": "Christian says ListKit removes the work of setting everything up yourself and makes launching very simple, so any beginner agency owner or B2B company can launch a campaign this way [10:22, 10:26, 10:29, 10:31]",
      "quote": "ListKit removes the work of setting everything up yourself and makes launching very simple",
      "where": "Position, line 18",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "ListKit",
-     "text": "Christian says any beginner agency owner or B2B company can launch a campaign this way [10:29, 10:31]",
-     "quote": "any beginner agency owner or B2B company can launch a campaign this way",
-     "where": "Position, line 19",
      "source": "N_HAfuyMlpM"
     },
     {
@@ -5875,7 +4894,7 @@
      "type": "claim",
      "kind": "product",
      "interest": "ListKit",
-     "text": "Christian says other data tools need the list verified and the CSV formatted, and ListKit does this [06:36, 06:37, 06:39]",
+     "text": "Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00]",
      "quote": "other data tools need the list verified and the CSV formatted; he says ListKit does this",
      "where": "Step 2: lead list, line 92",
      "source": "N_HAfuyMlpM"
@@ -5884,27 +4903,9 @@
      "type": "claim",
      "kind": "product",
      "interest": "ListKit",
-     "text": "Christian says the list is already pulled and verified by launch time [10:14, 10:15]",
+     "text": "Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33]",
      "quote": "the list is already pulled and verified at this point",
      "where": "Step 4: launch, line 130",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "ListKit",
-     "text": "Christian says list verification takes a few minutes [11:30, 11:33]",
-     "quote": "list verification takes a few minutes",
-     "where": "Step 4: launch, line 131",
-     "source": "N_HAfuyMlpM"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "ListKit",
-     "text": "Christian says no CSVs, email checks or spreadsheet formatting are needed [11:57, 11:59, 12:00]",
-     "quote": "no CSVs, email checks or spreadsheet formatting are needed",
-     "where": "Step 4: launch, line 133",
      "source": "N_HAfuyMlpM"
     }
    ],
@@ -6006,18 +5007,9 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "Cody Schneider says in GTM engineering you supply ideas, Claude Code does the middle work and you polish the result [02:25, 02:32, 02:36]",
+     "text": "Cody Schneider says in GTM engineering you supply ideas, Claude Code does the middle work, meaning the keyboard and mouse tasks once done by hand, and you polish the result [02:25, 02:28, 02:32, 02:36]",
      "quote": "you supply ideas, Claude Code does the middle work, and you polish the result at the end.",
      "where": "Position, line 23",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Cody Schneider says the middle work Claude Code takes over is the keyboard and mouse tasks once done by hand [02:28]",
-     "quote": "Middle work means the keyboard and mouse tasks you used to do by hand.",
-     "where": "Position, line 24",
      "source": "paF4J941uqg"
     },
     {
@@ -6102,24 +5094,15 @@
     {
      "type": "tool",
      "interest": "unknown",
-     "text": "Versus keyword campaign step 2: prompt Claude to use the Keywords Everywhere API to find every \"Looker Studio versus\" and \"X versus Y\" keyword [05:50, 05:53, 05:58]",
+     "text": "Versus keyword campaign step 2: prompt Claude to use the Keywords Everywhere API to find every \"Looker Studio versus\" and \"X versus Y\" keyword; Cody Schneider says Claude knows the Keywords Everywhere API is available and researches how to find the keywords [05:50, 05:53, 05:58, 06:06, 06:09]",
      "quote": "use the Keywords Everywhere API to find every \"Looker Studio versus\" and \"X versus Y\" keyword.",
      "where": "Example: versus keyword campaign, line 50",
      "source": "paF4J941uqg"
     },
     {
-     "type": "claim",
-     "kind": "product",
-     "interest": "unknown",
-     "text": "Cody Schneider says Claude knows the Keywords Everywhere API is available and researches how to find the keywords [06:06, 06:09]",
-     "quote": "Claude knows the Keywords Everywhere API is available and researches how to find them.",
-     "where": "Example: versus keyword campaign, line 51",
-     "source": "paF4J941uqg"
-    },
-    {
      "type": "example",
      "interest": "unknown",
-     "text": "Versus keyword campaign step 5: Cody Schneider picks Looker Studio versus Metabase from the keyword results [07:13, 07:19]",
+     "text": "Versus keyword campaign step 5: Cody Schneider picks Looker Studio versus Metabase from the keyword results and finds it funny that Metabase has both keyword variations, shown on screen [07:13, 07:19, 07:55]",
      "quote": "Pick a keyword from the results: Looker Studio versus Metabase.",
      "where": "Example: versus keyword campaign, line 53",
      "source": "paF4J941uqg"
@@ -6128,7 +5111,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "Versus keyword campaign step 6: prompt Claude to write a 1,500-word blog post on the target keyword from source material he provides [07:27, 07:29, 07:36]",
+     "text": "Versus keyword campaign steps 6, 7 and 8: prompt Claude to write a 1,500-word blog post on the target keyword from source material he provides, namely the pages ranking on Google page one for the keyword, scraped and put in context before Claude writes the 1,500-word article. Cody Schneider uses page-one pages as sources because Google signals with current rankings what it sees as a good result [07:27, 07:29, 07:36, 07:39, 07:43, 07:47, 07:52, 08:00, 08:45, 08:48, 08:52]",
      "quote": "write a 1,500-word blog post on the target keyword, based on source material he will provide.",
      "where": "Example: versus keyword campaign, line 54",
      "source": "paF4J941uqg"
@@ -6137,25 +5120,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "Versus keyword campaign step 7: the source material is the pages ranking on Google page one for the keyword [07:39, 07:43]",
-     "quote": "Source material: the pages ranking on Google page one for that keyword.",
-     "where": "Example: versus keyword campaign, line 55",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "Versus keyword campaign step 8: put the scraped source material in context and have Claude write the 1,500-word article [08:45, 08:48, 08:52]",
-     "quote": "Put the scraped source material in context and have it write the 1,500-word article.",
-     "where": "Example: versus keyword campaign, line 56",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "Versus keyword campaign step 9: prompt Claude to publish the article to the blog through the Strapi API [09:55, 09:58]",
+     "text": "Versus keyword campaign step 9: prompt Claude to publish the article to the blog through the Strapi API; Cody Schneider uses Strapi as his CMS and says the same process works with Webflow, WordPress or any publishing platform [08:56, 09:00, 09:02, 09:55, 09:58]",
      "quote": "publish the article to the blog through the Strapi API.",
      "where": "Example: versus keyword campaign, line 57",
      "source": "paF4J941uqg"
@@ -6171,36 +5136,11 @@
     },
     {
      "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Cody Schneider uses page-one pages as sources because Google signals with current rankings what it sees as a good result [07:47, 07:52, 08:00]",
-     "quote": "Google signals with current rankings what it sees as a good result.",
-     "where": "Example: versus keyword campaign, line 60",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "example",
-     "interest": "unknown",
-     "text": "Cody Schneider finds it funny that Metabase has both keyword variations, shown on screen [07:55]",
-     "quote": "He finds it funny that Metabase has both variations",
-     "where": "Example: versus keyword campaign, line 61",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
      "kind": "result",
      "interest": "unknown",
      "text": "Cody Schneider says keyword research, writing and publishing the post took about 5 minutes in total [05:30, 05:37]",
      "quote": "Total time claimed for keyword research, writing and publishing: about 5 minutes.",
      "where": "Example: versus keyword campaign, line 62",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "tool",
-     "interest": "unknown",
-     "text": "Cody Schneider uses Strapi as his CMS and says the same process works with Webflow, WordPress or any publishing platform [08:56, 09:00, 09:02]",
-     "quote": "He uses Strapi as his CMS; the same process works with Webflow, WordPress or any publishing platform.",
-     "where": "Example: versus keyword campaign, line 63",
      "source": "paF4J941uqg"
     },
     {
@@ -6225,36 +5165,9 @@
      "type": "claim",
      "kind": "advice",
      "interest": "unknown",
-     "text": "For better content, have an AI interview you for about 30 minutes on the topic [08:11, 08:13, 08:15]",
+     "text": "For better content, have an AI interview you for about 30 minutes on the topic and use the transcript for your perspective, opinions and point of view, combining it with the scraped pages, your tone of voice and a style guide as source material. Cody Schneider says writing from these together gives the best output [08:11, 08:13, 08:15, 08:16, 08:18, 08:24, 08:26, 08:29, 08:31, 08:33, 08:34]",
      "quote": "Have an AI interview you for about 30 minutes on the topic.",
      "where": "Better content (described, not shown), line 68",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "unknown",
-     "text": "Use the AI interview transcript for your perspective, opinions and point of view in the content [08:16, 08:18]",
-     "quote": "Use the transcript for your perspective, opinions and point of view.",
-     "where": "Better content (described, not shown), line 69",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "unknown",
-     "text": "Combine the interview transcript with the scraped pages, your tone of voice and a style guide as source material [08:24, 08:26, 08:29, 08:31]",
-     "quote": "Combine it with the scraped pages, your tone of voice and a style guide as source material.",
-     "where": "Better content (described, not shown), line 70",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "advice",
-     "interest": "unknown",
-     "text": "Cody Schneider says writing from the transcript, scraped pages, tone of voice and style guide together gives the best output [08:33, 08:34]",
-     "quote": "Write from all of it; he says this gives the best output.",
-     "where": "Better content (described, not shown), line 71",
      "source": "paF4J941uqg"
     }
    ],
@@ -6317,7 +5230,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "Graphed",
-     "text": "In Graphed, Cody Schneider picks the Google Search Console data source and asks for a dashboard [10:27, 10:29, 10:33]",
+     "text": "In Graphed, Cody Schneider picks the Google Search Console data source and asks for a dashboard, and Graphed builds a line chart from the Search Console data [10:27, 10:29, 10:33, 10:34]",
      "quote": "In Graphed, he picks the Google Search Console data source and asks for a dashboard.",
      "where": "Tracking and improving, line 75",
      "source": "paF4J941uqg"
@@ -6326,33 +5239,15 @@
      "type": "claim",
      "kind": "product",
      "interest": "Graphed",
-     "text": "Graphed builds a line chart from the Search Console data [10:34]",
-     "quote": "It builds a line chart.",
-     "where": "Tracking and improving, line 76",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "claim",
-     "kind": "product",
-     "interest": "Graphed",
-     "text": "The Graphed dashboard filters by day, week or month [11:08, 11:10]",
+     "text": "The Graphed dashboard filters by day, week or month and can be shared with the team by link [11:08, 11:10, 11:11]",
      "quote": "The dashboard filters by day, week or month.",
      "where": "Tracking and improving, line 77",
      "source": "paF4J941uqg"
     },
     {
-     "type": "claim",
-     "kind": "product",
-     "interest": "Graphed",
-     "text": "The Graphed dashboard can be shared with the team by link [11:10, 11:11]",
-     "quote": "The dashboard can be shared with the team by link.",
-     "where": "Tracking and improving, line 78",
-     "source": "paF4J941uqg"
-    },
-    {
      "type": "example",
      "interest": "Graphed",
-     "text": "Dashboard prompt: add a scorecard of impressions for blog URLs containing \"versus\" [11:13, 11:16, 11:18]",
+     "text": "Dashboard prompts: add a scorecard of impressions for blog URLs containing \"versus\", add clicks to the chart, then move clicks to the right Y axis because they are much lower, keeping impressions on the left [11:13, 11:16, 11:18, 11:31, 11:34, 11:57, 12:00, 12:04]",
      "quote": "add a scorecard of impressions for blog URLs containing \"versus\".",
      "where": "Tracking and improving, line 79",
      "source": "paF4J941uqg"
@@ -6360,33 +5255,9 @@
     {
      "type": "example",
      "interest": "Graphed",
-     "text": "Dashboard prompt: add clicks to the chart [11:31, 11:34]",
-     "quote": "add clicks to the chart.",
-     "where": "Tracking and improving, line 80",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "example",
-     "interest": "Graphed",
-     "text": "Dashboard prompt: move clicks to the right Y axis because they are much lower, keeping impressions on the left [11:57, 12:00, 12:04]",
-     "quote": "move clicks to the right Y axis, since clicks are much lower; impressions stay on the left.",
-     "where": "Tracking and improving, line 81",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "example",
-     "interest": "Graphed",
-     "text": "Claude Code prompt: through the Graphed MCP, pull the top five versus pages from Google Search Console, find their related keywords and suggest optimisations [10:43, 10:45, 10:50, 10:55, 11:01]",
+     "text": "Claude Code prompt: through the Graphed MCP, pull the top five versus pages from Google Search Console, find their related keywords and suggest optimisations; the shorter version Cody Schneider sends asks for the top five versus articles, their Search Console keywords via the Graphed MCP, and optimisation insights from that data [10:43, 10:45, 10:50, 10:55, 11:01, 11:35, 11:38, 11:43, 11:49, 11:51]",
      "quote": "through the Graphed MCP, find the other versus articles, pull the top five versus pages from Google Search Console, find their related keywords and suggest optimisations from content and data.",
      "where": "Tracking and improving, line 82",
-     "source": "paF4J941uqg"
-    },
-    {
-     "type": "example",
-     "interest": "Graphed",
-     "text": "Shorter prompt Cody Schneider sends: top five versus articles, their Search Console keywords via the Graphed MCP, and optimisation insights from that data [11:35, 11:38, 11:43, 11:49, 11:51]",
-     "quote": "Shorter version he sends: top five versus articles, the Search Console keywords for each URL via the Graphed MCP, and optimisation insights from that keyword data.",
-     "where": "Tracking and improving, line 83",
      "source": "paF4J941uqg"
     },
     {
@@ -6465,7 +5336,7 @@
      "type": "claim",
      "kind": "advice",
      "interest": "unknown",
-     "text": "GTM systems should all be built as modular code. [00:09, 00:11]",
+     "text": "GTM systems should all be built as modular code, and modularity is the most important part of a code engine for outbound or other GTM work. Modularity is why he chose code over a no-code canvas. [00:09, 00:11, 05:57, 05:59, 06:01, 06:16, 06:18]",
      "quote": "main claim is that GTM systems should all be built as modular code",
      "where": "Position, line 13",
      "source": "xcmKswWJSY0"
@@ -6474,27 +5345,9 @@
      "type": "claim",
      "kind": "advice",
      "interest": "unknown",
-     "text": "His hypothesis is that outbound should run like a state machine. [00:55, 00:57, 00:59]",
+     "text": "His hypothesis is that outbound should run like a state machine, treated as a real engineering project, not no-code tools held together by prayer. His company bet on the state machine approach alongside him. [00:55, 00:57, 00:59, 01:01, 01:03, 01:04, 01:06]",
      "quote": "hypothesis is that outbound should run like a state machine",
      "where": "Position, line 14",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "He wanted outbound treated as a real engineering project, not no-code tools held together by prayer. [00:59, 01:01, 01:03]",
-     "quote": "he wanted outbound treated as a real engineering project, not no-code tools held together by prayer",
-     "where": "Position, line 15",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "His company bet on the state machine approach alongside him. [01:04, 01:06]",
-     "quote": "his company bet on this approach alongside him",
-     "where": "Position, line 16",
      "source": "xcmKswWJSY0"
     },
     {
@@ -6537,7 +5390,7 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "In no-code setups, a failed step often fails silently, with no Slack alert. [00:31, 00:33, 00:35]",
+     "text": "In no-code setups, a failed step often fails silently, with no Slack alert: in Clay-like tools, a flag or error in a cell often just stops the row, and most people using such tools have no alert telling them something went wrong. [00:31, 00:33, 00:35, 04:51, 04:53, 04:55, 04:58, 04:59, 05:01]",
      "quote": "a failed step often fails silently, with no Slack alert",
      "where": "The problem with no-code, line 27",
      "source": "xcmKswWJSY0"
@@ -6555,25 +5408,16 @@
      "type": "claim",
      "kind": "opinion",
      "interest": "unknown",
-     "text": "He was not proud of his earlier no-code setup. [00:39]",
+     "text": "He was not proud of his earlier no-code setup, because it was not modular and was not built to report breakage. [00:39, 00:42, 00:43]",
      "quote": "he was not proud of that setup",
      "where": "The problem with no-code, line 29",
      "source": "xcmKswWJSY0"
     },
     {
      "type": "claim",
-     "kind": "opinion",
-     "interest": "unknown",
-     "text": "His earlier no-code setup was not modular and was not built to report breakage. [00:39, 00:42, 00:43]",
-     "quote": "it was not modular and was not built to report breakage",
-     "where": "The problem with no-code, line 30",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "A state machine is like a package that is placed, shipped or delivered. [01:41, 01:45, 01:47]",
+     "text": "A state machine is like a package that is placed, shipped or delivered: the package always sits in exactly one state, never in two states or in none. [01:41, 01:45, 01:47, 01:49, 01:51]",
      "quote": "analogy is a package that is placed, shipped or delivered",
      "where": "What a state machine is, line 33",
      "source": "xcmKswWJSY0"
@@ -6582,45 +5426,9 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "In a state machine, a package always sits in exactly one state. [01:47, 01:49]",
-     "quote": "a package always sits in exactly one state",
-     "where": "What a state machine is, line 34",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "In a state machine, a package is never in two states or in none. [01:49, 01:51]",
-     "quote": "it is never in two states or in none",
-     "where": "What a state machine is, line 35",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "In a state machine, a package does not vanish when something goes wrong. [01:53, 01:55]",
+     "text": "In a state machine, a package does not vanish when something goes wrong; a package that hits a problem is held with a reason, you are told it is delayed, and it is rechecked constantly. [01:53, 01:55, 01:56, 01:57, 01:59]",
      "quote": "when something goes wrong, the package does not vanish",
      "where": "What a state machine is, line 36",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "A package that hits a problem is held with a reason and you are told it is delayed. [01:56, 01:57]",
-     "quote": "it is held with a reason and you are told it is delayed",
-     "where": "What a state machine is, line 37",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "A held package is rechecked constantly. [01:57, 01:59]",
-     "quote": "it is rechecked constantly",
-     "where": "What a state machine is, line 38",
      "source": "xcmKswWJSY0"
     },
     {
@@ -6636,58 +5444,17 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "He set out to act like a systems architect when building outbound. [02:07, 02:09]",
+     "text": "He set out to act like a systems architect when building outbound, taking a team from Toronto into a basement for about 5 hours of whiteboarding. They mapped table schemas, the pipeline with the scraper, deduplication and the scoring logic. [02:07, 02:09, 02:11, 02:13, 02:15, 02:18, 02:21, 02:23]",
      "quote": "he set out to act like a systems architect",
      "where": "How it was built, line 42",
      "source": "xcmKswWJSY0"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "He took a team from Toronto into a basement for about 5 hours of whiteboarding. [02:09, 02:11, 02:13, 02:15]",
-     "quote": "he took a team from Toronto into a basement for about 5 hours of whiteboarding",
-     "where": "How it was built, line 43",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "They mapped table schemas, the pipeline with the scraper, deduplication and the scoring logic. [02:18, 02:21, 02:23]",
-     "quote": "they mapped table schemas, the pipeline with the scraper, deduplication and the scoring logic",
-     "where": "How it was built, line 44",
-     "source": "xcmKswWJSY0"
-    },
-    {
      "type": "tool",
      "interest": "Deepline",
-     "text": "Deepline builds each step of the outbound system as a play. [02:53, 02:55]",
+     "text": "Deepline builds each step of the outbound system as a play, creates the Postgres tables for the system and wires them through one central orchestration play. It makes each part modular, swappable and versioned. [02:53, 02:55, 02:57, 02:59, 03:02, 03:03]",
      "quote": "Deepline builds each step as a play",
      "where": "How it was built, line 51",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "tool",
-     "interest": "Deepline",
-     "text": "Deepline creates the Postgres tables for the system. [02:57]",
-     "quote": "Deepline creates the Postgres tables",
-     "where": "How it was built, line 52",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "tool",
-     "interest": "Deepline",
-     "text": "Deepline wires the tables through one central orchestration play. [02:57, 02:59]",
-     "quote": "Deepline wires the tables through one central orchestration play",
-     "where": "How it was built, line 53",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "tool",
-     "interest": "Deepline",
-     "text": "Deepline makes each part modular, swappable and versioned. [03:02, 03:03]",
-     "quote": "Deepline makes each part modular, swappable and versioned",
-     "where": "How it was built, line 54",
      "source": "xcmKswWJSY0"
     },
     {
@@ -6703,7 +5470,7 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "In a state machine, data is explicit with no hidden flags. [04:46, 04:49, 04:51]",
+     "text": "In a state machine, data is explicit with no hidden flags, no hidden Salesforce field errors or dead Clay cells, and everything in the system can be pointed to and explained. [04:46, 04:49, 04:51, 05:46, 05:47, 05:48, 05:51, 05:53]",
      "quote": "data is explicit with no hidden flags",
      "where": "Why a state machine, line 75",
      "source": "xcmKswWJSY0"
@@ -6712,132 +5479,43 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "In Clay-like tools, a flag or error in a cell often just stops the row. [04:51, 04:53, 04:55]",
-     "quote": "in Clay-like tools a flag or error in a cell often just stops the row",
-     "where": "Why a state machine, line 76",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Most people using such tools have no alert telling them something went wrong. [04:58, 04:59, 05:01]",
-     "quote": "most people have no alert telling them something went wrong",
-     "where": "Why a state machine, line 77",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "In a state machine, each state is named and carries a reason. [05:04, 05:06]",
+     "text": "In a state machine, each state is named and carries a reason, so he knows every reason a company did not reach the scoring state. [05:04, 05:06, 05:08, 05:10, 05:12]",
      "quote": "each state is named and carries a reason",
      "where": "Why a state machine, line 78",
      "source": "xcmKswWJSY0"
     },
     {
      "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "He knows every reason a company did not reach the scoring state. [05:08, 05:10, 05:12]",
-     "quote": "he knows every reason a company did not reach the scoring state",
-     "where": "Why a state machine, line 79",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "In a state machine, swapping one stage breaks nothing else. [05:20, 05:21, 05:24]",
+     "text": "In a state machine, swapping one stage breaks nothing else; for example, the scoring algorithm can be replaced while triage and contact finding stay intact. [05:20, 05:21, 05:24, 05:26, 05:27, 05:30]",
      "quote": "swapping one stage breaks nothing else",
      "where": "Why a state machine, line 80",
      "source": "xcmKswWJSY0"
     },
     {
-     "type": "example",
-     "interest": "unknown",
-     "text": "The scoring algorithm can be replaced while triage and contact finding stay intact. [05:26, 05:27, 05:30]",
-     "quote": "example is replacing the scoring algorithm while triage and contact finding stay intact",
-     "where": "Why a state machine, line 81",
-     "source": "xcmKswWJSY0"
-    },
-    {
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "In spreadsheet-style tools, a stopped record is easy to forget. [05:35, 05:37]",
+     "text": "In spreadsheet-style tools, a stopped record is easy to forget, while in a state machine, a stopped record is held and rechecked automatically. [05:35, 05:37, 05:41, 05:43]",
      "quote": "a stopped record in spreadsheet-style tools is easy to forget",
      "where": "Why a state machine, line 82",
      "source": "xcmKswWJSY0"
     },
     {
      "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "In a state machine, a stopped record is held and rechecked automatically. [05:41, 05:43]",
-     "quote": "in a state machine a stopped record is held and rechecked automatically",
-     "where": "Why a state machine, line 83",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Everything in a state machine system can be pointed to and explained. [05:46, 05:47, 05:48]",
-     "quote": "everything in the system can be pointed to and explained",
-     "where": "Why a state machine, line 84",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "A state machine has no hidden Salesforce field errors or dead Clay cells. [05:48, 05:51, 05:53]",
-     "quote": "there are no hidden Salesforce field errors or dead Clay cells",
-     "where": "Why a state machine, line 85",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "opinion",
-     "interest": "unknown",
-     "text": "Modularity is the most important part of a code engine for outbound or other GTM work. [05:57, 05:59, 06:01]",
-     "quote": "he calls modularity the most important part of a code engine for outbound or other GTM work",
-     "where": "Modularity, line 88",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "One router serves as the orchestration play that calls the other parts. [06:03, 06:06, 06:08]",
+     "text": "One router serves as the orchestration play that calls the other parts: the Salesforce eligibility check, triage, full scoring and contact search. [06:03, 06:06, 06:08, 06:09, 06:12, 06:13]",
      "quote": "one router serves as the orchestration play calling the other parts",
      "where": "Modularity, line 89",
      "source": "xcmKswWJSY0"
     },
     {
      "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "The router calls the Salesforce eligibility check, triage, full scoring and contact search. [06:09, 06:12, 06:13]",
-     "quote": "the router calls the Salesforce eligibility check, triage, full scoring and contact search",
-     "where": "Modularity, line 90",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "Modularity is why he chose code over a no-code canvas. [06:16, 06:18]",
-     "quote": "this is why he chose code over a no-code canvas",
-     "where": "Modularity, line 91",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "A new version of any stage can go straight to live traffic. [06:21, 06:23]",
+     "text": "A new version of any stage can go straight to live traffic, and a wrong version is reverted instantly. [06:21, 06:23, 06:25, 06:26]",
      "quote": "any stage's new version can go straight to live traffic",
      "where": "Modularity, line 92",
      "source": "xcmKswWJSY0"
@@ -6846,36 +5524,9 @@
      "type": "claim",
      "kind": "explanation",
      "interest": "unknown",
-     "text": "A wrong version of a stage is reverted instantly. [06:23, 06:25, 06:26]",
-     "quote": "a wrong version is reverted instantly",
-     "where": "Modularity, line 93",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Drag-and-drop workflows have no diffs, no rollbacks and no way back to yesterday. [06:40, 06:41, 06:43]",
+     "text": "Drag-and-drop workflows have no diffs, no rollbacks and no way back to yesterday, so returning to the last working state is always hard; his code setup avoids this rollback problem. [06:40, 06:41, 06:43, 06:46, 06:47, 06:49]",
      "quote": "drag-and-drop workflows have no diffs, no rollbacks and no way back to yesterday",
      "where": "Modularity, line 94",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "Returning to the last working state is always hard in drag-and-drop workflows. [06:43, 06:46, 06:47]",
-     "quote": "so returning to the last working state is always hard there",
-     "where": "Modularity, line 95",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "explanation",
-     "interest": "unknown",
-     "text": "His code setup avoids the rollback problem of drag-and-drop workflows. [06:49]",
-     "quote": "his code setup avoids that problem",
-     "where": "Modularity, line 96",
      "source": "xcmKswWJSY0"
     },
     {
@@ -6935,7 +5586,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "His test method is to push a change live, run it a week, and revert if the rate drops. [08:40, 08:43, 08:44]",
+     "text": "His test method is to move fast, push a change live, run it a week, and revert if the rate drops or anything goes wrong within the week. [08:40, 08:43, 08:44, 09:18, 09:20, 09:21]",
      "quote": "test method is push live, run a week, revert if the rate drops",
      "where": "Questions, line 114",
      "source": "xcmKswWJSY0"
@@ -6956,15 +5607,6 @@
      "text": "He admits his evaluation of each step is somewhat naive. [08:57, 08:59]",
      "quote": "he admits evaluation is somewhat naive",
      "where": "Questions, line 116",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "His method is to move fast, test, and revert if anything goes wrong within the week. [09:18, 09:20, 09:21]",
-     "quote": "method is move fast, test, revert if anything goes wrong within the week",
-     "where": "Questions, line 119",
      "source": "xcmKswWJSY0"
     }
    ],
@@ -7006,7 +5648,7 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time. [03:44, 03:45, 03:47]",
+     "text": "In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05]",
      "quote": "Basic firmographic signals auto-disqualify accounts not worth rep time",
      "where": "The account states, line 65",
      "source": "xcmKswWJSY0"
@@ -7024,27 +5666,9 @@
      "type": "claim",
      "kind": "method",
      "interest": "unknown",
-     "text": "In the Triage pass state, accounts with good enough firmographic data move on to scoring. [04:01, 04:02, 04:05]",
-     "quote": "Accounts with good enough firmographic data move on to scoring",
-     "where": "The account states, line 67",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it. [04:16, 04:18, 04:22]",
+     "text": "In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25]",
      "quote": "One large scoring play takes all the data, scores and tiers it",
      "where": "The account states, line 69",
-     "source": "xcmKswWJSY0"
-    },
-    {
-     "type": "claim",
-     "kind": "method",
-     "interest": "unknown",
-     "text": "The Scored state is the official score state for an account. [04:22, 04:25]",
-     "quote": "Official score state",
-     "where": "The account states, line 70",
      "source": "xcmKswWJSY0"
     },
     {
