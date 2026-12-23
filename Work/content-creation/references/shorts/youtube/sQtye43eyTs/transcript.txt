@@ -1,0 +1,22 @@
+[  0.00-  1.26] This is what I've been working on.
+[  1.40-  3.60] It's called agentusecases.ai,
+[  4.44-  7.34] and everything on this website's automated, right?
+[  7.44-  8.70] It's also making money at the moment.
+[  8.76- 11.38] At the moment it's made $1,800 over the last month,
+[ 11.54- 12.24] which is not a lot,
+[ 12.28- 14.34] but we'll talk about taking lots of shots.
+[ 14.72- 17.74] It's basically a directory for agent use cases.
+[ 17.88- 19.54] And every morning, GrokBot,
+[ 19.64- 21.70] the bot that's in charge of building this,
+[ 21.90- 26.78] goes, scrapes Reddit, Twitter, scrapes,
+[ 28.08- 35.08] tons and tons of different websites looking for how people are using AI, looking for use cases of
+[ 35.08- 40.84] how people use AI. And then it's going, it's taking those use cases it finds, and it's putting it on
+[ 40.84- 46.38] this site every single morning. And what it's doing is for every use case it finds, which I think
+[ 46.38- 53.24] there's like thousands of use cases on here, it's optimizing for SEO, it's optimizing for AEO so that
+[ 53.24- 59.52] other agents can find it. And it's sending out a morning newsletter. So it's doing its own
+[ 59.52- 64.64] marketing as well, which I think there's like 6,000 subscribers now to this newsletter that
+[ 64.64- 69.68] it's completely autonomously built itself. And now it's making money through this. It's
+[ 69.68- 73.80] making money through advertisers, people paying for advertisements at the bottom.
+[ 74.26- 79.92] It's making money because it's driving people to my social media channels, to my other products
+[ 79.92- 84.76] I'm selling and it's become its own autonomous revenue generating business
+[ 84.76- 86.72] all through GrokBot managing it itself.

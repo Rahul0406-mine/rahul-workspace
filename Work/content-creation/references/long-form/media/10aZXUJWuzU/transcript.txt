@@ -1,0 +1,207 @@
+[00:00] This video is a part of a wider series that I have been building out on Clay alternatives.
+[00:06] And Flocker is the one software that I keep on getting DMs about.
+[00:11] Every week someone asks me on LinkedIn whether I've tried Flocker as a Clay alternative or someone signed up for a Flocker account and they're
+[00:20] just wondering how to actually use their software. So that's exactly what I'm going to cover in today's video.
+[00:26] I'm going to walk you through what Flocker is, how GTM teams should use it, whether that's inside the platform using their MCP, using it
+[00:34] inside of Codex or Claude Code, how to use their workflows, their Chrome extension, their Slack connection, and how you can collaborate using this software
+[00:43] natively inside of your Slack account. If you haven't tried Flocker just yet, you can grab the offer that you can see on the screen right now.
+[00:50] That'll be the top link in the description and it will also be linked in the top comments down below.
+[00:56] Anyways, let's jump straight into Flocker. In case if you are not up to speed, if you head over to flocker.com, you can see their website.
+[01:03] Before we begin, let's be real. There are a lot of Clay alternatives on the market already.
+[01:07] Most of them are typically just dudes that vibe coded a random Google Sheets with some random enrichment plugins.
+[01:15] And I'm sure we have all received a cringe message like the one that you can see on the screen where someone claims to have invented Clay alternative which is just
+[01:23] like Clay but a bit cheaper. So naturally I dived in and did some research on the Clay alternative category.
+[01:30] Flocker came up quite a lot. Turns out they work with some big enterprise clients like Wise, AngelList, Lexity.
+[01:37] They raised over 2 million in funding. And as I mentioned, I get a lot of DMs about them.
+[01:41] And rumor has it they are the number one biggest competitor to Clay right now.
+[01:46] As I mentioned already, the first thing you need to do is head over to flocker.com if you want to check it out.
+[01:51] You can use the offer that you can see on the screen right now. It will be the top link in the description down below.
+[01:55] And as soon as you sign into your account or sign up, the inside of the platform will something like this.
+[02:01] Before we jump into the deep end, let's just zoom out for a second and talk about what Flokar actually does and what Clay or a Clay alternative
+[02:10] software actually does for your business. So, in my humble opinion, the way to think about Flokar is as follows.
+[02:17] You typically need to start off with some form of input.
+[02:21] What I mean by that, we'll cover that later on, but typically you either use Flokar to find company data, to find people data, to find job data, or to get some data
+[02:29] into the platform using CSV files, webhooks, APIs, MCPs, or using their Slack connection.
+[02:35] On the back of that, Flokar can then help you to enrich the data, qualify the data, for example, qualifying companies or people under your ideal client profile, or
+[02:43] it can help you do any of the following things, whether that's personalizing your outreach messaging, automating any manual processes, accessing a lot of integrations, which
+[02:51] we'll talk about later on, or plugging in the MCP using their Slack integration and finding relevant signals and triggers across your target accounts and your
+[03:00] target contacts. So, before you jump into Flokar or before you start experimenting with any of these tools, you need to think in the back of your mind, what is
+[03:08] the kind of input that we would need to try and source inside of Flokar? What do we want Flokar to do with that input?
+[03:14] And what does success look like? What does the output look like that Flokar needs to produce for us?
+[03:19] And simply put, that's the way that you should think about Clay or any Clay alternative on the market.
+[03:24] For the time being though, let's go back to basics. I realized that you probably just logged into your Flokar account and you have no idea how to get started.
+[03:32] So, the first thing that I recommend is to go through this setup process and follow along with this video in another tab.
+[03:39] The first thing that I recommend that you do as soon as you log into Flokar is that you click on your name in the top right-hand corner, click on settings, and when you are inside of
+[03:47] settings, you need to head over into API access, generate a new key.
+[03:51] So, in my case, I'll call this Tim two, click on generate API key.
+[03:55] You should be able to see your API key in front of your eyes over here.
+[03:59] And on the back of that, if we refer to this guide for how to connect to the relevant platform, if we click into Claude, it will give us all of the instructions over here.
+[04:07] So, all we need to do here is head into Claude, click on the left hand side into the sidebar, click into our name in the bottom left, go into settings, scroll down to connectors, click
+[04:16] on add in the top right hand corner, add custom connector. We can name this Flocker, copy this URL which you will find as the second link in the
+[04:24] description underneath the video, click on continue on the back of that, make sure to select this sign in now option, and then on the back of that click on add.
+[04:32] You should see that now it will check the connection. You can click on connect. Here you just type in your email account.
+[04:37] It will send you a quick code. You can just copy it straight from the email, enter it, give it the authorization, and that way you're automatically connecting Flocker
+[04:46] inside of Claude. So, inside of your Claude account you can have instant access to Flocker.
+[04:51] If you now head back into your Claude account and go into settings and go into connectors, you should be able to see Flocker over here.
+[04:58] So, if you click into it you can switch all of the permissions on the right hand side to always allow if that's something that you want to approve of course, and that way you're able to
+[05:06] now perform a lot of different actions directly from Claude inside of Flocker.
+[05:10] So, that way you don't need to use the button by button user interface as if you're stuck in 2015.
+[05:16] So, now we're able to access Flocker inside of our Claude chat.
+[05:20] So, for example we can say something like find me US companies that raise funding and are hiring GTM engineers in the US, and then brackets we can just say
+[05:28] using Flocker MCP. And if you click on the plus you should be able to see that you have the necessary connection with Flocker over here.
+[05:34] So, then let's just click into that. You should be able to see in the drop down over here that's now it's using Flocker to basically do that.
+[05:41] So, we can see the Flocker icon pop up on the left here. And you can see on the back of that it will ask us some clarification questions.
+[05:47] And within about 30 seconds we can now see a list of all five companies alongside the triggers of the amount of funding they raised, the GTM engineer open roles that they have open, and
+[05:56] when those roles were posted. Again, I'm sure every person watching this has a different type of connection, whether that's Claude Code, Cursor, ChatGPT,
+[06:05] Visual Studio Code, or Windsurf. So if you use one of these fancy AI wrappers, literally just go on the link which I'll put down below as one of the links
+[06:13] in the description. And for that, it will give you the exact commands that you need to copy and paste into your AI wrapper, and that way you will instantly plug Flocka straight
+[06:22] into your AI wrapper of choice. So for example, the Claude Code, I literally just need to go and copy this into my terminal.
+[06:29] So all I'm going to do is just type in terminal on my computer, paste this command there, click on enter.
+[06:34] You will see a success message over here, and then now if I go and if I open a new chat inside of Visual Studio Code, I literally just type in /mcp, and then
+[06:43] I should be able to see Flocka needs authentication. I can authenticate it.
+[06:46] And again, I just need to open the URL, type in my email, receive the code in my inbox, paste it in, give it all the appropriate permissions, click on authorize, and voila.
+[06:55] Now I have it connected both to Claude and to Claude Code. At this point, you already have it connected to your LLMs of choice, which is probably a place where
+[07:03] you hang out quite a lot, so we can tick that first step. And I recommend on the back of that for you to go into the Flocka platform and in the bottom left-hand corner to click into connections
+[07:12] and make sure that you quickly connected to all of the other tools that you use on a day-to-day basis.
+[07:16] For example, for me, a big game changer has been connecting it to Fireflies, so I'm going to click into Fireflies, go into Fireflies, head over to MCP and API
+[07:25] inside of the Fireflies settings, scroll down to developer settings, copy the API key, bring it back here, connect to Fireflies.
+[07:33] Voila. That have been done. And also, I would highly recommend as well on your side to connect it to your CRM of choice, so I'm going to enable it across my CRM, click on connect
+[07:41] to Attio, which is my CRM of choice, click on confirm, and that way I can access all of my CRM contacts, companies, and deals directly from Flocka.
+[07:49] And thirdly, and most importantly, I 'm going to connect to Slack, where I spend half of my life these days, and then I'm going to click on Slack, enable it for the organization, connect to Slack,
+[07:58] select the relevant workspace, click on allow. And now we can tick this step off because by now we already connected the relevant platforms that we would typically use as
+[08:07] our command centers, and now we're able to actually use Flocker to its full potential just by prompting inside of Claude, Claude code, or inside of Slack, which I'll show you
+[08:15] in a couple of minutes from now. The first step typically when you are inside of the platform, when you already feel comfortable because you already have your external APIs connected, the
+[08:23] first step typically is to add the sources. So sources are basically the inputs that we talked about earlier.
+[08:29] So company data, people data, job data, or anything random that you typically would rely on CSV files, APIs, web hooks, or anything of that
+[08:37] sort to pull off. So again, for the purpose of this, there are three different types of input data that you can get inside of Flocker.
+[08:45] If you navigate on the left of the sidebar to sources, you will see all of the different ways.
+[08:50] First of all, you have the third party data whereby you already have an existing connection with a tool that you would typically use, like a type form, your CRM, or some
+[08:58] fancy leads database. Additionally, they can help you import data from Slack or Gmail as well if you have some scrappy CSVs lying around.
+[09:07] More on that a bit later. Or even somewhere like your note taker notes inside of Fireflies or inside of Stripe if you run a big SaaS company that has a bunch
+[09:15] of data from there. Alternatively, you also have some static data.
+[09:19] So that basically is your typical lead databases that you can filter through.
+[09:23] You will recognize some of the big names here. So you have the ability to build lead lists using tools like AI Arc and pulling data in various other ways as
+[09:31] well, like finding local business leads. And then thirdly, on top of that, you also have signals built in.
+[09:36] So people who visit your website, tracking companies that are hiring for roles, the typical kind of signals if you will.
+[09:42] And by the way, guys, one quick clarification, any enrichment as such inside of Flocker refers to any step that you would
+[09:50] have otherwise taken manually if you were to do that task manually on your own.
+[09:54] So for example, if you choose the enrich person enrichment, you will find the data from a person's LinkedIn page.
+[09:59] And for example, you would use the find text stack enrichment instead of you going to build with to find it yourself.
+[10:04] So in order to go from input to Flocker to then the output, we just need to make sure that we the right enrichments that are the most cost-efficient and use
+[10:12] the least credits. As I pointed out earlier, for the purpose of this, you have different ways of starting off with those inputs.
+[10:18] You either go into Floka and you click into sources on the left of the sidebar and you select the specific data type that you want to start off with.
+[10:26] So you may do something like find companies, filter for the US.
+[10:30] In my case, I love to go after businesses that have been around for over 20 years because chances are they have not really adapted to this new wave of GTM and
+[10:38] AI, which is something that my agency can solve for them. One cool thing here that we can niche down to is the specific technologies that companies use.
+[10:47] So for the purpose of this, I'm going to type in HubSpot, click on enter, and I also want to look for website keywords, for example, recruitment in this
+[10:55] case because we have a lot of success with recruitment clients recently. Now I'm going to click on preview.
+[11:00] And by the way, for those of you that are super super technical and that understand the actual process behind going from company list to people lists, you could just go
+[11:08] in and jump in with a prompt and just paste an entire prompt here or into your fancy AI wrapper like Visual Studio Code or straight into
+[11:16] your Claude chats. But for the purpose of the next 5 to 10 minutes, I want to show you the thinking and the principles behind using Floka so you can go from first of
+[11:25] all understanding the UX, then turning these sources into workflows, then turning them into shortcuts, only then connecting it to your Slack
+[11:33] account so you can start becoming hyper productive. And I highly recommend that you don't jump into the deep end, you don't just start automating everything by prompting it
+[11:42] in Visual Studio Code or another platform because if something bugs inside of Floka, if you suddenly choose an enrichment that costs you more credits than it should, then guess
+[11:50] what? It's because you skipped the next 10 minutes. Anyways, after this, we're going to click on continue.
+[11:54] We're going to select the number of companies that we want to push into this list. So in my case, I'm going to start off with 100 companies or so.
+[12:00] And for the purpose of this, I want to show you how to build your first workflow using this data that you source.
+[12:05] In my case, I'm going to call this 10 to 20 year old recruitment companies campaign and I 'm going to click on create new workflow.
+[12:13] What I really like about Flokke is the way that they make the input super visible, so we can see that we're getting started with the company names, website URLs, the logo URL, and
+[12:21] the country. And then if we click on next again, it's now going to suggest some enrichments.
+[12:25] I typically skip those because I'm not particularly interested. I want to see the data first, and then after that I want to decide what's going on.
+[12:32] So for the time being, I'm going to close the chat on the left hand side. We can see that it's a very similar user interface to that of Zapier.
+[12:37] We can see the input over here is 75 companies. If we click into it, we can see there is a company name, website URL, logo URL, and country.
+[12:44] We can switch between this flock view and the data so that we can see the data for ourselves without getting overwhelmed like in some other platforms maybe.
+[12:53] And on the back of that, let's assume that we have this list of companies. The first thing that we typically want to do is do some research, right?
+[13:00] In this case, you can click on plus. You can use the web agent, which is very similar to Clay agent inside of Clay if you're familiar with that.
+[13:06] We can use Flokkenova for the purpose of this one. And we can do something like this where we say, tell me what year was this company founded?
+[13:13] Any recent news about it that may be relevant for B2B sales or GTM provider?
+[13:17] We can click on generate for this prompt as well, and it will basically go and create the prompt for us, which is a lot better than any prompts that you could do by just typing it up super
+[13:25] super simply otherwise. In the meantime, you can see that we already ticked off the third step of adding the sources and we're moving on to the fourth step of creating our first workflow.
+[13:33] So in this case, the prompt has already loaded. We can accept the prompt. And worth noting what I like about it is that it maps all of these variables for us.
+[13:41] Otherwise, we would have to say, hey, this is the company name and would use the backslash to refer to that company name.
+[13:47] In this case, it does it all for us. We can click on save. And let's imagine that after doing that research, we now want to find someone working at this company.
+[13:53] We'll click on add enrichment. We'll type in find people and we can use something like Apollo find employees at the company.
+[14:01] And over here, we can see that we don't really need an API key. That will be optional. So we can click on plus.
+[14:06] Again, it will just basically configure and do all of this stuff for us. Over here, we can just type in the job title of the person.
+[14:11] So I'm going to go for founder as an example. Company domain, I would need to select the website URL of the business.
+[14:17] And to on save. We can see how many credits cost us over here. And then finally, let's imagine that our goal was to just import the companies, see when they were founded, find
+[14:26] some recent news, find the founder at such companies, and then send ourselves a Slack message on the back of it, right?
+[14:31] In this case, we can just type in Slack, send a message. We can click on the plus button, select that enrichment.
+[14:36] And now here we can just quickly map out the data using the backslash. And we can create like a research battle card with some research on this company that was founded in this year.
+[14:44] Their founder is this person. We can even enrich that person further. And I'll show you how to do that in a second.
+[14:49] We can click on save. Between that, if we want to actually go and find the email address of the person, we can just type in email, and it will give us this email waterfall feature very
+[14:57] similar to the one that you would know from other platforms like Clay. We can click on plus over here, just type map out the company website URL, map out the full name of
+[15:06] the person who's the founder, map out the LinkedIn URL, click on save.
+[15:10] And there you go. You've created your first workflow. You're now able to source the data, use the web agent, find people, find their work email, the same
+[15:18] way you can find their mobile number if you wish as well. And then you can send yourself a Slack message on the back of it.
+[15:24] Now you can click on first 10 and click on this play button. And now if we go from the flock view over to the data view, we should see that it's super super similar to the
+[15:32] view that you would typically get inside of Clay or some other platforms. Super similarly, you will just click into the relevant rows if that's something that you want to do.
+[15:40] Or alternatively, you can select all the rows in the top left hand corner using this button here as well.
+[15:45] I highly recommend that you rename the columns as well so it's very easy. So you'll just basically click into the column.
+[15:50] And that way it will look a lot more logical of you first of all researching the founded year date, then you finding the founder, then you finding the email address of that founder.
+[15:58] And then you're able to basically trigger a series of actions and then send yourself a Slack message on the back of it.
+[16:03] And you can see over here you can view the Slack message. And now if I go in Slack. So you can see now that we have the following output inside of the Slack channel.
+[16:09] It says here is some research on this company that was founded in 2012. Their founder is Then they have all of these details at the bottom where it says founded date, founded year,
+[16:18] domain, location, contact, job title, headline, LinkedIn profile, and the email address as well.
+[16:24] And there you go. That's how simple it is to build workflows if you want to build it using the user interface first.
+[16:30] Okay, guys, just to put you out of misery and now that you know how to use Flokker on a manual level by clicking everything button by button
+[16:39] inside of the platform, now I'm going to show you how you can build out a workflow super super fast, regardless whether you paste the prompt like this into Claude, Claude code, Codex,
+[16:48] some sort of IDE like Win Surf or Visual Studio Code or inside a Flokker platform itself.
+[16:54] So here is the prompt. Can you set up a hiring signal where we're tracking companies in the US between 50 to 200 head counts that are hiring recruiters or
+[17:02] talent acquisition roles? Create a new workflow where we want to enrich the companies with the text stack and source contacts for these companies that are working in vendor management or procurement, all
+[17:11] enriched with emails. If they're currently using an ATS, I want to generate personalized email messaging to them and send them to Lemlist.
+[17:17] If not, enrich the contacts with phone numbers and send them to my Slack.
+[17:21] So here we go. We're going to paste it here. As you can see on my screen right now, the workflow has been created.
+[17:27] I must admit they took a bit longer than 5 minutes or so, but in this case over here, we can click straight into the workflow in the top.
+[17:35] So then you can see on the right hand side we have the inputs, which is a list of companies.
+[17:40] We then make sure that they're hiring for certain roles. We make sure that they sit within the specific head count.
+[17:45] We then detect the applicant tracking system, find their vendor management and procurement contacts, and then on top of that we're then able to push this into our
+[17:54] Slack and other channels if time allows as well. So you can see all the data in this format as well.
+[18:00] And typically after you create a workflow, you can then click on the workflow itself and click on publish shortcuts in the top right hand corner.
+[18:09] And by the way, one specific head of sales that I've spoken to inside of my Unlock GTM engineering community has mentioned that some of their best internal
+[18:18] workflows, they just turn into shortcuts by clicking on this button in the top right hand corner.
+[18:23] And that way, whenever anyone goes inside of Flocker and they go into shortcuts, they have their shortcuts here.
+[18:28] So for example, I have this person enrich shortcuts whereby someone can basically just upload and drag and drop a CSV file.
+[18:35] And on the back of that, you'll basically go and find the email address and the mobile number and send it to us inside of Slack so we can go and call them.
+[18:42] We can go and prospect them on LinkedIn. And that brings me nicely to the next point that I want to talk about over here using the shortcuts directly inside of Slack.
+[18:50] So specifically for the purpose of this, if you head into Slack and if you go into any channel, assuming that you previously went into Flocker and you added your
+[18:58] Slack connection as we've done at the start of this video, you should be able to simply just tag flow and get it to perform certain actions for you using
+[19:07] all of the different integrations that it has available inside of Flocker.
+[19:11] So for example, I could tag flow and say, can you pull all the contacts created in the past two weeks?
+[19:17] And by the way, in order for this to work, we need to head over into Flocker, go to connections, connect Slack as it says over here.
+[19:22] And then add to Slack. So for the purpose of that, I'm going to go to Flocker.com. Over here, click on add to Slack.
+[19:28] Now if I go into my general channel for example, and I can paste the prompt like, can you pull all the contacts created in the past two weeks in my for anywhere where
+[19:37] they're missing and enrich them with emails and phone numbers and push them back. And on the back of that, you should be able to see that it goes and pulls everything from it basically gives
+[19:45] me a quick summary of the contacts that were not yet enriched. And then it can enrich it for me inside of a dedicated Slack channel.
+[19:52] And that way, I don't need to even log into Flocker in the first place. The other place that you can also use Flocker is using their Chrome extension.
+[19:59] So for the purpose of this, if you literally just Google for the Flocker Chrome extension, you should be able to pin it in the top right hand corner of your screen.
+[20:07] And whenever you're browsing on LinkedIn for example, you should be able to just click on a specific contact and add them to a workflow so that if you want to
+[20:15] enrich their mobile and email and you want to send them some personalized outreach, you can do that inside of the Chrome extension as well.
+[20:21] So stay tuned. I'll make sure to drop the details about the Chrome extension down below as well.
+[20:26] I know what you guys are thinking up to this point. What is the actual pricing and how does it compare to Clay?
+[20:33] So for the purpose of this, you can have a look at this for yourself, but essentially they have a self-serve model starting at $49 per month.
+[20:39] That gives you unlimited seats, integrations with CRMs, 500k rows per table, the Chrome extension access.
+[20:46] You can also bring your own API keys using HTTP APIs or any other third-party connections.
+[20:51] Then it costs about $99 for 5,000 credits or $199 for about 10,000 credits.
+[20:59] Worth noting that they do not have a distinction between data credits and action credits like Clay do.
+[21:04] For context, they should not have row limits on your tables or workflows.
+[21:09] And the free find people and find company searches are completely uncapped, meaning that you can use them to the full capacity and you're
+[21:17] not going to be capped a certain number of companies or contacts. Credits also stretch a bit further, roughly 10.8 credits per
+[21:26] phone number and 1.8 credits per email address.
+[21:30] Assuming that you are evaluating a lot of these providers on the basis of price, you can literally plug in the pricing page and see how it compares for the exact same data points
+[21:38] that they're selling. For example, their their stack integration or something of that sort.
+[21:42] But from my personal observation, it tends to be about 10 to 15% cheaper than Clay on average, if not more.
+[21:48] And then finally, one other final use case that Flocker is pretty big on is the CRM and RevOps use case whereby you're able to
+[21:56] pull in a bunch of contacts from your CRM straight into Flocker.
+[22:00] You're able to check and verify that those employees still work at the company.
+[22:05] You're able to verify their emails, look if they moved to new roles, and you can do all sorts of fancy signal monitoring workflows.
+[22:12] For the purpose of this, I'll leave some of my favorite apps, aka templates inside of Flocker, and I'll make sure to give away some templates in the freebies guide down
+[22:20] below. If you have not yet tried Flocker, you can go and jump on this offer that you can see popping up on your screen right now.
+[22:28] It will also be the top link in the description underneath the video. As I mentioned, this video is a part of a wider series on Clay alternatives.
+[22:36] If I'm totally honest, my main goal with this YouTube channel is to share my learnings, and on top of that, to be the single best source of truth when it
+[22:44] comes to tutorial videos for B2B go-to-market tools.
+[22:48] And as such, I'm going to be sharing tutorials on all sorts of softwares.
+[22:53] If there is a specific Clay alternative that you want me to do a tutorial or review of in the future, feel free to drop it in the comment section down below, and I'll make sure
+[23:01] to try and impress you and film a separate tutorial for that software.
+[23:05] In the meantime, if you like this video, please give it a like, drop a comment down below if you have any questions, and double-check that you are subscribed to this channel.
+[23:13] Anyways, I'll see you in other videos.

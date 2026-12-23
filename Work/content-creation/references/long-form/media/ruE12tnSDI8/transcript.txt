@@ -1,0 +1,135 @@
+[00:00] There's a tool that hit number one on GitHub's trending list, and it lets your agents build insane 3D models.
+[00:06] And not only does it make better models than the others, but it's also way faster and cheaper than most of the ways people make them now.
+[00:12] But to get it right, you need to follow a few tips on how to ask for your models so you get great results without having to redo them over and over.
+[00:20] And we ran into a problem when we tried to put the models on our own site, but the fix is simple, and we'll show you that too.
+[00:26] If you're new here, we're AutoMeta, and this is our channel AI Labs.
+[00:30] We work with AI agents on both our own products and on our clients as well, and this channel is where we share what actually holds up.
+[00:37] By the end of this video, you'll have your agents making 3D models you can actually use, and you'll know how to put them in your own products and fix the problem we found.
+[00:46] Blender has been the best tool for making 3D models for a long time, but it isn't the best anymore.
+[00:51] That's because there's a huge problem with it, and that problem basically comes down to the fact that Blender was made for people and not for agents.
+[00:58] So why does that matter when it's your agent using it? It matters because an app made for people comes with every tool a person might need, and all of those tools make Blender
+[01:07] really big. Once you install it, Blender takes up a lot of space on your computer.
+[01:11] Most of that space goes to tools people use by hand, like sculpting and painting, animation, and even video editing.
+[01:17] But to make a model, your agent only needs a tiny bit of all that.
+[01:21] It doesn't need Blender's window either, because there's a way to run the app in the background without opening it.
+[01:26] But running it that way doesn't make Blender any lighter because the whole app still has to load.
+[01:31] To fill that gap, Blender made its own MCP so your agent can do all the building in Blender and you don't have to do it yourself.
+[01:37] All you have to do is tell it what you want, but that doesn't actually fix the problem.
+[01:41] That's because even with your agent using it, Blender still has to stay open the whole time.
+[01:46] So Blender is still just as heavy on your computer. And on top of that, the MCP connection between your agent and Blender breaks a lot.
+[01:53] A lot of people have said this keeps happening to them when they work with agents.
+[01:57] The MCP can also crash if your agent sends Blender many instructions at once.
+[02:01] One person ran into this when their agent sent all the steps for a whole model in one go, and nothing worked until they restarted it.
+[02:08] So Blender MCP doesn't change the app at all. It just adds a connection that brings even more problems between your agent and an app that was built for
+[02:16] people. But even when the connection works and your agent finishes building, the model it gives you isn't always right.
+[02:23] Blender MCP checks the model by taking pictures of it, and everything looks fine in them. But a lot of people found that when they looked at the model itself, it was broken.
+[02:26] Someone making assets for a game said the first try only came out about 60% right because the parts weren't joined together properly. In
+[02:39] one test, a coffee cup sank right into a donut and its sprinkles went through the plate.
+[02:44] And in another test, a simple chair came out as 137 loose pieces instead of one solid piece.
+[02:50] All of these looked fine when the agent checked them because it only looks at a screenshot which only shows the model from one side.
+[02:56] You only see the problems when you look at the model from other sides, so you can't trust the agent when it says the model is right because Blender MCP only checks how
+[03:04] it looks, not the model itself. But before we move forward, it would be great if you subscribe to the channel and hit the hype button.
+[03:10] This small gesture of support goes a long way for us. Is there a tool your agent can use to make 3D models without any of these problems?
+[03:18] There's one that just hit number one on GitHub's trending list. It was built from scratch just for agents, and you don't need to install that heavy app at all.
+[03:26] This tool makes the same kind of models you'd get from Blender, but it's way lighter and it's even better at a lot of things.
+[03:32] That tool is called Sculta, and it fixes all the problems agents run into when they use Blender.
+[03:37] But since Sculta is this much lighter, you might wonder how it still makes the same kind of models.
+[03:42] When you use it to make models, your agent doesn't click or draw anything.
+[03:46] Instead, it writes a short list of steps in Sculta's own language so the tool knows exactly what to build, and that list of steps is called a recipe.
+[03:55] Sculta then follows those steps one by one and builds the model from them.
+[03:59] As it builds, Sculta gives every part of the model its own name, your agent uses those names whenever it makes changes.
+[04:05] So when your agent wants to change something, it finds that part by its name and changes only that.
+[04:10] Sculpta also checks its own work while it builds, and like we said, Blender MCP does that too.
+[04:16] So what does Sculpta do differently that makes it better? Sculpta checks the model after every single step your agent makes.
+[04:23] Instead of only taking pictures like Blender MCP does, it measures the model itself.
+[04:28] For each part, it tells your agent if that part is still one closed shape with no gaps, how big it is, and what changed since the last step.
+[04:36] If a step breaks the model, Sculpta puts it back the way it was before that step.
+[04:40] Then your agent fixes the problem before it moves on, so everything it already built stays safe.
+[04:45] Measuring matters because a picture only shows the model from the angle agent has opened it in.
+[04:50] A gap on the bottom can look perfectly fine in a picture, but measuring catches it right away.
+[04:54] Measuring also tells your agent the exact size of every part, so your model comes out much closer to the size you want.
+[05:01] So your agent finds out at the exact step that broke the model, not after it's already wasted a lot of your time and limits.
+[05:07] And once the model is done, you only get two things back. The first is one GLB file, which is basically the file used for 3D models on the web, so any website
+[05:16] or app can load it. The second is the recipe your agent wrote to build the model, which Sculpta saves for you, so you can put the file straight into your site.
+[05:24] And when you want to change the model later, your agent just edits the recipe without a lot of extra work.
+[05:29] But the biggest difference is in what all of this changes for you. With Sculpta, there's no Blender window to keep open and no connection that can drop.
+[05:37] It's also faster and cheaper because your agent has to write a lot less to make the same model.
+[05:42] And making a model with this tool uses about 3.5 times less of your limits than doing it with Blender.
+[05:48] They also say Sculpta builds and saves a model about 80 times faster than Blender running in the background.
+[05:53] So you're the one in control because your agent builds exactly what you ask for and changes only what you tell it to.
+[06:00] But [snorts] all of that only works once Sculpta is set up with your agent.
+[06:03] And to use it, you'd normally have to install a few different things. The first is the tool itself, which your agent uses to build the model for you.
+[06:11] Then there's an MCP, which gives your agent all the tools it needs to work with Sculpta.
+[06:15] And the last one is the skill, which is a set of instructions that teaches your agent how to write Sculpta's recipes.
+[06:21] After all that, you'd still need one more command to test that everything works.
+[06:25] But there's one prompt that lets your agent do all of that for you.
+[06:29] You can copy it from Sculpta's GitHub page, and we've put the link in the description.
+[06:33] We set Sculpta up in Claude Code, but it works the same way with other agents, too.
+[06:37] Once you paste the prompt in, the agent reads Sculpta's setup guide and checks what's already on your computer.
+[06:42] Then, before it installs anything, it asks you four questions. The first one is how to install Sculpta, and you just pick the option it suggests.
+[06:50] Next, it asks if you want the MCP connection, the CLI, or both.
+[06:54] The CLI lets your agent run Sculpta by typing a command.
+[06:58] You should pick both because the connection is for building models while you chat, and the command rebuilds a model from its saved recipe.
+[07:04] For the third one, you just pick the agent you use. The last one asks what unit to use, and you should pick meters because that's what websites and apps use, while
+[07:13] millimeters are for 3D printing. After you answer, the agent checks that Sculpta runs and that the connection shows the four tools your agent will use
+[07:21] to build models. It also builds a quick test model to make sure everything works, and it does this before it changes any of your settings.
+[07:28] Before it installs the skill, the agent reads through it to make sure it only has instructions for building models.
+[07:34] Then it asks you two questions about your settings. The first is whether Sculpta should be connected in all your projects or just this one.
+[07:41] Our agent suggested all projects, but we picked just this one so Sculpta only shows up where we use it.
+[07:46] If you'll be using Sculpta everywhere, you can pick the other option. The second question is where to put the skill, and it depends on how you want to use it.
+[07:54] Two of the options are .cloud folders, one just for this project and one for all your projects.
+[07:59] The third is the .agents folder, which Claude Code never reads, so only pick that one if you want to use the skill with other agents.
+[08:06] Finally, the agent Sculta and installs the skill.
+[08:09] Then it tells you to restart Claude code and approve Sculta. So with one prompt, Sculta is set up and tested and your agent knows how to write its recipes.
+[08:18] But before we actually build with it, let's have a word by our sponsor, Coursera.
+[08:22] Every new year, finally learn AI ends up on a lot of resolution lists and most are gone by February.
+[08:29] That's usually because the big courses feel like a second job, so people never really start.
+[08:33] So for a resolution you'll actually finish, start 2027 with Google AI Essentials on Coursera.
+[08:39] It's five short courses taught by AI experts at Google and the whole thing takes under 10 hours, so you're done before January's over.
+[08:47] You learn to write clear prompts that get the output you want and use Gemini in hands-on activities that speed up real work.
+[08:54] It also covers using AI responsibly and keeping up as it changes.
+[08:58] Once you've got prompting down, everything we build on this channel gets easier.
+[09:02] You don't need any technical experience and over two million people have enrolled.
+[09:05] At the end, you get a certificate from Google that you can professionally showcase.
+[09:09] If 2027's the year you learn a new skill, check out Google AI Essentials with the link at the top of the description.
+[09:16] Now [snorts] that it's set up, we wanted to see how good its models really are.
+[09:20] To find out, we built a landing page for a car showroom with three cars that move as you scroll.
+[09:25] Before writing the prompt, we went through Sculta's GitHub page, which has tips and examples for getting good models.
+[09:31] The first step was making the cars themselves. We downloaded photos of each car so the agent could build from them instead of guessing from memory.
+[09:38] Then we wrote a prompt based on the tips we found on Sculta's GitHub page.
+[09:42] It just says what we want and leaves the how to the agent. We asked for three cars based on the photos we saved in the project and we told it we wanted detailed
+[09:51] models, not simple ones. Sculta's skill already covers most of the tips, but it misses a few things, so we added six short lines of our own to the
+[09:59] prompt. The first tells the agent to use the photos to get the shape of each car right.
+[10:03] Another asks for smooth, shiny paint so the cars don't look like they're made of flat patches.
+[10:09] There's also a line that makes each wheel spin around its own center.
+[10:13] One more tells the agent to keep your exact colors and not go by the preview.
+[10:17] That's because when we tested earlier, the colors in the preview looked different from the ones we got back, so we had to add this line to make sure it doesn't get the colors wrong.
+[10:26] Another line makes the agent check every side of each car before it finishes, and the last one tells it to save the recipe so a later change doesn't break other
+[10:34] parts of the model. That's because in one of our test runs without that line, when we asked for a small change to a mug, the agent made its bottom thicker on its
+[10:43] own. Once it starts, the agent looks at each photo first, then writes a recipe for each car and checks the previews while it builds.
+[10:50] It got all three cars right on the first try, but it took a little over an hour because it was building detailed cars and making sure each one matched its photo.
+[10:58] At the end, we've got three cars saved in our project and the wheels on each one are separate parts that are ready to spin.
+[11:04] Now the models are ready, so how do you actually get them into your product?
+[11:08] That's what our second prompt was for, and in it we told the agent exactly how we wanted the page to work.
+[11:13] In your prompt, you need to tell the whole story you want to show on your site, so you also need to tell it the detail like we did.
+[11:19] We asked for all three cars to be standing in the middle when you land on the page, facing each other.
+[11:24] As you scroll, two of the cars drive away and the one that's left turns and fills the screen while its details show up.
+[11:30] Then the next car gets its turn and then the last one. At the bottom of the page, all three cars show up together in the middle.
+[11:37] We also asked for lighting and shadows that give each car its own moment, and when you scroll through the finished page, you can see it came out just like we wanted.
+[11:45] But [snorts] there's one problem with the models that the tool came up with. If you put 3D models on your site, the page can take a while to load.
+[11:52] It works fine for people with fast internet, but it's a problem for everyone else.
+[11:56] That's because these models are really big files, so the page loads slowly and scrolling isn't smooth.
+[12:01] To fix that, you need to make the model files smaller. Sculpta comes with its own tool for that, but it does it by removing some of the detail, so the model doesn't look
+[12:10] as good. In our tests, it also didn't work on a model made of more than one part, but normally models are built like that.
+[12:16] But there's another tool that makes models smaller without that problem, and it's called GLTF transform.
+[12:21] It shrinks each car by about 80% and the cars still look just as good.
+[12:26] All the parts of your model also stay separate, so they can still move around just like you saw in the preview.
+[12:31] But shrinking the cars is one more step to remember on top of other things we added to our prompt, and that makes you wonder if you'd have to go through all of them every
+[12:40] time you use Sculpta. Each of those lines fixes something Sculpta's own skill misses.
+[12:45] That's a lot to type into every prompt, and if you don't prompt it the right way, the problem it fixes comes back.
+[12:50] But you don't have to go through them every time because we put all of these tips into one skill along with the GLTF transform shrinking.
+[12:58] With that skill installed, a plain prompt without those six lines gets you really good results.
+[13:02] If you want the skill, you can get it in AI Labs Pro, which is our community.
+[13:07] So if you've found value in what we do and want to support the channel, this is the best way to do it.
+[13:11] The link's in the description. That brings us to the end of this video. If you'd like to support the channel and help us keep making videos like this, you can do so by using the
+[13:20] super thanks button below. As always, thank you for watching and I'll see you in the next one.

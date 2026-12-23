@@ -1,0 +1,285 @@
+[00:00] You need to self-host GitHub right now. You can actually take all the things that GitHub does and host it on your own server that you control, which means when GitHub goes
+[00:08] down, you're still up. Microsoft no longer has control of your code.
+[00:12] You do. In this video, we're installing Gitea, a free open source alternative to GitHub that is surprisingly easy to set up.
+[00:18] And once you start using it, you're never going to look back. I've been using it for 6 months.
+[00:22] I'm going to walk you through how to self-host this, how to use a remote Git repository like Gitea, and get your agents connected so they can use it too.
+[00:29] Get your copy ready. It's time to get control of your code. Now, first, if the intro didn't already convince [music]
+[00:37] you, why should you do this? Two big reasons. Number one, and it's the obvious one, you don't have to rely on GitHub anymore.
+[00:43] That idea is so freeing, actually owning your own code and not having to worry, hey, is GitHub down today, which has been happening kind of often.
+[00:51] And number two, some of you have been coding with AI, right? But you may not be using things like GitHub, a place that can actually help you organize and track your code.
+[00:59] That's a mistake. In a previous video, actually pretty recent, it was right here, I showed you the magic of Git, the open source technology that powers things like GitHub and Gitea,
+[01:08] and how it can help you and your agents keep track of all those things you're building.
+[01:12] Cuz you're building some cool stuff, a bunch of new features and goodness. It can get messy if you're not doing it correctly.
+[01:17] So you need this. And this video is kind of a continuation of that Git video. So if you haven't already seen it, go watch it.
+[01:22] Don't worry. I'm still going to be here. I'll wait. Just going to sip my coffee. But seriously, self-hosting your own GitHub is so
+[01:31] powerful, and I want you to experience that. And just think about this, an AI agent opening a pull request on a server that you own, especially if you're going to be using local
+[01:40] AI agents. Man, just keeping everything local, this becomes the best situation ever.
+[01:44] And actually, I'll probably show you that. I will show you that. Now, self-hosting it means you're going to be putting it somewhere that you're going to host yourself.
+[01:50] Microsoft's not going to do it for you anymore. So where do you put it? Well, you want it to be somewhere reliable that won't go down, and you want it somewhere that's accessible to you and your agents.
+[01:58] So for that, we're going to through setting up your very own self-hosted GitHub, aka Gitea on the Hostinger cloud with a Hostinger VPS.
+[02:05] They aren't the sponsor of this video and the sponsor of you having an amazing home lab in the cloud.
+[02:09] Now keep in mind, the setup I'm going to walk you through will apply to cloud or on-prem in your home lab.
+[02:13] Now whatever option you choose, I'm going to be walking you through setting it up on Ubuntu, a fresh VM or a fresh VPS, and we'll be using Docker to install Gitea.
+[02:21] Now in theory, Gitea should be able to work on anything that runs Docker, and I'll have more advanced documentation below.
+[02:26] Now grabbing a Hostinger VPS is pretty stinkin' easy. Let me show you real quick. First we'll head out to hostinger.com/networkchuck or just check the link below.
+[02:33] And now is a pretty great time to jump in because they already have their Black Friday deal out.
+[02:37] So let's take care of that. We'll choose KVM 2, my favorite plan with all these goodies right here.
+[02:41] I'm telling you, if you haven't set up a VPS in the cloud with Hostinger, you can do so much with this.
+[02:46] In fact, this could be your coding hub. Host Gitea, install Cloud Code on this or Code X or whatever, and this is your always-up place to do things.
+[02:54] All right, let's pick it. And do you want to see some magic? Watch this. Do I have a coupon code?
+[02:58] Let's see. Chuck, apply. Boom, you just bought yourself some coffee.
+[03:01] And we'll choose Ubuntu for our OS. 2604, that's a good version. Let's go.
+[03:05] And continue. Choose where you want to put it, somewhere close to you, create a root password, and finish setup.
+[03:10] And while our VPS is brewing, we'll take a little sip of coffee. Also while we're waiting, have you hacked that YouTube algorithm today?
+[03:14] Let's make sure you do. Hit that like button, subscribe, notification bell, comment. You got to hack YouTube today.
+[03:18] Ethically, of course. And it's done brewing. We're going to grab our SSH command right here, click on these guys, click copy papers, and then we'll launch our terminal.
+[03:26] Now we're going to get logged into our server real quick. Paste that command, accept all the fingerprints, and put in that root password that you set up earlier.
+[03:32] We're just making sure we can log in. Awesome, we're in. Now real quick, keep in mind this VPS is on the internet, and currently we haven't exactly locked things down.
+[03:39] But don't worry, we are going to do that in a later step. But first I just want to install Gitea. I know you can't wait, I can't wait.
+[03:44] I don't care if you're on-prem or in the cloud, we're going to arrive here at a terminal waiting.
+[03:47] And the first thing we got to make sure is we got to have Docker installed and Docker Compose.
+[03:52] Here on Ubuntu, I want to copy and paste these commands. I've everything below.
+[03:55] Don't worry, you know I have guides below for every one of my videos. And actually I usually just like to go out to Docker's website and grab their official stuff.
+[04:03] So make sure we set up their APT repository. Just paste that sucker.
+[04:07] And then we'll grab this one command to install Docker and Docker Compose and all the fun things we're going to use.
+[04:12] Paste and go. And if you're like Chuck, you're saying all these words, Docker and Docker Compose, what the junk is that?
+[04:18] I'm glad you asked. I have a video for that here and here if you want to dive deeper.
+[04:22] You don't have to for this video, but it is fun to learn more about it. Don't worry. Again, I'll be here when you get back.
+[04:27] Okay, Docker is installed. Now we're going to get things ready for Gitea. First, we'll make a directory, mkdir Gitea, just like that.
+[04:34] And then we'll jump in there. cd Gitea. Now we're going to do something fun.
+[04:38] We're going to use a command to generate a password. Type in this, openssl rand -hex 24.
+[04:45] Go. That's going to be your database password. What I want you to do real quick is just grab that and copy it.
+[04:50] And now we're going to create a new file. We're going to use nano, the simplest text editor on Linux.
+[04:54] Type in nano and then we're going to name this file .env. It'll be a hidden file that's going to hide our environment variables, or not going to hide them, it's going to store them.
+[05:02] Open that file up and the first thing we'll add is DB _ password, all caps.
+[05:08] And we'll type in the equal sign and we'll paste in that password that we just made.
+[05:12] And enter and we'll add another option, another variable, Gitea _ domain, all caps.
+[05:18] Now what's that going to be? For the hostinger peeps, we're going to go out and grab that domain from the site.
+[05:23] If I go to manage my VPS I just made, skip. It's going to be this DNS name right here.
+[05:27] Now this is made for us by default. If you wanted to do a custom domain, you totally can.
+[05:32] Not going to cover that in this video for simplicity because this will work great.
+[05:35] I'm going to copy that. I'm going to make that my domain. And if you're like, Chuck, I'm going to be installing it on prem local, that's totally fine.
+[05:41] You can just make this your IP address, like 192.168.4.3. Whatever the IP address is of your server, this VM
+[05:50] that you made, you can do that. And then finally, we're going to add in acme _ email and just put in your email account, whatever you want to use.
+[05:57] I'm going to say Chuck at networkchuck.com for me. And that's all we got to do.
+[06:00] Control X, Y, enter to save that file. Because we'll type in nano and we're going to title this file we're about to open docker -compose.yml.
+[06:09] Leave that open. We're about to paste something in there. We're going to go out to get T's official site and grab all this gorgeous compose right here.
+[06:16] This is for their PostgreSQL database install because that's what we're what we're going to be using, that kind of database.
+[06:21] We'll just copy this right here, go back to our terminal, paste that in, and we're going to leave this as is.
+[06:27] Now we are going to customize this, but we're going to do it in a cool way. So hit control X, Y, enter to save.
+[06:32] Just type in an LS real real quick to make sure it's there. There it is. And then we're going to create one more file and this is so cool.
+[06:38] Type in nano. We're going to call this one docker -compose.override.yml. This will override some of the options inside that docker
+[06:46] file or inside that compose file rather. We're going to copy and paste everything I have below just like this.
+[06:51] And it's doing things like making sure we're setting the T database password to the one that we created, the domain we created, and it's setting up some things for us like
+[07:00] port overrides as well. That's it. Control X, Y, enter to save.
+[07:03] And then we're ready. All we have to do now is type in docker compose up -d.
+[07:09] This is going to bring up actually a few servers. And then that -d option is going to put it in daemon mode, which means it's going to run in the background.
+[07:17] Go. [laughter] This is my favorite part. Don't you love this? Oh, I love watching it go.
+[07:21] Okay, it pulled in all the servers and we actually can watch some more stuff right now with [music] this command.
+[07:26] I'm going to paste this real quick. Docker compose logs -f server and we see what it's doing.
+[07:30] It's actually going to pull in a LetsEncrypt certificate for us. And it looks like everything is good.
+[07:33] If I scroll up I can actually see where it got the the certificate, the LetsEncrypt certificate, and we're solid.
+[07:39] And it's ready to go. All we have to do now is go out to our website. [music] If you're at hosting your land with me, we're simply going to go out to our hosting your URL that we have, which
+[07:48] again was this guy right here. Make sure you preface that with an HTTPS. Fingers crossed, we're here.
+[07:53] Initial configuration. Don't get too excited. Now most of this we already set up with our file.
+[07:58] And we can actually see it looks good. Our website URL is correct. Our custom SSH [music] ports.
+[08:03] One thing we do want to change here is let's say only administrators can create user accounts, no self-registration.
+[08:09] We don't want people just signing up. That's crazy. I mean, we'd have to give them access to stuff, but I don't want people just signing up for accounts.
+[08:15] Let's also say require sign in to view pages. And we can do the administrator account settings, which I do want to add one right now for me.
+[08:21] And that's it. Let's click on install Gitea right [music] now. It's a cup of tea, but I like it.
+[08:26] What's up coffee while it's doing that? I should fork this and make get coffee. We're just in it.
+[08:31] We're here. Our own self-hosted GitHub. We did it.
+[08:36] It was so anti-climactic, right? How do we use it? Let's talk about it.
+[08:40] Okay, let's create our first repo inside Gitea. You ready? Top right.
+[08:44] We're going to create our very first repo on our self-hosted stuff. So exciting.
+[08:47] That sounded sarcastic. I'm actually pretty excited. New repository. Now we're going to pick up where we left off in our previous video on Git.
+[08:53] If you're like what? It doesn't matter. You can follow along just like how we are. I want to name this Git-Good.
+[08:58] Visibility, I don't have to make it private. This is my own private place anyway. No one can see it unless I invite them.
+[09:03] That's powerful. Um this is all I care about. Yep, that's it.
+[09:07] Create repository. Done. Kind of feels familiar, right? If you use GitHub.
+[09:11] Okay, it's made. Now let's get some code up there. Now we have our repo from our previous video.
+[09:16] Here it is. Git-Good. Very zombie themed. I've been playing Resident Evil Requiem and it's Halloween time, so I felt a little spooky and that's why we did that.
+[09:23] It lives here on my local computer. It also lives inside GitHub. We're going to touch on something cool here in a moment with GitHub.
+[09:29] You'll see. So it's local on my machine right here. It's also remotely on GitHub.
+[09:33] We want to make it remotely available also on Gitea, our new thing.
+[09:37] So here in our terminal, we have to get Gitea to trust us. And we're going to authenticate with SSH.
+[09:42] And all that means is we're going to look at our SSH key here on this computer, my Mac.
+[09:46] Dude, that's supposed to be a key. It's so bad. Looks like some kind of monster.
+[09:50] We're going to get our SSH key and we're going to throw it onto Gitea. If you don't already have an SSH key, you can make one right now by typing in SSH keygen or SSH-keygen.
+[09:59] We'll do -t for type and we'll say ed25519 and you'll hit enter to generate a new one.
+[10:04] I already have one, so I'm not going to do it. Just kind of enter through the prompts and you should see it in your .ssh folder like this.
+[10:10] Cat your home directory .ssh and it should be ID underscore ed 25519 and you want your public key so dot pub.
+[10:19] Catting it spits it out right there like a fur ball. We're going to copy that right now.
+[10:23] Just grab all that goodness. We're going to go to Gitea and up here at the top right you'll see our little avatar which you can customize.
+[10:30] I'm going to select that and go to settings and then right down here on the side left or left side we'll have SSH and GPG keys.
+[10:37] Go ahead and select that. We're going to add ourselves a key right here. Call it mine and we'll paste it in.
+[10:42] That's it. Add the key. Done. Now Gitea does want you to verify it in a very strange way.
+[10:46] Bear with me. Watch this. Click on verify and it's like you must provide a signature for the below token.
+[10:52] All that means is we're going to grab this stuff right here. Notice they have options for Windows PowerShell and CMD.
+[10:56] I'm going to use this. I'm going to copy it. Get back to my terminal. Here on my Mac paste that in.
+[11:03] No, no. I had to save path to private key. Notice they had a filler right here.
+[11:07] So we're going to put in the same path that we used earlier which was actually this one.
+[11:12] Got it? We're going to grab all this right here. Paste it here. Let's verify.
+[11:17] Cool. We're verified. See self-hosting is secure. Now how do we use it?
+[11:21] How do we actually talk to Gitea? We're going to open up our terminal and make sure it works real quick.
+[11:26] We're going to paste in this SSH command. Notice I'm using port 222 for SSH and notice I'm using my URL.
+[11:32] Do not copy mine. Use yours. Let's see what happens. We'll accept all fingerprints.
+[11:37] And would you look at that. Hi there network Chuck. You successfully authenticated with the SSH key named mine.
+[11:43] So now we're at the point where we can actually add our local code to Gitea.
+[11:47] And because I love the command line so much we're going to stay right here. You better believe it buddy.
+[11:51] So notice I am currently in my git good repo. LS there's all my stuff.
+[11:55] Typing git log dash dash one line. If I see it if I spell it correctly there it all is.
+[12:01] All the good things happening. Now what we're about to do is we're going to add a git remote.
+[12:05] Um but if you've already been using GitHub you might already have one, right? So if I type in git remote dash v you can see I have a remote that
+[12:14] points to my GitHub repo and we named it origin. I don't want to do that anymore.
+[12:18] So, I'm actually going to rename that. This is only applicable if you have an existing GitHub situation.
+[12:23] I'm going to say git rename origin to GitHub. There we go.
+[12:27] So now if I do git remote -v, that is now named GitHub and I can set up a new origin.
+[12:32] So here we go. Git remote add and this is where everyone can play along. We're going to name it origin and then we're going to specify what repo we're adding, what remote repo we're
+[12:40] adding for this one right here. And it's actually if we go out to our our Gitea, we can snag it.
+[12:45] Let's go to our home. There's that repo that we just created. Just going to click on it right here.
+[12:50] And there's the URL right here. Let's copy that. And we're going to be using SSH.
+[12:54] So I'm going to change it from HTTPS to SSH. I'll grab that URL, paste that right there, and it's added.
+[13:00] If I type in git remote -v, we now have a new origin with our new Gitea situation.
+[13:06] Now it's time to push our code. The command will be git push -u.
+[13:11] We're pushing to origin. That's our remote and we're pushing the main branch.
+[13:15] Ready, set, go. That was it. That's done. Let 's go take a look. Let's go to Gitea.
+[13:19] Let's refresh. Boom! It's up. Yes.
+[13:23] Oh, I almost had an aneurysm. [laughter] Man, we just successfully pushed our first [music] repo to our own GitHub.
+[13:30] But uh what about our agents? Like we used it, but can they use it? Yes, they can.
+[13:34] Let's set them up here right now after our little coffee. Okay, time to get your agent access to Gitea through its MCP, Gitea MCP.
+[13:41] Here we go. First, we got to give your agents an identity on Gitea. So here on Gitea, we'll go to our little profile up here, click that sucker, click on site administration, and then
+[13:50] over here click on identity and access and user accounts. We will create a user account.
+[13:55] I'll name mine Leon. User type is bot. I'll give it a random email address or just mine.
+[14:00] Create the account. Oh, it doesn't like that. Okay, how about this?
+[14:05] And with that account created, we'll now generate a token. I'll call this token access all the stuff.
+[14:11] I'll say what it can access. I'm just just going to say all, all read write. We are AI pill, people.
+[14:16] And generate that token. I'm going to copy it, put it somewhere safe. And now that our agent has an identity, now we're going to set up the MCP server.
+[14:23] After that we're going to go out to get T's repo for their MCP server, which is obviously going to be using Gitea.
+[14:28] If it wasn't, man, that'd be kind of wild. Be questioning this entire video. And we got to download that sucker.
+[14:33] So we're going to go over here to Releases and we'll choose the latest stable release.
+[14:38] And down here under Downloads we'll find what we need. Now for me, I'm going to be using ARM 64 because I'm on Mac.
+[14:45] You know your OS, pick the right one. So I'm going to jump over to Downloads real quick. My Downloads folder.
+[14:50] I'm going to curl that file. Again, I'll have all commands below, even for the Windows and Linux people.
+[14:55] Downloaded it. I'm going to unzip it. And then let's get back to our Gitea directory, our repo.
+[15:01] Now here is where it's going to depend on what you're using. I'm using Claude Code.
+[15:05] So this command might be different for you. But I'm going to add this MCP server.
+[15:09] So it'd be Claude MCP add. I'm going to call it Gitea.
+[15:13] Again, keep in mind I'm going to have all commands below, so you don't have to worry about it. I'm going to do dash E for some environment variables.
+[15:19] First one is Gitea host. That will be our Gitea host URL, your server URL.
+[15:24] I'm going to paste that there. And then dash E for Gitea access token.
+[15:28] And this is going to be that token that we just downloaded. I'm going to copy it again, paste that here.
+[15:33] And at the end very end of this I'll do dash dash and specify where that MCP file is, the server.
+[15:39] It's in Downloads Gitea MCP. Ready, set, go.
+[15:43] Now I should be able to jump in there. I'm going to launch Claude Code. I'll say use the I'm going to switch models to something real dumb.
+[15:51] Haku. Use the Gitea MCP and tell me how many issues are open on Gitea.
+[15:59] Let's see if it works. Oh, it's working. What did it say? It did it. It goes hey, your account came back as Leon.
+[16:04] That's kind of weird. That's you, buddy. Cool. Now what do you say we give this some work? You might recall from our previous video that one of the best ways to give your agent something to
+[16:13] do is to put it on to-do list. And both GitHub and Gitea use that in the form of issues.
+[16:18] I an issue. Let's create one. Let's go to our repo. We'll probably do it through our repo. So, I'll go to explore, find our repo, Git Good.
+[16:24] I'll go to issues. Yeah, we can make a new issue from here. New issue.
+[16:28] I'll name this Zombie Story. And I'll say add a hilarious moment in our zombie story .md file.
+[16:37] Now I feel like Chuck what are the Chuck you talking about if I look at our repo right now.
+[16:40] [gasps] Zombie Story is this dumb little zombie story we started writing in our Git video.
+[16:44] And where we left off was I swung my coffee cup like a bat.
+[16:49] So, let's see if we can have our AI work on this issue. So, creating the issue now.
+[16:53] Boom. It's issue number one. And I'm just going to go tell AI hey let's do it actually.
+[16:58] I want you to work issue number one on Git Good and GitT.
+[17:03] Commit on a branch, branch, and create a PR. Go.
+[17:07] It found the issue. Branch pushed. Open the PR. Oh no.
+[17:11] Leon's not a collaborator. He can't open a PR. Let's go fix that.
+[17:15] I don't know how to do that. Go to settings. So, we're on our repo. And look there's collaborators right there under settings.
+[17:20] Let's add a collaborator. Leon. Okay.
+[17:24] Leon. Can you not add a bot as collaborator? Oh, there it is.
+[17:29] Cool. All right, we just added Leon as collaborator. PR is open. There's URL.
+[17:33] Let's actually open it from here. And just like on GitHub, I mean this looks pretty familiar, we can merge it right here.
+[17:38] Let's merge the commit. Merge it. [music] And it has been merged and closed. If we go to our stuff, let me actually get out of Git.
+[17:45] So, I can go to our stuff. And if we go to our code, Zombie Story MD was updated 2 minutes ago.
+[17:50] And there's our new line. [music] No, it's more than that. The zombie stumbled dazed and dropped to his knees.
+[17:56] Nower chucked leaned over and asked have you tried turning it off and on again? The zombie groaned, shuffled into a corner and rebooted itself.
+[18:04] [laughter] That's so statement. Good job Haiku.
+[18:07] Now I'm going to create another issue and see if local AI can do this for us. Let's create another one.
+[18:12] New issue. Horrific ending. Add a horrific, terrifying, crazy twist ending to Zombie Story
+[18:20] .md. Okay, the issue, issue number three, and let's open up some local AI.
+[18:25] You can actually launch a local model through clackode. So I'm going to do that with this command here.
+[18:29] Launching Gemma 431B. I want you to work issue number three for get good on Gitea.
+[18:38] Create it on a new branch and create APR.
+[18:43] Okay, that's been working for a minute. While that continues to work, let me show you the next thing.
+[18:47] Mirroring. Now, I understand that many of you may still want to use GitHub, not because you want to use it as your main way to do your coding and stuff, but you
+[18:55] may want to have it public. Maybe it's going to be part of your resume. May maybe you want to have other people download the open source project you're working on, but you still want to have something
+[19:04] local and hosted. Can you have the best of both worlds? Yes, you can.
+[19:08] It's called mirroring. Let's set it up real quick. It's actually not that crazy. First, I'll have to go to GitHub because we are going to be mirroring to GitHub.
+[19:15] I'll go to my profile, go to settings, and developer settings, wherever they have that.
+[19:20] I can't even find it. Oh, there it is at the very bottom. We'll click on personal access tokens. No, let's do a classic.
+[19:25] No expiration. We can't specify the repo. That's okay. Okay, got my token. I'm going to go back to Gitea.
+[19:30] We're going to go to my little profile thing. Back in Gitea, here in our git good repo, we're going to go to settings.
+[19:36] And under basic settings, we'll scroll down a bit until we see mirror settings. Now, right here we'll put our remote repository URL, but first I'm going to do authorization.
+[19:43] My username will be the network chuck. That's the name of my account. And the password will be that token.
+[19:48] I'll check on sync when commits are pushed. The remote URL is Let's go grab it.
+[19:53] This sucker right here. .git and I'll add push mirror. Done.
+[19:57] I'm going to synchronize now and see if it'll work. Synchronize. It's pushing changes to get good on GitHub.
+[20:03] Okay, it did it. Let's go see if the changes are on GitHub. I refresh.
+[20:07] Ha, look at that. Zombie story. It does have our latest stuff. Yes.
+[20:11] Okay, it's now mirroring, which is perfect. Best of both worlds.
+[20:15] Okay, and I think it's finally doing it. There it goes. Local AI.
+[20:20] Let's go control O to see everything. He's doing all the stuff. This is set.
+[20:24] >> It's doing it. >> Uh I don't know why this makes me so excited and happy.
+[20:28] It's just because it's not using any cloud resources right now. It's all mine.
+[20:32] I mean except for the hosting your cloud, but I'm hosting that. Ah it did it.
+[20:36] Let's go look at it. So this was the issue. Fixed in PR number four. Let's look at that PR.
+[20:40] What does it say? What does it stood up and it didn't groan. It spoke. Actually you know what? Let's not read it yet.
+[20:44] We're going to merge it. Merge. Now let's go look at the live code. Zombie story.
+[20:49] [music] The zombie groan on. What does it stood up? It didn't groan. It spoken a voice that sounded exactly like Chuck's own, [music] but distorted.
+[20:55] It is spoken through a mouthful of wet gravel. Your coffee is cold, Chuck.
+[21:00] [laughter] Chuck looked down at his cup. The liquid wasn't coffee anymore.
+[21:04] It was a thick, pulsing, crimson sludge that [music] whispered his name.
+[21:07] He looked at his reflection in the sludge and screamed. His skin was translucent, sliding off his cheekbones like melted wax.
+[21:14] He wasn't the hero [music] of the story. He wasn't the He was a the glitch in the system, a dead man walking in a loop of his own making.
+[21:21] And the zombie in the corner was the only thing left [music] that was actually alive.
+[21:26] Dang, Jemma. Look at that. That was scary. That was pretty good.
+[21:31] Boom. Look away, I. It worked. Okay, time to lock down this VPS in the cloud.
+[21:35] It's going to be quick. Just a few things we're going to do. Knock out very fast. Ready, set.
+[21:39] Let's go. The first thing is an obvious win. Right now your VPS in the cloud will allow anyone to try and connect to it over port 22 and also
+[21:47] try the root password so they could try and boot uh brute force it.
+[21:51] So what we'll do is actually remove password authentication and only use SSH authentication.
+[21:55] Let's work on that first. Now actually that's pretty easy. In a previous step we'd already set up an SSH key.
+[22:00] So if I cat the one I have in my .ssh folder, this is my key and that's the one we're going to throw up there.
+[22:05] Mac makes it pretty easy. Windows makes it dumb. There is one command on Mac we can use and I'll have a Windows one below.
+[22:11] The command is ssh copy id and we'll specify our login for that server, which I forgot what it was.
+[22:17] Oh here it is, right here. And we'll need to put our password one more time and boom,
+[22:26] the keys are now copied. So, in theory, I should be able to do SSH root at that server.
+[22:32] It should not ask me for a password. We're in. It's authenticating us with our SSH key.
+[22:36] But that doesn't fix the password issue. You can still try and use a password. Let's change that.
+[22:40] We're actually going to create a lockdown file. Nano and create this file right here.
+[22:44] We're going to paste these things, these three lines. Password off, no.
+[22:49] Interactive authentication, no. Permit root login, prohibit password. So root can only log in with an SSH key.
+[22:54] Control X, Y, enter to save. Then let's make this sucker active by reloading SSH.
+[22:59] Done. And I'll try to log in real quick from this Windows PC I'm on right now cuz this is right here on my Mac.
+[23:04] Nope, denied. Now let's do some firewall rules real quick with the built-in UFW in Ubuntu.
+[23:09] First we'll do some rate limiting so people can't just hit port 22 over and over and over when trying to log into your stuff.
+[23:15] UFW limit port 22 and that's going to be TCP. Boom.
+[23:19] And then we'll tell it what ports are allowed to come in. So UFW allow and we'll do a comma separated list.
+[23:25] Support 80, 443, 222 and that's all TCP.
+[23:29] Now we'll enable UFW. Yes, we will do it. Let's type in UFW status and we can see all of our rules right here.
+[23:35] Next thing we want to do is actually not server hardening at all. We want to add some 2FA to your Git T account.
+[23:41] I don't know why I just snapped and pointed at you. I just felt like it was necessary. So let's Git over to Git T.
+[23:47] Sorry, my my Texan's coming out with this one, man. [gasps] We're going to go up to your profile, boop, and we're going to go to settings.
+[23:54] On the left we'll go to the security tab and we'll enroll in two-factor authentication right there.
+[23:59] Let's do it. And this is basic. Use your favorite app, scan that sucker, and put your code in.
+[24:03] Verify. Done. And make sure you store your single use recovery key somewhere safe just in case you lose that app or your phone or something.
+[24:10] Let's actually prove it works. I'm going to sign out. Sign in and what's my passcode?
+[24:15] Looks like we can also add a pass key, which is pretty sick. A two-factor's a good start.
+[24:19] And we're in. All right, let's land this plane. We got to land this video. What do you think?
+[24:23] Git T, you going to do it? I know there's other self-hosting options.
+[24:27] I went with this one because I've been using it for a long time and I trust it. I like it, and I wanted to give you something that I trust and I like.
+[24:32] I would love to hear in the comments as you get this sucker set up, how it's going for you, how much freedom you got now, how free you feel.
+[24:40] Let me know. That's all I got. I'll catch you guys next time. Hey, you made it to the end of the video.
+[24:45] At the end of my videos, I like to pray for you, my audience. 1 2 3 pray.
+[24:49] God, I thank you for the person on the other side of this screen, of this camera.
+[24:53] I thank you for who they are. God, remind them that they are fearfully and wonderfully made, that they are valuable, that they are loved, that
+[25:02] they're amazing, that they're gifted and talented, God. Remind them that their value doesn't come from their job, doesn't
+[25:11] come from what they do. It comes from who they are in you.
+[25:15] God, you made them. And that's why they're valuable, because they are loved and treasured.
+[25:23] Bless them today and bless their lives and their families. Let them step forward with strength and confidence in this crazy AI
+[25:32] world. And give them relentless optimism, God. I ask this in your name, Jesus.
+[25:37] Amen. Thank you for letting me do that. I'll catch you guys next time.

@@ -1,0 +1,162 @@
+[00:00] This video was brought to you by Asus. Does carrying a second screen actually change how you work?
+[00:06] I believe [music] so. I mean, I literally live with a fold eight and 249 inch curved displays.
+[00:13] [music] For me, this is the best setup I've built for myself.
+[00:17] Knowing that, [music] Asus proposed me to carry this and use it.
+[00:22] Sorry to say Asus, I wasn't really that interested at first until I tried it.
+[00:28] Getting pitched a dual screen laptop [music] sounds like the most prototype gimmicky CES hardware of all times.
+[00:35] The interesting thing though is that this is a device that completely proved me wrong and reshaped the way I travel.
+[00:48] Listen, first impressions. I just landed in New York City. I'm in the hotel.
+[00:52] Set myself up with this laptop. Wow. I kind of want to make this my travel work laptop.
+[00:58] This is this is like a huge game changer. Now, don't get me wrong.
+[01:02] I know this thing ain't cheap, but wow. This time of the year guys, I get to travel a lot.
+[01:08] I get to go to [music] a bunch of places for cars and tech. And because I'm away from the studio, it kind of requires [music] me to find a way to mimic the
+[01:16] workflow I have at the office because well, I need to work while I travel.
+[01:21] That can be entering emails, using Notion to keep up with the business, using Slack, WhatsApp, Google Drive, Chrome, [music] I mean, you name it.
+[01:29] What I'm trying to get at is that for me to be productive, I need this [music] workflow to make sense while I'm away.
+[01:37] And what I thought was a huge gimmick turned out [music] to be one of the most impressive laptops I've genuinely tried.
+[01:45] Turns out Intel is what powers [music] this. It's honestly super easy to get going with it.
+[01:51] Flip the lip at the bottom of the chassis, which like technically [music] becomes your stand.
+[01:57] This lifts the USB A 3.2 and Thunderbolt 4 [music] port, along with the power button, and exposes the hinge, which I
+[02:05] won't lie, feels [music] chunky at first, but then it kind of just disappears as you use this more and more.
+[02:13] That stand easily supports that dual layout [music] and makes the entire setup very sturdy.
+[02:19] This was like the first time I decided to use this [music] abroad as I was at the airport, you know, trying to catch my flight to
+[02:28] go to New York. [music] But that airport moment is where I fell in love with this.
+[02:33] [music] I mean, being able to detach a keyboard like that and [music] expose this dual screen is just like wild.
+[02:42] It's genuinely something I never thought I would get into.
+[02:46] >> So for the past few hours, we've been just working at the airport and look how this guy is moved.
+[02:50] And whenever he we go travel, he always brings these new techs and obviously we have to try them for the videos and all, but [music] this guy's moving different nowadays.
+[02:58] Check this out. I can find my new laptop for traveling. This is like next level.
+[03:02] This guy has [music] his whole office setup at the airport.
+[03:07] This is crazy. No more MacBook while I try Yo, this is insane.
+[03:11] I've never had this. This is freaking crazy, man. This is so cool.
+[03:15] Not only he has a dual monitor setup, but he's also connected to our our server at the office, so it's like he's home away from home, I guess.
+[03:24] >> Wireless keyboard, mouse. >> crazy. And is is there any delays on this?
+[03:30] >> No, like right away. >> What the heck?
+[03:34] >> Like it's crazy. >> Mhm. Now the question leaves me, when is Apple going to drop something like this?
+[03:40] >> So you can use it like this or you can just [music] use it with the digital keyboard it's got, but I genuinely think using it with
+[03:49] a dedicated keyboard is the way to go. I mean, look at how thin this thing is.
+[03:54] I could also not figure out for the life of me at first how [music] to connect it, but this does turn on and connects through Bluetooth.
+[04:03] This was also the first time [music] I used it through our private VPN.
+[04:07] You know, if you guys have watched the Unify [music] episodes and all the server stuff, you guys know I'm connected to that directly while I'm at the airport.
+[04:16] And yeah, being able to control my network paired with my Fold 8 and easily multitask to get any sort of
+[04:24] work done while I'm on the go is like you know, it's I've never experienced this before.
+[04:31] This type of workflow is nothing like I've ever used outside the office really.
+[04:36] And this airport moment really is the moment I fell in love with it.
+[04:42] But my worry at that point was, okay, this is pretty sick, but battery life, how is that?
+[04:48] Well, you see, I come from a Linux laptop that genuinely isn't the best with battery, which is technically why I
+[04:57] rock a MacBook as well. Power efficiency on a MacBook is [music] really good and the raw power it delivers in order for you to get any
+[05:05] type of work done on the go is insane. Windows laptops are improving, but it's not fully there yet.
+[05:12] However, you [music] can't have it all in life. You either pick peak productivity or peak power and efficiency.
+[05:20] This gives you the best of both worlds with productivity and efficiency.
+[05:25] Battery life is something that honestly, I've been testing a lot on this and I'm impressed.
+[05:30] First of all, I love that this has a MacBook like charger.
+[05:34] It makes it super easy to travel with. It's definitely not bulky and it's simple.
+[05:41] You can actually detach the plug from the brick, believe [music] it or not.
+[05:44] So it makes it super easy to store. The USB-C cable it came with is mad sturdy, like really sturdy and long enough for you to sit quite
+[05:53] far away from it. Do note, this is a 99 watt hour battery.
+[05:58] Charges at 100 watts via USB-C, but I've found myself charging it with my Anker Nano power Strip at 70 watts.
+[06:06] It's a slow charge at 70 watts, but if you want to eliminate the need for a brick on the desk, it works.
+[06:14] With its proper charger though, I am easily able to reach 50% in about 35 to 40 minutes, which is [music] nice.
+[06:21] You can You can only imagine how that comes in handy while traveling, right?
+[06:25] Now, as a laptop itself, I did run a really nice battery test to paint you a picture.
+[06:32] Turns out a few weeks ago I finally got around building my Linux server for the house.
+[06:37] Uh so while I build this new rig, I put a podcast in the background to listen to, and I had a few other apps open while this [music] was happening.
+[06:45] Battery life was at 65%, podcast playing on Chrome, full volume was on, keyboard brightness set to low, [music] and power set
+[06:54] to balanced. I actually did quite a lot with it because not only was I building this new rig and listening to a podcast, but I was using ChatGPT a lot
+[07:03] along with Notion and Devin. I'm becoming like obsessed with AI models now, especially finding ways to automate a lot of my workflows when
+[07:11] it comes to networking and dev stuff. So trying new stuff really makes me want to go into full geek mode, which eventually turns me into asking
+[07:20] quite a lot more from my computer. You know, running a lot more [music] resources in the background.
+[07:25] Uh with 3 hours elapsed, I still had about 40% of battery life.
+[07:30] That's about [music] At that same rate, a full charge would last
+[07:39] roughly 12 to 15 hours, I want to say. I love that because in laptop mode with practically 70% of what I do every day, this
+[07:49] works for me. By the way, I left this untouched from 12:17 p.m.
+[07:54] till 6:43 a.m. to be exact, and [music] Intel managed to dissipate 7%, which is really decent.
+[08:02] For me, the main issue with these laptops has always has battery life.
+[08:06] I also feel like I'm traumatized I'm coming from Linux, but I've been doing quite a lot of battery tests, and I want to see if this can handle
+[08:14] it. Now, this has been sitting here for the past like um I want to say two days almost.
+[08:21] Let me turn this on. And I don't remember shutting this off, but we are at 17%.
+[08:26] Oh, sleep mode on Linux, guys, oof, so bad, practically non-existent, but anyways, that's a much more complex topic.
+[08:35] With the days, I did use [music] this a lot, especially to mess around with my server and agents, but uh by the second trip, that
+[08:44] trip made me realize how truthfully this was [music] going to be the travel laptop from now on.
+[08:51] Literally on my second trip with this laptop, I love it.
+[08:54] I really really freaking like it. It's awesome. You know, I have been just bringing it with me everywhere.
+[09:00] Look at this. It's freaking cool, definitely. You know, after living with it for a couple of weeks now, the chunkiness really doesn't bother
+[09:09] me at all, like at all. When you can do something like this, right?
+[09:12] You just, you know, open it like a regular laptop, and then you can just like disconnect the keyboard, bam.
+[09:20] And then you have like the second screen right below, and you can have this behave like a keyboard as well.
+[09:27] Look at this. It's pretty freaking cool. See right here, you have like that virtual input, bam.
+[09:33] And then this becomes the keyboard. I really do feel like they thought of everything.
+[09:39] Um check this out here. Boom. Oh.
+[09:43] Sorry. There you go. Look at that. And then like this obviously acts like the trackpad, and it has like a haptic feedback on
+[09:52] it. So there's that. You can use it like that, but I'd rather just use the keyboard to be honest with you.
+[09:57] Um it's much much simpler. And genuinely, guys, up to now, I've been pretty happy with battery life.
+[10:03] >> I ran this one battery test [music] when I was in San Francisco for a meta.
+[10:07] Turns out I had this entire free night to myself and I really [music] needed to catch up on work.
+[10:13] So, you know, all I wanted was to practically feel like I was at the office.
+[10:18] The office setup really is built to boost [music] my productivity, okay?
+[10:21] And every time I work abroad on a laptop, man, it takes a lot for me to really [music] be as efficient as I can compared to being
+[10:30] at home on dual monitors. But you know what? This this for me sealed the deal because after
+[10:38] working in dual monitor mode for about 4 hours, not only was it enjoyable really, but my laptop had gone from 100% to
+[10:47] 43% Theoretically, with all the things that I was doing that night, working non-stop, I didn't stop, I
+[10:55] can easily get 7 to 8 hours of battery life with two screens, two OLED screens.
+[11:03] Yeah, check this out. John is currently in New York
+[11:11] City while I'm here. I'm quite happy. I just feel like I've been traveling non-stop.
+[11:17] He went for a campaign with Amazon. Believe it or not, I was actually supposed to leave for Apple at the end of this month, but I can't.
+[11:23] I was going to take this bad boy with me. Can you guys actually believe that this actually separates two 144 Hz
+[11:33] OLED displays, this hinge right here? How insane is that?
+[11:37] Two 14 inch ASUS Lumina Pro displays.
+[11:42] Crazy. Aside from having two really impressive screens, okay, the part that really mostly like amazes me is how I can simply turn this
+[11:51] thing into just a simple laptop, you know, fold it all up and and take it to bed and then it's like a regular laptop all over again because really aside
+[12:00] from feeling a tad chunky, it it doesn't weigh that much more.
+[12:06] Yeah, the fact that it's able to push dual 14 inch [music] OLED touch screens and barely get hot on my lap is really it's crazy
+[12:14] when you think about it. I've actually yet have to feel this laptop getting like uncomfortably hot.
+[12:20] It gets hot but not uncomfortably hot. Keyboard and trackpad like they they just feel cool.
+[12:26] The chassis feels normal. [music] The display feels normal.
+[12:29] These have been like two displays that no matter what I'm doing both of these are 3K screens rated at 500 nits with up
+[12:38] to 1,000 nits of peak brightness [music] for HDR and you get full DCI P3 color coverage on both and they're cool.
+[12:45] You can also weirdly arrange them uh like you can [music] rotate the laptop and have two portrait displays side by side.
+[12:53] It's actually kind of cool and I guess if you got like AI agents [music] running all over the place or uh code this is definitely useful.
+[13:02] I will say ports wise I love it's got a full-sized HDMI 2.1 a 3.5 mm headphone microphone combo
+[13:11] jack but uh no SD card guys. Uh yep uh it's a miss for me.
+[13:16] I have to carry an adapter with me around to make sure I can plug in my SD cards.
+[13:21] Anyways uh I still find it incredibly good at getting work done in that manner and it's easily able to use some of the Photoshop AI capabilities
+[13:30] that the tool delivers to make your edited picks that much better.
+[13:34] It's freaking cool. Yep. [music]
+[13:48] [music] [music] [music]
+[14:09] Woo. Okay. Uh I tried opening this. I honestly I don't even recommend you try opening something like Um, I don't know if my connectors are
+[14:18] now in too deep because I was trying to pry the display out of the chassis.
+[14:24] So that's like the scary part. Because much as I kind of want to show you guys what's in here, um, I'm not going to because I actually used this laptop and I
+[14:32] do not want to break it. I already scratched it. Like I don't know if you guys can tell, but all along the edge right here it's all scratched.
+[14:40] I usually like opening these up to show you what's upgradable in there, but by the way that went, I'm not sure there's anything inside in there that's
+[14:50] upgradable. Anyways, uh, the keyboard [music] at least it was good. Uh, I did test it by turning it off and slapping it on the on the second display.
+[14:59] [music] That connection allows for the trackpad and keyboard to communicate, but I really wanted to take a look at the thermals with you guys cuz it's pretty impressive
+[15:08] what they've built here. Like I said, this thing really barely gets hot.
+[15:12] Uh, I just find it fascinating how you just slap two displays together on a laptop and it runs way cooler than my Fold 8.
+[15:20] Yeah. I also wanted to take a look at this six speaker system cuz they are good enough for what this is, believe it or not.
+[15:28] They also inserted two front firing tweeters hidden in the hinge.
+[15:34] I thought that was pretty cool. I think overall the build is extremely sturdy also and very well designed.
+[15:40] I mean, after using it for almost a month at this point, I am pretty happy with how it's been doing.
+[15:46] There are absolutely no scratches [music] anywhere aside from the ones I just made.
+[15:52] Uh, fingerprints are also really not that noticeable. And like the other Zenbook laptops, this is still made out of a ceramic surface layer called Ceraluminum.
+[16:01] It is very nice to the touch. I can confirm it's durable from the past Zenbooks I've used, although that material doesn't propagate everywhere.
+[16:10] The only thing that trips me out a bit with this laptop, uh, it's how thin the keyboard is.
+[16:17] I have no problems with it while it's on the chassis. That's totally fine, but when you know, when I take it off, this thing is incredibly thin.
+[16:26] Just to demonstrate how thin it is, it's almost as thin as a USB-C port.
+[16:32] Yeah, which already in itself is impressive, but if you ever sit on this by accident, I'm scared it'll crack.
+[16:40] So yeah, you just have to be mindful too of where you use this and where you leave it.
+[16:45] I will say the flex is really sturdy. Doesn't scare me to have it out like this, not at all.
+[16:51] The other thing that also trips me out a little bit is that you no longer need to take care of one screen.
+[16:57] So yeah, now [music] you need to take care of two screens. And if one breaks, what happens then?
+[17:02] What happens to the flow of it all? Can you send this for repair?
+[17:07] Last thing I wanted to show you by the way is the quality of the webcam.
+[17:11] I find the video quality lacks, but man, the audio is actually really really solid.
+[17:15] Apparently this has a 1080p webcam. You guys let me know how it looks and how it sounds.
+[17:20] I did have a couple of meetings with this on Google Meet, on also Zoom, Webex, and also Teams.
+[17:29] That's a lot more than a couple of meets. But anyways, this is how it sounds and this is how it looks.
+[17:35] Listen, honestly, I've [music] set this up exactly the way I have my computer at the office set up.
+[17:40] Same apps, same everything. The only thing I can tell you for sure this cannot do is edit video.
+[17:47] I'm talking about like heavy video, especially footage coming out of an FX3.
+[17:52] [music] But everything else works just as expected. This is what allows me to feel like I'm at the office when I travel.
+[17:59] I genuinely couldn't ask for more. This will live in my travel drawer ready to go for the trips I'm away.
+[18:06] If you travel a lot guys, honestly, especially for work, this is probably the best laptop you can consider.
+[18:14] It makes a world's difference. >> in

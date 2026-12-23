@@ -1,0 +1,241 @@
+[00:00] and that's really what's propelling the industry. >> $80 million. That's how much Nvidia spends on [music] research and development every single day.
+[00:09] In the last three months alone, Nvidia brought in $116 billion.
+[00:15] from data centers, $108 billion. The other $8 billion is everything else, including people like us, the ones buying their
+[00:23] graphics cards, their gaming laptops, even the chip inside the Nintendo Switch too.
+[00:28] But now there's something new, RTX [music] Spark, Nvidia's first real shot at what Apple did with Apple Silicon, [music] a
+[00:36] CPU and a GPU on one chip sharing one pool of memory.
+[00:41] [music] And this, this is one of the first laptops to have it, the ASUS ProArt P14.
+[00:48] ASUS sent it over and sponsored the video and have been using it as my main computer for the past month for this video.
+[00:56] And I think Nvidia is coming for Apple.
+[01:08] You see, here's what's interesting. We all know Nvidia doesn't [music] sell chips anymore, right?
+[01:14] In fact, it's actually giving its models away as well, fully open like weights, data, how they trained it, like even butt hugging
+[01:22] face, uh, the place [music] where people download most of these models.
+[01:26] Because what Nvidia seems to want [music] is to run these models on your desk instead of the cloud.
+[01:33] And if that's going to happen, well, guess what? They want you to run them on their chips.
+[01:41] If you guys enjoy the passion and heart we pour on these videos, please consider subscribing.
+[01:45] We're trying to hit that 700,000 subscriber mark.
+[01:49] I hope you guys enjoy the show. The P14 is a byproduct of data centers, the byproduct of a $108 billion data center
+[01:58] business. This is a I've been using for a while now, running 24/7 connected to some of the most expensive equipment I own, powering
+[02:08] a full desk setup that never sleeps, Hermes.
+[02:12] But to understand how a laptop like this even exists, think about Formula One.
+[02:18] Some of the smartest engineers on the planet, budgets in the hundreds of millions, all to make one car a few tenths [music] of a second faster.
+[02:28] Hybrid engines, energy recovery, cooling, materials, software.
+[02:33] But over time, it finds its way down. The Mercedes AMG One runs an engine derived [music] straight from
+[02:41] its Formula One car. And smaller pieces of that engineering end up eventually in the cars the rest of us drive.
+[02:49] And so Nvidia, Nvidia kind of works the same way, except the racetrack is a data center, building some of the
+[02:57] most powerful computers on Earth. And this is the part most people don't realize.
+[03:03] Nvidia doesn't just sell one piece of the data [music] center. They sell the GPUs, the CPUs, the networking that connects thousands
+[03:12] of them together, [music] entire server racks built, cooled, and ready to plug in.
+[03:17] I mean, one single rack can hold 72 GPUs that work together like one giant computer.
+[03:25] And on top of all that hardware, the software. CUDA, almost 20 [music] years of tools that developers and AI
+[03:34] companies build everything on. Sounds familiar? It's exactly what Apple does with people like you and me.
+[03:40] Apple makes the chip, the hardware, the software. So once you're in, you don't really want to leave.
+[03:48] Nvidia did the same thing with data centers. Once a company builds on CUDA, switching isn't just buying different chips, it's rebuilding
+[03:57] everything. And to make those racks work, Nvidia had to solve the hard part, getting a CPU and GPU
+[04:05] to share data fast without wasting power. RTX Spark takes that same idea, the same gray CPU and black
+[04:14] well GPU designs and shrinks it into a laptop.
+[04:18] All of that practically ended up in here. >> quick first impressions of this laptop.
+[04:25] The trackpad is nice and big and it's haptic. Like it has haptic feedback when you click on it.
+[04:31] It's not like a mechanical thing from what I can see. Very nice. I really really like this.
+[04:37] This is a good start. I don't know if you guys can hear it, but It's also insane uh the whole workflow
+[04:46] I've been able to build across the years. Like I already have access to my server at the office right now.
+[04:51] It's pretty freaking crazy. I love it. Now you guys see this?
+[04:55] Uh this is my main computer at home. I would need to pretty much replicate the same workflow on this basic scene.
+[05:02] So that's what I'm going to do because this is the exact same workflow I have at the studio now here at home and now I'm going to have it in this RTX Spark.
+[05:10] This is what everyone has been talking about, the latest and greatest when it comes down to hardware powering a laptop.
+[05:17] [music] This has been a laptop that well I've been using like any other cuz truthfully as exciting as this new tech sounds, nothing has
+[05:26] changed within my main workflow. I mean for the sake of understanding this new architecture, I did use it a lot.
+[05:33] I mean the first day I was glued to it. This here is a laptop that weighs 1.48 kilos.
+[05:39] It's a 13.9 mm thin at its thinnest.
+[05:43] The whole body is CNC machined metal, not much flex, but some weird alignment I discovered a few days ago.
+[05:50] I'll I'll talk about that later. I think its strongest suit though is the panel.
+[05:56] [music] Acer make one of the best OLED panels out there.
+[06:00] A 14 in 3K OLED display pushing 120 Hz and up to 1,600 nits in HDR.
+[06:08] It offers [music] touch, stylus, you know, the whole thing.
+[06:12] And the haptic touchpad is big and feels great. And unlike a lot of thin laptops, it didn't give up its ports, you know?
+[06:20] Because here, uh well, this is what actually allowed me to really power up my entire desk setup I built a few weeks [music] ago.
+[06:29] Three USB four, um a USB-A, a full-sized HDMI, and a full SD card reader.
+[06:35] All of it is powered by a 90 watt hour battery. And to test RTX Spark, I did quite a few battery life tests.
+[06:43] So I'm just doing this whole project right now. I'm almost done. Computer is currently at 38%.
+[06:48] It's [music] 9:37 AM on this computer. Uh I have to change the time really because the real time is 12:37.
+[06:55] Yeah. So I think if I do the math, I think I started working at like 6:00 AM.
+[06:59] Uh so 3 hours and a half, I've eaten about uh 52% 60 %.
+[07:06] Yeah, 62 %. And note that I've been keeping brightness at medium to high.
+[07:10] Also keyboard brightness, it's been at low. And let's take a look right here.
+[07:14] Power mode set to balance. Apparently with my current usage, uh my estimated time remaining is 2 hours and 18 minutes.
+[07:22] It makes sense. I mean, these are the apps I'm I'm currently using.
+[07:25] From 100 % to 30 % I often saw 4 hours of use, but I mean, that was the first week I really started using it.
+[07:33] As the days went by, this easily became [music] my daily laptop, the laptop I used to get work done.
+[07:39] I used it a lot with Codex to develop some websites, little projects I have going on with Anki [music] Motors.
+[07:45] And I was always checking the time because really guys, I think we can all agree that power efficiency is the main issue with Windows laptops.
+[07:52] No matter what you do, a Windows laptop with a very regular workflow, like [music] it could be the most admin workflow ever, lightweight without
+[08:01] asking too much of it, most of them struggle to get through a full work day.
+[08:06] [music] So does RTX Spark fix that? Um, honestly, not really.
+[08:11] It's not worse than other Windows laptops, which is already impressive with this much power inside, but it's not MacBook level either.
+[08:19] This [music] is first generation hardware, so I'd expect the next one to hopefully do better.
+[08:25] That's a bet, not a promise. [music] Anyways, look, this is a laptop I brought everywhere with me, my own little data center in the car, which is impressive.
+[08:34] It also chilled in my kitchen island for for days. I used it a lot to listen to podcasts while I cooked.
+[08:42] >> I'm in no way saying I don't appreciate I I our viewers are freaking incredible.
+[08:46] I'm just saying like >> The the the the podcast that like the business guys go on are like, you know >> The speakers are better than most thin laptops, but
+[08:55] six speakers, two tweeters, and four woofers with Dolby Atmos, they still aren't punchy enough to fill an open room like my kitchen.
+[09:04] This laptop, however, I think is the best Windows machine I've ever had the pleasure of connecting to a full desk setup with the right control
+[09:12] panel settings, the right Thunderbolt 4 cables, um and the the right displays.
+[09:18] I discovered throughout the weeks that this can easily power up my peripherals, including my audio setup and connect to my server at
+[09:27] 10 gigabit speeds. So, there goes the P14 powering the entire desk setup.
+[09:32] Right now, I'm actually going to download Starfield. I'm going to download that quickly cuz I actually want to try it out.
+[09:38] I've noticed that um DaVinci with both of these dual monitors running at 120 Hz runs buttery
+[09:46] smooth. [music] DaVinci runs buttery smooth. It's actually very, very nice, so I actually want to take a look at Starfield.
+[09:52] So, I'm going to download that, install it, and now we'll take a look at it together.
+[09:59] Those those are the fans. I just changed the power mode to best performance cuz I'm connected to the desk setup, so I kind of want to get like full performance.
+[10:07] I also changed uh my what's it called?
+[10:11] The screen sleep and timeout stuff. I never wanted to turn off it's connected to the desk setup.
+[10:20] So I got that going. But [music] the fans are pretty loud right now.
+[10:23] Although this I can easily tweak the fan curves so it doesn't get too too hot like that.
+[10:29] Anyways, um Starfield is ready to play. So let's actually click play.
+[10:35] And let's take a look at this together. Oh. Yes.
+[10:40] The beauty of RTX Spark is that it isn't just Apple Silicon for Windows.
+[10:45] It's still RTX. I can run Starfield on high settings, DLSS on balanced with no frame generation and enjoy some proper AAA
+[10:54] gaming on a laptop like this with graphics that are getting pushed into literally dual ROG OLED ultrawides at 3440 by
+[11:03] 1440p. Spark generates uh you know anywhere from 30 to 80 frames per second depending on what's on the screen
+[11:12] and the game looks absolutely stunning. Stutter free for the most part, but again it all depends on the scenes it needs
+[11:20] to render. The bigger the world, the less the FPS.
+[11:24] But uh yeah, I think that what really [music] surprised me here was thermals because really at the end of the day I was expecting this
+[11:33] to get incredibly [music] hot like every other gaming laptop I've owned.
+[11:38] Damn. Okay, I'm actually extremely I'm actually extremely impressed with the way it's handling it.
+[11:44] Um I'm in high settings like I said. It uh drops below 30 frames per second depending on the scenes.
+[11:52] It's not as bad as uh I thought it would be.
+[11:57] Like I've been literally playing Starfield for the past hour and uh thermally as well like that's even a word, but you know what I mean.
+[12:06] Very nice. The computer's not that hot actually. Let me just Maybe let me just disconnect this whole thing.
+[12:14] Wow, yeah. It's not as hot as it should be getting. Uh wow.
+[12:18] Okay, that's nice. Game also resumes like right away. Um that's also very very cool.
+[12:23] Yeah. This display, by the way, gorgeous. It's also touch. Um this is a lot like the MacBook Pro.
+[12:30] Like I mentioned before, this here is a 14-in 3K [music] OLED display pushing 120 Hz and in a game like Starfield, I mean an OLED like
+[12:38] this makes space actually look like space. Even though this is an extremely glossy display, I I find that the brightness is
+[12:47] plenty, so it actually helps. The border though could be a little bit less chunky, but I guess that's okay.
+[12:54] For video editing, which I'm sure many of you don't really care about, but RTX Spark keeps up with my MacBook for my workflow like very
+[13:02] damn well. I will go ahead and put that statement out there actually, but this has been performing better than my Windows PC at the office with
+[13:11] an RTX 5080, which is directly [music] connected to the server I stole my footage in.
+[13:16] It lags less for some reason and I mean I'm at home editing footage that lives [music] somewhere else.
+[13:22] Uh actually, the past three videos have been edited on this machine and those were big projects.
+[13:28] So I'm finally connected to 10 gigabit Ethernet speeds through USB-C because of a Ethernet dongle I actually got from Unifi.
+[13:36] So yeah, that's how this baby is connected to that.
+[13:40] Through Thunderbolt 3 I believe because of a Unifi adapter I got for the P14.
+[13:46] Today is November 18th. Been using [snorts] this laptop every single day as my work laptop or actually uh work computer really.
+[13:55] Yeah, like literally the work computer. And weirdly enough, I wasn't expecting this from my Windows PC, but it's been stutter-free for the most part.
+[14:02] Now it's currently 6:49 a.m. I have a no wheel change to a 10 at 7:15 a.m.
+[14:08] and I'm probably going to stay and wait for my car because I have a laptop.
+[14:12] I'm just going to work there. The beauty of a laptop like this is power everywhere, right?
+[14:19] It's my workstation and it plays nicely with my iPhone through WhatsApp and local send.
+[14:24] I can easily take this to the office, you know, if I need it to. Um like the other day I was doing some work on a platform I'm building with Lovable for you guys.
+[14:33] Lovable is like another one of those AI platforms I use to get a lot of stuff done, mainly coding to be honest.
+[14:39] But being able to bring this laptop around and connect it to my servers at home or at the office is exactly what makes a
+[14:48] laptop attractive, right? At 1.48 kilos with one 140 watt USB-C charger and no giant power brick,
+[14:57] I've got a little server like powerhouse going from my desk to the car, to the office, to anywhere else I'm going.
+[15:04] And when I'm somewhere without good Wi-Fi, I can still run an AI model right on the laptop.
+[15:11] Like no internet needed. Yeah. This is This is the insane part.
+[15:17] Can't believe we are currently in December. Pretty crazy. Um listen, this is This is a crazy laptop.
+[15:23] These are the specs of this laptop. 128 GB of RAM.
+[15:28] This is fully loaded, really. Truthfully, uh I wasn't expecting all that much with this laptop.
+[15:34] And then I kind of thought about it, man, I could make a really cool video about this because it's so freaking cool.
+[15:40] Hermes is running. I'm running a local model. Um I'm trying to learn about option trading.
+[15:46] I can just send this. And this is not like cloud, right? It doesn't run in the cloud.
+[15:51] It's running on this machine. So again, the model doesn't run on the cloud.
+[15:54] It runs on the machine itself. And that is very interesting.
+[15:58] So theoretically you can give it um sensitive information.
+[16:02] But look at this. Now that it's running, uh the GPU is going crazy. 100% utilization.
+[16:07] So there's that. Um I will say the laptop for me hasn't been perfect.
+[16:10] The other day uh I You know, I opened the lid and I couldn't really control the brightness of the display.
+[16:18] It kind of weird, glitchy. It's happened quite a few times already.
+[16:23] Uh so there's that to be fixed. With the fact that this is also an ARM platform, well uh there are some apps that I actually use that are just not
+[16:31] compatible, so I can't use them. Kind of sucks. That's the nature of ARM.
+[16:35] I also love the P16, okay, the blacked out one that I was using as my main laptop last year.
+[16:41] I don't like this silver model because it scratches quite easily.
+[16:45] I don't know if you guys can see, but because I bring it everywhere with me, uh I put bags and stuff on it, and yeah, it's kind of all scratched up
+[16:53] a bit. Anyways, I do want to get into temps. Uh right now this is uh running fairly hot-ish.
+[17:00] It doesn't get hot here, which is really nice. Like it doesn't get as hot as like a gaming laptop.
+[17:05] So let me talk about thermals. Oh, I got my my response. Nice.
+[17:10] RTX Spark laptops, uh they run between 45 and 80 watts.
+[17:14] That's a fraction of what I have big gaming laptop pulls, and mine runs a hell of a lot more than just itself.
+[17:23] This is a laptop that connects an entire dock via USB 4. It also connects to an Ethernet dongle that provides 10 gigabit Ethernet speeds via
+[17:31] USB 4. [music] Aside from that, I have a proper SD card reader dongle connected to the other USB 4 port [music] cuz I mean when it's docked, the
+[17:40] built-in reader is hard to reach and the one on my CalDigit isn't as good as this one.
+[17:46] Some chassis will deliver different ports by the way and designs as well.
+[17:50] I do find the P14 has the right amount of ports and also the right amount of vents to let this thing breathe.
+[17:57] I mean my laptop holder sure helps because it lets the entirety of the laptop kind of have proper airflow.
+[18:04] This matters most when I'm pushing it, right? Uh this thing pulls around 75 watts in short bursts.
+[18:11] This is what more or less my Blackwell GPU with 6,144 CUDA cores does to this thing.
+[18:19] [music] By the way, that's the same core count as a desktop RTX 5070, except a desktop 5070 [music] pulls around 250 watts.
+[18:28] This runs on a fraction of that, and it doesn't have VRAM the way a normal GPU does.
+[18:35] It shares the laptop's 128 GB with the CPU.
+[18:40] So you'll basically never run out of video memory in a game. Memory that moves about 300 GB a second.
+[18:47] A desktop RTX 5080 moves almost a thousand.
+[18:51] So it has tons of room, but a narrower road, if that makes sense.
+[18:56] [music] And that's where the the AI comes in. Inside the GPU, there are three kinds of cores, okay?
+[19:02] Take a look at this. CUDA cores draw the image, okay?
+[19:07] RT cores calculate how light bounces, [music] and tensor cores run AI.
+[19:12] DLSS uses those tensor cores, right? The game renders at a lower resolution, and then AI kind of comes in and rebuilds the image back up
+[19:20] to full resolution. In games like DOOM Eternal, there are things like path [music] tracing, for example.
+[19:27] Normal games fake a lot of their lighting. Path tracing actually simulates rays of light bouncing around the whole scene.
+[19:34] [music] It's like the most realistic lighting you can get and the hardest thing you can ask a GPU to do.
+[19:42] [music] And then there are effects like motion blur and radial blurs.
+[19:46] Motion blur smears things as they move like a camera would. Radial blur blurs out from a center point, right?
+[19:54] So when you're sprinting or in a car chase, it feels like speed.
+[20:00] With all this, not only was I able to get a steady 35 frames [music] per second playing DOOM Eternal at ultra settings,
+[20:08] but also keep this laptop running at very, very impressive temperatures [music] internally.
+[20:15] Nothing running over 75° for the most part.
+[20:18] You know, what really blows me away is that this is not an open world game.
+[20:23] James is not an open world game. In GTA 6 still manages to look so [snorts] much better.
+[20:30] Uh, it's crazy. Yeah. But don't get me wrong. The game looks good.
+[20:35] It just doesn't look as good as GTA. All running on on this obviously, [music] right?
+[20:39] Very impressed with performance as well. It's been great. Um, this this keeps breaking sometimes, but I'm I'm averaging like uh 35 to
+[20:47] 40 uh frames per second. Thermals have also been really really good.
+[20:51] This is the hottest uh I've seen it. And it's crazy because when you touch it underneath, like it's insane how not hot
+[20:59] this is. I've also got a little bit of clearance here and he doesn't really accumulate much uh [snorts] here.
+[21:05] Now, you surely don't pay this amount of money just to game. Not at all.
+[21:09] This is actually to run local models, which is very interesting.
+[21:14] And after using this for a little over a month, I kind of want to see how it performs against a $20,000 Mac Studio.
+[21:22] Um, not this. This is a $10,000 MacBook Pro, but uh I haven't really been using it since I've been on the Spark so much.
+[21:29] I think it's time for me to install Hermes. Let me talk about Hermes a bit.
+[21:33] Hermes, an open source AI agent that runs entirely on your own machine.
+[21:37] [music] I've personally spent a lot of time on Apple hardware just to run AI models at home, like the Mac Studio with the M5 Ultra and now the MacBook Pro
+[21:46] with the M5 Max. So using Hermes, I decided to compare all three until I ran into a few hiccups cuz well,
+[21:55] Hermes sets itself up differently on every machine, which made the results all over the place.
+[22:00] Although before any of that, I did tweak one setting on the P14.
+[22:06] So here's something I didn't know. I guess this is what makes uh this Nvidia configuration a little bit different compared to Apple silicon in a way.
+[22:12] Okay, he said this laptop has 128 GB of memory, but Windows is showing about a 64 uh really?
+[22:20] And that's where it caps at. And then I was like, okay, well, where's the rest of that 64 [music] GB of memory?
+[22:26] Where can I go get? Well, that is reserved for the GPU.
+[22:30] And even though it's literally split in half, this is how they share their memory pool.
+[22:36] Now, I can change that, okay? Nvidia made this app, okay?
+[22:39] The Nvidia app. We're all We all know about the Nvidia app, right? You use a lot a lot to update your drivers and what not.
+[22:46] But I can top it up to 96 gigabyte and then the rest is pretty much reserved as a safety measure for Windows from
+[22:54] what I understand. Now, why would you do that? Well, essentially more memory means bigger models.
+[22:59] For Mac, you don't even get this option from what I can recall. But this does mean that the trade-off is that Windows gets less.
+[23:07] Now, let me apply this and I'll restart it now. What you need to know about AI is that it doesn't read words.
+[23:14] It reads tokens. [music] A token is about three quarters of a word.
+[23:18] So tokens per second is just like the speed. The two numbers that matter are how fast it reads your prompt and how fast it writes
+[23:27] the answer. To make it fair, I took Hermes out of the equation, right?
+[23:31] Because it sets itself up differently [music] on each machine like I said.
+[23:35] I loaded Qwen 3.8, a 27 billion parameter model.
+[23:39] Same file, same engine, [music] same settings, just chip versus chip.
+[23:44] Reading the prompt, [music] the P14 827 tokens per second.
+[23:50] Writing the answer, the P14 15 tokens per second.
+[23:55] Every word the AI writes, [music] it has to read the entire model from memory again.
+[24:01] So writing speed comes down to one thing. How fast the memory is.
+[24:06] The P14, well, it's about 300 [music] gigabytes a second.
+[24:10] I mean, you guys remember the narrow road from the gaming chapter? This is it.
+[24:14] But 15 tokens a second is about 11 words a second.
+[24:19] That is still faster than I can read. That's memory bandwidth.
+[24:23] And Apple, well, you guys guessed it. They have a lot of [music] it. The MacBook Pro reads uh about the same speed and writes a tiny bit faster.
+[24:31] And [music] the Mac Studio, well, it's a desktop and it's it's faster again.
+[24:35] But these machines are built for very different people.
+[24:40] For references, I ran the same test on my Mac and here are the results.
+[24:45] Now, where does that leave the P14? It's first generation hardware in a smaller body, 14 in and weighs
+[24:53] 1.48 kilos versus the 16-in MacBook at 214, right?
+[24:59] It runs CUDA, which is what most AI tools are built for first, and you get to decide how much memory the GPU gets.
+[25:07] After a few weeks with it, that's that's what stuck with me really. So if you want local AI, real PC gaming, and something this light, that's
+[25:16] exactly what this was built for. A few weeks ago, I was ready to give up on Windows laptops.
+[25:23] This one made me [music] rethink that. I think they're just getting started.
+[25:27] NVIDIA spent years building this on a racetrack most of us will never see.
+[25:33] So [music] is NVIDIA really coming for Apple? I guess uh it's to be seen.
+[25:49] >> [music]

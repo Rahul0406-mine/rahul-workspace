@@ -1,0 +1,11 @@
+[  0.00-  3.32] If you take notes, Claude just became your best thinking partner.
+[  3.88-  7.22] But first, you need to download this free note-taking tool called Obsidian.
+[  7.50- 11.32] It links all your notes as .md files in one place called a vault.
+[ 11.74- 15.38] Say your project notes connect to your meeting notes or your ideas connect to your goals.
+[ 15.78- 19.22] Next, simply connect this to Claude code using the Obsidian CLI
+[ 19.22- 22.52] and it will build an entire web of how you actually think.
+[ 22.94- 25.58] After that, ask Claude to build you custom commands.
+[ 25.80- 27.60] That falls into two categories.
+[ 27.60- 34.26] daily operations like a today command that pulls your calendar tasks and recent notes into a one
+[ 34.26- 40.16] day prioritize plan then there's thinking commands say an emerge command that surfaces ideas you've
+[ 40.16- 45.32] been circling for months but never actually named and that's how Claude connects the dots for you
