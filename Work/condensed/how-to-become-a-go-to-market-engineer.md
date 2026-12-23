@@ -25,18 +25,18 @@ None yet.
 | Javeria Shah | Introduced by Yakubson as Clay's 2025 GTM World Cup champion | [00:01:18] |
 | Shah | Electronics engineer, then tech sales, then GTM engineering | [00:01:18, 00:01:45] |
 | Shah | Started using Clay as the GTM term emerged, and liked that it combined her interests | [00:01:51] |
-| Shah | Works at The Deal Lab with Kellen Casebeer | [00:01:51] |
+| Shah | Works at The Deal Lab with Kellen Casebeer (name not checked) | [00:01:51] |
 | Shah | Does mostly cold outbound | [00:02:21] |
-| Hafsa | One year in GTM engineering; works for Nucleus, a software development company in Pakistan | [00:02:21] |
+| Hafsa | One year in GTM engineering; works for Nucleus, a software development company in Pakistan (name not checked) | [00:02:21] |
 | Hafsa | Was approached a year ago as a copywriter by Darcy and Jamie of Bumbuddy (name not checked) | [00:02:45] |
 | Hafsa | With them, mostly did campaign strategy rather than building Clay tables | [00:02:45] |
 | Katie Anderson (name not checked) | Two to three years as a GTM engineer; works with Yakubson and a few consulting clients | [00:02:45, 00:03:12] |
 | Umar | GTM engineer at K Reach (name not checked), works from home in Pakistan | [00:03:12, 00:03:40] |
 | Umar | Joined last November at 2.5M ARR; now 9M, aiming for 10M this year | [00:03:40, 00:03:58] |
 | Techweeb founder | Freelanced, worked at B2B Boosted, now launching the agency Techweeb (name not checked) | [00:03:58] |
-| Former Stack Optimize GTM engineer | Just left to start their own thing; four years in B2B growth marketing and sales | [00:04:27] |
+| Former Stack Optimize GTM engineer | Just left to start their own thing; four years in B2B growth marketing and sales (name not checked) | [00:04:27] |
 | Samir | From Nepal, two years in the field; was head of GTM engineering at EOC (name not checked) | [00:04:48] |
-| Samir | Now at Playbook Agency and coaches at Clay Bootcamp | [00:04:48] |
+| Samir | Now at Playbook Agency and coaches at Clay Bootcamp (name not checked) | [00:04:48] |
 | 317 Lab speaker | Almost two years in; started with Josiah (name not checked) | [00:04:48] |
 | 317 Lab speaker | Worked about six months with Enzo at 317 Lab (name not checked), across varied clients and strategies | [00:05:14] |
 | 317 Lab speaker | Has coached several people at Clay Bootcamp | [00:05:14] |
@@ -138,19 +138,19 @@ None yet.
 - A speaker: learn HTTP APIs and webhooks, and connect email sequencers by API. [00:30:46]
 - A speaker: Clay plus an automation tool (n8n, Make or Zapier) is a must today. [00:30:46]
 - A speaker: decide your own strength from your experience instead of following others' definition of the role. [00:31:15]
-- A speaker: example: they studied psychology and lean to messaging; their elder brother Moz leans technical, so they complement each other. [00:31:45]
+- A speaker: example: they studied psychology and lean to messaging; their elder brother Moz leans technical, so they complement each other. (name not checked) [00:31:45]
 - A speaker: both kinds can be called GTM engineers. [00:32:15]
 
 ## Courses and learning sources
 - A speaker: the best first step is landing a real role quickly. [00:32:50]
 - A speaker: offer what you can do for someone rather than asking to be taught. [00:32:50]
 - A speaker: they started as an inbox manager. [00:32:50]
-- A speaker: Clay University and some Eric Nowoslawski are enough to get started. [00:32:50, 00:33:19]
+- A speaker: Clay University and some Eric Nowoslawski are enough to get started. (name not checked) [00:32:50, 00:33:19]
 - A speaker: has heard Unlock Clay is practical and much cheaper than others. [00:33:19]
 - A speaker: people in their Pakistan community take Unlock Clay and land roles. [00:33:19]
 - A speaker: send people Loom videos of work you have done to land a role. [00:33:49]
 - A speaker: Unlock Clay suits complete beginners and still teaches experienced users something. [00:33:49, 00:34:18, 00:34:45]
-- A speaker: mentions a course by someone called Michael, possibly GTM operator material. [00:34:45]
+- A speaker: mentions a course by someone called Michael, possibly GTM operator material. (name not checked) [00:34:45]
 - A speaker: has taken only Unlock Clay and Clay's certification courses, and hears newsletters carry good material. [00:35:11]
 - A speaker: courses include Unlock Clay, Stack Optimize's GTM engineering course and Clay cohorts. [00:35:11]
 - A speaker: diving straight into Clay is very worthwhile. [00:35:41]
@@ -163,7 +163,7 @@ None yet.
 - A speaker: with money to invest and high-ticket goals, choose Clay Bootcamp. [00:37:27, 00:37:57]
 - A speaker: has paid for a subscription (name unclear) for years to keep up with AI, LLMs and programming. [00:37:57, 00:38:16]
 - A speaker: Clay University and Clay's playbooks show how companies use Clay and what they got. [00:38:16]
-- A speaker: Nathan Lippi's Clay Bootcamp teaches a lot and gives many scholarships. [00:38:16]
+- A speaker: Nathan Lippi's Clay Bootcamp teaches a lot and gives many scholarships. (name not checked) [00:38:16]
 - A speaker: watch the people doing well on LinkedIn, where much content is good. [00:38:43]
 - A speaker: took no course; learned from YouTube, LinkedIn and doing the work. [00:38:58]
 - A speaker: for technical skills use DataCamp or Coursera, but self-learning matters most. [00:38:58]
@@ -175,7 +175,7 @@ None yet.
 
 | Recommended by | Person | For | Time |
 |---|---|---|---|
-| A speaker | Patrick of The Kiln | Strong content | [00:39:33] |
+| A speaker | Patrick of The Kiln | Strong content (name not checked) | [00:39:33] |
 | A speaker | Brandon Charleson (name not checked) | Followed regularly | [00:39:33] |
 | A speaker | Jacob Dietle (name not checked) | Context engineering | [00:39:33] |
 | A speaker | Nathan Lippi | Good content | [00:39:33] |
@@ -185,29 +185,29 @@ None yet.
 | A speaker | Eric Nowoslawski | Scraped for custom GPTs | [00:39:58, 00:56:51] |
 | A speaker | Yakubson and Eric Nowoslawski | Watched when starting | [00:40:28] |
 | A speaker | Brandon Charleson | Quick to test new OpenAI models | [00:40:28, 00:40:55] |
-| A speaker | Nayab, Stack Optimize | Insightful video | [00:40:55, 00:41:18] |
+| A speaker | Nayab, Stack Optimize | Insightful video (name not checked) | [00:40:55, 00:41:18] |
 | A speaker | Javeria Shah | Clay Cup winner | [00:41:18] |
 | A speaker | Brandon Charleson | Custom builds, MCP and AI; code for n8n and Instantly; beginner to advanced | [00:41:48] |
 | A speaker | Patrick of The Kiln | Simple, effective Clay tables and workflows | [00:42:17] |
 | A speaker | Eric Nowoslawski | Widely known | [00:42:17] |
 | A speaker | Eric Nowoslawski's YouTube playlist | Beginners | [00:43:38] |
 | A speaker | Yakubson's YouTube channel | Good channel | [00:43:38] |
-| A speaker | Mitchell Keller | Best Clay operator and list builder they have seen; computational thinking | [00:43:38, 00:44:05] |
+| A speaker | Mitchell Keller | Best Clay operator and list builder they have seen; computational thinking (name not checked) | [00:43:38, 00:44:05] |
 | A speaker | Kellen Casebeer, The Deal Lab | Best model for launching an agency or selling lead generation | [00:44:05] |
 | A speaker | Hans Dekker (name not checked) | Outbound workflow ideas | [00:44:05, 00:44:34] |
 | A speaker | Kellen Casebeer | Strategy talk in his community | [00:45:29] |
 | A speaker | Eric Nowoslawski | Basics and other topics | [00:45:58] |
-| A speaker | Jordan Crawford | Finding resonance with complex AI | [00:45:58] |
-| A speaker | Fireship | Daily AI news | [00:46:24] |
+| A speaker | Jordan Crawford | Finding resonance with complex AI (name not checked) | [00:45:58] |
+| A speaker | Fireship | Daily AI news (name not checked) | [00:46:24] |
 | A speaker | Alex Hormozi | General business advice | [00:46:24] |
-| A speaker | Michael Saruggia and Yakubson | Named as good to follow | [00:46:24] |
+| A speaker | Michael Saruggia and Yakubson | Named as good to follow (name not checked) | [00:46:24] |
 | A speaker | Pen Frank (name not checked) | Best at copywriting and its psychology | [00:46:48] |
 | A speaker | Jordan Crawford | More advanced Clay and other topics | [00:46:48] |
 | Samir | Michael Saruggia | Learned a lot from him as a beginner | [00:46:48, 00:47:16] |
 | Samir | Pravesh, a friend (name not checked) | Taught him from zero and placed him in his roles | [00:47:16] |
 | A speaker | Pen Frank and Felix Frank (names not checked), Stack Optimize | Good posts, little known | [00:47:16, 00:47:46] |
 | A speaker | Nayab | Basics on breaking in | [00:47:46] |
-| A speaker | Spencer Hill | Technical posts, including MCP servers | [00:47:46, 00:48:14] |
+| A speaker | Spencer Hill | Technical posts, including MCP servers (name not checked) | [00:47:46, 00:48:14] |
 | Shah | Yakubson | Simple, beginner-friendly content | [00:48:14, 00:48:44] |
 | Shah | Kellen Casebeer | Strategy and messaging; Shah works with him | [00:48:14, 00:48:44] |
 | Shah | Patrick and Eric | Named creators | [00:49:14] |
@@ -218,12 +218,12 @@ None yet.
 - Shah: follow them all, but interact with people instead of only consuming. [00:49:42]
 
 ## Outreach ideas seen in others' workflows
-- A speaker: screenshot a prospect's Facebook ad with ScrapingBee, email it and ask a relevant question. [00:44:34]
-- A speaker: with DynaPictures, layer a prospect's LinkedIn logo and picture into a custom image for account-based marketing. [00:44:59]
+- A speaker: screenshot a prospect's Facebook ad with ScrapingBee, email it and ask a relevant question. (name not checked) [00:44:34]
+- A speaker: with DynaPictures, layer a prospect's LinkedIn logo and picture into a custom image for account-based marketing. (name not checked) [00:44:59]
 - A speaker: visible effort, automated at scale, is used to get into an account. [00:44:59]
 
 ## Communities
-- Shah: GTM Cafe's Slack community is her first choice. [00:48:44, 00:50:14]
+- Shah: GTM Cafe's Slack community is her first choice. (name not checked) [00:48:44, 00:50:14]
 - Shah: join its weekly Friday call at 10 a.m. Pacific. [00:48:44]
 - Shah: says GTM Cafe is where she started and how she got her Deal Lab role. [00:49:14]
 - Shah: join Clay's official community, where roles are posted. [00:50:14]
@@ -273,7 +273,7 @@ None yet.
 | Speaker | Picks | Reason or note | Time |
 |---|---|---|---|
 | A speaker | Apollo | Needed for list building, including through Apollo actors | [01:00:16] |
-| A speaker | Sending tool: Smartlead, Instantly or Email Bison | Many options | [01:00:45] |
+| A speaker | Sending tool: Smartlead, Instantly or Email Bison | Many options (name not checked) | [01:00:45] |
 | A speaker | Copywriting (a skill) and knowing how SDRs work | Rated as essential | [01:00:45] |
 | A speaker | n8n (or Make, Zapier) | n8n is more flexible but can be harder; it always offers a way round a blocker | [01:01:15] |
 | A speaker | Smartlead or Instantly | Prefers Smartlead; sending infrastructure | [01:01:15] |
@@ -284,18 +284,18 @@ None yet.
 | A speaker | Clay and Apollo | Enough to book many meetings; skip fancy tools | [01:04:54] |
 | A speaker | Smartlead | Robust API lets agencies build dashboards; mastering it carries to other sequencers | [01:04:54, 01:05:21] |
 | A speaker | Apollo | Most common database; has limits now but its filters and keywords matter | [01:05:21] |
-| A speaker | Apify | Scrapers for Google, Facebook ads, LinkedIn jobs, Indeed and more | [01:05:21, 01:05:51] |
+| A speaker | Apify | Scrapers for Google, Facebook ads, LinkedIn jobs, Indeed and more (name not checked) | [01:05:21, 01:05:51] |
 | A speaker | Serper (name not checked) | Local lead building; news, launches and fundraises | [01:05:51, 01:06:15] |
 | A speaker | OpenAI, Gemini and Claude | Faster research, ideas and building | [01:06:15, 01:06:44] |
 | A speaker | n8n or Make | Very important for automation | [01:06:44, 01:06:58] |
 | A speaker | An email sequencer, personally Instantly | Learn every feature and setting | [01:06:58] |
-| A speaker | CRMs: Salesforce, HubSpot, Attio | Needed for client CRM enrichment | [01:06:58] |
+| A speaker | CRMs: Salesforce, HubSpot, Attio | Needed for client CRM enrichment (name not checked) | [01:06:58] |
 | A speaker | Data APIs: Prospeo, Snov.io (name not checked) | Know what data each returns | [01:07:19] |
-| A speaker | Octave or other LLM-based tools | Generate and scale campaigns | [01:07:19] |
+| A speaker | Octave or other LLM-based tools | Generate and scale campaigns (name not checked) | [01:07:19] |
 | A speaker | Cursor plus Claude Code | Can build nearly anything | [01:07:19, 01:07:45] |
 
 - A speaker: systems thinking and problem solving matter even for people who do not use n8n. [01:02:16]
-- A speaker: example: their brother Saad is a top GTM engineer who has never built an n8n workflow. [01:02:45]
+- A speaker: example: their brother Saad is a top GTM engineer who has never built an n8n workflow. (name not checked) [01:02:45]
 - A speaker: learning n8n would still help many people. [01:02:45]
 - A speaker: you cannot master every new tool, so hold to the fundamentals. [01:04:06, 01:04:32]
 - A speaker: did not touch Make or similar tools for the first six months. [01:04:32]
