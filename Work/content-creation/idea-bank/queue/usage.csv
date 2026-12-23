@@ -124,3 +124,9 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 23:03,JV1rc3lbUZ4,2-names-only,all,37297,0,9740,54,93.0,52.0,37295,claude-sonnet-5-6
 2026-12-23 23:05,JV1rc3lbUZ4,3-points,all,19109,0,26432,139,94.0,53.0,19107,claude-sonnet-5-6
 2026-12-23 23:05,JV1rc3lbUZ4,3-topic-names,all,3360,0,276,4,97.0,53.0,3358,claude-sonnet-5-6
+2026-12-23 23:06,JV1rc3lbUZ4,5-tag,p3,9630,2309,7386,39,97.0,53.0,9628,claude-sonnet-5-6
+2026-12-23 23:06,JV1rc3lbUZ4,5-tag,p2,10150,2309,7268,40,97.0,53.0,10148,claude-sonnet-5-6
+2026-12-23 23:06,JV1rc3lbUZ4,5-tag,p1,10296,2309,7801,42,97.0,53.0,10294,claude-sonnet-5-6
+2026-12-23 23:06,JV1rc3lbUZ4,5-tag-rows1,p2,1087,2309,231,3,99.0,53.0,1085,claude-sonnet-5-6
+2026-12-23 23:06,JV1rc3lbUZ4,5-tag-rows1,p1,812,2309,49,2,99.0,53.0,810,claude-sonnet-5-6
+2026-12-23 23:06,JV1rc3lbUZ4,5-tag,p4,10011,2309,7803,42,98.0,53.0,10009,claude-sonnet-5-6
