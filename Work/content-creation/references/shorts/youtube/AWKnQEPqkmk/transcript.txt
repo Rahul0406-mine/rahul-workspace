@@ -1,0 +1,17 @@
+[  0.00-  4.98] I built an agent that works without prompting. It takes action by itself to own entire processes in
+[  4.98-  8.86] my business. The first thing that I gave it was my biggest headache as we've grown, which is that
+[  8.86- 13.08] our content now goes through multiple layers of review and approval. There's different teams,
+[ 13.34- 17.50] different partners, and then legal and compliance. Every day, there's a situation where someone
+[ 17.50- 21.28] forgets to review it, or it's approved, but then the next person didn't get that message.
+[ 21.44- 25.40] And that means I was stuck chasing people down to manage the process, and it's super exhausting.
+[ 25.64- 29.20] So I just built an agent in Microsoft Copilot Studio that does this for me.
+[ 29.20- 33.66] As soon as there's a new draft in our shared drive, the agent automatically routes it to the appropriate stakeholder.
+[ 33.88- 36.56] And it'll even send them a note in Teams with the context.
+[ 36.98- 39.44] And then when they approve, it moves it to the next person in the sequence.
+[ 39.72- 43.90] If anyone doesn't respond the day before their deadline, it sends them a reminder to keep them on track.
+[ 44.08- 46.72] And if they're out of office, it escalates the task to their backup.
+[ 46.92- 51.58] And the whole time, it's updating a tracking doc that everyone can see to understand where everything actually lives.
+[ 51.94- 55.70] So what used to take days of babysitting now just happens pretty much automatically.
+[ 55.96- 59.06] I just get pinged when it's done or if someone actually needs my support.
+[ 59.20- 62.78] And this is what Autonomous Agents and Copilot Studio can actually do for you.
+[ 62.94- 66.48] So if you want to create your own custom Autonomous Agents, just comment Agents and I'll send you the link.

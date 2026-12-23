@@ -1,0 +1,220 @@
+[00:00] Jev is a new AI that seems kind of dumb at first.
+[00:03] It can't call tools, it can't search the web, it can't even talk, but everyone is freaking out about it.
+[00:08] Shoot, everyone is copying it. And that's how you know something is good. Decisions API from OpenAI, Claude [music] from Cloudflare, even Ollama.
+[00:15] And to add to your confusion, here it is right now playing Doom insanely fast, also ordering a Domino's pizza in seconds.
+[00:22] What is this? Let's figure it out. How can you automate anything [music] if you get like Einstein 95% of the time and Mr.
+[00:29] Bean the other 5%? In this video, we'll talk about what Jev is and what a decision model is and how can you use it or even if you should.
+[00:37] Is this for you? Also, I am literally [music] using Jev right now, like as we speak or as I speak.
+[00:43] It's amazing. You'll see. So, get your coffee ready. It's time to learn about some system one models.
+[00:51] So, Jev can't talk and that's one of its biggest selling points. What?
+[00:56] You see, when you talk to an LLM like ChatGPT or Claude, you input words and it will output words.
+[01:01] We're used to this, but when you talk to Jev, you do input words, but the output is not words.
+[01:07] It's a decision, which I know, it sounds weird. You just have to try it.
+[01:10] Let's try it together. We'll open the Jev playground, which is now open to everyone. For a while, they had it closed because it was so popular.
+[01:16] And we'll ask it a simple question. Is this YouTube comment spam? And we'll put that right in here in the question box.
+[01:22] But what YouTube comment? This one right here. This is a real one. Straight from my comment section.
+[01:26] By the way, if you do want to use this example, I have it all in the description below. And notice we're putting this in the state box.
+[01:30] Now, let's run it. Here's the run button down here. Ready, set, Jev. Boom.
+[01:34] No, I didn't speed it up. It was that fast. And if I scooch this over, you'll see this is how long it took.
+[01:39] And it was like, "Yeah, it's about 92% true that that comment is spam." Now, at the top here, if we switch over to JSON, this is exactly what Jev is delivering to us.
+[01:48] It's not talking to us. It's just giving us a decision. But what does that mean?
+[01:52] What's the difference? Why should we care? And before we do that, I have one very important question to ask Jev.
+[01:56] And this question's actually on behalf of you. Watch. The state is I want my AI agents to reach a few things from my network, my home
+[02:05] lab, from anywhere, but I don't want to give them access to everything, and I don't want to open any ports.
+[02:12] This is you, right? You got some cool stuff running in your lab, and you want to give stuff access to it, and you're tempted just to open a port.
+[02:18] And here's the question, is Twinkate a good fit for this person? Yeah, you guessed it, Twinkate is a sponsor of this video.
+[02:23] [music] That was my attempt to integrate this ad and not make you want to skip it.
+[02:26] Don't do it, please. How did I do? I mean, for real, this is probably going to help [music] you because you are probably this person trying to open up ports.
+[02:32] You're doing some cool stuff, I get it. Don't expose it. Let me give Jeff some context.
+[02:36] [music] Here's what Twinkate is. Secure remote access with no open ports.
+[02:41] Give a person, [music] a device, or AI agents access to only the exact things [music] you choose.
+[02:48] You can't do that with VPN, by the way. This is free for home labs.
+[02:52] I hope it understands the extra ease. We'll see what Jeff says. Should you use [music] it?
+[02:56] Dude, you got to listen to Jeff. 85% true. That means you have to use it.
+[03:00] It's a decision model, and it made that decision for you. Now, this AI [music] agent thing is a true story here.
+[03:04] I've been playing with Grok Bot, and this is a cloud-only agent. >> [music] >> It lives up somewhere in Elon Musk's house, and I wanted to give Grok Bot access to some stuff I have inside
+[03:13] my network, [music] not everything. I'm not crazy, but I have some custom apps that I don't expose to the internet, but I want a Grok Bot to use it, and Twinkate gives the most amazing way
+[03:21] to do this. They have this thing called a service account, and when I set it up, I can say you can only [music] access this one custom app and nothing else in my network.
+[03:29] And when I give this to Grok Bot, that's all it can access. But, it's so sick because my cloud-based AI agent can access [music] one thing inside my home network, and
+[03:38] that's stinking it. And to set it up is stupid easy. All you need is one thing running inside [music] your network.
+[03:43] It can be a Raspberry Pi, it can be something on your NAS. A Twinkate connector can run on anything, pretty much.
+[03:48] Yeah, pretty much anything. And once you have that running, Twinkate takes care of the rest.
+[03:51] [music] This is like an enterprise-level way to secure yourself, and it's free for home labs.
+[03:57] Jeff said you have to use [music] it. The decision's already been made. Check the link in the description.
+[04:01] Well, let's paste the same thing inside ChatGPT. I put this into a custom interface, by the way.
+[04:05] Ready, set, go. 2 seconds.
+[04:09] Said it was spam. But over here in Jev again, go. 17 seconds, 91% sure.
+[04:15] The speed difference is kind of crazy. And I'm using GPT-6 Luna instant.
+[04:19] Why is it faster? Because Jev is making a decision instead of giving us a long drawn-out answer.
+[04:24] He literally cannot talk to you the same way that ChatGPT and Claude do.
+[04:28] He's actually limited to these three response types. Nul, which we just saw.
+[04:32] Essentially, yes or no and how confident it is on that yes or no.
+[04:35] We could actually ask more than one question at once. So, look at all these nuls I have asking.
+[04:40] Ready, set, go. See how [laughter] fast that was? Another one is choice.
+[04:44] Multiple choice. Asking the question with these options. Let's try it out.
+[04:49] And pretty much instantly it told us that it was trying to promote something, 98% sure.
+[04:54] And the third one is score. How positive is the comment? Negative, neutral, or positive?
+[04:58] Let's run it. And it rated the comment as positive.
+[05:05] So, what? Jev is giving us a simple answer. Can't ChatGPT just give us a yes or no answer back?
+[05:10] Wouldn't that be faster? Let's try it. Back to my custom interface. Let's try ChatGPT.
+[05:16] Oh, yikes. That was slow. Yes. And then Jev again.
+[05:21] So, I I think you see it. And this really becomes powerful when you think about not just classifying one comment, but like what if we had to do a lot?
+[05:27] Like what if we did 100 real comments for my channel? Let's try it out. 100 comments, ready, set, go.
+[05:33] >> [laughter] >> Come on. Still waiting.
+[05:39] >> [music] >> So, right off the bat, we notice two things, right?
+[05:42] Speed and cost. ChatGPT, Claude, and all these other LLMs like it were built to respond to us with natural language.
+[05:49] That's what they were optimized for. But Jev, it was built different. They were auto-completes.
+[05:54] Ben, ChatGPT made them incredible at being an assistant. And [snorts] like a weird kind of like doing an orthogonal jump where instead of making it
+[06:02] incredible at like assistant, we're making Jev at like running the background automation.
+[06:06] Like do like the boring work type tasks. >> Jev isn't talking to you.
+[06:10] It's talking to code. >> People would sit there and they would think of it like a chatbot, like a chat GPT.
+[06:17] And they would go, "Okay, so now that this is in my life, what questions do I have for Jev?" And it's like no, it it won't be used that way.
+[06:25] Like it's you're not going to ask it like is this a good idea for me to do?
+[06:29] Is you're not you're not going to like go to it and ask it like it's an oracle. It is going to be used inside code.
+[06:35] >> And that's what Jev is optimized for. >> Well, I think Type-Safe is here to correct.
+[06:40] I will say and I don't blame any single person except for the AI labs.
+[06:45] I think that over promise under deliver has been a massive issue.
+[06:50] It is not anyone who believes them because like what what better do you know?
+[06:54] But like there's many shapes of AI. AI is like just a interesting super awesome technology and there's so many more ways to
+[07:02] expose it to the world than simply like building a machine god in a data center and having it be like the next species on Earth.
+[07:09] That is the real closing that's happening cuz we actually want AI to be reliable.
+[07:14] >> And by the way, this is Diogo Almeida, co-founder of Type-Safe. He actually worked at OpenAI on Instruct GPT, the research that led to ChatGPT.
+[07:22] And he left OpenAI because he thought AI could do more. And by the way, this is the more he was talking about.
+[07:27] And the funny thing is we don't really know what makes Jev better at this.
+[07:31] It's closed weights and we don't know what data it was trained on. And that is kind of the secret sauce of Jev.
+[07:35] All that we do know is that it was optimized to do this one thing, make decisions.
+[07:39] They call this a system one model. It's an idea from Daniel Kahneman's book.
+[07:43] It's called Thinking Fast and Slow. System two is slow, step-by-step reasoning.
+[07:48] System one is that instant gut call, like yes. Don't think about it, just do it.
+[07:52] And I'm sure you guessed by now that most LLMs are kind of meant and built to be system two type things.
+[07:58] They think longer, they reason. And that's good for a lot of stuff. But the thing is you really don't need system two for basic quick decisions.
+[08:05] Like is password123 a good password? It'd be like using a chainsaw to slice a piece of bread.
+[08:10] We don't need something that heavy. But like all new things, um not everyone's a fan.
+[08:14] Not everyone was like, "Oh, yeah, Jev is awesome." Many claim that it's just like an AI-powered if statement.
+[08:19] And you know what? They're not exactly wrong. >> A way to think about TypeChat, especially when trying to explain it to somebody brand new, is to think of it as like smart
+[08:28] if statements or smart switch statements, right? Like AI-infused logic gates.
+[08:33] In fact, it was my kid, my 11-year-old, that I was trying to explain what our like model is to them a week before we launched.
+[08:41] And when I like explained it in a much longer thing, they're like, "Oh, so it's like a logic gate.
+[08:45] Like it's like a logic gate that uses AI to decide which path to go." >> Let's take our password example with password 123.
+[08:51] You might use code to determine if that was a strong enough password for your user.
+[08:55] That could be an if statement. It might look like this. If it's over eight characters and has an uppercase, and has a number, and has a symbol, it's a strong password.
+[09:02] I think you and I both know that's not a strong password. So in this case, we might use something else called a classifier.
+[09:07] In our example, it could be a specialized machine learning model trained on weak passwords.
+[09:11] And this would actually be really great at detecting it as a bad password.
+[09:15] And as you can see here, Jev can do the same thing. Not a strong password. So yeah, Jev and the classifier are doing the same job.
+[09:21] So how are they different? Why do we need Jev? We already had classifiers, these machine learning things.
+[09:26] Well, the classifier only knows one question. We would have to train it on new data to ask a different question.
+[09:31] With Jev, it doesn't have to be trained again. You can simply just ask it another question.
+[09:36] It'll be just as fast and nearly as accurate as a classifier without needing a machine learning engineer to set up the data set for you and everything.
+[09:43] >> I love calling Jev a classifier. People think it's an insult, but only machine learning people think it's an insult.
+[09:49] So um like if we had classifiers for software engineers, like holy is that a good compliment?
+[09:55] >> Okay, cool. Jev is fast at answering basic questions. It's different from an LLM, but do you need it?
+[10:01] Who is it actually for? >> But I feel like there's like a simple answer, which is Jev is for developers.
+[10:06] That's the simplest answer. I I like a longer answer that Jev is a little bit for everyone because I think that AI has been
+[10:14] like telling a pretty dark story recently. Take your jobs, kill everyone, etc.
+[10:20] And I think that like we're like back to like early internet builder energy and this is my dream.
+[10:26] It's better than my dream to be honest. Like this part is what makes all of the sleep deprivation worth it.
+[10:31] >> Okay, so clearly Jev is marketed at developers. And anytime before now be like, oh, well, I'm not a developer so it's not for me.
+[10:37] But guess what? We're all developers now. All of us are. Show of hands, how many of you have generated any amount of code with AI?
+[10:44] So we're developers. Jev is for us. And we're not going to be talking to Jev like we talked to ChatGPT.
+[10:49] And it's actually supposed to be talking to our code instead of us. How do we use it?
+[10:53] And again, should we? >> Yeah, we have a whole a whole new world of creators of uh of engineers who
+[11:02] um are either mostly or exclusively, you know, using coding agents.
+[11:08] >> They aren't connected to the low-level code. And so if they're not connected to the low-level code, where a primitive fits in is more challenging.
+[11:16] One solution to that is to say, well, I guess we don't actually need you to understand it.
+[11:22] We just need your agent to understand it. Which is why we have an official agent skill that we definitely want to like improve.
+[11:28] >> I love what Ali said. Decision models like Jev are a primitive that we don't really need to understand.
+[11:32] It's helpful and I hope you got enough from this video so far. All we really need to know is that it could potentially help us with our code, our harnesses, or whatever.
+[11:40] We just need to be able to say, hey AI agent, your AI agent, look at this thing and tell me how can it help?
+[11:46] Where in all of our code that we've made or the things we're doing, where could it help us?
+[11:49] But I know it's always helpful to see some really cool examples of what people are already doing.
+[11:53] Like using Jev in your AI harness to help you make model routing decisions. So similar to what you might do, I just asked my AI agent, hey, how can we use Jev?
+[12:01] And one of those was a model router. Here I have it set up. I used open router and Jev to make some model decisions.
+[12:06] Here's a quick demo. Watch it work. 2 + 2, it used a small model.
+[12:10] Write a haiku about coffee, it used medium. Explain BGP, it used medium.
+[12:14] Hold on, it's going fast. Prove there are infinitely many primes. It showed a large one.
+[12:19] Showed Cloud Sonata 5. So, what you're seeing is Jev is making very quick decisions on model routing in moments you don't want to wait.
+[12:26] When you ask your question, what is 2 + 2, you don't want to another LLM to sit there and reason like, okay, is this a hard question?
+[12:32] I don't know. And it might cost more money, and then it's it's it's so stupid.
+[12:35] But, Jev's like, easy, boom, easy. Hard, hard. Like, it's just really good.
+[12:40] Now, this one I'm so excited to share with you cuz it's what I'm using right now.
+[12:44] And it's an idea I got from Ali. It's a teleprompter, but instead of it being all of the words that you say, I I can't work off a script.
+[12:50] I'm This is how I'm good. I just need to like just talk, right?
+[12:54] But, sometimes there are like bullet points that I need to hit, right? I need to There's like 10 things I need to make sure I cover.
+[13:00] So, the intellaprompter just holds those 10 bullet points, does real-time transcription, that's using 11 Labs cuz they're really great at that, and then it sends that real-time transcription every
+[13:09] half second to TypeSafe to have Jev determine, has this bullet point been like discussed?
+[13:16] And for my uses, I only need to know like, did I start talking about it? Doesn't have to be even comprehensive.
+[13:19] So, basically, have I started talking about that bullet point? Good, check it off. And it just So, the this teleprompter's like a dynamic display of what I have yet to
+[13:28] talk about. It was going to cost me something like $30 an hour to run, and I wanted to use it for shows.
+[13:33] I do stage shows. So, I wanted to I wanted to have it running for like 3 hours during a show and not have to worry about it.
+[13:38] I'm like, well, this this is just like a personal thing. I can't pay 120 bucks for it to run for 3 hours.
+[13:43] Can't remember the exact cost. So, I shelved it. And then when I the day I learned about TypeSafe, I actually built it as part of my interview
+[13:51] process here, was I revived that project, integrated it with TypeSafe, and suddenly it was like completely reasonable.
+[14:00] So, I was fascinated by this idea cuz it's how I record. So, I built it with Jev.
+[14:04] Here it is. It's actually happening right now. It's looking at my script and telling me if I completed parts of my video.
+[14:12] Notice I have a live transcript down here, and Jev is quickly telling me and checking off if I've hit parts of my script.
+[14:18] So, remember this part of the video right here? Jev only has three answer types: yes or no, multiple choice, and a scoring system.
+[14:26] Let's try another one. By the way, this is Diogo Almeida, co-founder of TypeSafe.
+[14:30] He actually worked on Instruct GPT at OpenAI before ChatGPT. Look at that.
+[14:36] So, it's helping me keep track of what I say and so I don't miss stuff when I'm actually recording, which I do often.
+[14:41] Isn't it an amazing example of Jev? Like it's checking it in real time, it's quick, but the cost is like nothing.
+[14:45] And by the way, it's not just checking for my exact words, it's checking for the idea. Did I talk about the idea of that?
+[14:50] Cuz I I tend to add little off my scripts. Another demo I saw was putting Jev into AI web browsing and it made it super fast.
+[14:57] So, I decided to do one with like ordering a pizza from Domino's. I'm going to order a large hand-tossed pizza with pepperoni and mushrooms.
+[15:03] Let's see how fast it goes. Ready, set, go. And notice it's making the decisions in the terminal right now.
+[15:12] I mean, that's it. That was done. It's pretty fast. Let's try a different order.
+[15:16] My favorite type of pizza, a large thin crust pizza with Canadian bacon and pineapple.
+[15:23] I haven't tested this one, so don't get mad at me if you don't get mad at me if it doesn't work. Ready, set, go.
+[15:31] Dude, it's so fast. Wow, it did it.
+[15:37] I bet you can't order pizza that fast. And that was 15 seconds. Let's try the same thing with Codex.
+[15:41] All right, open the tab, doing its thing, slowly. And that took about a minute.
+[15:47] And according to Codex, it took about 61 seconds. Now, a few other projects I saw that I loved.
+[15:51] One was Jev grep. Jev will find the right files for a coding agent, decreasing the time for it to search.
+[15:56] The claim is that it reduces your coding agent costs by 40%. The repo passed 1,200 stars in 2 days.
+[16:02] Another is Jev in Hermes, the plug-in that will hand yes or no decisions to Jev inside Hermes.
+[16:07] And then one of my favorite ones was the one actually Ali made, Doom. Jev playing Doom.
+[16:12] Okay, and I know you're wondering, all these people came up with their own decision models.
+[16:16] Jev is supposed to be special, but now we have Clef from Cloudflare, I almost forgot.
+[16:21] That's a local model. I'm actually running that locally here. We got the Decisions API, that's from OpenAI.
+[16:26] They just announced that at their Dev Day recently. I'm running a different size Clef, and then I'm running Nimble and Tev, which is from Ollama right now.
+[16:33] Also running locally on my Mac. And what I'm going to do is run this on 20 real bot comments, 107 real fan comments, and see what they can classify it
+[16:41] as. Ready, set. I'm excited for this. I haven't seen it yet. Go.
+[16:45] >> [laughter] >> This is fun. Woo!
+[16:49] All right, 27B is taking a minute. Okay, here's the results. Jev, clear winner.
+[16:53] Decisions API from OpenAI coming in at a close second. Everything else is local, and it's not bad.
+[16:59] But it also looks like accuracy goes to our cloud models. The most accurate on the local side was the Clef 27B.
+[17:04] Jev is still the cheaper one as far as cloud goes. OpenAI's Decisions API is 2.4 times more expensive.
+[17:10] And on these tests, it looks like Jev is more accurate, a tad bit faster, but they're kind of neck and neck.
+[17:15] That's Jev. This new thing, this new decision model, this new class of models, System One, that everyone was kind of freaking out about, and they
+[17:23] still are. I find it fascinating that the devs are getting really excited about this.
+[17:28] When I first heard about it, I'm like, okay. I don't get it.
+[17:33] >> [laughter] >> And it took me a minute to dive in and actually kind of appreciate what it is.
+[17:37] And talking with Diogo, and talking with Ali, and just seeing the reaction on Twitter made me realize, oh, Twitter, X, made me realize, this
+[17:47] is actually something pretty cool. This might be a new class of model that will enable us to do some really cool things.
+[17:53] I love what Ali said about it, comparing it to Docker. I'll I'll let her say it here.
+[17:57] >> I like to, um, draw a parallel to Docker and, uh, AWS Lambda, serverless function execution.
+[18:05] Both of these technologies, when they were new, they were really hard to like wrap your head around.
+[18:11] You can't imagine being in any sort of infrastructure without having like a firm grasp of like Docker.
+[18:16] >> Docker's now like the main thing we use. Like you can't imagine a world where developers aren't hosting their apps on Docker, but that's kind of how it was back then when Docker was introduced.
+[18:23] And I had a a similar experience. I'm like, "Docker, what is this?" Until like understand that and explain it, it took me a minute.
+[18:30] Decision models like Jev might be in that moment right now until we all become aware of like, "Oh, this is what it can do.
+[18:37] Now I have ideas. I could do this, this, and this." Like an IntelliPrompter. That's just one random idea I got from Ali.
+[18:43] And I'm already like, "This is pretty sick. I'm going to use it." Anyways, that's all I got. Let me know in the comments below.
+[18:48] Like, are you going to use Jev? Do you have any ideas for things like Jev? And also, have you hacked the YouTube algorithm today?
+[18:54] You got to make sure you do. You got to hit like, comment, subscribe, notification bell. You got to hack YouTube today, ethically, of course.
+[19:00] All right, that's all I got. I'll catch you guys next time. Hey, you made it to the end of the video.
+[19:04] At the end of my videos, I like to pray for you, my audience. It's kind of weird.
+[19:08] It's okay. Just go with it. You're not here by accident. I mean, how often do you make it to the end of a YouTube video?
+[19:14] So, here we go. 1 2 3. Pray. God, I thank you for the person on the other side of the screen, on the other side of this camera.
+[19:21] I thank you for who they are. I ask right now that you bless them indeed right now.
+[19:24] Bless them and their family. Fill them with joy and peace. And, you know, this video was about decisions, about about using AI to help make
+[19:32] decisions, but also, we as humans have to make some very important and often life-changing decisions.
+[19:39] So, I ask right now that this person I'm praying for, if they're facing a big decision right now, that you would give them wisdom, that
+[19:49] you would give them insight, that you would allow them to commit their way to you and to plan their way, but trust you
+[19:57] to um direct your steps, or direct their steps.
+[20:04] Just give them wisdom in that decision, God. And some decisions are really hard and and and and and rough and deep and others are like, "Oh, this
+[20:12] could be a great opportunity. I don't know." So, God, just give them wisdom in that. Help them to walk into it with confidence.
+[20:18] And I just thank you for who this person is. Fill them with joy and peace right now.
+[20:23] Fill with excitement and I pray ultimately this person can know you, Jesus.
+[20:29] I ask this in your name, Lord. Amen. Thank you for letting me do that.
+[20:33] I'll catch you guys next time.

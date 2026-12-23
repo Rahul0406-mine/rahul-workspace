@@ -1,0 +1,18 @@
+[  0.00-  2.60] If you go to Claude Code and you type slash Claude Wrapped,
+[  2.70-  4.18] it will turn your whole year with Claude
+[  4.18-  5.58] into your own Spotify Wrapped.
+[  5.72-  7.58] It starts with the first prompt that you sent this year
+[  7.58-  9.12] and mine was literally just high.
+[  9.34- 10.84] Then it makes you guess how many hours you spent
+[ 10.84- 11.62] before it shows you
+[ 11.62- 13.80] and I spent 650 hours with Claude this year.
+[ 13.92- 16.18] It will reveal your top model, your most used skills
+[ 16.18- 17.92] and the day that you use Claude the most.
+[ 18.12- 19.10] And then at the end, it will tell you
+[ 19.10- 21.06] which of the 12 Claude personalities you are
+[ 21.06- 22.32] and I got the toolsmith.
+[ 22.62- 23.62] It all runs on your computer
+[ 23.62- 25.10] so none of your chats get uploaded.
+[ 25.36- 27.50] So once you guys run this, go ahead and post it, tag me
+[ 27.50- 28.98] and just comment Wrapped on this video
+[ 28.98- 31.84] and I'll send you the link in order to get yours set up for completely free.

@@ -1,0 +1,132 @@
+[00:00] OpenAI's SkyeDive is insane, but there's one big problem with it, and it's that it only works inside ChatGPT.
+[00:06] But someone made a free version of it that works with Claude Code and other agents as well.
+[00:10] On top of that, SkyeDive keeps using up your limits the whole time it's running, and this one doesn't.
+[00:15] Now, before you start using it, there are a few settings you'll want to change because they make it work way better.
+[00:20] And once that's done, there's a really cool way to make the stuff you do again and again a lot easier.
+[00:25] If you're new here, we're AutoMeta, and this is our channel, AI Labs. We work with AI agents on both our own products and on our clients as well, and this channel is
+[00:34] where we share what actually holds up. And in this video, we're going to show you how to set it up, how to actually use it, and the best ways it can help you while you build.
+[00:42] Now, models could already use your computer before SkyeDive came out, so why is everyone so hyped up about it?
+[00:48] SkyeDive lets your agent take over your device. You just say what you want out loud, and it takes all the actions for you.
+[00:54] It sees your screen the whole time it works, so it can interact with anything on there and keep up with every single thing that changes.
+[01:01] And because it sees what you see, it can also draw on your screen to show you where something is when you can't find it.
+[01:07] You can also give it a new task while it's in the middle of another one, and it just moves on to what you asked for last.
+[01:12] But none of that is the big difference that's got people hyped up. What really sets SkyeDive apart is how fast it does all of this.
+[01:19] OpenAI says a task that used to take 11 minutes with computer use now takes about two, and SkyeDive is quick enough to keep up with you while you're still talking.
+[01:28] So how did it reach that level of speed? It wasn't because the model got faster.
+[01:32] It was because SkyeDive got rid of computer use, which is the old way models controlled your computer.
+[01:37] The problem with computer use is that when you ask it to do anything, you have to wait a long time for it to get done.
+[01:43] It takes that long because it works from screenshots. It needs one to find what to click, and after every click, it needs another one to see what happened.
+[01:51] And since it does that every single time, even a small task ends up taking a really long time.
+[01:56] Claude Code also has computer use, and it has another problem on top of the weight.
+[02:00] It can't do any work that needs a browser because it only works in the apps you've installed on your system.
+[02:05] But Skydive doesn't have any of these problems. You're sharing your screen with it the whole time, so there are no screenshots to wait for.
+[02:12] It also hears you while you talk, which is why it can start working before you've even finished your sentence.
+[02:17] But before we go into the tool, it would be great if you subscribe to the channel and hit the hype button.
+[02:22] This small gesture of support goes a long way for us. Now, Skydive has a problem of its own, which is that you only get it on the pro plan.
+[02:29] So if you're not on that plan, how do you get something like Skydive? Turns out someone already built an app that does the same kind of thing, and you don't need the pro plan to
+[02:37] use this app because it's open source. This means anyone can get it from GitHub and use it with their own preferred agents.
+[02:44] It has almost all the features Skydive has, so it works in both your browser and your apps, and all you have to do is talk to it.
+[02:51] That app is called Freefall, and it works with Claude code just like Skydive.
+[02:55] It only works on Macs right now, and it isn't out on other systems yet.
+[02:59] But you might think that if you let an app take control of your system, it might do something that you wouldn't want it to do.
+[03:05] That's not the case because Freefall has really strict guards built in, and they make it ask you before it does anything risky.
+[03:12] The model you're using is told to check with you before it does anything like that, and in case it forgets, Freefall also stops by itself on risky buttons like send, buy,
+[03:20] and delete. You also get to pick which model that is. Aside from using Claude code through the plan you already have, you can connect any other model you want through its API key.
+[03:29] This also means you don't have to deal with the limits on Skydive, which uses up your ChatGPT plan the whole time it's listening or working.
+[03:36] So on the $100 plan, you only get about 5 hours a week, even if you don't use that plan for anything else.
+[03:42] Freefall doesn't use up your plan while it's just listening because it only uses tokens when it's doing something for you.
+[03:48] And when we tested it, it only needed a small amount to get a lot of our work done.
+[03:51] So you get the same amount of work done without worrying about running out of your limits.
+[03:56] But whichever model you pick, there's one thing Freefall can't do like Skydive, and that's watching your screen the whole time.
+[04:02] It take a picture for every click either, but it works just as fast.
+[04:06] So, how is that possible? That's because your system already keeps a list of all the buttons and things that show up on your screen and Freefall just gives that list to
+[04:14] the model. This means the model can find what to click just by reading it, which is a lot quicker and uses way fewer tokens than looking at a picture.
+[04:22] So, it only looks at a picture when the list doesn't tell it enough and the model doesn't even have to read the list again after every click because it plans a few steps at
+[04:30] a time. Freefall doesn't wait for all of those steps to be written either.
+[04:34] As soon as the first one is there, Freefall starts on it while the model is still writing the rest.
+[04:39] That's why you barely feel any weight, even though it works in a completely different way from SkyDive.
+[04:44] But to try Freefall for yourself, you first need to get it on your system.
+[04:48] The commands to install it are on its GitHub page and we've put the link in the description.
+[04:52] You just need to copy them and run them in your terminal. They download Freefall, turn it into an app your Mac can use, and then open it for you.
+[04:59] All of that took a little over a minute for us. And when it's done, Freefall is installed, but it can't do anything yet because it needs some permissions from you first.
+[05:07] When it opens for the first time, it asks you for four of them. One of them is accessibility, which lets Freefall read the list of buttons on your screen and click
+[05:15] and type for you. But when that list isn't enough, Freefall needs the next one, which is screen recording.
+[05:21] It lets Freefall take a picture of your screen. The third one is the microphone because Freefall needs to hear you when you talk to it.
+[05:27] And the last one is speech recognition, which turns what you say into text so the model can read it.
+[05:32] Once they're all on, Freefall has everything it needs to hear you, see your screen, and click for you.
+[05:37] But before we actually use it, let's have a word by our sponsor, Firecrawl's Alexandria.
+[05:42] Your agent can build a whole app, but the moment it needs live data like current prices, someone has to build a scraper and that breaks the second the site changes.
+[05:51] Since Firecrawl is the knowledge infrastructure for AI agents, they built Alexandria to solve that problem with a library of data sources your agent can
+[05:59] call, from company filings to court records to store catalogs. So it gets the answer from the source, not a page about it.
+[06:06] We built Wrapped, a holiday gift finder using Alexandria for Best Buy and Shopify.
+[06:11] Every search makes one live call to each store, and the app runs on the clean product data that comes back.
+[06:17] Then we typed in dad who loves coffee under $100 and Wrapped pulled 27 real gifts from both stores, each with a photo, a price,
+[06:25] a rating, and a buy link. And we never wrote a scraper. If your agent needs real data instead of guesses, give it Alexandria.
+[06:32] The link's in the description and pinned comment. But if you start using it right away, you'll run into a few problems that you can fix by changing some settings.
+[06:41] The first problem is that it keeps cutting you off while you're speaking. When you take a little pause, it thinks that your instruction is complete and sends it to the model, which can't
+[06:49] work out what you want from half a sentence. That happens because it waits for less than a second before it decides you're done.
+[06:55] To give yourself more time, you need to change that in the settings. When you press control, option, and space from anywhere, a small bar appears at the top of
+[07:04] your screen. If you click the model's name on that bar, you'll find settings at the bottom of the menu that opens.
+[07:09] In there, you need to find the pause setting and turn it all the way up.
+[07:12] That gives you one and a half seconds, which is about twice as long to think.
+[07:16] So now it hears your whole request, but then you run into the second problem, which is that it struggles a lot even on simple tasks.
+[07:22] That isn't because the tool is bad, but because of the model it starts with.
+[07:26] Free Fall is set to use Haiku on low effort, and Haiku is Claude's fastest model, but not its best one.
+[07:32] When we tried it with Haiku, Free Fall got stuck on a really simple task, but as soon as we switched to Sonnet, it got it done.
+[07:38] So you should switch to Sonnet in the settings as well, or to Opus for more complex tasks.
+[07:43] But even a better model doesn't help with the third problem, which is that Free Fall stops if a task involves a lot of steps.
+[07:50] That's because it's set to pause after taking 40 of them, and a long job can need way more than that, and in those cases, it won't be able to finish.
+[07:57] So you need to go back to settings, find the one for max steps per task, and turn it up.
+[08:02] We set ours to 80, but you can go all the way up to 200. With those three settings changed, Free Fall can get the job done without running into any issues.
+[08:10] So now that everything is set up, how do you actually use it? First, if that small bar isn't open already, just press Control, Option, and Space to bring it up.
+[08:18] Then you click the mic button so Freefall starts listening and tell it what you want done.
+[08:22] For example, we had our own app open here and we asked Freefall to check if logging into it works.
+[08:28] Our app emails you a code when you sign up, so we told Freefall to make a temporary email and check if that code goes through.
+[08:34] And as you can see, the first thing it does is open a temporary email site and get a new address from there.
+[08:39] Then it goes back to our app with that address, finds the sign up page, and fills in the name and the email by itself.
+[08:45] But when it gets to the password, it stops and leaves that part to us.
+[08:49] So we typed the password in ourselves and then we just told Freefall to go ahead.
+[08:53] Before it creates the account, it asks for our approval because signing up also means accepting the app's terms.
+[08:59] Once we say yes, our app sends the code, so Freefall goes back to the inbox to get it.
+[09:04] Then it types that code into our app and checks with us one more time before submitting it.
+[09:08] And now we're signed in, so we know that signing up to our app really works.
+[09:12] That whole test started with us just telling Freefall what we wanted, and a few things make that easier when you try it yourself.
+[09:18] The first one is that once it starts working, you should leave your mouse alone because Freefall is the one using it.
+[09:24] If you do take control of the mouse, Freefall just pauses. And you don't need the mouse to stop it from doing the wrong thing.
+[09:30] Just tell it what you want while it's still working and it'll switch to that instead.
+[09:34] It also remembers what you said before, so if something doesn't work, you can just tell it to try again.
+[09:39] But some of the things you ask for are jobs you do again and again and you don't want to give the same instructions every time.
+[09:44] That's why Freefall has a box in its settings called Custom Instructions. Whatever you write in that box gets added to every request, so you can add anything you want
+[09:53] Freefall to remember all the time. You can also use the box to save the workflows you repeat a lot, so Freefall already knows how to do them.
+[10:00] To save one, you just need to pick a short phrase and write down what Freefall should do when you say it.
+[10:06] We made one for the ideas we get while we're working. In the box, we wrote that when we ask Freefall to save an idea, it should add that to the list we already keep
+[10:14] in our notes app. So whenever we get an idea, we just tell Freefall to add it.
+[10:18] It then opens our notes and puts the idea in that list right under the ones we already have.
+[10:23] So now you have your own custom commands and a couple of words do the whole job.
+[10:27] And saving ideas is just one small job. Once you know how to use Freefall, it opens up a lot of ways to make your whole workflow better.
+[10:34] You can use it to make your research way easier to the point where your agent does it on its own.
+[10:39] Let's say you need reviews from real people so you can find the problems they actually face.
+[10:43] Reddit is full of people talking about exactly those problems. But if you ask Claude code to read their posts, its web tool can't open the site because sites like
+[10:52] Reddit block agents. Freefall can still open it because it uses your own browser where you're already logged into your account.
+[10:59] So you just need to tell Freefall what you're looking for and it opens the posts that are related to that.
+[11:04] Then it goes through those posts and writes down what it finds in a note.
+[11:07] It does all the reading for you and then you give that note to Claude code so it can build something that fixes those problems.
+[11:13] And aside from research, Freefall can also help you while Claude code is building.
+[11:18] That's because when you build an app, there are some setup steps you need to do on your own accounts and Claude code can't do those on its own.
+[11:25] For example, if you want people to sign in to your app with Google, Claude code gives you a list of steps to do on Google's site, but that list is long and you have to
+[11:33] go back and forth with Claude code to get everything on it right. Instead of figuring it all out yourself, you can let Freefall handle that for you.
+[11:40] All you need to do is keep the list open on your screen and tell Freefall to do the steps.
+[11:44] It reads the list first so it knows exactly what needs to be set up.
+[11:48] Then it opens Google site and goes through those steps one by one so you don't have to look for any of the buttons.
+[11:54] And aside from setting up your app, Freefall can also help you launch it.
+[11:57] That's because a finished app still needs users and one way to get them is posting it on sites where people go to find new apps.
+[12:04] But there are lots of these sites and each one has its own data entry form that asks for the same things.
+[12:10] So instead of filling in the same answers over and over, you just need to tell FreeFall what your app does and which sites you want it on and let it handle the rest.
+[12:18] It starts with the first site and fills in the form with what you told it about your app.
+[12:23] Before it submits that form, it stops and asks you so you can check it and fix whatever you don't like.
+[12:28] And once you say yes, it submits the form and moves on to the next site on your list.
+[12:33] So with these three use cases, your workflow gets so much better because you go from finding a real problem to launching the app that fixes it.
+[12:40] Now, we've created a few skills that helps you set up these use cases and that skill is available in AI Labs Pro, which is our community.
+[12:48] So if you've found value in what we do and want to support the channel, this is the best way to do it.
+[12:53] The link's in the description. That brings us to the end of this video. If you'd like to support the channel and help us keep making videos like this, you can do so by using the
+[13:01] Super Thanks button below. As always, thank you for watching and I'll see you in the next one.

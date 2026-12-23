@@ -1,0 +1,15 @@
+[  0.00-  3.64] Mark Zuckerberg just dropped a new video model, and it's a much bigger deal than you think.
+[  3.80-  7.76] This is Muse Video 2, Meta's new AI video model that just launched on Higgs Field,
+[  7.84- 12.56] and it is 100% indistinguishable from reality. But the realism isn't even the impressive part,
+[ 12.66- 17.00] it's how much it understands. This prompt was literally streets of Tokyo in the 1970s,
+[ 17.10- 20.82] that's it. And it came back with the film grain, the 70s clothes, and even the cars that are driving
+[ 20.82- 24.72] on the left like they really do in Japan. None of that was in the prompt, it just knew. So logically,
+[ 24.90- 28.52] the next step was a commercial. Here the prompt was shoot a commercial for a dental clinic. Again,
+[ 28.52- 32.74] That's it. And it nailed it. I mean, the person looks like a person. The text stays fully readable
+[ 32.74- 36.90] and it's a finished ad literally from one line. Then one more prompt. The behind the scenes of
+[ 36.90- 40.98] this shot. The crew, the camera, the lights. Nobody filmed any of this, which is insane. This thing
+[ 40.98- 45.54] plays chess. It decides the framing and the acting and all the cuts completely on its own. It's not
+[ 45.54- 49.74] a video generator. It's a director. And the simpler the prompt, ultimately the better it gets. So you
+[ 49.74- 53.44] don't need to write a paragraph anymore to get what you want. You can try Muse Video 2 in Higgs
+[ 53.44- 57.90] Field right now and all new users get seven full days of free usage. So comment Muse down below
+[ 57.90- 60.44] and I'll send you guys the link to try Muse Video 2 on Higgsville.

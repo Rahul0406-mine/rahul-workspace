@@ -1,0 +1,17 @@
+[  0.00-  2.80] Unfortunately, never hitting your Claude limit is way too easy.
+[  2.94-  4.10] So here are five things that I do.
+[  4.40-  6.64] Number one, type slash usage into Claude Code.
+[  6.82- 10.20] It shows you what's eating your limit, and if it says press F to fix, then just press F.
+[ 10.44- 12.64] Number two is stop running your biggest model on everything.
+[ 12.94- 16.48] Use Sonnet for routine work because Opus is honestly overkill for a lot of our use cases.
+[ 16.70- 20.90] You can also type slash model Opus plan, which will use Opus for planning and then other models for execution.
+[ 21.22- 23.10] Number three is watch your subagents.
+[ 23.36- 28.84] Over the last 30 days, subagents were 47% of my usage, so I set the Claude Code subagent model to a cheaper model.
+[ 28.84- 35.76] Number four, type slash autocompact 400k. 946 bucks of my 1265 bucks in main chat usage came
+[ 35.76- 40.54] from after my chat's past 400k tokens. Especially if you're running long goals, avoid that context
+[ 40.54- 45.32] rot and avoid that more expensive window. And number five, skip the viral token savers. One of
+[ 45.32- 49.98] the biggest ones got tested and made each task about 7% more expensive. If you want to use some
+[ 49.98- 53.88] sort of viral GitHub repo that makes Claude speak more concisely, then just say answer more
+[ 53.88- 58.04] concisely in your Claude.md instead. And if you're leaving big sessions open, then I built a free mod
+[ 58.04- 61.50] called Cash Keeper that keeps your cash warm so you're not paying more for the tokens you've
+[ 61.50- 63.52] already spent. So just comment mods and I'll send that over to you.

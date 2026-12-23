@@ -1,0 +1,14 @@
+[  0.00-  7.14] When you're building a business nowadays, you want to think, will intelligence improving
+[  7.14- 14.84] help my business or hurt my business? If models get better and the AI tools get better, is my
+[ 14.84- 19.60] business going to improve or get worse? And right, there's a lot of wrappers people are building now.
+[ 19.86- 26.54] You know, very early on, it was popular to build like AI photo editing wrappers. But now the
+[ 26.54- 28.78] The apps themselves, the harnesses themselves
+[ 28.78- 30.42] have gotten so good at photo editing
+[ 30.42- 33.12] that all of those businesses are pretty much dead, right?
+[ 33.20- 35.54] The intelligence getting better killed those businesses.
+[ 35.90- 39.90] But things like this, the better the Grok model gets,
+[ 40.12- 42.76] the better my little indie hacker will get
+[ 42.76- 45.24] at finding new ways to improve the website
+[ 45.24- 48.84] and finding new ways to get people from SEO and AEO.
+[ 49.70- 51.58] And that's the kind of businesses
+[ 51.58- 53.12] you wanna be building right now.

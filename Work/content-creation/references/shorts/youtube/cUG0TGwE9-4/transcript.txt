@@ -1,0 +1,13 @@
+[  0.00-  2.52] Most vibe-coded apps today look like AI slob.
+[  2.92-  5.12] Here's a six-step process to avoid that.
+[  5.48-  9.74] First, build the ugly prototype in Google AI Studio with zero prompts for aesthetics.
+[ 10.02- 14.08] Only once you get the logic and the functionality right, you start defining the brand's soul.
+[ 14.46- 19.72] For this, prompt Claude for something specific like Calm and Analog to stay away from the usual tech slob.
+[ 20.08- 25.96] Next, move to this Pinterest alternative to pick five to ten images that capture your taste and feed them to Weavey AI.
+[ 25.96- 31.00] By the way, I recommend using Flux 2 Pro to build a cohesive palette, then create a visual
+[ 31.00- 35.28] anchor, like say a vintage cassette, and let that reference guide the elements of the
+[ 35.28- 35.50] app.
+[ 35.70- 40.90] Now, for the most important part, the logo, use ideagram v3 and prompt it with strong
+[ 40.90- 42.40] negative statements like these.
+[ 43.14- 48.62] Finally, assemble everything in Figma and feed these screenshots back into Google AI Studio
+[ 48.62- 50.96] to vibe code toward your Northstar design.

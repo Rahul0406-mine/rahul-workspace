@@ -1,0 +1,12 @@
+[  0.00-  5.30] This free coding agent backed by Y Combinator is 20 times faster than CloudCode, and it's completely free.
+[  5.40-  8.54] It's called Jcode, and it has over 22,000 stars on GitHub.
+[  8.70- 13.78] Usually, CloudCode takes about three and a half seconds to start, but Jcode is ready in just 19 milliseconds.
+[ 14.04- 16.64] What makes it even better is how much little RAM it needs.
+[ 16.78- 21.08] Every time you open a new agent in CloudCode, it'll use around 170 megabytes of RAM.
+[ 21.18- 23.38] But Jcode handles all of that in just three.
+[ 23.50- 27.22] So you can run dozens of agents at once, and your PC won't even slow down.
+[ 27.22- 30.44] And they all work together as a team where one agent can spin up its own helpers,
+[ 30.64- 33.32] hand them tasks, and also keep track of everything that they finish.
+[ 33.50- 35.82] You just install it by pasting a single line in your terminal,
+[ 35.96- 38.26] connecting Claude or ChatGPT, and then you're good to go.
+[ 38.36- 41.50] So if you want to set it up, just comment fast below and I'll send it to you.

@@ -1,0 +1,228 @@
+[00:00] So, my wife asked me for one of these, a skylight calendar. I said no because when I saw this, I knew [music] I could make a better family dashboard myself, one
+[00:08] that's open where I can connect anything and display anything. Oh, and what if I added Hermes to it and [music] made it like Pat from Smarouse and added some magic to it
+[00:16] like a Marauders map? This will be my family's command center.
+[00:20] I can do anything. I think I'm doing too much. This is going to be awesome.
+[00:24] Okay, here's my problem with the skylight calendar. It's kind of expensive. Let me show you.
+[00:28] I'm actually going to have my AI show you with this new browser built for humans and AI.
+[00:32] It's pretty sick. Check this out. It's called Egoite. They are sponsoring this video, but it's free.
+[00:37] Like, I just downloaded this and started playing with it. You can, too. Get it on Mac or Windows.
+[00:41] Import your browser settings. Get the skill set up with your agent. And check this out.
+[00:45] Morpheus, use the Egoite browser to see how much the Skylight calendar is.
+[00:49] Go. So, it's going to use my browser and everything I have going on.
+[00:53] And because Egoite is designed for both humans and agents, the agent runs in a separate space and doesn't interrupt my normal browsing workflow.
+[01:00] Check this out. I'll go to the top right, click on space. As you notice, it has a one right there. And look, it's it's got like a little halo around it, some beveled edges.
+[01:08] The AI is using it. I can take over. I can stop it. It's pretty quick.
+[01:11] Now, Skylight Calendar, it's pricey for what it does. [music] Even with it being on sale, if I'm going to pay this amount of money for something, I want it to be open.
+[01:18] I want it to connect to [music] anything I want. No, I got to have more than this. So, here's what I'm going to build.
+[01:22] Here's my part list. And actually, let me have my AI show you my Amazon orders.
+[01:26] There he goes, opening his own space in Egoite. Now, again, he's able to do all this because it's my browser.
+[01:32] He's just using it. Okay, you open up two tabs for me in his space. So, for the brains, I got a Raspberry Pi 5.
+[01:37] I'm not skimping on this. I'm competing with Apple, Google, and Amazon here.
+[01:41] Also, Skylight. But then the big question is, what's the screen? How you going to do this, Chuck?
+[01:45] I got this bad boy, and I have no idea how it's going to work. It's a Wave Share 27 inch capacitive touch monitor and this little mount here.
+[01:52] Now, I know if you're doing some math, I ended up spending more than I would have on a skylight calendar.
+[01:56] Doesn't matter. It's going to be better. I control it. I can add as many features as I want.
+[02:01] Now, also because I'm going to have Hermes built into [music] it uh to talk to me and for me to talk to it, it's going to need a microphone and a speaker.
+[02:07] Thankfully, I actually have some leftover stuff from my Home Assistant project where I made my own version of Alexa.
+[02:14] And by the way, what did you think of this browser? It's pretty quick. Your AI can use it.
+[02:17] So can you. It doesn't get in your way. And it doesn't care which AI you use.
+[02:21] Codeex today, claude next week, same browser. Install it once and every agent on your machine can use it.
+[02:27] Try Egoite for free. Link below. But I also have to make sure I add in every feature the Skylight Calendar has.
+[02:33] And I have to do it better. Here's the list. That's our mission. I got to get that check of approval from my wife because I don't want to buy a Skylight Calendar.
+[02:39] That would be defeat. Okay.
+[02:44] Okay, the first step in our mission to defeat Amazon and Google and ultimately Skylight is to actually build this thing and make sure it works.
+[02:51] Now, I'm really nervous about this. I don't know if this touchscreen is going to work.
+[02:54] Like, is it actually going to work with this Raspberry Pi? And keep in mind, also, if if you're going to follow along with this project, you could use any other SBC.
+[03:00] I just I like Raspberry Pies. Even if they are worth their weight in gold right now, and I'll probably end up using it for a lot more.
+[03:07] At least that's what I told myself. That was my excuse. That was my justification when I bought this.
+[03:10] Now, let's unbox it. Here's the Wave Share touchscreen. It's actually nice. It's like really nice.
+[03:14] Kind of heavy, not too heavy. Got the ports on the back. HDMI. I'm imagining this USBC port is for the touch interface.
+[03:21] Again, I don't know, but it has cables for it. And of course, here's the Raspberry Pi.
+[03:25] You've seen these before, but look at it. Isn't it pretty? And honestly, it is probably the reason this build is so expensive, but whatever.
+[03:31] Now, it really scared me when I plugged the sucker in the screen and I press the power button.
+[03:36] Nothing. Like, seriously, I'm recording this video right now, and you don't turn on. Okay.
+[03:39] I don't know. Let's plug in the Pi. Okay. Pi is plugged in.
+[03:44] And from what I can tell, the screen is doing nothing. Oh, I was legit surprised by that.
+[03:51] I'm so excited to try this. We're now at a point where we can touch anything yet.
+[03:56] But now for the real moment of truth, as this is coming up, as we get to a moment where we can actually interface with the Raspberry Pi OS.
+[04:02] Does the touchcreen work? Editors make this extremely epic.
+[04:06] Here goes my finger. Ready, set. Here we go. Moment of stinking truth.
+[04:14] Ah, it works. We have touch.
+[04:18] This is going to This is I'm so over the moon. The touch interface just worked.
+[04:23] Now, this is already cool. And I told my AI about it. He was also very excited. I'm like, "Hey, go ahead and throw my family dashboard up there." And I want to point this out, by the way, the fact that we can do that,
+[04:31] that I can log in and control it, and that my AI can log in and control it.
+[04:35] Skylight Calendar can't do that. All these other products can't do that.
+[04:39] Dude, we're in control. So, I told him to throw it up. Here's the dashboard. This is it.
+[04:45] It's going to need some work. The design is fun. It's a little bit gross, but this has potential.
+[04:52] It doesn't look the most amazing. [laughter] Like, it's not ready.
+[04:56] I know you're probably like, "Chuck, what is this?" This is my family portal. This is actually a server that I run for my family that we use for Bible reading and prayer and grocery list
+[05:05] and to-do list. It's our personal software that we built. All custom, all awesome.
+[05:09] And I highly encourage you to do something like this because it's going to unlock some cool things here in a bit like our marauders map.
+[05:15] Hey, Chuck from the future here. I'm realizing that now you may want to build your very own portal, but you may not be sure where to start.
+[05:20] I am going to have an open source starting point in the comments or not comments description below.
+[05:24] I'll try to give you everything you need to get a good start from the code to the prompts for your AI agents.
+[05:28] Now, we'll fix the dashboard, but one thing I don't know is can I get Hermes working on this thing?
+[05:32] Now, keep in mind Hermes on this box is going to be my voice assistant, my Alexa and Google Home replacement and whatever Apple's doing.
+[05:38] And by the way, if saying Alexa just made your Alexa go off, shame on you.
+[05:42] You should have replaced that a long time ago. Okay, this microphone and speaker works.
+[05:49] I know we're one step closer to having Hermes on this box, but actually something surprised me during the setup.
+[05:54] I was not expecting this. Now, again, here's the spare parts I had from my previous project.
+[05:58] So, I plugged in this ree microphone speaker hat onto the Raspberry Pi.
+[06:03] You have to make sure you turn it off before you plug it in. And I plugged in that little bitty speaker knowing it's not going to degrade.
+[06:07] And I told my AI, "Hey, it's plugged in. Help me test it." >> Okay, it's uh testing one, two, three.
+[06:13] Testing testing one, two, three. >> Okay, it's uh testing one, two, two, three.
+[06:17] >> It is terrible, but it's [laughter] it's it'll do, right? Like, that's a victory.
+[06:21] We know it's going to work. But then I wanted to test it with YouTube, and I found something else.
+[06:24] >> Would you say that anyone needs to >> This thing has a speaker. What?
+[06:29] I got to tell my AI me so excited. What world are we living in where I keep telling my AI things like a friend and he gets excited?
+[06:35] Kind of a fun world, actually. I'm here for it. Now, here's my Hermes setup. I have a Hermes assistant named Pat running on a virtual machine in my house on Proxmox.
+[06:43] And if you're like, Chuck, I don't know what most of those words mean. I've got videos right here.
+[06:46] And my goal is to make this skylight calendar be kind of a mouthpiece, a megaphone, a telephone for that Hermes living on my server.
+[06:54] So, I'm not actually running the assistant on the Raspberry Pi. It's just using the Raspberry Pi to listen and talk.
+[07:00] Now, doing this is actually not that crazy. I've actually done it before. So, I told my AI to take care of it, and I went and made some coffee.
+[07:06] But then here's the weird part. I was in there making some coffee and the AI was just doing its thing and I hear a tiny little robotic voice say, "Hey Pat," and like ask it
+[07:14] a question and then Pat on our new dashboard answers.
+[07:19] My AI is testing it with its own voice. That's so cool.
+[07:22] So, I got out my phone and I had to film that. Obviously, you're seeing the footage right now. >> Hey, Ped.
+[07:27] What would you like to know about paper? Hey, Pad. >> Hi.
+[07:32] What can I help you with? And then it really freaked me out when I was making the video and I I kind of talked about it.
+[07:37] It heard me from across the room and like said, "Yeah, it is cool." So, the microphone's actually not bad.
+[07:43] It is bizarre watching AI talk to other AI like that to get it set up.
+[07:48] That's just fun. Oh my gosh. >> Sometimes it feels like watching two mirrors talk to each other.
+[07:55] >> Okay, now time to test Pat. And I'm realizing now that you're getting kind of a sneak peek of the redesigned dashboard.
+[08:00] Ignore it. We're not talking about that right now. Just focus on Pat. Ah, check out Pat.
+[08:03] Pat is amazing. Watch this. How are you doing today?
+[08:10] >> I'm doing well today. Thanks for asking. How are you? >> Let's test the voice.
+[08:16] Hey Pat, how many tasks does Chloe have open right now?
+[08:21] >> Chloe has 10 open tasks, one to-do, and nine daily tasks.
+[08:26] >> Hey Pat, um, is there anything playing on any TVs right now?
+[08:31] Yes, Blueie is playing on an Apple TV. The episode is called Bike.
+[08:36] >> Are you kidding me? So awesome. This is everything I've been wanting.
+[08:40] Okay, Hermes works. And how amazing was that?
+[08:44] That alone is like worth it. Like the video could be over right now, but it's not because we still have the Marauders Map.
+[08:49] We still have some magic to add to this. This has been a dream of mine for a long time.
+[08:52] And if you don't know what I'm talking about, Marauders Map is from Harry Potter. It's a map that shows well Hogwarts the school and people walking around and it's so smart and it's just
+[09:01] neat and I'm a Harry Potter nerd. So I'm like what if I could connect Home Assistant to this portal and make my own custom Marauders Map interface and give me the ability to
+[09:09] turn off lights and track people walking around and control the TV. Like I should be able to do this in theory.
+[09:15] I think I can. We're going to try it. Now let me ask you a question. How would you feel if someone was tracking you like that?
+[09:20] like following your every move and maybe knew about a lot of information about you.
+[09:24] Information you thought was private but it's [music] not because it's being sold on the dark web and now it can be used to do things like steal your identity or AI powered scams.
+[09:32] Like that's a thing. People are using AI swarms to learn things about you and to trick you.
+[09:38] They can also impersonate you and trick others. All that comes from your information being out [music] there and available.
+[09:43] And you know, I've never met anyone that doesn't have something out there, including myself. That's why I'm proud to partner with our sponsor, Incogn.
+[09:49] They're going to help you find the sites that have your stuff that are selling your stuff and get it removed.
+[09:54] And not just that, if you find a site that has your information there, you can do a custom removal.
+[09:59] Tell them, "Hey, Incogn Sickum." And that's part of their unlimited plan, which I do recommend.
+[10:04] Now, on my Incogn dashboard, they're keeping an eye on me. In fact, just on the 17th, they sent me some emails [music] saying, "Hey, we found some more stuff." Now, this is something you don't want to wait on because these attacks
+[10:12] can come [music] at any time. So, check the link below. Head out to incogn.com/chuckdeal and you'll get 60% off an annual plan.
+[10:20] And make sure you use the code chuckdeal. And just remember, they can't harm you if they can't [music] find you.
+[10:29] Okay, before I show you the Marauders map, I actually want to take this over to my house first so I can actually show the map to you and my kids at the same time cuz it's amazing.
+[10:36] So anyways, I'm going to put the mounting bracket on this sucker, Velcro my Raspberry Pi to the back cuz we're fancy like that, and then take it to my house and get it mounted on the wall.
+[10:43] Now, notice it's kind of dark because this took me a long time. Now, some time went by and it's now daytime.
+[10:48] And here it is. Isn't this amazing? It looks great on the wall.
+[10:52] It's not jutting out too far and we should be able to add a nice little frame around it.
+[10:56] And let's do one of my favorite things with tech. Let's remove that screen protector from it.
+[11:00] M love that. [music] Okay, now it's time for the battle.
+[11:07] We're going to see if this device can defeat the Skylight Calendar, Google, Alexa, and all the other stuff.
+[11:13] Let's test it. I'm going to have my daughter Millie come in and help us. Now, of course, the first thing I want to point out is the
+[11:22] Marauders map because nothing can touch that. Google and Amazon can't do it just because of the IP, but we can do that.
+[11:28] Now, first, how the idea is that I have Home Assistant, an open- source local way to manage my smart home.
+[11:33] It's kind of like what Apple and Google do with all their home stuff. also Amazon, but it's better because you control it and you don't need any internet connection to run it.
+[11:41] I got a video on that right here. So, Home Assistant gives us a way to connect to it and read from it via their API.
+[11:46] I'm connecting that to my custom portal. And from there, I created a custom dashboard, an overlay for Home Assistant that looks like the Marauders map,
+[11:54] that functions like the Marauders map. You ready to see this? Here it is.
+[11:58] I'm going to have Millie launch it right now. Did you see that draw in?
+[12:02] Is that not the best and nerdiest thing you've seen today? Now, on this map, a few amazing things are happening here.
+[12:07] First, you can control stuff like turning on and off lights. The kids do this way too much.
+[12:11] It drives me crazy. I noticed their candles. Like, when you turn them off, they blow out. >> All right.
+[12:15] Um, do the two lights at the bottom. Turn one off. Do the top one.
+[12:24] Perfect. Cool. I'll turn it back on. You can also see my two dogs there. And then also, there's footprints.
+[12:29] And that's not just for show. I've got motion detectors all around my house.
+[12:33] And when home assistant detects motion, just like in Harry Potter, you're going to see some footprints in a certain room if someone is there.
+[12:40] Now watch, I'll go in the pantry right now and you can see footsteps in the pantry.
+[12:44] Now, I can already see you in the comments. Well, Chuck, actually in the broader map, there's named people.
+[12:48] You can see where they go. I know. I want to do that. I don't know how yet.
+[12:51] If you have any ideas, please let me know in the comments below. >> That's so close, Dad.
+[12:55] That's us right there. >> Yep, that is us right there.
+[12:59] I also have what I call spells, which are essentially home assistant automations.
+[13:11] >> Perfect. >> We can also control the TV with an Apple TV remote built right into the map.
+[13:15] And look at cameras. And let me tell you, this was solving a problem I had with Home Assistant.
+[13:19] I couldn't get my family to use it. They just wouldn't. But now with this map, they have a fun, engaging way to interact with their home, and they won't stop using it.
+[13:27] It's kind of annoying. Seriously, my kids are playing on this all the time. What other features do we got?
+[13:30] How can we beat Skylight? We'll start with this. Something it doesn't even have. Pat.
+[13:34] Now, you already saw Pat, but my kids didn't. Let's try it right here in the house. And there's some things you haven't seen yet, like watch her set timers.
+[13:40] >> Set a timer for 30 seconds. >> Timer set for 30 seconds.
+[13:45] >> Set a 30-second timer named Millie. >> Timer set for 30 seconds named Millie.
+[13:52] >> Or check the weather. >> Hey Pat, what's the weather today?
+[13:56] It's rainy at 45° outside right now. >> Or add cinnamon rolls to the grocery list.
+[14:02] >> Hey, Pat, add cinnamon rolls to the grocery list.
+[14:07] >> Cinnamon rolls are on the grocery list. >> Isn't this amazing?
+[14:10] And it's all custom. I can do whatever I want. And I also did this. Skylight can't touch this.
+[14:16] I integrated image. It's my open- source version of Google Photos.
+[14:20] I got a video on it right here, but check it out. Photos right in our dashboard.
+[14:24] Memories right on our dashboard. You can jump in there, browse the photos from times past.
+[14:29] And it's not just that. Check this out. When the screen's idle and a screen saver comes up, we got the Daily Burrow, our version of the Daily Profit.
+[14:36] And my favorite part, the moving pictures. This is magic.
+[14:40] I love it. And also notice you're seeing some calendar stuff, too. Can't ignore the practical stuff.
+[14:44] The Skylight Calendar is obviously big on calendars. So, we had to beat it on that. We got the info on the front page.
+[14:48] You can go deeper. We got a beautiful month view. We can click on an event and see some stuff.
+[14:52] We got a even more beautiful week view. Easy. Done. Beat it.
+[14:56] And it wasn't that hard to do, right? Like I just connected my Google calendar and my wife's Google calendar and we have a shared family calendar and it's just it's integrating all of that.
+[15:03] You don't need all these closed sourced things. You can build your own stuff.
+[15:08] Now, one feature I wanted to knock out that Skylight has, but it had this like drawing pad where the family could leave notes.
+[15:13] I'm like, you know what? Let's just add it, see if it's cool. This became like the favorite feature of my family.
+[15:18] My kids are always drawing on this. They can get up there, draw on it, different colors, whatever.
+[15:23] And you know what? The touchcreen is actually pretty good. [laughter] Like you can draw real pictures and it feels responsive.
+[15:30] >> She stink. He really stink. >> And of course we have other things like a grocery list, a to-do list.
+[15:36] It's also Christmas themed. I just decided to make that happen. Like I can make a wish and just deploy something and it happens whenever I want.
+[15:43] Whatever crazy idea I have, boom, it just happens.
+[15:46] Honestly, like I know the theme is kind of like Marauders Map, Harry Potter, but this honestly feels like magic.
+[15:51] doing things I've always wanted to do but never had the time to do. Frankly, the expertise.
+[15:56] I could learn it. Didn't have time to do that either. But now I can just do it.
+[15:59] And there is no product on the market that can compete with my imagination.
+[16:04] And I think that's true for you, too. Now, did I spend a little bit more on this than it would have been for a skylight calendar?
+[16:09] Yeah, but it's better in every way. At least I think so. Let me hear what my wife says.
+[16:13] That's the final battle. The final boss. Let's see. Now, she didn't want to be on camera cuz I ambushed her in the morning, but she did agree to give us a testimonial verbally and draw
+[16:22] me this very strange picture. I'm not sure how to interpret. >> What do you think of my skylight calendar replacement?
+[16:27] Does it fill all your dreams? >> Uh, yeah. It's way better than the skylight calendar.
+[16:33] It's more custom to our family and it's cute. >> So, we did it.
+[16:38] That's a win. We beat Skylight Calendar. We also beat Google and Alexa and Apple.
+[16:44] Take that. We win. And by the way, I think you should build your own. Like, I'm showing you this video to give you ideas because I want you to do it.
+[16:50] I'll have as much info as I can below. From the parts I ordered to the steps I've taken to as much open- source software I can give you and
+[16:59] all the prompts I used to get you started. My goal is that you can take this and just make it your own because that's where software is right now.
+[17:05] It's personal. And this project, it's been on my list for a minute and now I finally feel like, man, [laughter] it was just so fun.
+[17:13] I still walk back past it now and I'm like, "Dang, that's cool." And I'll just touch it and like, "Oh, wait.
+[17:17] I've got another idea." [laughter] Hey, AI, do it.
+[17:21] No mistakes. And it makes mistakes, but we fix it and we make it better and it's awesome.
+[17:26] Anyways, that's all I got. I'll catch you guys next time. Hey, you made it to the end of my video.
+[17:31] At the end of my videos, I like to pray for you, my audience. It's a thing I do.
+[17:35] I put it at the end cuz I know it's not for everyone, but I don't think it's an accident that you're here.
+[17:41] And if this is your first time ever praying, I know it's kind of weird.
+[17:44] It does feel weird, but it might be the best thing you'll ever do.
+[17:51] So, let's pray. God, I thank you for the person on the other side of the screen.
+[17:56] Um, I ask right now that you would bless them right now where they're sitting, standing, wherever they're at.
+[18:06] Let them be overwhelmed with the feeling that they are valuable and that they are amazing and that their worth is not found in what they do or
+[18:15] what they accomplish or what anyone else says about them, but their worth is found and what you say about them, God.
+[18:24] And they are fearfully and wonderfully made. You knit them together in the womb.
+[18:30] Their personality, who they are, with their gifts and everything are from you, Lord.
+[18:33] And they're amazing. Let that settle into them. Let them not believe any lies that the world tells them.
+[18:43] And ask right now, as we are entering this holiday season, that you would give them peace and give
+[18:51] them a moment to relax and not, um, let the holidays stress them out; but let that be a time for them to
+[18:59] sit and just be amazed at the wonder of their family and the gifts they've been given.
+[19:07] And also just to focus on Christmas and what that means.
+[19:13] And I realize that many people may be watching this outside of Christmas and that's fine. Still applies to just sit and marvel at what
+[19:23] you've done for us, God. How you created the world and how the world broke with sin in
+[19:32] the Garden of Eden and Adam and Eve. how the world just broke and you came and fixed it.
+[19:40] That's what Christmas is. You being God became your creation, became a man to dwell with
+[19:48] us, to understand us, to be near us, to be and like what a love letter that is to be to come
+[19:57] into our our zone and and want to be with us.
+[20:02] And then you paid for that brokenness.
+[20:06] You fixed that brokenness. Just thank you for that, Jesus.
+[20:12] So bless this person. Bless their family. Fill them with love and and peace and joy.
+[20:17] And ultimately, I pray they would find those things in you, Lord. I pray this in your name.
+[20:22] Amen. Sorry, that was a bit longer than I anticipated, but uh hey, I was just letting the spirit lead.
+[20:28] If that was your first time praying, I would love to hear that below. If you have any questions about the words and things I was saying there that might be very foreign to you.
+[20:36] You never heard things like that before. You may be having something stirred in you that you're not really sure about.
+[20:43] You may have questions. I would love to chat with you about that. You can send an email to me.
+[20:47] Um I'm pretty good about responding to email. Um it's chucknetchuck.com and I'll try to figure out a different way we can uh maybe chat about these kind of things in a Discord
+[20:57] server or something. All right, that's all I got. Catch you guys next time.

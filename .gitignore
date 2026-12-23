@@ -75,3 +75,7 @@ Work/diagrams/creator-analysis/raw/
 *.so
 *.bin
 *.pkl
+
+# Content references: keep the scratch Chrome profile and the data zips local (Dec 23)
+Work/content-creation/references/working/
+Work/content-creation/references/backup/*.zip
