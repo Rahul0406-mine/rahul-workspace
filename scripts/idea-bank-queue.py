@@ -30,7 +30,7 @@ import pathlib, re, shutil, subprocess, sys, threading, time, uuid
 from zoneinfo import ZoneInfo
 
 HOME = pathlib.Path.home()
-MODEL = "claude-opus-5-5"                       # fixed by Rahul for all script analysis
+MODEL = "claude-sonnet-5-6"                     # Rahul, Dec 23: "use sonnet model from now on". Before that: claude-opus-5-5
 REPO = "Rahul0406-mine/gtm-scripts"             # private
 WT = pathlib.Path(os.environ.get("QUEUE_WORKTREE", HOME / "Work/idea-bank-queue"))
 LOCAL = pathlib.Path(os.environ.get("QUEUE_LOCAL", HOME / "Work/Workspace/Work/content-creation/idea-bank/scripts-local/_queue"))
@@ -53,7 +53,7 @@ EFFORTS = ("low", "medium", "high", "xhigh", "max")      # Claude Code's own lev
 EFFORT_STEPS = {"condense": ("1-condense",), "check": ("1-check",), "names": ("2-names",), "points": ("3-extract", "3-merge", "3-points"), "topic-names": ("3-topic-names",),
                 "label": ("4-label",), "second": ("4-second",), "tag": ("5-tag",)}
 ON, EFFORT = set(), {}                          # filled by main(); empty is the old way
-USAGE = "time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,five_hour_percent,weekly_percent,cache_written_tokens".split(",")
+USAGE = "time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,five_hour_percent,weekly_percent,cache_written_tokens,model".split(",")
 lock = threading.Lock()
 
 
@@ -150,7 +150,7 @@ def effort_for(step):
 def usage_file():
     """The file with its column for tokens written to the cache. Rows from before that column keep it empty, which means not recorded."""
     f = QDIR / "usage.csv"; f.parent.mkdir(parents=True, exist_ok=True); old = list(csv.reader(open(f, encoding="utf-8"))) if f.exists() else []
-    if not old or old[0] != USAGE: write_csv(f, USAGE, [r + [""] * (len(USAGE) - len(r)) for r in old[1:]])
+    if not old or old[0] != USAGE: write_csv(f, USAGE, [r + [""] * (len(USAGE) - 1 - len(r)) + ["claude-opus-5-5"] if len(r) < len(USAGE) else r for r in old[1:]])     # every row from before the model column was Opus 5.5
     return f
 
 
@@ -175,7 +175,7 @@ def ask(vid, step, name, system, prompt, timeout=1800, talk=None, short=None):
         with open(usage_file(), "a", newline="") as h:
             c = csv.writer(h, lineterminator="\n")
             c.writerow([f"{dt.datetime.now():%Y-%m-%d %H:%M}", vid, step, name, u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0),
-                        u.get("cache_read_input_tokens", 0), u.get("output_tokens", 0), round(time.time() - t), pct("five_hour"), pct("seven_day"), u.get("cache_creation_input_tokens", 0)])
+                        u.get("cache_read_input_tokens", 0), u.get("output_tokens", 0), round(time.time() - t), pct("five_hour"), pct("seven_day"), u.get("cache_creation_input_tokens", 0), MODEL])
     r = text.strip()
     if r.startswith("```"): r = r.split("\n", 1)[1].rsplit("```", 1)[0].strip()
     if talk == "keep": save(out.with_suffix(".session"), info["session"])     # before the answer, because the answer means this call is done
@@ -1105,7 +1105,7 @@ def push(vid, msg):
     if vid:
         added = "\n".join(l[1:] for l in git("diff", "--cached", "-U0").stdout.splitlines() if l.startswith("+") and not l.startswith("+++"))
         if (c := copied(vid, added, 16)): raise Stop(f"{len(c)} lines hold 16 or more words straight from the script of {vid}; nothing was pushed: {c[0]}")
-    git("commit", "-q", "-m", msg + f"\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
+    git("commit", "-q", "-m", msg + f"\n\nCo-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>")
     if not PUSH: return
     for w in (0, 5, 20, 60):
         time.sleep(w); r = git("push", "-q", "-u", "origin", branch, ok=True)
