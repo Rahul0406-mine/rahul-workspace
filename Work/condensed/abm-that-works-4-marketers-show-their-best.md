@@ -28,7 +28,7 @@ None yet.
 
 ## Play 1: Joicee Lu, Snowflake, personalized CMO video ads
 - Idea: copy your executive so they can speak to the 25 most important accounts at once, through one-to-one personalized CMO demo videos run as ads. [00:08:21]
-- Credit: Amanda Wei planned and ran the operations. [00:08:43]
+- Credit: Amanda Wei planned and ran the operations. (name not checked) [00:08:43]
 - Problem: a new feature aimed for the first time at non-technical business personas, such as marketers. [00:08:43]
 - Reason for video: the product had to be shown, not described in text, and stand out with a human element. [00:09:11]
 - Audience: decision makers at VP level and above only. [00:09:37]
@@ -166,14 +166,14 @@ Coordinated outbound, owned by sales:
 | Won sales alignment and executive buy-in internally | 00:43:58 |
 
 - Goal was only to see if one cold account could be activated. [00:43:05]
-- He worked on it with Jake Newby to stand out from the noise. [00:37:48]
+- He worked on it with Jake Newby to stand out from the noise. (name not checked) [00:37:48]
 - Inspiration: Wildcard (name not checked); headphones are a common gift. [00:37:48]
 - Problem: gifts gated behind a demo feel transactional; people attend out of guilt. [00:38:16]
 - Fix: ungate gift and content, personalize it to the account, use it to educate and show relevance to the account's own benefit. [00:38:16]
 
 Gift contents:
 1. Custom engraved AirPods. [00:38:44]
-2. A card from handwriting software with a QR code to a five-minute NotebookLM podcast. [00:38:44]
+2. A card from handwriting software with a QR code to a five-minute NotebookLM podcast. (name not checked) [00:38:44]
 3. The AE's contact details. [00:38:44]
 
 - Podcast covers: why the company fits, its current focus from external signals and research, its customers' needs, and Lendio's place in that story. [00:39:08]
@@ -208,7 +208,7 @@ Build steps:
 - Sales sequence: a message with a picture of the coming gift, a tracking link on the day, then a follow-up with the podcast link. [00:45:37]
 - Dasha: Proton also uses Clay and struggles to tell home workers from office workers. [00:45:57]
 - Shawn: they gambled on office addresses. [00:45:57]
-- Shawn: Spud Rule's idea was to address it to the office assistant to pass on, someone known to be in person. [00:45:57, 00:46:26]
+- Shawn: Spud Rule's idea was to address it to the office assistant to pass on, someone known to be in person. (name not checked) [00:45:57, 00:46:26]
 - Credit: the idea came from Jake Newby and Spud Rule (names not checked) and the team. [00:44:28]
 - Shawn on why he won: practical steps start to finish; he ordered every custom AirPod by hand. [00:51:55, 00:52:13]
 - Shawn: he quoted laws of copywriting through the talk. [00:51:30]
@@ -235,7 +235,7 @@ Build steps:
 - Dasha: Proton runs an ABM program that is going well. [00:02:10]
 - Exit Five promotes its own community, its live session series, newsletter features for winners and a hand-engraved trophy. [00:06:00, 00:52:13]
 - Exit Five takes future session speakers at exit5.com/network. [00:53:03]
-- Previous winners named: Logan, and Molly from Customer.io. [00:06:00]
+- Previous winners named: Logan, and Molly from Customer.io. (name not checked) [00:06:00]
 - Next Exit Five live session: AEO. [00:53:03]
 - Format change after feedback that earlier sessions were too fast: four speakers, seven minutes each, Q&A, then a vote. [00:05:24, 00:06:25]
 
