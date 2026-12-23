@@ -510,6 +510,49 @@
      "where": "Side topics, line 234"
     }
    }
+  },
+  "hpp8e7NZsDY": {
+   "title": "The Cold Outreach Blueprint That Prints Leads (1+ hours)",
+   "speaker": "Jayden Leilua",
+   "file": "Work/condensed/the-cold-outreach-blueprint-that-prints-leads-1.md",
+   "link": "https://www.youtube.com/watch?v=hpp8e7NZsDY",
+   "interests": {
+    "Velocityflow": {
+     "kind": "own-offer",
+     "seen_in": "hpp8e7NZsDY",
+     "where": "Side topics, line 426"
+    },
+    "Velocityflow free lead magnets": {
+     "kind": "own-offer",
+     "seen_in": "hpp8e7NZsDY",
+     "where": "Side topics, line 431"
+    },
+    "The Outbound Room": {
+     "kind": "own-offer",
+     "seen_in": "hpp8e7NZsDY",
+     "where": "Side topics, line 427"
+    },
+    "Premium Inboxes": {
+     "kind": "partner",
+     "seen_in": "hpp8e7NZsDY",
+     "where": "Buying inboxes, line 77"
+    },
+    "InboxKit": {
+     "kind": "partner",
+     "seen_in": "hpp8e7NZsDY",
+     "where": "Side topics, line 428"
+    },
+    "Plus Vibe": {
+     "kind": "partner",
+     "seen_in": "hpp8e7NZsDY",
+     "where": "Side topics, line 429"
+    },
+    "AI Ark": {
+     "kind": "partner",
+     "seen_in": "hpp8e7NZsDY",
+     "where": "Side topics, line 430"
+    }
+   }
   }
  },
  "topics": {
@@ -582,6 +625,24 @@
      "quote": "Senders must adapt to both the technical changes",
      "where": "Why the old way stopped working, line 37",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Velocityflow",
+     "text": "Cold outreach is not magic; it runs on a proven system. [00:00:00]",
+     "quote": "Main claim: cold outreach is not magic; it runs on a proven system. [00:00:00]",
+     "where": "Position, line 12",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Cold outreach is simple once the parts fit, but not easy. [00:00:00]",
+     "quote": "He calls cold outreach simple once the parts fit, but not easy. [00:00:00]",
+     "where": "Position, line 13",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -594,6 +655,15 @@
       "reason": "He uses the week's booked calls as proof that cold email is not dead.",
       "quote": "Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44]",
       "where": "Position and results, line 12"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "is cold email dead",
+      "to": "cold email results",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "cold email versus cold calling and ads": [
@@ -611,7 +681,8 @@
    "sources": [
     "xmaYkKmE0aM",
     "F1U-YNM3zoA",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "hpp8e7NZsDY"
    ]
   },
   "cold email results": {
@@ -829,6 +900,15 @@
      "quote": "Proof offered: the speaker's team books over 500 meetings a month with this setup. [00:04:55]",
      "where": "Position, line 15",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Velocityflow",
+     "text": "He says this exact system runs daily and brings him hundreds of meetings. [01:19:22]",
+     "quote": "Closing claim: this exact system runs daily and brings him hundreds of meetings. [01:19:22]",
+     "where": "Position, line 19",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -890,6 +970,15 @@
       "reason": "He uses the week's booked calls as proof that cold email is not dead.",
       "quote": "Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44]",
       "where": "Position and results, line 12"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "is cold email dead",
+      "to": "cold email results",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "reply handling": [
@@ -956,7 +1045,8 @@
     "h8u840Wm-BI",
     "dWLu_pxswo8",
     "Vo9VUnzYqpw",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "hpp8e7NZsDY"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -1380,6 +1470,68 @@
      "quote": "Marking positive replies tells the AI what works. [00:09:49]",
      "where": "Step 7: replies, line 113",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He uses the ACA framework, learned as an appointment setter from his mentor, on every interested reply, though he says it is optional: acknowledge, give context, ask a question. 'How much do you charge?': great question; it depends on how big and fast they want to scale; open to a quick chat this week? Wants a call now: awesome; offer times. 'Worked with my niche?': great question; worked with someone in their niche with a similar model; can I send it? [01:14:39, 01:15:09, 01:15:32, 01:15:49]",
+     "quote": "He learned the ACA framework as an appointment setter, from his mentor. [01:14:39]",
+     "where": "Part 7: replies, booking and objections, line 403",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Objection 'I don't think this will work for me': that's fair; tie it to the front-end offer, such as paying only for booked meetings; ask if they are open to seeing if it works for them, with a PS carrying the risk reversal. [01:18:05, 01:18:28, 01:18:57]",
+     "quote": "| \"I don't think this will work for me\" | That's fair | Tie to the front-end offer, such as paying only for booked meetings | Open to seeing if it works for you? PS with the risk reversal | 01:18:05, 01:18:28, 01:18:57 |",
+     "where": "Part 7: replies, booking and objections, line 411",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "To book, offer two times, such as Wednesday 2 p.m. or Thursday 3 p.m. EST, then the calendar link as a backup; if they pick a time, you book it and send the invite. People are lazy and sending only a link fails: about 50% never book from a bare calendar link, even after saying yes. [01:15:49, 01:16:18, 01:16:47, 01:17:16]",
+     "quote": "Booking template: offer two times, such as Wednesday 2 p.m. or Thursday 3 p.m. EST, then the calendar link as a backup. [01:15:49, 01:16:18]",
+     "where": "Part 7: replies, booking and objections, line 414",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Handle every interested reply within 15 to 30 minutes. [01:18:05]",
+     "quote": "Rule: handle every interested reply within 15 to 30 minutes. [01:18:05]",
+     "where": "Part 7: replies, booking and objections, line 418",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Call within five minutes using the number in their signature; it is a warm call since they replied. On the call, mention their reply, pitch and book, because owners check email briefly and walk away. [01:17:23, 01:17:52, 01:18:05]",
+     "quote": "Tip: call within five minutes using the number in their signature; it is a warm call since they replied. [01:17:23]",
+     "where": "Part 7: replies, booking and objections, line 419",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Objections are hard to handle over email; the phone is easier. [01:17:23, 01:18:57]",
+     "quote": "Objections are hard over email; the phone is easier. [01:17:23, 01:18:57]",
+     "where": "Part 7: replies, booking and objections, line 422",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "He says he rarely gets objections. [01:18:57]",
+     "quote": "He says he rarely gets objections. [01:18:57]",
+     "where": "Part 7: replies, booking and objections, line 423",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -1424,13 +1576,47 @@
       "quote": null,
       "where": null
      }
+    ],
+    "video in outreach": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "video in outreach",
+      "to": "reply handling",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "workflow automation": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "workflow automation",
+      "to": "reply handling",
+      "reason": "They send LinkedIn replies to Slack and answer from there.",
+      "quote": "They send replies to Slack and answer from there. [01:14:13]",
+      "where": "Schedule and launch, line 400"
+     }
+    ],
+    "cold calling": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "cold calling",
+      "to": "reply handling",
+      "reason": "He calls repliers within five minutes using the number in their signature.",
+      "quote": "Tip: call within five minutes using the number in their signature; it is a warm call since they replied. [01:17:23]",
+      "where": "Part 7: replies, booking and objections, line 419"
+     }
     ]
    },
    "sources": [
     "xmaYkKmE0aM",
     "N_HAfuyMlpM",
     "h8u840Wm-BI",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "hpp8e7NZsDY"
    ]
   },
   "sending infrastructure": {
@@ -2128,6 +2314,182 @@
      "quote": "most senders cannot reach 100,000 emails a month",
      "where": "Stack, line 74",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Email infrastructure covers domains, warm-up length, reputation and DNS records. [00:01:25]",
+     "quote": "Infrastructure covers domains, warm-up length, reputation and DNS records. [00:01:25]",
+     "where": "Part 1: email infrastructure, line 24",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Never send cold email from the main domain (his is velocityflow.co). Recipients report cold email as spam and that reputation sticks to the main domain, so invoices and messages to clients and staff then land in spam. [00:01:55, 00:02:24, 00:02:49, 00:02:58, 00:14:59]",
+     "quote": "Rule: never send cold email from the main domain; his is velocityflow.co. [00:01:55]",
+     "where": "Domains, line 27",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Create many look-alike domains of the main domain, such as velocity flow marketing, media and systems. [00:02:58, 00:14:59]",
+     "quote": "Rule: create many look-alike domains of the main domain, such as velocity flow marketing, media and systems. [00:02:58]",
+     "where": "Domains, line 30",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "He says .info domains stopped working in the past two weeks: his .info accounts got blacklisted while still in warm-up and could not send. His reason is that .info is so cheap that spammers use it. [00:03:28]",
+     "quote": "He says .info domains stopped working in the past two weeks. [00:03:28]",
+     "where": "Domains, line 31",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "They moved to .co domains, which look more professional and deliver about as well as .com. A .co domain costs a little more, which he says beats losing the infrastructure overnight. [00:03:28, 00:03:57]",
+     "quote": "Switch: they moved to .co, which looks more professional and delivers about as well as .com. [00:03:28, 00:03:57]",
+     "where": "Domains, line 34",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Give each domain its own email accounts with the company name in them. Google: 2 inboxes per domain (3 possible), each sending about 15 a day including warm-up. Microsoft: around 49 inboxes per domain recommended, up to 99 if willing to take risk, each sending about 5 a day. [00:03:57, 00:04:26, 00:04:27, 00:14:59, 00:15:28]",
+     "quote": "Each domain connects to its own email accounts. [00:03:57]",
+     "where": "Domains, line 36",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "He used to advise a 50/50 split of Google and Outlook inboxes. Recently Google has clearly outperformed Outlook, so he offers 50/50 or 70/30 Google to Outlook; 70/30 costs much more but delivers much better, by his account. [00:04:57, 00:05:26]",
+     "quote": "Split: he used to advise 50/50 Google and Outlook. [00:04:57]",
+     "where": "Inbox volumes, line 44",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "tool",
+     "interest": "Velocityflow free lead magnets",
+     "text": "The Velocityflow calculator, linked in the description, sizes infrastructure from monthly volume and conversion rates. Base the contact number on the total addressable market. [00:04:27]",
+     "quote": "Tool: the Velocityflow calculator, linked in the description, sizes infrastructure from monthly volume and conversion rates. [00:04:27]",
+     "where": "Infrastructure calculator, line 49",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "Velocityflow free lead magnets",
+     "text": "Calculator example: 104,000 contacts reached a month, a 2% reply rate (he calls this the industry average), a 50% meeting conversion rate (can be set lower to stay safe) and a 70% Google, 30% Outlook split give 174 Google domains at 2 inboxes each, 3 Outlook domains at 99 inboxes each, 177 domains and 645 accounts in total, 2,080 replies, 104 positive responses and about 52 meetings booked. [00:04:57, 00:05:26, 00:05:50]",
+     "quote": "| Contacts reached a month | 104,000 | 00:04:57 |",
+     "where": "Infrastructure calculator, line 54",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "He stresses the calculator example is very high volume for a large market; most businesses should start far smaller. [00:11:16]",
+     "quote": "He stresses this is very high volume for a large market; most businesses should start far smaller. [00:11:16]",
+     "where": "Infrastructure calculator, line 66",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask ChatGPT for the needed number of look-alike domains of the main domain. Prompt points: they must look like real, professional domains; LLC, Inc, Co or Incorporations are allowed; no random city names. [00:05:50, 00:06:20, 00:06:41]",
+     "quote": "Ask ChatGPT for the needed number of look-alike domains of the main domain; he dictates with Wispr Flow and recommends it. [00:05:50, 00:06:20]",
+     "where": "Buying domains, line 69",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In Porkbun, use bulk search, which takes up to 100 domains at a time, and add the available ones to the cart. Some names will be taken, more so for him after buying many; beginners will likely find most free. .co domains cost about $6 to $9 each; his example budget is $8 times 177. [00:07:00, 00:07:29]",
+     "quote": "In Porkbun, use bulk search, which takes up to 100 domains at a time, and add the available ones to the cart. [00:07:00]",
+     "where": "Buying domains, line 71",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "tool",
+     "interest": "Premium Inboxes",
+     "text": "He buys inboxes from Premium Inboxes, which he says has the best deliverability now; ScaledMail is an option (name not checked). He has a Premium Inboxes referral code. [00:07:48]",
+     "quote": "Tool: Premium Inboxes, which he says has the best deliverability now; ScaledMail is an option. (name not checked) [00:07:48]",
+     "where": "Buying inboxes, line 76",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Premium Inboxes",
+     "text": "Premium Inboxes setup, in order: set the domain forwarding URL, where a clicked sender domain leads, to the main website, which does not link reputation to the main domain; pick the domain host (he picks Porkbun, with GoDaddy, Namecheap and Spaceship listed) and enter the host login with two-factor turned off, with a tutorial video shown on screen; paste the domain list from ChatGPT; pick the sequencer (Smartlead and Instantly are options; he uses Plus Vibe and enters its login). Then set total inboxes (348 Google in the example, 174 domains times 2) and 2 inboxes per domain; set personas, which are sender names, by using your own name, having names auto-generated under advanced, or asking ChatGPT; leave the next field as is, use your normal email as master inbox and add notes under additional assets. [00:08:28, 00:08:57, 00:09:26, 00:09:30, 00:09:59, 00:10:18, 00:10:47]",
+     "quote": "Domain forwarding URL: where a clicked sender domain leads; use the main website; this does not link reputation to the main domain. [00:08:28]",
+     "where": "Buying inboxes, line 79",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Premium Inboxes",
+     "text": "The logins are given because Premium Inboxes sets DNS records, buys inboxes, uploads them to the sequencer and turns on warm-up. Accounts take about 24 hours to appear in the sequencer. [00:09:30, 00:12:14]",
+     "quote": "Reason for giving logins: Premium Inboxes sets DNS records, buys inboxes, uploads them to the sequencer and turns on warm-up. [00:09:30]",
+     "where": "Buying inboxes, line 87",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "Premium Inboxes",
+     "text": "Example cost: $1,044 for the Google inboxes. Repeating for Microsoft with 3 domains at 99 inboxes each gives 297 inboxes for $891. [00:10:47, 00:11:16, 00:11:45]",
+     "quote": "Example cost: $1,044 for the Google inboxes. [00:10:47]",
+     "where": "Buying inboxes, line 88",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep a batch A of inboxes that sends and a batch B that warms in the background, and swap them every 30 days. [00:13:28, 00:13:55, 00:14:14, 00:15:28]",
+     "quote": "Keep a batch A that sends and a batch B that warms in the background. [00:13:28, 00:13:55]",
+     "where": "Batch rotation and health checks, line 104",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "He later says to swap batch A and batch B every 30 to 60 days. [00:14:30]",
+     "quote": "He later says every 30 to 60 days. [00:14:30]",
+     "where": "Batch rotation and health checks, line 106",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The Google and Microsoft mix also gives a fallback if one provider acts up. [00:13:28, 00:13:55]",
+     "quote": "The Google and Microsoft mix also gives a fallback if one provider acts up. [00:13:28, 00:13:55]",
+     "where": "Batch rotation and health checks, line 107",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "This setup costs a bit more, but infrastructure never becomes the limit. [00:14:14, 00:14:59]",
+     "quote": "Claim: costs a bit more, but infrastructure never becomes the limit. [00:14:14, 00:14:59]",
+     "where": "Batch rotation and health checks, line 108",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -2176,6 +2538,15 @@
       "reason": "He says his emails reached the inbox once he put infrastructure first.",
       "quote": "emails reached the inbox once he put infrastructure first",
       "where": "Pillar 1: deliverability infrastructure, line 48"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "He says infrastructure is the other 99% of deliverability.",
+      "quote": "Claim: subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25]",
+      "where": "Part 1: email infrastructure, line 23"
      }
     ],
     "email warm up": [
@@ -2214,6 +2585,15 @@
       "reason": "Alan counts warm-up emails inside the daily safe sending volume.",
       "quote": "his recommended safe zone is 35 to 40 emails a day, warm-up included",
       "where": "Daily sending limits per mailbox, line 93"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "part-of",
+      "from": "email warm up",
+      "to": "sending infrastructure",
+      "reason": "Warm-up length is listed as one of the things infrastructure covers.",
+      "quote": "Infrastructure covers domains, warm-up length, reputation and DNS records. [00:01:25]",
+      "where": "Part 1: email infrastructure, line 24"
      }
     ],
     "ai assistants in outbound": [
@@ -2254,6 +2634,15 @@
       "reason": "The domains and inboxes had to be set up before the campaign was set up.",
       "quote": "though the domains and inboxes had to be set up first",
       "where": "Position, line 17"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "sending infrastructure",
+      "to": "email sequencers",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "campaign monitoring": [
@@ -2266,6 +2655,17 @@
       "quote": "Domains with at least 200 sends and under 7 percent reply rate are cancelled",
       "where": "Eric: use case 1, daily campaign monitoring, line 130"
      }
+    ],
+    "email verification": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "email verification",
+      "to": "sending infrastructure",
+      "reason": "A high bounce rate wrecks the infrastructure, so emails must be validated.",
+      "quote": "Reason: a high bounce rate wrecks the infrastructure. [00:23:18]",
+      "where": "Scraping and verifying, line 153"
+     }
     ]
    },
    "sources": [
@@ -2277,7 +2677,8 @@
     "DtiKujg-gfc",
     "EWSGECVxbCc",
     "h8u840Wm-BI",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "hpp8e7NZsDY"
    ]
   },
   "cold email deliverability": {
@@ -2487,6 +2888,33 @@
      "quote": "Spray and pray with only a personalized first line",
      "where": "Why the old way stopped working, line 35",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Landing in spam wipes out the value of the copy, list, targeting and offer. [00:01:25]",
+     "quote": "Claim: landing in spam wipes out the value of copy, list, targeting and offer. [00:01:25]",
+     "where": "Part 1: email infrastructure, line 22",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25]",
+     "quote": "Claim: subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25]",
+     "where": "Part 1: email infrastructure, line 23",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). Under about 80% inbox placement means the domain is probably burned; switch to batch B or buy new infrastructure. [00:14:30, 00:14:59]",
+     "quote": "Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). [00:14:30]",
+     "where": "Batch rotation and health checks, line 109",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -2535,6 +2963,15 @@
       "reason": "He says his emails reached the inbox once he put infrastructure first.",
       "quote": "emails reached the inbox once he put infrastructure first",
       "where": "Pillar 1: deliverability infrastructure, line 48"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "He says infrastructure is the other 99% of deliverability.",
+      "quote": "Claim: subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25]",
+      "where": "Part 1: email infrastructure, line 23"
      }
     ],
     "email warm up": [
@@ -2573,6 +3010,15 @@
       "reason": "Warm-up builds sender reputation so mail lands in the inbox.",
       "quote": "Warm-up builds sender reputation so mail lands",
       "where": "Pillar 1: deliverability infrastructure, line 55"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "email warm up",
+      "to": "cold email deliverability",
+      "reason": "Two weeks of warm-up before sending builds domain reputation.",
+      "quote": "Rule: warm up for two weeks before sending a single email, to build domain reputation. [00:13:28]",
+      "where": "Warm-up, line 101"
      }
     ],
     "campaign monitoring": [
@@ -2640,6 +3086,17 @@
       "quote": "more emails teach spam filters you are a bulk sender",
       "where": "Pillar 3: the two touch rule, line 135"
      }
+    ],
+    "personalization": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "personalization",
+      "to": "cold email deliverability",
+      "reason": "Personal lines on off-fit leads cut spam reports.",
+      "quote": "Reason: no database filters perfectly, and personal lines on off-fit leads cut spam reports. [00:36:32]",
+      "where": "Part 3: Claude Code instead of Clay, line 195"
+     }
     ]
    },
    "sources": [
@@ -2648,7 +3105,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "EWSGECVxbCc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "hpp8e7NZsDY"
    ]
   },
   "email warm up": {
@@ -2764,6 +3222,33 @@
      "quote": "allow two weeks of warm-up",
      "where": "In Instantly, line 74",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Warm-up settings: a Google inbox has a daily warm-up limit of 25, starts at 5 a day and rises by 3 a day; an Outlook inbox has a daily limit of 6, starts at 6 and has no daily increase. [00:12:36, 00:12:58]",
+     "quote": "| Daily warm-up limit | 25 | 6 | 00:12:36, 00:12:58 |",
+     "where": "Warm-up, line 96",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Plus Vibe",
+     "text": "Plus Vibe can select all accounts and enable warm-up in bulk with tailored settings; he recommends it and links it. [00:12:58]",
+     "quote": "Plus Vibe can select all accounts and enable warm-up in bulk with tailored settings; he recommends it and links it. [00:12:58]",
+     "where": "Warm-up, line 100",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Warm up for two weeks before sending a single email, to build domain reputation. [00:13:28, 00:15:28]",
+     "quote": "Rule: warm up for two weeks before sending a single email, to build domain reputation. [00:13:28]",
+     "where": "Warm-up, line 101",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -2803,6 +3288,15 @@
       "reason": "Alan counts warm-up emails inside the daily safe sending volume.",
       "quote": "his recommended safe zone is 35 to 40 emails a day, warm-up included",
       "where": "Daily sending limits per mailbox, line 93"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "part-of",
+      "from": "email warm up",
+      "to": "sending infrastructure",
+      "reason": "Warm-up length is listed as one of the things infrastructure covers.",
+      "quote": "Infrastructure covers domains, warm-up length, reputation and DNS records. [00:01:25]",
+      "where": "Part 1: email infrastructure, line 24"
      }
     ],
     "cold email deliverability": [
@@ -2841,6 +3335,15 @@
       "reason": "Warm-up builds sender reputation so mail lands in the inbox.",
       "quote": "Warm-up builds sender reputation so mail lands",
       "where": "Pillar 1: deliverability infrastructure, line 55"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "email warm up",
+      "to": "cold email deliverability",
+      "reason": "Two weeks of warm-up before sending builds domain reputation.",
+      "quote": "Rule: warm up for two weeks before sending a single email, to build domain reputation. [00:13:28]",
+      "where": "Warm-up, line 101"
      }
     ],
     "email sequencers": [
@@ -2870,7 +3373,8 @@
     "N_HAfuyMlpM",
     "9ZgJyU9OCx0",
     "EWSGECVxbCc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "hpp8e7NZsDY"
    ]
   },
   "email sequencers": {
@@ -3159,6 +3663,14 @@
      "quote": "| 2. Sending providers | Email, LinkedIn DM and cold calling | Smartlead, HeyReach, Salesfinity | 00:03:03, 00:03:30 |",
      "where": "Tech stack, line 36",
      "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "tool",
+     "interest": "Plus Vibe",
+     "text": "He uses Plus Vibe as his sequencer, with Smartlead and Instantly as options. One of his Plus Vibe workspaces holds 1,293 accounts on 153 domains. [00:08:57, 00:09:26, 00:09:30, 00:12:14]",
+     "quote": "Sequencer: Smartlead and Instantly are options; he uses Plus Vibe and enters its login. [00:08:57, 00:09:26, 00:09:30]",
+     "where": "Buying inboxes, line 82",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -3224,6 +3736,15 @@
       "reason": "The domains and inboxes had to be set up before the campaign was set up.",
       "quote": "though the domains and inboxes had to be set up first",
       "where": "Position, line 17"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "sending infrastructure",
+      "to": "email sequencers",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "campaign monitoring": [
@@ -3293,7 +3814,8 @@
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
     "Ouq5ayjDmmI",
-    "pudUuhy5BgQ"
+    "pudUuhy5BgQ",
+    "hpp8e7NZsDY"
    ]
   },
   "list building": {
@@ -4244,6 +4766,96 @@
      "quote": "B2B angle: find creators who post on a topic and also sell services; they may need help with lead gen. [00:11:07]",
      "where": "Use case 3: creator and brand research, line 166",
      "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Scrape, enrich and clean 10,000 leads before any send. [00:15:49]",
+     "quote": "Scope: scraping, enriching and cleaning 10,000 leads before any send. [00:15:49]",
+     "where": "Part 2: list building (manual, Apollo to Clay), line 120",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "In Apollo he sets location in the Companies tab, and contact location as well as account location, to United States, since he works only with United States companies; the contact location removed about 1,000. [00:17:12, 00:17:42, 00:21:06]",
+     "quote": "Companies tab, set location; he works only with United States companies. [00:17:12, 00:17:42]",
+     "where": "Apollo filtering, line 130",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Skip Apollo's industry filters; he says they drop prospects he could have served. [00:17:42]",
+     "quote": "Skip industry filters; he says they drop prospects he could have served. [00:17:42]",
+     "where": "Apollo filtering, line 131",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use Apollo's keywords filter and include company description. Get the keywords in comma format from their custom GPT, for example for staffing and recruiting firms that could use done-for-you cold email. Apollo takes 50 keywords at a time; his paste gave 178.4K results. [00:17:42, 00:18:11, 00:18:40]",
+     "quote": "Use the keywords filter and include company description. [00:17:42]",
+     "where": "Apollo filtering, line 132",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "An employee range of 11 to 50 works best for staffing firms in his experience; in Apollo this cut results to 35.2K. [00:18:40, 00:19:09]",
+     "quote": "Employee range: 11 to 50 works best for staffing firms in his experience; this cut results to 35.2K. [00:18:40, 00:19:09]",
+     "where": "Apollo filtering, line 135",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Jump to page 100 in Apollo, where the matches get loose, and check the companies there by visiting websites. If off-fit companies appear, such as finance firms, ask the GPT for exclude words, paste them into exclude keywords and repeat until the list is clean. Do it again after the People tab filters; his example off-fit there was an energy services company. [00:19:09, 00:19:39, 00:20:08, 00:21:35, 00:22:04]",
+     "quote": "Jump to page 100, where Apollo's matches get loose, and check the companies there by visiting websites. [00:19:09]",
+     "where": "Apollo filtering, line 136",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In Apollo's People tab, which showed 504K, tick email status verified, unverified, user managed and update required; this cut more than half. [00:20:08, 00:20:37]",
+     "quote": "People tab showed 504K; tick email status verified, unverified, user managed and update required, which cut more than half. [00:20:08, 00:20:37]",
+     "where": "Apollo filtering, line 139",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Paste about 50 decision-maker job titles from the GPT into Apollo; results fell to 75.5K. [00:20:37]",
+     "quote": "Paste about 50 decision-maker job titles from the GPT; results fell to 75.5K. [00:20:37]",
+     "where": "Apollo filtering, line 140",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Copy the Apollo URL into Ampa leads (name not checked), set 10,000 leads, name the file and start; scraping takes about 24 hours depending on the target. His example scrape returned 9,459 leads, exported as a CSV. [00:22:04, 00:22:34, 00:22:49]",
+     "quote": "Copy the Apollo URL into Ampa leads (name not checked), set 10,000 leads, name the file and start. [00:22:04, 00:22:34]",
+     "where": "Scraping and verifying, line 147",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Finish the Clay list by exporting it as CSV and uploading it to the sequencer. [00:28:02]",
+     "quote": "Finish: export as CSV and upload to the sequencer. [00:28:02]",
+     "where": "Clay enrichment, line 169",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -4274,6 +4886,15 @@
       "reason": "He uses Claude Code plugged into databases to build and enrich lists.",
       "quote": "plugging into databases to build and enrich lists fast.",
       "where": "Position, line 14"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "list building",
+      "reason": "His Claude Code skill pins down the ICP, scrapes, filters and checks leads.",
+      "quote": "His lead gen pipeline skill moves through five steps: it pins down the ICP, scrapes leads, filters them, checks the email addresses, asks how to personalize, and then runs the whole sequence. [00:30:57]",
+      "where": "Part 3: Claude Code instead of Clay, line 180"
      }
     ],
     "market segmentation": [
@@ -4345,6 +4966,15 @@
       "reason": "The verified email status is one of the people search filters.",
       "quote": "Tick verified so every result has a verified email",
       "where": "Part 2: people and company lists, line 86"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "list building",
+      "to": "email verification",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "account scoring": [
@@ -4427,6 +5057,15 @@
       "reason": "ZoomInfo or Apollo connected to Claude Code are used to pull lead lists.",
       "quote": "for lead lists and bulk account research",
       "where": "Tool stack, line 135"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "sales intelligence platforms",
+      "to": "list building",
+      "reason": "The filtered Apollo search URL is what gets scraped into the lead list.",
+      "quote": "Copy the Apollo URL into Ampa leads (name not checked), set 10,000 leads, name the file and start. [00:22:04, 00:22:34]",
+      "where": "Scraping and verifying, line 147"
      }
     ],
     "buying signals": [
@@ -4447,6 +5086,15 @@
       "reason": "The lead categories let you reach warm leads first instead of fully cold contacts.",
       "quote": "Using these categories, you reach warm leads first instead of fully cold contacts. [00:02:33]",
       "where": "Step 1: data, line 61"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "Job postings are used as a trigger when filtering leads for a staffing client.",
+      "quote": "For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35]",
+      "where": "Apollo filtering, line 144"
      }
     ],
     "outbound system architecture": [
@@ -4505,7 +5153,8 @@
     "dWLu_pxswo8",
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
-    "Ouq5ayjDmmI"
+    "Ouq5ayjDmmI",
+    "hpp8e7NZsDY"
    ]
   },
   "market segmentation": {
@@ -4692,6 +5341,24 @@
      "quote": "A second AI layer segments further",
      "where": "Tool 1: Google Maps scraper, line 84",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The total addressable market is everyone in the market you could email. Split it into lists with different copy, since SaaS copy will not work on staffing firms: the market is an ocean, and each fish needs its own bait. One email to everyone gets ignored and burns the infrastructure. [00:15:49, 00:16:19, 00:16:48]",
+     "quote": "Total addressable market: everyone in the market you could email. [00:15:49]",
+     "where": "Part 2: list building (manual, Apollo to Clay), line 121",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Before sending, decide who receives the email, what they want and what they gain. [00:16:48]",
+     "quote": "Decide who receives the email, what they want and what they gain before sending. [00:16:48]",
+     "where": "Part 2: list building (manual, Apollo to Clay), line 125",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -4735,6 +5402,15 @@
       "reason": "One message to everyone cannot name a specific pain; segments fix that.",
       "quote": "Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44]",
       "where": "Step 2: lead list, line 44"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email copy",
+      "reason": "Each segment of the market gets its own copy.",
+      "quote": "Rule: split the market into lists with different copy; SaaS copy will not work on staffing firms. [00:15:49, 00:16:19]",
+      "where": "Part 2: list building (manual, Apollo to Clay), line 122"
      }
     ],
     "positioning and differentiation": [
@@ -4789,6 +5465,17 @@
       "quote": "more specific leads to more replies, which lifts deliverability",
       "where": "Pillar 2: micro-targeted value campaigns, line 84"
      }
+    ],
+    "ideal customer profile": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "part-of",
+      "from": "ideal customer profile",
+      "to": "market segmentation",
+      "reason": "The ideal customer profile is one of the segments.",
+      "quote": "The ideal customer profile is one of these segments. [00:16:48, 00:17:12]",
+      "where": "Part 2: list building (manual, Apollo to Clay), line 126"
+     }
     ]
    },
    "sources": [
@@ -4798,7 +5485,8 @@
     "F1U-YNM3zoA",
     "EWSGECVxbCc",
     "h8u840Wm-BI",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "hpp8e7NZsDY"
    ]
   },
   "ai assistants in outbound": {
@@ -6583,6 +7271,74 @@
      "quote": "NotebookLM turned the brief into a five-minute podcast. [00:42:12]",
      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 202",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "He dictates his prompts with Wispr Flow and recommends it. [00:05:50, 00:06:20]",
+     "quote": "Ask ChatGPT for the needed number of look-alike domains of the main domain; he dictates with Wispr Flow and recommends it. [00:05:50, 00:06:20]",
+     "where": "Buying domains, line 69",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "tool",
+     "interest": "Velocityflow free lead magnets",
+     "text": "His Claude Code skill needs no coding skills, took him about an hour to build and is given away free; option 2 is to download it from the first description link and ask Claude Code to install it. He says it can be installed and running in under 30 minutes. [00:28:35, 00:29:30, 00:30:28]",
+     "quote": "He says his skill can be installed and running in under 30 minutes. [00:28:35]",
+     "where": "Part 3: Claude Code instead of Clay, line 173",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "tool",
+     "interest": "AI Ark",
+     "text": "His Claude Code skill uses only AI Ark and MillionVerifier. Ask Claude Code 'what do you need from me', then supply API keys, such as from AI Ark under settings, API keys. [00:29:59, 00:30:57, 00:31:24]",
+     "quote": "His tools in the skill: AI Ark and MillionVerifier only. [00:29:59]",
+     "where": "Part 3: Claude Code instead of Clay, line 177",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Option 1: build your own skill by telling Claude Code what you want; it lists what it needs. [00:29:59]",
+     "quote": "Option 1: build your own skill by telling Claude Code what you want; it lists what it needs. [00:29:59]",
+     "where": "Part 3: Claude Code instead of Clay, line 178",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Velocityflow free lead magnets",
+     "text": "His lead gen pipeline skill moves through five steps: it pins down the ICP, scrapes leads, filters them, checks the email addresses, asks how to personalize, and then runs the whole sequence. Personalization options are top case study, top services and cleaned company names. It works with any lead source. [00:30:57, 00:31:24]",
+     "quote": "His lead gen pipeline skill moves through five steps: it pins down the ICP, scrapes leads, filters them, checks the email addresses, asks how to personalize, and then runs the whole sequence. [00:30:57]",
+     "where": "Part 3: Claude Code instead of Clay, line 180",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "Velocityflow free lead magnets",
+     "text": "Example prompt: 50 United States staffing and recruiting firms, 1 to 10 employees, founders, CEOs, co-founders and owners. It aimed for 150 leads to net 50, allowing for losses in verification and ICP checks; his run went 118 verified leads, then 66 clean, then 50 with valid emails. [00:31:53, 00:32:16, 00:32:51, 00:33:20, 00:33:28, 00:33:57]",
+     "quote": "Example prompt: 50 United States staffing and recruiting firms, 1 to 10 employees, founders, CEOs, co-founders and owners. [00:31:53, 00:32:16]",
+     "where": "Part 3: Claude Code instead of Clay, line 184",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Turn on auto mode so Claude Code runs without asking permission. [00:32:45, 00:32:51]",
+     "quote": "Turn on auto mode so it runs without asking permission. [00:32:45, 00:32:51]",
+     "where": "Part 3: Claude Code instead of Clay, line 185",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Claude Code usually debugs itself; his run hit an API key issue that it worked around. [00:32:51, 00:33:28]",
+     "quote": "It usually debugs itself; his run hit an API key issue that it worked around. [00:32:51, 00:33:28]",
+     "where": "Part 3: Claude Code instead of Clay, line 186",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -6613,6 +7369,15 @@
       "reason": "He uses Claude Code plugged into databases to build and enrich lists.",
       "quote": "plugging into databases to build and enrich lists fast.",
       "where": "Position, line 14"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "list building",
+      "reason": "His Claude Code skill pins down the ICP, scrapes, filters and checks leads.",
+      "quote": "His lead gen pipeline skill moves through five steps: it pins down the ICP, scrapes leads, filters them, checks the email addresses, asks how to personalize, and then runs the whole sequence. [00:30:57]",
+      "where": "Part 3: Claude Code instead of Clay, line 180"
      }
     ],
     "pain research": [
@@ -6864,6 +7629,15 @@
       "reason": "Claude Code is what the team used to build its own lead system instead of buying one.",
       "quote": "built with Claude Code",
       "where": "How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "build versus buy",
+      "to": "ai assistants in outbound",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "winning first clients": [
@@ -6906,7 +7680,8 @@
     "Vo9VUnzYqpw",
     "SIXvzGXWwPk",
     "pudUuhy5BgQ",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "hpp8e7NZsDY"
    ]
   },
   "pain research": {
@@ -7566,6 +8341,49 @@
      "quote": "You pick a tone and keep it. [00:06:52]",
      "where": "Step 4: AI-written emails, line 87",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example copy: offer to connect them with 15+ such prospects within 30 days, and ask if that interests them. It works because it names their own ideal client in a short, punchy line. [00:27:51, 00:28:02]",
+     "quote": "Example copy: offer to connect them with 15+ such prospects within 30 days, and ask if that interests them. [00:27:51, 00:28:02]",
+     "where": "Clay enrichment, line 167",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Outreach message structure: line 1, a relevance hook, for demand generation a pain question showing you know their world; lines 2 and 3, the specific result you deliver; line 4, proof or mechanism in one line, a client result or the method; line 5, an optional risk reversal; then a low-friction call to action, such as whether a conversation is worthwhile. Do not explain your process in the message. [00:49:11, 00:49:40, 00:50:10]",
+     "quote": "Line 1: a relevance hook; for demand generation, a pain question showing you know their world. [00:49:11]",
+     "where": "Outreach message structure, line 281",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Never ask a stranger for 15 minutes; he likens it to proposing on a first date. [00:50:10]",
+     "quote": "Never ask a stranger for 15 minutes; he likens it to proposing on a first date. [00:50:10]",
+     "where": "Outreach message structure, line 288",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Write the message short, like a text to a friend. Template 1: first name, I made a two-minute video on the strategy that got a named client a result, mind if I send it? The client and result come from your own case study. The reply is just 'yes', and you give value before asking. [00:54:32, 00:54:56, 00:55:26]",
+     "quote": "Style: short, like a text to a friend. [00:54:32, 00:54:56]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 318",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Template 2: a two-minute video on getting 15+ prospects, using their top case study or top service, within 30 days, mind if I send it? Template 1 suits a non-personal VSL video; template 2 is the personalized version. [00:55:26, 00:55:55]",
+     "quote": "Template 2: a two-minute video on getting 15+ prospects, using their top case study or top service, within 30 days, mind if I send it? [00:55:26, 00:55:55]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 322",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -7634,6 +8452,15 @@
       "reason": "The offer is entered into the script writer and decides what the emails say.",
       "quote": "Offer entered: done-for-you YouTube service posting one video a week.",
       "where": "Step 3: email copy, line 99"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "cold email copy",
+      "to": "offer creation",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "offer testing": [
@@ -7694,6 +8521,15 @@
       "reason": "One message to everyone cannot name a specific pain; segments fix that.",
       "quote": "Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44]",
       "where": "Step 2: lead list, line 44"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email copy",
+      "reason": "Each segment of the market gets its own copy.",
+      "quote": "Rule: split the market into lists with different copy; SaaS copy will not work on staffing firms. [00:15:49, 00:16:19]",
+      "where": "Part 2: list building (manual, Apollo to Clay), line 122"
      }
     ],
     "personalization": [
@@ -7817,6 +8653,17 @@
       "quote": "It generates recommendations from the schema.",
       "where": "Tool 4: executive summary, line 116"
      }
+    ],
+    "demand generation": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "demand generation",
+      "to": "cold email copy",
+      "reason": "Demand capture copy is short and direct; demand generation copy is longer and educates first.",
+      "quote": "| Copy | Direct problem and solution, short | Education first, pain question then offer, longer | 00:44:19, 00:44:48 |",
+      "where": "Demand capture and demand generation, line 242"
+     }
     ]
    },
    "sources": [
@@ -7829,7 +8676,8 @@
     "9ZgJyU9OCx0",
     "EWSGECVxbCc",
     "Vo9VUnzYqpw",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "hpp8e7NZsDY"
    ]
   },
   "offer creation": {
@@ -8011,6 +8859,185 @@
      "quote": "Offer: a standalone product with no migration, a couple of API calls and pricing built as a win for both sides. [00:28:39]",
      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 113",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "An offer has six parts, and one weak part makes the whole offer leak. [00:37:59]",
+     "quote": "Claim: an offer has six parts, and one weak part makes the whole offer leak. [00:37:59]",
+     "where": "Part 4: the offer, line 207",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A service description is not an offer; an offer is what the buyer gets. Weak: 'we run a lead gen agency'. Strong: 10 to 15 qualified discovery calls in your calendar each month. If you cannot state the buyer's result apart from your method, there is no offer yet. Sell the beach holiday, not the flight and airport security: sell the result, not the process such as sending thousands of emails. [00:38:28, 00:38:58, 00:39:27, 00:41:53]",
+     "quote": "Rule: a service description is not an offer; an offer is what the buyer gets. [00:38:28, 00:38:58]",
+     "where": "Part 4: the offer, line 208",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Every offer must answer four questions: outcome, what the buyer ends up with, a change of state, not a deliverable; mechanism, why your approach works where others fail; risk reversal, what happens if it fails, which must sit inside the offer, above all for cold traffic; and payment shape: one-time, setup fee, retainer, performance or hybrid. Missing or vague answers make the offer leak. [00:39:27, 00:39:56, 00:40:25]",
+     "quote": "Outcome: what the buyer ends up with; a change of state, not a deliverable. [00:39:27, 00:39:56]",
+     "where": "Four questions every offer must answer, line 215",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A skeptical buyer checks three things: the claim, the guarantee and the evidence. [00:40:25]",
+     "quote": "A skeptical buyer checks three things: the claim, the guarantee, and the evidence. [00:40:25]",
+     "where": "Four questions every offer must answer, line 221",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Evidence always beats a guarantee; a niche case study builds more trust than a money-back promise. Both together make the offer strong. [00:40:25, 00:40:55]",
+     "quote": "Claim: evidence always beats a guarantee; a niche case study builds more trust than a money-back promise. [00:40:25, 00:40:55]",
+     "where": "Four questions every offer must answer, line 222",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Buyers judge the change an offer promises against their current pain. [00:41:24]",
+     "quote": "Buyers judge the change against their current pain. [00:41:24]",
+     "where": "Four questions every offer must answer, line 225",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Keep adding 'so that' to a deliverable until you reach the end value, and never stop at a step the buyer sees as a middle step. Example: standard onboarding, so clients reach value faster, so 90-day churn drops, so contract length changes (he says 'decreases'). Example he calls weak: thousands of emails a day, so more prospects, so booked calls, so more revenue. [00:41:53, 00:42:22, 00:42:51]",
+     "quote": "Method: keep adding \"so that\" to a deliverable until you reach the end value. [00:41:53]",
+     "where": "The \"so that\" ladder, line 229",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Every offer he builds uses Alex Hormozi's value equation: value = (dream outcome × perceived likelihood) ÷ (time delay × effort and sacrifice). Lead gen example: dream outcome, more leads; perceived likelihood, lead gen agencies feel generic; time delay, about three months to see impact; effort and sacrifice, little to none, since the client only takes sales calls. [00:44:48, 00:45:17]",
+     "quote": "Every offer he builds uses it: value = (dream outcome × perceived likelihood) ÷ (time delay × effort and sacrifice). [00:44:48]",
+     "where": "Value equation (Alex Hormozi), line 245",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The dream outcome is rarely the problem with an offer; perceived likelihood is, nine times in ten. [00:45:47]",
+     "quote": "Claim: the dream outcome is rarely the problem; perceived likelihood is, nine times in ten. [00:45:47]",
+     "where": "Value equation (Alex Hormozi), line 254",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Raise perceived likelihood with case studies and social proof; a money-back guarantee also raises it. [00:45:47, 00:46:16]",
+     "quote": "Raise likelihood with case studies and social proof. [00:45:47, 00:46:16]",
+     "where": "Value equation (Alex Hormozi), line 255",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Write a conditional guarantee by naming the measurable outcome, such as 10 to 15 qualified calls; the timeline, such as each month; the consequence precisely, such as money back or working free; and what the buyer must provide, where the less, the more they want it, because owners lack time but have money and will trade money for time. Example: 10 to 15 qualified calls a month or the work is redone free. [00:41:24, 00:46:16, 00:46:45, 00:47:14]",
+     "quote": "Outcome example with risk: 10 to 15 qualified calls a month or the work is redone free. [00:41:24]",
+     "where": "Four questions every offer must answer, line 224",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The front-end offer for cold traffic is a free fix for a small part of the big problem. Instead of a free guide on the topic, offer a free audit of their situation, such as website load speed; instead of a recorded webinar, a free live strategy session; instead of a checklist PDF, often AI-made now, a free work sample on their own asset, such as five booked calls; instead of a generic free consultation, a free diagnostic with written findings. Its value comes from it costing you real time or resources, because cold prospects lack trust, so giving real effort earns it. [00:47:14, 00:47:44, 00:48:13, 00:48:42]",
+     "quote": "The front-end offer: a free fix for a small part of the big problem, which works on cold traffic. [00:47:14]",
+     "where": "Front-end offers for cold traffic, line 266",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Weak offer: 'we help companies grow their pipeline'. Strong offer: 50 meetings guaranteed in 30 days, or you do not pay. [00:48:42, 00:49:11]",
+     "quote": "Weak offer: \"we help companies grow their pipeline\". [00:48:42]",
+     "where": "Front-end offers for cold traffic, line 277",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An offer that needs more than one sentence is not an offer. [00:49:40]",
+     "quote": "He says an offer that needs more than one sentence is not an offer. [00:49:40]",
+     "where": "Outreach message structure, line 287",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Seven-axis offer scorecard: (1) packaging: strong names a specific person, problem and mechanism, weak is generic; (2) economic margin: strong has a downstream advantage, weak is squeezed into commodity pricing; (3) scalability: strong gets cheaper to deliver as volume grows, weak costs the same each time; (4) market power: strong can raise price without interest falling; (5) mechanism strength: strong explains why others failed and why you differ; (6) proof volume: strong is a deep stack of case studies from similar buyers, weak is thin; (7) guarantee: strong is a conditional result strong enough to believe, weak is weak. [00:50:37, 00:51:06, 00:51:35]",
+     "quote": "| 1 Packaging | Names a specific person, problem and mechanism | Generic | 00:50:37 |",
+     "where": "Seven-axis scorecard, line 293",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Make one offer for one avatar, because proof stacks: five staffing case studies sell to staffing firms, while a staffing case study shown to an M&A advisory firm raises 'will this work in my industry'. [00:51:06, 00:51:35]",
+     "quote": "Reason for one offer to one avatar: proof stacks; five staffing case studies sell to staffing firms. [00:51:06]",
+     "where": "Seven-axis scorecard, line 301",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Your lowest scorecard score is what is costing sales now; fix it first. [00:51:35]",
+     "quote": "Rule: your lowest score is what is costing sales now; fix it first. [00:51:35]",
+     "where": "Seven-axis scorecard, line 303",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An offer is half the machine; the other half puts it before the right people. [00:52:04]",
+     "quote": "An offer is half the machine; the other half puts it before the right people. [00:52:04]",
+     "where": "Seven-axis scorecard, line 304",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Velocityflow builds the front-end offer with a custom GPT based on Hormozi's value equation, called $100M Offers. Example prompt: a front-end offer for a done-for-you cold email agency; then answer its questions. [00:54:08, 00:54:32]",
+     "quote": "Velocityflow builds the front-end offer with a custom GPT based on Hormozi's value equation, called $100M Offers. [00:54:08]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 315",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Offer a 'complimentary audit' call; he avoids 'free audit' because it adds sales friction. [00:59:16]",
+     "quote": "Offer: a \"complimentary audit\" call; he avoids \"free audit\" because it adds sales friction. [00:59:16]",
+     "where": "His example script, line 341",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -8108,6 +9135,15 @@
       "reason": "The offer is entered into the script writer and decides what the emails say.",
       "quote": "Offer entered: done-for-you YouTube service posting one video a week.",
       "where": "Step 3: email copy, line 99"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "cold email copy",
+      "to": "offer creation",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "cold email deliverability": [
@@ -8131,6 +9167,28 @@
       "quote": null,
       "where": null
      }
+    ],
+    "video in outreach": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "part-of",
+      "from": "video in outreach",
+      "to": "offer creation",
+      "reason": "His front-end offer is a Loom showing the mechanism behind a client result.",
+      "quote": "His front-end offer: a Loom showing the mechanism that got a client a result. [00:54:32]",
+      "where": "Part 5: one Loom video instead of personalized ones, line 317"
+     }
+    ],
+    "demand generation": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "demand generation",
+      "to": "offer creation",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
@@ -8139,7 +9197,8 @@
     "t2G1N1pS_dY",
     "N_HAfuyMlpM",
     "h8u840Wm-BI",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "hpp8e7NZsDY"
    ]
   },
   "choosing an ai model for writing": {
@@ -8778,6 +9837,54 @@
      "quote": "Dave: follow-up questions for the panelists go to the Exit Five community. [00:52:13]",
      "where": "Next steps named, line 27",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "Velocityflow",
+     "text": "Velocityflow, which the speaker owns, sells done-for-you outbound through a free strategy call, plugged mid-video and at the end. [00:44:48, 01:19:35]",
+     "quote": "Velocityflow sells done-for-you outbound through a free strategy call, plugged mid-video and at the end; the speaker owns it. [00:44:48, 01:19:35]",
+     "where": "Side topics, line 426",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "The Outbound Room",
+     "text": "The Outbound Room, his coaching, is linked in the description only; it is not mentioned in the video.",
+     "quote": "The Outbound Room, his coaching, is linked in the description only; it is not mentioned in the video. [description]",
+     "where": "Side topics, line 427",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "InboxKit",
+     "text": "He has a Premium Inboxes referral code, yet the description's infrastructure link is an InboxKit affiliate link. [00:07:48]",
+     "quote": "He has a Premium Inboxes referral code, yet the description's infrastructure link is an InboxKit affiliate link. [00:07:48]",
+     "where": "Side topics, line 428",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "Plus Vibe",
+     "text": "Plus Vibe is linked by affiliate link in the description; he recommends it in the video. [00:12:58]",
+     "quote": "Plus Vibe is linked by affiliate link in the description; he recommends it in the video. [00:12:58]",
+     "where": "Side topics, line 429",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "AI Ark",
+     "text": "AI Ark is linked by referral link in the description and runs his Claude Code skill. [00:29:59]",
+     "quote": "AI Ark is linked by referral link in the description and runs his Claude Code skill. [00:29:59]",
+     "where": "Side topics, line 430",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "Velocityflow free lead magnets",
+     "text": "The Velocityflow calculator, free Claude Code skill and Loom script are his own lead magnets in the description; he says the script will be in the description. [00:04:27, 00:30:28, 00:59:45]",
+     "quote": "He says the script will be in the description. [00:59:45]",
+     "where": "His example script, line 344",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {},
@@ -8802,7 +9909,8 @@
     "DoPx2vGYkoA",
     "Ouq5ayjDmmI",
     "pudUuhy5BgQ",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "hpp8e7NZsDY"
    ]
   },
   "personalization": {
@@ -9071,6 +10179,32 @@
      "quote": "Podcast covers: why the company fits, its current focus from external signals and research, its customers' needs, and Lendio's place in that story. [00:39:08]",
      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 179",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Top client or service column in Clay: the prompt finds the top case study's client name, or falls back to the main service, as plain text in one of two formats. A formula column converts that into text you can drop into an email, such as a line saying the prospects want help with cyber security and data protection. [00:26:52, 00:27:21]",
+     "quote": "Top client or service column: the prompt finds the top case study's client name, or falls back to the main service, as plain text in one of two formats. [00:26:52, 00:27:21]",
+     "where": "Clay enrichment, line 165",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "Velocityflow free lead magnets",
+     "text": "Follow-up prompt to his skill: clean company names, add a top case study column, fall back to top service. Reading 50 websites and writing that copy took about two minutes. [00:34:26, 00:34:56]",
+     "quote": "Follow-up prompt: clean company names, add a top case study column, fall back to top service. [00:34:26]",
+     "where": "Part 3: Claude Code instead of Clay, line 189",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Each row gets its own line, such as 'prospects looking for executive search', because no database filters perfectly, and personal lines on off-fit leads cut spam reports. [00:36:02, 00:36:32]",
+     "quote": "Each row gets its own line, such as \"prospects looking for executive search\". [00:36:02]",
+     "where": "Part 3: Claude Code instead of Clay, line 194",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -9193,6 +10327,39 @@
       "quote": "Marking positive replies tells the AI what works. [00:09:49]",
       "where": "Step 7: replies, line 113"
      }
+    ],
+    "cold email deliverability": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "personalization",
+      "to": "cold email deliverability",
+      "reason": "Personal lines on off-fit leads cut spam reports.",
+      "quote": "Reason: no database filters perfectly, and personal lines on off-fit leads cut spam reports. [00:36:32]",
+      "where": "Part 3: Claude Code instead of Clay, line 195"
+     }
+    ],
+    "data enrichment": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "data enrichment",
+      "to": "personalization",
+      "reason": "A formula column turns the enriched top client or service into a line for the email.",
+      "quote": "A formula column converts that into text you can drop into an email, such as a line saying the prospects want help with cyber security and data protection. [00:27:21]",
+      "where": "Clay enrichment, line 166"
+     }
+    ],
+    "video in outreach": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "contrasts-with",
+      "from": "video in outreach",
+      "to": "personalization",
+      "reason": "He tells viewers to scale authority with one video, not personalization.",
+      "quote": "Rule: scale authority, not personalization. [00:59:45]",
+      "where": "His example script, line 345"
+     }
     ]
    },
    "sources": [
@@ -9205,7 +10372,8 @@
     "h8u840Wm-BI",
     "DoPx2vGYkoA",
     "Ouq5ayjDmmI",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "hpp8e7NZsDY"
    ]
   },
   "automated experimentation": {
@@ -10177,6 +11345,59 @@
      "quote": "Format change after feedback that earlier sessions were too fast: four speakers, seven minutes each, Q&A, then a vote. [00:05:24, 00:06:25]",
      "where": "Side topics, line 240",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Velocityflow",
+     "text": "He says he has sent hundreds of thousands of outreach messages and booked thousands of sales calls, for himself and for clients in many industries. [00:00:00]",
+     "quote": "Credential: hundreds of thousands of outreach messages sent and thousands of sales calls booked, for himself and clients in many industries. [00:00:00]",
+     "where": "Position, line 11",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "He says he has burned domains and run campaigns with zero replies. [00:00:00]",
+     "quote": "He says he has burned domains and run campaigns with zero replies. [00:00:00]",
+     "where": "Position, line 15",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He says the course is practice, not theory: it is the process he uses now for his business and his clients. [00:00:00, 00:00:29]",
+     "quote": "He says the course is practice, not theory. [00:00:00]",
+     "where": "Position, line 14",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The system built in the course can be run alone or handed to a team. [00:00:55]",
+     "quote": "Claim: the result can be run alone or handed to a team. [00:00:55]",
+     "where": "Position, line 18",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "Velocityflow",
+     "text": "Velocityflow clients mentioned: service businesses, UGC agencies, fractional CFOs, staffing firms, and finance firms starting now. [00:57:48]",
+     "quote": "Velocityflow clients mentioned: service businesses, UGC agencies, fractional CFOs, staffing firms, and finance firms starting now. [00:57:48]",
+     "where": "Two-part video framework, line 334",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "He posts cold outreach videos weekly. [01:19:35]",
+     "quote": "He posts cold outreach videos weekly. [01:19:35]",
+     "where": "Side topics, line 432",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {},
@@ -10198,7 +11419,8 @@
     "SIXvzGXWwPk",
     "Ouq5ayjDmmI",
     "pudUuhy5BgQ",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "hpp8e7NZsDY"
    ]
   },
   "data enrichment": {
@@ -10567,6 +11789,31 @@
      "quote": "Dasha: Proton also uses Clay and struggles to tell home workers from office workers. [00:45:57]",
      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 209",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "In Clay, the normalize company name enrichment strips suffixes so copy sounds human, for example Connect Incorporation became Connect (name not checked). An enrichment can also join first and last name. [00:24:17, 00:24:46, 00:25:06]",
+     "quote": "Normalize company name enrichment strips suffixes so copy sounds human; example: Connect Incorporation became Connect. (name not checked) [00:24:17, 00:24:46]",
+     "where": "Clay enrichment, line 158",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Sculptor, Clay's built-in assistant, helps work around problems. [00:26:23, 00:26:52]",
+     "quote": "Sculptor, Clay's built-in assistant, helps work around problems. [00:26:23, 00:26:52]",
+     "where": "Clay enrichment, line 164",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "The skill's output fields are first name, last name, full name, email, status, title, seniority, department, LinkedIn URL, location and city. The full name column allows an email waterfall when scraping a small niche. [00:35:25, 00:35:54, 00:36:02]",
+     "quote": "Output fields: first name, last name, full name, email, status, title, seniority, department, LinkedIn URL, location, city. [00:35:25, 00:35:54, 00:36:02]",
+     "where": "Part 3: Claude Code instead of Clay, line 192",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -10617,6 +11864,15 @@
       "reason": "In the typical build, accounts are enriched before they are qualified and classified.",
       "quote": "enrich accounts, qualify and classify them, push results elsewhere",
       "where": "Old way: piping data between tools, line 31"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "account scoring",
+      "to": "data enrichment",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "list building": [
@@ -10731,6 +11987,17 @@
       "quote": "Shawn: Clay found contacts, confirmed they were in the United States and found the HQ address. [00:45:07]",
       "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 207"
      }
+    ],
+    "personalization": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "data enrichment",
+      "to": "personalization",
+      "reason": "A formula column turns the enriched top client or service into a line for the email.",
+      "quote": "A formula column converts that into text you can drop into an email, such as a line saying the prospects want help with cyber security and data protection. [00:27:21]",
+      "where": "Clay enrichment, line 166"
+     }
     ]
    },
    "sources": [
@@ -10745,7 +12012,8 @@
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
     "pudUuhy5BgQ",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "hpp8e7NZsDY"
    ]
   },
   "account research": {
@@ -11275,6 +12543,31 @@
      "quote": "Tick verified so every result has a verified email",
      "where": "Part 2: people and company lists, line 86",
      "source": "9ZgJyU9OCx0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48]",
+     "quote": "Reason: a high bounce rate wrecks the infrastructure. [00:23:18]",
+     "where": "Scraping and verifying, line 153",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18]",
+     "quote": "Verify with MillionVerifier, which takes about 15 minutes. [00:22:49, 00:23:18]",
+     "where": "Scraping and verifying, line 150",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Of his example list only about 5,000 emails were valid. [00:23:48]",
+     "quote": "Of his example list only about 5,000 emails were valid. [00:23:48]",
+     "where": "Scraping and verifying, line 155",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -11296,6 +12589,15 @@
       "reason": "The verified email status is one of the people search filters.",
       "quote": "Tick verified so every result has a verified email",
       "where": "Part 2: people and company lists, line 86"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "list building",
+      "to": "email verification",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "cold email deliverability": [
@@ -11308,12 +12610,24 @@
       "quote": "verifies the email so it reaches the inbox",
       "where": "Building the list in Instantly, line 100"
      }
+    ],
+    "sending infrastructure": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "email verification",
+      "to": "sending infrastructure",
+      "reason": "A high bounce rate wrecks the infrastructure, so emails must be validated.",
+      "quote": "Reason: a high bounce rate wrecks the infrastructure. [00:23:18]",
+      "where": "Scraping and verifying, line 153"
+     }
     ]
    },
    "sources": [
     "N_HAfuyMlpM",
     "9ZgJyU9OCx0",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "hpp8e7NZsDY"
    ]
   },
   "gtm engineering": {
@@ -13136,6 +14450,15 @@
      "quote": "Goal was only to see if one cold account could be activated. [00:43:05]",
      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 168",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "ICP confirmation agent in Clay: an AI column reads the company website and outputs 'yes' only for a fit, nothing otherwise. The prompt must describe your ideal customer, refined over several rounds. Leaving non-fits blank lets you filter the column to 'is not empty'. Other AI columns, such as a touch point, use the same method. [00:25:06, 00:25:36, 00:25:54, 00:26:23]",
+     "quote": "ICP confirmation agent: an AI column reads the company website and outputs \"yes\" only for a fit, nothing otherwise. [00:25:06, 00:25:36, 00:25:54]",
+     "where": "Clay enrichment, line 160",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -13206,6 +14529,15 @@
       "reason": "In the typical build, accounts are enriched before they are qualified and classified.",
       "quote": "enrich accounts, qualify and classify them, push results elsewhere",
       "where": "Old way: piping data between tools, line 31"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "account scoring",
+      "to": "data enrichment",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "list building": [
@@ -13281,7 +14613,8 @@
     "DtiKujg-gfc",
     "dWLu_pxswo8",
     "dvSdi86fa9A",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "hpp8e7NZsDY"
    ]
   },
   "buying signals": {
@@ -13476,6 +14809,15 @@
      "quote": "Jordan praises Vector and its staff, notes it is the sponsor, and says he may buy it next year. [00:48:43, 00:49:07]",
      "where": "Side topics, line 233",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35]",
+     "quote": "For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35]",
+     "where": "Apollo filtering, line 144",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -13546,6 +14888,15 @@
       "reason": "The lead categories let you reach warm leads first instead of fully cold contacts.",
       "quote": "Using these categories, you reach warm leads first instead of fully cold contacts. [00:02:33]",
       "where": "Step 1: data, line 61"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "Job postings are used as a trigger when filtering leads for a staffing client.",
+      "quote": "For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35]",
+      "where": "Apollo filtering, line 144"
      }
     ]
    },
@@ -13556,7 +14907,8 @@
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "hpp8e7NZsDY"
    ]
   },
   "sales intelligence platforms": {
@@ -13618,6 +14970,15 @@
      "quote": "has replaced Apollo for them",
      "where": "Tool 2: AI lead finder, line 92",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Optional Apollo filters include technologies, revenue, funding and job posting signals. [00:21:06]",
+     "quote": "Optional filters: technologies, revenue, funding, job posting signals. [00:21:06]",
+     "where": "Apollo filtering, line 142",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -13630,13 +14991,34 @@
       "reason": "ZoomInfo or Apollo connected to Claude Code are used to pull lead lists.",
       "quote": "for lead lists and bulk account research",
       "where": "Tool stack, line 135"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "sales intelligence platforms",
+      "to": "list building",
+      "reason": "The filtered Apollo search URL is what gets scraped into the lead list.",
+      "quote": "Copy the Apollo URL into Ampa leads (name not checked), set 10,000 leads, name the file and start. [00:22:04, 00:22:34]",
+      "where": "Scraping and verifying, line 147"
+     }
+    ],
+    "linkedin outreach": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "sales intelligence platforms",
+      "to": "linkedin outreach",
+      "reason": "Sales Navigator is built into Aimfox for finding LinkedIn targets.",
+      "quote": "Tool: Aimfox; Sales Navigator is built in, so no copying URLs between tools. [01:00:57]",
+      "where": "Part 6: LinkedIn with Aimfox, line 352"
      }
     ]
    },
    "sources": [
     "9ZgJyU9OCx0",
     "dWLu_pxswo8",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "hpp8e7NZsDY"
    ]
   },
   "cold calling": {
@@ -13712,11 +15094,23 @@
       "quote": "better cold call pitches, or knowing how to sell",
       "where": "First build: account research agent, line 127"
      }
+    ],
+    "reply handling": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "cold calling",
+      "to": "reply handling",
+      "reason": "He calls repliers within five minutes using the number in their signature.",
+      "quote": "Tip: call within five minutes using the number in their signature; it is a warm call since they replied. [01:17:23]",
+      "where": "Part 7: replies, booking and objections, line 419"
+     }
     ]
    },
    "sources": [
     "9ZgJyU9OCx0",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "hpp8e7NZsDY"
    ]
   },
   "crm and pipeline management": {
@@ -13922,6 +15316,15 @@
      "quote": "Example, simple route: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16]",
      "where": "Coding, line 59",
      "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Aimfox integrates with Smartlead, Instantly, n8n workflows and Slack; they send replies to Slack and answer from there. [01:14:13]",
+     "quote": "Integrations: Smartlead, Instantly, n8n workflows, Slack. [01:14:13]",
+     "where": "Schedule and launch, line 399",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -13977,6 +15380,28 @@
       "quote": "Claim: Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20]",
       "where": "Tech stack, line 48"
      }
+    ],
+    "linkedin outreach": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "linkedin outreach",
+      "to": "workflow automation",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "reply handling": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "workflow automation",
+      "to": "reply handling",
+      "reason": "They send LinkedIn replies to Slack and answer from there.",
+      "quote": "They send replies to Slack and answer from there. [01:14:13]",
+      "where": "Schedule and launch, line 400"
+     }
     ]
    },
    "sources": [
@@ -13984,7 +15409,8 @@
     "dWLu_pxswo8",
     "dvSdi86fa9A",
     "Ouq5ayjDmmI",
-    "pudUuhy5BgQ"
+    "pudUuhy5BgQ",
+    "hpp8e7NZsDY"
    ]
   },
   "work logging and handoff": {
@@ -14768,6 +16194,24 @@
      "quote": "Upside he names: the same credits can test many different scrapers. [00:12:23]",
      "where": "Pricing, line 180",
      "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Clay charges credits, waterfall enrichments and AI credits per row, and bills reach the thousands. Clay plans: Launch at $185 a month with 15K credits, Growth at $495 a month, and Custom. He adds OpenAI and model credits on top of Clay, while his Claude Code run cost $20. [00:29:05, 00:37:01]",
+     "quote": "Clay problem: credits, waterfall enrichments and AI credits are charged per row, and bills reach the thousands. [00:29:05]",
+     "where": "Part 3: Claude Code instead of Clay, line 174",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Claude plans are $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59]",
+     "quote": "Plans: $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59]",
+     "where": "Part 3: Claude Code instead of Clay, line 176",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -14781,12 +16225,24 @@
       "quote": null,
       "where": null
      }
+    ],
+    "build versus buy": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "build versus buy",
+      "to": "gtm tool spend",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
     "DtiKujg-gfc",
     "Vo9VUnzYqpw",
-    "Ouq5ayjDmmI"
+    "Ouq5ayjDmmI",
+    "hpp8e7NZsDY"
    ]
   },
   "ai and jobs": {
@@ -17336,6 +18792,15 @@
      "quote": "Clients are sometimes confused when a reply comes",
      "where": "Tool 2: AI lead finder, line 101",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The ideal customer profile is one of the market segments. Example profile: 10 to 50 employees, a set revenue, fashion and apparel. [00:16:48, 00:17:12]",
+     "quote": "The ideal customer profile is one of these segments. [00:16:48, 00:17:12]",
+     "where": "Part 2: list building (manual, Apollo to Clay), line 126",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -17371,11 +18836,23 @@
       "quote": "which copy elements to use for a given role",
       "where": "Plans in progress (his), line 28"
      }
+    ],
+    "market segmentation": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "part-of",
+      "from": "ideal customer profile",
+      "to": "market segmentation",
+      "reason": "The ideal customer profile is one of the segments.",
+      "quote": "The ideal customer profile is one of these segments. [00:16:48, 00:17:12]",
+      "where": "Part 2: list building (manual, Apollo to Clay), line 126"
+     }
     ]
    },
    "sources": [
     "dvSdi86fa9A",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "hpp8e7NZsDY"
    ]
   },
   "build versus buy": {
@@ -17555,6 +19032,24 @@
      "quote": "one piece at a time, or hire them",
      "where": "Building your own (his advice), line 155",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Claude Code replaces Clay for a fraction of the cost and gives better results; in Clay the same work needs AI columns, costs a lot and some outputs are wrong. [00:28:35, 00:29:30, 00:34:56]",
+     "quote": "Claim: Claude Code replaces Clay for a fraction of the cost and gives better results. [00:28:35, 00:29:30]",
+     "where": "Part 3: Claude Code instead of Clay, line 172",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Manual Clay work takes hours; his Claude Code run took 10 to 15 minutes. [00:37:30]",
+     "quote": "Claim: manual Clay work takes hours; this run took 10 to 15 minutes. [00:37:30]",
+     "where": "Part 3: Claude Code instead of Clay, line 204",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -17567,11 +19062,32 @@
       "reason": "Claude Code is what the team used to build its own lead system instead of buying one.",
       "quote": "built with Claude Code",
       "where": "How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4"
+     },
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "build versus buy",
+      "to": "ai assistants in outbound",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "gtm tool spend": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "build versus buy",
+      "to": "gtm tool spend",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ]
    },
    "sources": [
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "hpp8e7NZsDY"
    ]
   },
   "coding agents versus business agents": {
@@ -17974,6 +19490,140 @@
      "quote": "One LinkedIn profile is limited to about 10 to 20 connection requests a day. [00:04:55]",
      "where": "Step 3: sequences in Salesforge, line 77",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Manual LinkedIn connection requests and copied DMs no longer work in 2026. [01:00:27]",
+     "quote": "Claim: manual connection requests and copied DMs no longer work in 2026. [01:00:27]",
+     "where": "Part 6: LinkedIn with Aimfox, line 348",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Few people know the automated LinkedIn tool yet, so the lane is wide open. [01:00:27]",
+     "quote": "Claim: few people know the tool yet, so the lane is wide open. [01:00:27]",
+     "where": "Part 6: LinkedIn with Aimfox, line 349",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "LinkedIn has brought hundreds of meetings for their agency. [01:00:27, 01:00:57]",
+     "quote": "Claim: LinkedIn has brought hundreds of meetings for their agency. [01:00:27, 01:00:57]",
+     "where": "Part 6: LinkedIn with Aimfox, line 350",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "B2B sellers not using LinkedIn leave thousands of dollars behind. [01:00:57]",
+     "quote": "Claim: B2B sellers not using LinkedIn leave thousands of dollars behind. [01:00:57]",
+     "where": "Part 6: LinkedIn with Aimfox, line 351",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Aimfox has Sales Navigator built in, so there is no copying URLs between tools. Lead sources: LinkedIn search, event attendees, a CSV of LinkedIn profiles, post engagers, group members, Sales Navigator, and sequencer imports such as Smartlead. [01:00:57, 01:01:26]",
+     "quote": "Tool: Aimfox; Sales Navigator is built in, so no copying URLs between tools. [01:00:57]",
+     "where": "Part 6: LinkedIn with Aimfox, line 352",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Add the LinkedIn account to Aimfox through the Chrome extension (existing LinkedIn session, cookies) or email and password, both of which he calls safe; then select location and connect. [01:01:56, 01:02:25]",
+     "quote": "Add account through the Aimfox Chrome extension (existing LinkedIn session, cookies) or email and password; he calls both safe. [01:01:56]",
+     "where": "Account setup, line 356",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In Aimfox account settings, set weekly interaction limits and turn on warm-up for a new account. His weekly limits are 200 connection requests, 150 messages and 150 InMails; adjust them to how warmed up the account already is. [01:02:25, 01:02:54]",
+     "quote": "Account settings, interaction limits per week; turn on warm-up for a new account. [01:02:25]",
+     "where": "Account setup, line 358",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Create an Aimfox campaign under Campaigns: choose outbound (2nd and 3rd degree) or inbound (existing connections, such as a blast to them); name it, pick the LinkedIn account and choose email or connection outreach (he picks connect); max targets default shows 250, he thinks it is 199 without Sales Navigator and 299 with, and he uses 199; exclusions: previously targeted off, no profile photo on. [01:03:21, 01:03:50, 01:04:10, 01:04:31, 01:05:00]",
+     "quote": "Campaigns, create campaign; choose outbound (2nd and 3rd degree) or inbound (existing connections, such as a blast to them). [01:03:21, 01:03:50]",
+     "where": "Campaign setup, line 369",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "After creating the campaign, set Sales Navigator filters. His filters: founders and co-founders, staffing and recruiting, 1 to 10 employees, HQ in United States, English profile, and 'posted on LinkedIn' turned on, since inactive users are likely poor fits. Other filters: past company, company type, function, seniority, past title, years in company and role, geography, names, experience, groups, school, following your company, connections, past colleagues, shared experiences, job changes, plus workflows such as lead lists and saved leads. Preparing targets takes about 5 to 10 minutes; at 50% his list had about 960 leads. [01:05:13, 01:05:34, 01:05:44, 01:06:13, 01:06:25, 01:06:44, 01:07:13, 01:07:26, 01:07:46, 01:07:59]",
+     "quote": "Create campaign, then set Sales Navigator filters. [01:05:13]",
+     "where": "Campaign setup, line 373",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Free LinkedIn accounts get only five connection notes a month; notes need Premium. [01:08:39]",
+     "quote": "Free LinkedIn accounts get only five connection notes a month; notes need Premium. [01:08:39]",
+     "where": "Sequence, line 382",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Aimfox connection flows can be split tested; he uses connection flow A. Options are auto-translate to the prospect's language, view profile before connecting, and a connection note. He turns on reacting to a post two hours after the request, withdraws requests not accepted within seven days, and his example campaign sends connection requests only, no note. [01:08:23, 01:08:39, 01:09:09, 01:09:38, 01:10:07, 01:11:57]",
+     "quote": "Flows can be split tested; he uses connection flow A. [01:08:23, 01:08:39]",
+     "where": "Sequence, line 383",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "After acceptance, an Aimfox message sequence can follow; templates include re-engaging old leads and AI peer-to-peer questions, and voice notes are possible, he believes. [01:09:38, 01:10:07]",
+     "quote": "After acceptance, a message sequence can follow; templates include re-engaging old leads and AI peer-to-peer questions. [01:09:38, 01:10:07]",
+     "where": "Sequence, line 386",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Aimfox InMail templates use built-in ChatGPT, such as an event invite or a free lead magnet. Custom templates take a name, subject line, files, first name tags and an AI prompt, such as congratulating an achievement from their profile. [01:10:36, 01:11:06, 01:11:18, 01:11:47, 01:11:57]",
+     "quote": "InMail templates use built-in ChatGPT, such as an event invite or a free lead magnet. [01:10:36, 01:11:06]",
+     "where": "Sequence, line 389",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He usually turns off Sunday and sends from 9 a.m. to 7 p.m. in the prospect's time zone, with working hours as an option. Review the flow, then start; then you just reply to incoming leads and book them. [01:12:26, 01:12:56, 01:13:25, 01:13:44]",
+     "quote": "He usually turns off Sunday. [01:12:26]",
+     "where": "Schedule and launch, line 394",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Aimfox costs about $50 a month per account, he believes, with a seven-day full trial he recommends. [01:13:44]",
+     "quote": "Pricing: he believes about $50 a month per account, with a seven-day full trial he recommends. [01:13:44]",
+     "where": "Schedule and launch, line 398",
+     "source": "hpp8e7NZsDY"
     }
    ],
    "related": {
@@ -17987,10 +19637,33 @@
       "quote": null,
       "where": null
      }
+    ],
+    "sales intelligence platforms": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "tool-for",
+      "from": "sales intelligence platforms",
+      "to": "linkedin outreach",
+      "reason": "Sales Navigator is built into Aimfox for finding LinkedIn targets.",
+      "quote": "Tool: Aimfox; Sales Navigator is built in, so no copying URLs between tools. [01:00:57]",
+      "where": "Part 6: LinkedIn with Aimfox, line 352"
+     }
+    ],
+    "workflow automation": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "linkedin outreach",
+      "to": "workflow automation",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "hpp8e7NZsDY"
    ]
   },
   "web scraping tools": {
@@ -19489,6 +21162,216 @@
    },
    "sources": [
     "J4snZzT7HzY"
+   ]
+  },
+  "video in outreach": {
+   "name": "Video in outreach",
+   "aliases": [
+    "Loom videos",
+    "VSL",
+    "personalized video",
+    "video sales letter"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "He says personalized Looms still work, but at scale they become a production line: per lead 60 seconds recording, 60 editing and 60 uploading to the sequencer. 1,000 leads at 60 seconds a video is about 16 hours of recording. [00:52:36, 00:53:05]",
+     "quote": "Math: 1,000 leads at 60 seconds a video is about 16 hours of recording. [00:52:36]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 307",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Personalized Loom results are not even 10 times better than a good email; the lift is small at best. [00:53:05]",
+     "quote": "Claim: results are not even 10 times better than a good email; the lift is small at best. [00:53:05]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 309",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Trust comes from showing expertise, not from naming their company, so scale authority, not personalization. [00:53:05, 00:53:39, 00:59:45]",
+     "quote": "Claim: trust comes from showing expertise, not from naming their company. [00:53:05, 00:53:39]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 311",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Think like a VSL, which sells strangers through content, real authority and a clear offer: record one video and send it to every interested reply. [00:53:39]",
+     "quote": "Model: think like a VSL, which sells strangers through content, real authority and a clear offer. [00:53:39]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 312",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Done right, one video sent to every interested reply beats any personalized Loom. [00:53:39, 00:54:08]",
+     "quote": "Claim: done right, it beats any personalized Loom. [00:53:39, 00:54:08]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 314",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His front-end offer is a Loom showing the mechanism that got a client a result. [00:54:32]",
+     "quote": "His front-end offer: a Loom showing the mechanism that got a client a result. [00:54:32]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 317",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "He puts the chance that a 'yes' reply clicks the video at about 90%. [00:55:55]",
+     "quote": "He puts the chance a \"yes\" reply clicks the video at about 90%. [00:55:55]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 324",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The video does the selling, so callers arrive warm. [00:55:55, 00:56:24]",
+     "quote": "The video does the selling, so callers arrive warm. [00:55:55, 00:56:24]",
+     "where": "Part 5: one Loom video instead of personalized ones, line 325",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Two-part video framework: first disarm, acknowledging the format, such as a video being easier than a long email, before pitching, which lowers their guard, feels more personal than forced personalization and comes across like a free lead magnet they could act on alone; then proof, answering why they should listen and what you have done, such as a client result and how. [00:56:29, 00:56:58, 00:57:19]",
+     "quote": "Disarm: acknowledge the format, such as a video being easier than a long email, before pitching. [00:56:29]",
+     "where": "Two-part video framework, line 328",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A video length of one to two minutes works best in his experience. [00:57:48]",
+     "quote": "Length: one to two minutes works best in his experience. [00:57:48]",
+     "where": "Two-part video framework, line 332",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The video must sound real, or viewers leave in the first seconds. [00:57:48]",
+     "quote": "It must sound real, or viewers leave in the first seconds. [00:57:48]",
+     "where": "Two-part video framework, line 333",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "Velocityflow",
+     "text": "His example video script: open by saying a quick video beats explaining over email, skipping 'hey first name' since it is not personalized; context: who he is, and that Velocityflow builds and runs cold email systems booking meetings for B2B clients in commercial services; difference: targeted infrastructure, specific domains, sequences and targeting on the real ICP, not blasts to huge lists; result: higher reply rates from qualified people, and intent-based targeting can be added; audit content: their situation, a campaign for their market, timing, volume and realistic results, theirs to use, no pressure; urgency: only a few established businesses wanting a steady outbound channel, reply to schedule. [00:58:18, 00:58:47, 00:59:16, 00:59:45]",
+     "quote": "Open: a quick video beats explaining over email; skip \"hey first name\" since it is not personalized. [00:58:18]",
+     "where": "His example script, line 337",
+     "source": "hpp8e7NZsDY"
+    }
+   ],
+   "related": {
+    "personalization": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "contrasts-with",
+      "from": "video in outreach",
+      "to": "personalization",
+      "reason": "He tells viewers to scale authority with one video, not personalization.",
+      "quote": "Rule: scale authority, not personalization. [00:59:45]",
+      "where": "His example script, line 345"
+     }
+    ],
+    "offer creation": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "part-of",
+      "from": "video in outreach",
+      "to": "offer creation",
+      "reason": "His front-end offer is a Loom showing the mechanism behind a client result.",
+      "quote": "His front-end offer: a Loom showing the mechanism that got a client a result. [00:54:32]",
+      "where": "Part 5: one Loom video instead of personalized ones, line 317"
+     }
+    ],
+    "reply handling": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "video in outreach",
+      "to": "reply handling",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "hpp8e7NZsDY"
+   ]
+  },
+  "demand generation": {
+   "name": "Demand generation",
+   "aliases": [
+    "demand capture",
+    "demand capture versus demand generation"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Demand capture targets people actively looking now (shopping for shampoo now; looking for lead gen now); your job is to be the most credible option, with low volume and high conversion. Demand generation targets people with the problem who do not know they need you (has a dry scalp; needs leads, not yet sold on a service); your job is to shift belief and show the problem first, with high volume and low conversion. [00:43:21, 00:43:50, 00:44:19]",
+     "quote": "| Who | People actively looking now | People with the problem who do not know they need you | 00:43:21 |",
+     "where": "Demand capture and demand generation, line 237",
+     "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Copy for demand capture is a direct problem and solution, short; copy for demand generation is education first, a pain question then the offer, longer. [00:44:19, 00:44:48]",
+     "quote": "| Copy | Direct problem and solution, short | Education first, pain question then offer, longer | 00:44:19, 00:44:48 |",
+     "where": "Demand capture and demand generation, line 242",
+     "source": "hpp8e7NZsDY"
+    }
+   ],
+   "related": {
+    "cold email copy": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "shapes",
+      "from": "demand generation",
+      "to": "cold email copy",
+      "reason": "Demand capture copy is short and direct; demand generation copy is longer and educates first.",
+      "quote": "| Copy | Direct problem and solution, short | Education first, pain question then offer, longer | 00:44:19, 00:44:48 |",
+      "where": "Demand capture and demand generation, line 242"
+     }
+    ],
+    "offer creation": [
+     {
+      "source": "hpp8e7NZsDY",
+      "type": "unknown",
+      "from": "demand generation",
+      "to": "offer creation",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "hpp8e7NZsDY"
    ]
   }
  }
