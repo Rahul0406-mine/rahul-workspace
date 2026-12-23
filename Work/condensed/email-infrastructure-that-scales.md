@@ -1,21 +1,21 @@
 # Building email infrastructure that scales, with Alan D'Souza (condensed)
 
 Source: Smartlead, Cold to Close season 2 episode 3, YouTube, 2026-10-29, 19:54. https://www.youtube.com/watch?v=EWSGECVxbCc
-What it is: a podcast interview in which Abhishek (Smartlead host) asks Alan D'Souza (Zapmail founder and CEO) about cold email infrastructure, deliverability, domain life, blacklists and data safety.
+What it is: a podcast interview in which Abhishek (Smartlead host) asks Alan D'Souza (Zapmail founder and CEO) about cold email infrastructure, deliverability, domain life, blacklists and data safety (wording not checked).
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps; [description] marks a fact taken from the video description.
 
 ## FIXED (only Rahul changes this section)
 None yet.
 
 ## Position
-- Alan: the first and most important misconception he names is that cheap infrastructure saves money; he says cheap is expensive. [00:03:01, 00:03:02]
+- Alan: the first and most important misconception he names is that cheap infrastructure saves money; he says cheap is expensive (wording not checked). [00:03:01, 00:03:02]
 - Alan: what works is the right infrastructure, the right sequencer and the right offer. [00:18:00, 00:18:02]
 - Abhishek, summing up: warm-up and choosing the right infrastructure provider are the two things to focus on. [00:03:53, 00:03:55]
 - Alan: if you follow the right practices, domain life has no time limit. [00:12:18, 00:12:20]
 - Alan: only worry about a major blacklist such as Spamhaus, not minor ones. [00:17:25, 00:17:27, 00:17:33]
 
 ## Zapmail growth story
-- Abhishek: Zapmail announced 50 million dollars ARR this year. [00:00:45, 00:00:48]
+- Abhishek: Zapmail announced 50 million dollars ARR this year (wording not checked). [00:00:45, 00:00:48]
 - Description: Zapmail went from zero to over 50 million dollars ARR in under 30 months, with over 25,000 customers. [description]
 - Alan: Zapmail started in June 2024 at zero ARR, about 27 to 28 months before the interview. [00:01:10, 00:01:14]
 - Alan: in the early days, around 10K ARR and the first four or five days, the first 5 to 10 users came asking for many changes. [00:01:21, 00:01:23, 00:01:28]
@@ -107,9 +107,9 @@ None yet.
 - Alan: agents sending email is a good signal that it is happening. [00:12:38, 00:12:40]
 - Alan: agents lack a strong feedback loop, so with no response they keep pushing without knowing placement or whether inboxes deliver. [00:12:44, 00:12:54, 00:12:59]
 - Alan: that takes them further down the rabbit hole. [00:13:01, 00:13:02]
-- Alan: inbox filters on the receiving side are AI too and learn which copy is irrelevant or overly personalised. [00:13:16, 00:13:17, 00:13:22]
+- Alan: inbox filters on the receiving side are AI too and learn which copy is irrelevant or overly personalised (wording not checked). [00:13:16, 00:13:17, 00:13:22]
 - Alan: he sees much better results from a strong offer and strong copy, not AI written, sent to a relevant audience. [00:13:28, 00:13:32, 00:13:37]
-- Alan: the method he names is "syntax" (name not checked) plus strong copy and offer. [00:13:34, 00:13:37]
+- Alan: the method he names is spintax plus strong copy and offer. [00:13:34, 00:13:37]
 - Alan: start from what is relevant to the outcome you need instead of spray and pray. [00:13:42, 00:13:45, 00:13:49]
 
 ## What comes next
@@ -154,7 +154,7 @@ None yet.
 ## Side topics
 - Alan is founder and CEO of Zapmail, so every Zapmail figure and comparison is about his own product. [00:05:09, 00:07:49, 00:19:38]
 - The channel is Smartlead's own; Alan names Smartlead as a reliable sequencer on Smartlead's podcast. [00:09:00]
-- Abhishek, the Smartlead host, stresses using the right sequencer. [00:17:49]
+- Abhishek, the Smartlead host, stresses using the right sequencer (wording not checked). [00:17:49]
 - The description links a free Smartlead trial. [description]
 
 ## Left out
@@ -171,6 +171,6 @@ None yet.
 - Captions say "heat wave", written Heatwave, per the description.
 - Captions say "warmer pools", written warm-up pools.
 - Captions say "Mailgun customers"; context is Alan's own customers, written Zapmail.
-- Captions say "syntax"; kept as heard (name not checked).
-- Captions say "constantly promoting"; written as keep pushing, since the exact word is unclear.
+- Captions say "syntax"; Whisper has Spintax, written spintax (varying the wording of each email).
+- Captions say "constantly promoting"; written as keep pushing, Whisper has "constantly bombarding"; both mean sending on without feedback.
 - Captions say "the cop was checking"; read as inbox filters checking on the receiving side.

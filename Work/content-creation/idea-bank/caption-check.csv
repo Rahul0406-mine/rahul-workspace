@@ -596,69 +596,71 @@ xcmKswWJSY0,Deepline,00:08:44,percentage,Revert a test if the rate drops; a 9% t
 xcmKswWJSY0,Deepline,00:09:04,meaning,Whether he was or was not a junior software engineer,not settled,,,"Captions have 'not', Whisper doesn't. A search found no public page on his background",yes
 xcmKswWJSY0,Deepline,00:09:09,meaning,Field where his skills mainly lie,not settled,,,"Captions 'CSM', Whisper 'GTI'. Neither is settled and nothing outside settles it",yes
 xcmKswWJSY0,Deepline,00:09:31,person,Name in the host's closing thanks,not settled,,,"Captions have 'Jaden', Whisper has no name there. Line 142 already leaves it out",yes
-EWSGECVxbCc,Smartlead,00:00:29,company,Podcast name Cold to Close (captions say Close to Close),confirmed,,,description,not yet
-EWSGECVxbCc,Smartlead,00:00:35,person,Guest name spelled Alan D'Souza,confirmed,,,description,not yet
-EWSGECVxbCc,Smartlead,00:00:35,company,Alan's company heard as Outgrow Lab,corrected,Outgrow Lab,Outbox Labs,https://village.ai/person/alan-dsouza-MTQ0MzYwNg,not yet
-EWSGECVxbCc,Smartlead,00:00:35,person,Alan's role: founder and CEO of Zapmail,confirmed,,,description,not yet
-EWSGECVxbCc,Smartlead,00:00:39,person,Host name spelled Abhishek,confirmed,,,description,not yet
-EWSGECVxbCc,Smartlead,00:00:39,person,Abhishek's role as Smartlead host,not settled,,,Searched for the Cold to Close host. Smartlead pages list the episodes but never name a host.,not yet
-EWSGECVxbCc,Smartlead,00:00:48,price,50 million dollars ARR announced,confirmed,,,description,not yet
-EWSGECVxbCc,Smartlead,00:00:48,meaning,Whose 50M ARR: Zapmail alone or the Outbox Labs portfolio,not settled,,,"The description says Zapmail. https://www.arr.club/outbox/outbox-labs-hit-50m-arr-with-its-cold-outreach-saas-portfolio says Outbox Labs, a group of tools. The two sources disagree.",not yet
-EWSGECVxbCc,Smartlead,00:01:10,time span,27 to 28 months since starting,not settled,,,The description's 'under 30 months' fits but does not pin the number. I could not confirm the video date.,not yet
-EWSGECVxbCc,Smartlead,00:01:14,time span,Zapmail started June 2024,not settled,,,"The year matches the same talk at 11:36 ('2024'). I found no proof of the month, and https://getlatka.com/companies/zapmail/contacts gives April 2024 as his start.",not yet
-EWSGECVxbCc,Smartlead,00:01:23,price,10K ARR within first four or five days,not settled,,,Found no other source for early ARR,not yet
-EWSGECVxbCc,Smartlead,00:01:28,count,First 5 to 10 users asked for changes,not settled,,,Found nothing else on this,not yet
-EWSGECVxbCc,Smartlead,00:01:38,meaning,Alan personally still sits on the support queue,not settled,,,The description mentions a 'support-first product team' but not Alan himself,not yet
-EWSGECVxbCc,Smartlead,00:02:28,time span,Requested features appear within about 2 weeks,not settled,,,Found nothing else on this,not yet
-EWSGECVxbCc,Smartlead,00:03:02,meaning,Cheap is expensive,confirmed,,,description; also the same talk at 18:55 repeats 'cheap is expensive for this reason',not yet
-EWSGECVxbCc,Smartlead,00:03:28,tool,Saving on SMTP infrastructure is a false economy,confirmed,,,description ('cheap SMTP infra'),not yet
-EWSGECVxbCc,Smartlead,00:03:43,company,Google and Outlook as the main mailbox providers,confirmed,,,description (chapter 'Google and Outlook Mailboxes'),not yet
-EWSGECVxbCc,Smartlead,00:03:55,meaning,Warm-up is one of two key focus areas,confirmed,,,description (lists low-quality warmup pools among the cheap mistakes),not yet
-EWSGECVxbCc,Smartlead,00:04:15,count,Top five checks for choosing a provider,not settled,,,"Sources disagree: the description says 4 things, the question asks for five",not yet
-EWSGECVxbCc,Smartlead,00:05:09,percentage,97% of users get mailboxes within 22 minutes,not settled,,,"Only third-party reviews turned up, giving 5 to 30 minutes. None gives a 97% figure.",not yet
-EWSGECVxbCc,Smartlead,00:06:52,meaning,Educational and NGO licenses cost providers nothing,not settled,,,Did not find a page on license costs to resellers,not yet
-EWSGECVxbCc,Smartlead,00:07:04,tool,DKIM settings live in the Google admin panel,confirmed,,,https://knowledge.workspace.google.com/admin/security/set-up-dkim,not yet
-EWSGECVxbCc,Smartlead,00:07:28,count,"1,000 mailboxes on one dashboard",not settled,,,Found nothing else on this,not yet
-EWSGECVxbCc,Smartlead,00:07:47,meaning,Margin makes no difference; user trust comes first,confirmed,,,"same talk, 08:39: 'we've not cut corners'",not yet
-EWSGECVxbCc,Smartlead,00:07:55,meaning,Every mailbox on its own tenant,not settled,,,"The same talk at 07:59 and 08:26 says one tenant per domain, which clashes with this line",not yet
-EWSGECVxbCc,Smartlead,00:07:59,meaning,Every domain gets its own independent tenant,confirmed,,,"same talk, 08:26: 'individual tenants for each of the domains'",not yet
-EWSGECVxbCc,Smartlead,00:08:01,count,At most 5 mailboxes per tenant,not settled,,,"Only third-party mentions turned up, with no Zapmail page",not yet
-EWSGECVxbCc,Smartlead,00:08:31,meaning,"No magic, just not cutting corners",confirmed,,,"same talk, 08:39: 'We've not cut corners... done things that are right'",not yet
-EWSGECVxbCc,Smartlead,00:08:48,count,10x sends in the next 3 months,not settled,,,Hypothetical in the host's question; only said once,not yet
-EWSGECVxbCc,Smartlead,00:09:00,tool,Smartlead as a reliable sequencer,confirmed,,,"description (Smartlead, 'why your sequencer matters')",not yet
-EWSGECVxbCc,Smartlead,00:09:28,time span,Microsoft changed tenant limits in early September,not settled,,,"https://outreach2day.com/blog/microsoft-365-new-tenant-limits-cold-email says the rollout started September 14, 2026, which is mid-month rather than early",not yet
-EWSGECVxbCc,Smartlead,00:09:36,meaning,'Data limits' means Microsoft tenant limits,confirmed,,,description ('Microsoft's new tenant limits'),not yet
-EWSGECVxbCc,Smartlead,00:09:43,count,"Formula: 500 times licenses^0.7 plus 9,500",confirmed,,,https://techcommunity.microsoft.com/blog/exchange/introducing-exchange-online-tenant-outbound-email-limits/4372797,not yet
-EWSGECVxbCc,Smartlead,00:09:46,count,"Full quota for 3 mailboxes is 10,496",not settled,,,"Microsoft's formula with 3 licenses gives about 10,579. The same talk at 10:01 (1,049 = 10%) points to 10,496. The proofs disagree.",not yet
-EWSGECVxbCc,Smartlead,00:09:57,percentage,New tenants get 10% of quota in first month,confirmed,,,https://lazyadmin.nl/office-365/exchange-online-tightens-outbound-limits-for-new-trial-and-edu-tenants/,not yet
-EWSGECVxbCc,Smartlead,00:10:01,count,"1,049 emails allowed in first month",not settled,,,"10% of his 10,496 is 1,049, but 10% of the formula's 10,579 is about 1,058",not yet
-EWSGECVxbCc,Smartlead,00:10:08,count,About 30 to 35 emails a day,confirmed,,,"same talk, 10:01: 1,049 over 30 days is about 35 a day",not yet
-EWSGECVxbCc,Smartlead,00:10:27,count,Safe zone 35 to 40 emails a day with warm-up,confirmed,,,"same talk, 10:41: 15 cold plus 25 warm-up = 40, the top of the range",not yet
-EWSGECVxbCc,Smartlead,00:10:41,count,15 cold to 25 warm-up emails,confirmed,,,"same talk, 10:27: 15 + 25 = 40 matches the 35 to 40 safe zone",not yet
-EWSGECVxbCc,Smartlead,00:10:55,count,Up to 3 of 15 cold emails may be marked spam,not settled,,,Found nothing else on this,not yet
-EWSGECVxbCc,Smartlead,00:11:11,time span,"Reported domain life of 3 months, 6 months, a year",not settled,,,Host's anecdote; only said once,not yet
-EWSGECVxbCc,Smartlead,00:11:28,count,The long-lasting customer was user number 10,not settled,,,Found nothing else on this,not yet
-EWSGECVxbCc,Smartlead,00:11:36,time span,Zapmail's first day was in 2024,confirmed,,,"same talk, 01:14: 'we started in June 24'",not yet
-EWSGECVxbCc,Smartlead,00:11:43,meaning,That user sends in corporate gifting,not settled,,,Found nothing else on this,not yet
-EWSGECVxbCc,Smartlead,00:11:45,time span,Domains delivering for over two years,confirmed,,,"description ('last 2+ years'); also the same talk at 01:14, June 2024 start",not yet
-EWSGECVxbCc,Smartlead,00:12:14,time span,Unmanaged domains last 5 to 6 months,confirmed,,,description,not yet
-EWSGECVxbCc,Smartlead,00:12:20,meaning,"With right practices, time is not a constraint",confirmed,,,"description ('Done right, they last years')",not yet
-EWSGECVxbCc,Smartlead,00:12:47,meaning,AI agents lack a strong feedback loop,confirmed,,,description ('AI agents sending email at scale will struggle'),not yet
-EWSGECVxbCc,Smartlead,00:12:56,meaning,Agents 'constantly promoting' without feedback,not settled,,,Unclear word in the captions; found no other wording,not yet
-EWSGECVxbCc,Smartlead,00:13:16,meaning,'The cop was checking' read as receiving-side filters,not settled,,,Garbled phrase in the captions; found no other wording,not yet
-EWSGECVxbCc,Smartlead,00:13:34,meaning,Better results with copy that is not AI written,not settled,,,A missing 'not' would flip this; found nothing else on it,not yet
-EWSGECVxbCc,Smartlead,00:13:37,tool,Method heard as 'syntax',not settled,,,"Possibly spintax ('spin syntax', https://instantly.ai/blog/spin-syntax-prompts-cold-email/), but nothing confirms that is what he said",not yet
-EWSGECVxbCc,Smartlead,00:14:05,time span,Predictions for the next 1 year,confirmed,,,"same talk, 15:05: 'over the next year'",not yet
-EWSGECVxbCc,Smartlead,00:14:50,time span,Cold emailing since 2010,not settled,,,Found nothing else on this,not yet
-EWSGECVxbCc,Smartlead,00:15:34,company,Blacklist heard as Sorbel / Serbel,corrected,Sorbel,SURBL,https://help.salesforge.ai/en/articles/10333633-my-domain-is-on-the-surbl-blacklist-is-that-a-problem,not yet
-EWSGECVxbCc,Smartlead,00:15:39,meaning,"SURBL as minor list targeting similar names, timestamps, registrars",not settled,,,SURBL publishes no listing criteria; found no source on these signals,not yet
-EWSGECVxbCc,Smartlead,00:15:51,company,Mimecast and Proofpoint as secure email gateways,confirmed,,,https://help.salesforge.ai/en/articles/10175550-bounces-when-sending-to-certain-recipients,not yet
-EWSGECVxbCc,Smartlead,00:16:43,count,Four matching signals,confirmed,,,"same talk, 16:32–16:41 lists exactly four: names, forwarding, timestamp, registrar",not yet
-EWSGECVxbCc,Smartlead,00:16:56,company,"Heatwave blacklist, started early September",confirmed,,,https://www.spamresource.com/2026/09/new-from-validity-heatwave-domain.html,not yet
-EWSGECVxbCc,Smartlead,00:17:27,company,Spamhaus as a major blacklist,confirmed,,,https://www.spamhaus.org/dbl,not yet
-EWSGECVxbCc,Smartlead,00:17:30,meaning,"Don't worry about minor blacklists, only major ones",confirmed,,,"same talk, 17:37: you'll know a major listing from bounces; 'that's when you need to get worried'",not yet
-EWSGECVxbCc,Smartlead,00:17:41,percentage,90% bounce rate on a major blacklist,not settled,,,Found nothing else on this,not yet
-EWSGECVxbCc,Smartlead,00:18:46,meaning,'Warmer pools' means warm-up pools,confirmed,,,description ('warmup pools'),not yet
-EWSGECVxbCc,Smartlead,00:19:08,meaning,"If the product is free, you're the product",confirmed,,,"same talk, 19:18: 'you're paying for the service in some or the other form'",not yet
-EWSGECVxbCc,Smartlead,00:19:38,company,'Mailgun customers' means Zapmail customers,confirmed,,,"description (Alan is CEO of Zapmail); also the same talk at 19:32, 'our customers'",not yet
-EWSGECVxbCc,Smartlead,00:05:08,company,Product name spelled Zapmail,confirmed,,,description,not yet
+EWSGECVxbCc,Smartlead,00:00:29,company,Podcast name Cold to Close (captions say Close to Close),confirmed,,,description; Whisper also has 'Cold to Close' at 00:28,yes
+EWSGECVxbCc,Smartlead,00:00:35,person,Guest name spelled Alan D'Souza,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:00:35,company,Alan's company heard as Outgrow Lab,corrected,Outgrow Lab,Outbox Labs,https://village.ai/person/alan-dsouza-MTQ0MzYwNg; Whisper also has 'Outbox Lab' at 00:34,yes
+EWSGECVxbCc,Smartlead,00:00:35,person,Alan's role: founder and CEO of Zapmail,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:00:39,person,Host name spelled Abhishek,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:00:39,person,Abhishek's role as Smartlead host,not settled,,,"Whisper only has the name at 00:40, not his role. Searched again: https://feedback.smartlead.ai/announcements/podcast-series-cold-to-close-ep-2-with-atishay-jain-is-live and the other episode pages name no host",yes
+EWSGECVxbCc,Smartlead,00:00:48,price,50 million dollars ARR announced,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:00:48,meaning,Whose 50M ARR: Zapmail alone or the Outbox Labs portfolio,not settled,,,Whisper at 00:44 only has 'you recently announced 50 million ARR' and names no company. The description says Zapmail; https://www.arr.club/outbox/outbox-labs-hit-50m-arr-with-its-cold-outreach-saas-portfolio says Outbox Labs,yes
+EWSGECVxbCc,Smartlead,00:01:10,time span,27 to 28 months since starting,confirmed,,,"both transcripts, 01:10 (Whisper 01:08 '27, 28 months')",yes
+EWSGECVxbCc,Smartlead,00:01:14,time span,Zapmail started June 2024,confirmed,,,"both transcripts, 01:14 ('We started in June 24')",yes
+EWSGECVxbCc,Smartlead,00:01:23,price,10K ARR within first four or five days,confirmed,,,"both transcripts, 01:21 (Whisper writes '10K ERR', the same figure misheard; 'first four, five days')",yes
+EWSGECVxbCc,Smartlead,00:01:28,count,First 5 to 10 users asked for changes,confirmed,,,"both transcripts, 01:26 ('five, 10 users')",yes
+EWSGECVxbCc,Smartlead,00:01:38,meaning,Alan personally still sits on the support queue,confirmed,,,"both transcripts, 01:35 ('I still sit on our support along with our team')",yes
+EWSGECVxbCc,Smartlead,00:02:28,time span,Requested features appear within about 2 weeks,confirmed,,,"both transcripts, 02:25 ('in the next two weeks magically it appears on your dashboard')",yes
+EWSGECVxbCc,Smartlead,00:03:02,meaning,Cheap is expensive,confirmed,,,"description; same talk, 18:55",yes
+EWSGECVxbCc,Smartlead,00:03:28,tool,Saving on SMTP infrastructure is a false economy,confirmed,,,description ('cheap SMTP infra'),yes
+EWSGECVxbCc,Smartlead,00:03:43,company,Google and Outlook as the main mailbox providers,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:03:55,meaning,Warm-up is one of two key focus areas,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:04:15,count,Top five checks for choosing a provider,confirmed,,,"both transcripts, 04:12 ('top five things'), also in the intro at 00:04; the description's '4 things' is noted on line 42",yes
+EWSGECVxbCc,Smartlead,00:05:09,percentage,97% of users get mailboxes within 22 minutes,confirmed,,,"both transcripts, 05:09 ('97 of our users ... within maximum of 22 minutes')",yes
+EWSGECVxbCc,Smartlead,00:06:52,meaning,Educational and NGO licenses cost providers nothing,confirmed,,,"both transcripts, 06:52 ('licenses that are free they don't cost anything to the provider')",yes
+EWSGECVxbCc,Smartlead,00:07:04,tool,DKIM settings live in the Google admin panel,confirmed,,,https://knowledge.workspace.google.com/admin/security/set-up-dkim,yes
+EWSGECVxbCc,Smartlead,00:07:28,count,"1,000 mailboxes on one dashboard",confirmed,,,"both transcripts, 07:27 (Whisper 'thousand mailboxes on the same dashboard')",yes
+EWSGECVxbCc,Smartlead,00:07:47,meaning,Margin makes no difference; user trust comes first,confirmed,,,"same talk, 08:39",yes
+EWSGECVxbCc,Smartlead,00:07:55,meaning,Every mailbox on its own tenant,confirmed,,,"both transcripts, 07:54 ('every mailbox comes on its own tenant'); the clash with the 5-mailbox limit stays noted on line 72",yes
+EWSGECVxbCc,Smartlead,00:07:59,meaning,Every domain gets its own independent tenant,confirmed,,,"same talk, 08:26",yes
+EWSGECVxbCc,Smartlead,00:08:01,count,At most 5 mailboxes per tenant,confirmed,,,"both transcripts, 08:01 ('maximum of up to five mailboxes from a user')",yes
+EWSGECVxbCc,Smartlead,00:08:31,meaning,"No magic, just not cutting corners",confirmed,,,"same talk, 08:39",yes
+EWSGECVxbCc,Smartlead,00:08:48,count,10x sends in the next 3 months,confirmed,,,"both transcripts, 08:46 ('10xing my sends in the next three months')",yes
+EWSGECVxbCc,Smartlead,00:09:00,tool,Smartlead as a reliable sequencer,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:09:28,time span,Microsoft changed tenant limits in early September,confirmed,,,"both transcripts, 09:28 ('early september microsoft changed'); this is what Alan said, and line 85 credits it to him",yes
+EWSGECVxbCc,Smartlead,00:09:36,meaning,'Data limits' means Microsoft tenant limits,confirmed,,,description ('Microsoft's new tenant limits'); Whisper's 'terror limits' at 09:29 is also a mishearing,yes
+EWSGECVxbCc,Smartlead,00:09:43,count,"Formula: 500 times licenses^0.7 plus 9,500",confirmed,,,https://techcommunity.microsoft.com/blog/exchange/introducing-exchange-online-tenant-outbound-email-limits/4372797,yes
+EWSGECVxbCc,Smartlead,00:09:46,count,"Full quota for 3 mailboxes is 10,496",confirmed,,,"both transcripts, 09:46 (Whisper '10496'); the clash with the formula stays noted on line 88",yes
+EWSGECVxbCc,Smartlead,00:09:57,percentage,New tenants get 10% of quota in first month,confirmed,,,https://lazyadmin.nl/office-365/exchange-online-tightens-outbound-limits-for-new-trial-and-edu-tenants/,yes
+EWSGECVxbCc,Smartlead,00:10:01,count,"1,049 emails allowed in first month",confirmed,,,"both transcripts, 10:00 ('it is 1049 emails')",yes
+EWSGECVxbCc,Smartlead,00:10:08,count,About 30 to 35 emails a day,confirmed,,,"same talk, 10:01",yes
+EWSGECVxbCc,Smartlead,00:10:27,count,Safe zone 35 to 40 emails a day with warm-up,confirmed,,,"same talk, 10:41",yes
+EWSGECVxbCc,Smartlead,00:10:41,count,15 cold to 25 warm-up emails,confirmed,,,"same talk, 10:27",yes
+EWSGECVxbCc,Smartlead,00:10:55,count,Up to 3 of 15 cold emails may be marked spam,confirmed,,,"both transcripts, 10:55 ('up to three emails in the 15 emails that can be marked as spam')",yes
+EWSGECVxbCc,Smartlead,00:11:11,time span,"Reported domain life of 3 months, 6 months, a year",confirmed,,,"both transcripts, 11:11 ('three months ... six months ... a year')",yes
+EWSGECVxbCc,Smartlead,00:11:28,count,The long-lasting customer was user number 10,confirmed,,,"both transcripts, 11:27 ('user number 10')",yes
+EWSGECVxbCc,Smartlead,00:11:36,time span,Zapmail's first day was in 2024,confirmed,,,"same talk, 01:14",yes
+EWSGECVxbCc,Smartlead,00:11:43,meaning,That user sends in corporate gifting,confirmed,,,"both transcripts, 11:43 ('corporate gifting space')",yes
+EWSGECVxbCc,Smartlead,00:11:45,time span,Domains delivering for over two years,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:12:14,time span,Unmanaged domains last 5 to 6 months,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:12:20,meaning,"With right practices, time is not a constraint",confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:12:47,meaning,AI agents lack a strong feedback loop,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:12:56,meaning,Agents 'constantly promoting' without feedback,confirmed,,,"both transcripts, 12:55: the captions have 'promoting' and Whisper 'bombarding'. The exact word differs, but both mean they keep sending with no feedback, as line 108 says",yes
+EWSGECVxbCc,Smartlead,00:13:16,meaning,'The cop was checking' read as receiving-side filters,confirmed,,,"both transcripts, 13:16 (Whisper also has 'the cop was checking on the other side which is your the mailbox filters')",yes
+EWSGECVxbCc,Smartlead,00:13:34,meaning,Better results with copy that is not AI written,confirmed,,,"both transcripts, 13:34 (Whisper 'not even air written', the same 'not' with 'AI' misheard)",yes
+EWSGECVxbCc,Smartlead,00:13:37,tool,Method heard as 'syntax',corrected,syntax,spintax,"Whisper 13:35 has 'Spintax'. https://woodpecker.co/blog/spintax-cold-email/ and https://instantly.ai/blog/spintax/ show spintax is a cold email method for varying the wording of each email, which fits 'plus a strong copy'",yes
+EWSGECVxbCc,Smartlead,00:14:05,time span,Predictions for the next 1 year,confirmed,,,"same talk, 15:05",yes
+EWSGECVxbCc,Smartlead,00:14:50,time span,Cold emailing since 2010,confirmed,,,"both transcripts, 14:50 ('cold emailing since 2010')",yes
+EWSGECVxbCc,Smartlead,00:15:34,company,Blacklist heard as Sorbel / Serbel,corrected,Sorbel,SURBL,https://help.salesforge.ai/en/articles/10333633-my-domain-is-on-the-surbl-blacklist-is-that-a-problem; Whisper's 'Serbel' at 15:33 sounds the same,yes
+EWSGECVxbCc,Smartlead,00:15:39,meaning,"SURBL as minor list targeting similar names, timestamps, registrars",confirmed,,,"both transcripts, 15:37 to 16:44 (minor blacklist; similar names, forwarding, timestamps, registrar). This is Alan's claim, credited to him",yes
+EWSGECVxbCc,Smartlead,00:15:51,company,Mimecast and Proofpoint as secure email gateways,confirmed,,,https://help.salesforge.ai/en/articles/10175550-bounces-when-sending-to-certain-recipients,yes
+EWSGECVxbCc,Smartlead,00:16:43,count,Four matching signals,confirmed,,,"same talk, 16:32 to 16:41",yes
+EWSGECVxbCc,Smartlead,00:16:56,company,"Heatwave blacklist, started early September",confirmed,,,https://www.spamresource.com/2026/09/new-from-validity-heatwave-domain.html,yes
+EWSGECVxbCc,Smartlead,00:17:27,company,Spamhaus as a major blacklist,confirmed,,,https://www.spamhaus.org/dbl,yes
+EWSGECVxbCc,Smartlead,00:17:30,meaning,"Don't worry about minor blacklists, only major ones",confirmed,,,"same talk, 17:37",yes
+EWSGECVxbCc,Smartlead,00:17:41,percentage,90% bounce rate on a major blacklist,confirmed,,,"both transcripts, 17:42 ('90% bounce rate')",yes
+EWSGECVxbCc,Smartlead,00:18:46,meaning,'Warmer pools' means warm-up pools,confirmed,,,description; Whisper also has 'warm-up pools' at 18:46,yes
+EWSGECVxbCc,Smartlead,00:19:08,meaning,"If the product is free, you're the product",confirmed,,,"same talk, 19:18",yes
+EWSGECVxbCc,Smartlead,00:19:38,company,'Mailgun customers' means Zapmail customers,confirmed,,,description; Whisper also has 'Zapmail customers' at 19:38,yes
+EWSGECVxbCc,Smartlead,00:05:08,company,Product name spelled Zapmail,confirmed,,,description,yes
+EWSGECVxbCc,Smartlead,00:02:55,meaning,Whether cheap-is-expensive is called the first misconception or only the most important,not settled,,,"At 02:55 the captions have 'one' and Whisper has 'what'. Both have 'most importantly', and nothing else in the talk decides it",yes
+EWSGECVxbCc,Smartlead,00:13:17,meaning,Whether he says the receiving mailbox filters are AI too,not settled,,,"At 13:17 the captions have 'filters are also AI' and Whisper has 'are also yeah'. The words sound alike, and context does not decide it",yes
