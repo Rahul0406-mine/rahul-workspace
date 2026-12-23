@@ -73,7 +73,7 @@ None yet.
 - .co domains cost about $6 to $9 each; his example budget is $8 times 177. [00:07:29]
 
 ### Buying inboxes
-- Tool: Premium Inboxes, which he says has the best deliverability now; ScaledMail is an option. [00:07:48]
+- Tool: Premium Inboxes, which he says has the best deliverability now; ScaledMail is an option. (name not checked) [00:07:48]
 - He has a Premium Inboxes referral code. [00:07:48]
 - Premium Inboxes setup fields, in order:
 1. Domain forwarding URL: where a clicked sender domain leads; use the main website; this does not link reputation to the main domain. [00:08:28]
@@ -155,7 +155,7 @@ None yet.
 - Of his example list only about 5,000 emails were valid. [00:23:48]
 
 ### Clay enrichment
-- Normalize company name enrichment strips suffixes so copy sounds human; example: Connect Incorporation became Connect. [00:24:17, 00:24:46]
+- Normalize company name enrichment strips suffixes so copy sounds human; example: Connect Incorporation became Connect. (name not checked) [00:24:17, 00:24:46]
 - An enrichment can join first and last name. [00:25:06]
 - ICP confirmation agent: an AI column reads the company website and outputs "yes" only for a fit, nothing otherwise. [00:25:06, 00:25:36, 00:25:54]
 - The prompt must describe your ideal customer, refined over several rounds. [00:25:54]
