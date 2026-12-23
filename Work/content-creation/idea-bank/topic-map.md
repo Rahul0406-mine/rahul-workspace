@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 13
+Sources: 14
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -46,6 +46,10 @@ Also called: selling through videos
 - claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Volm points attendees to the RevOps Co-op Slack group, the channel's own community, to reach the Upcell team. [00:53:36] Sells: RevOps Co-op Slack group (own-offer). [F1U-YNM3zoA; Side topics, line 202]
 - claim (unknown): Alan D'Souza and Abhishek says: The channel is Smartlead's own, and Alan names Smartlead as a reliable sequencer on Smartlead's podcast. [00:09:00] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 156]
 - tool: The video description links a free Smartlead trial. [description] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 158]
+- claim (unknown): Austin Schneider says: He says "our top users" at Instantly, so he speaks for the company. The channel is Instantly and the method is shown in Instantly, so the speaker gains from viewers using it. [00:00, 03:59, 14:16] Sells: Instantly (own-offer). [h8u840Wm-BI; Side topics, line 155]
+- claim (unknown): Austin Schneider says: The video description has an Instantly signup link with tracking tags. [description] Sells: Instantly (own-offer). [h8u840Wm-BI; Side topics, line 157]
+- claim (unknown): Austin Schneider says: The video description promotes an Instantly Facebook group, Austin's Instagram and his YouTube channel. [description] Sells: Instantly Facebook group (own-offer). [h8u840Wm-BI; Side topics, line 158]
+- claim (unknown): Austin Schneider says: He points to a full Instantly tutorial video covering account setup, domain warm-up and campaign creation. [14:16] Sells: Instantly (own-offer). [h8u840Wm-BI; Side topics, line 159]
 
 ## AI assistants in outbound
 
@@ -221,7 +225,7 @@ Items:
 
 ## Speaker background
 
-Sources: 10
+Sources: 11
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -268,80 +272,11 @@ Also called: guest background, who is speaking
 - claim (result): Alan D'Souza and Abhishek says: Alan has been cold emailing across startups since 2010; he got into cold email because it worked for him in his earlier startups, then turned that knowledge into a product. [00:03:32, 00:03:35, 00:03:38, 00:14:48, 00:14:52] [EWSGECVxbCc; Zapmail growth story, line 31]
 - claim (explanation): Alan D'Souza and Abhishek says: Before Zapmail, Alan looked for people to set up infrastructure for his own outreach, and he started Zapmail out of frustration with infrastructure providers. [00:06:31, 00:06:32, 00:06:37] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 57]
 - claim (unknown): Alan D'Souza and Abhishek says: Alan is founder and CEO of Zapmail, so every Zapmail figure and comparison he gives is about his own product. [00:05:09, 00:07:49, 00:19:38] Sells: Zapmail (own-offer). [EWSGECVxbCc; Side topics, line 155]
-
-## Cold email copy
-
-Sources: 8
-Also called: copywriting
-
-Links:
-- comes after: Account research. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
-- is done with: AI assistants in outbound. Claude was used to build the copy grader by predicting campaign success from copy. [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
-- is done with: AI assistants in outbound. The email scripts were written with the AI script writer. [N_HAfuyMlpM; Step 3: email copy, line 125]
-- is set against: AI assistants in outbound. Alan sets strong copy that is not AI written against AI-written copy. [EWSGECVxbCc; AI agents sending email, line 111]
-- is shaped by: Automated experimentation. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
-- is shaped by: Choosing an AI model for writing. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
-- is shaped by: Choosing an AI model for writing. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-- shapes: Cold email deliverability. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
-- is shaped by: Market segmentation. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
-- is shaped by: Offer creation. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
-- is shaped by: Offer creation. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
-- is shaped by: Offer creation. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
-- is shaped by: Offer creation. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
-- is shaped by: Offer testing. Only market tests show which script is good. [xmaYkKmE0aM; Step 4: copy, line 79]
-- link not explained: Offer testing. [xLgUmmygR2I]
-- is shaped by: Offer testing. Several versions are written because nobody knows which will work. [t2G1N1pS_dY; Step 4: write the copy, line 41]
-- is shaped by: Pain research. Knowing the pain makes the copy easier to write. [xmaYkKmE0aM; Step 4: copy, line 70]
-- is shaped by: Pain research. The copy asks about the problem in the prospect's own words. [xLgUmmygR2I; Step 4: offer, line 63]
-- is shaped by: Pain research. Copy that misses the prospect's pain does not convert. [t2G1N1pS_dY; Position, line 11]
-- includes: Personalization. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
-- is shaped by: Personalization. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
-
-Items:
-- claim (opinion): Jayden Leilua says: Sender name: generated female names or a real first name makes no real difference, he says; his own first name works best because people can look him up. [04:35, 04:40] [xmaYkKmE0aM; Step 1: sending infrastructure, line 39]
-- claim (opinion): Jayden Leilua says: Claim: once the pain is known, the copy is 10 times easier to write. [10:43] [xmaYkKmE0aM; Step 4: copy, line 70]
-- claim (opinion): Jayden Leilua says: He says the subject line does not matter much. [11:47] [xmaYkKmE0aM; Step 4: copy, line 73]
-- claim (advice): Jayden Leilua says: Rule: open with the prospect's own pain wording, so they feel understood. [12:01, 12:33] [xmaYkKmE0aM; Step 4: copy, line 74]
-- example: Example script 1: shops your size still live on the same customers; referrals are drying up; we set up calls with buyers. [11:56, 12:16] [xmaYkKmE0aM; Step 4: copy, line 75]
-- example: Example script 2: you run mostly on repeat business, fine until one client leaves; three to five buyer calls this quarter. [12:42, 12:48] [xmaYkKmE0aM; Step 4: copy, line 76]
-- example: Example script 3: a plain offer of a few extra meetings with buyers who need parts made. [13:09] [xmaYkKmE0aM; Step 4: copy, line 77]
-- claim (advice): Jayden Leilua says: Warning: the extra sentences are where the AI shows, so edit them out. [13:03, 13:09] [xmaYkKmE0aM; Step 4: copy, line 78]
-- example: Copy pattern 1: say you made a quick video on solving their problem. [11:45] [xLgUmmygR2I; Step 4: offer, line 62]
-- example: Copy pattern 2: ask if they have the problem, in their words, then offer to send something that solves it. [12:05, 12:13] [xLgUmmygR2I; Step 4: offer, line 63]
-- example: Copy pattern 3: ask about the problem, then offer a lead magnet as a question. [12:14, 12:17] [xLgUmmygR2I; Step 4: offer, line 64]
-- claim (opinion): Jayden Leilua says: Main claim: good infrastructure and a good list do not convert if the copy misses the prospect's pain. [00:06, 00:09] [t2G1N1pS_dY; Position, line 11]
-- example: Framework A: Clean offer, no pain, Stop missed calls each week without hiring; worth a quick look? [10:37, 10:41] [t2G1N1pS_dY; Step 4: write the copy, line 45]
-- example: Framework B: Pain question, then the offer, How many calls go to voicemail while you are in an attic? [10:53, 10:58] [t2G1N1pS_dY; Step 4: write the copy, line 46]
-- example: Framework C: The same pain in three variations, None read out [11:27] [t2G1N1pS_dY; Step 4: write the copy, line 47]
-- claim (explanation): Jayden Leilua says: Aim: the prospect should feel that you understand their world. [11:14] [t2G1N1pS_dY; Step 4: write the copy, line 49]
-- claim (result): Jayden Leilua says: Claim: the process gives winning copy every time. This conflicts with his advice to test because nobody knows what works. [11:54, 10:28] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Step 4: write the copy, line 51]
-- tool: His cold email copy grader skill grades cold email copy and is built on every campaign his agency ran in the past year. [00:03:25, 00:03:29] [RLHzU2_Xl5g; His repository: cold outbound skills, line 43]
-- claim (method): Eric Nowoslawski says: The copy grader was trained by having Claude predict a campaign's success from job titles and copy, check the real result and adjust its guesses, which he says ran more than a thousand times, so that it now knows what makes a campaign succeed. [00:03:31, 00:03:35, 00:03:41, 00:03:45, 00:03:48] [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
-- claim (product): Hlib Storchak says: Clay in Claude can draft email copy after detailed account research, which he calls amazing [02:14, 02:16, 02:19] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
-- example: The email opener says the company added 17 or more sales and GTM roles in July and calls it aggressive scaling, which he rates as not a very good line [06:05, 06:08, 06:10, 06:12, 06:15] [ko1iHUuk3vA; The email Claude wrote, line 68]
-- example: The email's poke-the-bear question asks how they are ramping the new hires on cold calling, which he rates as very good [06:17, 06:19, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 69]
-- example: The email's problem line says new hires take time to reach the expected level and uneven call quality can use up prospect lists fast, which he rates as pretty good [06:21, 06:25, 06:26, 06:28] [ko1iHUuk3vA; The email Claude wrote, line 70]
-- example: The email's offer is a cold calling training tool that helps reps get ready to call sooner using AI practice and feedback [06:30, 06:32, 06:34] [ko1iHUuk3vA; The email Claude wrote, line 71]
-- example: The email's call to action offers a free trial with the new cohort and asks if it is worth a look, which he calls a nice soft pitch [06:36, 06:37, 06:39, 07:02, 07:06] [ko1iHUuk3vA; The email Claude wrote, line 72]
-- claim (opinion): Hlib Storchak says: He praises how the email lays out the consequences the CEO might face when hiring more people [06:55, 06:57, 07:00] [ko1iHUuk3vA; The email Claude wrote, line 75]
-- claim (advice): Christian Bonnier, Daniel says: Christian says to write the email sequence while the list is being built [06:47, 06:49] [N_HAfuyMlpM; Step 3: email copy, line 96]
-- claim (method): Christian Bonnier, Daniel says: Daniel's email plan is what they do, maybe a case study, then an offer of a free month of content before a call [07:34, 07:36, 07:41] [N_HAfuyMlpM; Step 3: email copy, line 103]
-- claim (method): Christian Bonnier, Daniel says: Christian sets the call to action text as a four-video YouTube series already outlined for you [08:01, 08:04, 08:05] [N_HAfuyMlpM; Step 3: email copy, line 106]
-- claim (advice): Christian Bonnier, Daniel says: Christian says to put just YouTube videos posted for you as the industry language, as no special industry language is needed for YouTube [08:11, 08:13, 08:15, 08:16, 08:17] [N_HAfuyMlpM; Step 3: email copy, line 107]
-- claim (unknown): Christian Bonnier, Daniel says: Christian says writing an email sequence by hand takes 15 to 30 minutes or more, 20 minutes for him as an expert and longer for a beginner [08:39, 08:42, 08:44, 08:46] [N_HAfuyMlpM; Step 3: email copy, line 113]
-- example: Email variant 1 opens by asking if they post on YouTube, then says the agency posts one video a week for them [08:50, 08:52] [N_HAfuyMlpM; Step 3: email copy, line 115]
-- claim (method): Christian Bonnier, Daniel says: Christian edits the copy to say a four-video series was outlined with ideas and scripts [08:55] [N_HAfuyMlpM; Step 3: email copy, line 116]
-- claim (opinion): Christian Bonnier, Daniel says: Christian would drop thumbnails from the copy as unnecessary [08:57, 08:58] [N_HAfuyMlpM; Step 3: email copy, line 117]
-- claim (result): Christian Bonnier, Daniel says: Daniel says his agency does send thumbnails and people love them [09:00, 09:02] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 118]
-- claim (advice): Christian Bonnier, Daniel says: Christian's tip is to copy the body of your favourite email into variant 2 rather than starting over [09:30, 09:32, 09:34] [N_HAfuyMlpM; Step 3: email copy, line 123]
-- example: The agency name YouTube to Clients was inserted into the copy, name not checked [09:43, 09:44] [N_HAfuyMlpM; Step 3: email copy, line 124]
-- claim (product): Tim Yakubson says: Apollo's Add test sets up an A/B test of two copy versions to find the better one. [26:27, 26:32, 26:39] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 5: sequences, line 143]
-- claim (product): Tim Yakubson says: Apollo's Check email, Analyze email flags spammy words such as free, buy now and the dollar sign. [26:43, 26:49, 26:56] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 5: sequences, line 144]
-- claim (result): Alan D'Souza and Abhishek says: He sees much better results from a strong offer and strong copy, not AI written, sent to a relevant audience; his method is spintax plus strong copy and a strong offer. [00:13:28, 00:13:32, 00:13:34, 00:13:37] [EWSGECVxbCc; AI agents sending email, line 111]
+- claim (unknown): Austin Schneider says: The video description says the examples shown are not typical results. [description] [h8u840Wm-BI; Side topics, line 160]
 
 ## Email sequencers
 
-Sources: 8
+Sources: 9
 Also called: sending tools, sales engagement platform, SEP
 
 Links:
@@ -374,10 +309,13 @@ Items:
 - claim (product): Mark Bedard, Matt O'Connell, Matt Volm says: Many SEPs use email as the only unique ID, so a record that already exists or has no email is not added and never reaches a sequence; some use a Salesforce or HubSpot ID, which Bedard prefers. [00:18:45, 00:18:50, 00:18:57, 00:19:07, 00:19:21] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 84]
 - claim (product): Alan D'Souza and Abhishek says: A reliable sequencer such as Smartlead is extremely important when scaling sends. [00:08:58, 00:09:00, 00:09:03] Sells: Smartlead (own-offer). [EWSGECVxbCc; Scaling sending, line 79]
 - claim (advice): Alan D'Souza and Abhishek says: Abhishek, the Smartlead host, stresses using the right sequencer. [00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 157]
+- claim (product): Austin Schneider says: To launch in Instantly, go to campaigns and create a campaign, then select leads from your list and move them to the campaign. [12:42] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 143]
+- claim (method): Austin Schneider says: In Instantly, write the sequence using variables, including the AI column, and preview each lead to check the email reads right. Then add a follow-up after a set number of days and save the two emails. [13:05, 13:34, 13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 145]
+- claim (advice): Austin Schneider says: In Instantly's campaign options, select the warmed accounts you trust, then click launch to start the campaign. [13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 148]
 
 ## List building
 
-Sources: 8
+Sources: 9
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -476,10 +414,82 @@ Items:
 - claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: Poll results on contacts added per rep per day were fairly evenly spread, with many not knowing and the middle band equally popular. [00:14:55, 00:14:59, 00:15:03] [F1U-YNM3zoA; Poll: contacts added to CRM or SEP per rep per day, line 70]
 - claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Sourcing 10 or 30 contacts a day are close; 20 more people is no big deal. [00:15:15, 00:15:19] [F1U-YNM3zoA; Poll: contacts added to CRM or SEP per rep per day, line 71]
 - claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, more than half feel they miss good-fit contacts; only a few feel coverage is good. [00:26:23, 00:26:32] [F1U-YNM3zoA; Poll: missing good-fit contacts, line 105]
+- tool: Build the list with Instantly's AI search, called super search (name not checked). Its lead search can filter by management level, employee count, open job listings and which job, location, revenue, industry news about the company, and funding type. [06:55, 11:01, 11:31] Sells: Instantly (own-offer). [h8u840Wm-BI; Building the list in Instantly, line 88]
+- example: His example list filter, job title CEO and industry recruiting, returned over 1,000 CEOs of United States recruiting companies. [06:55, 07:24] Sells: Instantly (own-offer). [h8u840Wm-BI; Building the list in Instantly, line 89]
+
+## Cold email copy
+
+Sources: 8
+Also called: copywriting
+
+Links:
+- comes after: Account research. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
+- is done with: AI assistants in outbound. Claude was used to build the copy grader by predicting campaign success from copy. [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
+- is done with: AI assistants in outbound. The email scripts were written with the AI script writer. [N_HAfuyMlpM; Step 3: email copy, line 125]
+- is set against: AI assistants in outbound. Alan sets strong copy that is not AI written against AI-written copy. [EWSGECVxbCc; AI agents sending email, line 111]
+- is shaped by: Automated experimentation. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
+- is shaped by: Choosing an AI model for writing. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
+- is shaped by: Choosing an AI model for writing. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- shapes: Cold email deliverability. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
+- is shaped by: Market segmentation. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
+- is shaped by: Offer creation. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
+- is shaped by: Offer creation. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
+- is shaped by: Offer creation. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
+- is shaped by: Offer creation. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
+- is shaped by: Offer testing. Only market tests show which script is good. [xmaYkKmE0aM; Step 4: copy, line 79]
+- link not explained: Offer testing. [xLgUmmygR2I]
+- is shaped by: Offer testing. Several versions are written because nobody knows which will work. [t2G1N1pS_dY; Step 4: write the copy, line 41]
+- is shaped by: Pain research. Knowing the pain makes the copy easier to write. [xmaYkKmE0aM; Step 4: copy, line 70]
+- is shaped by: Pain research. The copy asks about the problem in the prospect's own words. [xLgUmmygR2I; Step 4: offer, line 63]
+- is shaped by: Pain research. Copy that misses the prospect's pain does not convert. [t2G1N1pS_dY; Position, line 11]
+- includes: Personalization. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
+- is shaped by: Personalization. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
+
+Items:
+- claim (opinion): Jayden Leilua says: Sender name: generated female names or a real first name makes no real difference, he says; his own first name works best because people can look him up. [04:35, 04:40] [xmaYkKmE0aM; Step 1: sending infrastructure, line 39]
+- claim (opinion): Jayden Leilua says: Claim: once the pain is known, the copy is 10 times easier to write. [10:43] [xmaYkKmE0aM; Step 4: copy, line 70]
+- claim (opinion): Jayden Leilua says: He says the subject line does not matter much. [11:47] [xmaYkKmE0aM; Step 4: copy, line 73]
+- claim (advice): Jayden Leilua says: Rule: open with the prospect's own pain wording, so they feel understood. [12:01, 12:33] [xmaYkKmE0aM; Step 4: copy, line 74]
+- example: Example script 1: shops your size still live on the same customers; referrals are drying up; we set up calls with buyers. [11:56, 12:16] [xmaYkKmE0aM; Step 4: copy, line 75]
+- example: Example script 2: you run mostly on repeat business, fine until one client leaves; three to five buyer calls this quarter. [12:42, 12:48] [xmaYkKmE0aM; Step 4: copy, line 76]
+- example: Example script 3: a plain offer of a few extra meetings with buyers who need parts made. [13:09] [xmaYkKmE0aM; Step 4: copy, line 77]
+- claim (advice): Jayden Leilua says: Warning: the extra sentences are where the AI shows, so edit them out. [13:03, 13:09] [xmaYkKmE0aM; Step 4: copy, line 78]
+- example: Copy pattern 1: say you made a quick video on solving their problem. [11:45] [xLgUmmygR2I; Step 4: offer, line 62]
+- example: Copy pattern 2: ask if they have the problem, in their words, then offer to send something that solves it. [12:05, 12:13] [xLgUmmygR2I; Step 4: offer, line 63]
+- example: Copy pattern 3: ask about the problem, then offer a lead magnet as a question. [12:14, 12:17] [xLgUmmygR2I; Step 4: offer, line 64]
+- claim (opinion): Jayden Leilua says: Main claim: good infrastructure and a good list do not convert if the copy misses the prospect's pain. [00:06, 00:09] [t2G1N1pS_dY; Position, line 11]
+- example: Framework A: Clean offer, no pain, Stop missed calls each week without hiring; worth a quick look? [10:37, 10:41] [t2G1N1pS_dY; Step 4: write the copy, line 45]
+- example: Framework B: Pain question, then the offer, How many calls go to voicemail while you are in an attic? [10:53, 10:58] [t2G1N1pS_dY; Step 4: write the copy, line 46]
+- example: Framework C: The same pain in three variations, None read out [11:27] [t2G1N1pS_dY; Step 4: write the copy, line 47]
+- claim (explanation): Jayden Leilua says: Aim: the prospect should feel that you understand their world. [11:14] [t2G1N1pS_dY; Step 4: write the copy, line 49]
+- claim (result): Jayden Leilua says: Claim: the process gives winning copy every time. This conflicts with his advice to test because nobody knows what works. [11:54, 10:28] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Step 4: write the copy, line 51]
+- tool: His cold email copy grader skill grades cold email copy and is built on every campaign his agency ran in the past year. [00:03:25, 00:03:29] [RLHzU2_Xl5g; His repository: cold outbound skills, line 43]
+- claim (method): Eric Nowoslawski says: The copy grader was trained by having Claude predict a campaign's success from job titles and copy, check the real result and adjust its guesses, which he says ran more than a thousand times, so that it now knows what makes a campaign succeed. [00:03:31, 00:03:35, 00:03:41, 00:03:45, 00:03:48] [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
+- claim (product): Hlib Storchak says: Clay in Claude can draft email copy after detailed account research, which he calls amazing [02:14, 02:16, 02:19] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
+- example: The email opener says the company added 17 or more sales and GTM roles in July and calls it aggressive scaling, which he rates as not a very good line [06:05, 06:08, 06:10, 06:12, 06:15] [ko1iHUuk3vA; The email Claude wrote, line 68]
+- example: The email's poke-the-bear question asks how they are ramping the new hires on cold calling, which he rates as very good [06:17, 06:19, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 69]
+- example: The email's problem line says new hires take time to reach the expected level and uneven call quality can use up prospect lists fast, which he rates as pretty good [06:21, 06:25, 06:26, 06:28] [ko1iHUuk3vA; The email Claude wrote, line 70]
+- example: The email's offer is a cold calling training tool that helps reps get ready to call sooner using AI practice and feedback [06:30, 06:32, 06:34] [ko1iHUuk3vA; The email Claude wrote, line 71]
+- example: The email's call to action offers a free trial with the new cohort and asks if it is worth a look, which he calls a nice soft pitch [06:36, 06:37, 06:39, 07:02, 07:06] [ko1iHUuk3vA; The email Claude wrote, line 72]
+- claim (opinion): Hlib Storchak says: He praises how the email lays out the consequences the CEO might face when hiring more people [06:55, 06:57, 07:00] [ko1iHUuk3vA; The email Claude wrote, line 75]
+- claim (advice): Christian Bonnier, Daniel says: Christian says to write the email sequence while the list is being built [06:47, 06:49] [N_HAfuyMlpM; Step 3: email copy, line 96]
+- claim (method): Christian Bonnier, Daniel says: Daniel's email plan is what they do, maybe a case study, then an offer of a free month of content before a call [07:34, 07:36, 07:41] [N_HAfuyMlpM; Step 3: email copy, line 103]
+- claim (method): Christian Bonnier, Daniel says: Christian sets the call to action text as a four-video YouTube series already outlined for you [08:01, 08:04, 08:05] [N_HAfuyMlpM; Step 3: email copy, line 106]
+- claim (advice): Christian Bonnier, Daniel says: Christian says to put just YouTube videos posted for you as the industry language, as no special industry language is needed for YouTube [08:11, 08:13, 08:15, 08:16, 08:17] [N_HAfuyMlpM; Step 3: email copy, line 107]
+- claim (unknown): Christian Bonnier, Daniel says: Christian says writing an email sequence by hand takes 15 to 30 minutes or more, 20 minutes for him as an expert and longer for a beginner [08:39, 08:42, 08:44, 08:46] [N_HAfuyMlpM; Step 3: email copy, line 113]
+- example: Email variant 1 opens by asking if they post on YouTube, then says the agency posts one video a week for them [08:50, 08:52] [N_HAfuyMlpM; Step 3: email copy, line 115]
+- claim (method): Christian Bonnier, Daniel says: Christian edits the copy to say a four-video series was outlined with ideas and scripts [08:55] [N_HAfuyMlpM; Step 3: email copy, line 116]
+- claim (opinion): Christian Bonnier, Daniel says: Christian would drop thumbnails from the copy as unnecessary [08:57, 08:58] [N_HAfuyMlpM; Step 3: email copy, line 117]
+- claim (result): Christian Bonnier, Daniel says: Daniel says his agency does send thumbnails and people love them [09:00, 09:02] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 118]
+- claim (advice): Christian Bonnier, Daniel says: Christian's tip is to copy the body of your favourite email into variant 2 rather than starting over [09:30, 09:32, 09:34] [N_HAfuyMlpM; Step 3: email copy, line 123]
+- example: The agency name YouTube to Clients was inserted into the copy, name not checked [09:43, 09:44] [N_HAfuyMlpM; Step 3: email copy, line 124]
+- claim (product): Tim Yakubson says: Apollo's Add test sets up an A/B test of two copy versions to find the better one. [26:27, 26:32, 26:39] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 5: sequences, line 143]
+- claim (product): Tim Yakubson says: Apollo's Check email, Analyze email flags spammy words such as free, buy now and the dollar sign. [26:43, 26:49, 26:56] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 5: sequences, line 144]
+- claim (result): Alan D'Souza and Abhishek says: He sees much better results from a strong offer and strong copy, not AI written, sent to a relevant audience; his method is spintax plus strong copy and a strong offer. [00:13:28, 00:13:32, 00:13:34, 00:13:37] [EWSGECVxbCc; AI agents sending email, line 111]
 
 ## Sending infrastructure
 
-Sources: 7
+Sources: 8
 Also called: inboxes and domains, infrastructure providers, daily sending limits, tenant limits, sending volume per mailbox, Sending limits, domain life, domain burnout, Domain lifespan
 
 Links:
@@ -491,6 +501,7 @@ Links:
 - shapes: Cold email deliverability. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
 - shapes: Cold email deliverability. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
 - shapes: Cold email deliverability. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
+- shapes: Cold email deliverability. He says his emails reached the inbox once he put infrastructure first. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 48]
 - comes before: Email sequencers. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
 - includes: Email warm-up. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
 - comes before: Email warm-up. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
@@ -564,10 +575,21 @@ Items:
 - example: Zapmail user number 10, who sends in the corporate gifting space, has had mailboxes active since Zapmail's first day in 2024; the domains have delivered well for over two years, and deliverability has risen over time, with results still improving. [00:11:28, 00:11:33, 00:11:36, 00:11:41, 00:11:43, 00:11:45, 00:11:47, 00:11:53, 00:11:55, 00:11:57] Sells: Zapmail (own-offer). [EWSGECVxbCc; Domain life, line 100]
 - claim (explanation): Alan D'Souza and Abhishek says: Mailbox scraping by infrastructure providers is a real concern, seen very recently though it has gone on for some time: certain providers enter users' mailboxes and scrape warm-up pools and mailing lists for their own growth and other gains. It has taken a toll on the industry and on customers. [00:18:27, 00:18:30, 00:18:34, 00:18:35, 00:18:40, 00:18:46, 00:18:49, 00:18:52, 00:19:27, 00:19:31, 00:19:32] [EWSGECVxbCc; Mailbox data security, line 143]
 - claim (product): Alan D'Souza and Abhishek says: Zapmail customers never need to worry about mailbox scraping. [00:19:36, 00:19:38, 00:19:40] Sells: Zapmail (own-offer). [EWSGECVxbCc; Mailbox data security, line 152]
+- claim (explanation): Austin Schneider says: Many senders skip deliverability infrastructure because it is slow and technical, and cold email beginners want to start sending as fast as they can. [02:19] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 40]
+- claim (advice): Austin Schneider says: Build the sending foundation first rather than aiming to get emails out, since rushing to send ruins deliverability and nothing reaches the inbox. His story: blasting one message from his work email sent everything to spam, and reply rates rose and emails reached the inbox once he put infrastructure first. [02:19, 02:49, 03:07, 03:26] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 45]
+- claim (explanation): Austin Schneider says: Gmail requires SPF, DKIM and DMARC authentication, and spam complaint rates under 0.1 percent. [02:19, 02:49] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 43]
+- claim (advice): Austin Schneider says: Rule of thumb: set up one domain with five email accounts, each sending around 30 to 40 emails a day, sometimes up to 50, which gives about 250 emails a day at most. He sends about 30 emails per email account; that sentence is cut off in the captions. [02:49, 03:07, 03:26, 03:46] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 46]
+- claim (advice): Austin Schneider says: Make sure the technical email setup is right. [03:46] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 52]
+- claim (advice): Austin Schneider says: Use inbox rotation across sending accounts. [03:46] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 53]
+- tool: In Instantly, click add new, then the done-for-you email setup (name not checked): type your domain and it suggests similar domains to buy, he picks two domains and clicks next, it fills in five email accounts per domain, and after placing the order the accounts appear in your email accounts list. [03:59, 04:27, 04:55] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 60]
+- example: His Instantly example cost: 30 a year for two domains and 50 a month for ten Google accounts; currency not stated. [04:27] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 66]
+- claim (advice): Austin Schneider says: Daily sending volume is set in Instantly's settings; he suggests starting at about 30 a day. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 68]
+- claim (product): Austin Schneider says: Instantly shows a health score, warm-ups sent and emails sent per domain. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 70]
+- claim (product): Austin Schneider says: Instantly rotates sending across all loaded accounts to protect reputation. [13:37, 14:06] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 151]
 
 ## Cold email results
 
-Sources: 6
+Sources: 7
 Also called: cold email benchmarks, meeting booked rate, Outbound results
 
 Links:
@@ -575,6 +597,7 @@ Links:
 - link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
 - link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
 - is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
+- is shaped by: Market segmentation. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
 - shapes: Offer testing. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
 - shapes: Offer testing. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
 - link not explained: Offer testing. [t2G1N1pS_dY]
@@ -597,10 +620,12 @@ Items:
 - claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the gain from 1% to 6% came from enrichment or from tuning copy and sequences. [07:47, 07:50, 07:54] [xcmKswWJSY0; Questions, line 107]
 - claim (explanation): Tom Bonagura (audience members ask questions) says: Team and list size stayed the same during the rise in meeting booked rate, and copy has not changed once since the rise from 1% to 6%. [08:02, 08:04, 08:06, 08:08, 08:10] [xcmKswWJSY0; Questions, line 108]
 - claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot launched on Tuesday August 11 and by Wednesday had fixed everything, which Eric says doubled the customer's reply rate [00:30:42, 00:31:01, 00:31:03] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 139]
+- claim (result): Austin Schneider says: Top Instantly users get 5 to 10 percent reply rates with this system, against 1 to 5 percent for most senders, and they book hundreds of demos for their business or agency. [00:00] Sells: Instantly (own-offer). [h8u840Wm-BI; Position, line 12]
+- claim (result): Austin Schneider says: Cold email reply rates fell 1 percent from 2023 to 2024, and the current average cold email reply rate is 1 to 5 percent. [00:58] [h8u840Wm-BI; Why the old way stopped working, line 27]
 
 ## Personalization
 
-Sources: 6
+Sources: 7
 Also called: custom fields
 
 Links:
@@ -632,22 +657,32 @@ Items:
 - claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Her reps want material that feels custom-made for the prospect, which risks off-brand messaging. [50:08, 50:16] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 224]
 - example: A startup had people such as product marketers personalise a one-pager template per company on a rep's request, with plans to move it to AI. [50:24, 50:37, 50:45, 50:47] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 225]
 - claim (prediction): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He expects a template that reads the Salesforce deal and the prospect's website and tailors itself. [50:57, 51:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 226]
+- claim (opinion): Austin Schneider says: He rejects the objection that narrow lists bring fewer replies and personal lines take forever. [06:36, 06:55] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 85]
+- tool: To write emails with AI in Instantly, click add a column, then use AI. He outputs the AI email to a new column and picks Claude as the model, generates test output to get a personalized email, and clicks generate to build the whole AI-written campaign. [07:37, 08:06, 08:41] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 103]
+- claim (advice): Austin Schneider says: Write an AI prompt that draws on the lead's headline, summary and company website, and give the AI-written email a template and clear direction. Data the AI prompt can use: company, industry, website, LinkedIn headline, email, employer and location. [07:37, 11:50, 12:13] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 104]
+- claim (advice): Austin Schneider says: Relevance in AI-written cold emails comes from the prompt; test and rewrite the AI prompt several times to raise relevance. [08:18, 11:50] [h8u840Wm-BI; Writing at scale with AI, line 109]
 
 ## Cold email deliverability
 
-Sources: 5
+Sources: 6
 Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
 
 Links:
 - is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
 - is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
+- is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
 - is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
 - is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
 - is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- is shaped by: Email warm-up. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
+- is shaped by: Follow-up strategy. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
+- is shaped by: Market segmentation. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
+- is shaped by: Offer creation. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
 - is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
 - is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
 - is shaped by: Sending infrastructure. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
 - is shaped by: Sending infrastructure. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
+- is shaped by: Sending infrastructure. He says his emails reached the inbox once he put infrastructure first. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 48]
 
 Items:
 - claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
@@ -667,10 +702,15 @@ Items:
 - claim (explanation): Alan D'Souza and Abhishek says: SURBL is a minor blacklist that hits delivery to secure gateways such as Mimecast and Proofpoint; it targets patterns like main domain abc.com with sending domains such as try abc, get abc and abc hq. Its 4 signals are signal 1, similar domain names; signal 2, domains forwarding to the same location; signal 3, domains registered at the same or similar timestamps; and signal 4, domains registered at the same registrar, and when all 4 match they try to blacklist the domains and go after the practice. [00:15:37, 00:15:47, 00:15:51, 00:16:04, 00:16:08, 00:16:34, 00:16:35, 00:16:37, 00:16:39, 00:16:41, 00:16:43, 00:16:45, 00:16:48] [EWSGECVxbCc; Blacklists, line 124]
 - claim (explanation): Alan D'Souza and Abhishek says: Heatwave is a very recent blacklist that began in early September and aims at outbound practices by listing them. [00:16:56, 00:16:59, 00:17:01, 00:17:06, 00:17:08] [EWSGECVxbCc; Blacklists, line 135]
 - claim (opinion): Alan D'Souza and Abhishek says: With good practice, the right infrastructure and the right sequencer, there is nothing to worry about from blacklists. [00:17:45, 00:17:47, 00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Blacklists, line 140]
+- claim (explanation): Austin Schneider says: In 2024 Gmail and Yahoo brought in AI spam filters that spot mass campaign patterns, not only keywords, by looking at sender behaviour, engagement rates and campaign structure. Microsoft brought in the same kind of AI spam filtering in 2025. [00:29, 00:58] [h8u840Wm-BI; Why the old way stopped working, line 24]
+- claim (result): Austin Schneider says: Inbox placement for bulk senders fell 10 to 27 percent in Q1 2025 against Q1 2024. [00:58, 01:18] [h8u840Wm-BI; Why the old way stopped working, line 29]
+- claim (explanation): Austin Schneider says: Gmail and other providers now weigh engagement quality, not only sender reputation, and the engagement signals they measure are positive replies and clicks. [01:30] [h8u840Wm-BI; Why the old way stopped working, line 30]
+- claim (explanation): Austin Schneider says: Low engagement on cold emails hurts future deliverability. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 32]
+- claim (explanation): Austin Schneider says: Spray and pray cold email with only a personalized first line gets marked as spam and deleted, which costs reputation and deliverability and brings no replies. [01:49, 02:06] [h8u840Wm-BI; Why the old way stopped working, line 35]
 
 ## Data enrichment
 
-Sources: 5
+Sources: 6
 Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers
 
 Links:
@@ -704,16 +744,18 @@ Items:
 - claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, one respondent has five or more data providers and most use two to four. [00:40:30, 00:40:37] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 153]
 - claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: One data provider is usually not enough because of coverage gaps and correctness issues. [00:40:44, 00:40:48] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 154]
 - claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: No one in the poll answered that they use no data provider. [00:41:03] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 155]
+- claim (product): Austin Schneider says: In Instantly, click find emails to enrich each lead profile. The enrichment pulls the LinkedIn profile, headline and summary, and also verifies the email so it reaches the inbox. [07:24, 07:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Building the list in Instantly, line 98]
 
 ## Email warm-up
 
-Sources: 5
+Sources: 6
 Also called: inbox warming
 
 Links:
 - shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
 - shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
 - shapes: Cold email deliverability. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- shapes: Cold email deliverability. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
 - link not explained: Email sequencers. [xmaYkKmE0aM]
 - is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
 - is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
@@ -730,14 +772,20 @@ Items:
 - claim (advice): Tim Yakubson says: When the deliverability column reaches 100%, switch the mailbox toggle to inbox ramp up, the point where cold outreach can begin. [08:26, 08:28, 08:35, 08:39, 08:41] [9ZgJyU9OCx0; Part 1: email deliverability, line 55]
 - claim (advice): Tim Yakubson says: Start ramp up at 10 emails per day per inbox, up to 2 per hour. [08:52, 08:56, 08:59] [9ZgJyU9OCx0; Part 1: email deliverability, line 57]
 - claim (advice): Tim Yakubson says: Warm inboxes for at least 2 weeks before sending cold email. [10:04, 10:05] [9ZgJyU9OCx0; Part 1: email deliverability, line 63]
+- claim (advice): Austin Schneider says: Warm up new email accounts before sending; do not start the day after buying. Warm-up builds sender reputation so mail lands in the inbox. [03:46, 03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 54]
+- claim (product): Austin Schneider says: Instantly runs warm-up automatically to keep sender reputation high and does the rest of the technical email setup for you. [04:55, 05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 67]
+- claim (product): Austin Schneider says: You can connect existing email accounts to Instantly and it warms them up, or you can buy pre-warmed email accounts in Instantly. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 72]
+- claim (advice): Austin Schneider says: Allow two weeks of warm-up and wait for a 100 percent health score before sending. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 74]
 
 ## Market segmentation
 
-Sources: 5
+Sources: 6
 Also called: niching a campaign
 
 Links:
 - shapes: Cold email copy. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
+- shapes: Cold email deliverability. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
+- shapes: Cold email results. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
 - shapes: Data enrichment. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
 - shapes: List building. The segments set how the lead search is split into campaigns. [xmaYkKmE0aM; Step 2: lead list, line 50]
 - shapes: List building. The target of coaches and consultants at $30,000 a month cannot be filtered directly, so the list filters only get as close as they can. [N_HAfuyMlpM; Step 2: lead list, line 56]
@@ -760,16 +808,21 @@ Items:
 - claim (advice): Alan D'Souza and Abhishek says: Start from what is relevant to the outcome you need instead of spray and pray. [00:13:42, 00:13:45, 00:13:49] [EWSGECVxbCc; AI agents sending email, line 113]
 - claim (prediction): Alan D'Souza and Abhishek says: Audience relevance and the right offer will matter far more than mass sending and hoping for replies. [00:15:10, 00:15:16, 00:15:22] [EWSGECVxbCc; What comes next, line 120]
 - claim (prediction): Alan D'Souza and Abhishek says: Spray and pray is over; relevance and offer will be key. [00:15:24, 00:15:26] [EWSGECVxbCc; What comes next, line 121]
+- claim (opinion): Austin Schneider says: He says many people still get campaign targeting wrong. [05:31] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 77]
+- claim (result): Austin Schneider says: Campaigns under 50 recipients get 5.8 percent replies, against 2.1 percent for campaigns over 1,000, a gap he calls almost threefold and credits to relevance, not personalization. [05:31, 05:51] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
+- claim (explanation): Austin Schneider says: He is not saying cold email lists should be only 50 people, but smaller lists usually allow more relevant, more personalized emails. Instead of one email to 10,000 agency CEOs, find narrower angles for specific lists. [05:51, 06:15] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 81]
+- claim (explanation): Austin Schneider says: More specific campaigns lead to more replies, which lifts deliverability and booked calls. [06:15, 06:36] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
 
 ## Offer creation
 
-Sources: 4
+Sources: 5
 
 Links:
 - shapes: Cold email copy. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
 - shapes: Cold email copy. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
 - shapes: Cold email copy. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
 - shapes: Cold email copy. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
+- shapes: Cold email deliverability. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
 - comes before: Offer testing. The first offer rarely wins, so several are written and then tested. [xmaYkKmE0aM; Step 3: offer, line 64]
 - comes before: Offer testing. At least two offers are made, then run side by side. [xLgUmmygR2I; Step 4: offer, line 59]
 - link not explained: Offer testing. [t2G1N1pS_dY]
@@ -793,6 +846,28 @@ Items:
 - claim (advice): Christian Bonnier, Daniel says: A speaker has heard from experienced cold emailers that a strong guarantee helps [08:20, 08:21, 08:22] [N_HAfuyMlpM; Step 3: email copy, line 109]
 - claim (product): Christian Bonnier, Daniel says: Daniel says his agency can guarantee at least five booked calls a month [08:30, 08:32, 08:34] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 110]
 - claim (advice): Christian Bonnier, Daniel says: Christian says to use the five booked calls guarantee in the emails [08:35] [N_HAfuyMlpM; Step 3: email copy, line 111]
+- claim (advice): Austin Schneider says: The cold email must solve a problem and get a yes, since engagement drives deliverability. The offer must be worth something to the recipient and solve the prospect's problem with a real action. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 115]
+- claim (advice): Austin Schneider says: Give away the first step of your service in the cold email, if it fits; he gives away free something he usually does for clients. Examples: an SEO agency offers to optimize the prospect's Google profile for free, a cold email company sends 100 leads and a sample email sequence, or email templates. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 117]
+- claim (opinion): Austin Schneider says: Finding a free offer takes some creativity. [08:41] [h8u840Wm-BI; The offer, line 122]
+- claim (opinion): Austin Schneider says: Asking for a call or sending a Loom video is not a valuable offer in 2026. [08:41] [h8u840Wm-BI; The offer, line 123]
+
+## Choosing an AI model for writing
+
+Sources: 4
+
+Links:
+- is part of: AI assistants in outbound. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
+- is part of: AI assistants in outbound. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- shapes: Cold email copy. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
+- shapes: Cold email copy. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+
+Items:
+- tool: Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54] [xmaYkKmE0aM; Step 4: copy, line 71]
+- claim (product): Jayden Leilua says: Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16] [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Other AI tools produced writing full of em dashes that took longer to fix than to write herself [00:09:14, 00:09:24] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 43]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Composer 2.5 is the most overlooked model for GTM, given its speed and cost [00:25:42] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 112]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Writing customer emails does not need frontier intelligence if skill files back the model [00:25:51, 00:25:57] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 113]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
 
 ## Offer testing
 
@@ -893,24 +968,6 @@ Items:
 - claim (product): Tim Yakubson says: Apollo's website visitors feature captures contact details of site visitors who never fill a form. [29:58, 30:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 161]
 - claim (advice): Tim Yakubson says: Set up Apollo website visitors via Inbound, Website visitors, Add website, paste the domain (his example is unlockclay.com), Save, then paste one Apollo code snippet onto the site; visitors then appear in the Website visitors tab. [30:12, 30:18, 30:23, 30:28, 30:39, 30:44, 30:52] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 162]
 
-## Choosing an AI model for writing
-
-Sources: 3
-
-Links:
-- is part of: AI assistants in outbound. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
-- is part of: AI assistants in outbound. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-- shapes: Cold email copy. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
-- shapes: Cold email copy. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-
-Items:
-- tool: Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54] [xmaYkKmE0aM; Step 4: copy, line 71]
-- claim (product): Jayden Leilua says: Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16] [t2G1N1pS_dY; Step 4: write the copy, line 39]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Other AI tools produced writing full of em dashes that took longer to fix than to write herself [00:09:14, 00:09:24] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 43]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Composer 2.5 is the most overlooked model for GTM, given its speed and cost [00:25:42] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 112]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Writing customer emails does not need frontier intelligence if skill files back the model [00:25:51, 00:25:57] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 113]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
-
 ## Cold email versus cold calling and ads
 
 Sources: 3
@@ -924,6 +981,39 @@ Items:
 - claim (opinion): Jayden Leilua says: Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 18]
 - claim (opinion): Jayden Leilua says: Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 11]
 - claim (opinion): Alan D'Souza and Abhishek says: Email has delivered the best outcomes for the longest time, and he has never seen a channel beat it at scale. [00:14:43, 00:14:55, 00:15:01] [EWSGECVxbCc; What comes next, line 118]
+
+## Email verification
+
+Sources: 3
+Also called: list verification, email checks
+
+Links:
+- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
+- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
+- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+
+Items:
+- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
+- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
+- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+
+## Is cold email dead
+
+Sources: 3
+Also called: cold email still works, is outbound dead
+
+Links:
+- is backed by: Cold email results. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
+- is backed by: Cold email versus cold calling and ads. Lower cost per customer than ads is one of his reasons that it still works. [xmaYkKmE0aM; Position and results, line 18]
+
+Items:
+- claim (opinion): Jayden Leilua says: Main claim: cold email is not dead; he calls it one of the best client sources in 2026. [16:03, 16:28] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 11]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: LinkedIn declares everything dead, but the session does not claim that outbound is dead. [00:00:17, 00:00:20] [F1U-YNM3zoA; Position, line 11]
+- claim (result): Austin Schneider says: The old cold email method stopped working in 2026, and a new method is needed to book calls. [00:00] [h8u840Wm-BI; Position, line 11]
+- claim (method): Austin Schneider says: He names the new approach "engagement first outreach" and calls it a basic change in how providers judge emails and in what works for cold emailers. It has three pillars: deliverability infrastructure, micro-targeted value campaigns, and the two touch rule. [01:18, 01:30, 02:19, 05:31, 09:10] [h8u840Wm-BI; Position, line 14]
+- claim (explanation): Austin Schneider says: He dates the old high-volume cold email method to 2022 and 2023. It sent 10,000 emails a month, used light personalization such as job title, ran a seven-step sequence with many follow-ups, and scaled sending as fast as possible. [00:29] [h8u840Wm-BI; Why the old way stopped working, line 23]
+- claim (explanation): Austin Schneider says: Recipients of cold email are growing more aware, and CEOs get hundreds of emails a day. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 33]
+- claim (advice): Austin Schneider says: Cold email senders must adapt to both the technical changes and the market. [02:06, 02:19] [h8u840Wm-BI; Why the old way stopped working, line 37]
 
 ## Pain research
 
@@ -960,6 +1050,30 @@ Items:
 - example: Example: competing on price against 17 others. [06:46] [t2G1N1pS_dY; Step 2: choose the problem, line 30]
 - example: Data gap: Claude reported a nearly full disk, so the pains came from the first 192 items only; he went on. [07:47, 07:59] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 34]
 - claim (method): Jayden Leilua says: He uses the same research for new clients in fields he does not know. [11:47] [t2G1N1pS_dY; Step 4: write the copy, line 50]
+
+## Reply handling
+
+Sources: 3
+Also called: booking calls from replies
+
+Links:
+- shapes: Cold email results. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
+- shapes: Cold email results. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17] [xmaYkKmE0aM; Step 5: replies, line 82]
+- claim (method): Jayden Leilua says: Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53] [xmaYkKmE0aM; Step 5: replies, line 83]
+- example: Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41] [xmaYkKmE0aM; Step 5: replies, line 84]
+- claim (result): Jayden Leilua says: Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58] [xmaYkKmE0aM; Step 5: replies, line 85]
+- claim (explanation): Jayden Leilua says: Reason: a prospect who just replied is still in their inbox. [15:12] [xmaYkKmE0aM; Step 5: replies, line 86]
+- tool: Christian says replies arrive in the ListKit master inbox [11:00, 11:02] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 140]
+- tool: The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11] [N_HAfuyMlpM; Replies, line 141]
+- tool: Replies can be forwarded to the main inbox [11:12, 11:14] [N_HAfuyMlpM; Replies, line 143]
+- claim (advice): Christian Bonnier, Daniel says: Christian advises replying from inside the master inbox, as it is easier [11:14, 11:16, 11:17] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 144]
+- tool: Replies sent from the master inbox can include links, pictures and Loom videos [11:17, 11:19] [N_HAfuyMlpM; Replies, line 145]
+- claim (advice): Christian Bonnier, Daniel says: Christian strongly advises adding a thumbnail of the Loom video in replies [11:21] [N_HAfuyMlpM; Replies, line 146]
+- claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
+- tool: Replies land in Instantly's Unibox, where they can be answered and leads organized (name not checked). [14:06, 14:16] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 152]
 
 ## Account research
 
@@ -1011,19 +1125,24 @@ Items:
 - claim (result): Eric Nowoslawski says: For one customer, auto research is starting to beat human-written campaigns. [00:11:33, 00:11:34] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 111]
 - claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
 
-## Email verification
+## Cold email workload
 
 Sources: 2
-Also called: list verification, email checks
+Also called: time to run cold email, cold email setup time
 
 Links:
-- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
-- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- link not explained: Email sequencers. [N_HAfuyMlpM]
 
 Items:
-- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
-- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
-- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- claim (product): Christian Bonnier, Daniel says: Christian aims to build a full campaign from scratch in 15 to 20 minutes, covering inboxes, leads, verification, copy, settings and launch [00:07, 00:13, 00:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 12]
+- claim (result): Christian Bonnier, Daniel says: Christian says they went from complete beginner to a set-up campaign in 16 minutes, though domains and inboxes were set up first [09:49, 09:52, 09:55] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 17]
+- claim (product): Christian Bonnier, Daniel says: Christian says ListKit removes the work of setting everything up yourself and makes launching very simple, so any beginner agency owner or B2B company can launch a campaign this way [10:22, 10:26, 10:29, 10:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 18]
+- claim (opinion): Christian Bonnier, Daniel says: Christian says the learning curve around cold email is gone [12:13, 12:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 20]
+- claim (unknown): Christian Bonnier, Daniel says: Christian says the time needed is 10 to 15 minutes of setup, then 10 minutes a day answering replies [12:20, 12:22, 12:24] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 21]
+- claim (advice): Christian Bonnier, Daniel says: Christian advises launching a new campaign once a week or once every two weeks [12:27, 12:29] [N_HAfuyMlpM; Position, line 22]
+- claim (opinion): Austin Schneider says: He found the email infrastructure setup process daunting at first and once hired a team to do it because it took so long. [03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 56]
+- claim (product): Austin Schneider says: He says Instantly's done-for-you setup saves him a lot of time and hassle. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 71]
+- claim (product): Austin Schneider says: He frames AI writing as avoiding writing 25 personal emails by hand. [07:37, 08:18] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 112]
 
 ## GTM engineering
 
@@ -1050,42 +1169,6 @@ Items:
 - example: For an accessibility and ADA compliance client they built 5,000 custom pages, each a full accessibility audit of a website [00:29:51, 00:29:56, 00:30:01] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 2, custom audits, line 143]
 - claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each audit page lists the problems, screenshots where they are and shows how to fix the code [00:30:04, 00:30:09, 00:30:11] [DtiKujg-gfc; Eric: use case 2, custom audits, line 144]
 - tool: Grok Build in the CLI did the audit work and Grok Bot orchestrated it [00:30:14, 00:30:16] [DtiKujg-gfc; Eric: use case 2, custom audits, line 145]
-
-## Is cold email dead
-
-Sources: 2
-Also called: cold email still works, is outbound dead
-
-Links:
-- is backed by: Cold email results. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
-- is backed by: Cold email versus cold calling and ads. Lower cost per customer than ads is one of his reasons that it still works. [xmaYkKmE0aM; Position and results, line 18]
-
-Items:
-- claim (opinion): Jayden Leilua says: Main claim: cold email is not dead; he calls it one of the best client sources in 2026. [16:03, 16:28] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 11]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: LinkedIn declares everything dead, but the session does not claim that outbound is dead. [00:00:17, 00:00:20] [F1U-YNM3zoA; Position, line 11]
-
-## Reply handling
-
-Sources: 2
-Also called: booking calls from replies
-
-Links:
-- shapes: Cold email results. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
-- shapes: Cold email results. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17] [xmaYkKmE0aM; Step 5: replies, line 82]
-- claim (method): Jayden Leilua says: Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53] [xmaYkKmE0aM; Step 5: replies, line 83]
-- example: Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41] [xmaYkKmE0aM; Step 5: replies, line 84]
-- claim (result): Jayden Leilua says: Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58] [xmaYkKmE0aM; Step 5: replies, line 85]
-- claim (explanation): Jayden Leilua says: Reason: a prospect who just replied is still in their inbox. [15:12] [xmaYkKmE0aM; Step 5: replies, line 86]
-- tool: Christian says replies arrive in the ListKit master inbox [11:00, 11:02] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 140]
-- tool: The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11] [N_HAfuyMlpM; Replies, line 141]
-- tool: Replies can be forwarded to the main inbox [11:12, 11:14] [N_HAfuyMlpM; Replies, line 143]
-- claim (advice): Christian Bonnier, Daniel says: Christian advises replying from inside the master inbox, as it is easier [11:14, 11:16, 11:17] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 144]
-- tool: Replies sent from the master inbox can include links, pictures and Loom videos [11:17, 11:19] [N_HAfuyMlpM; Replies, line 145]
-- claim (advice): Christian Bonnier, Daniel says: Christian strongly advises adding a thumbnail of the Loom video in replies [11:21] [N_HAfuyMlpM; Replies, line 146]
-- claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
 
 ## Account management
 
@@ -1144,22 +1227,6 @@ Also called: phone prospecting, dialers
 - claim (product): Tim Yakubson says: Apollo's record call toggle gives an MP3 recording, and Apollo logs a call transcript automatically under the prospect. [29:18, 29:22, 29:26, 29:30] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 6: cold calling, line 156]
 - claim (product): Tim Yakubson says: Apollo recently released a power dialer and parallel dialer, not shown because his demo account would need upgrading. [29:34, 29:38, 29:44] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 6: cold calling, line 158]
 
-## Cold email workload
-
-Sources: 1
-Also called: time to run cold email, cold email setup time
-
-Links:
-- link not explained: Email sequencers. [N_HAfuyMlpM]
-
-Items:
-- claim (product): Christian Bonnier, Daniel says: Christian aims to build a full campaign from scratch in 15 to 20 minutes, covering inboxes, leads, verification, copy, settings and launch [00:07, 00:13, 00:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 12]
-- claim (result): Christian Bonnier, Daniel says: Christian says they went from complete beginner to a set-up campaign in 16 minutes, though domains and inboxes were set up first [09:49, 09:52, 09:55] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 17]
-- claim (product): Christian Bonnier, Daniel says: Christian says ListKit removes the work of setting everything up yourself and makes launching very simple, so any beginner agency owner or B2B company can launch a campaign this way [10:22, 10:26, 10:29, 10:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 18]
-- claim (opinion): Christian Bonnier, Daniel says: Christian says the learning curve around cold email is gone [12:13, 12:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 20]
-- claim (unknown): Christian Bonnier, Daniel says: Christian says the time needed is 10 to 15 minutes of setup, then 10 minutes a day answering replies [12:20, 12:22, 12:24] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 21]
-- claim (advice): Christian Bonnier, Daniel says: Christian advises launching a new campaign once a week or once every two weeks [12:27, 12:29] [N_HAfuyMlpM; Position, line 22]
-
 ## Contact data quality
 
 Sources: 1
@@ -1214,6 +1281,22 @@ Also called: internal benchmarks, tool adoption
 - claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: For any new tool Eric asks what he uses now, what has changed and whether it solves a current problem [00:41:39, 00:41:44, 00:41:46] [DtiKujg-gfc; Eric: choosing new tools, line 220]
 - claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: They pay for everything and were already on the Cursor team plan, so trying Grok Bot was easy [00:41:29, 00:41:33] [DtiKujg-gfc; Eric: choosing new tools, line 221]
 - example: After adding 1,500 leads and deleting 9,000, Codex kept stopping until pushed several times, which Grok Bot does not do [00:43:51, 00:43:54, 00:44:09, 00:44:13] [DtiKujg-gfc; Eric: choosing new tools, line 222]
+
+## Follow-up strategy
+
+Sources: 1
+Also called: follow-up count, number of follow-ups, sequence length, two touch rule
+
+Links:
+- shapes: Cold email deliverability. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
+
+Items:
+- claim (advice): Austin Schneider says: Two touch rule: send one first email, one follow-up, then move on. [09:10] [h8u840Wm-BI; Pillar 3: the two touch rule, line 129]
+- claim (result): Austin Schneider says: He calls himself data driven in answering the usual many-follow-ups advice: the first follow-up matters most and lifts replies by 49 (unit not stated, likely percent), a third email now gets 20 fewer responses (unit not stated) against a 9 percent lift in 2023, and response rates fall 55 percent by the fourth follow-up. [09:10, 09:35] [h8u840Wm-BI; Pillar 3: the two touch rule, line 130]
+- claim (explanation): Austin Schneider says: The old seven-step sequence now hurts senders: more follow-up emails teach spam filters you are a bulk sender, hurting deliverability and setup, and long sequences leave you with a poor view of your email service and providers. [09:35, 09:55] [h8u840Wm-BI; Pillar 3: the two touch rule, line 134]
+- claim (explanation): Austin Schneider says: No reply after email two or three means the prospect is not interested. [09:55, 10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 137]
+- claim (explanation): Austin Schneider says: The first email creates interest; the follow-up only bumps it. [10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 138]
+- claim (advice): Austin Schneider says: Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32] [h8u840Wm-BI; Pillar 3: the two touch rule, line 139]
 
 ## Growing a software company
 
@@ -1613,6 +1696,7 @@ Also called: workflows, tool integrations, Zapier
 - N_HAfuyMlpM: Watch Me Build a $200,000 Cold Email System for a Stranger in 30 minutes, Christian Bonnier, Daniel. https://www.youtube.com/watch?v=N_HAfuyMlpM
 - RLHzU2_Xl5g: Claude Code Just Changed Lead Generation Forever (Tutorial + Use Cases), Eric Nowoslawski. https://www.youtube.com/watch?v=RLHzU2_Xl5g
 - Wnwr4UOdpjQ: What Great B2B Product Marketing Looks Like: Positioning, Launches & Metrics, Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland. https://www.youtube.com/watch?v=Wnwr4UOdpjQ
+- h8u840Wm-BI: The New Way of Cold Emailing in 2026, Austin Schneider. https://www.youtube.com/watch?v=h8u840Wm-BI
 - ko1iHUuk3vA: You Can Now Use Clay INSIDE Claude (Full Demo), Hlib Storchak. https://www.youtube.com/watch?v=ko1iHUuk3vA
 - paF4J941uqg: GTM Engineering with Claude Code Crash Course, Cody Schneider. https://www.youtube.com/watch?v=paF4J941uqg
 - t2G1N1pS_dY: How To Write Copy So Good it Feels Illegal (with claude code), Jayden Leilua. https://www.youtube.com/watch?v=t2G1N1pS_dY

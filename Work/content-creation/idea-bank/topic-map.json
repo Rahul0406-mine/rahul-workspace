@@ -338,6 +338,24 @@
      "where": "Side topics, line 156"
     }
    }
+  },
+  "h8u840Wm-BI": {
+   "title": "The New Way of Cold Emailing in 2026",
+   "speaker": "Austin Schneider",
+   "file": "Work/condensed/the-new-way-of-cold-emailing-in-2026.md",
+   "link": "https://www.youtube.com/watch?v=h8u840Wm-BI",
+   "interests": {
+    "Instantly": {
+     "kind": "own-offer",
+     "seen_in": "h8u840Wm-BI",
+     "where": "Side topics, line 155"
+    },
+    "Instantly Facebook group": {
+     "kind": "own-offer",
+     "seen_in": "h8u840Wm-BI",
+     "where": "Side topics, line 158"
+    }
+   }
   }
  },
  "topics": {
@@ -365,6 +383,51 @@
      "quote": "the session does not claim outbound is dead",
      "where": "Position, line 11",
      "source": "F1U-YNM3zoA"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The old cold email method stopped working in 2026, and a new method is needed to book calls. [00:00]",
+     "quote": "the old cold email method stopped working in 2026",
+     "where": "Position, line 11",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He names the new approach \"engagement first outreach\" and calls it a basic change in how providers judge emails and in what works for cold emailers. It has three pillars: deliverability infrastructure, micro-targeted value campaigns, and the two touch rule. [01:18, 01:30, 02:19, 05:31, 09:10]",
+     "quote": "Name for the approach: \"engagement first outreach\"",
+     "where": "Position, line 14",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "He dates the old high-volume cold email method to 2022 and 2023. It sent 10,000 emails a month, used light personalization such as job title, ran a seven-step sequence with many follow-ups, and scaled sending as fast as possible. [00:29]",
+     "quote": "He dates that method to 2022 and 2023",
+     "where": "Why the old way stopped working, line 23",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Recipients of cold email are growing more aware, and CEOs get hundreds of emails a day. [01:49]",
+     "quote": "Recipients of cold email are growing more aware",
+     "where": "Why the old way stopped working, line 33",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Cold email senders must adapt to both the technical changes and the market. [02:06, 02:19]",
+     "quote": "Senders must adapt to both the technical changes",
+     "where": "Why the old way stopped working, line 37",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -393,7 +456,8 @@
    },
    "sources": [
     "xmaYkKmE0aM",
-    "F1U-YNM3zoA"
+    "F1U-YNM3zoA",
+    "h8u840Wm-BI"
    ]
   },
   "cold email results": {
@@ -535,6 +599,24 @@
      "quote": "by Wednesday it had fixed everything; he says this doubled the customer's reply rate",
      "where": "Eric: use case 1, daily campaign monitoring, line 139",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Instantly",
+     "text": "Top Instantly users get 5 to 10 percent reply rates with this system, against 1 to 5 percent for most senders, and they book hundreds of demos for their business or agency. [00:00]",
+     "quote": "top Instantly users get 5 to 10 percent reply rates",
+     "where": "Position, line 12",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Cold email reply rates fell 1 percent from 2023 to 2024, and the current average cold email reply rate is 1 to 5 percent. [00:58]",
+     "quote": "reply rates fell 1 percent from 2023 to 2024",
+     "where": "Why the old way stopped working, line 27",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -628,6 +710,17 @@
       "quote": "the scoring algorithm helped a lot",
       "where": "Questions, line 110"
      }
+    ],
+    "market segmentation": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email results",
+      "reason": "He says small campaigns get far higher reply rates than large ones.",
+      "quote": "campaigns under 50 recipients get 5.8 percent replies",
+      "where": "Pillar 2: micro-targeted value campaigns, line 78"
+     }
     ]
    },
    "sources": [
@@ -636,7 +729,8 @@
     "t2G1N1pS_dY",
     "N_HAfuyMlpM",
     "xcmKswWJSY0",
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "h8u840Wm-BI"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -992,6 +1086,14 @@
      "quote": "everything up to a booked call happens inside ListKit",
      "where": "Replies, line 147",
      "source": "N_HAfuyMlpM"
+    },
+    {
+     "type": "tool",
+     "interest": "Instantly",
+     "text": "Replies land in Instantly's Unibox, where they can be answered and leads organized (name not checked). [14:06, 14:16]",
+     "quote": "Replies land in the Unibox, where they can be answered",
+     "where": "Launch in Instantly, line 152",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -1018,7 +1120,8 @@
    },
    "sources": [
     "xmaYkKmE0aM",
-    "N_HAfuyMlpM"
+    "N_HAfuyMlpM",
+    "h8u840Wm-BI"
    ]
   },
   "sending infrastructure": {
@@ -1610,6 +1713,103 @@
      "quote": "Zapmail customers never need to worry about this",
      "where": "Mailbox data security, line 152",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Many senders skip deliverability infrastructure because it is slow and technical, and cold email beginners want to start sending as fast as they can. [02:19]",
+     "quote": "Many skip it because it is slow and technical",
+     "where": "Pillar 1: deliverability infrastructure, line 40",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Build the sending foundation first rather than aiming to get emails out, since rushing to send ruins deliverability and nothing reaches the inbox. His story: blasting one message from his work email sent everything to spam, and reply rates rose and emails reached the inbox once he put infrastructure first. [02:19, 02:49, 03:07, 03:26]",
+     "quote": "Build the foundation first rather than aiming",
+     "where": "Pillar 1: deliverability infrastructure, line 45",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Gmail requires SPF, DKIM and DMARC authentication, and spam complaint rates under 0.1 percent. [02:19, 02:49]",
+     "quote": "Gmail requires SPF, DKIM and DMARC authentication",
+     "where": "Pillar 1: deliverability infrastructure, line 43",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Rule of thumb: set up one domain with five email accounts, each sending around 30 to 40 emails a day, sometimes up to 50, which gives about 250 emails a day at most. He sends about 30 emails per email account; that sentence is cut off in the captions. [02:49, 03:07, 03:26, 03:46]",
+     "quote": "send about 30 emails per email account",
+     "where": "Pillar 1: deliverability infrastructure, line 46",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Make sure the technical email setup is right. [03:46]",
+     "quote": "Make sure the technical setup is right",
+     "where": "Pillar 1: deliverability infrastructure, line 52",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use inbox rotation across sending accounts. [03:46]",
+     "quote": "Use inbox rotation. [03:46]",
+     "where": "Pillar 1: deliverability infrastructure, line 53",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "tool",
+     "interest": "Instantly",
+     "text": "In Instantly, click add new, then the done-for-you email setup (name not checked): type your domain and it suggests similar domains to buy, he picks two domains and clicks next, it fills in five email accounts per domain, and after placing the order the accounts appear in your email accounts list. [03:59, 04:27, 04:55]",
+     "quote": "Click add new, then the done-for-you email setup",
+     "where": "In Instantly, line 60",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "example",
+     "interest": "Instantly",
+     "text": "His Instantly example cost: 30 a year for two domains and 50 a month for ten Google accounts; currency not stated. [04:27]",
+     "quote": "30 a year for two domains and 50 a month",
+     "where": "In Instantly, line 66",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "Daily sending volume is set in Instantly's settings; he suggests starting at about 30 a day. [05:11]",
+     "quote": "he suggests starting at about 30",
+     "where": "In Instantly, line 68",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Instantly",
+     "text": "Instantly shows a health score, warm-ups sent and emails sent per domain. [05:11]",
+     "quote": "It shows a health score, warm-ups sent",
+     "where": "In Instantly, line 70",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Instantly",
+     "text": "Instantly rotates sending across all loaded accounts to protect reputation. [13:37, 14:06]",
+     "quote": "Instantly rotates sending across all loaded accounts",
+     "where": "Launch in Instantly, line 151",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -1649,6 +1849,15 @@
       "reason": "Alan says sending from trusted providers is one key to landing in the right inboxes.",
       "quote": "sending from trusted infrastructure providers is one key to landing in the right inboxes",
       "where": "Why cheap infrastructure costs more, line 38"
+     },
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "He says his emails reached the inbox once he put infrastructure first.",
+      "quote": "emails reached the inbox once he put infrastructure first",
+      "where": "Pillar 1: deliverability infrastructure, line 48"
      }
     ],
     "email warm up": [
@@ -1748,7 +1957,8 @@
     "N_HAfuyMlpM",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "h8u840Wm-BI"
    ]
   },
   "cold email deliverability": {
@@ -1913,6 +2123,51 @@
      "quote": "with good practice, the right infrastructure and the right sequencer, there is nothing to worry about",
      "where": "Blacklists, line 140",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In 2024 Gmail and Yahoo brought in AI spam filters that spot mass campaign patterns, not only keywords, by looking at sender behaviour, engagement rates and campaign structure. Microsoft brought in the same kind of AI spam filtering in 2025. [00:29, 00:58]",
+     "quote": "Gmail and Yahoo brought in AI spam filters",
+     "where": "Why the old way stopped working, line 24",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Inbox placement for bulk senders fell 10 to 27 percent in Q1 2025 against Q1 2024. [00:58, 01:18]",
+     "quote": "inbox placement for bulk senders fell 10 to 27 percent",
+     "where": "Why the old way stopped working, line 29",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Gmail and other providers now weigh engagement quality, not only sender reputation, and the engagement signals they measure are positive replies and clicks. [01:30]",
+     "quote": "now weigh engagement quality, not only sender reputation",
+     "where": "Why the old way stopped working, line 30",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Low engagement on cold emails hurts future deliverability. [01:49]",
+     "quote": "low engagement hurts future deliverability",
+     "where": "Why the old way stopped working, line 32",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Spray and pray cold email with only a personalized first line gets marked as spam and deleted, which costs reputation and deliverability and brings no replies. [01:49, 02:06]",
+     "quote": "Spray and pray with only a personalized first line",
+     "where": "Why the old way stopped working, line 35",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -1952,6 +2207,15 @@
       "reason": "Alan says sending from trusted providers is one key to landing in the right inboxes.",
       "quote": "sending from trusted infrastructure providers is one key to landing in the right inboxes",
       "where": "Why cheap infrastructure costs more, line 38"
+     },
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "He says his emails reached the inbox once he put infrastructure first.",
+      "quote": "emails reached the inbox once he put infrastructure first",
+      "where": "Pillar 1: deliverability infrastructure, line 48"
      }
     ],
     "email warm up": [
@@ -1981,6 +2245,15 @@
       "reason": "Warm-up trains mail providers to move mail from spam into the inbox.",
       "quote": "trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox",
       "where": "Part 1: email deliverability, line 51"
+     },
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "email warm up",
+      "to": "cold email deliverability",
+      "reason": "Warm-up builds sender reputation so mail lands in the inbox.",
+      "quote": "Warm-up builds sender reputation so mail lands",
+      "where": "Pillar 1: deliverability infrastructure, line 55"
      }
     ],
     "campaign monitoring": [
@@ -2004,6 +2277,50 @@
       "quote": "inbox filters on the receiving side are AI too and learn which copy is irrelevant or overly personalised",
       "where": "AI agents sending email, line 110"
      }
+    ],
+    "market segmentation": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email deliverability",
+      "reason": "He says more specific targeting brings more replies, which lifts deliverability.",
+      "quote": "more specific leads to more replies, which lifts deliverability",
+      "where": "Pillar 2: micro-targeted value campaigns, line 84"
+     }
+    ],
+    "email verification": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "email verification",
+      "to": "cold email deliverability",
+      "reason": "Verifying the email is given as the way it reaches the inbox.",
+      "quote": "verifies the email so it reaches the inbox",
+      "where": "Building the list in Instantly, line 100"
+     }
+    ],
+    "offer creation": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email deliverability",
+      "reason": "An offer that gets a yes drives engagement, which drives deliverability.",
+      "quote": "since engagement drives deliverability",
+      "where": "The offer, line 115"
+     }
+    ],
+    "follow up strategy": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "follow up strategy",
+      "to": "cold email deliverability",
+      "reason": "He says more emails teach spam filters you are a bulk sender.",
+      "quote": "more emails teach spam filters you are a bulk sender",
+      "where": "Pillar 3: the two touch rule, line 135"
+     }
     ]
    },
    "sources": [
@@ -2011,7 +2328,8 @@
     "xLgUmmygR2I",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "h8u840Wm-BI"
    ]
   },
   "email warm up": {
@@ -2091,6 +2409,42 @@
      "quote": "Best practice: warm inboxes at least 2 weeks before sending.",
      "where": "Part 1: email deliverability, line 63",
      "source": "9ZgJyU9OCx0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Warm up new email accounts before sending; do not start the day after buying. Warm-up builds sender reputation so mail lands in the inbox. [03:46, 03:59]",
+     "quote": "warm up new accounts before sending",
+     "where": "Pillar 1: deliverability infrastructure, line 54",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Instantly",
+     "text": "Instantly runs warm-up automatically to keep sender reputation high and does the rest of the technical email setup for you. [04:55, 05:11]",
+     "quote": "Warm-up runs automatically to keep sender reputation high",
+     "where": "In Instantly, line 67",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Instantly",
+     "text": "You can connect existing email accounts to Instantly and it warms them up, or you can buy pre-warmed email accounts in Instantly. [11:01]",
+     "quote": "connect existing accounts, and Instantly warms them up",
+     "where": "In Instantly, line 72",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "Allow two weeks of warm-up and wait for a 100 percent health score before sending. [11:01]",
+     "quote": "allow two weeks of warm-up",
+     "where": "In Instantly, line 74",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -2159,6 +2513,15 @@
       "reason": "Warm-up trains mail providers to move mail from spam into the inbox.",
       "quote": "trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox",
       "where": "Part 1: email deliverability, line 51"
+     },
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "email warm up",
+      "to": "cold email deliverability",
+      "reason": "Warm-up builds sender reputation so mail lands in the inbox.",
+      "quote": "Warm-up builds sender reputation so mail lands",
+      "where": "Pillar 1: deliverability infrastructure, line 55"
      }
     ],
     "email sequencers": [
@@ -2187,7 +2550,8 @@
     "xLgUmmygR2I",
     "N_HAfuyMlpM",
     "9ZgJyU9OCx0",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "h8u840Wm-BI"
    ]
   },
   "email sequencers": {
@@ -2370,6 +2734,33 @@
      "quote": "Abhishek, the Smartlead host, stresses using the right sequencer",
      "where": "Side topics, line 157",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Instantly",
+     "text": "To launch in Instantly, go to campaigns and create a campaign, then select leads from your list and move them to the campaign. [12:42]",
+     "quote": "Go to campaigns and create a campaign",
+     "where": "Launch in Instantly, line 143",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Instantly",
+     "text": "In Instantly, write the sequence using variables, including the AI column, and preview each lead to check the email reads right. Then add a follow-up after a set number of days and save the two emails. [13:05, 13:34, 13:37]",
+     "quote": "Write the sequence using variables, including the AI column",
+     "where": "Launch in Instantly, line 145",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "In Instantly's campaign options, select the warmed accounts you trust, then click launch to start the campaign. [13:37]",
+     "quote": "select the warmed accounts you trust",
+     "where": "Launch in Instantly, line 148",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -2457,7 +2848,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "F1U-YNM3zoA",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "h8u840Wm-BI"
    ]
   },
   "list building": {
@@ -3155,6 +3547,22 @@
      "quote": "more than half feel they miss good-fit contacts; only a few feel coverage is good",
      "where": "Poll: missing good-fit contacts, line 105",
      "source": "F1U-YNM3zoA"
+    },
+    {
+     "type": "tool",
+     "interest": "Instantly",
+     "text": "Build the list with Instantly's AI search, called super search (name not checked). Its lead search can filter by management level, employee count, open job listings and which job, location, revenue, industry news about the company, and funding type. [06:55, 11:01, 11:31]",
+     "quote": "Use Instantly's AI search, called super search",
+     "where": "Building the list in Instantly, line 88",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "example",
+     "interest": "Instantly",
+     "text": "His example list filter, job title CEO and industry recruiting, returned over 1,000 CEOs of United States recruiting companies. [06:55, 07:24]",
+     "quote": "His example filter: job title CEO, industry recruiting",
+     "where": "Building the list in Instantly, line 89",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -3311,7 +3719,8 @@
     "xcmKswWJSY0",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "F1U-YNM3zoA"
+    "F1U-YNM3zoA",
+    "h8u840Wm-BI"
    ]
   },
   "market segmentation": {
@@ -3453,6 +3862,42 @@
      "quote": "spray and pray is over; relevance and offer will be key",
      "where": "What comes next, line 121",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He says many people still get campaign targeting wrong. [05:31]",
+     "quote": "He says many people still get this wrong",
+     "where": "Pillar 2: micro-targeted value campaigns, line 77",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Campaigns under 50 recipients get 5.8 percent replies, against 2.1 percent for campaigns over 1,000, a gap he calls almost threefold and credits to relevance, not personalization. [05:31, 05:51]",
+     "quote": "campaigns under 50 recipients get 5.8 percent replies",
+     "where": "Pillar 2: micro-targeted value campaigns, line 78",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "He is not saying cold email lists should be only 50 people, but smaller lists usually allow more relevant, more personalized emails. Instead of one email to 10,000 agency CEOs, find narrower angles for specific lists. [05:51, 06:15]",
+     "quote": "He is not saying lists should be only 50 people",
+     "where": "Pillar 2: micro-targeted value campaigns, line 81",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "More specific campaigns lead to more replies, which lifts deliverability and booked calls. [06:15, 06:36]",
+     "quote": "more specific leads to more replies",
+     "where": "Pillar 2: micro-targeted value campaigns, line 84",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -3519,6 +3964,28 @@
       "quote": "split coverage by segment, such as region or industry, because provider fill rates differ across them",
       "where": "Contacting: coverage, line 111"
      }
+    ],
+    "cold email results": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email results",
+      "reason": "He says small campaigns get far higher reply rates than large ones.",
+      "quote": "campaigns under 50 recipients get 5.8 percent replies",
+      "where": "Pillar 2: micro-targeted value campaigns, line 78"
+     }
+    ],
+    "cold email deliverability": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email deliverability",
+      "reason": "He says more specific targeting brings more replies, which lifts deliverability.",
+      "quote": "more specific leads to more replies, which lifts deliverability",
+      "where": "Pillar 2: micro-targeted value campaigns, line 84"
+     }
     ]
    },
    "sources": [
@@ -3526,7 +3993,8 @@
     "N_HAfuyMlpM",
     "Wnwr4UOdpjQ",
     "F1U-YNM3zoA",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "h8u840Wm-BI"
    ]
   },
   "ai assistants in outbound": {
@@ -5993,6 +6461,42 @@
      "quote": "use that guarantee",
      "where": "Step 3: email copy, line 111",
      "source": "N_HAfuyMlpM"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The cold email must solve a problem and get a yes, since engagement drives deliverability. The offer must be worth something to the recipient and solve the prospect's problem with a real action. [08:18, 08:41, 12:13]",
+     "quote": "the email must solve a problem and get a yes",
+     "where": "The offer, line 115",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Give away the first step of your service in the cold email, if it fits; he gives away free something he usually does for clients. Examples: an SEO agency offers to optimize the prospect's Google profile for free, a cold email company sends 100 leads and a sample email sequence, or email templates. [08:18, 08:41, 12:13]",
+     "quote": "give away free something you usually do for clients",
+     "where": "The offer, line 117",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Finding a free offer takes some creativity. [08:41]",
+     "quote": "He says this takes some creativity",
+     "where": "The offer, line 122",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Asking for a call or sending a Loom video is not a valuable offer in 2026. [08:41]",
+     "quote": "asking for a call is not valuable in 2026",
+     "where": "The offer, line 123",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -6091,13 +6595,25 @@
       "quote": "Offer entered: done-for-you YouTube service posting one video a week.",
       "where": "Step 3: email copy, line 99"
      }
+    ],
+    "cold email deliverability": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email deliverability",
+      "reason": "An offer that gets a yes drives engagement, which drives deliverability.",
+      "quote": "since engagement drives deliverability",
+      "where": "The offer, line 115"
+     }
     ]
    },
    "sources": [
     "xmaYkKmE0aM",
     "xLgUmmygR2I",
     "t2G1N1pS_dY",
-    "N_HAfuyMlpM"
+    "N_HAfuyMlpM",
+    "h8u840Wm-BI"
    ]
   },
   "choosing an ai model for writing": {
@@ -6203,7 +6719,8 @@
    "sources": [
     "xmaYkKmE0aM",
     "t2G1N1pS_dY",
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "h8u840Wm-BI"
    ]
   },
   "creator business model": {
@@ -6540,6 +7057,42 @@
      "quote": "The description links a free Smartlead trial",
      "where": "Side topics, line 158",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Instantly",
+     "text": "He says \"our top users\" at Instantly, so he speaks for the company. The channel is Instantly and the method is shown in Instantly, so the speaker gains from viewers using it. [00:00, 03:59, 14:16]",
+     "quote": "the method is shown in Instantly",
+     "where": "Side topics, line 155",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Instantly",
+     "text": "The video description has an Instantly signup link with tracking tags. [description]",
+     "quote": "an Instantly signup link with tracking tags",
+     "where": "Side topics, line 157",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Instantly Facebook group",
+     "text": "The video description promotes an Instantly Facebook group, Austin's Instagram and his YouTube channel. [description]",
+     "quote": "promotes an Instantly Facebook group, Austin's Instagram",
+     "where": "Side topics, line 158",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Instantly",
+     "text": "He points to a full Instantly tutorial video covering account setup, domain warm-up and campaign creation. [14:16]",
+     "quote": "He points to a full Instantly tutorial video",
+     "where": "Side topics, line 159",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {},
@@ -6556,7 +7109,8 @@
     "DtiKujg-gfc",
     "Wnwr4UOdpjQ",
     "F1U-YNM3zoA",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "h8u840Wm-BI"
    ]
   },
   "personalization": {
@@ -6720,6 +7274,41 @@
      "quote": "he expects a template that reads the Salesforce deal and the prospect's website and tailors itself",
      "where": "One-pagers and what replaces them, line 226",
      "source": "Wnwr4UOdpjQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He rejects the objection that narrow lists bring fewer replies and personal lines take forever. [06:36, 06:55]",
+     "quote": "narrow lists bring fewer replies and personal lines take forever",
+     "where": "Pillar 2: micro-targeted value campaigns, line 85",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "tool",
+     "interest": "Instantly",
+     "text": "To write emails with AI in Instantly, click add a column, then use AI. He outputs the AI email to a new column and picks Claude as the model, generates test output to get a personalized email, and clicks generate to build the whole AI-written campaign. [07:37, 08:06, 08:41]",
+     "quote": "Click add a column, then use AI",
+     "where": "Writing at scale with AI, line 103",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "Write an AI prompt that draws on the lead's headline, summary and company website, and give the AI-written email a template and clear direction. Data the AI prompt can use: company, industry, website, LinkedIn headline, email, employer and location. [07:37, 11:50, 12:13]",
+     "quote": "Write a prompt that draws on the headline",
+     "where": "Writing at scale with AI, line 104",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Relevance in AI-written cold emails comes from the prompt; test and rewrite the AI prompt several times to raise relevance. [08:18, 11:50]",
+     "quote": "Rule: relevance comes from the prompt",
+     "where": "Writing at scale with AI, line 109",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -6812,7 +7401,8 @@
     "ko1iHUuk3vA",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "Wnwr4UOdpjQ"
+    "Wnwr4UOdpjQ",
+    "h8u840Wm-BI"
    ]
   },
   "automated experimentation": {
@@ -7442,6 +8032,15 @@
      "quote": "Alan is founder and CEO of Zapmail, so every Zapmail figure and comparison is about his own product",
      "where": "Side topics, line 155",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "The video description says the examples shown are not typical results. [description]",
+     "quote": "the examples shown are not typical results",
+     "where": "Side topics, line 160",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {},
@@ -7455,7 +8054,8 @@
     "DtiKujg-gfc",
     "Wnwr4UOdpjQ",
     "F1U-YNM3zoA",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "h8u840Wm-BI"
    ]
   },
   "data enrichment": {
@@ -7648,6 +8248,15 @@
      "quote": "no one answered none",
      "where": "Poll and patterns: how many data providers, line 155",
      "source": "F1U-YNM3zoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Instantly",
+     "text": "In Instantly, click find emails to enrich each lead profile. The enrichment pulls the LinkedIn profile, headline and summary, and also verifies the email so it reaches the inbox. [07:24, 07:37]",
+     "quote": "Click find emails to enrich each profile",
+     "where": "Building the list in Instantly, line 98",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -7741,7 +8350,8 @@
     "xcmKswWJSY0",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "F1U-YNM3zoA"
+    "F1U-YNM3zoA",
+    "h8u840Wm-BI"
    ]
   },
   "account research": {
@@ -8065,6 +8675,33 @@
      "quote": "launch a new campaign once a week or once every two weeks",
      "where": "Position, line 22",
      "source": "N_HAfuyMlpM"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He found the email infrastructure setup process daunting at first and once hired a team to do it because it took so long. [03:59]",
+     "quote": "He found the process daunting at first",
+     "where": "Pillar 1: deliverability infrastructure, line 56",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Instantly",
+     "text": "He says Instantly's done-for-you setup saves him a lot of time and hassle. [05:11]",
+     "quote": "it saves him a lot of time and hassle",
+     "where": "In Instantly, line 71",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Instantly",
+     "text": "He frames AI writing as avoiding writing 25 personal emails by hand. [07:37, 08:18]",
+     "quote": "avoiding writing 25 personal emails by hand",
+     "where": "Writing at scale with AI, line 112",
+     "source": "h8u840Wm-BI"
     }
    ],
    "related": {
@@ -8081,7 +8718,8 @@
     ]
    },
    "sources": [
-    "N_HAfuyMlpM"
+    "N_HAfuyMlpM",
+    "h8u840Wm-BI"
    ]
   },
   "email verification": {
@@ -8139,11 +8777,23 @@
       "quote": "Tick verified so every result has a verified email",
       "where": "Part 2: people and company lists, line 86"
      }
+    ],
+    "cold email deliverability": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "email verification",
+      "to": "cold email deliverability",
+      "reason": "Verifying the email is given as the way it reaches the inbox.",
+      "quote": "verifies the email so it reaches the inbox",
+      "where": "Building the list in Instantly, line 100"
+     }
     ]
    },
    "sources": [
     "N_HAfuyMlpM",
-    "9ZgJyU9OCx0"
+    "9ZgJyU9OCx0",
+    "h8u840Wm-BI"
    ]
   },
   "gtm engineering": {
@@ -11833,6 +12483,87 @@
    "related": {},
    "sources": [
     "EWSGECVxbCc"
+   ]
+  },
+  "follow up strategy": {
+   "name": "Follow-up strategy",
+   "aliases": [
+    "follow-up count",
+    "number of follow-ups",
+    "sequence length",
+    "two touch rule"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Two touch rule: send one first email, one follow-up, then move on. [09:10]",
+     "quote": "one first email, one follow-up, then move on",
+     "where": "Pillar 3: the two touch rule, line 129",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "He calls himself data driven in answering the usual many-follow-ups advice: the first follow-up matters most and lifts replies by 49 (unit not stated, likely percent), a third email now gets 20 fewer responses (unit not stated) against a 9 percent lift in 2023, and response rates fall 55 percent by the fourth follow-up. [09:10, 09:35]",
+     "quote": "He calls himself data driven",
+     "where": "Pillar 3: the two touch rule, line 130",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The old seven-step sequence now hurts senders: more follow-up emails teach spam filters you are a bulk sender, hurting deliverability and setup, and long sequences leave you with a poor view of your email service and providers. [09:35, 09:55]",
+     "quote": "the old seven-step sequence now hurts senders",
+     "where": "Pillar 3: the two touch rule, line 134",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "No reply after email two or three means the prospect is not interested. [09:55, 10:12]",
+     "quote": "no reply after email two or three means not interested",
+     "where": "Pillar 3: the two touch rule, line 137",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The first email creates interest; the follow-up only bumps it. [10:12]",
+     "quote": "The first email creates interest; the follow-up only bumps it",
+     "where": "Pillar 3: the two touch rule, line 138",
+     "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32]",
+     "quote": "do not delete non-responders",
+     "where": "Pillar 3: the two touch rule, line 139",
+     "source": "h8u840Wm-BI"
+    }
+   ],
+   "related": {
+    "cold email deliverability": [
+     {
+      "source": "h8u840Wm-BI",
+      "type": "shapes",
+      "from": "follow up strategy",
+      "to": "cold email deliverability",
+      "reason": "He says more emails teach spam filters you are a bulk sender.",
+      "quote": "more emails teach spam filters you are a bulk sender",
+      "where": "Pillar 3: the two touch rule, line 135"
+     }
+    ]
+   },
+   "sources": [
+    "h8u840Wm-BI"
    ]
   }
  }
