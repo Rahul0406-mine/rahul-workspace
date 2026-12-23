@@ -1,6 +1,6 @@
 # GTM engineering with Claude Code crash course (condensed)
 
-Source: Cody Schneider, YouTube, 2026-03-06, 13:20. https://www.youtube.com/watch?v=paF4J941uqg
+Source: Cody Schneider, YouTube, 2026-03-06, 13:20. https://www.youtube.com/watch?v=paF4J941uqg (number not checked)
 What it is: a beginner walkthrough for setting up Claude Code for go-to-market work, with a live example that researches "versus" keywords, writes and publishes a blog post, then tracks and improves it.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps.
 

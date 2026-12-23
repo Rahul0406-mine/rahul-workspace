@@ -1,6 +1,6 @@
 # Claude Code for cold email lead generation (condensed)
 
-Source: Eric Nowoslawski, YouTube, 2026-04-26, 11:53. https://www.youtube.com/watch?v=RLHzU2_Xl5g
+Source: Eric Nowoslawski, YouTube, 2026-04-26, 11:53. https://www.youtube.com/watch?v=RLHzU2_Xl5g (number not checked)
 What it is: a tutorial on four ways his agency uses Claude Code for cold email lead generation, with a live list build.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps.
 
@@ -93,7 +93,7 @@ None yet.
 - It then keeps running experiments without you and improves the result over time. [00:09:43, 00:09:48, 00:09:50]
 - Reason he gives: marketing is really just testing under a fancier name. [00:10:05, 00:10:07]
 - The only input is context up front, such as do not give services away free, plus rules on allowed experiments. [00:10:12, 00:10:16, 00:10:18]
-- It connects to the sending tool, such as Smartlead or Instantly. [00:10:20, 00:10:22]
+- It connects to the sending tool, such as Smartlead or Instantly (name not checked). [00:10:20, 00:10:22]
 - It changes the copy and the lead list and runs the experiments for you. [00:10:24, 00:10:26]
 - His agency created an offer campaign loop version, kept in their repository and visualised on screen. [00:10:30, 00:10:33, 00:10:35]
 - Context they give per customer: allowed experiment boundaries, allowed offers and the target audience. [00:10:44, 00:10:48, 00:10:51]
@@ -126,7 +126,7 @@ None yet.
 - Repeat statements that auto research runs without you touching anything: merged into one line.
 - Captions say "Prospector", "Prospector.io" and "Prospector search", written Prospeo.
 - Captions say "WhisperFlow", written Wispr Flow.
-- Captions say "SmartLead instantly", written Smartlead or Instantly.
+- Captions say "SmartLead instantly", written Smartlead or Instantly (name not checked).
 - Captions say "CloudCode", written Claude Code.
 - Captions say "DynaDot", written Dynadot.
 - Captions say "open AI", written OpenAI.

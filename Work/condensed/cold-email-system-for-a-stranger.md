@@ -1,20 +1,20 @@
 # A cold email campaign built live for a new ListKit customer (condensed)
 
 Source: Christian Bonnier, YouTube, 2026-10-05, 13:17. https://www.youtube.com/watch?v=N_HAfuyMlpM
-What it is: a live walkthrough in ListKit where Christian sets up a first cold email campaign with Daniel, owner of a YouTube agency.
+What it is: a live walkthrough in ListKit where Christian sets up a first cold email campaign with Daniel, owner of a YouTube agency (name not checked).
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps.
 
 ## FIXED (only Rahul changes this section)
 None yet.
 
 ## Position
-- Christian: Daniel is a new ListKit customer and has never sent a cold email. [00:01, 00:05]
+- Christian: Daniel is a new ListKit customer and has never sent a cold email (name not checked). [00:01, 00:05]
 - Christian: the aim is a full campaign from scratch in 15 to 20 minutes, covering inboxes, leads, verification, copy, settings and launch. [00:07, 00:13, 00:15]
-- Christian: the campaign could bring Daniel up to a quarter million ($250,000, as in the description) in sales by year end. [00:25, 00:27]
-- Christian: that outcome depends on Daniel keeping up with his inboxes and closing deals. [00:29, 00:31]
-- Daniel: his agency builds YouTube channels for coaches, consultants and agency owners so they win clients. [00:40, 00:43, 00:45]
-- Daniel: he wants to test whether cold email works for his agency. [00:47, 00:48]
-- Christian: in 16 minutes they went from complete beginner to a set-up campaign, though the domains and inboxes had to be set up first. [09:49, 09:52, 09:55]
+- Christian: the campaign could bring Daniel up to a quarter million ($250,000, as in the description) in sales by year end (name not checked). [00:25, 00:27]
+- Christian: that outcome depends on Daniel keeping up with his inboxes and closing deals (name not checked). [00:29, 00:31]
+- Daniel: his agency builds YouTube channels for coaches, consultants and agency owners so they win clients (name not checked). [00:40, 00:43, 00:45]
+- Daniel: he wants to test whether cold email works for his agency (name not checked). [00:47, 00:48]
+- Christian: in 16 minutes they went from complete beginner to a set-up campaign, though the domains and inboxes had to be set up first (name not checked). [09:49, 09:52, 09:55]
 - Christian: ListKit removes the work of setting everything up yourself and makes launching very simple. [10:22, 10:26]
 - Christian: any beginner agency owner or B2B company can launch a campaign this way. [10:29, 10:31]
 - Christian: the learning curve around cold email is gone. [12:13, 12:15]
@@ -33,7 +33,7 @@ None yet.
 | Qualified leads | 11, called a very conservative figure | 01:13, 01:15 |
 | Meetings | 4 of the 11 | 01:17 |
 | Clients closed | 1 a month | 01:19 |
-| Client value (Daniel) | $3,000 to $5,000 a month | 01:22, 01:23 |
+| Client value (Daniel) | $3,000 to $5,000 a month (name not checked) | 01:22, 01:23 |
 | Client stays | 6 months | 01:25, 01:27 |
 | Lifetime value signed | About $18,000 a month | 01:27, 01:29 |
 | Yearly | Over $100,000 to $200,000 in retainers | 01:32, 01:33, 01:35 |
@@ -43,17 +43,17 @@ None yet.
 - 1,000 a day for 22 days is 22,000 sends; he does not say how that becomes 10,000 people. [01:04, 01:11]
 
 ## Step 1: domains and inboxes
-- Daniel picked pre-warmed ListKit domains rather than branded ones. [01:47, 01:49]
+- Daniel picked pre-warmed ListKit domains rather than branded ones (name not checked). [01:47, 01:49]
 - Christian: pre-warmed domains can send at low volume from day one and ramp to full speed. [01:55, 01:58, 02:00]
 - Christian: this skips the usual two-week warm-up, which he calls a hated but formerly needed step. [02:00, 02:08, 02:10]
-- Daniel's account already had 40 inboxes loaded. [02:14]
+- Daniel's account already had 40 inboxes loaded (name not checked). [02:14]
 - Christian: setup takes 4 minutes: enter a name, confirm the sending profile, click confirm. [02:16, 02:19, 02:21]
 - Christian: ListKit then configures the inboxes to the account. [02:22, 02:24]
 
 ## Step 2: lead list
-- Daniel: coaches, consultants and agency owners buy, but agency owners hold back on spending on their personal brand. [02:40, 02:42, 02:44]
-- Daniel: main target is coaches and consultants making at least $30,000 a month. [02:47, 02:48, 02:50]
-- Daniel: revenue cannot be filtered, so they get as close as they can. [02:52, 02:53]
+- Daniel: coaches, consultants and agency owners buy, but agency owners hold back on spending on their personal brand (name not checked). [02:40, 02:42, 02:44]
+- Daniel: main target is coaches and consultants making at least $30,000 a month (name not checked). [02:47, 02:48, 02:50]
+- Daniel: revenue cannot be filtered, so they get as close as they can (name not checked). [02:52, 02:53]
 - Christian: start in the companies tab, then the keywords filter. [02:29, 03:11]
 - Press Enter after each keyword. [03:23, 03:24]
 
@@ -66,17 +66,17 @@ None yet.
 | performance coach | Include | 03:37 |
 | sales coach | Include | 03:42 |
 | mindset coach | Include | 03:46 |
-| growth consulting | Include | 03:50 |
+| growth consulting | Include (wording not checked) | 03:50 |
 | fitness | Exclude | 03:57 |
 | life | Exclude | 04:04 |
 
-- Daniel: fitness and life coaches mostly do not want the service. [03:53, 04:00, 04:02]
+- Daniel: fitness and life coaches mostly do not want the service (name not checked). [03:53, 04:00, 04:02]
 - Christian: keywords cast a wide net, pulling in any company that has those words in its filters. [04:15, 04:16, 04:20]
 - Christian: a keyword search also brings unrelated industries, such as a trucking firm and a financial services firm. [04:34, 04:37, 04:38]
 - Christian: trim the list to coaching, consulting and executive leadership. [04:40, 04:42]
 - Christian: use the analytics tab to see the top industries, then add the relevant ones with the most reach. [04:46, 04:47, 04:51]
-- Daniel: drop IT services and IT consulting. [04:55, 04:58]
-- Daniel: his most successful clients do business consulting, because they understand YouTube. [05:04, 05:06, 05:08]
+- Daniel: drop IT services and IT consulting (name not checked). [04:55, 04:58]
+- Daniel: his most successful clients do business consulting, because they understand YouTube (name not checked). [05:04, 05:06, 05:08]
 - Christian: the details view shows an even larger audience. [05:10, 05:12]
 - Industries added: business consulting and information technology. [05:14, 05:21, 05:25]
 - Christian: information technology means software firms, which he expects to include good leads. [05:25, 05:26]
@@ -98,16 +98,16 @@ None yet.
 - Create sequence, then generate with the AI script writer. [06:57, 06:59, 07:00]
 - Offer entered: done-for-you YouTube service posting one video a week. [07:04, 07:07]
 - Christian: give the AI as much context as possible, as vague input gives vague output. [07:11, 07:13, 07:16]
-- Daniel: his front-end offer is a strategy document with four video ideas and scripts. [07:23, 07:27, 07:29]
-- Daniel: they make these documents well with AI. [07:44, 07:46]
-- Daniel: email plan is what they do, maybe a case study, then an offer to see a free month of content before a call. [07:34, 07:36, 07:41]
+- Daniel: his front-end offer is a strategy document with four video ideas and scripts (name not checked). [07:23, 07:27, 07:29]
+- Daniel: they make these documents well with AI (name not checked). [07:44, 07:46]
+- Daniel: email plan is what they do, maybe a case study, then an offer to see a free month of content before a call (name not checked). [07:34, 07:36, 07:41]
 - Audience entered: coaches. [07:49, 07:50]
 - Call to action types picked: video, sample work and "demorial" (name not checked). [07:53, 07:55, 07:57]
 - Christian: call to action text is a four-video YouTube series already outlined for you. [08:01, 08:04, 08:05]
 - Christian: for industry language, just put YouTube videos posted for you. [08:11, 08:13]
 - Christian: no special industry language is needed for YouTube. [08:15, 08:16, 08:17]
 - A speaker: has heard from experienced cold emailers that a strong guarantee helps. [08:20, 08:21, 08:22]
-- Daniel: they can guarantee at least five booked calls a month. [08:30, 08:32, 08:34]
+- Daniel: they can guarantee at least five booked calls a month (name not checked). [08:30, 08:32, 08:34]
 - Christian: use that guarantee. [08:35]
 - The AI writes a three-step sequence. [08:36, 08:38]
 - Christian: writing it by hand takes 15 to 30 minutes or more. [08:39, 08:42]
@@ -115,7 +115,7 @@ None yet.
 - Variant 1 opens by asking if they post on YouTube, then says they post one video a week for them. [08:50, 08:52]
 - Christian edit: say a four-video series was outlined with ideas and scripts. [08:55]
 - Christian: he would drop thumbnails from the copy as unnecessary. [08:57, 08:58]
-- Daniel: they do send thumbnails and people love them. [09:00, 09:02]
+- Daniel: they do send thumbnails and people love them (name not checked). [09:00, 09:02]
 - Variant 2 has a separate Loom call to action. [09:06, 09:09]
 - Decision: test different calls to action. [09:10, 09:12]
 - Christian: the copy is about 90 percent ready with minor edits. [09:14, 09:18]
@@ -134,7 +134,7 @@ None yet.
 - Review covers campaign name, lead source, audience, scripts and inboxes. [12:44, 12:46]
 - Christian: his own settings are preset: sending volume, gap between emails and time of day. [12:48, 12:50, 12:52]
 - Click publish and the campaign is live. [12:57, 13:02]
-- Daniel: the process was simple. [13:05]
+- Daniel: the process was simple (name not checked). [13:05]
 
 ## Replies
 - Christian: replies arrive in the master inbox. [11:00, 11:02]

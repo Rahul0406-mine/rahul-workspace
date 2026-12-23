@@ -1,6 +1,6 @@
 # How Air.inc runs outbound as a state machine (condensed)
 
-Source: Tom Bonagura, Deepline, YouTube, 2026-09-24, 09:38. https://www.youtube.com/watch?v=xcmKswWJSY0
+Source: Tom Bonagura, Deepline, YouTube, 2026-09-24, 09:38. https://www.youtube.com/watch?v=xcmKswWJSY0 (number not checked)
 What it is: a talk by a GTM engineer on rebuilding outbound as modular code where every account sits in one named state, recorded at GTM as Code, New York City, 2026-09-22, with audience questions.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps.
 
@@ -17,7 +17,7 @@ None yet.
 - Bonagura: meeting booked rate on assigned accounts went from 1% to over 6%. [01:09, 01:13, 01:15]
 - Bonagura: the rate is above 7% as of the talk. [01:15, 01:17]
 - Bonagura: he also credits his reps for the result. [01:22, 01:23]
-- Bonagura: he also credits calibrating scoring against win-loss history; the captions here are garbled. [01:23, 01:25, 01:27]
+- Bonagura: he calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27]
 - Bonagura: his GTM theory is quick iterations with slow final decisions. [06:27, 06:34, 06:37]
 
 ## The problem with no-code
@@ -44,7 +44,7 @@ None yet.
 3. Bonagura: they mapped table schemas, the pipeline with the scraper, deduplication and the scoring logic. [02:18, 02:21, 02:23]
 4. Bonagura: he turned the whiteboard into a Claude artifact. [02:25, 02:26]
 5. Bonagura: Claude and Deepline's infrastructure built it from there. [02:26, 02:29, 02:31]
-- Bonagura: he pointed Deepline at his internal spec. [02:41, 02:43]
+- Bonagura: he pointed Deepline at his spec. [02:41, 02:43]
 - Bonagura: first pass produced 80% of the database structure in one shot. [02:45, 02:47]
 - Bonagura: first pass wired 50% of the states. [02:47, 02:50]
 - Bonagura: he was very happy with that first pass. [02:50, 02:51]
@@ -135,8 +135,8 @@ None yet.
 - Captions say "Blaze", written plays.
 - Captions say "play like tools" and "play cells", written Clay-like tools and Clay cells from context.
 - Captions say "orchestration plate", written orchestration play.
-- Captions say "internal respect", written internal spec.
+- Captions say "internal respect", Whisper "ginormous spec"; written spec.
 - Captions say "tech stats", written tech stack.
 - Captions say "Salesforce key", written Salesforce eligibility check from context.
-- Captions say "Calgary" and "wing loss history", read as calibrating against win-loss history; not checked.
+- Captions say "Calgary" and "wing loss history", read as calibrating scoring weights against win-loss history; Whisper has the same.
 - Captions say "Jaden" in the host's thanks; it does not match the speaker's name, so it is not used.

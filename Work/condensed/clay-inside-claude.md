@@ -1,6 +1,6 @@
 # Clay inside Claude (condensed)
 
-Source: Hlib Storchak, YouTube, 2026-01-27, 08:34. https://www.youtube.com/watch?v=ko1iHUuk3vA
+Source: Hlib Storchak, YouTube, 2026-01-27, 08:34. https://www.youtube.com/watch?v=ko1iHUuk3vA (number not checked)
 What it is: a short demo of the Clay connector in Claude. It researches a company's recent hires, finds a decision maker, writes a personalised cold email and finds the email address.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps. Lines marked [description] come from the video description, not the spoken video.
 
@@ -53,8 +53,8 @@ Example company: Strongest Group, where he says he works. [03:09, 03:12, 03:14]
 11. Result: Tommy (name not checked), named as the CEO, also a good match. [05:06, 05:08]
 12. Missing from the result: the chief growth officer and co-founder, Tomi Tolonen (captions: Tommy). [05:10, 05:13, 05:16]
 13. He rates the decision maker search as a great job overall. [05:16]
-14. Prompt: write Toni a personalised email that references the recent hiring in sales and growth, asks how he plans to ramp up and train the new people, and offers a free trial of the training tool as the pitch. [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52]
-15. Prompt: find the email address of the contact (captions unclear at this point). [07:11, 07:14, 07:18]
+14. Prompt: write Toni a personalised email that references the recent hiring in sales and growth, asks how he plans to ramp up and train the new people, and offers a free trial of a cold calling training tool as the pitch. [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52]
+15. Prompt: find the email address of the contact (captions unclear at this point) (wording not checked). [07:11, 07:14, 07:18]
 16. Result: the email address came back, and he says it was correct; the address is shown on screen. [07:30, 07:34, 07:37]
 - He calls the finished chain a complete sequence: research, contact, email, address. [07:20, 07:22, 07:25, 07:28]
 - Later he refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:08, 06:57]

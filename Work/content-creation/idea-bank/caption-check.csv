@@ -1,100 +1,105 @@
 video_id,channel,minute,kind,item,status,old,new,source,checked_against_audio
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,person,Speaker's name spelled Eric Nowoslawski,confirmed,,,https://smartlead.ai/partner/eric-nowoslawski,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:06:34,person,Eric Nowoslawski runs the outbound agency Growth Engine X,confirmed,,,https://www.smartlead.ai/agency-partners/growth-engine-x,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:06:34,count,"Agency sends 8,000,000 emails a month for clients",confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Video length 11:53,confirmed,,,"same talk, 11:52: the last caption line starts at 11:52, which fits 713 s = 11:53",not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Publication date 2026-04-26,not settled,,,"No publication date in the title, description or captions; I did not look for one on the web",not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:03,tool,"Claude Code, the main tool of the video",confirmed,,,title,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:17,count,Four ways his agency uses Claude Code,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:20,tool,Skills used to share SOPs across the team,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:53,tool,ChatGPT and Claude web app as plain chatbots,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:01:12,meaning,Chat window is NOT connected to your computer's files,confirmed,,,"same talk, 01:17: 'Claude code though is connected to the files', said as the contrast with chat",not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:01:38,meaning,He has never coded a day in his life,not settled,,,No second statement in the talk and no outside source found,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:01:42,tool,"code.claude.com offers terminal, desktop, VS Code and JetBrains options",confirmed,,,https://code.claude.com/docs/en/overview,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:01:49,meaning,First-time users probably should NOT use VS Code or JetBrains,not settled,,,Only said once; this is his advice and the docs neither support nor contradict it,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:02:06,meaning,Asking the web chat about setup errors always works,not settled,,,Said once; no other proof,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:02:18,tool,Custom GPTs and fine-tuning as older ways to customise AI,confirmed,,,https://academy.openai.com/public/resources/custom-gpts,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:02:23,meaning,"Custom GPTs and fine-tuning worked okay, not fantastic",not settled,,,"His opinion, said once; no other proof",not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:03:19,tool,Cold outbound skills repository is his own,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:03:22,count,Repository currently holds four main skills,not settled,,,"README now lists 30 skills, probably added later, so it does not show the count at recording time: https://raw.githubusercontent.com/growthenginenowoslawski/coldoutboundskills/main/README.md",not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:03:29,time span,Copy grader based on every campaign from the last year,not settled,,,No time span found in the description or README,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:03:45,count,Grader's guessing loop ran over more than a thousand campaigns,confirmed,,,https://raw.githubusercontent.com/growthenginenowoslawski/coldoutboundskills/main/README.md,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:03:52,company,Dynadot used for domains in the domain setup skill,confirmed,,,https://www.typingmind.com/skills/growthenginenowoslawski-zapmail-domain-setup-public,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:03:52,company,"Inbox setup API in the domain skill is Zapmail, not Zapier",corrected,Zapier,Zapmail,https://www.typingmind.com/skills/growthenginenowoslawski-zapmail-domain-setup-public,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:04:05,tool,Google Maps scraping skill,not settled,,,I did not search for a Google Maps skill in the repo,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:04:07,tool,Prospeo (captions: Prospector) search and enrich for list building,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:04:12,count,List of 12 million US businesses,not settled,,,Not in the description; I did not find it in the README results,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:04:24,tool,Wispr Flow (captions: WhisperFlow) used for voice dictation,confirmed,,,https://wisprflow.ai/features,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:04:32,count,"Request for 1,000 marketing leaders",not settled,,,Said once; no other proof,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:04:36,count,Headcount filter between 10 and 100 employees,not settled,,,Said once; no other proof,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:04:57,time span,"Funding raised in the last 6 months, set to 180 days",confirmed,,,"same talk, 05:02: 'funding recency 180 days' is about 6 months",not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:05:39,meaning,Prospeo search endpoint does NOT return emails; enrich is needed,confirmed,,,https://prospeo.io/api-docs/search-person,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:06:06,meaning,Enrich endpoint usually returns the company description too,not settled,,,Search results did not show what the enrich response contains,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:06:13,tool,Sonnet sub agents used for SaaS checks and ICP filtering,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:06:49,company,OpenAI key used for the old direct API calls,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:06:54,price,$200 a month Claude plan,confirmed,,,https://support.claude.com/en/articles/11049744-how-much-does-the-max-plan-cost,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:07:24,meaning,"Sub agent work costs nothing extra, no extra tokens",confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:08:12,meaning,Phone numbers stayed masked because he did not pay extra,not settled,,,"Prospeo docs show mobile enrichment as a separate opt-in, but no page shows masking or the extra charge",not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:09:02,person,Auto research repository made by Andrej Karpathy,confirmed,,,https://github.com/karpathy/autoresearch,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:09:04,person,Karpathy is a leading AI researcher,confirmed,,,https://en.wikipedia.org/wiki/Andrej_Karpathy,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:09:36,tool,Google Ads bidding strategy as an example to optimise,confirmed,,,https://support.google.com/google-ads/answer/7065882?hl=en,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:10:16,meaning,Context rule: do NOT give services away free,not settled,,,Said once; 10:44 only mentions allowed offers in general,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:10:22,company,Smartlead as a sending tool that auto research plugs into,confirmed,,,https://www.smartlead.ai/university/smartlead-platform-overview,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:10:22,company,"Instantly named as a sending tool, or just the word 'instantly'",not settled,,,Captions 'SmartLead instantly' could be the adverb; nothing else in the talk or description settles it,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:11:25,count,Auto research installed for two enterprise customers,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:11:29,percentage,10% of customers' overall volume given to auto research,not settled,,,Not in the description; said once,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:11:34,meaning,Auto research starting to outperform human-written campaigns,confirmed,,,description,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:11:34,count,Outperforming for one of the two customers,not settled,,,Description does not say for how many customers,not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,company,"Clay referral link with 3,000 free credits after upgrade (description only)",confirmed,,,description (never said in the video; 00:00:00 is only a placeholder for the minute),not yet
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,tool,Free campaign application form and social proof deck links (description only),confirmed,,,description (never said in the video; 00:00:00 is only a placeholder for the minute),not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,person,Speaker's name spelled Hlib Storchak,confirmed,,,https://www.salesforge.ai/author/hlib-storchak,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,Video length 08:34,confirmed,,,"same talk, 00:08:32: last caption at 8:32, and the 514 s in the metadata equals 8 min 34 s",not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,count,Upload date 2026-01-27,not settled,,,Looked for a publish date in the title or description; none given,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:06,meaning,News matters less to him as a GTM operator than to SDRs,confirmed,,,"same talk, 00:07:44: says it is not a big update for GTM agencies",not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:23,company,Clay announced Clay as a connector inside Claude,confirmed,,,https://www.clay.com/blog/clay-in-claude,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:52,tool,Connector described as a kind of MCP,confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:01:16,meaning,Press release use case: find email and phone details for ICP contacts,confirmed,,,https://university.clay.com/docs/using-clay-in-claude,not yet
-ko1iHUuk3vA,Hlib Storchak,00:01:49,meaning,"Press release use case: research a target account, including hiring signals",confirmed,,,https://university.clay.com/docs/using-clay-in-claude,not yet
-ko1iHUuk3vA,Hlib Storchak,00:02:14,meaning,Press release use case: draft email copy after account research,confirmed,,,https://university.clay.com/docs/using-clay-in-claude,not yet
-ko1iHUuk3vA,Hlib Storchak,00:02:21,meaning,Press release use case: map buying centers in target accounts,confirmed,,,https://www.clay.com/blog/clay-in-claude,not yet
-ko1iHUuk3vA,Hlib Storchak,00:02:32,meaning,Press release use case: multi-thread deals with stakeholder intelligence,confirmed,,,https://community.clay.com/x/announcements/msg_zyDiiEcC5SBF/clay-now-integrated-with-claude-for-end-to-end-pro,not yet
-ko1iHUuk3vA,Hlib Storchak,00:03:05,count,Prompt asks for the 10 most recent hires,not settled,,,Only 'tap mo 10' in the captions; no other moment gives the count,not yet
-ko1iHUuk3vA,Hlib Storchak,00:03:09,company,Example company is Strongest Group,confirmed,,,https://www.designrush.com/agency/profile/strongest-group,not yet
-ko1iHUuk3vA,Hlib Storchak,00:03:12,person,Speaker works at Strongest Group,confirmed,,,https://www.salesforge.ai/author/hlib-storchak,not yet
-ko1iHUuk3vA,Hlib Storchak,00:03:50,meaning,Some listed people did not join in January but changed role,confirmed,,,"same talk, 00:04:00: says they got into a new role instead",not yet
-ko1iHUuk3vA,Hlib Storchak,00:03:55,time span,Joining date shown as January,not settled,,,The date is on screen only; no other source,not yet
-ko1iHUuk3vA,Hlib Storchak,00:04:02,person,Name ESSA in the hires list,not settled,,,No public source found for this name,not yet
-ko1iHUuk3vA,Hlib Storchak,00:04:05,person,Names Hari and Milan as recent hires,not settled,,,No public source found for these names,not yet
-ko1iHUuk3vA,Hlib Storchak,00:04:05,meaning,"Some hires results were 'not bad', meaning good",confirmed,,,"same talk, 00:04:12: calls the results pretty okay",not yet
-ko1iHUuk3vA,Hlib Storchak,00:04:27,count,Prompt asks for two decision makers,confirmed,,,"same talk, 00:05:00-00:05:08: exactly two people come back",not yet
-ko1iHUuk3vA,Hlib Storchak,00:04:53,meaning,He admits the tool is not perfect,confirmed,,,"same talk, 00:04:50: he had to run the request again",not yet
-ko1iHUuk3vA,Hlib Storchak,00:05:00,person,"Contact name spelled Toni, not Tony (Toni Heiskanen)",corrected,Tony,Toni (Toni Heiskanen),https://search.vainu.com/company/2345082797/,not yet
-ko1iHUuk3vA,Hlib Storchak,00:06:57,person,Toni is the CEO of Strongest Group,confirmed,,,https://search.vainu.com/company/2345082797/,not yet
-ko1iHUuk3vA,Hlib Storchak,00:05:06,person,Second result heard as Tommy,not settled,,,"Sources name Toni Heiskanen as CEO, so who this second person is stays unclear",not yet
-ko1iHUuk3vA,Hlib Storchak,00:05:08,person,Second result's role given as CEO,not settled,,,"Sources disagree: Vainu says Toni is CEO, DesignRush says Tomi Tolonen is CEO",not yet
-ko1iHUuk3vA,Hlib Storchak,00:05:13,person,"Missing co-founder spelled Tomi Tolonen, not Tommy",corrected,Tommy,Tomi Tolonen,https://www.casestudies.com/company/seidat/case-study/the-growth-in-sales-has-been-amazing,not yet
-ko1iHUuk3vA,Hlib Storchak,00:05:13,person,Tomi's role: chief growth officer and co-founder,not settled,,,Seidat says Chief of Growth & Co-Founder; DesignRush says Co-Founder and CEO,not yet
-ko1iHUuk3vA,Hlib Storchak,00:06:05,count,Email says 17+ sales and GTM roles added in July,not settled,,,Generated on screen; no public hiring figure found,not yet
-ko1iHUuk3vA,Hlib Storchak,00:06:15,meaning,He says the opener is not a very good line,not settled,,,No other moment restates this verdict,not yet
-ko1iHUuk3vA,Hlib Storchak,00:07:34,meaning,He says the found email address was correct,not settled,,,Address is on screen only; the captions are garbled,not yet
-ko1iHUuk3vA,Hlib Storchak,00:07:44,meaning,Not a big update for GTM agencies,confirmed,,,"same talk, 00:00:06: says the news is not for someone running GTM like him",not yet
-ko1iHUuk3vA,Hlib Storchak,00:08:01,count,Teams with at least five to seven SDRs,not settled,,,Said once; no other proof,not yet
-ko1iHUuk3vA,Hlib Storchak,00:08:13,time span,Contact info and research in seconds,not settled,,,Said once; the description says 2-3 minutes instead,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description setup: Claude.ai on a Pro or Team plan (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description setup guide URL clay.com/blog/clay-in-claude (not spoken),confirmed,,,https://www.clay.com/blog/clay-in-claude,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,Description: research to ready email in under 3 minutes (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,"Description: old workflow 15-20 minutes, now 2-3 (not spoken)",confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,count,"Description: Clay affiliate offer of 3,000 free credits (not spoken)",confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Prospeo listed for emails and phone numbers (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Salesforge listed for multichannel sending (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Agent Frank listed as Salesforge's AI SDR (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Leadsforge listed for lead lists (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Mailforge listed for domains and mailboxes (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Primeforge listed for premium mailboxes (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Warmforge listed for inbox warmup (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Infraforge listed for cold email infrastructure (not spoken),confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,count,"Description: his team books 1,500+ sales calls a month (not spoken)",confirmed,,,description,not yet
-ko1iHUuk3vA,Hlib Storchak,00:00:00,meaning,Description says Claude.ai but title says Claude Code,confirmed,,,description,not yet
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,person,Speaker's name spelled Eric Nowoslawski,confirmed,,,https://smartlead.ai/partner/eric-nowoslawski,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:34,person,Eric Nowoslawski runs the outbound agency Growth Engine X,confirmed,,,https://www.smartlead.ai/agency-partners/growth-engine-x,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:34,count,"Agency sends 8,000,000 emails a month for clients",confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Video length 11:53,confirmed,,,"same talk, 11:52: last caption line starts at 11:52; Whisper's last line starts at 11:50, which fits 713 s = 11:53",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Publication date 2026-04-26,not settled,,,"No date in the title, description or either transcript; a web search for the title did not find the video page or its date",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:03,tool,"Claude Code, the main tool of the video",confirmed,,,title,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:17,count,Four ways his agency uses Claude Code,confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:20,tool,Skills used to share SOPs across the team,confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:53,tool,ChatGPT and Claude web app as plain chatbots,confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:01:12,meaning,Chat window is NOT connected to your computer's files,confirmed,,,"both transcripts, 01:10: Whisper also says the chat is not connected to the files on your computer",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:01:38,meaning,He has never coded a day in his life,confirmed,,,"both transcripts, 01:34: Whisper also has him saying he has never coded a day in his life",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:01:42,tool,"code.claude.com offers terminal, desktop, VS Code and JetBrains options",confirmed,,,https://code.claude.com/docs/en/overview,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:01:49,meaning,First-time users probably should NOT use VS Code or JetBrains,confirmed,,,"both transcripts, 01:45: Whisper also says first-timers probably don't want VS Code or JetBrains",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:02:06,meaning,Asking the web chat about setup errors always works,confirmed,,,"both transcripts, 01:58: Whisper also says asking the web chat always turns out right",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:02:18,tool,Custom GPTs and fine-tuning as older ways to customise AI,confirmed,,,https://academy.openai.com/public/resources/custom-gpts,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:02:23,meaning,"Custom GPTs and fine-tuning worked okay, not fantastic",confirmed,,,"both transcripts, 02:15: Whisper also says they worked okay but weren't fantastic",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:19,tool,Cold outbound skills repository is his own,confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:22,count,Repository currently holds four main skills,confirmed,,,"both transcripts, 03:20: Whisper also says the repository has four main skills right now",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:29,time span,Copy grader based on every campaign from the last year,confirmed,,,"both transcripts, 03:24: Whisper also says every campaign they ran in the last year",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:45,count,Grader's guessing loop ran over more than a thousand campaigns,confirmed,,,https://raw.githubusercontent.com/growthenginenowoslawski/coldoutboundskills/main/README.md,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:52,company,Dynadot used for domains in the domain setup skill,confirmed,,,https://www.typingmind.com/skills/growthenginenowoslawski-zapmail-domain-setup-public,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:03:52,company,"Inbox setup API in the domain skill is Zapmail, not Zapier",corrected,Zapier,Zapmail,https://www.typingmind.com/skills/growthenginenowoslawski-zapmail-domain-setup-public; Whisper also has zapmail at 03:48,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:05,tool,Google Maps scraping skill,confirmed,,,"both transcripts, 04:04: Whisper also says there is a skill to scrape Google Maps",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:07,tool,Prospeo (captions: Prospector) search and enrich for list building,confirmed,,,description; Whisper has 'prospio' at 04:08,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:12,count,List of 12 million US businesses,confirmed,,,"both transcripts, 04:13: Whisper also has 12 million US businesses",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:24,tool,Wispr Flow (captions: WhisperFlow) used for voice dictation,confirmed,,,https://wisprflow.ai/features,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:32,count,"Request for 1,000 marketing leaders",confirmed,,,"both transcripts, 04:31: Whisper also has 1000 marketing leaders",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:36,count,Headcount filter between 10 and 100 employees,confirmed,,,"both transcripts, 04:31: Whisper also has headcount between 10 and 100",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:57,time span,"Funding raised in the last 6 months, set to 180 days",confirmed,,,"same talk, 05:02: 'funding recency 180 days' is about 6 months; Whisper has both too",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:05:39,meaning,Prospeo search endpoint does NOT return emails; enrich is needed,confirmed,,,https://prospeo.io/api-docs/search-person,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:06,meaning,Enrich endpoint usually returns the company description too,confirmed,,,"both transcripts, 06:00: Whisper also says the enrich endpoint usually comes with the company description",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:13,tool,Sonnet sub agents used for SaaS checks and ICP filtering,confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:49,company,OpenAI key used for the old direct API calls,confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:06:54,price,$200 a month Claude plan,confirmed,,,https://support.claude.com/en/articles/11049744-how-much-does-the-max-plan-cost,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:07:24,meaning,"Sub agent work costs nothing extra, no extra tokens",confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:08:12,meaning,Phone numbers stayed masked because he did not pay extra,confirmed,,,"both transcripts, 08:07: Whisper also says phone numbers stayed masked because they didn't pay extra",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:09:02,person,Auto research repository made by Andrej Karpathy,confirmed,,,https://github.com/karpathy/autoresearch,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:09:04,person,Karpathy is a leading AI researcher,confirmed,,,https://en.wikipedia.org/wiki/Andrej_Karpathy,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:09:36,tool,Google Ads bidding strategy as an example to optimise,confirmed,,,https://support.google.com/google-ads/answer/7065882?hl=en,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:10:16,meaning,Context rule: do NOT give services away free,confirmed,,,"both transcripts, 10:15: Whisper also says don't give our services away for free",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:10:22,company,Smartlead as a sending tool that auto research plugs into,confirmed,,,https://www.smartlead.ai/university/smartlead-platform-overview,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:10:22,company,"Instantly named as a sending tool, or just the word 'instantly'",not settled,,,"Whisper also has 'smart lead instantly' at 10:19, so this is the same unclear wording; it could be the tool or the adverb",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:11:25,count,Auto research installed for two enterprise customers,confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:11:29,percentage,10% of customers' overall volume given to auto research,confirmed,,,"both transcripts, 11:24: Whisper also has 10 of their overall volume; only the captions say 'percent', but 10 of a volume only makes sense as a share",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:11:34,meaning,Auto research starting to outperform human-written campaigns,confirmed,,,description,yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:11:34,count,Outperforming for one of the two customers,confirmed,,,"both transcripts, 11:33: Whisper also says for one of the customers",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,company,"Clay referral link with 3,000 free credits after upgrade (description only)",confirmed,,,description (never said in the video),yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,tool,Free campaign application form and social proof deck links (description only),confirmed,,,description (never said in the video),yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:04:16,tool,Repository includes a ready-made list of SaaS companies,confirmed,,,"both transcripts, 04:13: Whisper has 'sas company list', same meaning; the description spells it SaaS",yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,person,Speaker's name spelled Hlib Storchak,confirmed,,,https://www.salesforge.ai/author/hlib-storchak,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,Video length 08:34,confirmed,,,"same talk, 00:08:32: last caption at 8:32, and the 514 s in the metadata equals 8 min 34 s",yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,count,Upload date 2026-01-27,not settled,,,"Neither the title nor the description gives a publish date, and a web search found no page for the video",yes
+ko1iHUuk3vA,Hlib Storchak,00:00:06,meaning,News matters less to him as a GTM operator than to SDRs,confirmed,,,"both transcripts, 00:00",yes
+ko1iHUuk3vA,Hlib Storchak,00:00:23,company,Clay announced Clay as a connector inside Claude,confirmed,,,https://www.clay.com/blog/clay-in-claude,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:52,tool,Connector described as a kind of MCP,confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:01:16,meaning,Press release use case: find email and phone details for ICP contacts,confirmed,,,https://university.clay.com/docs/using-clay-in-claude,yes
+ko1iHUuk3vA,Hlib Storchak,00:01:49,meaning,"Press release use case: research a target account, including hiring signals",confirmed,,,https://university.clay.com/docs/using-clay-in-claude,yes
+ko1iHUuk3vA,Hlib Storchak,00:02:14,meaning,Press release use case: draft email copy after account research,confirmed,,,https://university.clay.com/docs/using-clay-in-claude,yes
+ko1iHUuk3vA,Hlib Storchak,00:02:21,meaning,Press release use case: map buying centers in target accounts,confirmed,,,https://www.clay.com/blog/clay-in-claude,yes
+ko1iHUuk3vA,Hlib Storchak,00:02:32,meaning,Press release use case: multi-thread deals with stakeholder intelligence,confirmed,,,https://community.clay.com/x/announcements/msg_zyDiiEcC5SBF/clay-now-integrated-with-claude-for-end-to-end-pro,yes
+ko1iHUuk3vA,Hlib Storchak,00:03:05,count,Prompt asks for the 10 most recent hires,confirmed,,,"both transcripts, 03:03",yes
+ko1iHUuk3vA,Hlib Storchak,00:03:09,company,Example company is Strongest Group,confirmed,,,https://www.designrush.com/agency/profile/strongest-group,yes
+ko1iHUuk3vA,Hlib Storchak,00:03:12,person,Speaker works at Strongest Group,confirmed,,,https://www.salesforge.ai/author/hlib-storchak,yes
+ko1iHUuk3vA,Hlib Storchak,00:03:50,meaning,Some listed people did not join in January but changed role,confirmed,,,"same talk, 00:04:00: says they got into a new role instead",yes
+ko1iHUuk3vA,Hlib Storchak,00:03:55,time span,Joining date shown as January,confirmed,,,"both transcripts, 03:48",yes
+ko1iHUuk3vA,Hlib Storchak,00:04:02,person,Name ESSA in the hires list,not settled,,,"Whisper hears the same sound at 03:55, but nothing public shows how the name is spelled",yes
+ko1iHUuk3vA,Hlib Storchak,00:04:05,person,Names Hari and Milan as recent hires,not settled,,,"Whisper writes Harry where the captions write Hari, at 04:04. Nothing public shows the spelling",yes
+ko1iHUuk3vA,Hlib Storchak,00:04:05,meaning,"Some hires results were 'not bad', meaning good",confirmed,,,"same talk, 00:04:12: calls the results pretty okay",yes
+ko1iHUuk3vA,Hlib Storchak,00:04:27,count,Prompt asks for two decision makers,confirmed,,,"both transcripts, 04:23",yes
+ko1iHUuk3vA,Hlib Storchak,00:04:53,meaning,He admits the tool is not perfect,confirmed,,,"same talk, 00:04:50: he had to run the request again",yes
+ko1iHUuk3vA,Hlib Storchak,00:05:00,person,"Contact name spelled Toni, not Tony (Toni Heiskanen)",corrected,Tony,Toni (Toni Heiskanen),https://search.vainu.com/company/2345082797/,yes
+ko1iHUuk3vA,Hlib Storchak,00:06:57,person,Toni is the CEO of Strongest Group,confirmed,,,https://search.vainu.com/company/2345082797/,yes
+ko1iHUuk3vA,Hlib Storchak,00:05:06,person,Second result heard as Tommy,not settled,,,"Whisper also hears Tommy at 05:06, but that only matches the sound. Who this person is and how the name is spelled stay unproven",yes
+ko1iHUuk3vA,Hlib Storchak,00:05:08,person,Second result's role given as CEO,confirmed,,,"both transcripts, 05:06: both have him call the second result the CEO (the item is what he said, not who the real CEO is)",yes
+ko1iHUuk3vA,Hlib Storchak,00:05:13,person,"Missing co-founder spelled Tomi Tolonen, not Tommy",corrected,Tommy,Tomi Tolonen,https://www.casestudies.com/company/seidat/case-study/the-growth-in-sales-has-been-amazing,yes
+ko1iHUuk3vA,Hlib Storchak,00:05:13,person,Tomi's role: chief growth officer and co-founder,confirmed,,,"both transcripts, 05:10: both have him say chief growth officer and co-founder",yes
+ko1iHUuk3vA,Hlib Storchak,00:06:05,count,Email says 17+ sales and GTM roles added in July,confirmed,,,"both transcripts, 06:03: the generated email says 17+ sales and GTM roles in July",yes
+ko1iHUuk3vA,Hlib Storchak,00:06:15,meaning,He says the opener is not a very good line,confirmed,,,"both transcripts, 06:14",yes
+ko1iHUuk3vA,Hlib Storchak,00:07:34,meaning,He says the found email address was correct,confirmed,,,"both transcripts, 07:33: Whisper has him say that's absolutely right",yes
+ko1iHUuk3vA,Hlib Storchak,00:07:44,meaning,Not a big update for GTM agencies,confirmed,,,"same talk, 00:00:06: says the news is not for someone running GTM like him",yes
+ko1iHUuk3vA,Hlib Storchak,00:08:01,count,Teams with at least five to seven SDRs,confirmed,,,"both transcripts, 07:58",yes
+ko1iHUuk3vA,Hlib Storchak,00:08:13,time span,Contact info and research in seconds,confirmed,,,"both transcripts, 08:13",yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description setup: Claude.ai on a Pro or Team plan (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description setup guide URL clay.com/blog/clay-in-claude (not spoken),confirmed,,,https://www.clay.com/blog/clay-in-claude,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,Description: research to ready email in under 3 minutes (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,"Description: old workflow 15-20 minutes, now 2-3 (not spoken)",confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,count,"Description: Clay affiliate offer of 3,000 free credits (not spoken)",confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Prospeo listed for emails and phone numbers (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Salesforge listed for multichannel sending (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Agent Frank listed as Salesforge's AI SDR (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Leadsforge listed for lead lists (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Mailforge listed for domains and mailboxes (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Primeforge listed for premium mailboxes (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Warmforge listed for inbox warmup (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,tool,Description: Infraforge listed for cold email infrastructure (not spoken),confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,count,"Description: his team books 1,500+ sales calls a month (not spoken)",confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,meaning,Description says Claude.ai but title says Claude Code,confirmed,,,description,yes
+ko1iHUuk3vA,Hlib Storchak,00:02:40,meaning,Multi-threading use case: every C-suite decision maker in one company,confirmed,,,"both transcripts, 02:34-02:40: captions have CCU and Whisper has csu, both the sound of C-suite before decision makers",yes
+ko1iHUuk3vA,Hlib Storchak,00:05:49,tool,The tool pitched in the email prompt is a cold calling training tool,corrected,a free trial of the training tool,a free trial of a cold calling training tool,"same talk, 06:30: the email Claude writes from this prompt calls it a cold calling training tool. Whisper has cold calling at 05:30",yes
+ko1iHUuk3vA,Hlib Storchak,00:07:11,meaning,Last prompt asks Claude to find the email address,confirmed,,,"same talk, 07:26: says the last step is to find the email address",yes
+ko1iHUuk3vA,Hlib Storchak,00:07:14,person,Whose email address the last prompt names is unclear,not settled,,,Captions have a garbled 24 here and Whisper has nothing at this spot,yes
 9ZgJyU9OCx0,Tim Yakubson,00:00:00,person,Speaker's name spelled Tim Yakubson,confirmed,,,description,not yet
 9ZgJyU9OCx0,Tim Yakubson,00:00:00,time span,Video length 35:54 in the source line,confirmed,,,"metadata gives 2154 seconds, and 2154 s = 35 min 54 s",not yet
 9ZgJyU9OCx0,Tim Yakubson,00:00:00,count,Upload date 2026-02-09 in the source line,not settled,,,No page found that shows the upload date,not yet
@@ -166,104 +171,105 @@ ko1iHUuk3vA,Hlib Storchak,00:00:00,meaning,Description says Claude.ai but title 
 9ZgJyU9OCx0,Tim Yakubson,00:35:05,price,Apollo is a 50 or $100 subscription,not settled,,,Third-party pricing pages vary by plan and billing period; the vague range isn't clearly confirmed,not yet
 9ZgJyU9OCx0,Tim Yakubson,00:35:09,meaning,Personalisation at scale was touched on only briefly,confirmed,,,"same talk, 20:28: Clay personalisation came up only as 'a quick pause'",not yet
 9ZgJyU9OCx0,Tim Yakubson,00:35:40,meaning,Full cold outreach training plan behind second description link,not settled,,,Second link is the freebies guide; nothing shows it includes the training plan,not yet
-N_HAfuyMlpM,Christian Bonnier,00:00,person,"Spelling of host's name, Christian Bonnier",confirmed,,,https://buzzsprout.com/2231856/14232739,not yet
-N_HAfuyMlpM,Christian Bonnier,10:22,person,"Christian's role: co-founder of ListKit (he calls it ""we"")",confirmed,,,https://buzzsprout.com/2231856/14232739,not yet
-N_HAfuyMlpM,Christian Bonnier,00:01,person,"Guest's name, Daniel (first name only)",not settled,,,Not in the title or description. Searched for Daniel with the agency name and found no match,not yet
-N_HAfuyMlpM,Christian Bonnier,00:03,person,Daniel's role: runs a YouTube agency,confirmed,,,"same talk, 00:40: Daniel says himself ""I run a YouTube agency""",not yet
-N_HAfuyMlpM,Christian Bonnier,00:01,company,"ListKit spelling, an all-in-one cold email platform",confirmed,,,https://www.listkit.io/,not yet
-N_HAfuyMlpM,Christian Bonnier,00:01,meaning,Daniel has never sent a cold email,confirmed,,,"same talk, 00:22 and 09:57: ""complete beginner launch his first cold email campaign""",not yet
-N_HAfuyMlpM,Christian Bonnier,00:07,time span,Campaign set up in 15 to 20 minutes,not settled,,,"The title says 30 minutes and 09:52 says 16 minutes, so the sources disagree",not yet
-N_HAfuyMlpM,Christian Bonnier,00:27,price,"Sales by year end, captions ""a4 million""",corrected,"""a4 million""","a quarter million ($250,000)",description,not yet
-N_HAfuyMlpM,Christian Bonnier,01:00,count,"One bundle sends 1,000 emails a day",confirmed,,,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include,not yet
-N_HAfuyMlpM,Christian Bonnier,01:04,count,22 sending days a month,not settled,,,No second statement or arithmetic in the talk,not yet
-N_HAfuyMlpM,Christian Bonnier,01:06,count,About 220 replies a month,not settled,,,No second statement or arithmetic in the talk,not yet
-N_HAfuyMlpM,Christian Bonnier,01:09,count,"11 positive replies, or qualified leads, a month",confirmed,,,"same talk, 01:15: ""you can generate 11 qualified leads""",not yet
-N_HAfuyMlpM,Christian Bonnier,01:11,count,"10,000 people reached a month",not settled,,,"Doesn't fit 1,000 x 22. Nothing else in the talk confirms it",not yet
-N_HAfuyMlpM,Christian Bonnier,01:17,count,4 of the 11 leads become meetings,not settled,,,No second statement in the talk,not yet
-N_HAfuyMlpM,Christian Bonnier,01:19,count,One client closed a month,confirmed,,,"same talk, 01:29: $18,000 signed ""every single month"" = 1 client x $3k x 6 months",not yet
-N_HAfuyMlpM,Christian Bonnier,01:23,price,"Client worth $3,000 a month (low end)",confirmed,,,"same talk, 01:29: $3,000 x 6 months = $18,000",not yet
-N_HAfuyMlpM,Christian Bonnier,01:23,price,"Client worth up to $5,000 a month (high end)",not settled,,,No arithmetic in the talk uses the $5k figure,not yet
-N_HAfuyMlpM,Christian Bonnier,01:25,time span,Clients stay six months,confirmed,,,"same talk, 01:29: $3k x 6 = $18,000",not yet
-N_HAfuyMlpM,Christian Bonnier,01:29,price,"About $18,000 lifetime value signed each month",confirmed,,,"same talk, 01:23 and 01:25: $3k x 6 months",not yet
-N_HAfuyMlpM,Christian Bonnier,01:33,price,"Over $100,000 to $200,000 in retainers a year",confirmed,,,"same talk, 01:32: 12 x $18,000 = $216,000; title also says $200,000",not yet
-N_HAfuyMlpM,Christian Bonnier,01:47,tool,ListKit pre-warmed domains versus branded domains,confirmed,,,https://docs.listkit.io/en/articles/16139818-what-are-listkit-s-pre-warmed-inboxes-and-how-do-i-set-them-up,not yet
-N_HAfuyMlpM,Christian Bonnier,01:58,meaning,"Pre-warmed: send day one at low volume, no two-week warm-up",confirmed,,,https://docs.listkit.io/en/articles/16139818-what-are-listkit-s-pre-warmed-inboxes-and-how-do-i-set-them-up,not yet
-N_HAfuyMlpM,Christian Bonnier,02:14,count,40 inboxes in the account,confirmed,,,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include,not yet
-N_HAfuyMlpM,Christian Bonnier,02:16,time span,Inbox setup takes 4 minutes,not settled,,,"ListKit docs say first send within minutes, sometimes up to 72 hours. No 4-minute figure",not yet
-N_HAfuyMlpM,Christian Bonnier,02:42,meaning,Agency owners more hesitant to invest in personal brand,not settled,,,No other moment in the talk restates it,not yet
-N_HAfuyMlpM,Christian Bonnier,02:50,price,"Target clients make at least $30,000 a month",not settled,,,No second statement in the talk,not yet
-N_HAfuyMlpM,Christian Bonnier,02:52,meaning,Revenue cannot be filtered in ListKit,not settled,,,Not found in ListKit docs or elsewhere in the talk,not yet
-N_HAfuyMlpM,Christian Bonnier,03:53,meaning,Fitness and life coaches don't want the service,confirmed,,,"same talk, 03:53 and 04:06: ""people we don't want is fitness coaches""; then they exclude fitness and life",not yet
-N_HAfuyMlpM,Christian Bonnier,05:04,meaning,Most successful clients do business consulting,confirmed,,,"same talk, 05:14: they then add business consulting as the first industry",not yet
-N_HAfuyMlpM,Christian Bonnier,05:32,count,"92,000 people after industry filter",not settled,,,Shown only on screen. Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,05:45,meaning,UK people less eager,not settled,,,No other moment in the talk restates it,not yet
-N_HAfuyMlpM,Christian Bonnier,05:51,count,"About 22,000 expected after US filter",not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,06:01,count,Usually selects the first 20 job titles,not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,06:29,count,"4,652 leads exported, about 4,600",confirmed,,,"same talk, 06:43: ""list of 4600 people""; 06:09: ""a few thousand""",not yet
-N_HAfuyMlpM,Christian Bonnier,06:39,meaning,ListKit lists need no separate verification or formatting,confirmed,,,"same talk, 11:57: ""you don't need to verify any emails, you don't need to format the spreadsheet""",not yet
-N_HAfuyMlpM,Christian Bonnier,06:59,tool,ListKit AI script writer generates the sequence,confirmed,,,https://docs.listkit.io/en/articles/16146916-how-do-i-use-the-ai-script-writer-to-write-my-cold-email-sequence,not yet
-N_HAfuyMlpM,Christian Bonnier,07:07,count,One video posted a week,confirmed,,,"same talk, 08:52: ""We post one video a week for you""",not yet
-N_HAfuyMlpM,Christian Bonnier,07:29,count,Strategy document with four videos,confirmed,,,"same talk, 08:01: ""four video YouTube series""",not yet
-N_HAfuyMlpM,Christian Bonnier,07:57,tool,"CTA type captioned ""demorial""",not settled,,,Checked ListKit script writer docs. No CTA type with that name found,not yet
-N_HAfuyMlpM,Christian Bonnier,08:15,meaning,No special industry language needed for YouTube,confirmed,,,"same talk, 08:16: ""That's not really super relevant for this""",not yet
-N_HAfuyMlpM,Christian Bonnier,08:34,count,Guarantee of at least five booked calls a month,not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,08:38,count,AI writes a three-step sequence,confirmed,,,https://docs.listkit.io/en/articles/16146916-how-do-i-use-the-ai-script-writer-to-write-my-cold-email-sequence,not yet
-N_HAfuyMlpM,Christian Bonnier,08:39,time span,Manual writing takes 15 to 30+ minutes,not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,08:44,time span,Takes Christian 20 minutes as an expert,not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,08:58,meaning,Christian would drop thumbnails from copy,confirmed,,,"same talk, 09:00: Daniel pushes back, ""We do send them thumbnails""",not yet
-N_HAfuyMlpM,Christian Bonnier,09:09,tool,Loom video as call to action and in replies,confirmed,,,https://www.atlassian.com/software/loom,not yet
-N_HAfuyMlpM,Christian Bonnier,09:18,percentage,AI copy gets 90% of the way there,not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,09:20,time span,Email 2 sent 3 days later,not settled,,,Said once. Not found in docs,not yet
-N_HAfuyMlpM,Christian Bonnier,09:44,company,"Daniel's agency name, YouTube to Clients",not settled,,,Searched the exact name with agency. No matching site found,not yet
-N_HAfuyMlpM,Christian Bonnier,09:52,time span,Beginner to campaign in 16 minutes,not settled,,,"Title says 30 minutes, 00:07 says 15 to 20, so the sources disagree",not yet
-N_HAfuyMlpM,Christian Bonnier,10:19,time span,Scripts written with AI in three minutes,not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,10:42,price,ListKit bundle price per month,corrected,"""597 bundle"" and ""5.97 a month""",$597 a month,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include,not yet
-N_HAfuyMlpM,Christian Bonnier,10:45,tool,"Bundle includes domains, inboxes, leads, sending, AI script writer",confirmed,,,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include,not yet
-N_HAfuyMlpM,Christian Bonnier,11:33,time span,List verification takes a few minutes,not settled,,,Not found in docs,not yet
-N_HAfuyMlpM,Christian Bonnier,11:46,tool,Import from order history feature,not settled,,,Not looked up in ListKit docs,not yet
-N_HAfuyMlpM,Christian Bonnier,12:20,time span,"10 to 15 minutes setup, 10 minutes a day",not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,12:29,time span,New campaign weekly or every other week,not settled,,,Said once,not yet
-N_HAfuyMlpM,Christian Bonnier,12:41,count,"Phone number 3 credits, email 1 credit",confirmed,,,https://docs.listkit.io/en/articles/16023743-what-are-listkit-credits-and-how-do-they-work,not yet
-N_HAfuyMlpM,Christian Bonnier,10:50,time span,15-minute cold email consulting call offered (booking link in description),confirmed,,,description,not yet
-paF4J941uqg,Cody Schneider,00:00:48,person,Speaker's name spelled Cody Schneider,confirmed,,,https://zerotoumm.riverside.com/e/cody-schneider-graphed-what-it-takes-to-build-ai-marketing-agents-that-work,not yet
-paF4J941uqg,Cody Schneider,00:00:48,person,Cody Schneider's role: co-founder of Graphed,confirmed,,,https://zerotoumm.riverside.com/e/cody-schneider-graphed-what-it-takes-to-build-ai-marketing-agents-that-work,not yet
-paF4J941uqg,Cody Schneider,00:00:49,company,"Captions' graph.com is Graphed, an AI data analyst at graphed.com",confirmed,,,description,not yet
-paF4J941uqg,Cody Schneider,00:00:51,time span,Over 15 years doing marketing,not settled,,,"Looked for a bio with this figure. One podcast page says 15+ years in internet business, not marketing: https://www.minterdial.com/2026/03/cody-schneider/",not yet
-paF4J941uqg,Cody Schneider,00:00:17,time span,Setup takes about 10 minutes,not settled,,,Spoken once; nothing else in the talk or the description gives the setup time,not yet
-paF4J941uqg,Cody Schneider,00:00:42,meaning,"""This isn't a skill, this is actual work""",not settled,,,Said once and the wording is odd; may be a caption error. No other moment restates it,not yet
-paF4J941uqg,Cody Schneider,00:00:01,tool,Claude Code is the main tool,confirmed,,,title,not yet
-paF4J941uqg,Cody Schneider,00:01:03,tool,Captions' Claude Co-work is Anthropic's Claude Cowork,confirmed,,,https://www.claude.com/cowork,not yet
-paF4J941uqg,Cody Schneider,00:01:03,tool,"Captions' 'in 8 n' is n8n, the workflow automation tool",confirmed,,,https://en.wikipedia.org/wiki/N8n,not yet
-paF4J941uqg,Cody Schneider,00:01:01,meaning,Start in Claude Code rather than Cowork or n8n; no reason given,confirmed,,,"title, and same talk: Cowork and n8n are never named again after 01:05, and every demo uses Claude Code",not yet
-paF4J941uqg,Cody Schneider,00:01:48,company,Clay (clay.com) first owned the GTM engineering label,confirmed,,,https://www.clay.com/blog/gtm-engineering?via=james-praise,not yet
-paF4J941uqg,Cody Schneider,00:03:08,tool,"Folder name 'Graft Growth Agents', written Graphed Growth Agents",not settled,,,"Private folder name, so there is no public page; it is only on screen",not yet
-paF4J941uqg,Cody Schneider,00:03:33,meaning,Claude.md tells Claude to add every new API key to the environment file,confirmed,,,"same talk, 04:58-05:05: the spoken prompt asks for the same instruction",not yet
-paF4J941uqg,Cody Schneider,00:03:47,meaning,He does not use the Claude desktop app; he uses the terminal,confirmed,,,"same talk, 03:49 and 03:56: says he works out of the terminal, then opens one",not yet
-paF4J941uqg,Cody Schneider,00:04:38,tool,"Dictation app Superwhisper, started with Option+Space",confirmed,,,https://superwhisper.com/docs/get-started/settings-shortcuts,not yet
-paF4J941uqg,Cody Schneider,00:04:39,person,"Shout-out to Neil, Superwhisper's founder Neil Chudleigh",confirmed,,,https://deepgram.com/podcast/aiminds-014-neil-chudleigh-creator-and-founder-of-superwhisper,not yet
-paF4J941uqg,Cody Schneider,00:05:20,count,Runs about five terminals at once,not settled,,,Said once; nothing else gives the number,not yet
-paF4J941uqg,Cody Schneider,00:05:37,time span,"Keyword research, writing and publishing done in about 5 minutes",not settled,,,Said once; no timer or second statement in the talk,not yet
-paF4J941uqg,Cody Schneider,00:05:50,tool,Keywords Everywhere API for keyword research,confirmed,,,https://keywordseverywhere.com/api-documentation.html,not yet
-paF4J941uqg,Cody Schneider,00:05:55,tool,"Looker Studio and Metabase, the BI tools in the keyword",confirmed,,,https://www.metabase.com/lp/metabase-vs-looker-studio,not yet
-paF4J941uqg,Cody Schneider,00:07:29,count,"Blog post length 1,500 words",confirmed,,,"same talk, 08:52: 'write that 1,500-word article', said as narration rather than as the prompt",not yet
-paF4J941uqg,Cody Schneider,00:07:49,meaning,Google's current page-one results signal what a good result looks like,confirmed,,,"same talk, 08:00-08:06: restated in different words",not yet
-paF4J941uqg,Cody Schneider,00:08:15,time span,AI interviews you for about 30 minutes,not settled,,,Said once; no other mention,not yet
-paF4J941uqg,Cody Schneider,00:08:38,meaning,The basic version is pretty good and will rank,not settled,,,08:40 ('take this further') backs 'pretty good' but nothing backs 'will rank',not yet
-paF4J941uqg,Cody Schneider,00:08:58,tool,"Strapi as the CMS, publishing through its API",confirmed,,,https://strapi.io/customizable-api,not yet
-paF4J941uqg,Cody Schneider,00:09:00,tool,Webflow as another CMS the process works with,confirmed,,,https://webflow.com/cms,not yet
-paF4J941uqg,Cody Schneider,00:09:02,tool,WordPress as another place to publish,confirmed,,,https://developer.wordpress.org/reference/functions/wp_publish_post/?output_format=md,not yet
-paF4J941uqg,Cody Schneider,00:09:34,meaning,He disagrees content is slop; calls it a skill issue from missing guardrails,confirmed,,,"same talk, 09:36: 'You can 100% get good content' fits the disagreement",not yet
-paF4J941uqg,Cody Schneider,00:09:46,meaning,Thinking your job will NOT be changed means you're fooling yourself,confirmed,,,"same talk, 09:52: 'this is going to affect every person' in growth roles",not yet
-paF4J941uqg,Cody Schneider,00:10:07,meaning,Critics are not refreshing or improving their content,confirmed,,,"same talk, 10:10: he then shows how to have it improve the content",not yet
-paF4J941uqg,Cody Schneider,00:10:16,tool,Google Search Console as the source for impressions and clicks,confirmed,,,https://support.google.com/webmasters/answer/7576553,not yet
-paF4J941uqg,Cody Schneider,00:10:38,tool,Graphed MCP works with Claude Code (captions say Graph MCP),confirmed,,,https://www.graphed.com/mcp,not yet
-paF4J941uqg,Cody Schneider,00:10:53,count,Pull the top five versus pages,confirmed,,,"same talk, 10:57 'those top five pages' and 11:38 'top five versus articles'",not yet
-paF4J941uqg,Cody Schneider,00:11:58,meaning,"Clicks are much lower than impressions, so clicks go on the right axis",confirmed,,,"same talk, 12:04: 'left side will be impressions, right side will be clicks'",not yet
-paF4J941uqg,Cody Schneider,00:12:32,count,Graphed free trial is 14 days and includes 10 seats,confirmed,,,https://www.graphed.com/page/ai-marketing-dashboard,not yet
-paF4J941uqg,Cody Schneider,00:06:57,company,Free course at gtmengineeringcourse.com,confirmed,,,description,not yet
-paF4J941uqg,Cody Schneider,00:00:00,tool,Graphed marketing skills repository on GitHub,confirmed,,,description,not yet
-paF4J941uqg,Cody Schneider,00:00:00,time span,Upload date 2026-03-06,not settled,,,"Not in the title, description or captions; no search done for the video page",not yet
-paF4J941uqg,Cody Schneider,00:00:00,time span,Video length 13:20,not settled,,,"Metadata says 800 s, which is not an allowed proof; the last caption at 13:18 fits but doesn't prove it",not yet
+N_HAfuyMlpM,Christian Bonnier,00:00,person,"Spelling of host's name, Christian Bonnier",confirmed,,,https://buzzsprout.com/2231856/14232739,yes
+N_HAfuyMlpM,Christian Bonnier,10:22,person,"Christian's role: co-founder of ListKit (he calls it ""we"")",confirmed,,,https://buzzsprout.com/2231856/14232739,yes
+N_HAfuyMlpM,Christian Bonnier,00:01,person,"Guest's name, Daniel (first name only)",not settled,,,"both transcripts, 00:00 and 00:39, sound like Daniel, but that does not prove the spelling. Not in the title or description. A search for the agency name found no matching person",yes
+N_HAfuyMlpM,Christian Bonnier,00:03,person,Daniel's role: runs a YouTube agency,confirmed,,,"same talk, 00:40: Daniel says he runs a YouTube agency; both transcripts, 00:39",yes
+N_HAfuyMlpM,Christian Bonnier,00:01,company,"ListKit spelling, an all-in-one cold email platform",confirmed,,,https://www.listkit.io/,yes
+N_HAfuyMlpM,Christian Bonnier,00:01,meaning,Daniel has never sent a cold email,confirmed,,,"both transcripts, 00:04; same talk, 00:21: 'complete beginner launch his first cold email campaign'",yes
+N_HAfuyMlpM,Christian Bonnier,00:07,time span,Campaign set up in 15 to 20 minutes,confirmed,,,"both transcripts, 00:04: '15 to 20 minutes'. This is what he says; it is not checked against the actual time taken",yes
+N_HAfuyMlpM,Christian Bonnier,00:27,price,"Sales by year end, captions ""a4 million""",corrected,a4 million,"a quarter million ($250,000)","description; both transcripts, 00:25 (Whisper: 'a quarter million dollars')",yes
+N_HAfuyMlpM,Christian Bonnier,01:00,count,"One bundle sends 1,000 emails a day",confirmed,,,"https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include; both transcripts, 00:58",yes
+N_HAfuyMlpM,Christian Bonnier,01:04,count,22 sending days a month,confirmed,,,"both transcripts, 01:03: '22 sending days a month'",yes
+N_HAfuyMlpM,Christian Bonnier,01:06,count,About 220 replies a month,confirmed,,,"both transcripts, 01:03: 'around 220 replies'",yes
+N_HAfuyMlpM,Christian Bonnier,01:09,count,"11 positive replies, or qualified leads, a month",confirmed,,,"both transcripts, 01:09 and 01:14: 11 positive, 11 qualified leads",yes
+N_HAfuyMlpM,Christian Bonnier,01:11,count,"10,000 people reached a month",confirmed,,,"both transcripts, 01:09: '10 000 people a month'. This is the spoken figure; line 43 already notes that it does not match 1,000 x 22",yes
+N_HAfuyMlpM,Christian Bonnier,01:17,count,4 of the 11 leads become meetings,confirmed,,,"both transcripts, 01:14: 'four of those turn into meetings'",yes
+N_HAfuyMlpM,Christian Bonnier,01:19,count,One client closed a month,confirmed,,,"both transcripts, 01:14: 'closes even one client a month'",yes
+N_HAfuyMlpM,Christian Bonnier,01:23,price,"Client worth $3,000 a month (low end)",confirmed,,,"both transcripts, 01:20: 'three to five k a month'",yes
+N_HAfuyMlpM,Christian Bonnier,01:23,price,"Client worth up to $5,000 a month (high end)",confirmed,,,"both transcripts, 01:20: 'three to five k a month', said twice",yes
+N_HAfuyMlpM,Christian Bonnier,01:25,time span,Clients stay six months,confirmed,,,"both transcripts, 01:24: 'stay for six months'",yes
+N_HAfuyMlpM,Christian Bonnier,01:29,price,"About $18,000 lifetime value signed each month",confirmed,,,"both transcripts, 01:29: 'eighteen thousand dollars worth of lifetime value'",yes
+N_HAfuyMlpM,Christian Bonnier,01:33,price,"Over $100,000 to $200,000 in retainers a year",confirmed,,,"both transcripts, 01:34; title says $200,000",yes
+N_HAfuyMlpM,Christian Bonnier,01:47,tool,ListKit pre-warmed domains versus branded domains,confirmed,,,https://docs.listkit.io/en/articles/16139818-what-are-listkit-s-pre-warmed-inboxes-and-how-do-i-set-them-up,yes
+N_HAfuyMlpM,Christian Bonnier,01:58,meaning,"Pre-warmed: send day one at low volume, no two-week warm-up",confirmed,,,"https://docs.listkit.io/en/articles/16139818-what-are-listkit-s-pre-warmed-inboxes-and-how-do-i-set-them-up; both transcripts, 01:56 (Whisper: 'two week warmup')",yes
+N_HAfuyMlpM,Christian Bonnier,02:14,count,40 inboxes in the account,confirmed,,,"https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include; both transcripts, 02:11",yes
+N_HAfuyMlpM,Christian Bonnier,02:16,time span,Inbox setup takes 4 minutes,confirmed,,,"both transcripts, 02:16: 'that process takes four minutes'. This is what he says; the ListKit docs give no 4-minute figure",yes
+N_HAfuyMlpM,Christian Bonnier,02:42,meaning,Agency owners more hesitant to invest in personal brand,confirmed,,,"both transcripts, 02:42: 'a bit more hesitant to investing into their personal brand'",yes
+N_HAfuyMlpM,Christian Bonnier,02:50,price,"Target clients make at least $30,000 a month",confirmed,,,"both transcripts, 02:49: 'at least like 30k a month'",yes
+N_HAfuyMlpM,Christian Bonnier,02:52,meaning,Revenue cannot be filtered in ListKit,confirmed,,,"both transcripts, 02:49: 'on this you can't filter for that'",yes
+N_HAfuyMlpM,Christian Bonnier,03:53,meaning,Fitness and life coaches don't want the service,confirmed,,,"both transcripts, 03:48 and 04:01",yes
+N_HAfuyMlpM,Christian Bonnier,05:04,meaning,Most successful clients do business consulting,confirmed,,,"both transcripts, 05:03: 'most of our successful clients are people who do business consulting'",yes
+N_HAfuyMlpM,Christian Bonnier,05:32,count,"92,000 people after industry filter",confirmed,,,"both transcripts, 05:28: '92 000 people'",yes
+N_HAfuyMlpM,Christian Bonnier,05:45,meaning,UK people less eager,confirmed,,,"both transcripts, 05:43: 'uk people just aren't that eager'",yes
+N_HAfuyMlpM,Christian Bonnier,05:51,count,"About 22,000 expected after US filter",confirmed,,,"both transcripts, 05:49: 'bring us down to 22 000'",yes
+N_HAfuyMlpM,Christian Bonnier,06:01,count,Usually selects the first 20 job titles,confirmed,,,"both transcripts, 06:01: 'select the first like 20'",yes
+N_HAfuyMlpM,Christian Bonnier,06:29,count,"4,652 leads exported, about 4,600",confirmed,,,"both transcripts, 06:27 ('four six five two') and 06:40 ('4600 people')",yes
+N_HAfuyMlpM,Christian Bonnier,06:39,meaning,ListKit lists need no separate verification or formatting,confirmed,,,"both transcripts, 06:36; same talk, 11:57",yes
+N_HAfuyMlpM,Christian Bonnier,06:59,tool,ListKit AI script writer generates the sequence,confirmed,,,https://docs.listkit.io/en/articles/16146916-how-do-i-use-the-ai-script-writer-to-write-my-cold-email-sequence,yes
+N_HAfuyMlpM,Christian Bonnier,07:07,count,One video posted a week,confirmed,,,"both transcripts, 07:02 and 08:52",yes
+N_HAfuyMlpM,Christian Bonnier,07:29,count,Strategy document with four videos,confirmed,,,"both transcripts, 07:23 and 08:01",yes
+N_HAfuyMlpM,Christian Bonnier,07:57,tool,"CTA type captioned ""demorial""",not settled,,,"Whisper at 07:49 has 'demo slash trial', not 'demorial'. The ListKit script writer docs (https://docs.listkit.io/en/articles/16146916-how-do-i-use-the-ai-script-writer-to-write-my-cold-email-sequence) mention a demo CTA but list no CTA type with this name, so neither reading is proven. Line 105 already has its note",yes
+N_HAfuyMlpM,Christian Bonnier,08:15,meaning,No special industry language needed for YouTube,confirmed,,,"both transcripts, 08:12: 'not really super relevant for this'",yes
+N_HAfuyMlpM,Christian Bonnier,08:34,count,Guarantee of at least five booked calls a month,confirmed,,,"both transcripts, 08:31: 'guarantee five book calls a month, bare minimum'",yes
+N_HAfuyMlpM,Christian Bonnier,08:38,count,AI writes a three-step sequence,confirmed,,,"https://docs.listkit.io/en/articles/16146916-how-do-i-use-the-ai-script-writer-to-write-my-cold-email-sequence; both transcripts, 08:36",yes
+N_HAfuyMlpM,Christian Bonnier,08:39,time span,Manual writing takes 15 to 30+ minutes,confirmed,,,"both transcripts, 08:36: '15 to 30 plus minutes'",yes
+N_HAfuyMlpM,Christian Bonnier,08:44,time span,Takes Christian 20 minutes as an expert,confirmed,,,"both transcripts, 08:43: 'takes me 20 minutes'",yes
+N_HAfuyMlpM,Christian Bonnier,08:58,meaning,Christian would drop thumbnails from copy,confirmed,,,"same talk, 08:54: Whisper leaves out 'not', but 'a little unnecessary' and Daniel's pushback at 09:00 ('we do send them') back the captions",yes
+N_HAfuyMlpM,Christian Bonnier,09:09,tool,Loom video as call to action and in replies,confirmed,,,"https://www.atlassian.com/software/loom; both transcripts, 09:08 and 11:16",yes
+N_HAfuyMlpM,Christian Bonnier,09:18,percentage,AI copy gets 90% of the way there,confirmed,,,"both transcripts, 09:17: 'gets you 90 of the way there'",yes
+N_HAfuyMlpM,Christian Bonnier,09:20,time span,Email 2 sent 3 days later,confirmed,,,"both transcripts, 09:17: 'email two is three days later'",yes
+N_HAfuyMlpM,Christian Bonnier,09:44,company,"Daniel's agency name, YouTube to Clients",not settled,,,"both transcripts, 09:43, sound like 'YouTube to Clients', which does not prove the spelling. An exact-name search found no matching agency. Line 124 already has its note",yes
+N_HAfuyMlpM,Christian Bonnier,09:52,time span,Beginner to campaign in 16 minutes,confirmed,,,"both transcripts, 09:48: 'so in 16 minutes'",yes
+N_HAfuyMlpM,Christian Bonnier,10:19,time span,Scripts written with AI in three minutes,confirmed,,,"both transcripts, 10:17: 'with AI in three minutes'",yes
+N_HAfuyMlpM,Christian Bonnier,10:42,price,ListKit bundle price per month,corrected,597 bundle / 5.97 a month,$597 a month,https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include. Whisper's '$5.97' at 10:39 repeats the same misreading and gives no real reason to doubt the docs,yes
+N_HAfuyMlpM,Christian Bonnier,10:45,tool,"Bundle includes domains, inboxes, leads, sending, AI script writer",confirmed,,,"https://docs.listkit.io/en/articles/15926202-what-is-listkit-bundles-and-what-does-it-include; both transcripts, 10:44",yes
+N_HAfuyMlpM,Christian Bonnier,11:33,time span,List verification takes a few minutes,confirmed,,,"both transcripts, 11:28: 'it does take a few minutes to get your list verified'",yes
+N_HAfuyMlpM,Christian Bonnier,11:46,tool,Import from order history feature,confirmed,,,"https://docs.listkit.io/en/articles/16127615-how-do-i-push-leads-from-order-history-directly-into-a-campaign; both transcripts, 11:41",yes
+N_HAfuyMlpM,Christian Bonnier,12:20,time span,"10 to 15 minutes setup, 10 minutes a day",confirmed,,,"both transcripts, 12:18: '10 to 15 minutes of setup time and then 10 minutes a day'",yes
+N_HAfuyMlpM,Christian Bonnier,12:29,time span,New campaign weekly or every other week,confirmed,,,"both transcripts, 12:27: 'once a week or once every other week'",yes
+N_HAfuyMlpM,Christian Bonnier,12:41,count,"Phone number 3 credits, email 1 credit",confirmed,,,"https://docs.listkit.io/en/articles/16023743-what-are-listkit-credits-and-how-do-they-work; both transcripts, 12:37",yes
+N_HAfuyMlpM,Christian Bonnier,10:50,time span,15-minute cold email consulting call offered (booking link in description),confirmed,,,description,yes
+N_HAfuyMlpM,Christian Bonnier,00:03:50,meaning,"Eighth include keyword: captions growth consulting, Whisper road consulting",not settled,,,"This difference was not in D1 to D25. The captions (shown in D9's context) say 'growth consulting'; Whisper at 03:48 says 'road consulting'. Only shown on screen, and nothing else in the talk decides it",yes
+paF4J941uqg,Cody Schneider,00:00:48,person,Speaker's name spelled Cody Schneider,confirmed,,,https://zerotoumm.riverside.com/e/cody-schneider-graphed-what-it-takes-to-build-ai-marketing-agents-that-work,yes
+paF4J941uqg,Cody Schneider,00:00:48,person,Cody Schneider's role: co-founder of Graphed,confirmed,,,https://zerotoumm.riverside.com/e/cody-schneider-graphed-what-it-takes-to-build-ai-marketing-agents-that-work,yes
+paF4J941uqg,Cody Schneider,00:00:49,company,"Captions' graph.com is Graphed, an AI data analyst at graphed.com",confirmed,,,description,yes
+paF4J941uqg,Cody Schneider,00:00:51,time span,Over 15 years doing marketing,confirmed,,,"both transcripts, 00:51",yes
+paF4J941uqg,Cody Schneider,00:00:17,time span,Setup takes about 10 minutes,confirmed,,,"both transcripts, 00:18",yes
+paF4J941uqg,Cody Schneider,00:00:42,meaning,"""This isn't a skill, this is actual work""",confirmed,,,"both transcripts, 00:41",yes
+paF4J941uqg,Cody Schneider,00:00:01,tool,Claude Code is the main tool,confirmed,,,title,yes
+paF4J941uqg,Cody Schneider,00:01:03,tool,Captions' Claude Co-work is Anthropic's Claude Cowork,confirmed,,,https://www.claude.com/cowork,yes
+paF4J941uqg,Cody Schneider,00:01:03,tool,"Captions' 'in 8 n' is n8n, the workflow automation tool",confirmed,,,https://en.wikipedia.org/wiki/N8n,yes
+paF4J941uqg,Cody Schneider,00:01:01,meaning,Start in Claude Code rather than Cowork or n8n; no reason given,confirmed,,,"title, and same talk: Cowork and n8n are never named again after 01:05, and every demo uses Claude Code",yes
+paF4J941uqg,Cody Schneider,00:01:48,company,Clay (clay.com) first owned the GTM engineering label,confirmed,,,https://www.clay.com/blog/gtm-engineering?via=james-praise,yes
+paF4J941uqg,Cody Schneider,00:03:08,tool,"Folder name 'Graft Growth Agents', written Graphed Growth Agents",not settled,,,Captions say Graft and Whisper says graph at 03:06. It is a private folder name with no public page. Lines 33 and 106 already say name not checked,yes
+paF4J941uqg,Cody Schneider,00:03:33,meaning,Claude.md tells Claude to add every new API key to the environment file,confirmed,,,"same talk, 04:58-05:05: the spoken prompt asks for the same instruction",yes
+paF4J941uqg,Cody Schneider,00:03:47,meaning,He does not use the Claude desktop app; he uses the terminal,confirmed,,,"same talk, 03:49 and 03:56: says he works out of the terminal, then opens one",yes
+paF4J941uqg,Cody Schneider,00:04:38,tool,"Dictation app Superwhisper, started with Option+Space",confirmed,,,https://superwhisper.com/docs/get-started/settings-shortcuts,yes
+paF4J941uqg,Cody Schneider,00:04:39,person,"Shout-out to Neil, Superwhisper's founder Neil Chudleigh",confirmed,,,https://deepgram.com/podcast/aiminds-014-neil-chudleigh-creator-and-founder-of-superwhisper,yes
+paF4J941uqg,Cody Schneider,00:05:20,count,Runs about five terminals at once,confirmed,,,"both transcripts, 05:20",yes
+paF4J941uqg,Cody Schneider,00:05:37,time span,"Keyword research, writing and publishing done in about 5 minutes",confirmed,,,"both transcripts, 05:37",yes
+paF4J941uqg,Cody Schneider,00:05:50,tool,Keywords Everywhere API for keyword research,confirmed,,,https://keywordseverywhere.com/api-documentation.html,yes
+paF4J941uqg,Cody Schneider,00:05:55,tool,"Looker Studio and Metabase, the BI tools in the keyword",confirmed,,,https://www.metabase.com/lp/metabase-vs-looker-studio,yes
+paF4J941uqg,Cody Schneider,00:07:29,count,"Blog post length 1,500 words",confirmed,,,"same talk, 08:52: 'write that 1,500-word article', said as narration rather than as the prompt",yes
+paF4J941uqg,Cody Schneider,00:07:49,meaning,Google's current page-one results signal what a good result looks like,confirmed,,,"same talk, 08:00-08:06: restated in different words",yes
+paF4J941uqg,Cody Schneider,00:08:15,time span,AI interviews you for about 30 minutes,confirmed,,,"both transcripts, 08:13",yes
+paF4J941uqg,Cody Schneider,00:08:38,meaning,The basic version is pretty good and will rank,confirmed,,,"both transcripts, 08:36-08:40",yes
+paF4J941uqg,Cody Schneider,00:08:58,tool,"Strapi as the CMS, publishing through its API",confirmed,,,https://strapi.io/customizable-api,yes
+paF4J941uqg,Cody Schneider,00:09:00,tool,Webflow as another CMS the process works with,confirmed,,,https://webflow.com/cms,yes
+paF4J941uqg,Cody Schneider,00:09:02,tool,WordPress as another place to publish,confirmed,,,https://developer.wordpress.org/reference/functions/wp_publish_post/?output_format=md,yes
+paF4J941uqg,Cody Schneider,00:09:34,meaning,He disagrees content is slop; calls it a skill issue from missing guardrails,confirmed,,,"same talk, 09:36: 'You can 100% get good content' fits the disagreement",yes
+paF4J941uqg,Cody Schneider,00:09:46,meaning,Thinking your job will NOT be changed means you're fooling yourself,confirmed,,,"same talk, 09:52: 'this is going to affect every person' in growth roles",yes
+paF4J941uqg,Cody Schneider,00:10:07,meaning,Critics are not refreshing or improving their content,confirmed,,,"same talk, 10:10: he then shows how to have it improve the content",yes
+paF4J941uqg,Cody Schneider,00:10:16,tool,Google Search Console as the source for impressions and clicks,confirmed,,,https://support.google.com/webmasters/answer/7576553,yes
+paF4J941uqg,Cody Schneider,00:10:38,tool,Graphed MCP works with Claude Code (captions say Graph MCP),confirmed,,,https://www.graphed.com/mcp,yes
+paF4J941uqg,Cody Schneider,00:10:53,count,Pull the top five versus pages,confirmed,,,"same talk, 10:57 'those top five pages' and 11:38 'top five versus articles'",yes
+paF4J941uqg,Cody Schneider,00:11:58,meaning,"Clicks are much lower than impressions, so clicks go on the right axis",confirmed,,,"same talk, 12:04: 'left side will be impressions, right side will be clicks'",yes
+paF4J941uqg,Cody Schneider,00:12:32,count,Graphed free trial is 14 days and includes 10 seats,confirmed,,,https://www.graphed.com/page/ai-marketing-dashboard,yes
+paF4J941uqg,Cody Schneider,00:06:57,company,Free course at gtmengineeringcourse.com,confirmed,,,description,yes
+paF4J941uqg,Cody Schneider,00:00:00,tool,Graphed marketing skills repository on GitHub,confirmed,,,description,yes
+paF4J941uqg,Cody Schneider,00:00:00,time span,Upload date 2026-03-06,not settled,,,"Not in the title, description or either transcript. A search for the video found no page that gives the upload date",yes
+paF4J941uqg,Cody Schneider,00:00:00,time span,Video length 13:20,not settled,,,Metadata is not an allowed proof. Whisper's last line at 13:18 fits but does not prove the length. The search found no page that gives it,yes
 DtiKujg-gfc,The Signal,00:00:11,person,Spelling of Krista Letz,confirmed,,,title,not yet
 DtiKujg-gfc,The Signal,00:01:27,person,Krista's role: enterprise GTM team at SpaceXAI,confirmed,,,title,not yet
 DtiKujg-gfc,The Signal,00:22:23,person,Spelling of Eric Nowoslawski,confirmed,,,title,not yet
@@ -537,53 +543,59 @@ F1U-YNM3zoA,RevOps Co-op,00:53:36,tool,Upcell team can be reached in the RevOps 
 F1U-YNM3zoA,RevOps Co-op,00:53:57,count,Two-question feedback survey,not settled,,,said only once,not yet
 F1U-YNM3zoA,RevOps Co-op,00:00:20,company,LinkedIn,confirmed,,,description (LinkedIn profile links),not yet
 F1U-YNM3zoA,RevOps Co-op,00:11:24,person,"Attendee names Ro, Bart or Bird, Chris, Lisa",not settled,,,"attendees are not public, so the names can't be checked",not yet
-xcmKswWJSY0,Deepline,00:00:00,person,Speaker's name spelled Tom Bonagura (captions: Tom Bottegoni),confirmed,,,title,not yet
-xcmKswWJSY0,Deepline,00:00:02,person,Bonagura's role: GTM engineer,confirmed,,,https://www.linkedin.com/in/thomas-bonagura/,not yet
-xcmKswWJSY0,Deepline,00:00:02,company,"Bonagura's employer: Air.inc, not Carrot Fertility",corrected,Carrot Fertility (captions); company not settled,"Air.inc. The title, Deepline's published transcript, the Luma event page and his LinkedIn ('Thomas Bonagura - Air') all agree",https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
-xcmKswWJSY0,Deepline,00:00:17,tool,Zapier as a no-code automation tool,confirmed,,,https://www.zapier.com/blog/no-code-automation,not yet
-xcmKswWJSY0,Deepline,00:00:19,tool,"Clay as a no-code, table-based GTM tool",confirmed,,,https://genesysgrowth.com/glossary/clay-table,not yet
-xcmKswWJSY0,Deepline,00:00:30,count,One small change breaks three other things,not settled,,,Looked for this in write-ups; 05:14 only repeats the same words,not yet
-xcmKswWJSY0,Deepline,00:00:33,tool,Failed steps send no Slack alert,confirmed,,,"same talk, 04:58: says in other words that most people have no Slack or other notifications",not yet
-xcmKswWJSY0,Deepline,00:00:39,meaning,He was not proud of the old setup,not settled,,,Looked for this in Deepline's transcript and the write-ups; not found,not yet
-xcmKswWJSY0,Deepline,00:01:13,percentage,Meeting-booked rate on assigned accounts rose from 1% to over 6%,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:01:15,percentage,Rate above 7% at the time of the talk,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:01:25,meaning,Scoring calibrated against win-loss history (captions garbled),not settled,,,Looked for this in write-ups; not found,not yet
-xcmKswWJSY0,Deepline,00:01:49,meaning,Package never in two states or in none,confirmed,,,"same talk, 01:47: 'always in exactly one state' means it can't be in none",not yet
-xcmKswWJSY0,Deepline,00:01:53,meaning,"When something goes wrong, the package does not vanish",confirmed,,,"same talk, 01:56: it is held with a reason and rechecked instead",not yet
-xcmKswWJSY0,Deepline,00:02:11,company,Whiteboard team came from Toronto,not settled,,,Only found an Air intern post saying NYC or Toronto; nothing about the team,not yet
-xcmKswWJSY0,Deepline,00:02:15,time span,Whiteboard session lasted about 5 hours,not settled,,,Looked for this in write-ups; not found,not yet
-xcmKswWJSY0,Deepline,00:02:26,tool,Claude artifact (captions: 'cloud artifact'),confirmed,,,https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them,not yet
-xcmKswWJSY0,Deepline,00:02:29,tool,"Deepline (captions: 'Deepen'), a GTM platform that builds plays",confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
-xcmKswWJSY0,Deepline,00:02:29,meaning,Claude and Deepline built the system from his design,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:02:35,person,"Shout-out name Jai: Jai Toor, Deepline co-founder",confirmed,,,https://deepline.com/blog/jai-toor-april-tools-day,not yet
-xcmKswWJSY0,Deepline,00:02:35,person,Shout-out name Anand,not settled,,,"Searched Deepline's founders and team; only found Jai Toor, Chirag Toprani and 'Saf'",not yet
-xcmKswWJSY0,Deepline,00:02:37,tool,Deepline tool named after his 'outbound engine',not settled,,,"https://deepline.com/docs/plays/engines shows a product called Deepline Engines, but nothing on where the name came from",not yet
-xcmKswWJSY0,Deepline,00:02:43,meaning,Pointed Deepline at his internal spec (captions: 'respect'),not settled,,,Looked for this in Deepline's transcript text; not shown,not yet
-xcmKswWJSY0,Deepline,00:02:45,percentage,First pass produced 80% of database structure,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
-xcmKswWJSY0,Deepline,00:02:47,percentage,First pass wired 50% of states,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
-xcmKswWJSY0,Deepline,00:02:55,tool,Deepline builds steps as plays and creates Postgres tables,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
-xcmKswWJSY0,Deepline,00:02:59,tool,Central orchestration play (captions: 'plate'),confirmed,,,"same talk, 06:08: router 'acts like the orchestration play that calls the rest'",not yet
-xcmKswWJSY0,Deepline,00:03:35,meaning,CRM block-list check happens before any spend,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:03:53,time span,Triage re-enrichment every 60 days for too-small companies,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:04:14,count,"Around 10 scoring plays, each with its own provider",not settled,,,Looked for this in write-ups; not found,not yet
-xcmKswWJSY0,Deepline,00:04:36,time span,Contacts-exhausted accounts rechecked every 60 days,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:04:53,tool,Clay-like tools and Clay cells (captions: 'play'),confirmed,,,"same talk, 00:19: names Clay among no-code tables; cells and rows fit Clay tables",not yet
-xcmKswWJSY0,Deepline,00:05:10,meaning,He knows every reason a company did not reach scoring,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:05:24,meaning,Swapping one stage breaks nothing else,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:06:13,tool,Router calls a Salesforce eligibility check (captions: 'Salesforce key'),confirmed,,,"same talk, 03:32 (eligibility is the CRM block-list check) and 05:51 (CRM is Salesforce)",not yet
-xcmKswWJSY0,Deepline,00:06:25,meaning,A wrong version is reverted instantly,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:07:15,meaning,New vendor prompts fit almost perfectly every time,not settled,,,Looked for this in write-ups; not found,not yet
-xcmKswWJSY0,Deepline,00:08:04,meaning,Same team and same list size during the rise,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,not yet
-xcmKswWJSY0,Deepline,00:08:08,meaning,Copy has not changed once since the rise,not settled,,,Looked for this in write-ups; not found,not yet
-xcmKswWJSY0,Deepline,00:08:25,tool,"Ad data provider is Adyntel, not 'AdIntel'",corrected,AdIntel (name not checked),"Adyntel (Deepline's ad-intelligence provider, giving ad spend estimates and ad counts)",https://deepline.com/integrations/adyntel,not yet
-xcmKswWJSY0,Deepline,00:08:38,time span,Ad test compares 6 months ago with today,not settled,,,Looked for this in write-ups; not found,not yet
-xcmKswWJSY0,Deepline,00:08:43,time span,Tests run live for a week before revert,confirmed,,,"same talk, 09:21: 'if anything goes wrong within that week period, we revert'",not yet
-xcmKswWJSY0,Deepline,00:08:59,meaning,His evaluation is somewhat naive,confirmed,,,"same talk, 09:18: method is just move fast, test, revert, with no formal evals",not yet
-xcmKswWJSY0,Deepline,00:09:15,count,He is the only GTM engineer and has one intern,corrected,he is the only junior engineer,he is the only GTM engineer,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,not yet
-xcmKswWJSY0,Deepline,00:00:00,company,Deepline is the channel's company and the tool praised,confirmed,,,description,not yet
-xcmKswWJSY0,Deepline,00:00:00,time span,Recorded at GTM as Code NYC on 2026-09-22,confirmed,,,description,not yet
-xcmKswWJSY0,Deepline,00:00:00,time span,Video length 09:38,confirmed,,,same talk: metadata length 578 seconds = 9 min 38 s,not yet
-xcmKswWJSY0,Deepline,00:00:00,time span,Upload date 2026-09-24,not settled,,,Upload date is not in the metadata or description,not yet
+xcmKswWJSY0,Deepline,00:00:00,person,Speaker's name spelled Tom Bonagura (captions: Tom Bottegoni),confirmed,,,title,yes
+xcmKswWJSY0,Deepline,00:00:02,person,Bonagura's role: GTM engineer,confirmed,,,https://www.linkedin.com/in/thomas-bonagura/,yes
+xcmKswWJSY0,Deepline,00:00:02,company,"Bonagura's employer: Air.inc, not Carrot Fertility",corrected,Carrot Fertility,Air.inc,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,yes
+xcmKswWJSY0,Deepline,00:00:17,tool,Zapier as a no-code automation tool,confirmed,,,https://www.zapier.com/blog/no-code-automation,yes
+xcmKswWJSY0,Deepline,00:00:19,tool,"Clay as a no-code, table-based GTM tool",confirmed,,,https://genesysgrowth.com/glossary/clay-table,yes
+xcmKswWJSY0,Deepline,00:00:30,count,One small change breaks three other things,confirmed,,,"both transcripts, 00:30",yes
+xcmKswWJSY0,Deepline,00:00:33,tool,Failed steps send no Slack alert,confirmed,,,"same talk, 04:58: says most people have no Slack or other notifications",yes
+xcmKswWJSY0,Deepline,00:00:39,meaning,He was not proud of the old setup,confirmed,,,"both transcripts, 00:38",yes
+xcmKswWJSY0,Deepline,00:01:13,percentage,Meeting-booked rate on assigned accounts rose from 1% to over 6%,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:01:15,percentage,Rate above 7% at the time of the talk,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:01:25,meaning,Scoring calibrated against win-loss history (captions garbled),confirmed,,,"both transcripts, 01:23: Whisper has calibrating scoring weights against win-loss history, the captions have 'wing loss history'",yes
+xcmKswWJSY0,Deepline,00:01:49,meaning,Package never in two states or in none,confirmed,,,"same talk, 01:47: 'always in exactly one state' means it can't be in none",yes
+xcmKswWJSY0,Deepline,00:01:53,meaning,"When something goes wrong, the package does not vanish",confirmed,,,"same talk, 01:56: it is held with a reason and rechecked instead",yes
+xcmKswWJSY0,Deepline,00:02:11,company,Whiteboard team came from Toronto,confirmed,,,"both transcripts, 02:05",yes
+xcmKswWJSY0,Deepline,00:02:15,time span,Whiteboard session lasted about 5 hours,confirmed,,,"both transcripts, 02:12",yes
+xcmKswWJSY0,Deepline,00:02:26,tool,Claude artifact (captions: 'cloud artifact'),confirmed,,,https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them,yes
+xcmKswWJSY0,Deepline,00:02:29,tool,"Deepline (captions: 'Deepen'), a GTM platform that builds plays",confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,yes
+xcmKswWJSY0,Deepline,00:02:29,meaning,Claude and Deepline built the system from his design,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:02:35,person,"Shout-out name Jai: Jai Toor, Deepline co-founder",confirmed,,,https://deepline.com/blog/jai-toor-april-tools-day,yes
+xcmKswWJSY0,Deepline,00:02:35,person,Shout-out name Anand,not settled,,,"Both transcripts sound like 'Anand' at 02:35, but that doesn't prove the spelling. A search for Deepline co-founders found only Jai Toor (https://deepline.com/blog/jai-toor-april-tools-day)",yes
+xcmKswWJSY0,Deepline,00:02:37,tool,Deepline tool named after his 'outbound engine',confirmed,,,"both transcripts, 02:38: says they named it after what he called his outbound engine",yes
+xcmKswWJSY0,Deepline,00:02:43,meaning,Pointed Deepline at his internal spec (captions: 'respect'),confirmed,,,"both transcripts, 02:42: both say he pointed it at his spec. The word before 'spec' differs (captions 'internal', Whisper 'ginormous'), so it is dropped",yes
+xcmKswWJSY0,Deepline,00:02:45,percentage,First pass produced 80% of database structure,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,yes
+xcmKswWJSY0,Deepline,00:02:47,percentage,First pass wired 50% of states,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,yes
+xcmKswWJSY0,Deepline,00:02:55,tool,Deepline builds steps as plays and creates Postgres tables,confirmed,,,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,yes
+xcmKswWJSY0,Deepline,00:02:59,tool,Central orchestration play (captions: 'plate'),confirmed,,,"same talk, 06:08: router 'acts like the orchestration play that calls the rest'",yes
+xcmKswWJSY0,Deepline,00:03:35,meaning,CRM block-list check happens before any spend,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:03:53,time span,Triage re-enrichment every 60 days for too-small companies,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:04:14,count,"Around 10 scoring plays, each with its own provider",confirmed,,,"both transcripts, 04:14",yes
+xcmKswWJSY0,Deepline,00:04:36,time span,Contacts-exhausted accounts rechecked every 60 days,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:04:53,tool,Clay-like tools and Clay cells (captions: 'play'),confirmed,,,"same talk, 00:19: names Clay among no-code tables; cells and rows fit Clay tables",yes
+xcmKswWJSY0,Deepline,00:05:10,meaning,He knows every reason a company did not reach scoring,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:05:24,meaning,Swapping one stage breaks nothing else,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:06:13,tool,Router calls a Salesforce eligibility check (captions: 'Salesforce key'),confirmed,,,"same talk, 03:32 and 05:51; Whisper at 06:10 calls it 'the salesforce gate'",yes
+xcmKswWJSY0,Deepline,00:06:25,meaning,A wrong version is reverted instantly,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:07:15,meaning,New vendor prompts fit almost perfectly every time,confirmed,,,"both transcripts, 07:12",yes
+xcmKswWJSY0,Deepline,00:08:04,meaning,Same team and same list size during the rise,confirmed,,,https://gtmengineersearch.com/gtm-engineer-examples/air-outbound-state-machine/,yes
+xcmKswWJSY0,Deepline,00:08:08,meaning,Copy has not changed once since the rise,confirmed,,,"both transcripts, 08:06",yes
+xcmKswWJSY0,Deepline,00:08:25,tool,"Ad data provider is Adyntel, not 'AdIntel'",corrected,AdIntel,Adyntel,https://deepline.com/integrations/adyntel,yes
+xcmKswWJSY0,Deepline,00:08:38,time span,Ad test compares 6 months ago with today,confirmed,,,"both transcripts, 08:36",yes
+xcmKswWJSY0,Deepline,00:08:43,time span,Tests run live for a week before revert,confirmed,,,"same talk, 09:21: 'if anything goes wrong within that week period, we revert'",yes
+xcmKswWJSY0,Deepline,00:08:59,meaning,His evaluation is somewhat naive,confirmed,,,"same talk, 09:18: method is just move fast, test, revert, with no formal evals",yes
+xcmKswWJSY0,Deepline,00:09:15,count,He is the only GTM engineer and has one intern,corrected,he is the only junior engineer,he is the only GTM engineer,https://deepline.com/blog/tom-bonagura-outbound-state-machine-gtm-as-code,yes
+xcmKswWJSY0,Deepline,00:00:00,company,Deepline is the channel's company and the tool praised,confirmed,,,description,yes
+xcmKswWJSY0,Deepline,00:00:00,time span,Recorded at GTM as Code NYC on 2026-09-22,confirmed,,,description,yes
+xcmKswWJSY0,Deepline,00:00:00,time span,Video length 09:38,confirmed,,,same talk: metadata length 578 seconds = 9 min 38 s,yes
+xcmKswWJSY0,Deepline,00:00:00,time span,Upload date 2026-09-24,not settled,,,"Upload date is not in the metadata or description, and a search for the video found no page for it",yes
+xcmKswWJSY0,Deepline,00:01:01,meaning,Outbound should not be stitched together from no-code tools,confirmed,,,"same talk, 06:18: says this is code and not a no-code canvas. That fits the captions ('not something'), not Whisper ('also be')",yes
+xcmKswWJSY0,Deepline,00:01:04,meaning,No-code setups held together by a prayer,confirmed,,,"same talk, 00:21: no-code setups are stitched 'by hand and hope'. That fits the captions ('a prayer'), not Whisper ('Affair')",yes
+xcmKswWJSY0,Deepline,00:08:44,percentage,Revert a test if the rate drops; a 9% threshold not settled,confirmed,,,"both transcripts, 08:44: both have 'lower' with 'percent'. Whisper's '9' has no support and is not used",yes
+xcmKswWJSY0,Deepline,00:09:04,meaning,Whether he was or was not a junior software engineer,not settled,,,"Captions have 'not', Whisper doesn't. A search found no public page on his background",yes
+xcmKswWJSY0,Deepline,00:09:09,meaning,Field where his skills mainly lie,not settled,,,"Captions 'CSM', Whisper 'GTI'. Neither is settled and nothing outside settles it",yes
+xcmKswWJSY0,Deepline,00:09:31,person,Name in the host's closing thanks,not settled,,,"Captions have 'Jaden', Whisper has no name there. Line 142 already leaves it out",yes
 EWSGECVxbCc,Smartlead,00:00:29,company,Podcast name Cold to Close (captions say Close to Close),confirmed,,,description,not yet
 EWSGECVxbCc,Smartlead,00:00:35,person,Guest name spelled Alan D'Souza,confirmed,,,description,not yet
 EWSGECVxbCc,Smartlead,00:00:35,company,Alan's company heard as Outgrow Lab,corrected,Outgrow Lab,Outbox Labs,https://village.ai/person/alan-dsouza-MTQ0MzYwNg,not yet
