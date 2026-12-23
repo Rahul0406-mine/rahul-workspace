@@ -11,21 +11,33 @@ None yet.
 | | Before | After |
 |---|---|---|
 | Topics | 18 | 31 |
-| Items | 124 | 561 |
+| Items | 124 | 402 |
 
 New topics: Automated experimentation, Speaker background, Data enrichment, Account research, Stakeholder mapping, Cold email workload, Email verification, GTM engineering, SEO content, Marketing analytics, Outbound system architecture, Account scoring, Buying signals.
+
+## Small points merged
+Rahul, Dec 23: "Yes, merge them". Settings, keywords, clicks and lone facts that belong to the same step or idea are one point now, and points stated twice are joined. A script checked that every number, name and timestamp is still there.
+
+| Channel | Points before | After |
+|---|---|---|
+| Eric Nowoslawski | 89 | 55 |
+| Hlib Storchak | 54 | 33 |
+| Christian Bonnier | 125 | 80 |
+| Cody Schneider | 76 | 53 |
+| Deepline | 93 | 57 |
+| Total | 437 | 278 |
 
 ## New or repeated, per video
 Videos were read in this order. Each point was compared with the whole bank, then a second agent looked for doubles.
 
 | Channel | Different points | Repeats an earlier video | Adds detail to an earlier video | Adds detail to its own points | Disagrees | New | Important | Important and new | Said twice in the same file, not counted |
 |---|---|---|---|---|---|---|---|---|---|
-| Eric Nowoslawski | 77 | 3 | 3 | 26 | 0 | 45 | 13 | 13 | 12 |
-| Hlib Storchak | 42 | 3 | 3 | 17 | 1 | 18 | 9 | 9 | 12 |
-| Christian Bonnier | 111 | 2 | 9 | 42 | 1 | 57 | 18 | 17 | 14 |
-| Cody Schneider | 65 | 1 | 3 | 22 | 0 | 39 | 14 | 14 | 11 |
-| Deepline | 69 | 0 | 0 | 35 | 0 | 34 | 7 | 7 | 24 |
-| Total | 364 | 9 | 18 | 142 | 2 | 193 | 61 | 60 | 73 |
+| Eric Nowoslawski | 52 | 3 | 5 | 12 | 0 | 32 | 7 | 6 | 3 |
+| Hlib Storchak | 31 | 2 | 3 | 8 | 0 | 18 | 8 | 8 | 2 |
+| Christian Bonnier | 75 | 2 | 5 | 23 | 2 | 43 | 9 | 8 | 5 |
+| Cody Schneider | 50 | 2 | 7 | 2 | 0 | 39 | 7 | 7 | 3 |
+| Deepline | 52 | 0 | 0 | 24 | 0 | 28 | 3 | 3 | 5 |
+| Total | 260 | 9 | 20 | 69 | 2 | 160 | 34 | 32 | 18 |
 
 "Important" follows section 4 of the plan: it is about one of the ten jobs, says what to do or expect, and is shown, measured or said by three separate voices. Every point with its label and reason is in points-test-10.csv.
 
@@ -38,9 +50,9 @@ Named speakers only. Eric Nowoslawski counts once, on his own channel and as a g
 | List building | 5 |
 | Creator business model | 5 |
 | Cold email copy | 5 |
-| Email sequencers | 4 |
 | Sending infrastructure | 3 |
 | Offer creation | 3 |
+| Email sequencers | 3 |
 | Cold email results | 3 |
 | Reply handling | 2 |
 | Personalization | 2 |
@@ -50,20 +62,19 @@ Named speakers only. Eric Nowoslawski counts once, on his own channel and as a g
 
 ## Single points that voices in different videos share
 - He dictates the prompt with Wispr Flow. (Cody Schneider, Eric Nowoslawski, Jayden Leilua)
+- Example prompt: 50,000 manufacturing leads, 5 campaigns of 10,000 by sub-industry, founders, owners and CEOs, 10 to 50 employees, United States. (Christian Bonnier, Eric Nowoslawski, Jayden Leilua)
+- New way: Claude Code connected to Get Leads, which he describes as unlimited verified business contacts. (Eric Nowoslawski, Hlib Storchak, Jayden Leilua)
+- Christian's closing asks viewers to like, subscribe, buy a bundle and book a demo (Christian Bonnier, Cody Schneider)
 - Christian says to give the AI as much context as possible, as vague input gives vague output (Christian Bonnier, Cody Schneider)
-- The video description has his Clay referral link, with 3,000 free credits after upgrading. (Eric Nowoslawski, Hlib Storchak)
-- He uses Claude Code in the terminal himself. (Cody Schneider, Eric Nowoslawski)
+- To install Claude Code, go to code.claude.com and pick terminal or desktop; first-time users should probably avoid the VS Code and JetBrains options, and for terminal setup, which he uses himself, paste the command shown on the site into your terminal and it is ready. (Cody Schneider, Eric Nowoslawski)
 - Claude Code setup is easy, and he says he has never written code. (Cody Schneider, Eric Nowoslawski)
-- Copy pattern 3: ask about the problem, then offer a lead magnet as a question. (Daniel, Jayden Leilua)
-- Warning: the extra sentences are where the AI shows, so edit them out. (Christian Bonnier, Jayden Leilua)
+- The video description has his Clay referral link, with 3,000 free credits after upgrading. (Eric Nowoslawski, Hlib Storchak)
 - Example script 3: a plain offer of a few extra meetings with buyers who need parts made. (Hlib Storchak, Jayden Leilua)
-- Rule: open with the prospect's own pain wording, so they feel understood. (Hlib Storchak, Jayden Leilua)
 - Step 2: give step 1 data; get back pains with intensity 1 to 10, exact wording, a poke-the-bear question, email hooks (Hlib Storchak, Jayden Leilua)
 - Tool: his own cold email copy skill, holding his internal procedures. (Eric Nowoslawski, Jayden Leilua)
-- Rule: 1,000 a day over five sending days needs about 5,000 prospects a week. (Christian Bonnier, Jayden Leilua)
-- Example prompt: 50,000 manufacturing leads, 5 campaigns of 10,000 by sub-industry, founders, owners and CEOs, 10 to 50 employees, United States. (Eric Nowoslawski, Jayden Leilua)
-- New way: Claude Code connected to Get Leads, which he describes as unlimited verified business contacts. (Eric Nowoslawski, Jayden Leilua)
 - Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. (Christian Bonnier, Jayden Leilua)
+- Rule: only the market decides which script is good; test scripts, and test the pains too. (Eric Nowoslawski, Jayden Leilua)
+- Test: 1,000 emails a day per offer; the three or four with the highest reply rate go to the next phase, until one wins. (Eric Nowoslawski, Jayden Leilua)
 - Sells a done-for-you cold email system by free call. (Hlib Storchak, Jayden Leilua)
 
 The wording shown is the first speaker's.
