@@ -48,3 +48,6 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 17:25,SIXvzGXWwPk,1-condense,all,12300,0,5754,49,94.0,46.0
 2026-12-23 17:27,SIXvzGXWwPk,1-check,all,17244,0,11262,89,95.0,46.0
 2026-12-23 17:28,SIXvzGXWwPk,2-names,all,15564,0,6684,52,96.0,46.0
+2026-12-23 17:31,SIXvzGXWwPk,3-extract,all,10385,0,26781,195,97.0,46.0
+2026-12-23 17:31,SIXvzGXWwPk,3-topic-names,all,3245,0,362,6,99.0,46.0
+2026-12-23 17:33,SIXvzGXWwPk,3-merge,all,9296,0,14745,110,99.0,46.0

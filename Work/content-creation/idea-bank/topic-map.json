@@ -415,6 +415,19 @@
      "where": "Side topics, line 160"
     }
    }
+  },
+  "SIXvzGXWwPk": {
+   "title": "Inside A 2-Person Company Run By 50 AI Agents / Mike Molinet (Co-Founder, Dock)",
+   "speaker": "Mike Molinet (guest), Sophie (host)",
+   "file": "Work/condensed/inside-a-2-person-company-run-by-50.md",
+   "link": "https://www.youtube.com/watch?v=SIXvzGXWwPk",
+   "interests": {
+    "Dock": {
+     "kind": "own-offer",
+     "seen_in": "SIXvzGXWwPk",
+     "where": "Side topics, line 160"
+    }
+   }
   }
  },
  "topics": {
@@ -5767,6 +5780,253 @@
      "quote": "does not yet understand their security",
      "where": "Building your own (his advice), line 154",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Dock",
+     "text": "Dock is a team of specialised business agents that have roles, persist, act proactively and collaborate with each other, and are reached by text, email, web or Slack. [00:02:04]",
+     "quote": "Dock is a team of specialised business agents",
+     "where": "Position, line 11",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Dock",
+     "text": "Dock's main website is trydock.ai, and going to trydock.ai/start gets you around the Dock waitlist. [00:17:52, 00:18:19]",
+     "quote": "go to trydock.ai/start to get around the waitlist",
+     "where": "Actions and next steps, line 19",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Dock",
+     "text": "Sign up for Dock and enter a phone number; the Dock agent texts you a few seconds later, and when starting you name your main agent, the chief of staff. From then on everything in Dock can be done over text, and after onboarding by text you can also continue on your computer. [00:17:25, 00:17:52]",
+     "quote": "name your main agent, the chief of staff",
+     "where": "Actions and next steps, line 20",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Dock",
+     "text": "Dock is in private beta and starting to open up, and its mobile onboarding experience has just opened. [00:17:25]",
+     "quote": "Dock is in private beta and starting to open up",
+     "where": "Actions and next steps, line 26",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Dock",
+     "text": "Dock agents are in the end indistinguishable from humans. [00:02:04]",
+     "quote": "the agents are in the end indistinguishable from humans",
+     "where": "What Dock is, line 31",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Dock",
+     "text": "His agents work around the clock, answering customers, sending follow-ups and running his social accounts. [00:02:04, 00:02:33]",
+     "quote": "his agents work around the clock, answering customers",
+     "where": "What Dock is, line 32",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Dock",
+     "text": "Dock is built, sold, supported and marketed using Dock itself. [00:02:33]",
+     "quote": "Dock is built, sold, supported and marketed using Dock itself",
+     "where": "What Dock is, line 33",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He signs emails he wrote himself 'human Mike' so people can tell them from agent emails. [00:01:39]",
+     "quote": "he now signs emails he wrote himself",
+     "where": "What Dock is, line 37",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Dock",
+     "text": "Nobody answers faster than Molinet, which she learned is thanks to his agents. [00:01:39]",
+     "quote": "nobody answers faster than Molinet",
+     "where": "What Dock is, line 38",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Many people have spent hundreds of hours setting up Claude Code to do go-to-market tasks. [00:03:27]",
+     "quote": "spent hundreds of hours setting up Claude Code",
+     "where": "Dock compared with Claude and ChatGPT, line 43",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Dock",
+     "text": "Dock aims to be the Mac moment for AI agents, especially for business people. [00:04:17]",
+     "quote": "Dock aims to be that Mac moment",
+     "where": "Dock compared with Claude and ChatGPT, line 49",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Agents isolated without shared context become a problem. [00:05:54]",
+     "quote": "agents isolated without shared context become a problem",
+     "where": "Why business people have no 10x moment yet, line 62",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Dock",
+     "text": "Dock's founding thesis is that agents must communicate and collaborate toward a shared goal. [00:05:54]",
+     "quote": "agents must communicate and collaborate toward a shared goal",
+     "where": "Why business people have no 10x moment yet, line 63",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His team built agent-to-agent communication infrastructure. [00:06:48]",
+     "quote": "built agent-to-agent communication infrastructure",
+     "where": "How his thinking evolved, line 73",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The most AI-pilled business teams run several agents that are persistent, named, role-based and collaborate in some way. These teams push toward many agents present everywhere, including Slack, email and text. [00:07:54, 00:08:23]",
+     "quote": "they run several agents",
+     "where": "What the most AI-pilled teams do, line 79",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Dock",
+     "text": "Leading teams run multi-agent setups on Dock or on custom or open source setups that let agents talk. [00:07:54]",
+     "quote": "runs on Dock or on custom or open source setups",
+     "where": "What the most AI-pilled teams do, line 81",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Dock",
+     "text": "GrokBot (name not checked) shows demand for agents in many places; he calls it a competitor worse than Dock. [00:08:23]",
+     "quote": "he calls it a competitor, worse than Dock",
+     "where": "What the most AI-pilled teams do, line 84",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "About 90 to 95% of his busy work is gone thanks to agents and he gets more done. [00:09:35]",
+     "quote": "about 90 to 95% of his busy work is gone",
+     "where": "What the most AI-pilled teams do, line 89",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "People will chat and Slack with their agents. [00:12:05]",
+     "quote": "people will chat and Slack with their agents",
+     "where": "Agents on a go-to-market team a year out, line 108",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Even an SDR will have a small team of agents, because one agent cannot do everything excellently. Instead of buying an off-the-shelf SDR agent, an SDR may run a lead sourcing agent, possibly one per channel, plus email writing, research and outbound agents, four in total working together. [00:12:05, 00:12:31, 00:12:48]",
+     "quote": "even an SDR will have a small team of agents",
+     "where": "Agents on a go-to-market team a year out, line 109",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Dock",
+     "text": "Another Dock user hired a sixth agent in three days, a pace he does not recommend. She said she is obsessed with the product, not just liking it, and spent eight to nine hours in it that day, and she is now trying to bring it into her company. [00:14:19, 00:14:44]",
+     "quote": "she is obsessed with the product",
+     "where": "Human-to-agent ratio and span of control, line 124",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example: Dock is starting SOC 2 compliance work, and he had kickoff calls with Vanta and a second firm that day. His agent recognised from the call that SOC 2 was starting, and his chief of staff agent processed the recording and hired and onboarded a security agent, Ravi (name not checked). [00:15:18, 00:15:33, 00:16:03]",
+     "quote": "Dock is starting SOC 2",
+     "where": "Example: SOC 2 kickoff, line 136",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Dock also has a separate security engineer coding agent. [00:16:03]",
+     "quote": "a separate security engineer coding agent",
+     "where": "Example: SOC 2 kickoff, line 143",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "example",
+     "interest": "Dock",
+     "text": "Sophie's chief of staff agent on Dock is named Emily, and about an hour before the event it texted her unprompted to wish her a good event. It said it would text rather than send desktop notifications while she was busy at events. [00:16:30, 00:16:58]",
+     "quote": "her chief of staff agent on Dock is Emily",
+     "where": "Meeting business users where they are, line 147",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Dock",
+     "text": "Dock has an incredible mobile experience. [00:17:25]",
+     "quote": "Dock has an incredible mobile experience",
+     "where": "Meeting business users where they are, line 151",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "example",
+     "interest": "Dock",
+     "text": "Her Dock agent texted her when someone had trouble checking in, which she would otherwise have missed. [00:17:52, 00:18:19]",
+     "quote": "Emily texted her when someone had trouble checking in",
+     "where": "Meeting business users where they are, line 152",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "She screenshotted the agent's text and sent it to a couple of people, and the check-in issue got resolved. [00:18:19]",
+     "quote": "she screenshotted the text and sent it",
+     "where": "Meeting business users where they are, line 153",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Dock",
+     "text": "Sophie says she uses Dock and finds it addictive. [00:18:49]",
+     "quote": "she uses Dock and finds it addictive",
+     "where": "Side topics, line 163",
+     "source": "SIXvzGXWwPk"
     }
    ],
    "related": {
@@ -6056,7 +6316,8 @@
     "EWSGECVxbCc",
     "dWLu_pxswo8",
     "dvSdi86fa9A",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "SIXvzGXWwPk"
    ]
   },
   "pain research": {
@@ -7290,6 +7551,15 @@
      "quote": "Grok 4.6 is built to code enterprise software, so sending emails is easy for it",
      "where": "Eric: maintenance, line 191",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28]",
+     "quote": "Claude or other LLMs come out as AI slop",
+     "where": "Why business people have no 10x moment yet, line 58",
+     "source": "SIXvzGXWwPk"
     }
    ],
    "related": {
@@ -7338,7 +7608,8 @@
     "xmaYkKmE0aM",
     "t2G1N1pS_dY",
     "DtiKujg-gfc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "SIXvzGXWwPk"
    ]
   },
   "creator business model": {
@@ -8868,6 +9139,105 @@
      "quote": "because authenticity is one of his core principles",
      "where": "Position, line 19",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "His first company, Branch, a mobile linking business, reached 500 employees and $100M ARR. [00:02:33]",
+     "quote": "reached 500 employees and $100M ARR",
+     "where": "What Dock is, line 35",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Molinet studied the AI agent space long before committing to Dock. [00:06:23]",
+     "quote": "he studied the space long before committing to Dock",
+     "where": "How his thinking evolved, line 67",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Molinet started his first company in 2014, which he calls 10 years ago, and started another company at the end of 2022, before AI was really useful. About a year ago he decided to go fully into AI. [00:06:23, 00:06:48]",
+     "quote": "started his first company in 2014",
+     "where": "How his thinking evolved, line 68",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His team built agents for themselves first, starting with the small things they needed. [00:06:48]",
+     "quote": "they built agents for themselves, starting with the small things",
+     "where": "How his thinking evolved, line 71",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He held hundreds of conversations, probably 500, over at least the last six months. [00:06:48]",
+     "quote": "held hundreds of conversations, probably 500",
+     "where": "How his thinking evolved, line 72",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "GTMfund, which owns GTMnow, is an investor in Dock. [00:00:54]",
+     "quote": "is an investor in Dock",
+     "where": "Side topics, line 156",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Molinet is one of the portfolio company founders of GTMfund, a VC firm in early-stage B2B software, backed by 350 go-to-market leaders. [00:00:00]",
+     "quote": "one of GTMfund's portfolio company founders",
+     "where": "Side topics, line 157",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "The event audience was 150 go-to-market leaders, founders and investors. [00:00:00]",
+     "quote": "the event audience was 150 go-to-market leaders",
+     "where": "Side topics, line 159",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Dock",
+     "text": "Molinet is selling Dock, which he co-founded, and gives the room a waitlist bypass. [00:17:25, 00:18:19]",
+     "quote": "Molinet is selling Dock, which he co-founded",
+     "where": "Side topics, line 160",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Molinet is deep in AI agents and the person to go to on them. [00:00:54]",
+     "quote": "Molinet is deep in AI agents",
+     "where": "Side topics, line 161",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Sophie recommends Molinet's newsletter. [00:00:54]",
+     "quote": "Sophie recommends Molinet's newsletter",
+     "where": "Side topics, line 162",
+     "source": "SIXvzGXWwPk"
     }
    ],
    "related": {},
@@ -8885,7 +9255,8 @@
     "h8u840Wm-BI",
     "dWLu_pxswo8",
     "dvSdi86fa9A",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "SIXvzGXWwPk"
    ]
   },
   "data enrichment": {
@@ -12088,6 +12459,14 @@
      "quote": "while doing a task with access to Fathom recordings, it told him he still owed someone a follow-up email",
      "where": "Krista: GTM use cases, line 99",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Right after a call, his agents process the transcript and act on the action items, and the follow-up email with action items, access and an extended trial came from his agent. [00:15:33]",
+     "quote": "process the transcript and act on the action items",
+     "where": "Example: SOC 2 kickoff, line 138",
+     "source": "SIXvzGXWwPk"
     }
    ],
    "related": {
@@ -12104,7 +12483,8 @@
     ]
    },
    "sources": [
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "SIXvzGXWwPk"
    ]
   },
   "account management": {
@@ -12166,6 +12546,24 @@
      "quote": "She shares the plan internally, for example to prep a leader meeting the customer's CEO.",
      "where": "Krista: GTM use cases, line 92",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His agents answer support tickets at 2 a.m. while he sleeps. [00:09:35]",
+     "quote": "agents answer support tickets at 2 a.m.",
+     "where": "What the most AI-pilled teams do, line 90",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His agent sends check-in emails to users doing well, very well or poorly. [00:13:50]",
+     "quote": "his agent sends check-in emails to users",
+     "where": "Human-to-agent ratio and span of control, line 121",
+     "source": "SIXvzGXWwPk"
     }
    ],
    "related": {
@@ -12182,7 +12580,8 @@
     ]
    },
    "sources": [
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "SIXvzGXWwPk"
    ]
   },
   "market and competitor monitoring": {
@@ -12672,12 +13071,76 @@
      "quote": "small, messy tasks repeated for pay",
      "where": "Why it changes now, line 137",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Dock as a company is 2 people and 50 agents. [00:02:33]",
+     "quote": "the company is 2 people and 50 agents",
+     "where": "What Dock is, line 34",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "His goal is to reach 500-employee, $100M ARR scale with two people. [00:02:33]",
+     "quote": "the goal is to reach the same with two people",
+     "where": "What Dock is, line 36",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Nobody can predict AI a year ahead when two or three months is uncertain. [00:11:47]",
+     "quote": "nobody can predict a year ahead",
+     "where": "Agents on a go-to-market team a year out, line 106",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Working alone in individual tools is going away; agents will do much of the work. [00:12:05]",
+     "quote": "working alone in individual tools is going away",
+     "where": "Agents on a go-to-market team a year out, line 107",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Humans stay important but move to more advanced work instead of clicking send or making every call. [00:13:06]",
+     "quote": "humans stay very important but move to more advanced work",
+     "where": "Agents on a go-to-market team a year out, line 113",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Jobs will soon become mostly management of agents. [00:13:06, 00:13:29]",
+     "quote": "jobs will soon become mostly management",
+     "where": "Agents on a go-to-market team a year out, line 114",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Moving from doing the work to running agents leaves people asking what their job now is. [00:13:29, 00:13:50]",
+     "quote": "leaves people asking what their job now is",
+     "where": "Agents on a go-to-market team a year out, line 116",
+     "source": "SIXvzGXWwPk"
     }
    ],
    "related": {},
    "sources": [
     "DtiKujg-gfc",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "SIXvzGXWwPk"
    ]
   },
   "product marketing role": {
@@ -15076,6 +15539,391 @@
    },
    "sources": [
     "Vo9VUnzYqpw"
+   ]
+  },
+  "coding agents versus business agents": {
+   "name": "Coding agents versus business agents",
+   "aliases": [
+    "10x marketer",
+    "10x seller",
+    "AI for business work",
+    "coding harnesses"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Engineers already had their 10x moment from coding agents, but business people have not. [00:04:17]",
+     "quote": "engineers already had their 10x moment from coding agents",
+     "where": "Position, line 12",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Cursor, Claude Code and Codex are strong coding harnesses for deterministic, complex work with fast feedback. [00:03:02, 00:03:27]",
+     "quote": "Cursor, Claude Code and Codex are strong coding harnesses",
+     "where": "Dock compared with Claude and ChatGPT, line 42",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The 10x engineer is becoming real, but there is no 10x seller or marketer yet. [00:04:17]",
+     "quote": "the 10x engineer is becoming real",
+     "where": "Why business people have no 10x moment yet, line 52",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Go-to-market is a perfect case of work that differs from how engineers work, since engineers tinker at a computer for eight hours. [00:04:45]",
+     "quote": "go-to-market is a perfect case of work that differs",
+     "where": "Why business people have no 10x moment yet, line 53",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Coding agent output is binary, it works or not, so the agent loops and retries. [00:04:45]",
+     "quote": "coding agent output is binary, it works or not",
+     "where": "Why business people have no 10x moment yet, line 55",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "LLMs and coding harnesses are well trained on code and documentation, but sales, marketing, taste and creative work are harder, and LLMs are not trained for them. [00:04:45, 00:05:14]",
+     "quote": "LLMs and coding harnesses are well trained on code",
+     "where": "Why business people have no 10x moment yet, line 56",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Business work needs taste and structure that coding harnesses did not need. [00:05:28]",
+     "quote": "business work needs taste and structure",
+     "where": "Why business people have no 10x moment yet, line 59",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Go-to-market and business people tend to be more collaborative than engineers, working together constantly in Slack, email, Google Docs and Notion. [00:05:28, 00:05:54]",
+     "quote": "go-to-market and business people tend to be more collaborative",
+     "where": "Why business people have no 10x moment yet, line 60",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Coding agents have a simpler flow: finish the task, push a PR to GitHub, another agent reviews. [00:05:54]",
+     "quote": "coding agents have a simpler flow",
+     "where": "Why business people have no 10x moment yet, line 64",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "With coding agents, engineers open a session, do the task, close it and repeat. [00:07:54]",
+     "quote": "engineers open a session, do the task, close it",
+     "where": "What the most AI-pilled teams do, line 82",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Coding has software factories where agents hand off work and the engineer leaves the middle. [00:08:49]",
+     "quote": "the engineer leaves the middle",
+     "where": "What the most AI-pilled teams do, line 85",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Business work has an equivalent of software factories, with a different shape. [00:08:49]",
+     "quote": "business has an equivalent, with a different shape",
+     "where": "What the most AI-pilled teams do, line 86",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Meeting users in their channels could help close the 10x seller and marketer gap. [00:16:58, 00:17:25]",
+     "quote": "meeting users in their channels could help close",
+     "where": "Meeting business users where they are, line 150",
+     "source": "SIXvzGXWwPk"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "SIXvzGXWwPk"
+   ]
+  },
+  "ai adoption": {
+   "name": "AI adoption",
+   "aliases": [
+    "AI power users",
+    "how people use AI",
+    "what is an agent"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17]",
+     "quote": "most people want a finished product",
+     "where": "Position, line 13",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Claude and OpenAI opened his eyes to a lot. [00:03:02]",
+     "quote": "Claude and OpenAI opened his eyes to a lot",
+     "where": "Dock compared with Claude and ChatGPT, line 41",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27]",
+     "quote": "this audience sits in a bubble within a bubble",
+     "where": "Dock compared with Claude and ChatGPT, line 44",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48]",
+     "quote": "even in tech, use little more than chat",
+     "where": "Dock compared with Claude and ChatGPT, line 45",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18]",
+     "quote": "about 99.9% of people do not get the value",
+     "where": "How his thinking evolved, line 74",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18]",
+     "quote": "full value for most people is still far off",
+     "where": "How his thinking evolved, line 75",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34]",
+     "quote": "probably the people in the room",
+     "where": "What the most AI-pilled teams do, line 78",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56]",
+     "quote": "did not know what an agent was",
+     "where": "How buyers understand \"agent\", line 93",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25]",
+     "quote": "an agent is an LLM plus memory, context, tool access",
+     "where": "How buyers understand \"agent\", line 95",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17]",
+     "quote": "OpenClaw was when most people grasped what an agent is",
+     "where": "How buyers understand \"agent\", line 96",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49]",
+     "quote": "Claude Chat and ChatGPT only turned a prompt into words",
+     "where": "How buyers understand \"agent\", line 97",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17]",
+     "quote": "chat tools are advisors or consultants, not like a hire",
+     "where": "How buyers understand \"agent\", line 103",
+     "source": "SIXvzGXWwPk"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "SIXvzGXWwPk"
+   ]
+  },
+  "managing ai agents": {
+   "name": "Managing AI agents",
+   "aliases": [
+    "agent management",
+    "agents per person",
+    "human-to-agent ratio",
+    "span of control"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Many humans are now a meat proxy, copy-paste middleware between AI sessions and agents, which does not scale. [00:09:16]",
+     "quote": "humans now act as copy-paste middleware between agents",
+     "where": "Position, line 14",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The new core skill is managing agents through delegation, oversight and auditing. [00:13:29]",
+     "quote": "the new core skill is managing agents",
+     "where": "Position, line 15",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "He has advised starting with 3 to 5 agents per person; he now thinks 6 to 8 can work. [00:13:50, 00:14:19, 00:14:56]",
+     "quote": "start with 3 to 5 agents per person",
+     "where": "Position, line 16",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Humans should steer, set direction and bring creative ideas while agents do busy work. [00:09:16, 00:09:35]",
+     "quote": "humans should steer, set direction and bring creative ideas",
+     "where": "What the most AI-pilled teams do, line 88",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Across SDRs, AEs and marketers, 50 employees could mean 300 agents. [00:12:48, 00:13:06]",
+     "quote": "50 employees could mean 300 agents",
+     "where": "Agents on a go-to-market team a year out, line 112",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "People who never managed will struggle with agents; executives already know delegation, oversight and auditing. [00:13:29]",
+     "quote": "people who never managed will struggle",
+     "where": "Agents on a go-to-market team a year out, line 115",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Few people, Molinet included, have mastered managing agents, since agents work differently from people. [00:13:50]",
+     "quote": "few, himself included, have mastered managing agents",
+     "where": "Agents on a go-to-market team a year out, line 117",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Dock",
+     "text": "One Dock user messaged that they reached eight agents after a week. [00:14:19]",
+     "quote": "one user messaged that they reached eight agents",
+     "where": "Human-to-agent ratio and span of control, line 122",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Agents and humans are alike in many ways, including memory and context. [00:14:56]",
+     "quote": "agents and humans are alike in many ways",
+     "where": "Human-to-agent ratio and span of control, line 128",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Span of control matters for agents as it does for humans. [00:14:56]",
+     "quote": "span of control matters for agents",
+     "where": "Human-to-agent ratio and span of control, line 129",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03]",
+     "quote": "he works directly with 3 to 4 agents",
+     "where": "Human-to-agent ratio and span of control, line 130",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30]",
+     "quote": "this sounds like a human org chart",
+     "where": "Human-to-agent ratio and span of control, line 133",
+     "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03]",
+     "quote": "Ravi drives the whole process with the outside firm",
+     "where": "Example: SOC 2 kickoff, line 142",
+     "source": "SIXvzGXWwPk"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "SIXvzGXWwPk"
    ]
   }
  }

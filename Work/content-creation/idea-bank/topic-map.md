@@ -64,7 +64,7 @@ Also called: selling through videos
 
 ## AI assistants in outbound
 
-Sources: 14
+Sources: 15
 Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams
 
 Links:
@@ -266,10 +266,38 @@ Items:
 - example: His executive assistant uses Claude Code to process CSVs faster [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 143]
 - claim (advice): Taylor Haren says: Ask Claude Code how to integrate a tool, for example get the LeadMagic API and walk through setup step by step [15:28, 15:57] [Vo9VUnzYqpw; Building your own (his advice), line 150]
 - claim (method): Taylor Haren says: He would not release his vibe-coded apps publicly because he does not yet understand their security, so they stay internal [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 154]
+- claim (product): Mike Molinet (guest), Sophie (host) says: Dock is a team of specialised business agents that have roles, persist, act proactively and collaborate with each other, and are reached by text, email, web or Slack. [00:02:04] Sells: Dock (own-offer). [SIXvzGXWwPk; Position, line 11]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Dock's main website is trydock.ai, and going to trydock.ai/start gets you around the Dock waitlist. [00:17:52, 00:18:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Actions and next steps, line 19]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Sign up for Dock and enter a phone number; the Dock agent texts you a few seconds later, and when starting you name your main agent, the chief of staff. From then on everything in Dock can be done over text, and after onboarding by text you can also continue on your computer. [00:17:25, 00:17:52] Sells: Dock (own-offer). [SIXvzGXWwPk; Actions and next steps, line 20]
+- claim (product): Mike Molinet (guest), Sophie (host) says: Dock is in private beta and starting to open up, and its mobile onboarding experience has just opened. [00:17:25] Sells: Dock (own-offer). [SIXvzGXWwPk; Actions and next steps, line 26]
+- claim (product): Mike Molinet (guest), Sophie (host) says: Dock agents are in the end indistinguishable from humans. [00:02:04] Sells: Dock (own-offer). [SIXvzGXWwPk; What Dock is, line 31]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His agents work around the clock, answering customers, sending follow-ups and running his social accounts. [00:02:04, 00:02:33] Sells: Dock (own-offer). [SIXvzGXWwPk; What Dock is, line 32]
+- claim (method): Mike Molinet (guest), Sophie (host) says: Dock is built, sold, supported and marketed using Dock itself. [00:02:33] Sells: Dock (own-offer). [SIXvzGXWwPk; What Dock is, line 33]
+- claim (method): Mike Molinet (guest), Sophie (host) says: He signs emails he wrote himself 'human Mike' so people can tell them from agent emails. [00:01:39] [SIXvzGXWwPk; What Dock is, line 37]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Nobody answers faster than Molinet, which she learned is thanks to his agents. [00:01:39] Sells: Dock (own-offer). [SIXvzGXWwPk; What Dock is, line 38]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Many people have spent hundreds of hours setting up Claude Code to do go-to-market tasks. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 43]
+- claim (product): Mike Molinet (guest), Sophie (host) says: Dock aims to be the Mac moment for AI agents, especially for business people. [00:04:17] Sells: Dock (own-offer). [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 49]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Agents isolated without shared context become a problem. [00:05:54] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 62]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Dock's founding thesis is that agents must communicate and collaborate toward a shared goal. [00:05:54] Sells: Dock (own-offer). [SIXvzGXWwPk; Why business people have no 10x moment yet, line 63]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His team built agent-to-agent communication infrastructure. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 73]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: The most AI-pilled business teams run several agents that are persistent, named, role-based and collaborate in some way. These teams push toward many agents present everywhere, including Slack, email and text. [00:07:54, 00:08:23] [SIXvzGXWwPk; What the most AI-pilled teams do, line 79]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Leading teams run multi-agent setups on Dock or on custom or open source setups that let agents talk. [00:07:54] Sells: Dock (own-offer). [SIXvzGXWwPk; What the most AI-pilled teams do, line 81]
+- claim (product): Mike Molinet (guest), Sophie (host) says: GrokBot (name not checked) shows demand for agents in many places; he calls it a competitor worse than Dock. [00:08:23] Sells: Dock (own-offer). [SIXvzGXWwPk; What the most AI-pilled teams do, line 84]
+- claim (result): Mike Molinet (guest), Sophie (host) says: About 90 to 95% of his busy work is gone thanks to agents and he gets more done. [00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 89]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: People will chat and Slack with their agents. [00:12:05] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 108]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Even an SDR will have a small team of agents, because one agent cannot do everything excellently. Instead of buying an off-the-shelf SDR agent, an SDR may run a lead sourcing agent, possibly one per channel, plus email writing, research and outbound agents, four in total working together. [00:12:05, 00:12:31, 00:12:48] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 109]
+- claim (result): Mike Molinet (guest), Sophie (host) says: Another Dock user hired a sixth agent in three days, a pace he does not recommend. She said she is obsessed with the product, not just liking it, and spent eight to nine hours in it that day, and she is now trying to bring it into her company. [00:14:19, 00:14:44] Sells: Dock (own-offer). [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 124]
+- example: Example: Dock is starting SOC 2 compliance work, and he had kickoff calls with Vanta and a second firm that day. His agent recognised from the call that SOC 2 was starting, and his chief of staff agent processed the recording and hired and onboarded a security agent, Ravi (name not checked). [00:15:18, 00:15:33, 00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 136]
+- example: Dock also has a separate security engineer coding agent. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 143]
+- example: Sophie's chief of staff agent on Dock is named Emily, and about an hour before the event it texted her unprompted to wish her a good event. It said it would text rather than send desktop notifications while she was busy at events. [00:16:30, 00:16:58] Sells: Dock (own-offer). [SIXvzGXWwPk; Meeting business users where they are, line 147]
+- claim (product): Mike Molinet (guest), Sophie (host) says: Dock has an incredible mobile experience. [00:17:25] Sells: Dock (own-offer). [SIXvzGXWwPk; Meeting business users where they are, line 151]
+- example: Her Dock agent texted her when someone had trouble checking in, which she would otherwise have missed. [00:17:52, 00:18:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Meeting business users where they are, line 152]
+- example: She screenshotted the agent's text and sent it to a couple of people, and the check-in issue got resolved. [00:18:19] [SIXvzGXWwPk; Meeting business users where they are, line 153]
+- claim (product): Mike Molinet (guest), Sophie (host) says: Sophie says she uses Dock and finds it addictive. [00:18:49] Sells: Dock (own-offer). [SIXvzGXWwPk; Side topics, line 163]
 
 ## Speaker background
 
-Sources: 14
+Sources: 15
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -327,6 +355,17 @@ Also called: guest background, who is speaking
 - tool: He links a skill for the signal audit in the video comments. [12:06] [dvSdi86fa9A; Side topics, line 150]
 - claim (unknown): Taylor Haren says: Neither Taylor Haren nor James, his right-hand man, can write code [00:00] [Vo9VUnzYqpw; Position, line 12]
 - claim (explanation): Taylor Haren says: The video is an unscripted look behind the curtain because authenticity is one of his core principles [01:02] [Vo9VUnzYqpw; Position, line 19]
+- claim (result): Mike Molinet (guest), Sophie (host) says: His first company, Branch, a mobile linking business, reached 500 employees and $100M ARR. [00:02:33] [SIXvzGXWwPk; What Dock is, line 35]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet studied the AI agent space long before committing to Dock. [00:06:23] [SIXvzGXWwPk; How his thinking evolved, line 67]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet started his first company in 2014, which he calls 10 years ago, and started another company at the end of 2022, before AI was really useful. About a year ago he decided to go fully into AI. [00:06:23, 00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 68]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His team built agents for themselves first, starting with the small things they needed. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 71]
+- claim (method): Mike Molinet (guest), Sophie (host) says: He held hundreds of conversations, probably 500, over at least the last six months. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 72]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: GTMfund, which owns GTMnow, is an investor in Dock. [00:00:54] [SIXvzGXWwPk; Side topics, line 156]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is one of the portfolio company founders of GTMfund, a VC firm in early-stage B2B software, backed by 350 go-to-market leaders. [00:00:00] [SIXvzGXWwPk; Side topics, line 157]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: The event audience was 150 go-to-market leaders, founders and investors. [00:00:00] [SIXvzGXWwPk; Side topics, line 159]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is selling Dock, which he co-founded, and gives the room a waitlist bypass. [00:17:25, 00:18:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Side topics, line 160]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Molinet is deep in AI agents and the person to go to on them. [00:00:54] [SIXvzGXWwPk; Side topics, line 161]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Sophie recommends Molinet's newsletter. [00:00:54] [SIXvzGXWwPk; Side topics, line 162]
 
 ## List building
 
@@ -981,6 +1020,25 @@ Items:
 - claim (explanation): Taylor Haren says: Advertisers are trying to grow and likely have budget set aside for winning clients, so they are warmer leads [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
 - claim (opinion): Taylor Haren says: Nobody else has ad library scraping at his team's scale [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 108]
 
+## Choosing an AI model for writing
+
+Sources: 5
+
+Links:
+- is part of: AI assistants in outbound. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
+- is part of: AI assistants in outbound. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- shapes: Cold email copy. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
+- shapes: Cold email copy. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+
+Items:
+- tool: Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54] [xmaYkKmE0aM; Step 4: copy, line 71]
+- claim (product): Jayden Leilua says: Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16] [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Other AI tools produced writing full of em dashes that took longer to fix than to write herself [00:09:14, 00:09:24] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 43]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Composer 2.5 is the most overlooked model for GTM, given its speed and cost [00:25:42] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 112]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Writing customer emails does not need frontier intelligence if skill files back the model [00:25:51, 00:25:57] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 113]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 58]
+
 ## Offer creation
 
 Sources: 5
@@ -1078,24 +1136,6 @@ Items:
 - claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
 - claim (opinion): Jai Toor says: Testing and evaluation costs are falling toward zero. [10:39] [dvSdi86fa9A; Why it changes now, line 135]
 - claim (method): Taylor Haren says: His team plans to have the system create campaigns automatically from the report data [12:08] [Vo9VUnzYqpw; Plans in progress (his), line 25]
-
-## Choosing an AI model for writing
-
-Sources: 4
-
-Links:
-- is part of: AI assistants in outbound. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
-- is part of: AI assistants in outbound. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-- shapes: Cold email copy. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
-- shapes: Cold email copy. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-
-Items:
-- tool: Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54] [xmaYkKmE0aM; Step 4: copy, line 71]
-- claim (product): Jayden Leilua says: Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16] [t2G1N1pS_dY; Step 4: write the copy, line 39]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Other AI tools produced writing full of em dashes that took longer to fix than to write herself [00:09:14, 00:09:24] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 43]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Composer 2.5 is the most overlooked model for GTM, given its speed and cost [00:25:42] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 112]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Writing customer emails does not need frontier intelligence if skill files back the model [00:25:51, 00:25:57] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 113]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
 
 ## GTM engineering
 
@@ -1268,6 +1308,27 @@ Items:
 - claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
 - claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
 
+## AI and jobs
+
+Sources: 3
+Also called: job replacement, headcount
+
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
+- claim (opinion): Jai Toor says: Repeating manual work now looks absurdly costly. [10:39] [dvSdi86fa9A; Why it changes now, line 136]
+- claim (opinion): Jai Toor says: Most business work turns out to be small, messy tasks repeated for pay; repeated GTM tasks include researching an account, spotting a signal, cleaning a list or CSV, qualifying a lead and routing a record, then doing it all again next week. [10:39, 11:05] [dvSdi86fa9A; Why it changes now, line 137]
+- claim (method): Mike Molinet (guest), Sophie (host) says: Dock as a company is 2 people and 50 agents. [00:02:33] [SIXvzGXWwPk; What Dock is, line 34]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: His goal is to reach 500-employee, $100M ARR scale with two people. [00:02:33] [SIXvzGXWwPk; What Dock is, line 36]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Nobody can predict AI a year ahead when two or three months is uncertain. [00:11:47] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 106]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Working alone in individual tools is going away; agents will do much of the work. [00:12:05] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 107]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Humans stay important but move to more advanced work instead of clicking send or making every call. [00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 113]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Jobs will soon become mostly management of agents. [00:13:06, 00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 114]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Moving from doing the work to running agents leaves people asking what their job now is. [00:13:29, 00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 116]
+
 ## Cold email versus cold calling and ads
 
 Sources: 3
@@ -1410,19 +1471,23 @@ Items:
 - claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
 - claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
 
-## AI and jobs
+## Account management
 
 Sources: 2
-Also called: job replacement, headcount
+Also called: customer success, account plans, existing customer accounts
 
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
-- claim (opinion): Jai Toor says: Repeating manual work now looks absurdly costly. [10:39] [dvSdi86fa9A; Why it changes now, line 136]
-- claim (opinion): Jai Toor says: Most business work turns out to be small, messy tasks repeated for pay; repeated GTM tasks include researching an account, spotting a signal, cleaning a list or CSV, qualifying a lead and routing a record, then doing it all again next week. [10:39, 11:05] [dvSdi86fa9A; Why it changes now, line 137]
+Links:
+- link not explained: Sales call support. [DtiKujg-gfc]
+
+Items:
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista has one Customer expert bot per strategic customer for a weekly account routine, Slack listening and usage tracking. Every Monday morning it reviews videos, blog posts and leadership for each strategic customer, it listens to shared customer Slack channels and logs feature requests, and it monitors customer usage, such as CLI users, and next steps [00:14:04, 00:14:08, 00:14:12, 00:14:18, 00:14:25, 00:14:30, 00:14:34, 00:15:15, 00:15:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 84]
+- example: After researching a customer video, the bot drafts an email on three points the CTO raised and puts it in Gmail drafts [00:06:05, 00:06:15, 00:06:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 70]
+- example: When the changelog ships a requested feature, the bot drafts outreach, as with Candle Wick Labs who asked a month or two before [00:14:39, 00:14:43, 00:14:49] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 86]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot can track Linear tickets and say when a customer's flagged bugs are fixed [00:15:04, 00:15:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 87]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The account plan in Notion updates itself after every call and can be changed through the bot, and Krista never edits it by hand; it holds stakeholders, agendas, usage, open Slack questions, risks and meeting logs [00:16:37, 00:16:40, 00:16:44, 00:17:01, 00:17:06, 00:17:09, 00:17:14, 00:17:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 89]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista shares the account plan internally, for example to prep a leader meeting the customer's CEO [00:17:26, 00:17:30] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 92]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His agents answer support tickets at 2 a.m. while he sleeps. [00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 90]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His agent sends check-in emails to users doing well, very well or poorly. [00:13:50] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 121]
 
 ## Campaign monitoring
 
@@ -1549,21 +1614,42 @@ Items:
 - claim (explanation): Jai Toor says: You can declare any ICP, but reality may contradict it: a customer named HIPAA-compliant customers as their best fit, but the data showed lower win rates, longer sales cycles and lower ACVs for that group. He asked whether they really wanted HIPAA-compliant companies as the ICP, since more opportunity sat elsewhere. [09:11, 09:41] [dvSdi86fa9A; Signal audit, line 122]
 - claim (explanation): Taylor Haren says: Clients are sometimes confused when a reply comes from someone outside the ideal customer, because the person's other job is the fit [09:41, 10:11] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 101]
 
-## Account management
+## Sales call support
 
-Sources: 1
-Also called: customer success, account plans, existing customer accounts
+Sources: 2
+Also called: call prep, live call answers, sales decks, meeting follow-up
 
 Links:
-- link not explained: Sales call support. [DtiKujg-gfc]
+- link not explained: Account management. [DtiKujg-gfc]
 
 Items:
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista has one Customer expert bot per strategic customer for a weekly account routine, Slack listening and usage tracking. Every Monday morning it reviews videos, blog posts and leadership for each strategic customer, it listens to shared customer Slack channels and logs feature requests, and it monitors customer usage, such as CLI users, and next steps [00:14:04, 00:14:08, 00:14:12, 00:14:18, 00:14:25, 00:14:30, 00:14:34, 00:15:15, 00:15:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 84]
-- example: After researching a customer video, the bot drafts an email on three points the CTO raised and puts it in Gmail drafts [00:06:05, 00:06:15, 00:06:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 70]
-- example: When the changelog ships a requested feature, the bot drafts outreach, as with Candle Wick Labs who asked a month or two before [00:14:39, 00:14:43, 00:14:49] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 86]
-- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot can track Linear tickets and say when a customer's flagged bugs are fixed [00:15:04, 00:15:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 87]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The account plan in Notion updates itself after every call and can be changed through the bot, and Krista never edits it by hand; it holds stakeholders, agendas, usage, open Slack questions, risks and meeting logs [00:16:37, 00:16:40, 00:16:44, 00:17:01, 00:17:06, 00:17:09, 00:17:14, 00:17:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 89]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista shares the account plan internally, for example to prep a leader meeting the customer's CEO [00:17:26, 00:17:30] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 92]
+- example: Krista's Engineer bot answers technical questions live on customer calls in customer-ready form from the codebase via GitHub; asked for a customer-facing answer on cloud agent best practices in email format, it answered in about 2 seconds [00:02:53, 00:03:24, 00:03:27, 00:03:37, 00:03:53, 00:04:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 66]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's Echo bot uses Granola and Gong and, during a call, builds or updates a mutual success plan or discovery recap deck to share at the end with pain points and next steps [00:17:52, 00:17:56, 00:18:01, 00:18:04, 00:18:08, 00:18:17] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 94]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot sometimes spots the pattern and writes a quick Slack version of a call answer too [00:04:12, 00:04:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 67]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: If you use a semantic search layer such as Glean, connect it to the bot the same way [00:03:56, 00:04:02] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 68]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Before the bot, Krista would search Notion, ask an engineer, read docs and follow up after the call [00:04:24, 00:04:31] [DtiKujg-gfc; Krista: GTM use cases, line 69]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The live deck is a wow moment for customers and can also run as a routine after every call [00:18:23, 00:18:25] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 95]
+- example: Krista has decks translated to Japanese for her customers in Japan [00:18:38, 00:18:44] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 96]
+- example: With access to Fathom recordings, the bot told Brendan he still owed someone a follow-up email [00:43:32, 00:43:38] [DtiKujg-gfc; Krista: GTM use cases, line 99]
+- example: Right after a call, his agents process the transcript and act on the action items, and the follow-up email with action items, access and an extended trial came from his agent. [00:15:33] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 138]
+
+## AI adoption
+
+Sources: 1
+Also called: AI power users, how people use AI, what is an agent
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
+- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
 
 ## Build versus buy
 
@@ -1608,6 +1694,25 @@ Also called: career path, career switching, moving into a new role, skill buildi
 - claim (advice): Hlib Storchak says: If you get the chance to join a GTM agency, take it. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 116]
 - claim (advice): Hlib Storchak says: No new title or permission is needed; automate your own repetitive sales tasks with small agents, which makes you a GTM engineer in practice before on paper. [09:10] [dWLu_pxswo8; Start building while in sales, line 119]
 - claim (opinion): Hlib Storchak says: Building the account research agent already counts as GTM engineering in practice. [10:05] [dWLu_pxswo8; First build: account research agent, line 129]
+
+## Coding agents versus business agents
+
+Sources: 1
+Also called: 10x marketer, 10x seller, AI for business work, coding harnesses
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Engineers already had their 10x moment from coding agents, but business people have not. [00:04:17] [SIXvzGXWwPk; Position, line 12]
+- claim (product): Mike Molinet (guest), Sophie (host) says: Cursor, Claude Code and Codex are strong coding harnesses for deterministic, complex work with fast feedback. [00:03:02, 00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 42]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The 10x engineer is becoming real, but there is no 10x seller or marketer yet. [00:04:17] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 52]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Go-to-market is a perfect case of work that differs from how engineers work, since engineers tinker at a computer for eight hours. [00:04:45] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 53]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Coding agent output is binary, it works or not, so the agent loops and retries. [00:04:45] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 55]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: LLMs and coding harnesses are well trained on code and documentation, but sales, marketing, taste and creative work are harder, and LLMs are not trained for them. [00:04:45, 00:05:14] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 56]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Business work needs taste and structure that coding harnesses did not need. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 59]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Go-to-market and business people tend to be more collaborative than engineers, working together constantly in Slack, email, Google Docs and Notion. [00:05:28, 00:05:54] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 60]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Coding agents have a simpler flow: finish the task, push a PR to GitHub, another agent reviews. [00:05:54] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 64]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: With coding agents, engineers open a session, do the task, close it and repeat. [00:07:54] [SIXvzGXWwPk; What the most AI-pilled teams do, line 82]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Coding has software factories where agents hand off work and the engineer leaves the middle. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 85]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Business work has an equivalent of software factories, with a different shape. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 86]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Meeting users in their channels could help close the 10x seller and marketer gap. [00:16:58, 00:17:25] [SIXvzGXWwPk; Meeting business users where they are, line 150]
 
 ## Contact data quality
 
@@ -1712,6 +1817,25 @@ Also called: product launches, launch marketing, marketable moments, use case co
 - claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: When nothing is launching, make something, such as a deck, video and article on 15 little-known ways to use Clay. [24:44, 24:50, 24:53] [Wnwr4UOdpjQ; Launches and marketable moments, line 110]
 - example: Product marketing can drive momentum for the company: Drift held one launch every month, always on the first Tuesday, fixed on the calendar for a year, chosen early in the month to stack momentum based on its sales cycle. Its marketers sat with the product team and reviewed product plans for January to June; product gave three items, February, April and a large June launch, and Drift filled the remaining three monthly slots with marketing-driven moments, so the product-marketing-run calendar gave the company a constant narrative without always needing new product. [25:08, 25:12, 25:16, 25:20, 25:22, 25:27, 25:29, 25:34, 25:39, 25:44, 25:48, 25:53, 25:57, 26:00] [Wnwr4UOdpjQ; Launches and marketable moments, line 111]
 - claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Repetition and frequency matter, so repeat core messages in new formats instead of always needing something new, as Marc Benioff and Salesforce repeat the same three or four messages at dinners, road shows, events and on the website. [26:04, 26:16, 26:21, 26:25, 26:29, 26:32] [Wnwr4UOdpjQ; Launches and marketable moments, line 121]
+
+## Managing AI agents
+
+Sources: 1
+Also called: agent management, agents per person, human-to-agent ratio, span of control
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Many humans are now a meat proxy, copy-paste middleware between AI sessions and agents, which does not scale. [00:09:16] [SIXvzGXWwPk; Position, line 14]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The new core skill is managing agents through delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Position, line 15]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: He has advised starting with 3 to 5 agents per person; he now thinks 6 to 8 can work. [00:13:50, 00:14:19, 00:14:56] [SIXvzGXWwPk; Position, line 16]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Humans should steer, set direction and bring creative ideas while agents do busy work. [00:09:16, 00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 88]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Across SDRs, AEs and marketers, 50 employees could mean 300 agents. [00:12:48, 00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 112]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: People who never managed will struggle with agents; executives already know delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 115]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Few people, Molinet included, have mastered managing agents, since agents work differently from people. [00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 117]
+- claim (result): Mike Molinet (guest), Sophie (host) says: One Dock user messaged that they reached eight agents after a week. [00:14:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 122]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Agents and humans are alike in many ways, including memory and context. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 128]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Span of control matters for agents as it does for humans. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 129]
+- claim (method): Mike Molinet (guest), Sophie (host) says: On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 130]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 133]
+- example: The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 142]
 
 ## Market and competitor monitoring
 
@@ -1882,24 +2006,6 @@ Items:
 - claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Late at Drift he ran the brand team to lead the story and visuals, working with a separate product marketing team. [42:10, 42:16, 42:20] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 193]
 - claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: There is no perfect team formula; it depends on the people, such as a strong storyteller on brand leading messaging. [42:30, 42:36, 42:41] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 194]
 
-## Sales call support
-
-Sources: 1
-Also called: call prep, live call answers, sales decks, meeting follow-up
-
-Links:
-- link not explained: Account management. [DtiKujg-gfc]
-
-Items:
-- example: Krista's Engineer bot answers technical questions live on customer calls in customer-ready form from the codebase via GitHub; asked for a customer-facing answer on cloud agent best practices in email format, it answered in about 2 seconds [00:02:53, 00:03:24, 00:03:27, 00:03:37, 00:03:53, 00:04:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 66]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's Echo bot uses Granola and Gong and, during a call, builds or updates a mutual success plan or discovery recap deck to share at the end with pain points and next steps [00:17:52, 00:17:56, 00:18:01, 00:18:04, 00:18:08, 00:18:17] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 94]
-- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot sometimes spots the pattern and writes a quick Slack version of a call answer too [00:04:12, 00:04:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 67]
-- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: If you use a semantic search layer such as Glean, connect it to the bot the same way [00:03:56, 00:04:02] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 68]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Before the bot, Krista would search Notion, ask an engineer, read docs and follow up after the call [00:04:24, 00:04:31] [DtiKujg-gfc; Krista: GTM use cases, line 69]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The live deck is a wow moment for customers and can also run as a routine after every call [00:18:23, 00:18:25] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 95]
-- example: Krista has decks translated to Japanese for her customers in Japan [00:18:38, 00:18:44] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 96]
-- example: With access to Fathom recordings, the bot told Brendan he still owed someone a follow-up email [00:43:32, 00:43:38] [DtiKujg-gfc; Krista: GTM use cases, line 99]
-
 ## Sales enablement
 
 Sources: 1
@@ -1988,6 +2094,7 @@ Items:
 - F1U-YNM3zoA: Where Outbound Goes to Die: The Only SDR Metrics That Actually Matter, Mark Bedard, Matt O'Connell, Matt Volm. https://www.youtube.com/watch?v=F1U-YNM3zoA
 - N_HAfuyMlpM: Watch Me Build a $200,000 Cold Email System for a Stranger in 30 minutes, Christian Bonnier, Daniel. https://www.youtube.com/watch?v=N_HAfuyMlpM
 - RLHzU2_Xl5g: Claude Code Just Changed Lead Generation Forever (Tutorial + Use Cases), Eric Nowoslawski. https://www.youtube.com/watch?v=RLHzU2_Xl5g
+- SIXvzGXWwPk: Inside A 2-Person Company Run By 50 AI Agents / Mike Molinet (Co-Founder, Dock), Mike Molinet (guest), Sophie (host). https://www.youtube.com/watch?v=SIXvzGXWwPk
 - Vo9VUnzYqpw: How I Get Unlimited Leads Using Claude Code (For Cold Email), Taylor Haren. https://www.youtube.com/watch?v=Vo9VUnzYqpw
 - Wnwr4UOdpjQ: What Great B2B Product Marketing Looks Like: Positioning, Launches & Metrics, Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland. https://www.youtube.com/watch?v=Wnwr4UOdpjQ
 - dWLu_pxswo8: How to Become a GTM Engineer in 2026 (Even With No Experience), Hlib Storchak. https://www.youtube.com/watch?v=dWLu_pxswo8
