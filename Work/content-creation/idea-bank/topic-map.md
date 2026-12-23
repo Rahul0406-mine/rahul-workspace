@@ -3,19 +3,66 @@
 Rendered from topic-map.json. Claims are the speaker's, not checked facts.
 The word in brackets after claim is its kind. "Sells" means the speaker gains from it; no such note means unknown, not that there is no interest.
 
+## Creator business model
+
+Sources: 13
+Also called: selling through videos
+
+- example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
+- example: Sells a school community, the Outbound Room, which includes the copy skill. [11:19] Sells: Outbound Room community (own-offer). [xmaYkKmE0aM; Side topics, line 90]
+- example: He gives a discount code for Peeker AI, so he may have a commercial interest. [02:04] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 33]
+- example: Sells a done-for-you system by free call. [08:41] Sells: His cold email service (own-offer). [xLgUmmygR2I; Side topics, line 70]
+- example: Sells coaching through the Outbound Room. [08:49] Sells: Outbound Room community (own-offer). [xLgUmmygR2I; Side topics, line 71]
+- example: Sells a done-for-you system by free call. [05:51] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Side topics, line 54]
+- example: Sells the Outbound Room community, which includes the copy skill. [05:59, 10:11] Sells: Outbound Room community (own-offer). [t2G1N1pS_dY; Side topics, line 55]
+- claim (product): Eric Nowoslawski says: His agency installs auto research for customers as a service, and it is what the agency is working on most right now for customers. [00:08:49, 00:08:50, 00:11:23] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Side topics, line 116]
+- claim (result): Eric Nowoslawski says: He runs an outbound agency, Growth Engine X per the description, which says it sends 8,000,000 emails a month for clients. [00:06:34] Sells: Growth Engine X (own-offer). [RLHzU2_Xl5g; Side topics, line 115]
+- claim (product): Eric Nowoslawski says: The video description offers a free campaign launch through an application form (tally.so/r/mRvWxd). [description] Sells: Growth Engine X (own-offer). [RLHzU2_Xl5g; Side topics, line 117]
+- tool: The video description has his Clay referral link, with 3,000 free credits after upgrading. [description] Sells: Clay (partner). [RLHzU2_Xl5g; Side topics, line 118]
+- claim (unknown): Eric Nowoslawski says: The video description links a social proof deck for his agency. [description] Sells: Growth Engine X (own-offer). [RLHzU2_Xl5g; Side topics, line 119]
+- tool: The video description lists affiliate links for Clay, Prospeo, Salesforge, Agent Frank, Leadsforge, Mailforge, Primeforge, Warmforge and Infraforge, which may earn him commission [description] Sells: Clay (partner). [ko1iHUuk3vA; Side topics, line 78]
+- claim (product): Hlib Storchak says: He sells a done-for-you outbound system built by his team, booked through a free discovery call, and at the end of the video invites viewers to get in touch about putting this in place for their business. [08:22, 08:25, 08:27, description] Sells: Done-for-you outbound system (own-offer). [ko1iHUuk3vA; Side topics, line 79]
+- claim (result): Hlib Storchak says: His team books more than 1,500 sales calls a month for clients [description] Sells: Done-for-you outbound system (own-offer). [ko1iHUuk3vA; Side topics, line 80]
+- example: Christian speaks of ListKit as we, and a podcast profile names him a ListKit co-founder [10:22, 10:36] Sells: ListKit (own-offer). [N_HAfuyMlpM; Side topics, line 152]
+- example: Christian sells a setup call for the ListKit bundle in the video [10:38, 10:50] Sells: ListKit setup call (own-offer). [N_HAfuyMlpM; Side topics, line 153]
+- claim (product): Christian Bonnier, Daniel says: The ListKit bundle includes domains, inboxes, leads, verification, sending, warm-up and the AI script writer, and is priced at $597 a month, captions saying 5.97 a month [10:42, 10:45, 10:46, 10:48] Sells: ListKit (own-offer). [N_HAfuyMlpM; Side topics, line 154]
+- example: The video description also sells a ListKit demo and a 15-minute cold email consulting call like this one [description] Sells: Cold email consulting call (own-offer). [N_HAfuyMlpM; Side topics, line 156]
+- claim (advice): Christian Bonnier, Daniel says: Christian's closing asks viewers to like, subscribe, buy a bundle and book a demo [13:08, 13:09, 13:11] Sells: ListKit (own-offer). [N_HAfuyMlpM; Side topics, line 157]
+- claim (unknown): Cody Schneider says: The video is sponsored by Graphed, Cody Schneider's own company [01:12, 01:13] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 88]
+- claim (product): Cody Schneider says: Cody Schneider offers a 14-day free trial of Graphed with 10 seats at graphed.com [12:30, 12:32, 12:34] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 91]
+- claim (product): Cody Schneider says: Cody Schneider runs a free course with Graphed at gtmengineeringcourse.com made of tutorials like this video [06:54, 06:57, 07:01, 07:04] Sells: GTM engineering course (own-offer). [paF4J941uqg; Side topics, line 93]
+- claim (product): Cody Schneider says: The gtmengineeringcourse.com site has a free newsletter that sends videos like this one [12:40, 12:44, 12:46] Sells: GTM engineering newsletter (own-offer). [paF4J941uqg; Side topics, line 94]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Deepline is the channel's own company and its product is the tool praised in the talk. [02:33, 02:41] Sells: Deepline (own-offer). [xcmKswWJSY0; Side topics, line 122]
+- claim (product): Tim Yakubson says: His guide with preferred Apollo deliverability settings is behind the second description link (tim-yakubson.kit.com), a signup page for his freebies on an email list tool. [10:15, 10:22] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Part 1: email deliverability, line 65]
+- claim (product): Tim Yakubson says: His own business is a course teaching Clay from zero to advanced, site likely www.unlockclay.com. [05:21, 05:24] Sells: Unlock Clay course (own-offer). [9ZgJyU9OCx0; Side topics, line 184]
+- claim (product): Tim Yakubson says: He offers a free training on building an Apollo list, enriching it in Clay and personalising emails and LinkedIn messages in about 15 minutes. [20:59, 21:07, 21:12] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 187]
+- claim (product): Tim Yakubson says: His closing pitch points to a Clay video on screen and a full cold outreach training plan via the second description link. [35:29, 35:34, 35:40] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 189]
+- claim (product): Tim Yakubson says: His top description link to Apollo sign-up (apollo.grsm.io) is a tracked referral-style link, pitched as an extended free trial. [03:03, 03:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Side topics, line 190]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The Signal is a weekly AI and GTM newsletter with Clay as presenting sponsor and Attention, Clarify, Clearskies, Nooks, Rox, Sumble and Terret as supporters [description] Sells: Clay (partner). [DtiKujg-gfc; Side topics, line 257]
+- claim (product): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt runs Exit Five, which aims to help people grow skills and careers in B2B marketing. [02:21, 02:33] Sells: Exit Five (own-offer). [Wnwr4UOdpjQ; Side topics, line 246]
+- claim (product): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Exit Five runs monthly live sessions alongside its podcast and community; a recent one covered event marketing. [02:39, 02:42, 03:02] Sells: Exit Five (own-offer). [Wnwr4UOdpjQ; Side topics, line 247]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: This live session becomes an Exit Five podcast episode. [55:29] Sells: Exit Five (own-offer). [Wnwr4UOdpjQ; Side topics, line 248]
+- claim (product): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt points viewers to the Exit Five community, which the video description sells as a paid membership. [55:35] Sells: Exit Five (own-offer). [Wnwr4UOdpjQ; Side topics, line 249]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Volm points attendees to the RevOps Co-op Slack group, the channel's own community, to reach the Upcell team. [00:53:36] Sells: RevOps Co-op Slack group (own-offer). [F1U-YNM3zoA; Side topics, line 202]
+- claim (unknown): Alan D'Souza and Abhishek says: The channel is Smartlead's own, and Alan names Smartlead as a reliable sequencer on Smartlead's podcast. [00:09:00] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 156]
+- tool: The video description links a free Smartlead trial. [description] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 158]
+
 ## AI assistants in outbound
 
-Sources: 8
-Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow
+Sources: 11
+Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams
 
 Links:
 - is a tool for: Account research. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
+- is a tool for: Account scoring. A custom AI prompt sorts prospects into ICP or bad fit. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
 - is a tool for: Automated experimentation. Claude Code runs the auto research loop repeatedly on its own. [RLHzU2_Xl5g; Use 4: auto research, line 90]
 - includes: Choosing an AI model for writing. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
 - includes: Choosing an AI model for writing. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
 - is a tool for: Cold email copy. Claude was used to build the copy grader by predicting campaign success from copy. [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
 - is a tool for: Cold email copy. The email scripts were written with the AI script writer. [N_HAfuyMlpM; Step 3: email copy, line 125]
+- is set against: Cold email copy. Alan sets strong copy that is not AI written against AI-written copy. [EWSGECVxbCc; AI agents sending email, line 111]
 - is a tool for: Data enrichment. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
+- comes after: Data enrichment. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is a tool for: List building. Claude Code runs the lead search through Get Leads. [xmaYkKmE0aM; Step 2: lead list, line 48]
 - is a tool for: List building. Get Leads is run through Claude or another assistant. [xLgUmmygR2I; Step 3: lead list, line 41]
 - is a tool for: List building. He uses Claude Code plugged into databases to build and enrich lists. [RLHzU2_Xl5g; Position, line 14]
@@ -24,10 +71,12 @@ Links:
 - is a tool for: Pain research. Claude turns the ideal customer into keywords, pains and subreddits. [xLgUmmygR2I; Step 4: offer, line 53]
 - is a tool for: Pain research. A prompt makes Claude do the pain research. [t2G1N1pS_dY; Step 1: research the pain, line 18]
 - is a tool for: Personalization. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
+- is a tool for: Personalization. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
 - is a tool for: Sending infrastructure. Claude Code makes the list of look-alike domains. [xmaYkKmE0aM; Step 1: sending infrastructure, line 36]
 - is a tool for: Sending infrastructure. Claude makes the look-alike domains. [xLgUmmygR2I; Step 1: sending infrastructure, line 30]
 - is a tool for: Sending infrastructure. A Claude Code skill handles the API edge cases when setting up inboxes. [RLHzU2_Xl5g; His repository: cold outbound skills, line 44]
 - comes before: SEO content. The keyword campaign starts in the folder set up earlier, which holds all his API keys. [paF4J941uqg; Example: versus keyword campaign, line 49]
+- link not explained: Work logging and handoff. [DtiKujg-gfc]
 
 Items:
 - example: Step: ask Claude Code for 26 professional look-alike domains of the main domain, in comma format, then bulk search them. [02:58, 03:21, 03:29] [xmaYkKmE0aM; Step 1: sending infrastructure, line 36]
@@ -86,50 +135,154 @@ Items:
 - claim (result): Tom Bonagura (audience members ask questions) says: Deepline's first pass produced 80% of the database structure in one shot and wired 50% of the states. [02:45, 02:47, 02:50] Sells: Deepline (own-offer). [xcmKswWJSY0; How it was built, line 48]
 - claim (opinion): Tom Bonagura (audience members ask questions) says: He was very happy with Deepline's first pass. [02:50, 02:51] Sells: Deepline (own-offer). [xcmKswWJSY0; How it was built, line 50]
 - claim (method): Tom Bonagura (audience members ask questions) says: Adding a vendor or signal takes an API key and a prompt holding the context of every other state, and a vendor or signal added this way fits the system almost perfectly every time. [07:05, 07:09, 07:13, 07:15, 07:17] [xcmKswWJSY0; Where it stands, line 102]
+- claim (advice): Tim Yakubson says: Of Apollo's three AI options, use Run custom AI prompt, which can research the prospect or personalise the email. [22:30, 22:32, 22:37, 22:39] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 122]
+- claim (product): Tim Yakubson says: Apollo's Generate and preview turns a short prompt into a long one. [23:13, 23:20] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 127]
+- claim (product): Tim Yakubson says: Running an Apollo AI prompt on 3 rows cost 3 Apollo credits. [23:24, 23:26] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 128]
+- claim (opinion): Tim Yakubson says: He suspects Apollo took its AI prompt structure from Clay. [24:34, 24:36] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 133]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The product is called Grok Bot, and Krista calls hers "my bots" [00:00:23, 00:00:25] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Position, line 11]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: After a couple of weeks Brendan calls Grok Bot his most magical AI experience since Claude Code on Opus 4.6 and ChatGPT before that [00:00:37, 00:00:49, 00:00:52] [DtiKujg-gfc; Position, line 12]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot feels like the power of Codex, Cursor or Claude Code for a non-technical person, with a strong mobile app [00:01:04, 00:01:13] [DtiKujg-gfc; Position, line 13]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bots feel like digital co-workers in a Slack or iMessage style app, and the mobile app is very easy to use [00:19:54, 00:19:56, 00:19:59] [DtiKujg-gfc; Position, line 14]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Treat bots as teammates, not task tools, with one bot for each colleague you would normally work with [00:02:17, 00:02:26] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Position, line 15]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Be more ambitious than with a chat tool, because the agent does the work end to end instead of only researching [00:05:43, 00:05:58, 00:06:24] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Position, line 16]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each bot has its own computer, so it can learn tasks where plugins and MCPs are weak [00:06:39, 00:06:57] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Position, line 17]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Bots run long tasks overnight, so you can close the laptop or start a project from your phone [00:05:33, 00:05:38] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Position, line 18]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot is tenacious and keeps going until a task is finished, turning AI from a to-do list into a done list, and the virtual machine is the main thing behind that tenacity [00:19:17, 00:19:35, 00:19:47] [DtiKujg-gfc; Position, line 19]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: On first seeing Grok Bot, Eric went all in on the Grok, SpaceX and Cursor ecosystem [00:23:02, 00:23:07] [DtiKujg-gfc; Position, line 21]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot knows where the finish line is better than other tools, so tasks can be left to run [00:43:02, 00:43:08] [DtiKujg-gfc; Position, line 22]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Read Krista's article on Grok Bot GTM use cases, which Brendan says is near 3 million impressions [00:01:34, 00:01:48] [DtiKujg-gfc; Actions and next steps, line 26]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Bots can be shared, and Krista will share hers after the call; she dropped her Echo bot template in the chat [00:15:28, 00:21:19] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Actions and next steps, line 27]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Anyone posting a GTM template in chat gets a Grok Bot credit code from the SpaceXAI team, which gave Brendan the codes to hand out [00:20:59, 00:21:06] [DtiKujg-gfc; Actions and next steps, line 29]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Share bot templates on X so others can reuse them [00:55:08] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Actions and next steps, line 30]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Tag Brendan, Krista and Eric on X when sharing bot templates [00:55:14] [DtiKujg-gfc; Actions and next steps, line 31]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Creating a bot is simple, and a shared template can be taken as your own to get going fast [00:20:38, 00:20:49, 00:21:15] [DtiKujg-gfc; Krista: how to set up bots, line 34]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Onboard the agent like a new hire: give it every tool you have and show it your workflows [00:07:44, 00:07:49] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 35]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Recording yourself doing a task on the bot's computer turns it into a routine the bot repeats; Krista's demo recording was a stock market and recent funding rounds lookup, and her BDR team uses recorded routines for tools whose plugin is poor [00:07:05, 00:07:14, 00:07:20, 00:07:28, 00:07:32, 00:07:36] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 36]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot learns a task after one demonstration, where Krista needed several watches as a new hire [00:07:57, 00:08:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 39]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: An internal channel of agent complaints showed the top complaint was being given a job without the tools for it [00:08:22, 00:08:29, 00:08:32] [DtiKujg-gfc; Krista: how to set up bots, line 40]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Withholding tools from an agent is like hiring a salesperson and withholding X or Salesforce [00:08:39, 00:08:44] [DtiKujg-gfc; Krista: how to set up bots, line 41]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: At setup Krista had the bot scan her Gmail and Slack so its emails sound like her [00:09:00, 00:09:02, 00:09:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 42]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Bots can be pinned, and Krista pins her most used ones as her GTM team [00:04:41, 00:04:45] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 44]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista uses the mobile app a lot and mostly talks to it [00:05:09, 00:05:12] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 45]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Bots message each other, and their conversation can be read [00:04:59, 00:09:40, 00:09:56] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 46]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Give a bot a database to keep it organised [00:13:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 47]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Think bigger: when an agent hands you a link, tell it to go watch it. Krista's first plan returned links to 45-minute interviews, so she had the bot watch them instead and told it never to send her a link again and to watch the content itself [00:16:11, 00:16:17, 00:16:21, 00:16:25, 00:16:28, 00:16:31] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 49]
+- example: Krista's Chief of staff bot does admin, preps her calls on the way to the office and hands work to other bots [00:04:49, 00:05:03, 00:05:05] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: her bots, line 58]
+- example: Krista's X bot pulls what is trending on X [00:09:54, 00:18:56] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: her bots, line 59]
+- example: Krista's Slides designer bot builds decks using brand guidelines and remembers her preferences [00:10:06, 00:10:13] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: her bots, line 60]
+- example: Krista's Video bot watches videos for her [00:18:51] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: her bots, line 61]
+- example: Navan is connected to Krista's bot, and she asks it for flights with Starlink [00:17:41, 00:17:46] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 93]
+- example: Brendan had a bot watch a 1.5-hour interview and rank the films mentioned by Rotten Tomatoes score, giving 17 picks [00:15:47, 00:15:53, 00:16:04] [DtiKujg-gfc; Krista: GTM use cases, line 97]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan asks his bot for the top two or three things to focus on each day so nothing is dropped [00:47:57] [DtiKujg-gfc; Krista: GTM use cases, line 98]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Change 1: Grok Bot has its own computer so it works while you are disconnected, though Eric still keeps a second MacBook for a Hermes agent; Eric's power in New Jersey goes out once a month, which no longer stops work [00:24:10, 00:24:16, 00:24:45, 00:41:56, 00:42:03] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 105]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Change 2: Grok Bot has its own computer but can still work on your Mac [00:24:52] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 106]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Change 3: cron jobs work without setup trouble and schedules are easy to change, where on Hermes Eric checked six times before one started [00:25:00, 00:25:10, 00:25:18] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 107]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Change 4: heavy tasks can go to Cursor cloud agents, which can run on your own computer, Cloudflare or Vercel [00:25:20, 00:25:29, 00:25:36] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 108]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Change 5: Grok Build CLI is installed on every employee's Grok Bot computer [00:26:05] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 109]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Change 6: a UI for handing over API keys securely, where on Hermes Eric feared for his security [00:26:16, 00:26:23] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 110]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: To move from Hermes to Grok Bot, ask Grok Bot to do the move [00:23:17, 00:23:20] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 114]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot memory is strong: three weeks later it still knew the Clay workspace, 5561, it had used [00:32:43, 00:32:50] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 115]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A cron job that correctly picked up his Fathom call nearly sold Eric on Grok Bot on its own [00:42:11, 00:42:14] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 117]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Unlike Hermes, where each extra agent knew one skill, every Grok Bot bot sits on all company skills, so Eric's Gmail assistant bot can still build Clay tables [00:42:31, 00:42:35, 00:42:41, 00:48:26] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 118]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric wonders if running many bots is overkill and behind usage complaints online [00:42:20, 00:42:25] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 119]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric gave the bot credit cards, so it now makes purchases for him [00:28:10] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 132]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot set up the lead refill and personalisation workflow too [00:29:11] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 137]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A short prompt asking for a build in the Clay CLI was enough for Grok Bot [00:31:19, 00:31:26] [DtiKujg-gfc; Eric: use case 3, building Clay tables via the CLI, line 148]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot set up the live Clay workflow and added every node without Eric touching anything, and got the Clay table right first time, helped by the company's many skill files; the finished table had real company name, description, article angle and employee line [00:31:33, 00:31:40, 00:31:45, 00:31:54, 00:31:58, 00:33:02, 00:33:06] [DtiKujg-gfc; Eric: use case 3, building Clay tables via the CLI, line 149]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot's one flaw in the Clay build was using an expensive model in one node where a simpler one would do [00:32:04, 00:32:09] [DtiKujg-gfc; Eric: use case 3, building Clay tables via the CLI, line 151]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's agency now sets up all its campaigns in Grok Bot [00:31:48] [DtiKujg-gfc; Eric: use case 3, building Clay tables via the CLI, line 153]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's Taskmaster bot is the one bot he talks to, and it routes work to the right specialist; he never uses channels and does everything through it [00:34:55, 00:42:49, 00:46:42] [DtiKujg-gfc; Eric: his bots, line 166]
+- example: Eric's specialist bots include a Smartlead reply auditor bot that audits Smartlead replies and knows the Smartlead API, a Clay CLI expert bot that knows how the Clay CLI works, and Copywriting expert, Campaign strategy expert and Email deliverability expert bots [00:33:11, 00:33:16, 00:33:52, 00:33:56, 00:33:58, 00:33:59] [DtiKujg-gfc; Eric: his bots, line 167]
+- example: Eric has per-customer bots, such as one for a client with deliverability problems that checks set numbers daily and reports, because his clients range from 80 to 100 leads a day down to two a day [00:33:21, 00:33:26, 00:33:31, 00:33:33, 00:33:44] [DtiKujg-gfc; Eric: his bots, line 168]
+- example: Eric recommends Dr. Eggbot, a bot shared on X by a user called Potato [00:34:01, 00:34:07] [DtiKujg-gfc; Eric: his bots, line 173]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's company has 352 skills [00:35:11] [DtiKujg-gfc; Eric: his bots, line 177]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric skipped the chief of staff bot and set up a taskmaster instead [00:34:48, 00:34:55] [DtiKujg-gfc; Eric: his bots, line 178]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: People overcomplicate building specialist bots, and Eric gives it little thought [00:34:31] [DtiKujg-gfc; Eric: how he builds a specialist bot, line 181]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric credits his specialist bot method to Allie K. Miller [00:35:24] [DtiKujg-gfc; Eric: how he builds a specialist bot, line 182]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Step 1: tell Grok Bot to make a specialist agent for a topic, such as the Clay CLI, and learn everything about it [00:35:29, 00:35:34] [DtiKujg-gfc; Eric: how he builds a specialist bot, line 183]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Step 2: have the bot stress test its knowledge with 10 real-world scenarios from past work and the GitHub repo [00:35:42, 00:35:47, 00:35:50] [DtiKujg-gfc; Eric: how he builds a specialist bot, line 184]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Step 3: have the bot run those tests, confirm it can handle them and ask any questions [00:35:53, 00:35:56] [DtiKujg-gfc; Eric: how he builds a specialist bot, line 185]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Step 4: stop there and add nothing else to the bot description [00:35:57, 00:36:00] [DtiKujg-gfc; Eric: how he builds a specialist bot, line 186]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric does not think about bot maintenance [00:36:08] [DtiKujg-gfc; Eric: maintenance, line 189]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Weekly, Grok Bot writes a markdown file of the whole setup and Grok 4.6 audits it for redundancy and overlap [00:36:13, 00:36:17, 00:36:23] [DtiKujg-gfc; Eric: maintenance, line 190]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Context windows of 500,000 to 1 million tokens mean bot bloat is not a worry [00:45:53, 00:46:00, 00:46:06] [DtiKujg-gfc; Eric: maintenance, line 192]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The limit is 50 bots, which is the only cost of overlapping bots [00:48:34, 00:48:41, 00:48:43] [DtiKujg-gfc; Eric: maintenance, line 193]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: If you suspect your bot setup is inefficient, ask Grok Bot itself [00:48:50, 00:48:53] [DtiKujg-gfc; Eric: maintenance, line 194]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Do not wait for SpaceX to build multiplayer; plugins, shared templates and the new webhook trigger already allow it [00:39:09, 00:39:16, 00:39:22] [DtiKujg-gfc; Eric: team handoff through ClickUp, line 205]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista rarely uses a taskmaster or chief of staff, mainly for random questions, and prefers working with specialist bots [00:46:46, 00:46:53, 00:47:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Chat answers, line 238]
+- example: At a demo someone ran a daily standup among his bots without him, each with a job and a report, which he said keeps them on task [00:47:16, 00:47:24, 00:47:35, 00:47:40] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Chat answers, line 239]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bots work together: Brendan's chief of staff hands a task to one or more specialist bots [00:38:31, 00:38:39] [DtiKujg-gfc; Chat answers, line 240]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan hopes for bots from different people interacting, such as looping Eric into his bot [00:38:52, 00:39:01] [DtiKujg-gfc; Chat answers, line 241]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Build is SpaceXAI's equivalent of Claude Code or Codex [00:50:24] [DtiKujg-gfc; Chat answers, line 242]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: People at SpaceXAI used to walk around with open laptops at quarter end, which shaped Grok Bot [00:05:20, 00:05:26, 00:05:30] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Side topics, line 265]
+- claim (opinion): Alan D'Souza and Abhishek says: AI agents sending email is a good signal that it is happening. [00:12:38, 00:12:40] [EWSGECVxbCc; AI agents sending email, line 107]
+- claim (explanation): Alan D'Souza and Abhishek says: AI agents lack a strong feedback loop, so with no response they keep sending without knowing placement or whether inboxes deliver, which takes them further down the rabbit hole. [00:12:44, 00:12:54, 00:12:59, 00:13:01, 00:13:02] [EWSGECVxbCc; AI agents sending email, line 108]
+- claim (prediction): Alan D'Souza and Abhishek says: Zapmail plans more features for running work through AI agents, where he sees adoption heading. [00:14:20, 00:14:31, 00:14:33] Sells: Zapmail (own-offer). [EWSGECVxbCc; What comes next, line 117]
 
-## Creator business model
+## Speaker background
 
-Sources: 8
-Also called: selling through videos
+Sources: 10
+Also called: guest background, who is speaking
 
-- example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
-- example: Sells a school community, the Outbound Room, which includes the copy skill. [11:19] Sells: Outbound Room community (own-offer). [xmaYkKmE0aM; Side topics, line 90]
-- example: He gives a discount code for Peeker AI, so he may have a commercial interest. [02:04] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 33]
-- example: Sells a done-for-you system by free call. [08:41] Sells: His cold email service (own-offer). [xLgUmmygR2I; Side topics, line 70]
-- example: Sells coaching through the Outbound Room. [08:49] Sells: Outbound Room community (own-offer). [xLgUmmygR2I; Side topics, line 71]
-- example: Sells a done-for-you system by free call. [05:51] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Side topics, line 54]
-- example: Sells the Outbound Room community, which includes the copy skill. [05:59, 10:11] Sells: Outbound Room community (own-offer). [t2G1N1pS_dY; Side topics, line 55]
-- claim (product): Eric Nowoslawski says: His agency installs auto research for customers as a service, and it is what the agency is working on most right now for customers. [00:08:49, 00:08:50, 00:11:23] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Side topics, line 116]
-- claim (result): Eric Nowoslawski says: He runs an outbound agency, Growth Engine X per the description, which says it sends 8,000,000 emails a month for clients. [00:06:34] Sells: Growth Engine X (own-offer). [RLHzU2_Xl5g; Side topics, line 115]
-- claim (product): Eric Nowoslawski says: The video description offers a free campaign launch through an application form (tally.so/r/mRvWxd). [description] Sells: Growth Engine X (own-offer). [RLHzU2_Xl5g; Side topics, line 117]
-- tool: The video description has his Clay referral link, with 3,000 free credits after upgrading. [description] Sells: Clay (partner). [RLHzU2_Xl5g; Side topics, line 118]
-- claim (unknown): Eric Nowoslawski says: The video description links a social proof deck for his agency. [description] Sells: Growth Engine X (own-offer). [RLHzU2_Xl5g; Side topics, line 119]
-- tool: The video description lists affiliate links for Clay, Prospeo, Salesforge, Agent Frank, Leadsforge, Mailforge, Primeforge, Warmforge and Infraforge, which may earn him commission [description] Sells: Clay (partner). [ko1iHUuk3vA; Side topics, line 78]
-- claim (product): Hlib Storchak says: He sells a done-for-you outbound system built by his team, booked through a free discovery call, and at the end of the video invites viewers to get in touch about putting this in place for their business. [08:22, 08:25, 08:27, description] Sells: Done-for-you outbound system (own-offer). [ko1iHUuk3vA; Side topics, line 79]
-- claim (result): Hlib Storchak says: His team books more than 1,500 sales calls a month for clients [description] Sells: Done-for-you outbound system (own-offer). [ko1iHUuk3vA; Side topics, line 80]
-- example: Christian speaks of ListKit as we, and a podcast profile names him a ListKit co-founder [10:22, 10:36] Sells: ListKit (own-offer). [N_HAfuyMlpM; Side topics, line 152]
-- example: Christian sells a setup call for the ListKit bundle in the video [10:38, 10:50] Sells: ListKit setup call (own-offer). [N_HAfuyMlpM; Side topics, line 153]
-- claim (product): Christian Bonnier, Daniel says: The ListKit bundle includes domains, inboxes, leads, verification, sending, warm-up and the AI script writer, and is priced at $597 a month, captions saying 5.97 a month [10:42, 10:45, 10:46, 10:48] Sells: ListKit (own-offer). [N_HAfuyMlpM; Side topics, line 154]
-- example: The video description also sells a ListKit demo and a 15-minute cold email consulting call like this one [description] Sells: Cold email consulting call (own-offer). [N_HAfuyMlpM; Side topics, line 156]
-- claim (advice): Christian Bonnier, Daniel says: Christian's closing asks viewers to like, subscribe, buy a bundle and book a demo [13:08, 13:09, 13:11] Sells: ListKit (own-offer). [N_HAfuyMlpM; Side topics, line 157]
-- claim (unknown): Cody Schneider says: The video is sponsored by Graphed, Cody Schneider's own company [01:12, 01:13] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 88]
-- claim (product): Cody Schneider says: Cody Schneider offers a 14-day free trial of Graphed with 10 seats at graphed.com [12:30, 12:32, 12:34] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 91]
-- claim (product): Cody Schneider says: Cody Schneider runs a free course with Graphed at gtmengineeringcourse.com made of tutorials like this video [06:54, 06:57, 07:01, 07:04] Sells: GTM engineering course (own-offer). [paF4J941uqg; Side topics, line 93]
-- claim (product): Cody Schneider says: The gtmengineeringcourse.com site has a free newsletter that sends videos like this one [12:40, 12:44, 12:46] Sells: GTM engineering newsletter (own-offer). [paF4J941uqg; Side topics, line 94]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Deepline is the channel's own company and its product is the tool praised in the talk. [02:33, 02:41] Sells: Deepline (own-offer). [xcmKswWJSY0; Side topics, line 122]
+- claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
+- example: The video description says the integration works in Claude.ai, but the title and opening of the description say Claude Code [description] [ko1iHUuk3vA; Side topics, line 82]
+- example: Christian says Daniel is a new ListKit customer who has never sent a cold email [00:01, 00:05] [N_HAfuyMlpM; Position, line 11]
+- example: Daniel's agency builds YouTube channels for coaches, consultants and agency owners so they win clients [00:40, 00:43, 00:45] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Position, line 15]
+- example: Daniel wants to test whether cold email works for his agency [00:47, 00:48] [N_HAfuyMlpM; Position, line 16]
+- claim (unknown): Cody Schneider says: Cody Schneider says he is co-founder of Graphed with over 15 years in marketing [00:48, 00:51] [paF4J941uqg; Position, line 19]
+- claim (unknown): Cody Schneider says: Cody Schneider asks viewers to subscribe to his YouTube channel, post questions as comments and follow him on Twitter and LinkedIn [07:09, 12:48, 12:54, 12:56, 12:59, 13:01] [paF4J941uqg; Side topics, line 96]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura is a GTM engineer who works at Air.inc, where he is the only GTM engineer and works with an intern. [00:00, 00:02, 09:13, 09:15] [xcmKswWJSY0; Position, line 11]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: The talk covers how he built his company's outbound motion as a state machine. [00:04, 00:06, 00:07] [xcmKswWJSY0; Position, line 12]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: Tom Bonagura calls himself very results-driven. [09:11] [xcmKswWJSY0; Questions, line 117]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura gives a shout-out to Jai Toor, Deepline co-founder, and to Anand. [02:35] [xcmKswWJSY0; Side topics, line 123]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura says the Deepline tool is named after what he called his outbound engine. [02:37, 02:39] [xcmKswWJSY0; Side topics, line 124]
+- claim (prediction): Tim Yakubson says: He says that by the end of the video viewers will have a clean Apollo setup and know every key feature for 2026. [00:40, 00:46] [9ZgJyU9OCx0; Position, line 12]
+- claim (unknown): Tim Yakubson says: The tutorial assumes the viewer has already picked a plan on Apollo.io. [02:31, 02:35] [9ZgJyU9OCx0; Position, line 16]
+- claim (unknown): Tim Yakubson says: He offers separate videos on Apollo's dialers and workflows if viewers request them. [29:40, 33:09] [9ZgJyU9OCx0; Side topics, line 192]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista works on the SpaceXAI enterprise GTM team that sells Grok Bot and Cursor, so she gains from the product [00:01:27, 00:02:44] [DtiKujg-gfc; Side topics, line 255]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric runs GrowthEngineX, an agency of four years, and promotes his public coldoutboundskills repo [00:22:26, 00:49:36] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 258]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric was employee 11 at Clay, and his workflows run on the Clay CLI [00:22:28] [DtiKujg-gfc; Side topics, line 259]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's agency clients have included Reddit, HubSpot, Intercom, Notion and Instantly.ai [00:22:33, 00:22:39] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 260]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric prefers direct response and dislikes enterprise sales [00:22:44, 00:22:47] [DtiKujg-gfc; Side topics, line 261]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has used OpenClaw and Hermes and pays for all major AI subscriptions [00:22:56, 00:22:58] [DtiKujg-gfc; Side topics, line 262]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric is a sub-affiliate for firms buying business data to sell to frontier labs [00:51:36, 00:51:42] Sells: Business data reselling (partner). [DtiKujg-gfc; Side topics, line 263]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric presented with the SellBetter team the day before on fully autonomous AI campaigns [00:50:55, 00:51:01] [DtiKujg-gfc; Side topics, line 264]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt started in public relations, then moved into product marketing. [03:09] [Wnwr4UOdpjQ; Panel, line 21]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio is head of growth and product marketing at Navattic and is based in New York. She is not a trained product marketer, is taking on more product marketing this quarter, and set up the session partly to learn how to structure a product marketing function. [05:52, 05:56, 06:00, 06:05, 06:09, 06:17] [Wnwr4UOdpjQ; Panel, line 22]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley lives in Collingwood, Ontario, and has always been a founding product marketer, the first product marketer at a startup. [06:27, 06:30] [Wnwr4UOdpjQ; Panel, line 26]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley runs Productive PMM, which sells services to and helps other founding product marketers. [06:36] Sells: Productive PMM (own-offer). [Wnwr4UOdpjQ; Panel, line 28]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley makes interactive demos with Eric Holland through their agency DemoDash. [06:44] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 29]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland co-runs DemoDash on the side. [07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 34]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley and Eric Holland sell interactive demos through their agency DemoDash. [06:44, 07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Side topics, line 252]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland lives in Carlisle, Pennsylvania, and has about six years in product marketing, half in large manufacturing and half in tech, plus some sales and customer success. He just started as senior product marketer at Betterworks and does a podcast called We're Not Marketers. [06:54, 07:00, 07:04, 07:09, 07:22, 07:26] [Wnwr4UOdpjQ; Panel, line 30]
+- claim (product): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio works for Navattic, which sells interactive demos, and plugs demos as a one-pager replacement. [48:39] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 250]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley is a Navattic adviser. [23:28] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 251]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt promotes the podcast LinkedIn Famous by Brad Zomick through a hat and says it is not a paid plug. [01:03, 01:10] [Wnwr4UOdpjQ; Side topics, line 254]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The session covers only pre-opportunity metrics. [00:03:29] [F1U-YNM3zoA; Position, line 13]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: As a lifelong seller, Bedard complained about bad data himself. [00:44:09, 00:44:13] [F1U-YNM3zoA; Connecting: correctness, line 164]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Mark Bedard is a former ZoomInfo and Cognism executive with about 15 years in data who founded Upcell a couple of years ago. [00:01:20, 00:01:25, 00:01:28] [F1U-YNM3zoA; Side topics, line 195]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell has held sales roles from BDR to managing AEs and now manages SDRs. [00:01:51, 00:01:56] [F1U-YNM3zoA; Side topics, line 196]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell is a long-standing Upcell customer. [00:01:32, 00:01:48] Sells: Upcell (own-offer). [F1U-YNM3zoA; Side topics, line 200]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Volm shared O'Connell's LinkedIn profile and the upcell.io site in chat. [00:53:40, 00:53:46] [F1U-YNM3zoA; Side topics, line 203]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Webinar attendees get a two-question feedback survey on leaving. [00:53:55] [F1U-YNM3zoA; Side topics, line 204]
+- claim (result): Alan D'Souza and Abhishek says: Alan has been cold emailing across startups since 2010; he got into cold email because it worked for him in his earlier startups, then turned that knowledge into a product. [00:03:32, 00:03:35, 00:03:38, 00:14:48, 00:14:52] [EWSGECVxbCc; Zapmail growth story, line 31]
+- claim (explanation): Alan D'Souza and Abhishek says: Before Zapmail, Alan looked for people to set up infrastructure for his own outreach, and he started Zapmail out of frustration with infrastructure providers. [00:06:31, 00:06:32, 00:06:37] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 57]
+- claim (unknown): Alan D'Souza and Abhishek says: Alan is founder and CEO of Zapmail, so every Zapmail figure and comparison he gives is about his own product. [00:05:09, 00:07:49, 00:19:38] Sells: Zapmail (own-offer). [EWSGECVxbCc; Side topics, line 155]
 
 ## Cold email copy
 
-Sources: 6
+Sources: 8
 Also called: copywriting
 
 Links:
 - comes after: Account research. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
 - is done with: AI assistants in outbound. Claude was used to build the copy grader by predicting campaign success from copy. [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
 - is done with: AI assistants in outbound. The email scripts were written with the AI script writer. [N_HAfuyMlpM; Step 3: email copy, line 125]
+- is set against: AI assistants in outbound. Alan sets strong copy that is not AI written against AI-written copy. [EWSGECVxbCc; AI agents sending email, line 111]
 - is shaped by: Automated experimentation. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
 - is shaped by: Choosing an AI model for writing. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
 - is shaped by: Choosing an AI model for writing. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- shapes: Cold email deliverability. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
 - is shaped by: Market segmentation. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
 - is shaped by: Offer creation. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
 - is shaped by: Offer creation. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
@@ -182,43 +335,50 @@ Items:
 - claim (result): Christian Bonnier, Daniel says: Daniel says his agency does send thumbnails and people love them [09:00, 09:02] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 118]
 - claim (advice): Christian Bonnier, Daniel says: Christian's tip is to copy the body of your favourite email into variant 2 rather than starting over [09:30, 09:32, 09:34] [N_HAfuyMlpM; Step 3: email copy, line 123]
 - example: The agency name YouTube to Clients was inserted into the copy, name not checked [09:43, 09:44] [N_HAfuyMlpM; Step 3: email copy, line 124]
+- claim (product): Tim Yakubson says: Apollo's Add test sets up an A/B test of two copy versions to find the better one. [26:27, 26:32, 26:39] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 5: sequences, line 143]
+- claim (product): Tim Yakubson says: Apollo's Check email, Analyze email flags spammy words such as free, buy now and the dollar sign. [26:43, 26:49, 26:56] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 5: sequences, line 144]
+- claim (result): Alan D'Souza and Abhishek says: He sees much better results from a strong offer and strong copy, not AI written, sent to a relevant audience; his method is spintax plus strong copy and a strong offer. [00:13:28, 00:13:32, 00:13:34, 00:13:37] [EWSGECVxbCc; AI agents sending email, line 111]
 
-## Cold email results
+## Email sequencers
 
-Sources: 5
-Also called: cold email benchmarks, meeting booked rate, Outbound results
+Sources: 8
+Also called: sending tools, sales engagement platform, SEP
 
 Links:
-- is shaped by: Account scoring. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
-- link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
-- link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
-- is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
-- shapes: Offer testing. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
-- shapes: Offer testing. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
-- link not explained: Offer testing. [t2G1N1pS_dY]
-- is shaped by: Reply handling. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
-- is shaped by: Reply handling. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
+- is a tool for: Automated experimentation. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
+- is a tool for: Campaign monitoring. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
+- link not explained: Cold email workload. [N_HAfuyMlpM]
+- link not explained: Email warm-up. [xmaYkKmE0aM]
+- is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is a tool for: Personalization. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- comes after: Sending infrastructure. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
 
 Items:
-- example: Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 12]
-- example: Of those calls, about 55 showed up. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 13]
-- example: About 11 proposals went out that week. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 14]
-- claim (opinion): Jayden Leilua says: He says parts of the results dashboard, which he built with Claude, are not accurate. [15:46] [xmaYkKmE0aM; Position and results, line 15]
-- claim (prediction): Jayden Leilua says: His projection: a 10 percent close rate on 62 calls is five to six deals, stated as per month. [16:10] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 16]
-- claim (result): Jayden Leilua says: Credential: over 2 million emails sent and thousands of sales calls booked. [00:40] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 13]
-- claim (result): Jayden Leilua says: Credential: over a million cold emails sent; later in the video he says millions. [00:00, 11:39] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Position, line 12]
-- claim (prediction): Christian Bonnier, Daniel says: Christian says the campaign could bring Daniel up to a quarter million dollars in sales by year end, and that this outcome depends on Daniel keeping up with his inboxes and closing deals [00:25, 00:27, 00:29, 00:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 13]
-- claim (prediction): Christian Bonnier, Daniel says: Christian bases his projection on a single ListKit bundle campaign: 1,000 sends a day over 22 sending days a month, reaching 10,000 people a month, about 220 replies and 11 positive replies a month, 11 qualified leads a month, which he calls a very conservative figure, meetings with 4 of the 11 and 1 client closed a month. He puts one of Daniel's clients at $3,000 to $5,000 a month, assumes a client stays 6 months, and projects about $18,000 a month in lifetime value signed and over $100,000 to $200,000 a year in retainers from one campaign [00:58, 01:02, 01:04, 01:06, 01:09, 01:11, 01:13, 01:15, 01:17, 01:19, 01:22, 01:23, 01:25, 01:27, 01:29, 01:32, 01:33, 01:35] Sells: ListKit (own-offer). [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 28]
-- claim (unknown): Christian Bonnier, Daniel says: Condenser's check: 1,000 sends a day for 22 days is 22,000 sends, and Christian does not say how that becomes 10,000 people; the $18,000 lifetime value matches the low end of $3,000 a month for 6 months, and 12 times $18,000 is $216,000 [01:04, 01:11, 01:23, 01:29, 01:32] [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 41]
-- claim (result): Tom Bonagura (audience members ask questions) says: Meeting booked rate on assigned accounts went from 1% to over 6%, and is above 7% as of the talk. [01:09, 01:13, 01:15, 01:17] [xcmKswWJSY0; Position, line 17]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: He also credits his reps for the rise in meeting booked rate. [01:22, 01:23] [xcmKswWJSY0; Position, line 19]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the gain from 1% to 6% came from enrichment or from tuning copy and sequences. [07:47, 07:50, 07:54] [xcmKswWJSY0; Questions, line 107]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: Team and list size stayed the same during the rise in meeting booked rate, and copy has not changed once since the rise from 1% to 6%. [08:02, 08:04, 08:06, 08:08, 08:10] [xcmKswWJSY0; Questions, line 108]
+- tool: Email sequencers: Email Bison for advanced users, Plus 5 for beginners; Smartlead and Instantly also named. [05:29, 05:35] [xmaYkKmE0aM; Step 1: sending infrastructure, line 41]
+- claim (product): Jayden Leilua says: A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03] [xLgUmmygR2I; Step 2: warm-up, line 35]
+- tool: Email Bison is for very high volume; Plus 5, Smartlead or Instantly for starting out. [04:26, 04:30] [xLgUmmygR2I; Step 2: warm-up, line 36]
+- tool: He used Plus 5 before moving to Email Bison and recommends it. [04:33] [xLgUmmygR2I; Step 2: warm-up, line 37]
+- tool: Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11] [xLgUmmygR2I; Step 5: launch, line 67]
+- example: A campaign named Coaches was created in the campaigns tab [06:49, 06:52, 06:54] [N_HAfuyMlpM; Step 3: email copy, line 97]
+- example: Email 2 goes out 3 days later if there is no answer [09:20] [N_HAfuyMlpM; Step 3: email copy, line 122]
+- example: To launch, all inboxes are selected, then review and publish, then launch; the launch review covers campaign name, lead source, audience, scripts and inboxes, and clicking publish makes the campaign live [10:03, 10:07, 10:09, 12:44, 12:46, 12:57, 13:02] [N_HAfuyMlpM; Step 4: launch, line 128]
+- claim (product): Christian Bonnier, Daniel says: Christian says there are no extra steps beyond selecting inboxes and publishing [10:12, 10:14] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 129]
+- claim (product): Christian Bonnier, Daniel says: Christian says there is no need to download the CSV, as import from order history pulls the list into the campaign [11:40, 11:43, 11:46] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 132]
+- claim (method): Christian Bonnier, Daniel says: Christian's own campaign settings are preset: sending volume, gap between emails and time of day [12:48, 12:50, 12:52] [N_HAfuyMlpM; Step 4: launch, line 135]
+- claim (opinion): Christian Bonnier, Daniel says: Daniel says the campaign setup process was simple [13:05] [N_HAfuyMlpM; Step 4: launch, line 137]
+- claim (product): Tim Yakubson says: Apollo's engagement area covers sequences, templates and analytics. [01:49, 01:53] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 26]
+- claim (advice): Tim Yakubson says: Create an Apollo sequence via Engage, Sequences, Create sequence, and start it from scratch. [25:30, 25:33, 25:37] [9ZgJyU9OCx0; Part 5: sequences, line 138]
+- claim (method): Tim Yakubson says: Step 1 of a sequence is usually an automatic email with subject and body or a pasted template. [25:48, 25:52, 25:56] [9ZgJyU9OCx0; Part 5: sequences, line 140]
+- claim (product): Tim Yakubson says: Apollo sequence step types include automatic emails, phone calls, LinkedIn messages and connection requests; an example sequence mimicking manual work is automatic email, connection request, then manual email. [27:12, 27:16, 27:18, 27:26, 27:30, 27:33] [9ZgJyU9OCx0; Part 5: sequences, line 145]
+- claim (advice): Tim Yakubson says: Save the sequence, then add contacts from a CSV, a people or company search, or an existing list. [27:39, 27:43, 27:45, 27:51] [9ZgJyU9OCx0; Part 5: sequences, line 147]
+- claim (product): Mark Bedard, Matt O'Connell, Matt Volm says: Many SEPs use email as the only unique ID, so a record that already exists or has no email is not added and never reaches a sequence; some use a Salesforce or HubSpot ID, which Bedard prefers. [00:18:45, 00:18:50, 00:18:57, 00:19:07, 00:19:21] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 84]
+- claim (product): Alan D'Souza and Abhishek says: A reliable sequencer such as Smartlead is extremely important when scaling sends. [00:08:58, 00:09:00, 00:09:03] Sells: Smartlead (own-offer). [EWSGECVxbCc; Scaling sending, line 79]
+- claim (advice): Alan D'Souza and Abhishek says: Abhishek, the Smartlead host, stresses using the right sequencer. [00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 157]
 
 ## List building
 
-Sources: 5
-Also called: lead scraping, list enrichment, ICP filtering
+Sources: 8
+Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
 - comes after: Account scoring. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
@@ -226,9 +386,14 @@ Links:
 - is done with: AI assistants in outbound. Get Leads is run through Claude or another assistant. [xLgUmmygR2I; Step 3: lead list, line 41]
 - is done with: AI assistants in outbound. He uses Claude Code plugged into databases to build and enrich lists. [RLHzU2_Xl5g; Position, line 14]
 - is shaped by: Automated experimentation. Auto research changes the lead list as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
+- is part of: Campaign monitoring. The daily check runs a Clay workflow to refill leads when the campaign falls below the floor. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 134]
+- comes before: Data enrichment. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- is shaped by: Data enrichment. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
 - comes before: Email verification. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
+- includes: Email verification. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
 - is shaped by: Market segmentation. The segments set how the lead search is split into campaigns. [xmaYkKmE0aM; Step 2: lead list, line 50]
 - is shaped by: Market segmentation. The target of coaches and consultants at $30,000 a month cannot be filtered directly, so the list filters only get as close as they can. [N_HAfuyMlpM; Step 2: lead list, line 56]
+- comes before: Outbound metrics. Creating (sourcing) comes before capturing in the five C's order. [F1U-YNM3zoA; Position, line 14]
 - shapes: Personalization. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
 
 Items:
@@ -270,51 +435,331 @@ Items:
 - tool: Phone numbers can be pulled from the same lead list for cold calling; in ListKit a phone number costs 3 credits and an email 1 credit [12:34, 12:39, 12:41, 12:42] [N_HAfuyMlpM; Side topics, line 150]
 - claim (method): Tom Bonagura (audience members ask questions) says: In the Queued state, a script checks the CRM block list of customers, open deals and do not contact before any spend, and accounts blocked by this check go to the Held state. [03:30, 03:32, 03:35, 03:37, 03:39] [xcmKswWJSY0; The account states, line 63]
 - claim (method): Tom Bonagura (audience members ask questions) says: In the Find contacts state, contacts are found for scored accounts; accounts with too few contacts go to Contacts exhausted and are rechecked every 60 days, hoping for a fitting new hire. [04:28, 04:30, 04:34, 04:36] [xcmKswWJSY0; The account states, line 71]
+- claim (product): Tim Yakubson says: Apollo's people and company data area is the database plus enrichment to build ICP lists in minutes. [01:17, 01:26] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 24]
+- claim (advice): Tim Yakubson says: Apollo's people search is reached via the search icon on the left, then People; click More filters first to see every filter. [10:47, 10:49, 10:59, 11:01] [9ZgJyU9OCx0; Part 2: people and company lists, line 68]
+- example: In his example Apollo filters, the job titles filter "associate" returns every associate in the database, the location is United States and the employee count is 100 to 500 employees. [11:10, 11:14, 11:36, 11:38, 11:42, 11:47] [9ZgJyU9OCx0; Part 2: people and company lists, line 73]
+- claim (advice): Tim Yakubson says: The industry and keywords filter is a must, such as management consulting when targeting associates. [11:53, 12:02] [9ZgJyU9OCx0; Part 2: people and company lists, line 77]
+- claim (explanation): Tim Yakubson says: The technologies filter is popular with sales teams lately; Google Tag Manager on a site may point to Google ads. [12:04, 12:09, 12:14] [9ZgJyU9OCx0; Part 2: people and company lists, line 78]
+- claim (product): Tim Yakubson says: Apollo's revenue filter uses bands such as 1 to 5 million or 5 to 10 million, its funding filter narrows to a funding series the company has raised, and its retail locations filter finds brick and mortar chains such as Cheesecake Factory and restaurant franchises. [12:21, 12:24, 12:28, 12:36, 13:31, 13:36, 13:44] [9ZgJyU9OCx0; Part 2: people and company lists, line 79]
+- claim (advice): Tim Yakubson says: Click Apply filters top right in Apollo to see matches; his example search returned only 9 people. [14:01, 14:03, 14:13] [9ZgJyU9OCx0; Part 2: people and company lists, line 89]
+- claim (advice): Tim Yakubson says: To act on search results in Apollo, click More options next to the name, Select all, then Apply; the Apply menu offers Research with AI among other options. [14:17, 14:20, 14:25, 14:27] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 2: people and company lists, line 91]
+- claim (advice): Tim Yakubson says: First add most leads to a list in Apollo: Add to list, Create new list, name it, Update. [14:29, 14:32, 14:34, 14:40] [9ZgJyU9OCx0; Part 2: people and company lists, line 93]
+- claim (advice): Tim Yakubson says: Click Save search in Apollo, then reopen past searches top left. [15:55, 16:00] [9ZgJyU9OCx0; Part 2: people and company lists, line 95]
+- claim (opinion): Tim Yakubson says: He says few people know Apollo's SIC and NAICS filter. [16:15, 16:19, 16:22] [9ZgJyU9OCx0; Part 3: advanced filters, line 98]
+- claim (product): Tim Yakubson says: The SIC and NAICS (North American Industry Classification System) filter narrows to very niche industries or products a company sells; searching "metal cans" in the NAICS filter returns code 3411. [16:27, 16:31, 16:40, 16:57, 17:00] [9ZgJyU9OCx0; Part 3: advanced filters, line 99]
+- claim (advice): Tim Yakubson says: SIC and NAICS codes can be included or excluded; Google the code lists if relevant. [17:06, 17:11, 17:14] [9ZgJyU9OCx0; Part 3: advanced filters, line 102]
+- claim (product): Tim Yakubson says: Apollo's market segments filter for company lists sorts companies by business model, including B2B, e-commerce, fintech, nonprofits and SaaS. [17:25, 17:36, 17:40] [9ZgJyU9OCx0; Part 3: advanced filters, line 103]
+- claim (product): Tim Yakubson says: Apollo's company lookalikes are newly released, and he says Apollo is spending heavily on their accuracy. [17:47, 17:52] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 105]
+- claim (product): Tim Yakubson says: Company lookalikes take the website of an existing client or an ICP account as input; entering Nike returns Adidas, New Balance, Reebok and Puma. [18:02, 18:09, 18:13, 18:22, 18:27] [9ZgJyU9OCx0; Part 3: advanced filters, line 106]
+- claim (opinion): Tim Yakubson says: He calls people lookalikes a big Apollo bet for 2026. [18:42, 18:45] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 108]
+- claim (product): Tim Yakubson says: People lookalikes take the LinkedIn profile of a prospect who fits the ICP perfectly as input; an in-house recruiter can use them to find talent with skills, industry, titles and experience similar to current staff. [18:52, 18:56, 19:03, 19:12] [9ZgJyU9OCx0; Part 3: advanced filters, line 109]
+- example: A crawl task: every used car dealership in the US, a sitemap of each inventory page, average price and car count [00:49:05, 00:49:10, 00:49:16] [DtiKujg-gfc; Eric: use case 4, crawling (chat question), line 156]
+- tool: Grok Bot crawled Google Maps with Maps Data on RapidAPI, which Eric calls very cheap [00:49:25, 00:49:29] [DtiKujg-gfc; Eric: use case 4, crawling (chat question), line 157]
+- tool: The crawl used a list of every US zip code from Eric's public open-source repo, coldoutboundskills [00:49:33, 00:49:38] Sells: coldoutboundskills (own-offer). [DtiKujg-gfc; Eric: use case 4, crawling (chat question), line 158]
+- tool: Grok Build checked dealer sitemaps for obvious inventory or used-cars paths and scraped what it could [00:49:48, 00:49:52, 00:50:02] [DtiKujg-gfc; Eric: use case 4, crawling (chat question), line 159]
+- tool: Firecrawl took the remaining dealer sites that needed custom scraping [00:50:05, 00:50:07] [DtiKujg-gfc; Eric: use case 4, crawling (chat question), line 160]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Teams often blame weak pipeline on reps not prospecting enough, and there is some truth in it, because an unfilled top of funnel stays empty. [00:04:44, 00:04:53, 00:05:09, 00:05:11] [F1U-YNM3zoA; Creating: sourcing contacts, line 26]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Having enough contacts in working stage to hit goal is a measurable metric. [00:05:19, 00:05:27] [F1U-YNM3zoA; Creating: sourcing contacts, line 28]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: In top-down list building, leadership or ops pull records and push them into dialers, SEPs or other engagement tools for reps. [00:05:59, 00:06:41] [F1U-YNM3zoA; Creating: sourcing contacts, line 32]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: In bottoms-up self-sourcing, reps use a data provider or sales intelligence tool, source contacts, push them to CRM, then to an SEP or dialer. [00:06:23, 00:06:45] [F1U-YNM3zoA; Creating: sourcing contacts, line 33]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: In both sourcing motions, reps need enough contacts sourced daily or goal is missed; low sourcing breaks the funnel, and sourcing zero contacts leaves no one to reach. [00:06:49, 00:06:59, 00:07:02, 00:07:47] [F1U-YNM3zoA; Creating: sourcing contacts, line 35]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: The manager check for sourcing is to watch for days with zero sourcing. [00:07:09] [F1U-YNM3zoA; Creating: sourcing contacts, line 37]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Steady daily sourcing is easier for managers and less draining for reps than bursty sourcing, such as 300 records in one go then nothing for a week or two, where one missed day sets the rep back a long time. [00:07:21, 00:07:24, 00:07:29, 00:07:33, 00:07:38, 00:07:43] [F1U-YNM3zoA; Creating: sourcing contacts, line 38]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Many orgs set a daily sourcing minimum. [00:07:53] [F1U-YNM3zoA; Creating: sourcing contacts, line 42]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: The right daily sourcing number varies, so ignore one-size industry averages and set it from your ICP and total addressable market. [00:08:07, 00:08:09, 00:08:30] [F1U-YNM3zoA; Creating: sourcing contacts, line 43]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Upwind targets 20 to 30 sourced contacts per rep per day, sized to its ICP and the size of the security teams it sells to, and the number runs higher because the company is new and its database is small. [00:08:15, 00:08:19, 00:14:00, 00:14:06, 00:14:18] [F1U-YNM3zoA; Creating: sourcing contacts, line 44]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Updating existing records and finding new records are different jobs. [00:14:13] [F1U-YNM3zoA; Creating: sourcing contacts, line 47]
+- example: Some teams protect sourcing time like call blocks, such as a daily 9 am hour with coffee to get 25 contacts done first. [00:08:36, 00:08:50, 00:08:57] [F1U-YNM3zoA; Creating: sourcing contacts, line 48]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Sourcing is finding the individual contacts at an account that reps will prospect into; in some businesses it covers accounts too. [00:12:40, 00:12:47] [F1U-YNM3zoA; Definition of sourcing, line 64]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Most RevOps orgs are account driven, with named accounts or territories usually assigned by ops and sometimes picked by reps. [00:12:22, 00:12:31, 00:12:34] [F1U-YNM3zoA; Definition of sourcing, line 65]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: Bedard predicted most poll answers for contacts added per rep per day would fall between 11 and 30, plus many with no clue, and after the poll results said his prediction was wrong. [00:14:30, 00:14:43, 00:14:51] [F1U-YNM3zoA; Poll: contacts added to CRM or SEP per rep per day, line 68]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: Poll results on contacts added per rep per day were fairly evenly spread, with many not knowing and the middle band equally popular. [00:14:55, 00:14:59, 00:15:03] [F1U-YNM3zoA; Poll: contacts added to CRM or SEP per rep per day, line 70]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Sourcing 10 or 30 contacts a day are close; 20 more people is no big deal. [00:15:15, 00:15:19] [F1U-YNM3zoA; Poll: contacts added to CRM or SEP per rep per day, line 71]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, more than half feel they miss good-fit contacts; only a few feel coverage is good. [00:26:23, 00:26:32] [F1U-YNM3zoA; Poll: missing good-fit contacts, line 105]
 
-## Speaker background
+## Sending infrastructure
 
-Sources: 5
-Also called: guest background, who is speaking
-
-- claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
-- example: The video description says the integration works in Claude.ai, but the title and opening of the description say Claude Code [description] [ko1iHUuk3vA; Side topics, line 82]
-- example: Christian says Daniel is a new ListKit customer who has never sent a cold email [00:01, 00:05] [N_HAfuyMlpM; Position, line 11]
-- example: Daniel's agency builds YouTube channels for coaches, consultants and agency owners so they win clients [00:40, 00:43, 00:45] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Position, line 15]
-- example: Daniel wants to test whether cold email works for his agency [00:47, 00:48] [N_HAfuyMlpM; Position, line 16]
-- claim (unknown): Cody Schneider says: Cody Schneider says he is co-founder of Graphed with over 15 years in marketing [00:48, 00:51] [paF4J941uqg; Position, line 19]
-- claim (unknown): Cody Schneider says: Cody Schneider asks viewers to subscribe to his YouTube channel, post questions as comments and follow him on Twitter and LinkedIn [07:09, 12:48, 12:54, 12:56, 12:59, 13:01] [paF4J941uqg; Side topics, line 96]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura is a GTM engineer who works at Air.inc, where he is the only GTM engineer and works with an intern. [00:00, 00:02, 09:13, 09:15] [xcmKswWJSY0; Position, line 11]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: The talk covers how he built his company's outbound motion as a state machine. [00:04, 00:06, 00:07] [xcmKswWJSY0; Position, line 12]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: Tom Bonagura calls himself very results-driven. [09:11] [xcmKswWJSY0; Questions, line 117]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura gives a shout-out to Jai Toor, Deepline co-founder, and to Anand. [02:35] [xcmKswWJSY0; Side topics, line 123]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura says the Deepline tool is named after what he called his outbound engine. [02:37, 02:39] [xcmKswWJSY0; Side topics, line 124]
-
-## Email sequencers
-
-Sources: 4
-Also called: sending tools
+Sources: 7
+Also called: inboxes and domains, infrastructure providers, daily sending limits, tenant limits, sending volume per mailbox, Sending limits, domain life, domain burnout, Domain lifespan
 
 Links:
-- is a tool for: Automated experimentation. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
-- link not explained: Cold email workload. [N_HAfuyMlpM]
-- link not explained: Email warm-up. [xmaYkKmE0aM]
-- is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is a tool for: Personalization. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- comes after: Sending infrastructure. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
+- is done with: AI assistants in outbound. Claude Code makes the list of look-alike domains. [xmaYkKmE0aM; Step 1: sending infrastructure, line 36]
+- is done with: AI assistants in outbound. Claude makes the look-alike domains. [xLgUmmygR2I; Step 1: sending infrastructure, line 30]
+- is done with: AI assistants in outbound. A Claude Code skill handles the API edge cases when setting up inboxes. [RLHzU2_Xl5g; His repository: cold outbound skills, line 44]
+- is part of: Campaign monitoring. A Friday domain review that cancels weak domains is one of the monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 130]
+- shapes: Cold email deliverability. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- shapes: Cold email deliverability. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
+- shapes: Cold email deliverability. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
+- shapes: Cold email deliverability. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
+- comes before: Email sequencers. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
+- includes: Email warm-up. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- comes before: Email warm-up. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
+- shapes: Email warm-up. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
+- includes: Email warm-up. Alan counts warm-up emails inside the daily safe sending volume. [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
 
 Items:
-- tool: Email sequencers: Email Bison for advanced users, Plus 5 for beginners; Smartlead and Instantly also named. [05:29, 05:35] [xmaYkKmE0aM; Step 1: sending infrastructure, line 41]
-- claim (product): Jayden Leilua says: A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03] [xLgUmmygR2I; Step 2: warm-up, line 35]
-- tool: Email Bison is for very high volume; Plus 5, Smartlead or Instantly for starting out. [04:26, 04:30] [xLgUmmygR2I; Step 2: warm-up, line 36]
-- tool: He used Plus 5 before moving to Email Bison and recommends it. [04:33] [xLgUmmygR2I; Step 2: warm-up, line 37]
-- tool: Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11] [xLgUmmygR2I; Step 5: launch, line 67]
-- example: A campaign named Coaches was created in the campaigns tab [06:49, 06:52, 06:54] [N_HAfuyMlpM; Step 3: email copy, line 97]
-- example: Email 2 goes out 3 days later if there is no answer [09:20] [N_HAfuyMlpM; Step 3: email copy, line 122]
-- example: To launch, all inboxes are selected, then review and publish, then launch; the launch review covers campaign name, lead source, audience, scripts and inboxes, and clicking publish makes the campaign live [10:03, 10:07, 10:09, 12:44, 12:46, 12:57, 13:02] [N_HAfuyMlpM; Step 4: launch, line 128]
-- claim (product): Christian Bonnier, Daniel says: Christian says there are no extra steps beyond selecting inboxes and publishing [10:12, 10:14] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 129]
-- claim (product): Christian Bonnier, Daniel says: Christian says there is no need to download the CSV, as import from order history pulls the list into the campaign [11:40, 11:43, 11:46] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 132]
-- claim (method): Christian Bonnier, Daniel says: Christian's own campaign settings are preset: sending volume, gap between emails and time of day [12:48, 12:50, 12:52] [N_HAfuyMlpM; Step 4: launch, line 135]
-- claim (opinion): Christian Bonnier, Daniel says: Daniel says the campaign setup process was simple [13:05] [N_HAfuyMlpM; Step 4: launch, line 137]
+- example: Target: 62,000 emails in 5 days, about 12,400 a day [00:52] [xmaYkKmE0aM; Step 1: sending infrastructure, line 23]
+- example: Sends per inbox per day: 5 [00:59] [xmaYkKmE0aM; Step 1: sending infrastructure, line 24]
+- example: Inboxes needed: about 2,480 [01:05] [xmaYkKmE0aM; Step 1: sending infrastructure, line 25]
+- example: Inboxes per domain: 99 Microsoft Azure accounts [01:08] [xmaYkKmE0aM; Step 1: sending infrastructure, line 26]
+- example: Domains needed: about 26, giving about 12,900 sends a day [01:10] [xmaYkKmE0aM; Step 1: sending infrastructure, line 27]
+- example: Inbox price: about $2.80, $3.00 or $3.50 each, by plan [01:35] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 28]
+- example: Domain price: about $11.49 a year each [04:06] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 29]
+- tool: Tool: Peeker AI, sold as self-healing inboxes; shows inbox health and burned domains so they can be swapped. [01:10, 01:42, 05:04] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 32]
+- claim (advice): Jayden Leilua says: Inboxes can be bought anywhere; Peeker AI is only his recommendation. [05:17] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 34]
+- tool: Domains can be bought on Porkbun or inside Peeker AI; he prefers inside, because DNS and SPF are set up for you. [02:39, 02:50] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 35]
+- claim (advice): Jayden Leilua says: Rule: without the right infrastructure, a good list and offer still land in spam. [00:52] [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
+- tool: Tool: Peeker AI for inboxes; it shows account health, so burned domains can be swapped. [01:00, 01:29, 01:38] Sells: Peeker AI (partner). [xLgUmmygR2I; Step 1: sending infrastructure, line 18]
+- claim (product): Jayden Leilua says: Google inboxes: better deliverability; against: much more expensive [02:15] [xLgUmmygR2I; Step 1: sending infrastructure, line 23]
+- claim (product): Jayden Leilua says: Microsoft inboxes: much cheaper; against: weaker deliverability, still good enough [02:25] [xLgUmmygR2I; Step 1: sending infrastructure, line 24]
+- claim (advice): Jayden Leilua says: On a tight budget he picks Microsoft Azure. [02:29] [xLgUmmygR2I; Step 1: sending infrastructure, line 27]
+- example: Setup for 1,000 a day: 3 domains with 99 Azure accounts each. [02:32, 02:40] [xLgUmmygR2I; Step 1: sending infrastructure, line 28]
+- example: He gives the total as around 150 inboxes; 3 times 99 is 297, so his figures do not agree. [02:46, 02:51] [xLgUmmygR2I; Step 1: sending infrastructure, line 29]
+- tool: His domain setup skill handles Dynadot and Zapmail edge cases, mostly API wording that confuses Claude when setting up inboxes, and should be plugged in right away. [00:03:52, 00:03:56, 00:04:02] [RLHzU2_Xl5g; His repository: cold outbound skills, line 44]
+- example: Daniel picked pre-warmed ListKit domains rather than branded ones [01:47, 01:49] [N_HAfuyMlpM; Step 1: domains and inboxes, line 46]
+- example: Daniel's account already had 40 inboxes loaded [02:14] [N_HAfuyMlpM; Step 1: domains and inboxes, line 49]
+- claim (product): Christian Bonnier, Daniel says: Christian says inbox setup takes 4 minutes: enter a name, confirm the sending profile, click confirm, and ListKit then configures the inboxes to the account [02:16, 02:19, 02:21, 02:22, 02:24] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 50]
+- claim (product): Tim Yakubson says: In Apollo's Domains tab you can click Add, Connect mailbox and link existing mailboxes from Gmail, Outlook or another provider. [03:36, 03:45, 03:49] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 33]
+- claim (product): Tim Yakubson says: Apollo's Domains tab also lets you purchase domains and mailboxes inside Apollo. [03:55] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 34]
+- claim (advice): Tim Yakubson says: Buy similar-looking domains for cold email to lower the risk to the main inbox. [04:50, 04:55] [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
+- claim (advice): Tim Yakubson says: In Apollo, type the main domain, such as his example unlockclay.com, and click Generate to get similar sending domains. [04:58, 05:00, 05:04] [9ZgJyU9OCx0; Part 1: email deliverability, line 39]
+- claim (advice): Tim Yakubson says: Paste the main website URL so anyone typing a look-alike sending domain into Google is redirected to the main site. [05:16, 05:36, 05:40] [9ZgJyU9OCx0; Part 1: email deliverability, line 41]
+- claim (advice): Tim Yakubson says: Fill in the personal details needed to register domains and inboxes in Apollo, then click Register; the register screen shows how many Apollo credits the domains and inboxes will cost, and sending domains bought in Apollo cost about 1,500 Apollo credits per year. [05:50, 05:52, 05:58, 06:06, 06:08] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 42]
+- claim (product): Tim Yakubson says: Mailboxes from domains purchased in Apollo appear in the Mailboxes tab, usually straight away. [06:18, 06:30, 06:35] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 45]
+- tool: His domain and inbox calculator, behind the second description link with its own how-to video, takes people contacted per month and emails per person per month and returns how many domains and inboxes are needed. [06:48, 06:54, 06:59, 07:02, 07:09] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Part 1: email deliverability, line 46]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Friday domain review: domains with at least 200 sends and under 7 percent reply rate are cancelled, and the bot buys domains automatically. The bot pulls the Smartlead API daily for all domain analytics and replies and kills domains under 7 percent [00:27:58, 00:28:02, 00:28:05, 00:30:45, 00:30:49, 00:30:56] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 130]
+- claim (opinion): Alan D'Souza and Abhishek says: Having seen people try many cold email infrastructure options, Alan says the biggest misconception is that cheap infrastructure saves money: beginners on tight budgets wrongly cut corners, such as saving on SMTP infrastructure, but cheap is expensive. Mailbox scraping is another reason, since providers that scrape mailboxes usually come at a lower price; if the product is free, you are the product, and email infrastructure is no different: you pay for the service one way or another. [00:03:01, 00:03:02, 00:03:09, 00:03:11, 00:03:17, 00:03:22, 00:03:27, 00:18:54, 00:18:55, 00:18:57, 00:19:00, 00:19:06, 00:19:08, 00:19:14, 00:19:18, 00:19:20] [EWSGECVxbCc; Position, line 11]
+- claim (opinion): Alan D'Souza and Abhishek says: What works in cold email is the right infrastructure, the right sequencer and the right offer. [00:18:00, 00:18:02] [EWSGECVxbCc; Position, line 12]
+- claim (advice): Alan D'Souza and Abhishek says: Warm-up and choosing the right infrastructure provider are the two things to focus on. [00:03:53, 00:03:55] [EWSGECVxbCc; Position, line 13]
+- claim (explanation): Alan D'Souza and Abhishek says: With the right practices, a sending domain's life has no time limit, while unmanaged domains without good practice usually last 5 to 6 months. [00:12:01, 00:12:05, 00:12:14, 00:12:18, 00:12:20] [EWSGECVxbCc; Position, line 14]
+- claim (explanation): Alan D'Souza and Abhishek says: Most large businesses run their email on Google or Outlook, and sending from trusted infrastructure providers is one key to landing in the right inboxes. [00:03:41, 00:03:43, 00:03:45, 00:03:47, 00:03:50] [EWSGECVxbCc; Why cheap infrastructure costs more, line 37]
+- claim (unknown): Alan D'Souza and Abhishek says: The video description lists 4 checks for choosing an infrastructure provider, while Alan's answer gives 5. [description] [EWSGECVxbCc; Choosing an infrastructure provider, line 42]
+- claim (advice): Alan D'Souza and Abhishek says: Provider check 1, support: you will need it at some point, so ask whether they will be around and how reliable they look. [00:04:25, 00:04:35, 00:04:40] [EWSGECVxbCc; Choosing an infrastructure provider, line 46]
+- claim (advice): Alan D'Souza and Abhishek says: Provider check 2, mailbox type: ask whether they supply Google or Outlook mailboxes. [00:04:52, 00:04:54] [EWSGECVxbCc; Choosing an infrastructure provider, line 47]
+- claim (advice): Alan D'Souza and Abhishek says: Provider check 3, time to go live: ask how fast and how consistently mailboxes go live. [00:04:58, 00:05:02] [EWSGECVxbCc; Choosing an infrastructure provider, line 48]
+- claim (advice): Alan D'Souza and Abhishek says: Provider check 4, setup and process: ask how reliably the infrastructure is built and which processes they follow. [00:05:23, 00:05:25] [EWSGECVxbCc; Choosing an infrastructure provider, line 49]
+- claim (advice): Alan D'Souza and Abhishek says: Provider check 5, time in business: ask how long they have done it, since knowledge in this space compounds. The email industry changes fast, and only at scale do you see the small tweaks that push deliverability to its best. [00:05:27, 00:05:32, 00:05:36, 00:05:40, 00:05:44, 00:05:49] [EWSGECVxbCc; Choosing an infrastructure provider, line 50]
+- claim (product): Alan D'Souza and Abhishek says: At Zapmail, 97 percent of users consistently get mailboxes within 22 minutes at most. [00:05:09, 00:05:14, 00:05:20] Sells: Zapmail (own-offer). [EWSGECVxbCc; Choosing an infrastructure provider, line 52]
+- claim (explanation): Alan D'Souza and Abhishek says: Supplying Google or Outlook mailboxes has intricacies beyond the label. [00:05:59, 00:06:05] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 56]
+- claim (opinion): Alan D'Souza and Abhishek says: Infrastructure providers used shady tactics to raise margins: tactic 1, using educational licenses; tactic 2, putting 1,000 mailboxes on one dashboard; tactic 3, mixing one user's mailboxes with other users'; and tactic 4, using NGO licenses. Many used educational and NGO licenses because those cost the provider nothing. [00:06:45, 00:06:48, 00:06:52, 00:07:18, 00:07:21, 00:07:23, 00:07:26, 00:07:28, 00:07:30, 00:07:33] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 59]
+- example: Providers refused Alan admin panel access to change DKIM and test deliverability, claiming Google gives no admin panel. [00:06:58, 00:07:04, 00:07:08] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 60]
+- claim (result): Alan D'Souza and Abhishek says: Mailbox accounts set up with these shady tactics were banned overnight. [00:07:36, 00:07:38] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 66]
+- claim (product): Alan D'Souza and Abhishek says: At Zapmail, user trust comes before margin. [00:07:45, 00:07:47] Sells: Zapmail (own-offer). [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 67]
+- claim (product): Alan D'Souza and Abhishek says: Zapmail supplies only authentic licensed Google mailboxes. [00:07:49, 00:07:52] Sells: Zapmail (own-offer). [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 68]
+- claim (product): Alan D'Souza and Abhishek says: Alan says every Zapmail mailbox comes on its own tenant. [00:07:55] Sells: Zapmail (own-offer). [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 69]
+- claim (product): Alan D'Souza and Abhishek says: At Zapmail every domain gets its own independent tenant. [00:07:57, 00:07:59] Sells: Zapmail (own-offer). [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 70]
+- claim (product): Alan D'Souza and Abhishek says: Zapmail allows at most 5 mailboxes per tenant from one user. [00:07:59, 00:08:01] Sells: Zapmail (own-offer). [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 71]
+- claim (unknown): Alan D'Souza and Abhishek says: Alan's one-mailbox-per-tenant statement and his 5-mailboxes-per-tenant limit for Zapmail do not agree. [00:07:55, 00:08:01] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 72]
+- claim (product): Alan D'Souza and Abhishek says: Zapmail aims for users to get value from what they invest in the platform. [00:08:10, 00:08:12] Sells: Zapmail (own-offer). [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 73]
+- claim (product): Alan D'Souza and Abhishek says: Zapmail mailboxes perform better through no magic, only by not cutting corners. [00:08:27, 00:08:31, 00:08:37] Sells: Zapmail (own-offer). [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 74]
+- claim (explanation): Alan D'Souza and Abhishek says: When scaling sends, mailbox infrastructure and sequencer infrastructure are two separate things. [00:08:55, 00:08:56] [EWSGECVxbCc; Scaling sending, line 78]
+- claim (explanation): Alan D'Souza and Abhishek says: Mailbox sending rules change day to day; in early September Microsoft changed its tenant sending limits. [00:09:23, 00:09:25, 00:09:26, 00:09:28] [EWSGECVxbCc; Daily sending limits per mailbox, line 84]
+- claim (explanation): Alan D'Souza and Abhishek says: Microsoft's tenant quota formula with 3 mailboxes per domain is 500 times 3 to the power 0.7, plus 9,500, which Alan gives as a full quota of 10,496 emails. [00:09:36, 00:09:40, 00:09:44, 00:09:46, 00:09:47, 00:09:50] [EWSGECVxbCc; Daily sending limits per mailbox, line 86]
+- claim (unknown): Alan D'Souza and Abhishek says: Alan's Microsoft quota formula works out to about 10,579, not the 10,496 he states. [00:09:43, 00:09:46] [EWSGECVxbCc; Daily sending limits per mailbox, line 88]
+- claim (explanation): Alan D'Souza and Abhishek says: Microsoft allows only 10 percent of the tenant quota in the first month, which is 1,049 emails or about 30 to 35 emails a day, and sending more brings error messages. [00:09:56, 00:09:58, 00:10:08, 00:10:11, 00:10:13] [EWSGECVxbCc; Daily sending limits per mailbox, line 89]
+- claim (advice): Alan D'Souza and Abhishek says: Plan sending volume around whether your provider gives Google or Microsoft mailboxes. [00:10:17, 00:10:20, 00:10:22] [EWSGECVxbCc; Daily sending limits per mailbox, line 92]
+- claim (advice): Alan D'Souza and Abhishek says: The safe zone per mailbox is 35 to 40 emails a day, warm-up included, split as 15 cold emails to 25 warm-up emails; of 15 daily cold emails, up to 3 can be marked as spam before going over thresholds. [00:10:25, 00:10:27, 00:10:30, 00:10:37, 00:10:41, 00:10:44, 00:10:53, 00:10:58, 00:11:02] [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
+- claim (result): Alan D'Souza and Abhishek says: People report sending domains lasting 3 months, 6 months or a year. [00:11:11, 00:11:13, 00:11:16] [EWSGECVxbCc; Domain life, line 98]
+- claim (opinion): Alan D'Souza and Abhishek says: A sending domain lasting a year is a stretch. [00:11:16, 00:11:17] [EWSGECVxbCc; Domain life, line 99]
+- example: Zapmail user number 10, who sends in the corporate gifting space, has had mailboxes active since Zapmail's first day in 2024; the domains have delivered well for over two years, and deliverability has risen over time, with results still improving. [00:11:28, 00:11:33, 00:11:36, 00:11:41, 00:11:43, 00:11:45, 00:11:47, 00:11:53, 00:11:55, 00:11:57] Sells: Zapmail (own-offer). [EWSGECVxbCc; Domain life, line 100]
+- claim (explanation): Alan D'Souza and Abhishek says: Mailbox scraping by infrastructure providers is a real concern, seen very recently though it has gone on for some time: certain providers enter users' mailboxes and scrape warm-up pools and mailing lists for their own growth and other gains. It has taken a toll on the industry and on customers. [00:18:27, 00:18:30, 00:18:34, 00:18:35, 00:18:40, 00:18:46, 00:18:49, 00:18:52, 00:19:27, 00:19:31, 00:19:32] [EWSGECVxbCc; Mailbox data security, line 143]
+- claim (product): Alan D'Souza and Abhishek says: Zapmail customers never need to worry about mailbox scraping. [00:19:36, 00:19:38, 00:19:40] Sells: Zapmail (own-offer). [EWSGECVxbCc; Mailbox data security, line 152]
+
+## Cold email results
+
+Sources: 6
+Also called: cold email benchmarks, meeting booked rate, Outbound results
+
+Links:
+- is shaped by: Account scoring. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
+- link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
+- link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
+- is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
+- shapes: Offer testing. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
+- shapes: Offer testing. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
+- link not explained: Offer testing. [t2G1N1pS_dY]
+- is shaped by: Reply handling. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
+- is shaped by: Reply handling. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
+
+Items:
+- example: Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 12]
+- example: Of those calls, about 55 showed up. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 13]
+- example: About 11 proposals went out that week. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 14]
+- claim (opinion): Jayden Leilua says: He says parts of the results dashboard, which he built with Claude, are not accurate. [15:46] [xmaYkKmE0aM; Position and results, line 15]
+- claim (prediction): Jayden Leilua says: His projection: a 10 percent close rate on 62 calls is five to six deals, stated as per month. [16:10] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 16]
+- claim (result): Jayden Leilua says: Credential: over 2 million emails sent and thousands of sales calls booked. [00:40] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 13]
+- claim (result): Jayden Leilua says: Credential: over a million cold emails sent; later in the video he says millions. [00:00, 11:39] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Position, line 12]
+- claim (prediction): Christian Bonnier, Daniel says: Christian says the campaign could bring Daniel up to a quarter million dollars in sales by year end, and that this outcome depends on Daniel keeping up with his inboxes and closing deals [00:25, 00:27, 00:29, 00:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 13]
+- claim (prediction): Christian Bonnier, Daniel says: Christian bases his projection on a single ListKit bundle campaign: 1,000 sends a day over 22 sending days a month, reaching 10,000 people a month, about 220 replies and 11 positive replies a month, 11 qualified leads a month, which he calls a very conservative figure, meetings with 4 of the 11 and 1 client closed a month. He puts one of Daniel's clients at $3,000 to $5,000 a month, assumes a client stays 6 months, and projects about $18,000 a month in lifetime value signed and over $100,000 to $200,000 a year in retainers from one campaign [00:58, 01:02, 01:04, 01:06, 01:09, 01:11, 01:13, 01:15, 01:17, 01:19, 01:22, 01:23, 01:25, 01:27, 01:29, 01:32, 01:33, 01:35] Sells: ListKit (own-offer). [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 28]
+- claim (unknown): Christian Bonnier, Daniel says: Condenser's check: 1,000 sends a day for 22 days is 22,000 sends, and Christian does not say how that becomes 10,000 people; the $18,000 lifetime value matches the low end of $3,000 a month for 6 months, and 12 times $18,000 is $216,000 [01:04, 01:11, 01:23, 01:29, 01:32] [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 41]
+- claim (result): Tom Bonagura (audience members ask questions) says: Meeting booked rate on assigned accounts went from 1% to over 6%, and is above 7% as of the talk. [01:09, 01:13, 01:15, 01:17] [xcmKswWJSY0; Position, line 17]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: He also credits his reps for the rise in meeting booked rate. [01:22, 01:23] [xcmKswWJSY0; Position, line 19]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the gain from 1% to 6% came from enrichment or from tuning copy and sequences. [07:47, 07:50, 07:54] [xcmKswWJSY0; Questions, line 107]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: Team and list size stayed the same during the rise in meeting booked rate, and copy has not changed once since the rise from 1% to 6%. [08:02, 08:04, 08:06, 08:08, 08:10] [xcmKswWJSY0; Questions, line 108]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot launched on Tuesday August 11 and by Wednesday had fixed everything, which Eric says doubled the customer's reply rate [00:30:42, 00:31:01, 00:31:03] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 139]
+
+## Personalization
+
+Sources: 6
+Also called: custom fields
+
+Links:
+- is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes after: Account research. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
+- is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
+- is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
+- shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
+- is done with: Email sequencers. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
+
+Items:
+- example: Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07] [xLgUmmygR2I; Step 3: lead list, line 45]
+- claim (opinion): Jayden Leilua says: These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37] [xLgUmmygR2I; Step 3: lead list, line 46]
+- example: Demo prompt: write the decision maker a personalised email referencing the recent hiring in sales and growth, asking how he plans to ramp up and train new people, and offering a free trial of a cold calling training tool [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52] [ko1iHUuk3vA; Demo: from research to email, line 56]
+- claim (opinion): Hlib Storchak says: He calls the AI-written email excellent because it references a specific trigger, heavy sales hiring [06:41, 06:44, 06:47, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 74]
+- claim (opinion): Tim Yakubson says: The step that matters most is turning leads into personalised outreach at scale, which the video touched on only briefly. [35:09, 35:16] [9ZgJyU9OCx0; Position, line 20]
+- example: His icebreaker prompt first asks the AI to summarise anything personal about the prospect or company usable as an icebreaker, then asks for one sentence under 12 words with a non-obvious observation from the company, LinkedIn or recent news, and finally ties the line to automating and saving time on market research reports. [22:44, 22:46, 22:50, 22:57, 23:01, 23:04, 23:08] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 124]
+- example: A sample AI icebreaker, drawn from the prospect's LinkedIn headline and job description, said the prospect, Sura, automates military health surveys to reclaim research time. [23:35, 23:39, 23:40, 23:47] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 129]
+- claim (advice): Tim Yakubson says: He calls the AI icebreaker dry and suggests allowing more than 12 words for a better one. [23:54, 23:59, 24:05] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 131]
+- claim (product): Tim Yakubson says: In Apollo sequences, variables such as first name or company name come from the curly bracket bottom right; the preview showed a first name variable filled in as "Christian". [26:04, 26:11, 26:17, 26:25] [9ZgJyU9OCx0; Part 5: sequences, line 141]
+- claim (opinion): Tim Yakubson says: A strong Apollo list usually hits the same bottleneck: personalisation. [20:30, 20:36] [9ZgJyU9OCx0; Side topics, line 185]
+- claim (opinion): Tim Yakubson says: He claims the top 0.01% of teams personalise at scale in Clay. [20:46, 20:57] Sells: Unlock Clay course (own-offer). [9ZgJyU9OCx0; Side topics, line 186]
+- claim (opinion): Tim Yakubson says: He claims his free training beats Apollo's own AI personalisation. [21:20] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 188]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: In prospecting, personal hooks work better than general company news or growth figures [00:11:50, 00:12:01] [DtiKujg-gfc; Krista: GTM use cases, line 76]
+- example: To reach Brendan, Krista would have the bot scan his X feed and watch his YouTube videos, then personalise from that [00:12:06, 00:12:10, 00:12:14] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each sentence of each email is personalised from company age, description and recent coverage in major outlets [00:28:51, 00:28:54, 00:29:02] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 135]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Her reps want material that feels custom-made for the prospect, which risks off-brand messaging. [50:08, 50:16] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 224]
+- example: A startup had people such as product marketers personalise a one-pager template per company on a rep's request, with plans to move it to AI. [50:24, 50:37, 50:45, 50:47] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 225]
+- claim (prediction): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He expects a template that reads the Salesforce deal and the prospect's website and tailors itself. [50:57, 51:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 226]
+
+## Cold email deliverability
+
+Sources: 5
+Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
+
+Links:
+- is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
+- is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
+- is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
+- is shaped by: Sending infrastructure. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
+- is shaped by: Sending infrastructure. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
+- claim (advice): Jayden Leilua says: Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- claim (explanation): Jayden Leilua says: Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18] [xLgUmmygR2I; Position, line 12]
+- claim (explanation): Jayden Leilua says: Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41] [xLgUmmygR2I; Step 1: sending infrastructure, line 31]
+- claim (advice): Tim Yakubson says: Apollo's deliverability suite is reached via the settings icon bottom left, All settings, then searching "deliverability suite"; its Overview tab tracks deliverability across the account. [03:10, 03:14, 03:16, 03:22, 03:26] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 31]
+- claim (advice): Tim Yakubson says: Do not send cold email from your main domain: at 20 to 30 emails per inbox per day, a domain eventually gets flagged or blacklisted and mail lands in junk, promotions and spam, and if the main domain is flagged, mail to investors, friends, colleagues and existing customers lands in junk too. [04:07, 04:12, 04:22, 04:29, 04:32, 04:39, 04:48] [9ZgJyU9OCx0; Part 1: email deliverability, line 35]
+- claim (advice): Tim Yakubson says: Cold email signatures must have no links, attachments or images, or mail goes to spam. [09:06, 09:12, 09:16] [9ZgJyU9OCx0; Part 1: email deliverability, line 58]
+- claim (advice): Tim Yakubson says: To bulk edit signatures in Apollo, select all mailboxes, click Apply signature, then Add manually; the same bulk mailbox screen also sets sending limits and adds opt-out links. [09:26, 09:29, 09:30, 09:32, 09:34] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 59]
+- claim (advice): Tim Yakubson says: Disable open tracking on cold email, because it adds a pixel, which acts like a link or attachment and pushes mail toward promotions. [09:34, 09:38, 09:45, 09:50, 09:54] [9ZgJyU9OCx0; Part 1: email deliverability, line 61]
+- claim (advice): Tim Yakubson says: Send no more than 20 emails per day per mailbox. [10:12] [9ZgJyU9OCx0; Part 1: email deliverability, line 64]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Deliverability rule: a daily check for sharp drop-off on inboxes [00:27:50, 00:27:53] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- claim (advice): Alan D'Souza and Abhishek says: Only worry about major blacklists such as Spamhaus, not minor ones: a new email blacklist appears almost every other day, and email providers take very few blacklists into account. You know you are on a major blacklist because your bounce rate jumps to 90 percent. [00:17:13, 00:17:16, 00:17:20, 00:17:21, 00:17:25, 00:17:27, 00:17:33, 00:17:37, 00:17:38, 00:17:41] [EWSGECVxbCc; Position, line 15]
+- claim (explanation): Alan D'Souza and Abhishek says: Receiving-side inbox filters are AI too and learn which copy is irrelevant or overly personalised. [00:13:16, 00:13:17, 00:13:22] [EWSGECVxbCc; AI agents sending email, line 110]
+- claim (prediction): Alan D'Souza and Abhishek says: Over the next year inbox filters will get stronger. [00:15:05, 00:15:09] [EWSGECVxbCc; What comes next, line 119]
+- claim (explanation): Alan D'Souza and Abhishek says: SURBL is a minor blacklist that hits delivery to secure gateways such as Mimecast and Proofpoint; it targets patterns like main domain abc.com with sending domains such as try abc, get abc and abc hq. Its 4 signals are signal 1, similar domain names; signal 2, domains forwarding to the same location; signal 3, domains registered at the same or similar timestamps; and signal 4, domains registered at the same registrar, and when all 4 match they try to blacklist the domains and go after the practice. [00:15:37, 00:15:47, 00:15:51, 00:16:04, 00:16:08, 00:16:34, 00:16:35, 00:16:37, 00:16:39, 00:16:41, 00:16:43, 00:16:45, 00:16:48] [EWSGECVxbCc; Blacklists, line 124]
+- claim (explanation): Alan D'Souza and Abhishek says: Heatwave is a very recent blacklist that began in early September and aims at outbound practices by listing them. [00:16:56, 00:16:59, 00:17:01, 00:17:06, 00:17:08] [EWSGECVxbCc; Blacklists, line 135]
+- claim (opinion): Alan D'Souza and Abhishek says: With good practice, the right infrastructure and the right sequencer, there is nothing to worry about from blacklists. [00:17:45, 00:17:47, 00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Blacklists, line 140]
+
+## Data enrichment
+
+Sources: 5
+Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers
+
+Links:
+- shapes: Account scoring. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
+- is done with: AI assistants in outbound. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
+- comes before: AI assistants in outbound. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- is set against: Contact data quality. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- comes after: List building. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- shapes: List building. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
+- is shaped by: Market segmentation. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
+- comes after: Outbound metrics. Capturing comes before contacting (coverage) in the five C's order. [F1U-YNM3zoA; Position, line 14]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude can find email and phone details for ICP contacts: give a company domain, get decision makers' phone numbers, cold call them and book a meeting, which he says is best for SDRs [01:16, 01:23, 01:37, 01:44] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 34]
+- claim (product): Hlib Storchak says: Asked with the demo prompt to find the email address of the contact, Clay in Claude returned it, and he says it was correct. [07:11, 07:14, 07:18, 07:30, 07:34, 07:37] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 57]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring state, around 10 plays, each with its own provider, pull ad spend, tech stack, funding and other signals. [04:07, 04:09, 04:11, 04:14] [xcmKswWJSY0; The account states, line 68]
+- tool: Adyntel is one of his main providers, used for ad spend data. [08:23, 08:25, 08:26] [xcmKswWJSY0; Questions, line 112]
+- claim (result): Tim Yakubson says: Requiring phone numbers sharply cuts the number of Apollo search results: the mobile and valid phone filter qualifies at best 1 in 100 prospects, and it is a must for cold callers. [15:08, 15:11, 15:16, 15:21, 15:29, 15:35] [9ZgJyU9OCx0; Part 2: people and company lists, line 87]
+- claim (advice): Tim Yakubson says: To enrich a list in Apollo, go to the search icon, Lists, open the list, select all, Apply, then use Enrich emails to find prospect emails. [21:49, 21:54, 22:04, 22:11, 22:15] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 119]
+- claim (advice): Tim Yakubson says: Source the list first, enrich emails and phones next, then run Research with AI. [22:19, 22:25] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Pull a report of contacts created or exported in the past 2 to 3 months by provider and check phone and email fill rates. [00:35:04, 00:35:14, 00:35:26] [F1U-YNM3zoA; Actions and next steps, line 22]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The contacting C is coverage: whether you hold a channel to reach the person; Matthew Volm's name at RevOps Co-op is useless without a phone, email or LinkedIn URL. [00:27:12, 00:27:25, 00:27:27, 00:27:34] [F1U-YNM3zoA; Contacting: coverage, line 108]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure what share of prospects have email, phone, email or phone, and email and phone, split by segment, such as region or industry, because provider fill rates differ across them. [00:28:06, 00:28:15, 00:28:18, 00:28:28, 00:28:34] [F1U-YNM3zoA; Contacting: coverage, line 110]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: With several data providers, compare the fill rate of each to see which gives the best results. [00:28:44, 00:51:35, 00:51:40] [F1U-YNM3zoA; Contacting: coverage, line 112]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: A 50 to 80% phone and email fill rate is normal across providers. [00:35:33, 00:35:46] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 136]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Fill rates in the 90s, with reps exporting 25 contacts a day, are a red flag: they mean reps filter by phone and email in the provider before choosing contacts, such as an AE given Acme Inc who filters for phone and email first, then searches for CISOs. [00:36:00, 00:36:14, 00:36:28, 00:36:32, 00:36:43, 00:36:46, 00:36:48] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 137]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Filtering by phone and email halves the TAM; at a rough 50% provider fill, half of good-fit contacts are cut. [00:36:58, 00:37:07, 00:37:12] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The manager sign of fill-rate filtering is reps constantly asking for new accounts because they burned theirs. [00:37:35, 00:37:40] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 141]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Let ops enrich in CRM with several providers so all sourced good-fit contacts are used, which also lets them measure each provider's validity on the ICP. [00:37:57, 00:38:05, 00:38:17, 00:38:23] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 142]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Mono data orgs use one provider, such as ZoomInfo or Cognism, across the whole org; regionalized orgs use two to four providers, usually two, such as Apollo in the US and Lusha overseas; supplemental orgs, large and small, use many data providers, as in a 20-person sales org that had five providers as Chrome extensions, with the leader not knowing the passwords for three. [00:39:14, 00:39:20, 00:39:30, 00:39:36, 00:39:48, 00:39:54, 00:39:59, 00:40:13, 00:40:22] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 148]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, one respondent has five or more data providers and most use two to four. [00:40:30, 00:40:37] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 153]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: One data provider is usually not enough because of coverage gaps and correctness issues. [00:40:44, 00:40:48] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 154]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: No one in the poll answered that they use no data provider. [00:41:03] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 155]
+
+## Email warm-up
+
+Sources: 5
+Also called: inbox warming
+
+Links:
+- shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
+- shapes: Cold email deliverability. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- link not explained: Email sequencers. [xmaYkKmE0aM]
+- is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- comes after: Sending infrastructure. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
+- is shaped by: Sending infrastructure. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
+- is part of: Sending infrastructure. Alan counts warm-up emails inside the daily safe sending volume. [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- claim (advice): Jayden Leilua says: Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47] [xLgUmmygR2I; Step 2: warm-up, line 34]
+- claim (product): Christian Bonnier, Daniel says: Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 47]
+- claim (advice): Tim Yakubson says: Switch on the Start warmup toggle on each mailbox in Apollo; for mailboxes never warmed before, choose Apollo's automated warm-up option, which he calls critical, then after clicking Continue fill in personal and inbox details to start warm-up. [07:22, 07:26, 07:35, 07:41, 08:10, 08:16, 08:20] [9ZgJyU9OCx0; Part 1: email deliverability, line 49]
+- claim (explanation): Tim Yakubson says: Warm-up trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox; its purpose is to build sender reputation before real outreach starts. [07:48, 07:56, 08:03, 08:08] [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- claim (advice): Tim Yakubson says: When the deliverability column reaches 100%, switch the mailbox toggle to inbox ramp up, the point where cold outreach can begin. [08:26, 08:28, 08:35, 08:39, 08:41] [9ZgJyU9OCx0; Part 1: email deliverability, line 55]
+- claim (advice): Tim Yakubson says: Start ramp up at 10 emails per day per inbox, up to 2 per hour. [08:52, 08:56, 08:59] [9ZgJyU9OCx0; Part 1: email deliverability, line 57]
+- claim (advice): Tim Yakubson says: Warm inboxes for at least 2 weeks before sending cold email. [10:04, 10:05] [9ZgJyU9OCx0; Part 1: email deliverability, line 63]
+
+## Market segmentation
+
+Sources: 5
+Also called: niching a campaign
+
+Links:
+- shapes: Cold email copy. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
+- shapes: Data enrichment. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
+- shapes: List building. The segments set how the lead search is split into campaigns. [xmaYkKmE0aM; Step 2: lead list, line 50]
+- shapes: List building. The target of coaches and consultants at $30,000 a month cannot be filtered directly, so the list filters only get as close as they can. [N_HAfuyMlpM; Step 2: lead list, line 56]
+- link not explained: Pain research. [xmaYkKmE0aM]
+- shapes: Positioning and differentiation. Narrowing who you sell to makes differentiation easier, as said in the chat and agreed by Jason. [Wnwr4UOdpjQ; Differentiation, line 62]
+
+Items:
+- claim (advice): Jayden Leilua says: Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44] [xmaYkKmE0aM; Step 2: lead list, line 44]
+- claim (advice): Jayden Leilua says: Rule: split a market into segments, for example 50,000 leads as 10 segments of 5,000 or 5 of 10,000. [06:08] [xmaYkKmE0aM; Step 2: lead list, line 45]
+- example: Example: manufacturing split into industrial and automotive manufacturing. [06:18] [xmaYkKmE0aM; Step 2: lead list, line 46]
+- claim (result): Christian Bonnier, Daniel says: Daniel says coaches, consultants and agency owners buy, but agency owners hold back on spending on their personal brand [02:40, 02:42, 02:44] [N_HAfuyMlpM; Step 2: lead list, line 54]
+- claim (method): Christian Bonnier, Daniel says: Daniel's main target is coaches and consultants making at least $30,000 a month, but revenue cannot be filtered, so the list gets as close to the target as it can [02:47, 02:48, 02:50, 02:52, 02:53] [N_HAfuyMlpM; Step 2: lead list, line 55]
+- claim (explanation): Christian Bonnier, Daniel says: Daniel says fitness and life coaches mostly do not want his service [03:53, 04:00, 04:02] [N_HAfuyMlpM; Step 2: lead list, line 73]
+- claim (result): Christian Bonnier, Daniel says: Daniel says his most successful clients do business consulting, because they understand YouTube [05:04, 05:06, 05:08] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 79]
+- claim (opinion): Christian Bonnier, Daniel says: Daniel says people in the UK are less eager for his service [05:45, 05:47] [N_HAfuyMlpM; Step 2: lead list, line 85]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: First narrow who you sell to: company type, department within it, and people with a specific problem, because going broad makes differentiation harder and differentiation gets easier once the target is specific. [13:24, 13:28, 13:35, 13:37, 13:42, 14:25] [Wnwr4UOdpjQ; Differentiation, line 59]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Many companies will not narrow their target. [13:51] [Wnwr4UOdpjQ; Differentiation, line 61]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer in the chat says segmentation leads to differentiation, and Jason Oakley agrees. [13:55, 13:59] [Wnwr4UOdpjQ; Differentiation, line 62]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He sees product marketing voices on LinkedIn and startups focusing more on narrowing their target. [14:08, 14:15] [Wnwr4UOdpjQ; Differentiation, line 63]
+- claim (advice): Alan D'Souza and Abhishek says: Start from what is relevant to the outcome you need instead of spray and pray. [00:13:42, 00:13:45, 00:13:49] [EWSGECVxbCc; AI agents sending email, line 113]
+- claim (prediction): Alan D'Souza and Abhishek says: Audience relevance and the right offer will matter far more than mass sending and hoping for replies. [00:15:10, 00:15:16, 00:15:22] [EWSGECVxbCc; What comes next, line 120]
+- claim (prediction): Alan D'Souza and Abhishek says: Spray and pray is over; relevance and offer will be key. [00:15:24, 00:15:26] [EWSGECVxbCc; What comes next, line 121]
 
 ## Offer creation
 
@@ -375,63 +820,110 @@ Items:
 - claim (advice): Jayden Leilua says: Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35] [t2G1N1pS_dY; Step 4: write the copy, line 41]
 - example: Email variant 2 has a separate Loom call to action, as they decided to test different calls to action across the variants [09:06, 09:09, 09:10, 09:12] [N_HAfuyMlpM; Step 3: email copy, line 120]
 
-## Sending infrastructure
+## Stakeholder mapping
 
 Sources: 4
-Also called: inboxes and domains
+Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
 
 Links:
-- is done with: AI assistants in outbound. Claude Code makes the list of look-alike domains. [xmaYkKmE0aM; Step 1: sending infrastructure, line 36]
-- is done with: AI assistants in outbound. Claude makes the look-alike domains. [xLgUmmygR2I; Step 1: sending infrastructure, line 30]
-- is done with: AI assistants in outbound. A Claude Code skill handles the API edge cases when setting up inboxes. [RLHzU2_Xl5g; His repository: cold outbound skills, line 44]
-- shapes: Cold email deliverability. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- shapes: Cold email deliverability. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
-- comes before: Email sequencers. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
-- includes: Email warm-up. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- comes before: Email warm-up. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
-- shapes: Email warm-up. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
+- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
 
 Items:
-- example: Target: 62,000 emails in 5 days, about 12,400 a day [00:52] [xmaYkKmE0aM; Step 1: sending infrastructure, line 23]
-- example: Sends per inbox per day: 5 [00:59] [xmaYkKmE0aM; Step 1: sending infrastructure, line 24]
-- example: Inboxes needed: about 2,480 [01:05] [xmaYkKmE0aM; Step 1: sending infrastructure, line 25]
-- example: Inboxes per domain: 99 Microsoft Azure accounts [01:08] [xmaYkKmE0aM; Step 1: sending infrastructure, line 26]
-- example: Domains needed: about 26, giving about 12,900 sends a day [01:10] [xmaYkKmE0aM; Step 1: sending infrastructure, line 27]
-- example: Inbox price: about $2.80, $3.00 or $3.50 each, by plan [01:35] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 28]
-- example: Domain price: about $11.49 a year each [04:06] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 29]
-- tool: Tool: Peeker AI, sold as self-healing inboxes; shows inbox health and burned domains so they can be swapped. [01:10, 01:42, 05:04] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 32]
-- claim (advice): Jayden Leilua says: Inboxes can be bought anywhere; Peeker AI is only his recommendation. [05:17] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 34]
-- tool: Domains can be bought on Porkbun or inside Peeker AI; he prefers inside, because DNS and SPF are set up for you. [02:39, 02:50] Sells: Peeker AI (partner). [xmaYkKmE0aM; Step 1: sending infrastructure, line 35]
-- claim (advice): Jayden Leilua says: Rule: without the right infrastructure, a good list and offer still land in spam. [00:52] [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
-- tool: Tool: Peeker AI for inboxes; it shows account health, so burned domains can be swapped. [01:00, 01:29, 01:38] Sells: Peeker AI (partner). [xLgUmmygR2I; Step 1: sending infrastructure, line 18]
-- claim (product): Jayden Leilua says: Google inboxes: better deliverability; against: much more expensive [02:15] [xLgUmmygR2I; Step 1: sending infrastructure, line 23]
-- claim (product): Jayden Leilua says: Microsoft inboxes: much cheaper; against: weaker deliverability, still good enough [02:25] [xLgUmmygR2I; Step 1: sending infrastructure, line 24]
-- claim (advice): Jayden Leilua says: On a tight budget he picks Microsoft Azure. [02:29] [xLgUmmygR2I; Step 1: sending infrastructure, line 27]
-- example: Setup for 1,000 a day: 3 domains with 99 Azure accounts each. [02:32, 02:40] [xLgUmmygR2I; Step 1: sending infrastructure, line 28]
-- example: He gives the total as around 150 inboxes; 3 times 99 is 297, so his figures do not agree. [02:46, 02:51] [xLgUmmygR2I; Step 1: sending infrastructure, line 29]
-- tool: His domain setup skill handles Dynadot and Zapmail edge cases, mostly API wording that confuses Claude when setting up inboxes, and should be plugged in right away. [00:03:52, 00:03:56, 00:04:02] [RLHzU2_Xl5g; His repository: cold outbound skills, line 44]
-- example: Daniel picked pre-warmed ListKit domains rather than branded ones [01:47, 01:49] [N_HAfuyMlpM; Step 1: domains and inboxes, line 46]
-- example: Daniel's account already had 40 inboxes loaded [02:14] [N_HAfuyMlpM; Step 1: domains and inboxes, line 49]
-- claim (product): Christian Bonnier, Daniel says: Christian says inbox setup takes 4 minutes: enter a name, confirm the sending profile, click confirm, and ListKit then configures the inboxes to the account [02:16, 02:19, 02:21, 02:22, 02:24] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 50]
+- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
+- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
+- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
+- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
+- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
+- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
+- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
 
-## Email warm-up
+## Account scoring
 
 Sources: 3
-Also called: inbox warming
+Also called: account tiering, account triage, account qualification
 
 Links:
-- shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
-- link not explained: Email sequencers. [xmaYkKmE0aM]
-- is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- comes after: Sending infrastructure. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
-- is shaped by: Sending infrastructure. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
+- is done with: AI assistants in outbound. A custom AI prompt sorts prospects into ICP or bad fit. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
+- comes after: Buying signals. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
+- includes: Buying signals. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- is shaped by: Buying signals. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+- shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
+- is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
+- comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
+- comes before: Stakeholder mapping. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
 
 Items:
-- claim (advice): Jayden Leilua says: Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- claim (advice): Jayden Leilua says: Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47] [xLgUmmygR2I; Step 2: warm-up, line 34]
-- claim (product): Christian Bonnier, Daniel says: Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 47]
+- claim (method): Tom Bonagura (audience members ask questions) says: He calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27] [xcmKswWJSY0; Position, line 20]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05] [xcmKswWJSY0; The account states, line 65]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Triage recheck state, re-enrichment every 60 days brings back companies that were too small. [03:53, 03:55, 03:59] [xcmKswWJSY0; The account states, line 66]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25] [xcmKswWJSY0; The account states, line 69]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: The scoring algorithm helped the meeting booked rate a lot. [08:10, 08:13] [xcmKswWJSY0; Questions, line 110]
+- claim (advice): Tim Yakubson says: Apollo's scores filter is set up manually at first through Manage scores: create a score via settings, Scoring, Create score, name it and apply it to every prospect added to any list; the score then works as a filter. [19:27, 19:31, 19:33, 19:38, 19:41, 19:46, 19:50] [9ZgJyU9OCx0; Part 3: advanced filters, line 111]
+- claim (advice): Tim Yakubson says: Drag each signal into excellent, good and fair boxes, which takes a while; his example signals scored excellent are a new product or service and recent funding. [19:59, 20:01, 20:06, 20:09] [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- claim (product): Tim Yakubson says: Once Apollo scores are set, one click filters to excellent or good fits only. [20:15, 20:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 116]
+- example: His qualify prompt defines ideal prospects as associates at consulting firms and outputs "ICP" or "bad fit". [24:14, 24:17, 24:26] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
+- claim (advice): Tim Yakubson says: After Apply updates, each Apollo row shows its AI result, such as ICP; filter the AI custom field to ICP to drop prospects who do not fit. [24:40, 24:45, 24:52, 24:55, 25:02] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 135]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: At scale Krista hands the bot a list of companies from a large book of business: her skill pulls accounts from Salesforce and builds a Google Sheet with intent data, using job postings, engineering headcount growth and warmest contacts as signals [00:12:24, 00:12:35, 00:12:43, 00:12:48, 00:12:50, 00:13:25, 00:13:30, 00:13:34] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 78]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks top accounts, five at a time for Krista, though more is possible [00:12:53, 00:12:55] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 80]
+
+## Buying signals
+
+Sources: 3
+Also called: intent signals
+
+Links:
+- comes before: Account scoring. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
+- is part of: Account scoring. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- shapes: Account scoring. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+
+Items:
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Signals state, web visitors, recent hires, web scraping and any other signals feed in. [03:18, 03:20, 03:22] [xcmKswWJSY0; The account states, line 61]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Domain state, signals become a company domain. [03:24] [xcmKswWJSY0; The account states, line 62]
+- claim (product): Tim Yakubson says: Apollo's prospecting signals area covers scores, website visitors and lookalikes, all newly launched. [01:36, 01:41] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 25]
+- claim (explanation): Tim Yakubson says: A job change filter helps because new hires may be more open to tools that help them ramp up. [11:20, 11:27] [9ZgJyU9OCx0; Part 2: people and company lists, line 74]
+- claim (advice): Tim Yakubson says: Job postings show priorities, such as hiring compliance managers suggesting compliance matters; mention the opening in outreach. [12:42, 12:50] [9ZgJyU9OCx0; Part 2: people and company lists, line 81]
+- claim (product): Tim Yakubson says: Apollo's signals filter offers thousands of custom people or company signals, and its news filter covers acquisitions, expansions, new offerings and investments. [12:59, 13:04, 13:48, 13:51] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 2: people and company lists, line 82]
+- claim (product): Tim Yakubson says: Apollo's website visitors feature captures contact details of site visitors who never fill a form. [29:58, 30:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 161]
+- claim (advice): Tim Yakubson says: Set up Apollo website visitors via Inbound, Website visitors, Add website, paste the domain (his example is unlockclay.com), Save, then paste one Apollo code snippet onto the site; visitors then appear in the Website visitors tab. [30:12, 30:18, 30:23, 30:28, 30:39, 30:44, 30:52] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 162]
+
+## Choosing an AI model for writing
+
+Sources: 3
+
+Links:
+- is part of: AI assistants in outbound. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
+- is part of: AI assistants in outbound. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- shapes: Cold email copy. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
+- shapes: Cold email copy. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+
+Items:
+- tool: Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54] [xmaYkKmE0aM; Step 4: copy, line 71]
+- claim (product): Jayden Leilua says: Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16] [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Other AI tools produced writing full of em dashes that took longer to fix than to write herself [00:09:14, 00:09:24] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 43]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Composer 2.5 is the most overlooked model for GTM, given its speed and cost [00:25:42] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 112]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Writing customer emails does not need frontier intelligence if skill files back the model [00:25:51, 00:25:57] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 113]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
+
+## Cold email versus cold calling and ads
+
+Sources: 3
+
+Links:
+- link not explained: Cold email results. [xmaYkKmE0aM]
+- link not explained: Cold email results. [xLgUmmygR2I]
+- is used as proof for: Is cold email dead. Lower cost per customer than ads is one of his reasons that it still works. [xmaYkKmE0aM; Position and results, line 18]
+
+Items:
+- claim (opinion): Jayden Leilua says: Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 18]
+- claim (opinion): Jayden Leilua says: Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 11]
+- claim (opinion): Alan D'Souza and Abhishek says: Email has delivered the best outcomes for the longest time, and he has never seen a channel beat it at scale. [00:14:43, 00:14:55, 00:15:01] [EWSGECVxbCc; What comes next, line 118]
 
 ## Pain research
 
@@ -469,165 +961,27 @@ Items:
 - example: Data gap: Claude reported a nearly full disk, so the pains came from the first 192 items only; he went on. [07:47, 07:59] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 34]
 - claim (method): Jayden Leilua says: He uses the same research for new clients in fields he does not know. [11:47] [t2G1N1pS_dY; Step 4: write the copy, line 50]
 
-## Personalization
-
-Sources: 3
-Also called: custom fields
-
-Links:
-- is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
-- is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
-- is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
-- shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
-- is done with: Email sequencers. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
-
-Items:
-- example: Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07] [xLgUmmygR2I; Step 3: lead list, line 45]
-- claim (opinion): Jayden Leilua says: These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37] [xLgUmmygR2I; Step 3: lead list, line 46]
-- example: Demo prompt: write the decision maker a personalised email referencing the recent hiring in sales and growth, asking how he plans to ramp up and train new people, and offering a free trial of a cold calling training tool [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52] [ko1iHUuk3vA; Demo: from research to email, line 56]
-- claim (opinion): Hlib Storchak says: He calls the AI-written email excellent because it references a specific trigger, heavy sales hiring [06:41, 06:44, 06:47, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 74]
-
-## Choosing an AI model for writing
-
-Sources: 2
-
-Links:
-- is part of: AI assistants in outbound. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
-- is part of: AI assistants in outbound. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-- shapes: Cold email copy. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
-- shapes: Cold email copy. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-
-Items:
-- tool: Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54] [xmaYkKmE0aM; Step 4: copy, line 71]
-- claim (product): Jayden Leilua says: Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16] [t2G1N1pS_dY; Step 4: write the copy, line 39]
-
-## Cold email deliverability
-
-Sources: 2
-Also called: inbox placement, spam folder
-
-Links:
-- is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
-- is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
-- claim (advice): Jayden Leilua says: Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- claim (explanation): Jayden Leilua says: Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18] [xLgUmmygR2I; Position, line 12]
-- claim (explanation): Jayden Leilua says: Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41] [xLgUmmygR2I; Step 1: sending infrastructure, line 31]
-
-## Cold email versus cold calling and ads
-
-Sources: 2
-
-Links:
-- link not explained: Cold email results. [xmaYkKmE0aM]
-- link not explained: Cold email results. [xLgUmmygR2I]
-- is used as proof for: Is cold email dead. Lower cost per customer than ads is one of his reasons that it still works. [xmaYkKmE0aM; Position and results, line 18]
-
-Items:
-- claim (opinion): Jayden Leilua says: Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 18]
-- claim (opinion): Jayden Leilua says: Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 11]
-
-## Data enrichment
-
-Sources: 2
-Also called: email finding, phone number finding, Contact enrichment, enrichment providers
-
-Links:
-- shapes: Account scoring. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
-- is done with: AI assistants in outbound. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude can find email and phone details for ICP contacts: give a company domain, get decision makers' phone numbers, cold call them and book a meeting, which he says is best for SDRs [01:16, 01:23, 01:37, 01:44] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 34]
-- claim (product): Hlib Storchak says: Asked with the demo prompt to find the email address of the contact, Clay in Claude returned it, and he says it was correct. [07:11, 07:14, 07:18, 07:30, 07:34, 07:37] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 57]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring state, around 10 plays, each with its own provider, pull ad spend, tech stack, funding and other signals. [04:07, 04:09, 04:11, 04:14] [xcmKswWJSY0; The account states, line 68]
-- tool: Adyntel is one of his main providers, used for ad spend data. [08:23, 08:25, 08:26] [xcmKswWJSY0; Questions, line 112]
-
-## Market segmentation
-
-Sources: 2
-Also called: niching a campaign
-
-Links:
-- shapes: Cold email copy. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
-- shapes: List building. The segments set how the lead search is split into campaigns. [xmaYkKmE0aM; Step 2: lead list, line 50]
-- shapes: List building. The target of coaches and consultants at $30,000 a month cannot be filtered directly, so the list filters only get as close as they can. [N_HAfuyMlpM; Step 2: lead list, line 56]
-- link not explained: Pain research. [xmaYkKmE0aM]
-
-Items:
-- claim (advice): Jayden Leilua says: Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44] [xmaYkKmE0aM; Step 2: lead list, line 44]
-- claim (advice): Jayden Leilua says: Rule: split a market into segments, for example 50,000 leads as 10 segments of 5,000 or 5 of 10,000. [06:08] [xmaYkKmE0aM; Step 2: lead list, line 45]
-- example: Example: manufacturing split into industrial and automotive manufacturing. [06:18] [xmaYkKmE0aM; Step 2: lead list, line 46]
-- claim (result): Christian Bonnier, Daniel says: Daniel says coaches, consultants and agency owners buy, but agency owners hold back on spending on their personal brand [02:40, 02:42, 02:44] [N_HAfuyMlpM; Step 2: lead list, line 54]
-- claim (method): Christian Bonnier, Daniel says: Daniel's main target is coaches and consultants making at least $30,000 a month, but revenue cannot be filtered, so the list gets as close to the target as it can [02:47, 02:48, 02:50, 02:52, 02:53] [N_HAfuyMlpM; Step 2: lead list, line 55]
-- claim (explanation): Christian Bonnier, Daniel says: Daniel says fitness and life coaches mostly do not want his service [03:53, 04:00, 04:02] [N_HAfuyMlpM; Step 2: lead list, line 73]
-- claim (result): Christian Bonnier, Daniel says: Daniel says his most successful clients do business consulting, because they understand YouTube [05:04, 05:06, 05:08] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 79]
-- claim (opinion): Christian Bonnier, Daniel says: Daniel says people in the UK are less eager for his service [05:45, 05:47] [N_HAfuyMlpM; Step 2: lead list, line 85]
-
-## Reply handling
-
-Sources: 2
-Also called: booking calls from replies
-
-Links:
-- shapes: Cold email results. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
-- shapes: Cold email results. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17] [xmaYkKmE0aM; Step 5: replies, line 82]
-- claim (method): Jayden Leilua says: Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53] [xmaYkKmE0aM; Step 5: replies, line 83]
-- example: Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41] [xmaYkKmE0aM; Step 5: replies, line 84]
-- claim (result): Jayden Leilua says: Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58] [xmaYkKmE0aM; Step 5: replies, line 85]
-- claim (explanation): Jayden Leilua says: Reason: a prospect who just replied is still in their inbox. [15:12] [xmaYkKmE0aM; Step 5: replies, line 86]
-- tool: Christian says replies arrive in the ListKit master inbox [11:00, 11:02] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 140]
-- tool: The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11] [N_HAfuyMlpM; Replies, line 141]
-- tool: Replies can be forwarded to the main inbox [11:12, 11:14] [N_HAfuyMlpM; Replies, line 143]
-- claim (advice): Christian Bonnier, Daniel says: Christian advises replying from inside the master inbox, as it is easier [11:14, 11:16, 11:17] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 144]
-- tool: Replies sent from the master inbox can include links, pictures and Loom videos [11:17, 11:19] [N_HAfuyMlpM; Replies, line 145]
-- claim (advice): Christian Bonnier, Daniel says: Christian strongly advises adding a thumbnail of the Loom video in replies [11:21] [N_HAfuyMlpM; Replies, line 146]
-- claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
-
 ## Account research
 
-Sources: 1
+Sources: 2
 Also called: target account research, trigger events
 
 Links:
 - is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
 - comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
 - shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
 - comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
 
 Items:
 - claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
 - example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
 - claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
-
-## Account scoring
-
-Sources: 1
-Also called: account tiering, account triage, account qualification
-
-Links:
-- comes after: Buying signals. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
-- shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
-- is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
-- comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
-
-Items:
-- claim (method): Tom Bonagura (audience members ask questions) says: He calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27] [xcmKswWJSY0; Position, line 20]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05] [xcmKswWJSY0; The account states, line 65]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Triage recheck state, re-enrichment every 60 days brings back companies that were too small. [03:53, 03:55, 03:59] [xcmKswWJSY0; The account states, line 66]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25] [xcmKswWJSY0; The account states, line 69]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: The scoring algorithm helped the meeting booked rate a lot. [08:10, 08:13] [xcmKswWJSY0; Questions, line 110]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
 
 ## Automated experimentation
 
-Sources: 1
+Sources: 2
 Also called: auto research, autonomous campaign testing
 
 Links:
@@ -655,51 +1009,26 @@ Items:
 - claim (result): Eric Nowoslawski says: His agency has installed auto research for two of their enterprise customers. [00:11:23, 00:11:27] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 109]
 - claim (method): Eric Nowoslawski says: His agency gives 10 percent of each customer's total volume to auto research. [00:11:29, 00:11:31] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 110]
 - claim (result): Eric Nowoslawski says: For one customer, auto research is starting to beat human-written campaigns. [00:11:33, 00:11:34] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 111]
-
-## Buying signals
-
-Sources: 1
-Also called: intent signals
-
-Links:
-- comes before: Account scoring. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
-
-Items:
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Signals state, web visitors, recent hires, web scraping and any other signals feed in. [03:18, 03:20, 03:22] [xcmKswWJSY0; The account states, line 61]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Domain state, signals become a company domain. [03:24] [xcmKswWJSY0; The account states, line 62]
-
-## Cold email workload
-
-Sources: 1
-Also called: time to run cold email, cold email setup time
-
-Links:
-- link not explained: Email sequencers. [N_HAfuyMlpM]
-
-Items:
-- claim (product): Christian Bonnier, Daniel says: Christian aims to build a full campaign from scratch in 15 to 20 minutes, covering inboxes, leads, verification, copy, settings and launch [00:07, 00:13, 00:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 12]
-- claim (result): Christian Bonnier, Daniel says: Christian says they went from complete beginner to a set-up campaign in 16 minutes, though domains and inboxes were set up first [09:49, 09:52, 09:55] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 17]
-- claim (product): Christian Bonnier, Daniel says: Christian says ListKit removes the work of setting everything up yourself and makes launching very simple, so any beginner agency owner or B2B company can launch a campaign this way [10:22, 10:26, 10:29, 10:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 18]
-- claim (opinion): Christian Bonnier, Daniel says: Christian says the learning curve around cold email is gone [12:13, 12:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 20]
-- claim (unknown): Christian Bonnier, Daniel says: Christian says the time needed is 10 to 15 minutes of setup, then 10 minutes a day answering replies [12:20, 12:22, 12:24] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 21]
-- claim (advice): Christian Bonnier, Daniel says: Christian advises launching a new campaign once a week or once every two weeks [12:27, 12:29] [N_HAfuyMlpM; Position, line 22]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
 
 ## Email verification
 
-Sources: 1
+Sources: 2
 Also called: list verification, email checks
 
 Links:
 - comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
+- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
 
 Items:
 - claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
 - claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
+- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
 
 ## GTM engineering
 
-Sources: 1
-Also called: go-to-market engineering, GTM engineer
+Sources: 2
+Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits
 
 Links:
 - includes: SEO content. He lists SEO among the work the GTM engineering term now covers. [paF4J941uqg; Position, line 22]
@@ -717,11 +1046,15 @@ Items:
 - claim (advice): Cody Schneider says: Cody Schneider says the aim should always be to get Claude Code doing the work for you [02:44, 02:45, 02:47] [paF4J941uqg; Position, line 25]
 - claim (explanation): Cody Schneider says: Cody Schneider says your role becomes conductor and curator of the agents' actions [06:50, 06:52] [paF4J941uqg; Position, line 27]
 - claim (opinion): Cody Schneider says: Cody Schneider says anyone in a growth role who thinks AI will not change their job is fooling themselves [09:46, 09:52] [paF4J941uqg; Position, line 29]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: GTM engineering is not only campaign plumbing; it also includes building custom audits [00:29:27, 00:29:43] [DtiKujg-gfc; Eric: use case 2, custom audits, line 142]
+- example: For an accessibility and ADA compliance client they built 5,000 custom pages, each a full accessibility audit of a website [00:29:51, 00:29:56, 00:30:01] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 2, custom audits, line 143]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each audit page lists the problems, screenshots where they are and shows how to fix the code [00:30:04, 00:30:09, 00:30:11] [DtiKujg-gfc; Eric: use case 2, custom audits, line 144]
+- tool: Grok Build in the CLI did the audit work and Grok Bot orchestrated it [00:30:14, 00:30:16] [DtiKujg-gfc; Eric: use case 2, custom audits, line 145]
 
 ## Is cold email dead
 
-Sources: 1
-Also called: cold email still works
+Sources: 2
+Also called: cold email still works, is outbound dead
 
 Links:
 - is backed by: Cold email results. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
@@ -729,6 +1062,228 @@ Links:
 
 Items:
 - claim (opinion): Jayden Leilua says: Main claim: cold email is not dead; he calls it one of the best client sources in 2026. [16:03, 16:28] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 11]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: LinkedIn declares everything dead, but the session does not claim that outbound is dead. [00:00:17, 00:00:20] [F1U-YNM3zoA; Position, line 11]
+
+## Reply handling
+
+Sources: 2
+Also called: booking calls from replies
+
+Links:
+- shapes: Cold email results. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
+- shapes: Cold email results. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17] [xmaYkKmE0aM; Step 5: replies, line 82]
+- claim (method): Jayden Leilua says: Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53] [xmaYkKmE0aM; Step 5: replies, line 83]
+- example: Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41] [xmaYkKmE0aM; Step 5: replies, line 84]
+- claim (result): Jayden Leilua says: Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58] [xmaYkKmE0aM; Step 5: replies, line 85]
+- claim (explanation): Jayden Leilua says: Reason: a prospect who just replied is still in their inbox. [15:12] [xmaYkKmE0aM; Step 5: replies, line 86]
+- tool: Christian says replies arrive in the ListKit master inbox [11:00, 11:02] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 140]
+- tool: The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11] [N_HAfuyMlpM; Replies, line 141]
+- tool: Replies can be forwarded to the main inbox [11:12, 11:14] [N_HAfuyMlpM; Replies, line 143]
+- claim (advice): Christian Bonnier, Daniel says: Christian advises replying from inside the master inbox, as it is easier [11:14, 11:16, 11:17] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 144]
+- tool: Replies sent from the master inbox can include links, pictures and Loom videos [11:17, 11:19] [N_HAfuyMlpM; Replies, line 145]
+- claim (advice): Christian Bonnier, Daniel says: Christian strongly advises adding a thumbnail of the Loom video in replies [11:21] [N_HAfuyMlpM; Replies, line 146]
+- claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
+
+## Account management
+
+Sources: 1
+Also called: customer success, account plans, existing customer accounts
+
+Links:
+- link not explained: Sales call support. [DtiKujg-gfc]
+
+Items:
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista has one Customer expert bot per strategic customer for a weekly account routine, Slack listening and usage tracking. Every Monday morning it reviews videos, blog posts and leadership for each strategic customer, it listens to shared customer Slack channels and logs feature requests, and it monitors customer usage, such as CLI users, and next steps [00:14:04, 00:14:08, 00:14:12, 00:14:18, 00:14:25, 00:14:30, 00:14:34, 00:15:15, 00:15:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 84]
+- example: After researching a customer video, the bot drafts an email on three points the CTO raised and puts it in Gmail drafts [00:06:05, 00:06:15, 00:06:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 70]
+- example: When the changelog ships a requested feature, the bot drafts outreach, as with Candle Wick Labs who asked a month or two before [00:14:39, 00:14:43, 00:14:49] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 86]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot can track Linear tickets and say when a customer's flagged bugs are fixed [00:15:04, 00:15:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 87]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The account plan in Notion updates itself after every call and can be changed through the bot, and Krista never edits it by hand; it holds stakeholders, agendas, usage, open Slack questions, risks and meeting logs [00:16:37, 00:16:40, 00:16:44, 00:17:01, 00:17:06, 00:17:09, 00:17:14, 00:17:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 89]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista shares the account plan internally, for example to prep a leader meeting the customer's CEO [00:17:26, 00:17:30] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 92]
+
+## AI and jobs
+
+Sources: 1
+Also called: job replacement, headcount
+
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
+
+## Campaign monitoring
+
+Sources: 1
+Also called: daily KPI checks, campaign health checks
+
+Links:
+- includes: Cold email deliverability. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- is done with: Email sequencers. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
+- includes: List building. The daily check runs a Clay workflow to refill leads when the campaign falls below the floor. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 134]
+- includes: Sending infrastructure. A Friday domain review that cancels weak domains is one of the monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 130]
+
+Items:
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Any GTM motion needs daily numbers checked against inputs and KPIs, plus something to fix problems [00:26:45, 00:26:57, 00:27:04] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 122]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: For one customer they have generated about 100 leads a day for a year, so the campaign is a math equation [00:27:12, 00:27:17, 00:27:22] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 123]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Lead floor rule: every day at least 100,000 leads are loaded in the campaign. The bot connects daily to Supabase, which holds about 950,000 leads ready for one customer, and to the Clay CLI, and runs a Clay workflow when the campaign is below 100,000 leads [00:27:29, 00:27:34, 00:28:27, 00:28:31, 00:28:37, 00:28:43, 00:28:45] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 127]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Noon send check: if too few emails are sent by 12 noon, the campaign is refilled with leads automatically [00:27:40, 00:27:45] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 128]
+
+## Cold calling
+
+Sources: 1
+Also called: phone prospecting, dialers
+
+- claim (product): Tim Yakubson says: Apollo's cold calling area has recently improved calling features. [01:56, 02:01] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 27]
+- claim (advice): Tim Yakubson says: Apollo phone numbers are found via settings, searching "calling", then Phone numbers; purchase a new number, choosing an area code such as +1, which costs credits, then set it as default with the three-dot menu. [28:10, 28:13, 28:17, 28:24, 28:28, 28:35] [9ZgJyU9OCx0; Part 6: cold calling, line 150]
+- claim (product): Tim Yakubson says: Clicking a prospect's number in Apollo prompts an international dialing add-on upsell; with the add-on, calls go out from Apollo on the connected number. [28:47, 28:52, 28:55, 28:59] [9ZgJyU9OCx0; Part 6: cold calling, line 153]
+- claim (advice): Tim Yakubson says: To call in Apollo, go to Engage, Calls, the call icon top right, then dial a number or a name. [29:06, 29:12, 29:16] [9ZgJyU9OCx0; Part 6: cold calling, line 155]
+- claim (product): Tim Yakubson says: Apollo's record call toggle gives an MP3 recording, and Apollo logs a call transcript automatically under the prospect. [29:18, 29:22, 29:26, 29:30] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 6: cold calling, line 156]
+- claim (product): Tim Yakubson says: Apollo recently released a power dialer and parallel dialer, not shown because his demo account would need upgrading. [29:34, 29:38, 29:44] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 6: cold calling, line 158]
+
+## Cold email workload
+
+Sources: 1
+Also called: time to run cold email, cold email setup time
+
+Links:
+- link not explained: Email sequencers. [N_HAfuyMlpM]
+
+Items:
+- claim (product): Christian Bonnier, Daniel says: Christian aims to build a full campaign from scratch in 15 to 20 minutes, covering inboxes, leads, verification, copy, settings and launch [00:07, 00:13, 00:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 12]
+- claim (result): Christian Bonnier, Daniel says: Christian says they went from complete beginner to a set-up campaign in 16 minutes, though domains and inboxes were set up first [09:49, 09:52, 09:55] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 17]
+- claim (product): Christian Bonnier, Daniel says: Christian says ListKit removes the work of setting everything up yourself and makes launching very simple, so any beginner agency owner or B2B company can launch a campaign this way [10:22, 10:26, 10:29, 10:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 18]
+- claim (opinion): Christian Bonnier, Daniel says: Christian says the learning curve around cold email is gone [12:13, 12:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 20]
+- claim (unknown): Christian Bonnier, Daniel says: Christian says the time needed is 10 to 15 minutes of setup, then 10 minutes a day answering replies [12:20, 12:22, 12:24] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 21]
+- claim (advice): Christian Bonnier, Daniel says: Christian advises launching a new campaign once a week or once every two weeks [12:27, 12:29] [N_HAfuyMlpM; Position, line 22]
+
+## Contact data quality
+
+Sources: 1
+Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment
+
+Links:
+- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
+
+Items:
+- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
+
+## CRM and pipeline management
+
+Sources: 1
+Also called: sales pipeline, deal tracking, sales tasks
+
+- claim (product): Tim Yakubson says: Apollo tasks are found under Tools and automations, Tasks, and a task can link to a prospect, account, company or pipeline opportunity. [31:01, 31:03, 31:07, 31:12] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 165]
+- claim (product): Tim Yakubson says: For teams without a CRM, Apollo's Win deals, Deals sets up a sales pipeline. [31:17, 31:24] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 167]
+- claim (advice): Tim Yakubson says: Create an Apollo pipeline via All pipelines, Manage pipelines, Create a pipeline, Save; his example stages are lead email sent, qualified, meeting booked, negotiation, proposal or contract sent, closed won and closed lost. [31:31, 31:35, 31:39, 31:49, 31:54, 31:57] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 168]
+- claim (advice): Tim Yakubson says: Create a deal for each opportunity so Apollo works as the CRM. [32:04, 32:10] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 170]
+
+## Evaluating AI tools
+
+Sources: 1
+Also called: internal benchmarks, tool adoption
+
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista picks tools that work well with agents, such as Granola and Notion, because the bot uses her GTM tools for her [00:16:47, 00:16:53, 00:16:56] [DtiKujg-gfc; Krista: how to set up bots, line 48]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A year ago Eric skipped MCPs because the models were not smart enough to push any boundary [00:40:20, 00:40:25] [DtiKujg-gfc; Eric: choosing new tools, line 208]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Build an internal benchmark of your own work, because vendor benchmarks cannot be verified [00:40:31, 00:40:37, 00:40:40] [DtiKujg-gfc; Eric: choosing new tools, line 209]
+- example: Eric's benchmark tasks are order inboxes, set up Clay tables, build sophisticated lead lists and set up simple and difficult campaigns, with three scenarios for each [00:40:53, 00:40:55, 00:40:57, 00:40:58, 00:41:02] [DtiKujg-gfc; Eric: choosing new tools, line 213]
+- example: Eric's favourite list test is peptide manufacturers, which he says current filters cannot build [00:41:11, 00:41:15] [DtiKujg-gfc; Eric: choosing new tools, line 219]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: For any new tool Eric asks what he uses now, what has changed and whether it solves a current problem [00:41:39, 00:41:44, 00:41:46] [DtiKujg-gfc; Eric: choosing new tools, line 220]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: They pay for everything and were already on the Cursor team plan, so trying Grok Bot was easy [00:41:29, 00:41:33] [DtiKujg-gfc; Eric: choosing new tools, line 221]
+- example: After adding 1,500 leads and deleting 9,000, Codex kept stopping until pushed several times, which Grok Bot does not do [00:43:51, 00:43:54, 00:44:09, 00:44:13] [DtiKujg-gfc; Eric: choosing new tools, line 222]
+
+## Growing a software company
+
+Sources: 1
+Also called: startup growth, listening to users
+
+- claim (result): Alan D'Souza and Abhishek says: Zapmail announced 50 million dollars ARR this year. [00:00:45, 00:00:48] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 18]
+- claim (result): Alan D'Souza and Abhishek says: The video description says Zapmail went from zero to over 50 million dollars ARR in under 30 months, with over 25,000 customers. [description] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 19]
+- claim (result): Alan D'Souza and Abhishek says: Zapmail started in June 2024 at zero ARR, about 27 to 28 months before the interview. [00:01:10, 00:01:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 20]
+- example: In Zapmail's early days, around 10K ARR, the first 5 to 10 users asked for many changes. [00:01:21, 00:01:23, 00:01:28] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 21]
+- claim (method): Alan D'Souza and Abhishek says: The founder still works the support queue alongside his team. [00:01:36, 00:01:38] [EWSGECVxbCc; Zapmail growth story, line 22]
+- claim (method): Alan D'Souza and Abhishek says: The most important thing for his company is understanding what makes sense to users, so his team listens to users every day, runs tools that show what is breaking for users, and interviews users very regularly. [00:01:43, 00:01:44, 00:01:47, 00:01:50, 00:01:52, 00:01:54, 00:01:57] [EWSGECVxbCc; Zapmail growth story, line 23]
+- claim (advice): Alan D'Souza and Abhishek says: Build what users ask for, not what you picture. [00:02:02] [EWSGECVxbCc; Zapmail growth story, line 27]
+- claim (explanation): Alan D'Souza and Abhishek says: He credits Zapmail's growth to strong support and user love. [00:02:10] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 28]
+- claim (explanation): Alan D'Souza and Abhishek says: Fast delivery of requested features gives users confidence in what they are buying; a user told him issues raised and features requested appear on the Zapmail dashboard within about 2 weeks. [00:02:19, 00:02:28, 00:02:32, 00:02:34] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 29]
+- claim (prediction): Alan D'Souza and Abhishek says: Zapmail will keep scaling and adding what matters to users. [00:14:13, 00:14:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; What comes next, line 116]
+
+## GTM tool spend
+
+Sources: 1
+Also called: AI subscription costs, inference costs
+
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
+- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
+
+## Hiring and job search
+
+Sources: 1
+Also called: hiring, interviewing, getting hired
+
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland has never hired anyone. [51:36] [Wnwr4UOdpjQ; Hiring a product marketer, line 229]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: His last two full-time roles came through people who knew his work, not through applications. [51:44, 51:52] [Wnwr4UOdpjQ; Hiring a product marketer, line 230]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring managers should ask people whose work they follow if they are open to a role. [51:59, 52:02, 52:14] [Wnwr4UOdpjQ; Hiring a product marketer, line 231]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Being hired for known work made his first weeks easier, as he could state his skills and where to start. [52:25, 52:29] [Wnwr4UOdpjQ; Hiring a product marketer, line 232]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring assignments gave him little, so he switched to a call where the candidate brings and walks through past work, such as writing, a launch or a sales deck, which shows actual work and reveals the candidate's process and how much came from them versus others. [52:38, 52:43, 52:44, 52:48, 52:53, 52:58, 53:05, 53:12] [Wnwr4UOdpjQ; Hiring a product marketer, line 233]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As the first product marketer hiring the second, he wanted a generalist, not a pricing or competitive intelligence specialist. [53:26, 53:34, 53:42] [Wnwr4UOdpjQ; Hiring a product marketer, line 237]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: She asks what candidates loved and liked less in their old job, where disliking order-taking suggests a strategic person, and why, a year in, they are glad they took the job, where strategic impact or a launch scores higher than having learned things; these questions are rarely asked this way, so candidates cannot give rehearsed answers. [53:52, 53:57, 54:05, 54:12, 54:19, 54:23, 54:29, 54:32] [Wnwr4UOdpjQ; Hiring a product marketer, line 240]
+
+## Launches and product messaging
+
+Sources: 1
+Also called: product launches, launch marketing, marketable moments, use case content
+
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The biggest product marketing failure she hears of is being reactive rather than proactive: the common pattern is a last-minute, unplanned launch scramble not aligned with the product team, with rushed positioning, a few now-live LinkedIn posts, a blog post, then the next launch. [20:51, 20:56, 21:05, 21:10, 21:12, 21:16] [Wnwr4UOdpjQ; Bad product marketing, line 87]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The two failures are over-educating by putting out too much for every one-off new feature, and under-educating about launches, the extreme Navattic fell into by avoiding feature noise so much that the product was not woven into positioning, so customers tell Navattic they did not know about features it shipped. [21:20, 21:43, 21:49, 21:55, 22:07, 22:12, 22:14] [Wnwr4UOdpjQ; Bad product marketing, line 89]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Most software-as-a-service companies do not put their product in front of people enough; product talk in market is usually tied to something new, such as a feature or launch, and bad product marketing waits for something new before talking about the product. [22:23, 22:27, 22:34, 22:40, 22:49, 22:53] [Wnwr4UOdpjQ; Marketing the product beyond launches, line 97]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Talk about use cases, success stories and examples of the existing product, as Clay does with Claybooks of use cases and Chili Piper with use cases branded as spicy chili use cases. [22:57, 22:59, 23:11, 23:14, 23:18] [Wnwr4UOdpjQ; Marketing the product beyond launches, line 100]
+- example: Navattic runs customer showcases and has advisers, Jason included, making videos about customers. [23:22, 23:28] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Marketing the product beyond launches, line 103]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer in the chat says keep talking about launched products, since a launch does not start and end on day one. [23:40, 23:43] [Wnwr4UOdpjQ; Marketing the product beyond launches, line 104]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Launch marketing is great and underrated, though he understands why product marketers dislike it. [23:47, 23:50] [Wnwr4UOdpjQ; Launches and marketable moments, line 107]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A launch is a chance to retell the broader company story, as when a founder he worked with turned a small new-dashboards update into an article: a short feature blurb, then the bigger story of what they were building and why. [23:57, 24:03, 24:14, 24:26, 24:32] [Wnwr4UOdpjQ; Launches and marketable moments, line 108]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: When nothing is launching, make something, such as a deck, video and article on 15 little-known ways to use Clay. [24:44, 24:50, 24:53] [Wnwr4UOdpjQ; Launches and marketable moments, line 110]
+- example: Product marketing can drive momentum for the company: Drift held one launch every month, always on the first Tuesday, fixed on the calendar for a year, chosen early in the month to stack momentum based on its sales cycle. Its marketers sat with the product team and reviewed product plans for January to June; product gave three items, February, April and a large June launch, and Drift filled the remaining three monthly slots with marketing-driven moments, so the product-marketing-run calendar gave the company a constant narrative without always needing new product. [25:08, 25:12, 25:16, 25:20, 25:22, 25:27, 25:29, 25:34, 25:39, 25:44, 25:48, 25:53, 25:57, 26:00] [Wnwr4UOdpjQ; Launches and marketable moments, line 111]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Repetition and frequency matter, so repeat core messages in new formats instead of always needing something new, as Marc Benioff and Salesforce repeat the same three or four messages at dinners, road shows, events and on the website. [26:04, 26:16, 26:21, 26:25, 26:29, 26:32] [Wnwr4UOdpjQ; Launches and marketable moments, line 121]
+
+## Market and competitor monitoring
+
+Sources: 1
+Also called: trend tracking, competitor launches, news monitoring
+
+- example: One request went from chief of staff to X bot to slides designer and came back as a deck on X trends [00:09:49, 00:10:02, 00:10:22] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 71]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: X shows AI news first, and LinkedIn and the news days or weeks later [00:10:31, 00:10:42] [DtiKujg-gfc; Krista: GTM use cases, line 72]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: GTM people do not need to post on X but should follow trends there [00:10:50] [DtiKujg-gfc; Krista: GTM use cases, line 73]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Customers ask about wider news, so staying current makes a seller more of a consultant [00:10:58, 00:11:05] [DtiKujg-gfc; Krista: GTM use cases, line 74]
+- example: Krista had a bot watch Amplitude's last launch and asked for a rundown of Decagon's latest launch video [00:11:19, 00:11:28, 00:11:35] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 75]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan and Eric want GTM talk to move to X from LinkedIn [00:21:44, 00:21:51] [DtiKujg-gfc; Side topics, line 266]
 
 ## Marketing analytics
 
@@ -749,6 +1304,48 @@ Items:
 - tool: Cody Schneider pitches Graphed as an AI data analyst for go-to-market teams that unifies data, analyses it and builds reports and live dashboards [01:14, 01:17, 01:19, 01:22] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 89]
 - claim (product): Cody Schneider says: Cody Schneider says Graphed connects to Claude Code by MCP [01:26] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 90]
 - claim (product): Cody Schneider says: Cody Schneider says everything he showed in the video can be done in Graphed [12:34, 12:36] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 92]
+
+## Outbound metrics
+
+Sources: 1
+Also called: SDR metrics, pre-opportunity metrics, sales development metrics, five C's of outbound, connect rate, disposition tracking, record capture, CRM sync, CRM export errors, records reaching the SEP, CRM data flow
+
+Links:
+- is shaped by: Contact data quality. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
+- comes before: Data enrichment. Capturing comes before contacting (coverage) in the five C's order. [F1U-YNM3zoA; Position, line 14]
+- comes after: List building. Creating (sourcing) comes before capturing in the five C's order. [F1U-YNM3zoA; Position, line 14]
+- shapes: Sales team management. Without the metrics, rep judgments become guesses such as a PIP. [F1U-YNM3zoA; Converting: soft skills, line 191]
+
+Items:
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Most tracking and sales tech start once an opportunity exists, so the heavy work before it goes unmeasured. [00:02:47, 00:03:07] [F1U-YNM3zoA; Position, line 12]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: The five C's of pre-opportunity outbound, in order, are creating, capturing, contacting, connecting and converting. [00:04:31] [F1U-YNM3zoA; Position, line 14]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each C gets a manager check, why it matters, what a low number does, and sometimes a call out. [00:05:36, 00:05:46] [F1U-YNM3zoA; Position, line 15]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Measuring each C replaces guessing about why outbound fails; without these metrics, people jump to conclusions, such as putting a rep on a PIP or a rep blaming garbage data. [00:51:53, 00:52:00, 00:52:13, 00:52:18, 00:53:01] [F1U-YNM3zoA; Position, line 17]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: If you measure none of this, start with one metric, ideally the highest priority problem you saw. [00:53:24, 00:53:29] [F1U-YNM3zoA; Actions and next steps, line 20]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: If you do not measure contacts sourced and contacts reaching the engagement flow, start now. [00:13:13, 00:13:15] [F1U-YNM3zoA; Actions and next steps, line 21]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Get the five C's infographic by messaging Upcell at upcell.io or from the email recap. [00:04:07, 00:04:15] Sells: Upcell (own-offer). [F1U-YNM3zoA; Actions and next steps, line 23]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: O'Connell's team built a program that looks at layers of data beyond raw activity. [00:11:10, 00:11:15] [F1U-YNM3zoA; Call out: depth against spread, line 58]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Teams define metric terms differently, as Volm found with win rate, so definitions need stating. [00:11:30, 00:11:45] [F1U-YNM3zoA; Definition of sourcing, line 61]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Win rate has only one correct way to be measured. [00:11:52] [F1U-YNM3zoA; Definition of sourcing, line 62]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Definitions of outbound metrics vary a lot. [00:12:13] [F1U-YNM3zoA; Definition of sourcing, line 63]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Capture, getting records into a workable state, is an operational check: the manager check is whether good-fit records actually land in CRM, the SEP and the right sequence, because having the tools does not mean the record flow works. [00:15:41, 00:16:29, 00:16:46, 00:16:49, 00:17:05, 00:17:08] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 74]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The usual flow is a data provider or LinkedIn, then CRM as the record of truth, then an often automated engagement layer. [00:15:51, 00:16:02, 00:16:16] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 75]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: A record blocked at the CRM export can never be engaged, so measure which CRM blockers the team hits and what share of exports never reach CRM; if 10% of exports fail, the team runs at 90% efficiency at best, and the target share reaching CRM is the high 90s. [00:17:16, 00:17:22, 00:17:29, 00:17:38, 00:17:46, 00:17:54, 00:18:08] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 78]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Aggregate CRM errors and their counts across the team, such as the common blocker of Salesforce lead and contact ownership, then fix them ahead of time. [00:18:16, 00:18:22, 00:18:29] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 82]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: 70 to 80% of records reaching the SEP and a sequence is fairly good. [00:19:49] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 86]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: One outreach needs about five steps, each a separate point of failure, such as a record stuck before CRM or a missing email that keeps it out of the platform or sequence. [00:20:27, 00:20:32, 00:20:42, 00:20:46] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 88]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Reps sourcing in bulk will not notice that 15% of a list is gone, so catching lost records is an ops cadence. [00:21:04, 00:21:10, 00:21:12] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 90]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Like screens in a product onboarding flow, every step in the record flow adds drop-off, and assuming 100% of records get through lets a problem go unnoticed for a long time. [00:21:38, 00:21:49, 00:21:58, 00:22:24] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 92]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Reps do not understand Salesforce errors and should not have to, so visibility matters; at one customer, a marketing ops lead blocker hit the large majority of sellers' contacts. [00:22:32, 00:22:45, 00:22:54, 00:23:00, 00:23:02] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 94]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: O'Connell keeps it simple and treats every person as a contact, not a lead: anyone ICP-fit the team wants to reach goes into CRM first, then the sales engagement platform, and the team must be well trained on ICP, or the CRM fills with junk. [00:24:25, 00:24:29, 00:24:33, 00:24:37, 00:24:46, 00:24:50, 00:25:04] [F1U-YNM3zoA; When contacts enter CRM, line 98]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Every worked record must be in CRM as the system of truth, to track its contact data, outreach count and marketing touches. [00:25:27, 00:25:39, 00:25:45] [F1U-YNM3zoA; When contacts enter CRM, line 101]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Qualification belongs at opportunity creation, not at entry into CRM. [00:25:55, 00:26:01] [F1U-YNM3zoA; When contacts enter CRM, line 102]
+- tool: Top-level connect metrics come easily from engagement tools: many teams know their email deliverability and call-to-connect rate, the latter from dialers like Nooks, Orum and Trellus. [00:41:24, 00:41:28, 00:41:39, 00:41:46, 00:41:52] [F1U-YNM3zoA; Connecting: correctness, line 158]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Make call disposition reasons very specific and accurate, or connect numbers mislead: a 10% call-to-connect rate with 5% wrong numbers is really a 5% correct connect rate. [00:42:02, 00:42:14, 00:42:20, 00:42:24, 00:42:34, 00:42:41] [F1U-YNM3zoA; Connecting: correctness, line 160]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: The disposition tags reps choose are crucial, since connects on wrong numbers count but are not what you want; tag email replies too, such as negative replies or ones saying the person left and the inbox is monitored. [00:47:13, 00:47:22, 00:47:33, 00:47:39] [F1U-YNM3zoA; Poll: correctness or freshness, line 176]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Know what you are looking for in your metrics and why. [00:47:45] [F1U-YNM3zoA; Poll: correctness or freshness, line 178]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: You cannot manage what you do not measure. [00:53:12] [F1U-YNM3zoA; Converting: soft skills, line 192]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Teams without an automated record workflow are invited to contact Upcell. [00:16:24] Sells: Upcell (own-offer). [F1U-YNM3zoA; Side topics, line 199]
 
 ## Outbound system architecture
 
@@ -791,6 +1388,169 @@ Items:
 - claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked about deterministic plays for evals and how each step of each module is evaluated. [08:48, 08:51, 08:53] [xcmKswWJSY0; Questions, line 115]
 - claim (opinion): Tom Bonagura (audience members ask questions) says: He admits his evaluation of each step is somewhat naive. [08:57, 08:59] [xcmKswWJSY0; Questions, line 116]
 
+## Positioning and differentiation
+
+Sources: 1
+Also called: positioning, differentiation, product messaging
+
+Links:
+- is shaped by: Market segmentation. Narrowing who you sell to makes differentiation easier, as said in the chat and agreed by Jason. [Wnwr4UOdpjQ; Differentiation, line 62]
+- is part of: Product marketing role. Eric says product marketing must own positioning and messaging. [Wnwr4UOdpjQ; What product marketing should own, line 43]
+
+Items:
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Real differentiation comes from founders, executives and the roadmap, not from a marketing brainstorm with sticky notes. [08:21, 08:35, 08:42] [Wnwr4UOdpjQ; Position, line 13]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Early on at Navattic she focused on brand awareness and early demand generation because people did not know what interactive demos were. [11:38, 11:44] [Wnwr4UOdpjQ; Growth case: Navattic, line 47]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Three years in, the interactive demo category and Navattic are much better understood. [11:47, 11:55] [Wnwr4UOdpjQ; Growth case: Navattic, line 48]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Last year Navattic decided to focus on how it stands out rather than on explaining the category, since the interactive demo space now has more than 30 competitors, so her focus moved from education and lead generation to clear messaging on how Navattic differs. Her differentiation work includes strategic launches, the narrative and sales materials. [12:01, 12:07, 12:11, 12:22, 12:27, 12:31, 12:35] [Wnwr4UOdpjQ; Growth case: Navattic, line 49]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Most software companies are in crowded spaces now. [12:17] [Wnwr4UOdpjQ; Growth case: Navattic, line 51]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: April Dunford's book is probably the best one to read on positioning. [12:47, 12:52] [Wnwr4UOdpjQ; Differentiation, line 56]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Positioning templates are everywhere, and a ChatGPT positioning statement can be filled in and still be bad. [12:56, 13:02] [Wnwr4UOdpjQ; Differentiation, line 57]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The positioning framework is simple, but actually doing it is hard for most companies. [13:14, 13:18] [Wnwr4UOdpjQ; Differentiation, line 58]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Differentiation is knowing why someone should pick you over the alternatives. [14:17] [Wnwr4UOdpjQ; Differentiation, line 64]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The hardest part of differentiation is saying no and admitting what you are not good at; early-stage marketers tell her their chief executive will not let them say the product is weak anywhere, while Basecamp, in crowded productivity tools, chose simplicity and doing a few things well over full features. [14:39, 14:47, 14:56, 15:01, 15:03, 15:07, 15:12] [Wnwr4UOdpjQ; Differentiation, line 66]
+- example: Freckle, reworked by Fletch, skipped the usual context setting and positioned straight against Clay for non-technical users. [15:21, 15:26, 15:37] [Wnwr4UOdpjQ; Differentiation, line 72]
+- example: Freckle's headline calls it Clay with no learning curve, the Clay alternative for non-technical users with simple enrichment, research and list cleanup templates, which Dave Gerhardt calls a good example of early-stage differentiation. [15:58, 16:02, 16:11] [Wnwr4UOdpjQ; Differentiation, line 73]
+- example: Notion makes a broad product easy to grasp through templates for specific use cases, working with product marketers such as Jess Petrella on product marketing templates and pitching itself against ClickUp for that audience, AI included. [17:45, 17:56, 18:06, 18:17, 18:28] [Wnwr4UOdpjQ; Differentiation, line 74]
+- example: Figma still positions as the tool for designers against Adobe, though non-designers such as Eric, Tas Bober and Fletch use it. [18:52, 19:01, 19:09, 19:14] [Wnwr4UOdpjQ; Differentiation, line 76]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As a company grows, investor and board pressure adds personas until it calls itself an all-in-one platform, where differentiation gets hard. [16:21, 16:28, 16:37] [Wnwr4UOdpjQ; Differentiation, line 79]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Platform messaging gets broader, so a platform can either differentiate each product with its own go-to-market or lead with specific jobs and problems. [17:03, 17:11, 17:19, 17:26] [Wnwr4UOdpjQ; Differentiation, line 80]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As a company grows its facts change, so its claim can become being the biggest or having the most templates or designers. [19:45, 19:52, 20:01] [Wnwr4UOdpjQ; Differentiation, line 82]
+
+## Product marketing measurement
+
+Sources: 1
+Also called: product marketing metrics, OKRs, competitive win rate, asset usage tracking
+
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Product marketers should track fewer performance indicators and ship more work. [55:42] [Wnwr4UOdpjQ; Position, line 17]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A content marketer can point to traffic up 47%, but product marketing has no single metric like that. [30:54, 30:56] [Wnwr4UOdpjQ; Measuring product marketing, line 144]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He plans with objectives, key results and projects: the objective is high level and aspirational, possibly laddering to a company objective; key results are measurable, time-bound and specific; and projects are added because product marketing works in quarterly projects. [31:20, 31:23, 31:26, 31:31, 31:35, 31:39, 31:44] [Wnwr4UOdpjQ; Measuring product marketing, line 145]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Prioritise each quarter's projects by how they ladder to key results and objectives. [31:46, 31:56] [Wnwr4UOdpjQ; Measuring product marketing, line 149]
+- example: An example objective is entering financial services this year, with a key result of closing $200,000 in revenue or building $200,000 in pipeline from those deals in the first quarter, and a project of enablement for that segment team: collateral, an updated pitch deck and messaging training. [32:12, 32:18, 32:25, 32:32, 32:43, 32:46] [Wnwr4UOdpjQ; Measuring product marketing, line 153]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Enablement projects have no metric beyond completion until laddered to segment revenue. [32:50, 32:56] [Wnwr4UOdpjQ; Measuring product marketing, line 157]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The product marketing plan must sit inside the company plan with revenue operations and demand generation, such as 100 meetings in a segment, since product marketing cannot run campaigns alone. [33:09, 33:15, 33:20, 33:28] [Wnwr4UOdpjQ; Measuring product marketing, line 158]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Set objectives and key results quarterly together with the marketing team. [33:36, 33:42] [Wnwr4UOdpjQ; Measuring product marketing, line 159]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: For revenue impact he sets revenue targets for a net new product with its own revenue, for example a quarter or 6 months after launch, and brings them to the annual review. [34:01, 34:09, 34:18, 34:25] [Wnwr4UOdpjQ; Measuring product marketing, line 163]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He owns and reports win rate against competitors rather than close rate, which has too many inputs, backed by competitive intelligence, enablement and comparison pages. [34:33, 34:41, 34:52, 35:05] [Wnwr4UOdpjQ; Measuring product marketing, line 164]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He tracks deal support with a field on the deal plus a pick list of how product marketing helped, as Clara Smyth, in competitive intelligence at Slack, became the expert on Slack versus Teams, joined deals to strategise and create content, tied herself to each deal she supported and had a quarterly target. [35:16, 35:18, 35:24, 35:31, 35:36, 35:44, 35:45, 35:51, 35:58] [Wnwr4UOdpjQ; Measuring product marketing, line 165]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Not every product marketer wants to do deal support. [35:12] [Wnwr4UOdpjQ; Measuring product marketing, line 167]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer asks how to track that sales uses assets and tie collateral to revenue. [36:10, 36:20] [Wnwr4UOdpjQ; Tracking asset use, line 172]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Tracking asset use needs budget for tools that plug into the customer relationship system with revenue operations. [36:29, 36:34, 36:44] [Wnwr4UOdpjQ; Tracking asset use, line 173]
+- tool: A panelist inherited Navattic while at Klue, used it for nearly a year and stopped having to guess about asset use. [37:01, 37:07, 37:10] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Tracking asset use, line 174]
+- tool: Deal rooms let you load content and compare conversion or competitive win rate when reps use it; the panelist describing them has not used them personally. [37:13, 37:15, 37:21, 37:27] [Wnwr4UOdpjQ; Tracking asset use, line 175]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: At later stages, the answer to tracking asset use is to buy a tool. [37:48, 37:55] [Wnwr4UOdpjQ; Tracking asset use, line 177]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: At early stages, make less collateral and make it more meaningful, as in a hypothetical example of a much better discovery and demo deck rolled out in the second quarter with win rates up 17%. [37:58, 38:00, 38:11, 38:13, 38:20] [Wnwr4UOdpjQ; Tracking asset use, line 178]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Someone must limit output, make a few assets very good, then measure, because changing 15 assets at once makes it hard to tell which one moved results. [38:31, 38:38, 38:44, 38:54, 38:58, 39:02] [Wnwr4UOdpjQ; Tracking asset use, line 180]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: After changing one or two deck slides, track their use with call recording tools such as Gong, which now detect which slide is on screen, and listen back for whether reps use the messaging too. [39:21, 39:24, 39:33, 39:43, 39:47, 39:52] [Wnwr4UOdpjQ; Tracking asset use, line 182]
+
+## Product marketing role
+
+Sources: 1
+Also called: product marketing function, what product marketing owns, product marketing charter, product marketing versus brand
+
+Links:
+- includes: Positioning and differentiation. Eric says product marketing must own positioning and messaging. [Wnwr4UOdpjQ; What product marketing should own, line 43]
+- includes: Sales enablement. Dave says collateral for sales is part of the product marketing job. [Wnwr4UOdpjQ; Shining in a sales-led company, line 205]
+
+Items:
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Product marketing is the most important function inside a marketing team. [07:43] [Wnwr4UOdpjQ; Position, line 11]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Because AI will make building software a commodity, positioning, differentiation and a shared narrative for the key buyer matter more. [07:54, 08:06, 08:11] [Wnwr4UOdpjQ; Position, line 12]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Product marketing owns and executes the story, but the role works across product, sales and marketing, like cooking the meal without shopping for any of the ingredients. [08:47, 08:54, 08:59] [Wnwr4UOdpjQ; Position, line 14]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A job title like search engine optimisation specialist is clear, while product marketer can mean many things. [09:07] [Wnwr4UOdpjQ; Position, line 16]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Product marketing owns targeting and segmentation, differentiation, positioning and company-wide delivery of the message: it should understand who the company sells to, the target customer, as a core part of positioning, understand why the product is different from and better than the alternatives, and enable everyone in the company to deliver the message. [09:28, 09:40, 09:44, 09:47, 09:51, 10:04, 10:14] [Wnwr4UOdpjQ; What product marketing should own, line 37]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Product marketing takes market insight into the product, then takes the product out to the market. [10:26, 10:32] [Wnwr4UOdpjQ; What product marketing should own, line 41]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The most traditional form of product marketing is producing deliverables, mainly content. [10:37, 10:41] [Wnwr4UOdpjQ; What product marketing should own, line 42]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Product marketing must own positioning and messaging, including keeping a launched product in market for a long time. [10:44, 10:52] [Wnwr4UOdpjQ; What product marketing should own, line 43]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Product marketing should own content that shows the actual product before the first demo and well after it, instead of a one-pager. [10:58, 11:05, 11:12] [Wnwr4UOdpjQ; What product marketing should own, line 44]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Navattic has not done product marketing well. [20:44] [Wnwr4UOdpjQ; Bad product marketing, line 85]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer in the chat says product marketing turns into an asset-shipping function. [21:24] [Wnwr4UOdpjQ; Bad product marketing, line 90]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Many product marketers say they feel like order takers rather than part of strategy. [21:36, 21:39] [Wnwr4UOdpjQ; Bad product marketing, line 91]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A product marketing charter, a deck of what the team does and what not to bring to it, is a mistake, because charters sit on a shelf once presented. [26:43, 26:49, 26:55, 26:59, 27:02] [Wnwr4UOdpjQ; PMM charter, line 125]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: In his new role he spent about a week and a half to two weeks finding gaps where he could act, then held conversations with functional leaders about where he wanted to work and asked what they thought; leaders then told their teams what to bring him for the next 60 to 90 days and what not to, which did exactly the job a charter is meant to do. [27:12, 27:15, 27:20, 27:26, 27:32, 27:40, 27:44] [Wnwr4UOdpjQ; PMM charter, line 129]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Do not spend the first two weeks in a new role building a deck; stay quiet, analyse and make quiet moves first. [27:46, 27:53, 27:56] [Wnwr4UOdpjQ; PMM charter, line 134]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: In the first two weeks, do not ask sales what they want; talk to customers and listen to call recordings. [28:08, 28:12, 28:16] [Wnwr4UOdpjQ; PMM charter, line 135]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Find common themes and build content for them, so sales trusts that you anticipate their needs. [28:18, 28:20] [Wnwr4UOdpjQ; PMM charter, line 136]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: When sales asks for something, reply that 10 customers raised a given use case and you are doing that first. [28:38, 28:43] [Wnwr4UOdpjQ; PMM charter, line 137]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: She was more of an order taker in her last job, and being proactive worked better. [28:32, 28:35] [Wnwr4UOdpjQ; PMM charter, line 138]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Balance customer conversations with asking everyone internally what they struggle with and where product marketing can help. [28:50, 29:06, 29:16] [Wnwr4UOdpjQ; PMM charter, line 139]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A charter should follow a listening tour inside and outside the company. [29:36, 29:40] [Wnwr4UOdpjQ; PMM charter, line 140]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: With no playbook, a charter's value is clarifying your own thinking on paper, even if nobody references it later. [29:45, 29:52, 30:00, 30:06] [Wnwr4UOdpjQ; PMM charter, line 141]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer asks how much of positioning and go-to-market strategy belongs to product marketing versus brand. [40:40] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 186]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He has seen positioning owned by both product marketing and brand. [40:47] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 187]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Brand teams at his companies never owned positioning or go-to-market; brand supports, and product marketing owns both positioning and go-to-market. [40:50, 40:56, 41:02, 41:05] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 188]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He has never seen brand teams work with product, engineering or sales, so go-to-market owned by brand would stay siloed in marketing. [41:13, 41:20, 41:25] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 190]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: People in the chat, such as Mark Huber and Jeff, have seen product marketing own brand. [41:48, 41:54] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 191]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Brand has two meanings: logo and look and feel, or the narrative. [41:58, 42:04] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 192]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Late at Drift he ran the brand team to lead the story and visuals, working with a separate product marketing team. [42:10, 42:16, 42:20] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 193]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: There is no perfect team formula; it depends on the people, such as a strong storyteller on brand leading messaging. [42:30, 42:36, 42:41] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 194]
+
+## Sales call support
+
+Sources: 1
+Also called: call prep, live call answers, sales decks, meeting follow-up
+
+Links:
+- link not explained: Account management. [DtiKujg-gfc]
+
+Items:
+- example: Krista's Engineer bot answers technical questions live on customer calls in customer-ready form from the codebase via GitHub; asked for a customer-facing answer on cloud agent best practices in email format, it answered in about 2 seconds [00:02:53, 00:03:24, 00:03:27, 00:03:37, 00:03:53, 00:04:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 66]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's Echo bot uses Granola and Gong and, during a call, builds or updates a mutual success plan or discovery recap deck to share at the end with pain points and next steps [00:17:52, 00:17:56, 00:18:01, 00:18:04, 00:18:08, 00:18:17] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 94]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot sometimes spots the pattern and writes a quick Slack version of a call answer too [00:04:12, 00:04:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 67]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: If you use a semantic search layer such as Glean, connect it to the bot the same way [00:03:56, 00:04:02] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 68]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Before the bot, Krista would search Notion, ask an engineer, read docs and follow up after the call [00:04:24, 00:04:31] [DtiKujg-gfc; Krista: GTM use cases, line 69]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The live deck is a wow moment for customers and can also run as a routine after every call [00:18:23, 00:18:25] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 95]
+- example: Krista has decks translated to Japanese for her customers in Japan [00:18:38, 00:18:44] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 96]
+- example: With access to Fathom recordings, the bot told Brendan he still owed someone a follow-up email [00:43:32, 00:43:38] [DtiKujg-gfc; Krista: GTM use cases, line 99]
+
+## Sales enablement
+
+Sources: 1
+Also called: sales collateral, one-pagers, sales support
+
+Links:
+- is part of: Product marketing role. Dave says collateral for sales is part of the product marketing job. [Wnwr4UOdpjQ; Shining in a sales-led company, line 205]
+
+Items:
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer's question about shining in a sales-led company used the abbreviation for sales-led growth, which the asker confirmed. [42:51, 43:07] [Wnwr4UOdpjQ; Shining in a sales-led company, line 197]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Get deep into sales without jumping on every sales request: listen to calls, join deals, and be able to say why deals are won or lost and what prospects say. Dan Hamilton, then vice president of competitive intelligence at Salesforce and later corporate strategy, who worked with Jason at Klue, was invited to Marc Benioff's executive meetings because he joined high-stakes deals and knew why they were won or lost. [43:31, 43:37, 43:45, 43:57, 44:05, 44:26, 44:31, 44:39, 44:45] [Wnwr4UOdpjQ; Shining in a sales-led company, line 198]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: If reps know the product marketer's name, food and likes, the product marketer is working with them; a vice president of product marketing at a $500 million cybersecurity software company says his top performance indicator is how well sales knows its product marketer, and he had a sales segment that did not know its product marketer's name. [44:54, 45:00, 45:04, 45:12, 45:19, 45:23] [Wnwr4UOdpjQ; Shining in a sales-led company, line 202]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Collateral is part of the job; not a hundred pieces, but ask sales what they need to close more deals. [45:41, 45:45, 45:49] [Wnwr4UOdpjQ; Shining in a sales-led company, line 205]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Sales-led buying has friction, such as several calls before the demo and reluctance to show pricing, so product marketing can do unrequested work, such as researching how putting pricing on the website affects opportunities and win rate. [46:35, 46:40, 46:47, 46:57, 47:00, 47:08] [Wnwr4UOdpjQ; Shining in a sales-led company, line 206]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: At Betterworks every rep pitches differently and value is unclear, which he can fix. [47:16, 47:20, 47:27] [Wnwr4UOdpjQ; Shining in a sales-led company, line 208]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Look at both what sales needs and what makes it easier for the buyer to say yes. [47:42, 47:45] [Wnwr4UOdpjQ; Shining in a sales-led company, line 209]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer says nobody uses one-pagers and asks what replaces them. [47:58, 48:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 212]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: She told her team she will not make one-pagers, except for enterprise or old-school sales to large buying committees, which expect polished formal one-pagers; everything else should be dynamic content that can be updated quickly, not files that sit in a folder and go stale. [48:15, 48:21, 48:29, 48:33, 48:37, 48:44, 48:46] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 213]
+- tool: Deal rooms can replace one-pagers with several pieces of content. [48:49] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 216]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: She uses interactive demos instead of slide decks full of product screenshots. [48:54, 49:00] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; One-pagers and what replaces them, line 217]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Reps ask to update one-pagers they never read. [49:14] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 218]
+- tool: A tool like Highspot shows collateral usage, which answers rep requests to update unread one-pagers. [49:21] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 219]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He dislikes PDFs when a landing page could hold the content. [49:29, 49:33] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 220]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The best product marketing asset is the public website unless trade secrets prevent it, as Drift reps sent prospects to a landing page instead of a deck. [49:39, 49:42, 49:46, 49:53] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 221]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Reps may prefer attaching a file to linking out. [49:59] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 223]
+
+## Sales intelligence platforms
+
+Sources: 1
+Also called: Apollo.io, prospecting platforms
+
+- claim (product): Tim Yakubson says: Apollo lets you prospect, enrich data and track results without harming email deliverability. [00:07, 00:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 11]
+- claim (product): Tim Yakubson says: He says Apollo has changed a lot recently, with additions including email warm-up, inbox ramp up and a full deliverability suite, plus AI research, AI filters, lookalikes and AI assisted workflows. [00:15, 00:17, 00:22, 00:30, 00:35] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 13]
+- claim (product): Tim Yakubson says: Everything shown in the demo is on Apollo's $79 Professional plan. [02:38, 02:41] [9ZgJyU9OCx0; Position, line 17]
+- claim (product): Tim Yakubson says: He calls Apollo a 50 or $100 subscription. [35:05] [9ZgJyU9OCx0; Position, line 18]
+- claim (opinion): Tim Yakubson says: Using only one of Apollo's five areas leaves most of the subscription's value unused. [02:17, 02:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 19]
+
+## Sales team management
+
+Sources: 1
+Also called: SDR management, rep performance, rep evaluation, sales soft skills
+
+Links:
+- is shaped by: Outbound metrics. Without the metrics, rep judgments become guesses such as a PIP. [F1U-YNM3zoA; Converting: soft skills, line 191]
+
+Items:
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure reps against each other, including rep soft skills, only after the four upstream C's and upstream KPIs are fixed and equal across reps, and ICP and territory are uniform. [00:50:25, 00:50:27, 00:50:46, 00:50:55, 00:50:57] [F1U-YNM3zoA; Position, line 16]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The converting C covers rep soft skills such as objection handling. [00:50:06, 00:50:18] [F1U-YNM3zoA; Converting: soft skills, line 187]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Do not judge an SDR on top-line meetings booked without checking ICP, territory, data source and export flow. [00:50:59, 00:51:12, 00:51:16, 00:51:21] [F1U-YNM3zoA; Converting: soft skills, line 189]
+
 ## SEO content
 
 Sources: 1
@@ -815,26 +1575,44 @@ Items:
 - claim (prediction): Cody Schneider says: Cody Schneider says the basic version of the post is pretty good and will rank [08:35, 08:38] [paF4J941uqg; Example: versus keyword campaign, line 65]
 - claim (advice): Cody Schneider says: For better content, have an AI interview you for about 30 minutes on the topic and use the transcript for your perspective, opinions and point of view, combining it with the scraped pages, your tone of voice and a style guide as source material. Cody Schneider says writing from these together gives the best output [08:11, 08:13, 08:15, 08:16, 08:18, 08:24, 08:26, 08:29, 08:31, 08:33, 08:34] [paF4J941uqg; Better content (described, not shown), line 68]
 
-## Stakeholder mapping
+## Work logging and handoff
 
 Sources: 1
-Also called: decision maker search, buying centers, multi-threading
+Also called: task handoff, ClickUp logging
 
 Links:
-- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+- link not explained: AI assistants in outbound. [DtiKujg-gfc]
 
 Items:
-- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
-- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
-- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
-- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
-- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
-- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's work runs through Grok Bot as the surface, sending jobs to Cursor cloud agents or Grok Build [00:36:57, 00:37:02] [DtiKujg-gfc; Eric: team handoff through ClickUp, line 197]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Work left on one person's bot or computer is hard for the team to pick up [00:37:08, 00:37:14] [DtiKujg-gfc; Eric: team handoff through ClickUp, line 198]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A ClickUp skill forces finished output to Google Drive, Slack or Supabase, wherever it belongs [00:37:19, 00:37:22, 00:37:27] [DtiKujg-gfc; Eric: team handoff through ClickUp, line 199]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The ClickUp plugin creates a task if none exists, logs the plan, work done, updates and each roadblock and how it was solved, attaches the output and moves the task to in review [00:37:31, 00:37:36, 00:37:40, 00:37:44, 00:37:49, 00:37:52] [DtiKujg-gfc; Eric: team handoff through ClickUp, line 200]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: With ClickUp logging, anyone can see who did what and when and continue from there [00:37:57, 00:38:04] [DtiKujg-gfc; Eric: team handoff through ClickUp, line 202]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: ClickUp is used over GitHub because non-technical staff can read ClickUp comments [00:38:06, 00:38:13] [DtiKujg-gfc; Eric: team handoff through ClickUp, line 203]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: ClickUp logging stands in until bots from different people can talk to each other [00:38:23, 00:38:25] [DtiKujg-gfc; Eric: team handoff through ClickUp, line 204]
+
+## Workflow automation
+
+Sources: 1
+Also called: workflows, tool integrations, Zapier
+
+- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
+- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
+- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
+- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
+- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
+- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
 
 ## Sources
 
+- 9ZgJyU9OCx0: How To Use Apollo.io 2026 - Full Tutorial, Tim Yakubson. https://www.youtube.com/watch?v=9ZgJyU9OCx0
+- DtiKujg-gfc: Grok Bot for GTM with Krista Letz (Ent GTM, SpaceXAI) and Eric Nowoslawski (Founder, GrowthEngineX), Brendan Short (host), Krista Letz, Eric Nowoslawski. https://www.youtube.com/watch?v=DtiKujg-gfc
+- EWSGECVxbCc: Building Email Infra That Actually Scales w/ Alan DSouza | S02 EP03, Alan D'Souza and Abhishek. https://www.youtube.com/watch?v=EWSGECVxbCc
+- F1U-YNM3zoA: Where Outbound Goes to Die: The Only SDR Metrics That Actually Matter, Mark Bedard, Matt O'Connell, Matt Volm. https://www.youtube.com/watch?v=F1U-YNM3zoA
 - N_HAfuyMlpM: Watch Me Build a $200,000 Cold Email System for a Stranger in 30 minutes, Christian Bonnier, Daniel. https://www.youtube.com/watch?v=N_HAfuyMlpM
 - RLHzU2_Xl5g: Claude Code Just Changed Lead Generation Forever (Tutorial + Use Cases), Eric Nowoslawski. https://www.youtube.com/watch?v=RLHzU2_Xl5g
+- Wnwr4UOdpjQ: What Great B2B Product Marketing Looks Like: Positioning, Launches & Metrics, Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland. https://www.youtube.com/watch?v=Wnwr4UOdpjQ
 - ko1iHUuk3vA: You Can Now Use Clay INSIDE Claude (Full Demo), Hlib Storchak. https://www.youtube.com/watch?v=ko1iHUuk3vA
 - paF4J941uqg: GTM Engineering with Claude Code Crash Course, Cody Schneider. https://www.youtube.com/watch?v=paF4J941uqg
 - t2G1N1pS_dY: How To Write Copy So Good it Feels Illegal (with claude code), Jayden Leilua. https://www.youtube.com/watch?v=t2G1N1pS_dY
