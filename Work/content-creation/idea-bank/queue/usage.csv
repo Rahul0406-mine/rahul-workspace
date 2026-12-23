@@ -80,3 +80,5 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 22:17,pudUuhy5BgQ,3-points-rows1,all,2588,0,888,9,36.0,49.0,2586
 2026-12-23 22:17,pudUuhy5BgQ,3-topic-names,all,3146,0,114,4,36.0,49.0,3144
 2026-12-23 22:20,pudUuhy5BgQ,5-tag,p1,9122,2309,22519,181,36.0,49.0,9120
+2026-12-23 22:22,J4snZzT7HzY,1-condense,all,23052,0,10936,98,39.0,49.0,23050
+2026-12-23 22:23,J4snZzT7HzY,1-check,all,11107,23050,10317,75,41.0,49.0,11103
