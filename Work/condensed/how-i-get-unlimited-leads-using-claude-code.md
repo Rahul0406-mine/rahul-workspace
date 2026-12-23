@@ -9,7 +9,7 @@ None yet.
 
 ## Position
 - Main claim: last week they ran 5 million leads through their own system, built with Claude Code. [00:00]
-- Neither he nor James, his right-hand man, can write code. [00:00]
+- Neither he nor James, his right-hand man, can write code. (name not checked) [00:00]
 - James learned Claude Code only three weeks before building the system. [00:00]
 - They are about to remove Clay from their stack entirely. [00:00]
 - Speed claim: 272,000 leads per second, given as 1 million in five seconds. [00:00, 00:29]
@@ -20,7 +20,7 @@ None yet.
 
 ## Plans in progress (his)
 - Moving lead data from Postgres to Convex for better real-time handling. [04:52]
-- Considering moving all sending to Email Bison because of per-lead billing. [12:37]
+- Considering moving all sending to Email Bison because of per-lead billing. (name not checked) [12:37]
 - Turning the executive summary into weekly client reports soon. [12:08]
 - Having the system create campaigns automatically from the report data. [12:08]
 - Lead database is a development build, not in production yet. [13:17]
@@ -28,7 +28,7 @@ None yet.
 - Goal: know which copy elements to use for a given role and industry, for example a director of marketing at a paper manufacturer. [11:11, 11:40]
 
 ## Why they built their own
-- Fyxer AI alone needed 9 million leads a month at peak. [01:25]
+- Fyxer AI alone needed 9 million leads a month at peak. (name not checked) [01:25]
 - Clay limits: 50,000 rows per table and 12.5 million rows per workspace. [01:25]
 - Deleted Clay tables take a few days to clear. [01:25]
 - At millions of leads that meant clicking run thousands of times and waiting days. [01:55]
@@ -63,7 +63,7 @@ None yet.
 - About 50 workers run at the same time. [03:54]
 - Railway lead processor cost shown on screen as $20.12; he says it was $19.12 earlier, against the $19.66 stated at the start. [03:24]
 - Railway bill stays very low. [05:40]
-- An older n8n instance on Railway processed about 12 million items an hour. [03:24, 03:54]
+- An older n8n instance on Railway processed about 12 million items an hour. (name not checked) [03:24, 03:54]
 - Convex is not for everything; Outfound will use a custom Postgres database. [04:52, 05:15]
 - He could not vibe code Outfound today. [05:15]
 - Outfound is being built with their developer stimuli (name not checked), his co-founder on it. [05:15]
@@ -89,7 +89,7 @@ None yet.
 
 ## Tool 2: AI lead finder
 - Later added to the regular process, not only Maps scrapes; it can find anyone online. [08:35]
-- AI Ark, one of their favourite vendors and found recently, has replaced Apollo for them. [08:35]
+- AI Ark, one of their favourite vendors and found recently, has replaced Apollo for them. (name not checked) [08:35]
 - When AI Ark has no match for a company, the AI search finds contacts. [08:35]
 - It always tries to find three more contacts per company. [09:01]
 - With no valid email for a person, it looks for their other emails, personal or from another job. [09:01, 09:12]
@@ -131,7 +131,7 @@ None yet.
 - Compares which vendor has the most valid data for each ideal customer. [13:06]
 - Screen shows a development build with example data, mostly zeros. [13:17]
 - Tracks where each lead came from so vendors can be compared in real time. [13:17]
-- Example: LeadMagic might lead on cybersecurity while Wiza does better on ecommerce. [13:17, 13:41]
+- Example: LeadMagic might lead on cybersecurity while Wiza does better on ecommerce. (name not checked) [13:17, 13:41]
 - Lets them tune the waterfall per client and industry. [13:41]
 - Auto refill: when a client runs low, old leads are deleted from Instantly and new ones uploaded. [13:41]
 - Avoids paying to store leads not being emailed, cutting the Instantly bill. [13:41]

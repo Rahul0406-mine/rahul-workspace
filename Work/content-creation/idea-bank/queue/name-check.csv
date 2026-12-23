@@ -135,3 +135,78 @@ dvSdi86fa9A,Deepline (Jai Toor),149,tool,Coding agent Claude Code,confirmed,,Cla
 dvSdi86fa9A,Deepline (Jai Toor),149,tool,Coding agent Codex,confirmed,,Codex,title or description
 dvSdi86fa9A,Deepline (Jai Toor),149,tool,Hermes agents,confirmed,,Hermes agents,title or description
 dvSdi86fa9A,Deepline (Jai Toor),151,number,Setup time promised,confirmed,,within a few minutes,transcript
+Vo9VUnzYqpw,Taylor Haren,3,person,Channel owner and speaker,confirmed,,Taylor Haren,title or description
+Vo9VUnzYqpw,Taylor Haren,1,tool,AI coding tool used to build the system,confirmed,,Claude Code,title or description
+Vo9VUnzYqpw,Taylor Haren,4,tool,Lead enrichment platform being replaced,confirmed,,Clay,transcript
+Vo9VUnzYqpw,Taylor Haren,11,number,Leads processed last week,confirmed,,5 million leads,transcript
+Vo9VUnzYqpw,Taylor Haren,12,person,Right-hand man who built the system,not settled,,James,transcript
+Vo9VUnzYqpw,Taylor Haren,13,number,Time since James learned Claude Code,confirmed,,three weeks,transcript
+Vo9VUnzYqpw,Taylor Haren,15,number,Processing speed per second,confirmed,,272 000 leads per second,transcript
+Vo9VUnzYqpw,Taylor Haren,15,number,1 million leads time,confirmed,,1 million leads in five seconds,transcript
+Vo9VUnzYqpw,Taylor Haren,16,number,Monthly running cost,confirmed,,$19 and 66 cents a month,transcript
+Vo9VUnzYqpw,Taylor Haren,17,number,Weekly hits on Clay,confirmed,,17.3 million times per week,transcript
+Vo9VUnzYqpw,Taylor Haren,22,tool,Planned database replacing Postgres,confirmed,,Convex,transcript
+Vo9VUnzYqpw,Taylor Haren,22,tool,Current lead database,confirmed,,Postgres,transcript
+Vo9VUnzYqpw,Taylor Haren,23,tool,Email sending platform,not settled,,Email Bison,transcript
+Vo9VUnzYqpw,Taylor Haren,27,company,His co-founded product,confirmed,,outfound.io,title or description
+Vo9VUnzYqpw,Taylor Haren,31,company,Client company (captions: fixer ai),not settled,,Fyxer AI,none
+Vo9VUnzYqpw,Taylor Haren,31,number,Peak monthly leads for that client,confirmed,,9 million leads a month,transcript
+Vo9VUnzYqpw,Taylor Haren,32,number,Clay rows per table limit,confirmed,,50 000 rows per table,transcript
+Vo9VUnzYqpw,Taylor Haren,32,number,Clay rows per workspace limit,confirmed,,12.5 million rows,transcript
+Vo9VUnzYqpw,Taylor Haren,36,number,Clay time for 1 million leads,confirmed,,27 hours,transcript
+Vo9VUnzYqpw,Taylor Haren,38,number,Clay error rate example,confirmed,,1%,transcript
+Vo9VUnzYqpw,Taylor Haren,44,tool,First AI coding tool used,confirmed,,Cursor,transcript
+Vo9VUnzYqpw,Taylor Haren,44,number,When Cursor use began,confirmed,,about two months ago,transcript
+Vo9VUnzYqpw,Taylor Haren,44,number,His Cursor spend in a month,confirmed,,three grand in a month,transcript
+Vo9VUnzYqpw,Taylor Haren,44,number,Cursor spend with two users,confirmed,,450 bucks a day,transcript
+Vo9VUnzYqpw,Taylor Haren,45,number,Claude Code price per seat,confirmed,,$200 per month per seat,transcript
+Vo9VUnzYqpw,Taylor Haren,47,tool,Claude Code looping technique,confirmed,,Ralph Loops,transcript
+Vo9VUnzYqpw,Taylor Haren,48,number,Time James took for core system,confirmed,,in a week,transcript
+Vo9VUnzYqpw,Taylor Haren,55,tool,Code storage platform,confirmed,,GitHub,transcript
+Vo9VUnzYqpw,Taylor Haren,56,tool,Worker hosting platform,confirmed,,Railway,transcript
+Vo9VUnzYqpw,Taylor Haren,59,tool,Front end hosting platform,confirmed,,Vercel,transcript
+Vo9VUnzYqpw,Taylor Haren,60,tool,Authentication service on internal tools,confirmed,,WorkOS,transcript
+Vo9VUnzYqpw,Taylor Haren,63,number,Workers running at once,confirmed,,50 of them,transcript
+Vo9VUnzYqpw,Taylor Haren,64,number,Railway lead processor cost shown,confirmed,,$20.12,transcript
+Vo9VUnzYqpw,Taylor Haren,64,number,Earlier Railway cost he recalls,confirmed,,$19.12,transcript
+Vo9VUnzYqpw,Taylor Haren,66,tool,Automation tool instance (captions: nan),not settled,,n8n,none
+Vo9VUnzYqpw,Taylor Haren,66,number,Items processed per hour on old setup,confirmed,,12 million things per hour,transcript
+Vo9VUnzYqpw,Taylor Haren,69,person,Developer co-founding Outfound,not settled,,stimuli,none
+Vo9VUnzYqpw,Taylor Haren,74,number,Monthly emails treated as entry level,confirmed,,100 000 emails a month,transcript
+Vo9VUnzYqpw,Taylor Haren,75,number,Derived seconds per million,confirmed,,"272,000 rows per second",transcript
+Vo9VUnzYqpw,Taylor Haren,77,tool,Scraping source for local businesses,confirmed,,Google maps,transcript
+Vo9VUnzYqpw,Taylor Haren,80,number,Build time for Maps scraper,confirmed,,"three, four hours",transcript
+Vo9VUnzYqpw,Taylor Haren,82,number,Number of zip codes,confirmed,,"over, I think it's 32,000",transcript
+Vo9VUnzYqpw,Taylor Haren,84,number,Years in business segment example,confirmed,,20 years,transcript
+Vo9VUnzYqpw,Taylor Haren,87,number,Target leads per company,confirmed,,three leads,transcript
+Vo9VUnzYqpw,Taylor Haren,88,number,Enrichment cost as fraction of penny,confirmed,,a fifth of a penny,transcript
+Vo9VUnzYqpw,Taylor Haren,88,number,Enrichment cost in cents,confirmed,,0.002 cents,transcript
+Vo9VUnzYqpw,Taylor Haren,92,company,Lead data vendor (captions: AR arc),not settled,,AI Ark,none
+Vo9VUnzYqpw,Taylor Haren,92,company,Lead data vendor replaced,confirmed,,Apollo,transcript
+Vo9VUnzYqpw,Taylor Haren,94,number,Extra contacts sought per company,confirmed,,three more,transcript
+Vo9VUnzYqpw,Taylor Haren,98,company,Professional network for profiles,confirmed,,LinkedIn,transcript
+Vo9VUnzYqpw,Taylor Haren,100,number,Validated share from Apollo or LinkedIn,confirmed,,30%,transcript
+Vo9VUnzYqpw,Taylor Haren,100,number,Validated share with their system,confirmed,,above like 95%,transcript
+Vo9VUnzYqpw,Taylor Haren,105,number,Ad lookback windows,confirmed,,"30 days, 60 days",transcript
+Vo9VUnzYqpw,Taylor Haren,112,number,Clients in summary snapshot,confirmed,,15 randomly selected clients,transcript
+Vo9VUnzYqpw,Taylor Haren,120,tool,Internal reporting tool name,not settled,,Friday Analytics,transcript
+Vo9VUnzYqpw,Taylor Haren,121,tool,Email sending platform billed per lead,confirmed,,Instantly,transcript
+Vo9VUnzYqpw,Taylor Haren,122,tool,Email sending platform named,confirmed,,Smartlead,transcript
+Vo9VUnzYqpw,Taylor Haren,128,number,Leads in private database,confirmed,,almost 50 million leads,transcript
+Vo9VUnzYqpw,Taylor Haren,134,company,Data vendor example,confirmed,,LeadMagic,transcript
+Vo9VUnzYqpw,Taylor Haren,134,company,Data vendor example (captions: whizza),not settled,,Wiza,none
+Vo9VUnzYqpw,Taylor Haren,158,company,Agency booking site,confirmed,,salesautomation.systems,title or description
+Vo9VUnzYqpw,Taylor Haren,159,company,Infrastructure setup service site,confirmed,,coldemailinfrastructure.com,title or description
+Vo9VUnzYqpw,Taylor Haren,161,number,Accelerator plan monthly price,confirmed,,100k a month,transcript
+Vo9VUnzYqpw,Taylor Haren,161,number,Emails sent on accelerator plan,confirmed,,5 million emails,transcript
+Vo9VUnzYqpw,Taylor Haren,161,number,Launch time after signing,confirmed,,one to three weeks,transcript
+Vo9VUnzYqpw,Taylor Haren,162,company,Case study client,confirmed,,RB2B,transcript
+Vo9VUnzYqpw,Taylor Haren,162,number,RB2B annual recurring revenue,confirmed,,$4 million,transcript
+Vo9VUnzYqpw,Taylor Haren,162,number,Time to reach RB2B revenue,confirmed,,four months,transcript
+Vo9VUnzYqpw,Taylor Haren,162,number,Share of RB2B revenue from cold email,confirmed,,42%,transcript
+Vo9VUnzYqpw,Taylor Haren,163,number,Annual pipeline for Fyxer AI,confirmed,,$4.3 million,transcript
+Vo9VUnzYqpw,Taylor Haren,164,number,Market coverage cycle,confirmed,,every 60 days,transcript
+Vo9VUnzYqpw,Taylor Haren,164,number,Potential annual recurring revenue,confirmed,,$32.2 million,transcript
+Vo9VUnzYqpw,Taylor Haren,165,company,Case study client agency,confirmed,,Directive Consulting,transcript
+Vo9VUnzYqpw,Taylor Haren,165,number,Daily meetings booked for Directive,confirmed,,15 to 20 meetings,transcript
+Vo9VUnzYqpw,Taylor Haren,166,number,Monthly emails in Fyxer AI setup,confirmed,,8.8 million emails per month,transcript
