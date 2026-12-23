@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 15
+Sources: 16
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -53,10 +53,11 @@ Also called: selling through videos
 - claim (product): Hlib Storchak says: He offers one-on-one calls about becoming a GTM engineer, booked from the description link. [14:18, 14:44] Sells: One-on-one GTM career calls (own-offer). [dWLu_pxswo8; Side topics, line 156]
 - claim (product): Hlib Storchak says: He sells outbound and GTM execution to B2B companies through the same booking link. [14:44] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; Side topics, line 157]
 - tool: The description lists tools he uses, some with referral links that support the channel: Clay (3,000 free credits), Prospeo, Salesforge, Agent Frank, Leadsforge, Mailforge, Primeforge, Warmforge and Infraforge. [description] Sells: Description tool referral links (partner). [dWLu_pxswo8; Side topics, line 159]
+- tool: The channel is Deepline's, and the description sells Deepline for building GTM systems from Claude Code, Codex, Hermes agents or any app, with a quickstart link. [12:35] Sells: Deepline (own-offer). [dvSdi86fa9A; Side topics, line 149]
 
 ## AI assistants in outbound
 
-Sources: 12
+Sources: 13
 Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams
 
 Links:
@@ -75,6 +76,7 @@ Links:
 - is a tool for: List building. Get Leads is run through Claude or another assistant. [xLgUmmygR2I; Step 3: lead list, line 41]
 - is a tool for: List building. He uses Claude Code plugged into databases to build and enrich lists. [RLHzU2_Xl5g; Position, line 14]
 - is a tool for: Outbound system architecture. Claude and Deepline built the outbound system from his whiteboard spec. [xcmKswWJSY0; How it was built, line 46]
+- is a tool for: Outbound system architecture. Agents write and run the code that builds GTM systems. [dvSdi86fa9A; Why it changes now, line 134]
 - is a tool for: Pain research. Claude turns the ideal customer into keywords, pains and subreddits. [xmaYkKmE0aM; Step 3: offer, line 60]
 - is a tool for: Pain research. Claude turns the ideal customer into keywords, pains and subreddits. [xLgUmmygR2I; Step 4: offer, line 53]
 - is a tool for: Pain research. A prompt makes Claude do the pain research. [t2G1N1pS_dY; Step 1: research the pain, line 18]
@@ -232,10 +234,26 @@ Items:
 - claim (opinion): Hlib Storchak says: The idea that GTM engineering needs many tools is a misconception. [10:05, 10:29] [dWLu_pxswo8; Tool stack, line 132]
 - claim (opinion): Hlib Storchak says: Often a GTM engineer does not even need Clay now. [10:29] [dWLu_pxswo8; Tool stack, line 133]
 - tool: Connect the tools your company already has inside Claude Code and run campaigns and enrichment logic from there; in the US, connect ZoomInfo or Apollo to Claude Code for lead lists and bulk account research. [10:29, 10:55] [dWLu_pxswo8; Tool stack, line 134]
+- claim (explanation): Jai Toor says: Coding agents differ from the first wave of LLM tools: ChatGPT and text generation gave GTM teams email drafting, classifier workflows and web agents gave better research, and coding agents give code that builds systems around those earlier waves. Instead of summarising an account's qualification reasons, a coding agent builds a system that gathers data and qualifies the account end to end. [04:06, 04:35] [dvSdi86fa9A; Coding agents, line 61]
+- claim (product): Jai Toor says: Coding agents write the code, pull data and run evaluations to check results, building a system that enriches, checks, explains and improves itself over time, replacing manual work. [04:35] [dvSdi86fa9A; Coding agents, line 70]
+- claim (advice): Jai Toor says: A common mistake is giving the agent a task and spelling out every step, which gives weak AI results; instead feed it many outcomes and examples of the target and let it iterate until it reproduces them exactly, working back to the goal. Stop asking agents for tasks; define good and let them design the system that repeats it, a pattern that also covers enriching a list and scoring leads and that he compares to coding agents in software development. [04:35, 05:04, 05:08, 05:37, 05:46, 06:14] [dvSdi86fa9A; Coding agents, line 71]
+- claim (advice): Jai Toor says: Instead of asking an agent to research an account, give it 10 hand-made research reports to recreate exactly from all available sources. [05:08] [dvSdi86fa9A; Coding agents, line 78]
+- claim (advice): Jai Toor says: Instead of asking an agent to draft a follow-up email, give it your last 20 follow-ups to turn into a template that always produces them from the same conversation. [05:08, 05:37] [dvSdi86fa9A; Coding agents, line 79]
+- claim (advice): Jai Toor says: Instead of asking an agent to find accounts like this, which mostly returns what you could have found yourself, give it a set of wins and losses with as many good and bad examples as possible, including losses so it learns what a bad account looks like. [05:46] [dvSdi86fa9A; Coding agents, line 80]
+- claim (product): Jai Toor says: Coding agents are strong at code, SQL, data work and iteration. [07:14] [dvSdi86fa9A; The GTM engineer role, line 99]
+- claim (prediction): Jai Toor says: Coding agents still require a goal, constraints, context and some check on whether they are heading right, so human judgment stays in agent-run GTM systems. [07:14] [dvSdi86fa9A; The GTM engineer role, line 100]
+- claim (advice): Jai Toor says: Before an agent run, the human defines the outcome and the quality bar. [07:28] [dvSdi86fa9A; The GTM engineer role, line 105]
+- claim (advice): Jai Toor says: After an agent run, the human reviews uncertainty, failures and edge cases and guides what the agent could not solve live. [07:28] [dvSdi86fa9A; The GTM engineer role, line 106]
+- claim (advice): Jai Toor says: On new market lessons, the human updates the agent system and keeps it on course. [07:28] [dvSdi86fa9A; The GTM engineer role, line 107]
+- claim (explanation): Jai Toor says: The more autonomous the system, the more precise the spec must be, because vague input lets the agent fill gaps, likely wrongly. [07:28, 07:54] [dvSdi86fa9A; The GTM engineer role, line 109]
+- claim (explanation): Jai Toor says: Bad agent output is a specification problem, not a model or harness problem: the system was never told what good meant. [07:54] [dvSdi86fa9A; The GTM engineer role, line 111]
+- claim (product): Jai Toor says: Agents can write and run code to build systems for once-hard tasks. [10:39] [dvSdi86fa9A; Why it changes now, line 134]
+- claim (explanation): Jai Toor says: Once judgment is codified, agents can run the system, test it, justify their solution and improve it. [12:06] [dvSdi86fa9A; Why it changes now, line 146]
+- claim (product): Jai Toor says: He plugs another video showing his stack with the data layer running inside Claude Code, promising a running setup within minutes. [12:06, 12:35] [dvSdi86fa9A; Side topics, line 151]
 
 ## Speaker background
 
-Sources: 12
+Sources: 13
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -288,6 +306,9 @@ Also called: guest background, who is speaking
 - claim (explanation): Hlib Storchak says: Sourcing his own pipeline taught Hlib Storchak creative outbound plays and unusual thinking. [06:45] [dWLu_pxswo8; His own path, line 99]
 - claim (method): Hlib Storchak says: Hlib Storchak's next job was account executive at a Clay agency that is a Clay enterprise partner, where he learned Clay, enrichments and workflows. [06:45] [dWLu_pxswo8; His own path, line 100]
 - claim (method): Hlib Storchak says: Hlib Storchak moved into GTM engineering just over a year ago by combining sales and technical skills. [06:45] [dWLu_pxswo8; His own path, line 102]
+- claim (unknown): Jai Toor says: The talk is aimed at outbound teams, growth engineers, RevOps and anyone building systems to find, qualify and reach buyers. [00:00] [dvSdi86fa9A; Position, line 12]
+- claim (unknown): Jai Toor says: Jai Toor has years in growth and data at Uber, Ferishop (name not checked) and Capchase, and felt the shift directly because he moved often between coding and go-to-market work. [00:14, 00:32] [dvSdi86fa9A; Position, line 14]
+- tool: He links a skill for the signal audit in the video comments. [12:06] [dvSdi86fa9A; Side topics, line 150]
 
 ## List building
 
@@ -540,6 +561,51 @@ Items:
 - claim (result): Austin Schneider says: Cold email reply rates fell 1 percent from 2023 to 2024, and the current average cold email reply rate is 1 to 5 percent. [00:58] [h8u840Wm-BI; Why the old way stopped working, line 27]
 - claim (result): Hlib Storchak says: His team builds and runs outbound systems for B2B companies and claims to book over 1,500 sales calls a month using Clay, cold email, cold calling and LinkedIn. [description] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; Side topics, line 158]
 
+## Data enrichment
+
+Sources: 8
+Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers
+
+Links:
+- shapes: Account scoring. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
+- comes before: Account scoring. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
+- is done with: AI assistants in outbound. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
+- comes before: AI assistants in outbound. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- is done with: AI assistants in outbound. Claude Code, with company tools connected, is used to run enrichment logic. [dWLu_pxswo8; Tool stack, line 134]
+- is set against: Contact data quality. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- is part of: GTM engineering. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
+- comes after: List building. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- shapes: List building. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
+- is shaped by: Market segmentation. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
+- comes after: Outbound metrics. Capturing comes before contacting (coverage) in the five C's order. [F1U-YNM3zoA; Position, line 14]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude can find email and phone details for ICP contacts: give a company domain, get decision makers' phone numbers, cold call them and book a meeting, which he says is best for SDRs [01:16, 01:23, 01:37, 01:44] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 34]
+- claim (product): Hlib Storchak says: Asked with the demo prompt to find the email address of the contact, Clay in Claude returned it, and he says it was correct. [07:11, 07:14, 07:18, 07:30, 07:34, 07:37] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 57]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring state, around 10 plays, each with its own provider, pull ad spend, tech stack, funding and other signals. [04:07, 04:09, 04:11, 04:14] [xcmKswWJSY0; The account states, line 68]
+- tool: Adyntel is one of his main providers, used for ad spend data. [08:23, 08:25, 08:26] [xcmKswWJSY0; Questions, line 112]
+- claim (result): Tim Yakubson says: Requiring phone numbers sharply cuts the number of Apollo search results: the mobile and valid phone filter qualifies at best 1 in 100 prospects, and it is a must for cold callers. [15:08, 15:11, 15:16, 15:21, 15:29, 15:35] [9ZgJyU9OCx0; Part 2: people and company lists, line 87]
+- claim (advice): Tim Yakubson says: To enrich a list in Apollo, go to the search icon, Lists, open the list, select all, Apply, then use Enrich emails to find prospect emails. [21:49, 21:54, 22:04, 22:11, 22:15] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 119]
+- claim (advice): Tim Yakubson says: Source the list first, enrich emails and phones next, then run Research with AI. [22:19, 22:25] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Pull a report of contacts created or exported in the past 2 to 3 months by provider and check phone and email fill rates. [00:35:04, 00:35:14, 00:35:26] [F1U-YNM3zoA; Actions and next steps, line 22]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The contacting C is coverage: whether you hold a channel to reach the person; Matthew Volm's name at RevOps Co-op is useless without a phone, email or LinkedIn URL. [00:27:12, 00:27:25, 00:27:27, 00:27:34] [F1U-YNM3zoA; Contacting: coverage, line 108]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure what share of prospects have email, phone, email or phone, and email and phone, split by segment, such as region or industry, because provider fill rates differ across them. [00:28:06, 00:28:15, 00:28:18, 00:28:28, 00:28:34] [F1U-YNM3zoA; Contacting: coverage, line 110]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: With several data providers, compare the fill rate of each to see which gives the best results. [00:28:44, 00:51:35, 00:51:40] [F1U-YNM3zoA; Contacting: coverage, line 112]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: A 50 to 80% phone and email fill rate is normal across providers. [00:35:33, 00:35:46] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 136]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Fill rates in the 90s, with reps exporting 25 contacts a day, are a red flag: they mean reps filter by phone and email in the provider before choosing contacts, such as an AE given Acme Inc who filters for phone and email first, then searches for CISOs. [00:36:00, 00:36:14, 00:36:28, 00:36:32, 00:36:43, 00:36:46, 00:36:48] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 137]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Filtering by phone and email halves the TAM; at a rough 50% provider fill, half of good-fit contacts are cut. [00:36:58, 00:37:07, 00:37:12] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The manager sign of fill-rate filtering is reps constantly asking for new accounts because they burned theirs. [00:37:35, 00:37:40] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 141]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Let ops enrich in CRM with several providers so all sourced good-fit contacts are used, which also lets them measure each provider's validity on the ICP. [00:37:57, 00:38:05, 00:38:17, 00:38:23] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 142]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Mono data orgs use one provider, such as ZoomInfo or Cognism, across the whole org; regionalized orgs use two to four providers, usually two, such as Apollo in the US and Lusha overseas; supplemental orgs, large and small, use many data providers, as in a 20-person sales org that had five providers as Chrome extensions, with the leader not knowing the passwords for three. [00:39:14, 00:39:20, 00:39:30, 00:39:36, 00:39:48, 00:39:54, 00:39:59, 00:40:13, 00:40:22] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 148]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, one respondent has five or more data providers and most use two to four. [00:40:30, 00:40:37] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 153]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: One data provider is usually not enough because of coverage gaps and correctness issues. [00:40:44, 00:40:48] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 154]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: No one in the poll answered that they use no data provider. [00:41:03] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 155]
+- claim (product): Austin Schneider says: In Instantly, click find emails to enrich each lead profile. The enrichment pulls the LinkedIn profile, headline and summary, and also verifies the email so it reaches the inbox. [07:24, 07:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Building the list in Instantly, line 98]
+- tool: Clay is still a valuable tool to learn, and for an in-house GTM engineer at one company it is worth learning alongside Claude Code or other tools. [10:55] [dWLu_pxswo8; Tool stack, line 136]
+- claim (explanation): Hlib Storchak says: Most GTM agencies serving many clients do not use Clay, as it does not suit the agency model. [10:55] [dWLu_pxswo8; Tool stack, line 137]
+- claim (opinion): Jai Toor says: There is no best data provider; it depends on needs, vertical and customer base. [08:42] [dvSdi86fa9A; Signal audit, line 117]
+- claim (opinion): Jai Toor says: Internet data is now effectively free and easy to access. [10:39] [dvSdi86fa9A; Why it changes now, line 133]
+
 ## Sending infrastructure
 
 Sources: 8
@@ -639,48 +705,6 @@ Items:
 - claim (advice): Austin Schneider says: Daily sending volume is set in Instantly's settings; he suggests starting at about 30 a day. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 68]
 - claim (product): Austin Schneider says: Instantly shows a health score, warm-ups sent and emails sent per domain. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 70]
 - claim (product): Austin Schneider says: Instantly rotates sending across all loaded accounts to protect reputation. [13:37, 14:06] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 151]
-
-## Data enrichment
-
-Sources: 7
-Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers
-
-Links:
-- shapes: Account scoring. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
-- is done with: AI assistants in outbound. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
-- comes before: AI assistants in outbound. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
-- is done with: AI assistants in outbound. Claude Code, with company tools connected, is used to run enrichment logic. [dWLu_pxswo8; Tool stack, line 134]
-- is set against: Contact data quality. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
-- is part of: GTM engineering. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
-- comes after: List building. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
-- shapes: List building. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
-- is shaped by: Market segmentation. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
-- comes after: Outbound metrics. Capturing comes before contacting (coverage) in the five C's order. [F1U-YNM3zoA; Position, line 14]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude can find email and phone details for ICP contacts: give a company domain, get decision makers' phone numbers, cold call them and book a meeting, which he says is best for SDRs [01:16, 01:23, 01:37, 01:44] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 34]
-- claim (product): Hlib Storchak says: Asked with the demo prompt to find the email address of the contact, Clay in Claude returned it, and he says it was correct. [07:11, 07:14, 07:18, 07:30, 07:34, 07:37] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 57]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring state, around 10 plays, each with its own provider, pull ad spend, tech stack, funding and other signals. [04:07, 04:09, 04:11, 04:14] [xcmKswWJSY0; The account states, line 68]
-- tool: Adyntel is one of his main providers, used for ad spend data. [08:23, 08:25, 08:26] [xcmKswWJSY0; Questions, line 112]
-- claim (result): Tim Yakubson says: Requiring phone numbers sharply cuts the number of Apollo search results: the mobile and valid phone filter qualifies at best 1 in 100 prospects, and it is a must for cold callers. [15:08, 15:11, 15:16, 15:21, 15:29, 15:35] [9ZgJyU9OCx0; Part 2: people and company lists, line 87]
-- claim (advice): Tim Yakubson says: To enrich a list in Apollo, go to the search icon, Lists, open the list, select all, Apply, then use Enrich emails to find prospect emails. [21:49, 21:54, 22:04, 22:11, 22:15] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 119]
-- claim (advice): Tim Yakubson says: Source the list first, enrich emails and phones next, then run Research with AI. [22:19, 22:25] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Pull a report of contacts created or exported in the past 2 to 3 months by provider and check phone and email fill rates. [00:35:04, 00:35:14, 00:35:26] [F1U-YNM3zoA; Actions and next steps, line 22]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The contacting C is coverage: whether you hold a channel to reach the person; Matthew Volm's name at RevOps Co-op is useless without a phone, email or LinkedIn URL. [00:27:12, 00:27:25, 00:27:27, 00:27:34] [F1U-YNM3zoA; Contacting: coverage, line 108]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure what share of prospects have email, phone, email or phone, and email and phone, split by segment, such as region or industry, because provider fill rates differ across them. [00:28:06, 00:28:15, 00:28:18, 00:28:28, 00:28:34] [F1U-YNM3zoA; Contacting: coverage, line 110]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: With several data providers, compare the fill rate of each to see which gives the best results. [00:28:44, 00:51:35, 00:51:40] [F1U-YNM3zoA; Contacting: coverage, line 112]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: A 50 to 80% phone and email fill rate is normal across providers. [00:35:33, 00:35:46] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 136]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Fill rates in the 90s, with reps exporting 25 contacts a day, are a red flag: they mean reps filter by phone and email in the provider before choosing contacts, such as an AE given Acme Inc who filters for phone and email first, then searches for CISOs. [00:36:00, 00:36:14, 00:36:28, 00:36:32, 00:36:43, 00:36:46, 00:36:48] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 137]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Filtering by phone and email halves the TAM; at a rough 50% provider fill, half of good-fit contacts are cut. [00:36:58, 00:37:07, 00:37:12] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The manager sign of fill-rate filtering is reps constantly asking for new accounts because they burned theirs. [00:37:35, 00:37:40] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 141]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Let ops enrich in CRM with several providers so all sourced good-fit contacts are used, which also lets them measure each provider's validity on the ICP. [00:37:57, 00:38:05, 00:38:17, 00:38:23] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 142]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Mono data orgs use one provider, such as ZoomInfo or Cognism, across the whole org; regionalized orgs use two to four providers, usually two, such as Apollo in the US and Lusha overseas; supplemental orgs, large and small, use many data providers, as in a 20-person sales org that had five providers as Chrome extensions, with the leader not knowing the passwords for three. [00:39:14, 00:39:20, 00:39:30, 00:39:36, 00:39:48, 00:39:54, 00:39:59, 00:40:13, 00:40:22] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 148]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, one respondent has five or more data providers and most use two to four. [00:40:30, 00:40:37] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 153]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: One data provider is usually not enough because of coverage gaps and correctness issues. [00:40:44, 00:40:48] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 154]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: No one in the poll answered that they use no data provider. [00:41:03] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 155]
-- claim (product): Austin Schneider says: In Instantly, click find emails to enrich each lead profile. The enrichment pulls the LinkedIn profile, headline and summary, and also verifies the email so it reaches the inbox. [07:24, 07:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Building the list in Instantly, line 98]
-- tool: Clay is still a valuable tool to learn, and for an in-house GTM engineer at one company it is worth learning alongside Claude Code or other tools. [10:55] [dWLu_pxswo8; Tool stack, line 136]
-- claim (explanation): Hlib Storchak says: Most GTM agencies serving many clients do not use Clay, as it does not suit the agency model. [10:55] [dWLu_pxswo8; Tool stack, line 137]
 
 ## Personalization
 
@@ -834,6 +858,40 @@ Items:
 - claim (explanation): Austin Schneider says: He is not saying cold email lists should be only 50 people, but smaller lists usually allow more relevant, more personalized emails. Instead of one email to 10,000 agency CEOs, find narrower angles for specific lists. [05:51, 06:15] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 81]
 - claim (explanation): Austin Schneider says: More specific campaigns lead to more replies, which lifts deliverability and booked calls. [06:15, 06:36] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
 
+## Account scoring
+
+Sources: 5
+Also called: account tiering, account triage, account qualification
+
+Links:
+- is done with: AI assistants in outbound. A custom AI prompt sorts prospects into ICP or bad fit. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
+- comes after: Buying signals. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
+- includes: Buying signals. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- is shaped by: Buying signals. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+- is shaped by: Buying signals. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
+- shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
+- is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
+- comes after: Data enrichment. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
+- is part of: GTM engineering. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
+- comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
+- comes before: Stakeholder mapping. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+
+Items:
+- claim (method): Tom Bonagura (audience members ask questions) says: He calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27] [xcmKswWJSY0; Position, line 20]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05] [xcmKswWJSY0; The account states, line 65]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Triage recheck state, re-enrichment every 60 days brings back companies that were too small. [03:53, 03:55, 03:59] [xcmKswWJSY0; The account states, line 66]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25] [xcmKswWJSY0; The account states, line 69]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: The scoring algorithm helped the meeting booked rate a lot. [08:10, 08:13] [xcmKswWJSY0; Questions, line 110]
+- claim (advice): Tim Yakubson says: Apollo's scores filter is set up manually at first through Manage scores: create a score via settings, Scoring, Create score, name it and apply it to every prospect added to any list; the score then works as a filter. [19:27, 19:31, 19:33, 19:38, 19:41, 19:46, 19:50] [9ZgJyU9OCx0; Part 3: advanced filters, line 111]
+- claim (advice): Tim Yakubson says: Drag each signal into excellent, good and fair boxes, which takes a while; his example signals scored excellent are a new product or service and recent funding. [19:59, 20:01, 20:06, 20:09] [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- claim (product): Tim Yakubson says: Once Apollo scores are set, one click filters to excellent or good fits only. [20:15, 20:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 116]
+- example: His qualify prompt defines ideal prospects as associates at consulting firms and outputs "ICP" or "bad fit". [24:14, 24:17, 24:26] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
+- claim (advice): Tim Yakubson says: After Apply updates, each Apollo row shows its AI result, such as ICP; filter the AI custom field to ICP to drop prospects who do not fit. [24:40, 24:45, 24:52, 24:55, 25:02] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 135]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: At scale Krista hands the bot a list of companies from a large book of business: her skill pulls accounts from Salesforce and builds a Google Sheet with intent data, using job postings, engineering headcount growth and warmest contacts as signals [00:12:24, 00:12:35, 00:12:43, 00:12:48, 00:12:50, 00:13:25, 00:13:30, 00:13:34] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 78]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks top accounts, five at a time for Krista, though more is possible [00:12:53, 00:12:55] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 80]
+- claim (advice): Jai Toor says: Turn the signal audit result into a better outbound scoring or inbound qualification system. [09:41] [dvSdi86fa9A; Actions, line 27]
+- claim (explanation): Jai Toor says: In code, an agent can enrich accounts, score them, explain why, and back test against past wins and losses. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 54]
+
 ## Offer creation
 
 Sources: 5
@@ -872,35 +930,33 @@ Items:
 - claim (opinion): Austin Schneider says: Finding a free offer takes some creativity. [08:41] [h8u840Wm-BI; The offer, line 122]
 - claim (opinion): Austin Schneider says: Asking for a call or sending a Loom video is not a valuable offer in 2026. [08:41] [h8u840Wm-BI; The offer, line 123]
 
-## Account scoring
+## Buying signals
 
 Sources: 4
-Also called: account tiering, account triage, account qualification
+Also called: intent signals
 
 Links:
-- is done with: AI assistants in outbound. A custom AI prompt sorts prospects into ICP or bad fit. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
-- comes after: Buying signals. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
-- includes: Buying signals. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- is shaped by: Buying signals. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
-- shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
-- is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
-- is part of: GTM engineering. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
-- comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
-- comes before: Stakeholder mapping. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- comes before: Account scoring. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
+- is part of: Account scoring. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- shapes: Account scoring. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+- shapes: Account scoring. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
+- is part of: Ideal customer profile. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
 
 Items:
-- claim (method): Tom Bonagura (audience members ask questions) says: He calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27] [xcmKswWJSY0; Position, line 20]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05] [xcmKswWJSY0; The account states, line 65]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Triage recheck state, re-enrichment every 60 days brings back companies that were too small. [03:53, 03:55, 03:59] [xcmKswWJSY0; The account states, line 66]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25] [xcmKswWJSY0; The account states, line 69]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: The scoring algorithm helped the meeting booked rate a lot. [08:10, 08:13] [xcmKswWJSY0; Questions, line 110]
-- claim (advice): Tim Yakubson says: Apollo's scores filter is set up manually at first through Manage scores: create a score via settings, Scoring, Create score, name it and apply it to every prospect added to any list; the score then works as a filter. [19:27, 19:31, 19:33, 19:38, 19:41, 19:46, 19:50] [9ZgJyU9OCx0; Part 3: advanced filters, line 111]
-- claim (advice): Tim Yakubson says: Drag each signal into excellent, good and fair boxes, which takes a while; his example signals scored excellent are a new product or service and recent funding. [19:59, 20:01, 20:06, 20:09] [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- claim (product): Tim Yakubson says: Once Apollo scores are set, one click filters to excellent or good fits only. [20:15, 20:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 116]
-- example: His qualify prompt defines ideal prospects as associates at consulting firms and outputs "ICP" or "bad fit". [24:14, 24:17, 24:26] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
-- claim (advice): Tim Yakubson says: After Apply updates, each Apollo row shows its AI result, such as ICP; filter the AI custom field to ICP to drop prospects who do not fit. [24:40, 24:45, 24:52, 24:55, 25:02] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 135]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: At scale Krista hands the bot a list of companies from a large book of business: her skill pulls accounts from Salesforce and builds a Google Sheet with intent data, using job postings, engineering headcount growth and warmest contacts as signals [00:12:24, 00:12:35, 00:12:43, 00:12:48, 00:12:50, 00:13:25, 00:13:30, 00:13:34] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 78]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks top accounts, five at a time for Krista, though more is possible [00:12:53, 00:12:55] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 80]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Signals state, web visitors, recent hires, web scraping and any other signals feed in. [03:18, 03:20, 03:22] [xcmKswWJSY0; The account states, line 61]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Domain state, signals become a company domain. [03:24] [xcmKswWJSY0; The account states, line 62]
+- claim (product): Tim Yakubson says: Apollo's prospecting signals area covers scores, website visitors and lookalikes, all newly launched. [01:36, 01:41] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 25]
+- claim (explanation): Tim Yakubson says: A job change filter helps because new hires may be more open to tools that help them ramp up. [11:20, 11:27] [9ZgJyU9OCx0; Part 2: people and company lists, line 74]
+- claim (advice): Tim Yakubson says: Job postings show priorities, such as hiring compliance managers suggesting compliance matters; mention the opening in outreach. [12:42, 12:50] [9ZgJyU9OCx0; Part 2: people and company lists, line 81]
+- claim (product): Tim Yakubson says: Apollo's signals filter offers thousands of custom people or company signals, and its news filter covers acquisitions, expansions, new offerings and investments. [12:59, 13:04, 13:48, 13:51] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 2: people and company lists, line 82]
+- claim (product): Tim Yakubson says: Apollo's website visitors feature captures contact details of site visitors who never fill a form. [29:58, 30:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 161]
+- claim (advice): Tim Yakubson says: Set up Apollo website visitors via Inbound, Website visitors, Add website, paste the domain (his example is unlockclay.com), Save, then paste one Apollo code snippet onto the site; visitors then appear in the Website visitors tab. [30:12, 30:18, 30:23, 30:28, 30:39, 30:44, 30:52] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 162]
+- claim (advice): Jai Toor says: This week, run a signal evaluation on closed-won and closed-lost accounts if historical data exists, back testing which signals told wins from losses before the deal closed. [07:54, 08:19] [dvSdi86fa9A; Actions, line 24]
+- claim (advice): Jai Toor says: Gather as many signals as possible by script: contacts, intent, website changes, CRM, first-party and third-party data. [08:19] [dvSdi86fa9A; Actions, line 25]
+- claim (explanation): Jai Toor says: A signal audit sounds messy and once needed a data science team; what changed is that everything can be tested by script, cheaply and quickly, and even 50 wins and 20 losses give something interesting. [08:19, 08:42] [dvSdi86fa9A; Signal audit, line 114]
+- claim (explanation): Jai Toor says: Which signals matter is one of the two most common questions he gets; which data provider and which signals were hard questions that now get directional answers fast and cheaply. [08:42, 09:11] [dvSdi86fa9A; Signal audit, line 118]
+- claim (explanation): Jai Toor says: In a signal audit, agents pull data, compare providers, generate hypotheses, back test signals and show where assumptions hold or fail. [09:11] [dvSdi86fa9A; Signal audit, line 120]
+- claim (advice): Jai Toor says: The goal of a signal audit is to disprove what you believed, not build a statistically significant model. [09:11] [dvSdi86fa9A; Signal audit, line 121]
 
 ## Choosing an AI model for writing
 
@@ -919,6 +975,62 @@ Items:
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Composer 2.5 is the most overlooked model for GTM, given its speed and cost [00:25:42] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 112]
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Writing customer emails does not need frontier intelligence if skill files back the model [00:25:51, 00:25:57] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 113]
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
+
+## GTM engineering
+
+Sources: 4
+Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits
+
+Links:
+- includes: Account scoring. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
+- includes: Data enrichment. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
+- includes: SEO content. He lists SEO among the work the GTM engineering term now covers. [paF4J941uqg; Position, line 22]
+- includes: Workflow automation. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
+
+Items:
+- claim (product): Cody Schneider says: Cody Schneider says Claude Code can run marketing, sales, customer experience and product work tied to growth [00:00, 00:07] [paF4J941uqg; Position, line 11]
+- claim (explanation): Cody Schneider says: Cody Schneider calls this work GTM engineering, short for go-to-market engineering [00:12, 00:14] [paF4J941uqg; Position, line 12]
+- example: Example of GTM engineering: Claude Code finds keywords, writes the blog post and publishes it [00:24, 00:26, 00:28, 00:30] [paF4J941uqg; Position, line 14]
+- example: Example of GTM engineering: Claude Code researches Facebook ad topics, makes the ads, publishes them and sorts weak from strong performers [00:31, 00:33, 00:36, 00:38, 00:40] [paF4J941uqg; Position, line 15]
+- claim (opinion): Cody Schneider says: Cody Schneider says what Claude Code does here is real work getting done, not a skill [00:42] [paF4J941uqg; Position, line 16]
+- claim (explanation): Cody Schneider says: Cody Schneider says the term GTM engineering first meant cold email and outreach work [01:39, 01:44] [paF4J941uqg; Position, line 20]
+- claim (explanation): Cody Schneider says: Cody Schneider says Clay (clay.com) first claimed the GTM engineer label [01:48, 01:50] [paF4J941uqg; Position, line 21]
+- claim (explanation): Cody Schneider says: Cody Schneider says GTM engineering now covers customer experience, product, paid ads, SEO and any go-to-market work built with AI [01:55, 02:01, 02:06] [paF4J941uqg; Position, line 22]
+- claim (explanation): Cody Schneider says: Cody Schneider says in GTM engineering you supply ideas, Claude Code does the middle work, meaning the keyboard and mouse tasks once done by hand, and you polish the result [02:25, 02:28, 02:32, 02:36] [paF4J941uqg; Position, line 23]
+- claim (advice): Cody Schneider says: Cody Schneider says the aim should always be to get Claude Code doing the work for you [02:44, 02:45, 02:47] [paF4J941uqg; Position, line 25]
+- claim (explanation): Cody Schneider says: Cody Schneider says your role becomes conductor and curator of the agents' actions [06:50, 06:52] [paF4J941uqg; Position, line 27]
+- claim (opinion): Cody Schneider says: Cody Schneider says anyone in a growth role who thinks AI will not change their job is fooling themselves [09:46, 09:52] [paF4J941uqg; Position, line 29]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: GTM engineering is not only campaign plumbing; it also includes building custom audits [00:29:27, 00:29:43] [DtiKujg-gfc; Eric: use case 2, custom audits, line 142]
+- example: For an accessibility and ADA compliance client they built 5,000 custom pages, each a full accessibility audit of a website [00:29:51, 00:29:56, 00:30:01] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 2, custom audits, line 143]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each audit page lists the problems, screenshots where they are and shows how to fix the code [00:30:04, 00:30:09, 00:30:11] [DtiKujg-gfc; Eric: use case 2, custom audits, line 144]
+- tool: Grok Build in the CLI did the audit work and Grok Bot orchestrated it [00:30:14, 00:30:16] [DtiKujg-gfc; Eric: use case 2, custom audits, line 145]
+- claim (explanation): Hlib Storchak says: Go-to-market is the whole system a B2B company uses to find, reach and win clients, and is neither marketing nor only sales. It spans choosing targets, getting in front of them, closing them and sometimes retaining them. [00:30, 00:59] [dWLu_pxswo8; Position, line 13]
+- claim (explanation): Hlib Storchak says: The main goal of go-to-market is bringing in new clients. [00:59] [dWLu_pxswo8; Position, line 16]
+- claim (explanation): Hlib Storchak says: The GTM engineer's job is turning the company's client-winning approach into a system. [00:59] [dWLu_pxswo8; Position, line 17]
+- claim (opinion): Hlib Storchak says: SDRs and account executives on LinkedIn call themselves GTM, which he says is not quite right. [01:21] [dWLu_pxswo8; GTM engineer versus account executive, line 34]
+- claim (explanation): Hlib Storchak says: The account executive works front of house, taking calls, running demos and closing deals inside a pipeline built by someone else. The GTM engineer works on the back end and runs the whole go-to-market system, finding the core accounts, connecting the tools and building a machine that produces pipeline on autopilot over time, so the account executive works the pipeline while the GTM engineer builds what produces it. [01:21, 01:46] [dWLu_pxswo8; GTM engineer versus account executive, line 35]
+- claim (opinion): Hlib Storchak says: One GTM engineer can source pipeline for a whole sales team, supplying 6 to 10 salespeople or an entire SMB sales department. [01:46, 02:14] [dWLu_pxswo8; Why it is high leverage, line 42]
+- claim (explanation): Hlib Storchak says: As a sales team grows, more GTM engineers are needed to support it. [02:14] [dWLu_pxswo8; Why it is high leverage, line 44]
+- claim (explanation): Hlib Storchak says: Companies used to rely on many SDRs and BDRs; now one GTM engineer can cover much of that work. [02:43] [dWLu_pxswo8; Why it is high leverage, line 46]
+- claim (explanation): Hlib Storchak says: He believes the term GTM engineer did not exist before 2023 and credits someone at Clay he names as Yash (name not checked) with coining it. [03:09] [dWLu_pxswo8; Demand and market figures, line 49]
+- claim (advice): Hlib Storchak says: A GTM engineer needs both a sales side and a technical side; most people have only one, which is why their results are inconsistent. [04:05] [dWLu_pxswo8; Skill stack, line 60]
+- claim (advice): Hlib Storchak says: A GTM engineer also needs the sales skills an account executive should know: how to sell and what to sell, the ideal customer profile, offers and why people buy, handling objections, and value propositions. [04:05, 04:30] [dWLu_pxswo8; Skill stack, line 61]
+- claim (advice): Hlib Storchak says: Technical skills a GTM engineer needs: building systems and connecting tools, finding good accounts and scoring them, enriching data at scale such as emails and phone numbers, and building agents and workflows so GTM work needs less human labour. [04:30, 04:57] [dWLu_pxswo8; Skill stack, line 70]
+- claim (prediction): Jai Toor says: Within a year, GTM engineering work will look almost nothing like it does now. [00:00, 00:14] [dvSdi86fa9A; Position, line 11]
+- claim (opinion): Jai Toor says: The change in GTM engineering is good news because new ways to win were technically impossible eight months ago. [00:14] [dvSdi86fa9A; Position, line 13]
+- claim (prediction): Jai Toor says: People who work in Clay, n8n, Python, SQL or CRMs, or who keep building outbound systems, will see their job change. [00:55] [dvSdi86fa9A; Position, line 18]
+- claim (opinion): Jai Toor says: The edge in GTM engineering is no longer skill with one GTM tool, and a great GTM engineer is no longer the one who knows how every tool works. The new edge is stating outcome, constraints, data and judgment calls clearly enough for an agent to build on. [01:36, 01:59, 06:27] [dvSdi86fa9A; Position, line 19]
+- claim (prediction): Jai Toor says: The winners will be systems thinkers who define their GTM logic clearly, not teams with the most tools or budget. [12:06] [dvSdi86fa9A; Position, line 21]
+- claim (opinion): Jai Toor says: Most GTM teams already do work that was unimaginable a few years ago. [01:59] [dvSdi86fa9A; Problem: logic spread across tools, line 38]
+- claim (prediction): Jai Toor says: A top GTM engineer will look more like a traditional software engineer. [06:27] [dvSdi86fa9A; The GTM engineer role, line 92]
+- claim (advice): Jai Toor says: GTM engineers must understand the customer, the market and how sales and revenue teams are structured, and grasp the general principles and key concepts of what they aim to achieve. [06:27] [dvSdi86fa9A; The GTM engineer role, line 93]
+- claim (advice): Jai Toor says: A GTM engineer's main focus is when a human steps in and what must be defined upfront. [06:27] [dvSdi86fa9A; The GTM engineer role, line 95]
+- claim (opinion): Jai Toor says: A typical software engineer may code better but miss what makes a good GTM system, due to operational complexity. [06:27, 06:57] [dvSdi86fa9A; The GTM engineer role, line 96]
+- claim (prediction): Jai Toor says: The GTM engineer role will get more technical and also more operationally relevant. [06:57] [dvSdi86fa9A; The GTM engineer role, line 97]
+- claim (prediction): Jai Toor says: GTM engineering and RevOps are merging, with both getting more technical. [06:57] [dvSdi86fa9A; The GTM engineer role, line 98]
+- claim (opinion): Jai Toor says: Knowledge is freely available everywhere. [10:39] [dvSdi86fa9A; Why it changes now, line 132]
+- claim (prediction): Jai Toor says: Fuzzy parts stay and matter more: defining the ICP, a qualified account, a buying signal and customer relationships. [11:35] [dvSdi86fa9A; Why it changes now, line 142]
+- claim (opinion): Jai Toor says: Defining the fuzzy parts should not take hundreds of hours of spreadsheet work. [11:55] [dvSdi86fa9A; Why it changes now, line 143]
 
 ## Offer testing
 
@@ -992,25 +1104,38 @@ Items:
 - claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
 - claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
 
-## Buying signals
+## Automated experimentation
 
 Sources: 3
-Also called: intent signals
+Also called: auto research, autonomous campaign testing
 
 Links:
-- comes before: Account scoring. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
-- is part of: Account scoring. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- shapes: Account scoring. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+- is done with: AI assistants in outbound. Claude Code runs the auto research loop repeatedly on its own. [RLHzU2_Xl5g; Use 4: auto research, line 90]
+- shapes: Cold email copy. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
+- is done with: Email sequencers. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
+- shapes: List building. Auto research changes the lead list as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
 
 Items:
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Signals state, web visitors, recent hires, web scraping and any other signals feed in. [03:18, 03:20, 03:22] [xcmKswWJSY0; The account states, line 61]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Domain state, signals become a company domain. [03:24] [xcmKswWJSY0; The account states, line 62]
-- claim (product): Tim Yakubson says: Apollo's prospecting signals area covers scores, website visitors and lookalikes, all newly launched. [01:36, 01:41] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 25]
-- claim (explanation): Tim Yakubson says: A job change filter helps because new hires may be more open to tools that help them ramp up. [11:20, 11:27] [9ZgJyU9OCx0; Part 2: people and company lists, line 74]
-- claim (advice): Tim Yakubson says: Job postings show priorities, such as hiring compliance managers suggesting compliance matters; mention the opening in outreach. [12:42, 12:50] [9ZgJyU9OCx0; Part 2: people and company lists, line 81]
-- claim (product): Tim Yakubson says: Apollo's signals filter offers thousands of custom people or company signals, and its news filter covers acquisitions, expansions, new offerings and investments. [12:59, 13:04, 13:48, 13:51] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 2: people and company lists, line 82]
-- claim (product): Tim Yakubson says: Apollo's website visitors feature captures contact details of site visitors who never fill a form. [29:58, 30:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 161]
-- claim (advice): Tim Yakubson says: Set up Apollo website visitors via Inbound, Website visitors, Add website, paste the domain (his example is unlockclay.com), Save, then paste one Apollo code snippet onto the site; visitors then appear in the Website visitors tab. [30:12, 30:18, 30:23, 30:28, 30:39, 30:44, 30:52] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 162]
+- claim (opinion): Eric Nowoslawski says: His fourth use of Claude Code is auto research, a new category of lead generation research that he calls the most important of the four, the most game-changing part of Claude Code and the biggest change to lead generation in a long time. [00:00:36, 00:00:43, 00:08:44, 00:08:57, 00:11:38] [RLHzU2_Xl5g; Position, line 16]
+- tool: Auto research is a repository by Andrej Karpathy, whom he says many see as a top AI researcher. [00:08:59, 00:09:02, 00:09:04] [RLHzU2_Xl5g; Use 4: auto research, line 89]
+- claim (explanation): Eric Nowoslawski says: He calls the auto research idea simple; the gain is Claude Code running it repeatedly on its own. [00:09:08, 00:09:12, 00:09:15] [RLHzU2_Xl5g; Use 4: auto research, line 90]
+- claim (explanation): Eric Nowoslawski says: The only input auto research needs is context up front on your business or an experiment, such as do not give services away free, plus rules on allowed experiments and one number to optimise, such as positive response rate or reply rate. [00:09:20, 00:09:25, 00:09:30, 00:10:12, 00:10:16, 00:10:18] [RLHzU2_Xl5g; Use 4: auto research, line 91]
+- claim (product): Eric Nowoslawski says: Outside cold email, auto research could optimise something like Google Ads bidding. [00:09:34, 00:09:36] [RLHzU2_Xl5g; Use 4: auto research, line 92]
+- claim (product): Eric Nowoslawski says: Auto research connects to the sending tool, such as Smartlead or Instantly, changes the copy and the lead list, and keeps running experiments without you, improving the result over time. [00:09:43, 00:09:48, 00:09:50, 00:10:20, 00:10:22, 00:10:24, 00:10:26] [RLHzU2_Xl5g; Use 4: auto research, line 93]
+- claim (explanation): Eric Nowoslawski says: He says auto research works for marketing because marketing is really just testing under a fancier name. [00:10:05, 00:10:07] [RLHzU2_Xl5g; Use 4: auto research, line 94]
+- claim (method): Eric Nowoslawski says: His agency created an offer campaign loop version of auto research, kept in their repository and visualised on screen. [00:10:30, 00:10:33, 00:10:35] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 98]
+- claim (method): Eric Nowoslawski says: For each customer his agency gives auto research the allowed experiment boundaries, allowed offers and the target audience. [00:10:44, 00:10:48, 00:10:51] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 99]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 1: pull recent results from the campaigns auto research is pointed at. [00:10:40, 00:10:42] [RLHzU2_Xl5g; Offer campaign loop, line 102]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 2: judge the latest experiment, such as yesterday's, as better or worse than baseline. [00:10:55, 00:10:57, 00:10:58] [RLHzU2_Xl5g; Offer campaign loop, line 103]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 3: reread the context file to choose new allowed experiments. [00:10:59, 00:11:01, 00:11:03] [RLHzU2_Xl5g; Offer campaign loop, line 104]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 4: change the list filter and the copy. [00:11:04, 00:11:06] [RLHzU2_Xl5g; Offer campaign loop, line 105]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 5: relaunch the campaigns autonomously. [00:11:08, 00:11:10] [RLHzU2_Xl5g; Offer campaign loop, line 106]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 6: store the new experiment so the best list filter and copy are learned over repeated rounds. [00:11:10, 00:11:16, 00:11:20] [RLHzU2_Xl5g; Offer campaign loop, line 107]
+- claim (result): Eric Nowoslawski says: His agency has installed auto research for two of their enterprise customers. [00:11:23, 00:11:27] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 109]
+- claim (method): Eric Nowoslawski says: His agency gives 10 percent of each customer's total volume to auto research. [00:11:29, 00:11:31] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 110]
+- claim (result): Eric Nowoslawski says: For one customer, auto research is starting to beat human-written campaigns. [00:11:33, 00:11:34] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 111]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
+- claim (opinion): Jai Toor says: Testing and evaluation costs are falling toward zero. [10:39] [dvSdi86fa9A; Why it changes now, line 135]
 
 ## Cold email versus cold calling and ads
 
@@ -1041,47 +1166,6 @@ Items:
 - claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
 - claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
 
-## GTM engineering
-
-Sources: 3
-Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits
-
-Links:
-- includes: Account scoring. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
-- includes: Data enrichment. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
-- includes: SEO content. He lists SEO among the work the GTM engineering term now covers. [paF4J941uqg; Position, line 22]
-- includes: Workflow automation. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
-
-Items:
-- claim (product): Cody Schneider says: Cody Schneider says Claude Code can run marketing, sales, customer experience and product work tied to growth [00:00, 00:07] [paF4J941uqg; Position, line 11]
-- claim (explanation): Cody Schneider says: Cody Schneider calls this work GTM engineering, short for go-to-market engineering [00:12, 00:14] [paF4J941uqg; Position, line 12]
-- example: Example of GTM engineering: Claude Code finds keywords, writes the blog post and publishes it [00:24, 00:26, 00:28, 00:30] [paF4J941uqg; Position, line 14]
-- example: Example of GTM engineering: Claude Code researches Facebook ad topics, makes the ads, publishes them and sorts weak from strong performers [00:31, 00:33, 00:36, 00:38, 00:40] [paF4J941uqg; Position, line 15]
-- claim (opinion): Cody Schneider says: Cody Schneider says what Claude Code does here is real work getting done, not a skill [00:42] [paF4J941uqg; Position, line 16]
-- claim (explanation): Cody Schneider says: Cody Schneider says the term GTM engineering first meant cold email and outreach work [01:39, 01:44] [paF4J941uqg; Position, line 20]
-- claim (explanation): Cody Schneider says: Cody Schneider says Clay (clay.com) first claimed the GTM engineer label [01:48, 01:50] [paF4J941uqg; Position, line 21]
-- claim (explanation): Cody Schneider says: Cody Schneider says GTM engineering now covers customer experience, product, paid ads, SEO and any go-to-market work built with AI [01:55, 02:01, 02:06] [paF4J941uqg; Position, line 22]
-- claim (explanation): Cody Schneider says: Cody Schneider says in GTM engineering you supply ideas, Claude Code does the middle work, meaning the keyboard and mouse tasks once done by hand, and you polish the result [02:25, 02:28, 02:32, 02:36] [paF4J941uqg; Position, line 23]
-- claim (advice): Cody Schneider says: Cody Schneider says the aim should always be to get Claude Code doing the work for you [02:44, 02:45, 02:47] [paF4J941uqg; Position, line 25]
-- claim (explanation): Cody Schneider says: Cody Schneider says your role becomes conductor and curator of the agents' actions [06:50, 06:52] [paF4J941uqg; Position, line 27]
-- claim (opinion): Cody Schneider says: Cody Schneider says anyone in a growth role who thinks AI will not change their job is fooling themselves [09:46, 09:52] [paF4J941uqg; Position, line 29]
-- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: GTM engineering is not only campaign plumbing; it also includes building custom audits [00:29:27, 00:29:43] [DtiKujg-gfc; Eric: use case 2, custom audits, line 142]
-- example: For an accessibility and ADA compliance client they built 5,000 custom pages, each a full accessibility audit of a website [00:29:51, 00:29:56, 00:30:01] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 2, custom audits, line 143]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each audit page lists the problems, screenshots where they are and shows how to fix the code [00:30:04, 00:30:09, 00:30:11] [DtiKujg-gfc; Eric: use case 2, custom audits, line 144]
-- tool: Grok Build in the CLI did the audit work and Grok Bot orchestrated it [00:30:14, 00:30:16] [DtiKujg-gfc; Eric: use case 2, custom audits, line 145]
-- claim (explanation): Hlib Storchak says: Go-to-market is the whole system a B2B company uses to find, reach and win clients, and is neither marketing nor only sales. It spans choosing targets, getting in front of them, closing them and sometimes retaining them. [00:30, 00:59] [dWLu_pxswo8; Position, line 13]
-- claim (explanation): Hlib Storchak says: The main goal of go-to-market is bringing in new clients. [00:59] [dWLu_pxswo8; Position, line 16]
-- claim (explanation): Hlib Storchak says: The GTM engineer's job is turning the company's client-winning approach into a system. [00:59] [dWLu_pxswo8; Position, line 17]
-- claim (opinion): Hlib Storchak says: SDRs and account executives on LinkedIn call themselves GTM, which he says is not quite right. [01:21] [dWLu_pxswo8; GTM engineer versus account executive, line 34]
-- claim (explanation): Hlib Storchak says: The account executive works front of house, taking calls, running demos and closing deals inside a pipeline built by someone else. The GTM engineer works on the back end and runs the whole go-to-market system, finding the core accounts, connecting the tools and building a machine that produces pipeline on autopilot over time, so the account executive works the pipeline while the GTM engineer builds what produces it. [01:21, 01:46] [dWLu_pxswo8; GTM engineer versus account executive, line 35]
-- claim (opinion): Hlib Storchak says: One GTM engineer can source pipeline for a whole sales team, supplying 6 to 10 salespeople or an entire SMB sales department. [01:46, 02:14] [dWLu_pxswo8; Why it is high leverage, line 42]
-- claim (explanation): Hlib Storchak says: As a sales team grows, more GTM engineers are needed to support it. [02:14] [dWLu_pxswo8; Why it is high leverage, line 44]
-- claim (explanation): Hlib Storchak says: Companies used to rely on many SDRs and BDRs; now one GTM engineer can cover much of that work. [02:43] [dWLu_pxswo8; Why it is high leverage, line 46]
-- claim (explanation): Hlib Storchak says: He believes the term GTM engineer did not exist before 2023 and credits someone at Clay he names as Yash (name not checked) with coining it. [03:09] [dWLu_pxswo8; Demand and market figures, line 49]
-- claim (advice): Hlib Storchak says: A GTM engineer needs both a sales side and a technical side; most people have only one, which is why their results are inconsistent. [04:05] [dWLu_pxswo8; Skill stack, line 60]
-- claim (advice): Hlib Storchak says: A GTM engineer also needs the sales skills an account executive should know: how to sell and what to sell, the ideal customer profile, offers and why people buy, handling objections, and value propositions. [04:05, 04:30] [dWLu_pxswo8; Skill stack, line 61]
-- claim (advice): Hlib Storchak says: Technical skills a GTM engineer needs: building systems and connecting tools, finding good accounts and scoring them, enriching data at scale such as emails and phone numbers, and building agents and workflows so GTM work needs less human labour. [04:30, 04:57] [dWLu_pxswo8; Skill stack, line 70]
-
 ## Is cold email dead
 
 Sources: 3
@@ -1099,6 +1183,63 @@ Items:
 - claim (explanation): Austin Schneider says: He dates the old high-volume cold email method to 2022 and 2023. It sent 10,000 emails a month, used light personalization such as job title, ran a seven-step sequence with many follow-ups, and scaled sending as fast as possible. [00:29] [h8u840Wm-BI; Why the old way stopped working, line 23]
 - claim (explanation): Austin Schneider says: Recipients of cold email are growing more aware, and CEOs get hundreds of emails a day. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 33]
 - claim (advice): Austin Schneider says: Cold email senders must adapt to both the technical changes and the market. [02:06, 02:19] [h8u840Wm-BI; Why the old way stopped working, line 37]
+
+## Outbound system architecture
+
+Sources: 3
+Also called: GTM as code, outbound state machine, modular GTM code, versioning and rollback, Outbound iteration and testing
+
+Links:
+- is done with: AI assistants in outbound. Claude and Deepline built the outbound system from his whiteboard spec. [xcmKswWJSY0; How it was built, line 46]
+- is done with: AI assistants in outbound. Agents write and run the code that builds GTM systems. [dvSdi86fa9A; Why it changes now, line 134]
+- is set against: Workflow automation. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
+
+Items:
+- claim (advice): Tom Bonagura (audience members ask questions) says: GTM systems should all be built as modular code, and modularity is the most important part of a code engine for outbound or other GTM work. Modularity is why he chose code over a no-code canvas. [00:09, 00:11, 05:57, 05:59, 06:01, 06:16, 06:18] [xcmKswWJSY0; Position, line 13]
+- claim (advice): Tom Bonagura (audience members ask questions) says: His hypothesis is that outbound should run like a state machine, treated as a real engineering project, not no-code tools held together by prayer. His company bet on the state machine approach alongside him. [00:55, 00:57, 00:59, 01:01, 01:03, 01:04, 01:06] [xcmKswWJSY0; Position, line 14]
+- claim (method): Tom Bonagura (audience members ask questions) says: His GTM theory is quick iterations with slow final decisions. [06:27, 06:34, 06:37] [xcmKswWJSY0; Position, line 21]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: Most teams run no-code tables such as Zapier and Clay, joined by hand. [00:17, 00:19, 00:21] [xcmKswWJSY0; The problem with no-code, line 24]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, single providers get linked through columns or nodes that may not work together. [00:22, 00:25, 00:27] [xcmKswWJSY0; The problem with no-code, line 25]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, a single small edit can break three other parts of the system. [00:30, 00:31, 05:14] [xcmKswWJSY0; The problem with no-code, line 26]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, a failed step often fails silently, with no Slack alert: in Clay-like tools, a flag or error in a cell often just stops the row, and most people using such tools have no alert telling them something went wrong. [00:31, 00:33, 00:35, 04:51, 04:53, 04:55, 04:58, 04:59, 05:01] [xcmKswWJSY0; The problem with no-code, line 27]
+- claim (method): Tom Bonagura (audience members ask questions) says: He built outbound with no-code tools for a while and it worked. [00:37, 00:39] [xcmKswWJSY0; The problem with no-code, line 28]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: He was not proud of his earlier no-code setup, because it was not modular and was not built to report breakage. [00:39, 00:42, 00:43] [xcmKswWJSY0; The problem with no-code, line 29]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: A state machine is like a package that is placed, shipped or delivered: the package always sits in exactly one state, never in two states or in none. [01:41, 01:45, 01:47, 01:49, 01:51] [xcmKswWJSY0; What a state machine is, line 33]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, a package does not vanish when something goes wrong; a package that hits a problem is held with a reason, you are told it is delayed, and it is rechecked constantly. [01:53, 01:55, 01:56, 01:57, 01:59] [xcmKswWJSY0; What a state machine is, line 36]
+- claim (advice): Tom Bonagura (audience members ask questions) says: Treat every account in the pipeline the way a state machine treats a package. [02:02, 02:03, 02:05] [xcmKswWJSY0; What a state machine is, line 39]
+- claim (method): Tom Bonagura (audience members ask questions) says: He set out to act like a systems architect when building outbound, taking a team from Toronto into a basement for about 5 hours of whiteboarding. They mapped table schemas, the pipeline with the scraper, deduplication and the scoring logic. [02:07, 02:09, 02:11, 02:13, 02:15, 02:18, 02:21, 02:23] [xcmKswWJSY0; How it was built, line 42]
+- tool: Deepline builds each step of the outbound system as a play, creates the Postgres tables for the system and wires them through one central orchestration play. It makes each part modular, swappable and versioned. [02:53, 02:55, 02:57, 02:59, 03:02, 03:03] Sells: Deepline (own-offer). [xcmKswWJSY0; How it was built, line 51]
+- claim (method): Tom Bonagura (audience members ask questions) says: Each block is both a state and the script that moves records to the next state. [03:09, 03:12, 03:16] [xcmKswWJSY0; The account states, line 57]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, data is explicit with no hidden flags, no hidden Salesforce field errors or dead Clay cells, and everything in the system can be pointed to and explained. [04:46, 04:49, 04:51, 05:46, 05:47, 05:48, 05:51, 05:53] [xcmKswWJSY0; Why a state machine, line 75]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, each state is named and carries a reason, so he knows every reason a company did not reach the scoring state. [05:04, 05:06, 05:08, 05:10, 05:12] [xcmKswWJSY0; Why a state machine, line 78]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, swapping one stage breaks nothing else; for example, the scoring algorithm can be replaced while triage and contact finding stay intact. [05:20, 05:21, 05:24, 05:26, 05:27, 05:30] [xcmKswWJSY0; Why a state machine, line 80]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In spreadsheet-style tools, a stopped record is easy to forget, while in a state machine, a stopped record is held and rechecked automatically. [05:35, 05:37, 05:41, 05:43] [xcmKswWJSY0; Why a state machine, line 82]
+- claim (method): Tom Bonagura (audience members ask questions) says: One router serves as the orchestration play that calls the other parts: the Salesforce eligibility check, triage, full scoring and contact search. [06:03, 06:06, 06:08, 06:09, 06:12, 06:13] [xcmKswWJSY0; Modularity, line 89]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: A new version of any stage can go straight to live traffic, and a wrong version is reverted instantly. [06:21, 06:23, 06:25, 06:26] [xcmKswWJSY0; Modularity, line 92]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: Drag-and-drop workflows have no diffs, no rollbacks and no way back to yesterday, so returning to the last working state is always hard; his code setup avoids this rollback problem. [06:40, 06:41, 06:43, 06:46, 06:47, 06:49] [xcmKswWJSY0; Modularity, line 94]
+- claim (method): Tom Bonagura (audience members ask questions) says: His outbound system is modular and still growing. [06:53, 06:56] [xcmKswWJSY0; Where it stands, line 99]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: He is confident in the input system, enrichment, scoring and prospecting. [06:56, 06:58, 07:01] [xcmKswWJSY0; Where it stands, line 100]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: What keeps changing in his system is everything upstream. [07:01, 07:03, 07:05] [xcmKswWJSY0; Where it stands, line 101]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the outreach sequence steps and copy are versioned. [07:27, 07:39, 07:42] [xcmKswWJSY0; Questions, line 106]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: The main benefit of the system is how fast he can iterate, including swapping providers. [08:17, 08:19, 08:22] [xcmKswWJSY0; Questions, line 111]
+- example: One test changed the ad signal from counting the assets in an advertiser's ads to comparing 6 months ago with today. [08:33, 08:34, 08:38] [xcmKswWJSY0; Questions, line 113]
+- claim (method): Tom Bonagura (audience members ask questions) says: His test method is to move fast, push a change live, run it a week, and revert if the rate drops or anything goes wrong within the week. [08:40, 08:43, 08:44, 09:18, 09:20, 09:21] [xcmKswWJSY0; Questions, line 114]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked about deterministic plays for evals and how each step of each module is evaluated. [08:48, 08:51, 08:53] [xcmKswWJSY0; Questions, line 115]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: He admits his evaluation of each step is somewhat naive. [08:57, 08:59] [xcmKswWJSY0; Questions, line 116]
+- claim (method): Hlib Storchak says: Build the outbound system once, feed it new data and leads daily, and it books calls for sales every day. [02:14, 02:43] [dWLu_pxswo8; Why it is high leverage, line 45]
+- claim (explanation): Jai Toor says: GTM logic used to sit in tools, prompts, spreadsheets and people's heads; now it can sit in code, where anyone can inspect, share and test it. Agents can then test, evaluate, copy and improve it because the rules are no longer locked in a UI, a person or a tool config, and agents are not good at using tool configurations. [00:55, 01:36] [dvSdi86fa9A; Position, line 16]
+- claim (explanation): Jai Toor says: The problem is that GTM logic is usually trapped across many data tools and workflows: a Clay table or workflow, a script, n8n, an LLM prompt, a CRM rule or someone's head. Asked whether it can be reused for inbound or outbound, the usual answer is maybe, and asked what changed since the last campaign, someone must reverse engineer the logs. [02:12] [dvSdi86fa9A; Problem: logic spread across tools, line 39]
+- claim (explanation): Jai Toor says: Logic spread across tools holds up for ad hoc testing but fails when making systems production-ready and repeatable on real accounts, prospects, data and routing. Production GTM systems need reliability, review and constant monitoring, which is hard when data sits in every system. [02:12, 02:41] [dvSdi86fa9A; Problem: logic spread across tools, line 43]
+- claim (explanation): Jai Toor says: Qualitative ICP rules can now become context, and the systems around that context can be code. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 53]
+- claim (explanation): Jai Toor says: Agent-run GTM logic in code now runs across the whole funnel. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 55]
+- claim (advice): Jai Toor says: Define what good looks like first, then work back to what was built by hand before. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 56]
+- claim (opinion): Jai Toor says: Before, the GTM system lived in the workflow UI; with everything in code, the table, prompt or workflow is no longer the part worth owning. [04:06] [dvSdi86fa9A; Problem: logic spread across tools, line 57]
+- claim (explanation): Jai Toor says: GTM is shifting from one-off workflows to full systems with shared infrastructure, definitions and reusable code. [09:41, 10:10] [dvSdi86fa9A; Why it changes now, line 128]
+- claim (prediction): Jai Toor says: GTM is now moving to a more standard approach, with parallels to Terraform in DevOps and dbt in data engineering, which gave a common language for solvable but hard-to-port, custom-built work across companies and teams. [10:10] [dvSdi86fa9A; Why it changes now, line 129]
+- claim (advice): Jai Toor says: Once GTM work is in code, focus on defining good and let the system keep improving. [11:05] [dvSdi86fa9A; Why it changes now, line 139]
+- claim (explanation): Jai Toor says: Logic once gathered from outbound tools, CRMs and data providers becomes explainable, observable infrastructure. [11:05, 11:35] [dvSdi86fa9A; Why it changes now, line 140]
+- claim (opinion): Jai Toor says: All of the GTM logic can be expressed in code. [11:35] [dvSdi86fa9A; Why it changes now, line 141]
+- claim (opinion): Jai Toor says: Judgment can become rules, examples, constraints, evaluations and review gates, and the value lies in turning it into rules and checks because that allows testable systems. [11:55, 12:06] [dvSdi86fa9A; Why it changes now, line 144]
 
 ## Pain research
 
@@ -1160,37 +1301,38 @@ Items:
 - claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
 - tool: Replies land in Instantly's Unibox, where they can be answered and leads organized (name not checked). [14:06, 14:16] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 152]
 
-## Automated experimentation
+## Workflow automation
 
-Sources: 2
-Also called: auto research, autonomous campaign testing
+Sources: 3
+Also called: workflows, tool integrations, Zapier
 
 Links:
-- is done with: AI assistants in outbound. Claude Code runs the auto research loop repeatedly on its own. [RLHzU2_Xl5g; Use 4: auto research, line 90]
-- shapes: Cold email copy. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
-- is done with: Email sequencers. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
-- shapes: List building. Auto research changes the lead list as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
+- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
+- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
 
 Items:
-- claim (opinion): Eric Nowoslawski says: His fourth use of Claude Code is auto research, a new category of lead generation research that he calls the most important of the four, the most game-changing part of Claude Code and the biggest change to lead generation in a long time. [00:00:36, 00:00:43, 00:08:44, 00:08:57, 00:11:38] [RLHzU2_Xl5g; Position, line 16]
-- tool: Auto research is a repository by Andrej Karpathy, whom he says many see as a top AI researcher. [00:08:59, 00:09:02, 00:09:04] [RLHzU2_Xl5g; Use 4: auto research, line 89]
-- claim (explanation): Eric Nowoslawski says: He calls the auto research idea simple; the gain is Claude Code running it repeatedly on its own. [00:09:08, 00:09:12, 00:09:15] [RLHzU2_Xl5g; Use 4: auto research, line 90]
-- claim (explanation): Eric Nowoslawski says: The only input auto research needs is context up front on your business or an experiment, such as do not give services away free, plus rules on allowed experiments and one number to optimise, such as positive response rate or reply rate. [00:09:20, 00:09:25, 00:09:30, 00:10:12, 00:10:16, 00:10:18] [RLHzU2_Xl5g; Use 4: auto research, line 91]
-- claim (product): Eric Nowoslawski says: Outside cold email, auto research could optimise something like Google Ads bidding. [00:09:34, 00:09:36] [RLHzU2_Xl5g; Use 4: auto research, line 92]
-- claim (product): Eric Nowoslawski says: Auto research connects to the sending tool, such as Smartlead or Instantly, changes the copy and the lead list, and keeps running experiments without you, improving the result over time. [00:09:43, 00:09:48, 00:09:50, 00:10:20, 00:10:22, 00:10:24, 00:10:26] [RLHzU2_Xl5g; Use 4: auto research, line 93]
-- claim (explanation): Eric Nowoslawski says: He says auto research works for marketing because marketing is really just testing under a fancier name. [00:10:05, 00:10:07] [RLHzU2_Xl5g; Use 4: auto research, line 94]
-- claim (method): Eric Nowoslawski says: His agency created an offer campaign loop version of auto research, kept in their repository and visualised on screen. [00:10:30, 00:10:33, 00:10:35] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 98]
-- claim (method): Eric Nowoslawski says: For each customer his agency gives auto research the allowed experiment boundaries, allowed offers and the target audience. [00:10:44, 00:10:48, 00:10:51] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 99]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 1: pull recent results from the campaigns auto research is pointed at. [00:10:40, 00:10:42] [RLHzU2_Xl5g; Offer campaign loop, line 102]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 2: judge the latest experiment, such as yesterday's, as better or worse than baseline. [00:10:55, 00:10:57, 00:10:58] [RLHzU2_Xl5g; Offer campaign loop, line 103]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 3: reread the context file to choose new allowed experiments. [00:10:59, 00:11:01, 00:11:03] [RLHzU2_Xl5g; Offer campaign loop, line 104]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 4: change the list filter and the copy. [00:11:04, 00:11:06] [RLHzU2_Xl5g; Offer campaign loop, line 105]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 5: relaunch the campaigns autonomously. [00:11:08, 00:11:10] [RLHzU2_Xl5g; Offer campaign loop, line 106]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 6: store the new experiment so the best list filter and copy are learned over repeated rounds. [00:11:10, 00:11:16, 00:11:20] [RLHzU2_Xl5g; Offer campaign loop, line 107]
-- claim (result): Eric Nowoslawski says: His agency has installed auto research for two of their enterprise customers. [00:11:23, 00:11:27] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 109]
-- claim (method): Eric Nowoslawski says: His agency gives 10 percent of each customer's total volume to auto research. [00:11:29, 00:11:31] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 110]
-- claim (result): Eric Nowoslawski says: For one customer, auto research is starting to beat human-written campaigns. [00:11:33, 00:11:34] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 111]
-- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
+- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
+- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
+- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
+- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
+- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
+- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
+- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
+- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
+
+## AI and jobs
+
+Sources: 2
+Also called: job replacement, headcount
+
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
+- claim (opinion): Jai Toor says: Repeating manual work now looks absurdly costly. [10:39] [dvSdi86fa9A; Why it changes now, line 136]
+- claim (opinion): Jai Toor says: Most business work turns out to be small, messy tasks repeated for pay; repeated GTM tasks include researching an account, spotting a signal, cleaning a list or CSV, qualifying a lead and routing a record, then doing it all again next week. [10:39, 11:05] [dvSdi86fa9A; Why it changes now, line 137]
 
 ## Cold calling
 
@@ -1258,48 +1400,6 @@ Also called: hiring, interviewing, getting hired, compensation, job demand, job 
 - claim (advice): Hlib Storchak says: Agree the scope of a GTM engineer role before signing the contract, so the company does not ask for work outside it. [12:30] [dWLu_pxswo8; Scope, line 153]
 - claim (prediction): Hlib Storchak says: He expects viewers who follow his roadmap to land a well-paid GTM engineer role, make an impact and build a personal brand. [14:18] [dWLu_pxswo8; Side topics, line 160]
 
-## Outbound system architecture
-
-Sources: 2
-Also called: GTM as code, outbound state machine, modular GTM code, versioning and rollback, Outbound iteration and testing
-
-Links:
-- is done with: AI assistants in outbound. Claude and Deepline built the outbound system from his whiteboard spec. [xcmKswWJSY0; How it was built, line 46]
-
-Items:
-- claim (advice): Tom Bonagura (audience members ask questions) says: GTM systems should all be built as modular code, and modularity is the most important part of a code engine for outbound or other GTM work. Modularity is why he chose code over a no-code canvas. [00:09, 00:11, 05:57, 05:59, 06:01, 06:16, 06:18] [xcmKswWJSY0; Position, line 13]
-- claim (advice): Tom Bonagura (audience members ask questions) says: His hypothesis is that outbound should run like a state machine, treated as a real engineering project, not no-code tools held together by prayer. His company bet on the state machine approach alongside him. [00:55, 00:57, 00:59, 01:01, 01:03, 01:04, 01:06] [xcmKswWJSY0; Position, line 14]
-- claim (method): Tom Bonagura (audience members ask questions) says: His GTM theory is quick iterations with slow final decisions. [06:27, 06:34, 06:37] [xcmKswWJSY0; Position, line 21]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: Most teams run no-code tables such as Zapier and Clay, joined by hand. [00:17, 00:19, 00:21] [xcmKswWJSY0; The problem with no-code, line 24]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, single providers get linked through columns or nodes that may not work together. [00:22, 00:25, 00:27] [xcmKswWJSY0; The problem with no-code, line 25]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, a single small edit can break three other parts of the system. [00:30, 00:31, 05:14] [xcmKswWJSY0; The problem with no-code, line 26]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, a failed step often fails silently, with no Slack alert: in Clay-like tools, a flag or error in a cell often just stops the row, and most people using such tools have no alert telling them something went wrong. [00:31, 00:33, 00:35, 04:51, 04:53, 04:55, 04:58, 04:59, 05:01] [xcmKswWJSY0; The problem with no-code, line 27]
-- claim (method): Tom Bonagura (audience members ask questions) says: He built outbound with no-code tools for a while and it worked. [00:37, 00:39] [xcmKswWJSY0; The problem with no-code, line 28]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: He was not proud of his earlier no-code setup, because it was not modular and was not built to report breakage. [00:39, 00:42, 00:43] [xcmKswWJSY0; The problem with no-code, line 29]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: A state machine is like a package that is placed, shipped or delivered: the package always sits in exactly one state, never in two states or in none. [01:41, 01:45, 01:47, 01:49, 01:51] [xcmKswWJSY0; What a state machine is, line 33]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, a package does not vanish when something goes wrong; a package that hits a problem is held with a reason, you are told it is delayed, and it is rechecked constantly. [01:53, 01:55, 01:56, 01:57, 01:59] [xcmKswWJSY0; What a state machine is, line 36]
-- claim (advice): Tom Bonagura (audience members ask questions) says: Treat every account in the pipeline the way a state machine treats a package. [02:02, 02:03, 02:05] [xcmKswWJSY0; What a state machine is, line 39]
-- claim (method): Tom Bonagura (audience members ask questions) says: He set out to act like a systems architect when building outbound, taking a team from Toronto into a basement for about 5 hours of whiteboarding. They mapped table schemas, the pipeline with the scraper, deduplication and the scoring logic. [02:07, 02:09, 02:11, 02:13, 02:15, 02:18, 02:21, 02:23] [xcmKswWJSY0; How it was built, line 42]
-- tool: Deepline builds each step of the outbound system as a play, creates the Postgres tables for the system and wires them through one central orchestration play. It makes each part modular, swappable and versioned. [02:53, 02:55, 02:57, 02:59, 03:02, 03:03] Sells: Deepline (own-offer). [xcmKswWJSY0; How it was built, line 51]
-- claim (method): Tom Bonagura (audience members ask questions) says: Each block is both a state and the script that moves records to the next state. [03:09, 03:12, 03:16] [xcmKswWJSY0; The account states, line 57]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, data is explicit with no hidden flags, no hidden Salesforce field errors or dead Clay cells, and everything in the system can be pointed to and explained. [04:46, 04:49, 04:51, 05:46, 05:47, 05:48, 05:51, 05:53] [xcmKswWJSY0; Why a state machine, line 75]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, each state is named and carries a reason, so he knows every reason a company did not reach the scoring state. [05:04, 05:06, 05:08, 05:10, 05:12] [xcmKswWJSY0; Why a state machine, line 78]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, swapping one stage breaks nothing else; for example, the scoring algorithm can be replaced while triage and contact finding stay intact. [05:20, 05:21, 05:24, 05:26, 05:27, 05:30] [xcmKswWJSY0; Why a state machine, line 80]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In spreadsheet-style tools, a stopped record is easy to forget, while in a state machine, a stopped record is held and rechecked automatically. [05:35, 05:37, 05:41, 05:43] [xcmKswWJSY0; Why a state machine, line 82]
-- claim (method): Tom Bonagura (audience members ask questions) says: One router serves as the orchestration play that calls the other parts: the Salesforce eligibility check, triage, full scoring and contact search. [06:03, 06:06, 06:08, 06:09, 06:12, 06:13] [xcmKswWJSY0; Modularity, line 89]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: A new version of any stage can go straight to live traffic, and a wrong version is reverted instantly. [06:21, 06:23, 06:25, 06:26] [xcmKswWJSY0; Modularity, line 92]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: Drag-and-drop workflows have no diffs, no rollbacks and no way back to yesterday, so returning to the last working state is always hard; his code setup avoids this rollback problem. [06:40, 06:41, 06:43, 06:46, 06:47, 06:49] [xcmKswWJSY0; Modularity, line 94]
-- claim (method): Tom Bonagura (audience members ask questions) says: His outbound system is modular and still growing. [06:53, 06:56] [xcmKswWJSY0; Where it stands, line 99]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: He is confident in the input system, enrichment, scoring and prospecting. [06:56, 06:58, 07:01] [xcmKswWJSY0; Where it stands, line 100]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: What keeps changing in his system is everything upstream. [07:01, 07:03, 07:05] [xcmKswWJSY0; Where it stands, line 101]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the outreach sequence steps and copy are versioned. [07:27, 07:39, 07:42] [xcmKswWJSY0; Questions, line 106]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: The main benefit of the system is how fast he can iterate, including swapping providers. [08:17, 08:19, 08:22] [xcmKswWJSY0; Questions, line 111]
-- example: One test changed the ad signal from counting the assets in an advertiser's ads to comparing 6 months ago with today. [08:33, 08:34, 08:38] [xcmKswWJSY0; Questions, line 113]
-- claim (method): Tom Bonagura (audience members ask questions) says: His test method is to move fast, push a change live, run it a week, and revert if the rate drops or anything goes wrong within the week. [08:40, 08:43, 08:44, 09:18, 09:20, 09:21] [xcmKswWJSY0; Questions, line 114]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked about deterministic plays for evals and how each step of each module is evaluated. [08:48, 08:51, 08:53] [xcmKswWJSY0; Questions, line 115]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: He admits his evaluation of each step is somewhat naive. [08:57, 08:59] [xcmKswWJSY0; Questions, line 116]
-- claim (method): Hlib Storchak says: Build the outbound system once, feed it new data and leads daily, and it books calls for sales every day. [02:14, 02:43] [dWLu_pxswo8; Why it is high leverage, line 45]
-
 ## Sales intelligence platforms
 
 Sources: 2
@@ -1314,23 +1414,6 @@ Items:
 - claim (product): Tim Yakubson says: Everything shown in the demo is on Apollo's $79 Professional plan. [02:38, 02:41] [9ZgJyU9OCx0; Position, line 17]
 - claim (product): Tim Yakubson says: He calls Apollo a 50 or $100 subscription. [35:05] [9ZgJyU9OCx0; Position, line 18]
 - claim (opinion): Tim Yakubson says: Using only one of Apollo's five areas leaves most of the subscription's value unused. [02:17, 02:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 19]
-
-## Workflow automation
-
-Sources: 2
-Also called: workflows, tool integrations, Zapier
-
-Links:
-- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
-
-Items:
-- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
-- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
-- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
-- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
-- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
-- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
-- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
 
 ## Account management
 
@@ -1347,18 +1430,6 @@ Items:
 - claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot can track Linear tickets and say when a customer's flagged bugs are fixed [00:15:04, 00:15:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 87]
 - claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The account plan in Notion updates itself after every call and can be changed through the bot, and Krista never edits it by hand; it holds stakeholders, agendas, usage, open Slack questions, risks and meeting logs [00:16:37, 00:16:40, 00:16:44, 00:17:01, 00:17:06, 00:17:09, 00:17:14, 00:17:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 89]
 - claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista shares the account plan internally, for example to prep a leader meeting the customer's CEO [00:17:26, 00:17:30] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 92]
-
-## AI and jobs
-
-Sources: 1
-Also called: job replacement, headcount
-
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
 
 ## Campaign monitoring
 
@@ -1490,6 +1561,22 @@ Also called: AI subscription costs, inference costs
 - claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
 - claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
 - claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
+
+## Ideal customer profile
+
+Sources: 1
+Also called: ICP, ICP definition
+
+Links:
+- includes: Buying signals. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
+
+Items:
+- claim (explanation): Jai Toor says: ICP enrichment and scoring is an example of logic spread across tools: outbound, inbound qualification, the CRM and the founder each define the ICP differently. Everyone thinks they mean the same customer, but the ICP rules differ. [02:41, 03:05] [dvSdi86fa9A; Problem: logic spread across tools, line 46]
+- claim (advice): Jai Toor says: Better to have one shared ICP system, or at least one place to see changes across systems, with the core rules in one place while segment or vertical adjustments are still allowed. [03:05, 03:33] [dvSdi86fa9A; Problem: logic spread across tools, line 49]
+- claim (explanation): Jai Toor says: The core ICP rule questions are what makes a good fit, what disqualifies and which signals count, and they are mostly qualitative and unstructured. [03:33, 03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 51]
+- claim (advice): Jai Toor says: Ask the agent to iterate until it recreates your wins and losses as an ICP definition. [05:46] [dvSdi86fa9A; Coding agents, line 86]
+- claim (advice): Jai Toor says: Ask the agent to send borderline accounts to you for feedback, which yields the ICP rules. [05:46, 06:14] [dvSdi86fa9A; Coding agents, line 87]
+- claim (explanation): Jai Toor says: You can declare any ICP, but reality may contradict it: a customer named HIPAA-compliant customers as their best fit, but the data showed lower win rates, longer sales cycles and lower ACVs for that group. He asked whether they really wanted HIPAA-compliant companies as the ICP, since more opportunity sat elsewhere. [09:11, 09:41] [dvSdi86fa9A; Signal audit, line 122]
 
 ## Launches and product messaging
 
@@ -1785,6 +1872,7 @@ Items:
 - RLHzU2_Xl5g: Claude Code Just Changed Lead Generation Forever (Tutorial + Use Cases), Eric Nowoslawski. https://www.youtube.com/watch?v=RLHzU2_Xl5g
 - Wnwr4UOdpjQ: What Great B2B Product Marketing Looks Like: Positioning, Launches & Metrics, Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland. https://www.youtube.com/watch?v=Wnwr4UOdpjQ
 - dWLu_pxswo8: How to Become a GTM Engineer in 2026 (Even With No Experience), Hlib Storchak. https://www.youtube.com/watch?v=dWLu_pxswo8
+- dvSdi86fa9A: GTM Engineering Is About to Change Forever (and nobody even realizes), Jai Toor. https://www.youtube.com/watch?v=dvSdi86fa9A
 - h8u840Wm-BI: The New Way of Cold Emailing in 2026, Austin Schneider. https://www.youtube.com/watch?v=h8u840Wm-BI
 - ko1iHUuk3vA: You Can Now Use Clay INSIDE Claude (Full Demo), Hlib Storchak. https://www.youtube.com/watch?v=ko1iHUuk3vA
 - paF4J941uqg: GTM Engineering with Claude Code Crash Course, Cody Schneider. https://www.youtube.com/watch?v=paF4J941uqg

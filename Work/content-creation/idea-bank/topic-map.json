@@ -379,6 +379,19 @@
      "where": "Side topics, line 159"
     }
    }
+  },
+  "dvSdi86fa9A": {
+   "title": "GTM Engineering Is About to Change Forever (and nobody even realizes)",
+   "speaker": "Jai Toor",
+   "file": "Work/condensed/gtm-engineering-is-about-to-change-forever-and.md",
+   "link": "https://www.youtube.com/watch?v=dvSdi86fa9A",
+   "interests": {
+    "Deepline": {
+     "kind": "own-offer",
+     "seen_in": "dvSdi86fa9A",
+     "where": "Side topics, line 149"
+    }
+   }
   }
  },
  "topics": {
@@ -5338,6 +5351,150 @@
      "quote": "connect the tools your company already has inside Claude Code",
      "where": "Tool stack, line 134",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Coding agents differ from the first wave of LLM tools: ChatGPT and text generation gave GTM teams email drafting, classifier workflows and web agents gave better research, and coding agents give code that builds systems around those earlier waves. Instead of summarising an account's qualification reasons, a coding agent builds a system that gathers data and qualifies the account end to end. [04:06, 04:35]",
+     "quote": "coding agents differ from the first wave",
+     "where": "Coding agents, line 61",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Coding agents write the code, pull data and run evaluations to check results, building a system that enriches, checks, explains and improves itself over time, replacing manual work. [04:35]",
+     "quote": "write the code, pull data and run evaluations",
+     "where": "Coding agents, line 70",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A common mistake is giving the agent a task and spelling out every step, which gives weak AI results; instead feed it many outcomes and examples of the target and let it iterate until it reproduces them exactly, working back to the goal. Stop asking agents for tasks; define good and let them design the system that repeats it, a pattern that also covers enriching a list and scoring leads and that he compares to coding agents in software development. [04:35, 05:04, 05:08, 05:37, 05:46, 06:14]",
+     "quote": "You can feed them many outcomes and examples",
+     "where": "Coding agents, line 71",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Instead of asking an agent to research an account, give it 10 hand-made research reports to recreate exactly from all available sources. [05:08]",
+     "quote": "10 hand-made research reports to recreate exactly",
+     "where": "Coding agents, line 78",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Instead of asking an agent to draft a follow-up email, give it your last 20 follow-ups to turn into a template that always produces them from the same conversation. [05:08, 05:37]",
+     "quote": "Your last 20 follow-ups, to turn into a template",
+     "where": "Coding agents, line 79",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Instead of asking an agent to find accounts like this, which mostly returns what you could have found yourself, give it a set of wins and losses with as many good and bad examples as possible, including losses so it learns what a bad account looks like. [05:46]",
+     "quote": "A set of wins and losses, with as many good",
+     "where": "Coding agents, line 80",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Coding agents are strong at code, SQL, data work and iteration. [07:14]",
+     "quote": "strong at code, SQL, data work and iteration",
+     "where": "The GTM engineer role, line 99",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Coding agents still require a goal, constraints, context and some check on whether they are heading right, so human judgment stays in agent-run GTM systems. [07:14]",
+     "quote": "require a goal, constraints, context and some check",
+     "where": "The GTM engineer role, line 100",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Before an agent run, the human defines the outcome and the quality bar. [07:28]",
+     "quote": "Define the outcome and the quality bar",
+     "where": "The GTM engineer role, line 105",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "After an agent run, the human reviews uncertainty, failures and edge cases and guides what the agent could not solve live. [07:28]",
+     "quote": "Review uncertainty, failures and edge cases",
+     "where": "The GTM engineer role, line 106",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "On new market lessons, the human updates the agent system and keeps it on course. [07:28]",
+     "quote": "Update the system and keep it on course",
+     "where": "The GTM engineer role, line 107",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The more autonomous the system, the more precise the spec must be, because vague input lets the agent fill gaps, likely wrongly. [07:28, 07:54]",
+     "quote": "the more precise the spec must be",
+     "where": "The GTM engineer role, line 109",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Bad agent output is a specification problem, not a model or harness problem: the system was never told what good meant. [07:54]",
+     "quote": "a specification problem, not a model or harness problem",
+     "where": "The GTM engineer role, line 111",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Agents can write and run code to build systems for once-hard tasks. [10:39]",
+     "quote": "Agents can write and run code to build systems",
+     "where": "Why it changes now, line 134",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Once judgment is codified, agents can run the system, test it, justify their solution and improve it. [12:06]",
+     "quote": "agents can run the system, test it, justify",
+     "where": "Why it changes now, line 146",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "He plugs another video showing his stack with the data layer running inside Claude Code, promising a running setup within minutes. [12:06, 12:35]",
+     "quote": "promising a running setup within minutes",
+     "where": "Side topics, line 151",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {
@@ -5568,6 +5725,15 @@
       "reason": "Claude and Deepline built the outbound system from his whiteboard spec.",
       "quote": "Claude and Deepline's infrastructure built it from there",
       "where": "How it was built, line 46"
+     },
+     {
+      "source": "dvSdi86fa9A",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "outbound system architecture",
+      "reason": "Agents write and run the code that builds GTM systems.",
+      "quote": "Agents can write and run code to build systems",
+      "where": "Why it changes now, line 134"
      }
     ],
     "account scoring": [
@@ -5605,7 +5771,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "EWSGECVxbCc",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "dvSdi86fa9A"
    ]
   },
   "pain research": {
@@ -7227,6 +7394,14 @@
      "quote": "some with referral links that support the channel",
      "where": "Side topics, line 159",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "tool",
+     "interest": "Deepline",
+     "text": "The channel is Deepline's, and the description sells Deepline for building GTM systems from Claude Code, Codex, Hermes agents or any app, with a quickstart link. [12:35]",
+     "quote": "the description sells Deepline for building GTM systems",
+     "where": "Side topics, line 149",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {},
@@ -7245,7 +7420,8 @@
     "F1U-YNM3zoA",
     "EWSGECVxbCc",
     "h8u840Wm-BI",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "dvSdi86fa9A"
    ]
   },
   "personalization": {
@@ -7716,6 +7892,15 @@
      "quote": "AI ideas for optimising marketing are better and faster than his own, but a human still checks each one",
      "where": "Position, line 23",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Testing and evaluation costs are falling toward zero. [10:39]",
+     "quote": "testing and evaluation costs are falling toward zero",
+     "where": "Why it changes now, line 135",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {
@@ -7766,7 +7951,8 @@
    },
    "sources": [
     "RLHzU2_Xl5g",
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "dvSdi86fa9A"
    ]
   },
   "speaker background": {
@@ -8221,6 +8407,32 @@
      "quote": "moved into GTM engineering just over a year ago",
      "where": "His own path, line 102",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "The talk is aimed at outbound teams, growth engineers, RevOps and anyone building systems to find, qualify and reach buyers. [00:00]",
+     "quote": "outbound teams, growth engineers, RevOps and anyone building",
+     "where": "Position, line 12",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Jai Toor has years in growth and data at Uber, Ferishop (name not checked) and Capchase, and felt the shift directly because he moved often between coding and go-to-market work. [00:14, 00:32]",
+     "quote": "years in growth and data at Uber",
+     "where": "Position, line 14",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "He links a skill for the signal audit in the video comments. [12:06]",
+     "quote": "links a skill for the signal audit",
+     "where": "Side topics, line 150",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {},
@@ -8236,7 +8448,8 @@
     "F1U-YNM3zoA",
     "EWSGECVxbCc",
     "h8u840Wm-BI",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "dvSdi86fa9A"
    ]
   },
   "data enrichment": {
@@ -8455,6 +8668,24 @@
      "quote": "most GTM agencies serving many clients do not use Clay",
      "where": "Tool stack, line 137",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "There is no best data provider; it depends on needs, vertical and customer base. [08:42]",
+     "quote": "His answer: none; it depends on needs, vertical",
+     "where": "Signal audit, line 117",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Internet data is now effectively free and easy to access. [10:39]",
+     "quote": "internet data is now effectively free and easy to access",
+     "where": "Why it changes now, line 133",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {
@@ -8496,6 +8727,15 @@
       "reason": "Data pulled by the provider plays is what the scoring play scores and tiers.",
       "quote": "One large scoring play takes all the data, scores and tiers it",
       "where": "The account states, line 69"
+     },
+     {
+      "source": "dvSdi86fa9A",
+      "type": "step-before",
+      "from": "data enrichment",
+      "to": "account scoring",
+      "reason": "In the typical build, accounts are enriched before they are qualified and classified.",
+      "quote": "enrich accounts, qualify and classify them, push results elsewhere",
+      "where": "Old way: piping data between tools, line 31"
      }
     ],
     "list building": [
@@ -8570,7 +8810,8 @@
     "DtiKujg-gfc",
     "F1U-YNM3zoA",
     "h8u840Wm-BI",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "dvSdi86fa9A"
    ]
   },
   "account research": {
@@ -9310,6 +9551,141 @@
      "quote": "Building systems and connecting tools",
      "where": "Skill stack, line 70",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Within a year, GTM engineering work will look almost nothing like it does now. [00:00, 00:14]",
+     "quote": "GTM engineering work will look almost nothing like",
+     "where": "Position, line 11",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The change in GTM engineering is good news because new ways to win were technically impossible eight months ago. [00:14]",
+     "quote": "new ways to win were technically impossible",
+     "where": "Position, line 13",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "People who work in Clay, n8n, Python, SQL or CRMs, or who keep building outbound systems, will see their job change. [00:55]",
+     "quote": "will see their job change",
+     "where": "Position, line 18",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The edge in GTM engineering is no longer skill with one GTM tool, and a great GTM engineer is no longer the one who knows how every tool works. The new edge is stating outcome, constraints, data and judgment calls clearly enough for an agent to build on. [01:36, 01:59, 06:27]",
+     "quote": "The edge is no longer skill with one GTM tool",
+     "where": "Position, line 19",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "The winners will be systems thinkers who define their GTM logic clearly, not teams with the most tools or budget. [12:06]",
+     "quote": "Winners will be systems thinkers who define their GTM logic",
+     "where": "Position, line 21",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most GTM teams already do work that was unimaginable a few years ago. [01:59]",
+     "quote": "most teams already do work that was unimaginable",
+     "where": "Problem: logic spread across tools, line 38",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "A top GTM engineer will look more like a traditional software engineer. [06:27]",
+     "quote": "will look more like a traditional software engineer",
+     "where": "The GTM engineer role, line 92",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "GTM engineers must understand the customer, the market and how sales and revenue teams are structured, and grasp the general principles and key concepts of what they aim to achieve. [06:27]",
+     "quote": "must understand the customer, the market and how sales",
+     "where": "The GTM engineer role, line 93",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A GTM engineer's main focus is when a human steps in and what must be defined upfront. [06:27]",
+     "quote": "Main focus: when a human steps in",
+     "where": "The GTM engineer role, line 95",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A typical software engineer may code better but miss what makes a good GTM system, due to operational complexity. [06:27, 06:57]",
+     "quote": "may code better but miss what makes a good",
+     "where": "The GTM engineer role, line 96",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "The GTM engineer role will get more technical and also more operationally relevant. [06:57]",
+     "quote": "more technical and also more operationally relevant",
+     "where": "The GTM engineer role, line 97",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "GTM engineering and RevOps are merging, with both getting more technical. [06:57]",
+     "quote": "GTM engineering and RevOps merging",
+     "where": "The GTM engineer role, line 98",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Knowledge is freely available everywhere. [10:39]",
+     "quote": "knowledge is freely available everywhere",
+     "where": "Why it changes now, line 132",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Fuzzy parts stay and matter more: defining the ICP, a qualified account, a buying signal and customer relationships. [11:35]",
+     "quote": "Fuzzy parts stay and matter more",
+     "where": "Why it changes now, line 142",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Defining the fuzzy parts should not take hundreds of hours of spreadsheet work. [11:55]",
+     "quote": "should not take hundreds of hours of spreadsheet work",
+     "where": "Why it changes now, line 143",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {
@@ -9361,7 +9737,8 @@
    "sources": [
     "paF4J941uqg",
     "DtiKujg-gfc",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "dvSdi86fa9A"
    ]
   },
   "seo content": {
@@ -9924,6 +10301,123 @@
      "quote": "build the system once, feed it new data",
      "where": "Why it is high leverage, line 45",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "GTM logic used to sit in tools, prompts, spreadsheets and people's heads; now it can sit in code, where anyone can inspect, share and test it. Agents can then test, evaluate, copy and improve it because the rules are no longer locked in a UI, a person or a tool config, and agents are not good at using tool configurations. [00:55, 01:36]",
+     "quote": "now it can sit in code",
+     "where": "Position, line 16",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The problem is that GTM logic is usually trapped across many data tools and workflows: a Clay table or workflow, a script, n8n, an LLM prompt, a CRM rule or someone's head. Asked whether it can be reused for inbound or outbound, the usual answer is maybe, and asked what changed since the last campaign, someone must reverse engineer the logs. [02:12]",
+     "quote": "that logic is usually trapped across many data tools",
+     "where": "Problem: logic spread across tools, line 39",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Logic spread across tools holds up for ad hoc testing but fails when making systems production-ready and repeatable on real accounts, prospects, data and routing. Production GTM systems need reliability, review and constant monitoring, which is hard when data sits in every system. [02:12, 02:41]",
+     "quote": "This holds up for ad hoc testing.",
+     "where": "Problem: logic spread across tools, line 43",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Qualitative ICP rules can now become context, and the systems around that context can be code. [03:40]",
+     "quote": "They can now become context",
+     "where": "Problem: logic spread across tools, line 53",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Agent-run GTM logic in code now runs across the whole funnel. [03:40]",
+     "quote": "this now runs across the whole funnel",
+     "where": "Problem: logic spread across tools, line 55",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Define what good looks like first, then work back to what was built by hand before. [03:40]",
+     "quote": "define good first, then work back",
+     "where": "Problem: logic spread across tools, line 56",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Before, the GTM system lived in the workflow UI; with everything in code, the table, prompt or workflow is no longer the part worth owning. [04:06]",
+     "quote": "Before, the system lived in the workflow UI.",
+     "where": "Problem: logic spread across tools, line 57",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "GTM is shifting from one-off workflows to full systems with shared infrastructure, definitions and reusable code. [09:41, 10:10]",
+     "quote": "from one-off workflows to full systems with shared infrastructure",
+     "where": "Why it changes now, line 128",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "GTM is now moving to a more standard approach, with parallels to Terraform in DevOps and dbt in data engineering, which gave a common language for solvable but hard-to-port, custom-built work across companies and teams. [10:10]",
+     "quote": "Terraform in DevOps, dbt in data engineering",
+     "where": "Why it changes now, line 129",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Once GTM work is in code, focus on defining good and let the system keep improving. [11:05]",
+     "quote": "focus on defining good and let the system",
+     "where": "Why it changes now, line 139",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Logic once gathered from outbound tools, CRMs and data providers becomes explainable, observable infrastructure. [11:05, 11:35]",
+     "quote": "data providers becomes explainable, observable infrastructure",
+     "where": "Why it changes now, line 140",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "All of the GTM logic can be expressed in code. [11:35]",
+     "quote": "all of it can be expressed in code",
+     "where": "Why it changes now, line 141",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Judgment can become rules, examples, constraints, evaluations and review gates, and the value lies in turning it into rules and checks because that allows testable systems. [11:55, 12:06]",
+     "quote": "rules, examples, constraints, evaluations and review gates",
+     "where": "Why it changes now, line 144",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {
@@ -9936,12 +10430,33 @@
       "reason": "Claude and Deepline built the outbound system from his whiteboard spec.",
       "quote": "Claude and Deepline's infrastructure built it from there",
       "where": "How it was built, line 46"
+     },
+     {
+      "source": "dvSdi86fa9A",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "outbound system architecture",
+      "reason": "Agents write and run the code that builds GTM systems.",
+      "quote": "Agents can write and run code to build systems",
+      "where": "Why it changes now, line 134"
+     }
+    ],
+    "workflow automation": [
+     {
+      "source": "dvSdi86fa9A",
+      "type": "contrasts-with",
+      "from": "workflow automation",
+      "to": "outbound system architecture",
+      "reason": "He sets the old way of piping data between tools against keeping GTM logic in code.",
+      "quote": "anyone can inspect, share and test the logic",
+      "where": "Old way: piping data between tools, line 33"
      }
     ]
    },
    "sources": [
     "xcmKswWJSY0",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "dvSdi86fa9A"
    ]
   },
   "account scoring": {
@@ -10058,6 +10573,24 @@
      "quote": "It picks top accounts, five at a time for her, though more is possible.",
      "where": "Krista: GTM use cases, line 80",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Turn the signal audit result into a better outbound scoring or inbound qualification system. [09:41]",
+     "quote": "a better outbound scoring or inbound qualification system",
+     "where": "Actions, line 27",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In code, an agent can enrich accounts, score them, explain why, and back test against past wins and losses. [03:40]",
+     "quote": "an agent can enrich accounts, score them, explain why",
+     "where": "Problem: logic spread across tools, line 54",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {
@@ -10099,6 +10632,15 @@
       "reason": "The bot uses intent signals when it picks top accounts and contacts.",
       "quote": "Intent signals it uses: job postings, engineering headcount growth, warmest contacts.",
       "where": "Krista: GTM use cases, line 82"
+     },
+     {
+      "source": "dvSdi86fa9A",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "account scoring",
+      "reason": "The result of back testing signals is turned into a better outbound scoring or inbound qualification system.",
+      "quote": "a better outbound scoring or inbound qualification system",
+      "where": "Actions, line 27"
      }
     ],
     "data enrichment": [
@@ -10110,6 +10652,15 @@
       "reason": "Data pulled by the provider plays is what the scoring play scores and tiers.",
       "quote": "One large scoring play takes all the data, scores and tiers it",
       "where": "The account states, line 69"
+     },
+     {
+      "source": "dvSdi86fa9A",
+      "type": "step-before",
+      "from": "data enrichment",
+      "to": "account scoring",
+      "reason": "In the typical build, accounts are enriched before they are qualified and classified.",
+      "quote": "enrich accounts, qualify and classify them, push results elsewhere",
+      "where": "Old way: piping data between tools, line 31"
      }
     ],
     "list building": [
@@ -10161,7 +10712,8 @@
     "xcmKswWJSY0",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "dvSdi86fa9A"
    ]
   },
   "buying signals": {
@@ -10241,6 +10793,60 @@
      "quote": "Path: Inbound, Website visitors, Add website, paste the domain, Save.",
      "where": "Part 7: website visitors, tasks and pipeline, line 162",
      "source": "9ZgJyU9OCx0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "This week, run a signal evaluation on closed-won and closed-lost accounts if historical data exists, back testing which signals told wins from losses before the deal closed. [07:54, 08:19]",
+     "quote": "run a signal evaluation on closed-won and closed-lost accounts",
+     "where": "Actions, line 24",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Gather as many signals as possible by script: contacts, intent, website changes, CRM, first-party and third-party data. [08:19]",
+     "quote": "Gather as many signals as possible by script",
+     "where": "Actions, line 25",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A signal audit sounds messy and once needed a data science team; what changed is that everything can be tested by script, cheaply and quickly, and even 50 wins and 20 losses give something interesting. [08:19, 08:42]",
+     "quote": "once needed a data science team",
+     "where": "Signal audit, line 114",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Which signals matter is one of the two most common questions he gets; which data provider and which signals were hard questions that now get directional answers fast and cheaply. [08:42, 09:11]",
+     "quote": "Most common question 2: which signals matter.",
+     "where": "Signal audit, line 118",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In a signal audit, agents pull data, compare providers, generate hypotheses, back test signals and show where assumptions hold or fail. [09:11]",
+     "quote": "compare providers, generate hypotheses, back test signals",
+     "where": "Signal audit, line 120",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The goal of a signal audit is to disprove what you believed, not build a statistically significant model. [09:11]",
+     "quote": "disprove what you believed, not build a statistically",
+     "where": "Signal audit, line 121",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {
@@ -10271,13 +10877,34 @@
       "reason": "The bot uses intent signals when it picks top accounts and contacts.",
       "quote": "Intent signals it uses: job postings, engineering headcount growth, warmest contacts.",
       "where": "Krista: GTM use cases, line 82"
+     },
+     {
+      "source": "dvSdi86fa9A",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "account scoring",
+      "reason": "The result of back testing signals is turned into a better outbound scoring or inbound qualification system.",
+      "quote": "a better outbound scoring or inbound qualification system",
+      "where": "Actions, line 27"
+     }
+    ],
+    "ideal customer profile": [
+     {
+      "source": "dvSdi86fa9A",
+      "type": "part-of",
+      "from": "buying signals",
+      "to": "ideal customer profile",
+      "reason": "Which signals count is one of the core ICP rule questions.",
+      "quote": "what disqualifies, which signals count",
+      "where": "Problem: logic spread across tools, line 51"
      }
     ]
    },
    "sources": [
     "xcmKswWJSY0",
     "9ZgJyU9OCx0",
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "dvSdi86fa9A"
    ]
   },
   "sales intelligence platforms": {
@@ -10551,6 +11178,15 @@
      "quote": "in time, take yourself out of the work",
      "where": "Skill stack, line 75",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36]",
+     "quote": "mostly meant moving data between tools",
+     "where": "Old way: piping data between tools, line 30",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {
@@ -10564,11 +11200,23 @@
       "quote": "Building systems and connecting tools",
       "where": "Skill stack, line 70"
      }
+    ],
+    "outbound system architecture": [
+     {
+      "source": "dvSdi86fa9A",
+      "type": "contrasts-with",
+      "from": "workflow automation",
+      "to": "outbound system architecture",
+      "reason": "He sets the old way of piping data between tools against keeping GTM logic in code.",
+      "quote": "anyone can inspect, share and test the logic",
+      "where": "Old way: piping data between tools, line 33"
+     }
     ]
    },
    "sources": [
     "9ZgJyU9OCx0",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "dvSdi86fa9A"
    ]
   },
   "work logging and handoff": {
@@ -11202,11 +11850,30 @@
      "quote": "he is working far more, exhausted and energised, and finds keeping up hard",
      "where": "Chat answers, line 252",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Repeating manual work now looks absurdly costly. [10:39]",
+     "quote": "repeating manual work now looks absurdly costly",
+     "where": "Why it changes now, line 136",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most business work turns out to be small, messy tasks repeated for pay; repeated GTM tasks include researching an account, spotting a signal, cleaning a list or CSV, qualifying a lead and routing a record, then doing it all again next week. [10:39, 11:05]",
+     "quote": "small, messy tasks repeated for pay",
+     "where": "Why it changes now, line 137",
+     "source": "dvSdi86fa9A"
     }
    ],
    "related": {},
    "sources": [
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "dvSdi86fa9A"
    ]
   },
   "product marketing role": {
@@ -13298,6 +13965,85 @@
    "related": {},
    "sources": [
     "dWLu_pxswo8"
+   ]
+  },
+  "ideal customer profile": {
+   "name": "Ideal customer profile",
+   "aliases": [
+    "ICP",
+    "ICP definition"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "ICP enrichment and scoring is an example of logic spread across tools: outbound, inbound qualification, the CRM and the founder each define the ICP differently. Everyone thinks they mean the same customer, but the ICP rules differ. [02:41, 03:05]",
+     "quote": "Example: ICP enrichment and scoring.",
+     "where": "Problem: logic spread across tools, line 46",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Better to have one shared ICP system, or at least one place to see changes across systems, with the core rules in one place while segment or vertical adjustments are still allowed. [03:05, 03:33]",
+     "quote": "one shared ICP system, or at least one place",
+     "where": "Problem: logic spread across tools, line 49",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The core ICP rule questions are what makes a good fit, what disqualifies and which signals count, and they are mostly qualitative and unstructured. [03:33, 03:40]",
+     "quote": "what makes a good fit, what disqualifies",
+     "where": "Problem: logic spread across tools, line 51",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask the agent to iterate until it recreates your wins and losses as an ICP definition. [05:46]",
+     "quote": "recreates your wins and losses as an ICP definition",
+     "where": "Coding agents, line 86",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask the agent to send borderline accounts to you for feedback, which yields the ICP rules. [05:46, 06:14]",
+     "quote": "send borderline accounts to you for feedback",
+     "where": "Coding agents, line 87",
+     "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "You can declare any ICP, but reality may contradict it: a customer named HIPAA-compliant customers as their best fit, but the data showed lower win rates, longer sales cycles and lower ACVs for that group. He asked whether they really wanted HIPAA-compliant companies as the ICP, since more opportunity sat elsewhere. [09:11, 09:41]",
+     "quote": "named HIPAA-compliant customers as a best fit",
+     "where": "Signal audit, line 122",
+     "source": "dvSdi86fa9A"
+    }
+   ],
+   "related": {
+    "buying signals": [
+     {
+      "source": "dvSdi86fa9A",
+      "type": "part-of",
+      "from": "buying signals",
+      "to": "ideal customer profile",
+      "reason": "Which signals count is one of the core ICP rule questions.",
+      "quote": "what disqualifies, which signals count",
+      "where": "Problem: logic spread across tools, line 51"
+     }
+    ]
+   },
+   "sources": [
+    "dvSdi86fa9A"
    ]
   }
  }
