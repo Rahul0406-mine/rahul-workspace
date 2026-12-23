@@ -487,6 +487,29 @@
      "where": "Side topics, line 135"
     }
    }
+  },
+  "J4snZzT7HzY": {
+   "title": "ABM That Works: 4 Marketers Show Their Best Campaigns",
+   "speaker": "Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session)",
+   "file": "Work/condensed/abm-that-works-4-marketers-show-their-best.md",
+   "link": "https://www.youtube.com/watch?v=J4snZzT7HzY",
+   "interests": {
+    "Vector": {
+     "kind": "partner",
+     "seen_in": "J4snZzT7HzY",
+     "where": "Side topics, line 229"
+    },
+    "Exit Five community": {
+     "kind": "own-offer",
+     "seen_in": "J4snZzT7HzY",
+     "where": "Side topics, line 236"
+    },
+    "Amsive AEO assessment": {
+     "kind": "own-offer",
+     "seen_in": "J4snZzT7HzY",
+     "where": "Side topics, line 234"
+    }
+   }
   }
  },
  "topics": {
@@ -1092,6 +1115,15 @@
      "quote": "A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as \"a week, not a week\". [00:00:58]",
      "where": "The role, line 33",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Recurly used ABM to test in the market first a sales hunch that large enterprise brands it never won could take one piece of a larger product as a standalone, lower-risk offer. [00:27:04, 00:27:34]",
+     "quote": "Origin: a sales hunch that large enterprise brands Recurly never won could take one piece of a larger product as a standalone, lower-risk offer. [00:27:04]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 108",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -1192,6 +1224,17 @@
       "quote": "A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as \"a week, not a week\". [00:00:58]",
       "where": "The role, line 33"
      }
+    ],
+    "account based marketing": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "tool-for",
+      "from": "account based marketing",
+      "to": "offer testing",
+      "reason": "Recurly used ABM to test a sales hunch about a standalone offer in the market.",
+      "quote": "ABM was used to test that hunch in the market first. [00:27:34]",
+      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 109"
+     }
     ]
    },
    "sources": [
@@ -1199,7 +1242,8 @@
     "xLgUmmygR2I",
     "t2G1N1pS_dY",
     "N_HAfuyMlpM",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "J4snZzT7HzY"
    ]
   },
   "reply handling": {
@@ -6523,6 +6567,22 @@
      "quote": "Example, advanced route: an API call uses JSON, which you do not need to learn. [00:06:16]",
      "where": "Coding, line 60",
      "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Claude, holding Lendio's go-to-market context, product features and fit, researched each account's URL and wrote a brief. [00:42:12]",
+     "quote": "Claude, holding Lendio's go-to-market context, product features and fit, researched each account's URL and wrote a brief. [00:42:12]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 201",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "NotebookLM turned each account brief into a five-minute podcast. [00:42:12]",
+     "quote": "NotebookLM turned the brief into a five-minute podcast. [00:42:12]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 202",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -6680,6 +6740,15 @@
       "reason": "Custom AI prompts are used to personalise the email.",
       "quote": "Custom prompts can research the prospect or personalise the email.",
       "where": "Part 4: AI enrichment and research, line 123"
+     },
+     {
+      "source": "J4snZzT7HzY",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "personalization",
+      "reason": "Claude researched each account and wrote the brief behind each personalized podcast.",
+      "quote": "Claude, holding Lendio's go-to-market context, product features and fit, researched each account's URL and wrote a brief. [00:42:12]",
+      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 201"
      }
     ],
     "automated experimentation": [
@@ -6836,7 +6905,8 @@
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
     "SIXvzGXWwPk",
-    "pudUuhy5BgQ"
+    "pudUuhy5BgQ",
+    "J4snZzT7HzY"
    ]
   },
   "pain research": {
@@ -7932,6 +8002,15 @@
      "quote": "asking for a call is not valuable in 2026",
      "where": "The offer, line 123",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The offer was a standalone product with no migration, a couple of API calls and pricing built as a win for both sides. [00:28:39]",
+     "quote": "Offer: a standalone product with no migration, a couple of API calls and pricing built as a win for both sides. [00:28:39]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 113",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -8041,6 +8120,17 @@
       "quote": "since engagement drives deliverability",
       "where": "The offer, line 115"
      }
+    ],
+    "closed lost reactivation": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "closed lost reactivation",
+      "to": "offer creation",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
@@ -8048,7 +8138,8 @@
     "xLgUmmygR2I",
     "t2G1N1pS_dY",
     "N_HAfuyMlpM",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "J4snZzT7HzY"
    ]
   },
   "choosing an ai model for writing": {
@@ -8678,6 +8769,15 @@
      "quote": "He sells AI and GTM engineering playbooks, a 99 dollar guide (description). [00:00:00]",
      "where": "Side topics, line 135",
      "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Exit Five community",
+     "text": "Exit Five sends follow-up questions for panelists to its community and promotes its own community, its live session series, newsletter features for winners and a hand-engraved trophy. It takes future session speakers at exit5.com/network, and its next live session is on AEO. [00:06:00, 00:52:13, 00:53:03]",
+     "quote": "Dave: follow-up questions for the panelists go to the Exit Five community. [00:52:13]",
+     "where": "Next steps named, line 27",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {},
@@ -8701,7 +8801,8 @@
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
     "Ouq5ayjDmmI",
-    "pudUuhy5BgQ"
+    "pudUuhy5BgQ",
+    "J4snZzT7HzY"
    ]
   },
   "personalization": {
@@ -8926,6 +9027,50 @@
      "quote": "Example email: the AI read the prospect's platform and what they do. Shown on screen. [00:05:25]",
      "where": "Step 4: AI-written emails, line 82",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Snowflake is adding the vendor Capsule so account teams can record their own intros over the CMO's base demo, because the CMO cannot record 50 to 70 intros. [00:14:11]",
+     "quote": "Joicee: Snowflake is adding the vendor Capsule so account teams can record their own intros over the CMO's base demo, because the CMO cannot record 50 to 70 intros. [00:14:11]",
+     "where": "Next steps named, line 23",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Each account owner wrote a custom intro script for their account, covering the partnership, use case and what the account already does, and the CMO recorded them in the studio. [00:10:33]",
+     "quote": "Each account owner wrote a custom intro script for their account (partnership, use case, what the account already does); the CMO recorded them in the studio. [00:10:33]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 40",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Snowflake built custom landing pages per account carrying the account executive's account-specific content. [00:11:26]",
+     "quote": "Custom landing pages per account carrying the account executive's account-specific content. [00:11:26]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 42",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "In outbound owned by sales, the AE opened with a personal email carrying a prospect-specific estimate from the Claude skill of revenue recoverable from failed subscriber payments. [00:32:35, 00:33:07]",
+     "quote": "The AE opened with a personal email carrying a prospect-specific estimate from the Claude skill of revenue recoverable from failed subscriber payments. [00:32:35, 00:33:07]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 138",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Each podcast covers why the company fits, its current focus from external signals and research, its customers' needs, and Lendio's place in that story, compressing a 60-minute business case into five minutes. [00:39:08]",
+     "quote": "Podcast covers: why the company fits, its current focus from external signals and research, its customers' needs, and Lendio's place in that story. [00:39:08]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 179",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -9007,6 +9152,15 @@
       "reason": "Custom AI prompts are used to personalise the email.",
       "quote": "Custom prompts can research the prospect or personalise the email.",
       "where": "Part 4: AI enrichment and research, line 123"
+     },
+     {
+      "source": "J4snZzT7HzY",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "personalization",
+      "reason": "Claude researched each account and wrote the brief behind each personalized podcast.",
+      "quote": "Claude, holding Lendio's go-to-market context, product features and fit, researched each account's URL and wrote a brief. [00:42:12]",
+      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 201"
      }
     ],
     "account research": [
@@ -9050,7 +9204,8 @@
     "Wnwr4UOdpjQ",
     "h8u840Wm-BI",
     "DoPx2vGYkoA",
-    "Ouq5ayjDmmI"
+    "Ouq5ayjDmmI",
+    "J4snZzT7HzY"
    ]
   },
   "automated experimentation": {
@@ -9941,6 +10096,87 @@
      "quote": "Credential: he calls himself probably the most expensive GTM engineer out there. [00:05:18]",
      "where": "Position, line 16",
      "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "The session hosts are Dave Gerhardt (Exit Five founder) and Dasha (VP of marketing at Proton). The presenters are Joicee Lu (ABM, Snowflake), Jordan Voskuil (head of marketing, Amsive), Jen Leaver (senior director of demand gen, Recurly) and Shawn White (senior lifecycle marketing manager, Lendio). [00:00:56, 00:02:10, 00:06:48, 00:07:16, 00:07:41]",
+     "quote": "Hosts: Dave Gerhardt (Exit Five founder) and Dasha (VP of marketing at Proton). [00:00:56, 00:02:10]",
+     "where": "Position, line 11",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The audience vote winner of the session was Shawn White's Lendio gifting play. [00:50:46]",
+     "quote": "Winner by audience vote: Shawn White's Lendio gifting play. [00:50:46]",
+     "where": "Position, line 19",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Take notes and act on what you hear in the session, or there is no point attending. [00:08:06]",
+     "quote": "Dave: take notes and act on what you hear, or there is no point attending. [00:08:06]",
+     "where": "Next steps named, line 22",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Amanda Wei planned and ran the operations of Snowflake's CMO video ad play (name not checked). [00:08:43]",
+     "quote": "Credit: Amanda Wei planned and ran the operations. (name not checked) [00:08:43]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 31",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "He worked on the gifting play with Jake Newby to stand out from the noise; the idea came from Jake Newby, Spud Rule and the team (names not checked). [00:37:48, 00:44:28]",
+     "quote": "He worked on it with Jake Newby to stand out from the noise. (name not checked) [00:37:48]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 169",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He says he won because he gave practical steps start to finish, and he ordered every custom AirPod by hand; he quoted laws of copywriting through the talk. [00:51:30, 00:51:55, 00:52:13]",
+     "quote": "Shawn on why he won: practical steps start to finish; he ordered every custom AirPod by hand. [00:51:55, 00:52:13]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 213",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Shawn's talk worked because of a strong opening hook, examples, screenshots and specifics. [00:51:10]",
+     "quote": "Dave: the talk worked because of a strong opening hook, examples, screenshots and specifics. [00:51:10]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 215",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Previous Exit Five session winners named are Logan, and Molly from Customer.io (name not checked). [00:06:00]",
+     "quote": "Previous winners named: Logan, and Molly from Customer.io. (name not checked) [00:06:00]",
+     "where": "Side topics, line 238",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "After feedback that earlier sessions were too fast, the format changed to four speakers, seven minutes each, Q&A, then a vote. [00:05:24, 00:06:25]",
+     "quote": "Format change after feedback that earlier sessions were too fast: four speakers, seven minutes each, Q&A, then a vote. [00:05:24, 00:06:25]",
+     "where": "Side topics, line 240",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {},
@@ -9961,7 +10197,8 @@
     "Vo9VUnzYqpw",
     "SIXvzGXWwPk",
     "Ouq5ayjDmmI",
-    "pudUuhy5BgQ"
+    "pudUuhy5BgQ",
+    "J4snZzT7HzY"
    ]
   },
   "data enrichment": {
@@ -10313,6 +10550,23 @@
      "quote": "Claude has no data of its own and needs Deepline to connect the stack; Clay already has this built in. [00:03:03]",
      "where": "Tech stack, line 45",
      "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Clay found the contacts, confirmed they were in the United States and found the HQ address for the gifts. [00:45:07]",
+     "quote": "Shawn: Clay found contacts, confirmed they were in the United States and found the HQ address. [00:45:07]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 207",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Proton also uses Clay and struggles to tell home workers from office workers. [00:45:57]",
+     "quote": "Dasha: Proton also uses Clay and struggles to tell home workers from office workers. [00:45:57]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 209",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -10466,6 +10720,17 @@
       "quote": "Compares which vendor has the most valid data",
       "where": "Tool 6: private lead database, line 131"
      }
+    ],
+    "gifting": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "tool-for",
+      "from": "data enrichment",
+      "to": "gifting",
+      "reason": "Clay found the contacts and HQ addresses the gifts were sent to.",
+      "quote": "Shawn: Clay found contacts, confirmed they were in the United States and found the HQ address. [00:45:07]",
+      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 207"
+     }
     ]
    },
    "sources": [
@@ -10479,7 +10744,8 @@
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
-    "pudUuhy5BgQ"
+    "pudUuhy5BgQ",
+    "J4snZzT7HzY"
    ]
   },
   "account research": {
@@ -10794,6 +11060,24 @@
      "quote": "always tries to find three more contacts per company",
      "where": "Tool 2: AI lead finder, line 94",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14]",
+     "quote": "Rule she pushes: go deep on persona, not industry; target the buying committee. [00:30:45]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 124",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35]",
+     "quote": "Decisions end at the C-level. [00:39:35]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 183",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -10818,6 +11102,28 @@
       "quote": "It picks five contacts per account, steered to leadership or the warmest contacts.",
       "where": "Krista: GTM use cases, line 81"
      }
+    ],
+    "account based marketing": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "account based marketing",
+      "to": "stakeholder mapping",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "sales enablement": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "shapes",
+      "from": "stakeholder mapping",
+      "to": "sales enablement",
+      "reason": "Sales got a guide per stakeholder built from the persona mapping.",
+      "quote": "Sales got a prescriptive guide per stakeholder: what drives them, why they matter to the deal, and the re-entry hook for each role. [00:31:29, 00:31:50]",
+      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 133"
+     }
     ]
    },
    "sources": [
@@ -10825,7 +11131,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "F1U-YNM3zoA",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "J4snZzT7HzY"
    ]
   },
   "cold email workload": {
@@ -12802,6 +13109,33 @@
      "quote": "an agent can enrich accounts, score them, explain why",
      "where": "Problem: logic spread across tools, line 54",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Snowflake selected accounts with sales using past pipeline, open engagement and product signals. They were mostly existing customers with white space for a new line of business, plus prospects already engaged or in late-stage pipeline. [00:10:15, 00:16:31]",
+     "quote": "Selection with sales using past pipeline, open engagement and product signals. [00:10:15]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 38",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Recurly split the list by loss reason and by whether there had been a prior conversation or the account was fully cold. Tier 1 was 50 accounts chosen with sales, with high personal touch: AEs and SDRs as one team on deep account research, stakeholder mapping, event invites and a Claude skill for rough revenue recovery math. Tiers 2 and 3 were 150 accounts with digital air cover, SDR outreach based on persona research, persona content and email nurture. Tiering let spend go where upside was largest without breaking a test budget. [00:29:31, 00:30:01, 00:35:27, 00:35:55]",
+     "quote": "| 1 | 50 chosen with sales | High personal touch: AEs and SDRs as one team on deep account research, stakeholder mapping, event invites, a Claude skill for rough revenue recovery math | 00:29:31, 00:30:01 |",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 119",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "With sales, Lendio found home service platforms were likely the highest ACV, and each AE hand-picked accounts, 10 in total. All 10 were ice cold, with no engagement and little prior outreach, because the goal was only to see if one cold account could be activated. [00:40:27, 00:43:05]",
+     "quote": "Goal was only to see if one cold account could be activated. [00:43:05]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 168",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -12917,6 +13251,28 @@
       "quote": "Finding good accounts and scoring them",
       "where": "Skill stack, line 71"
      }
+    ],
+    "account based marketing": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "account based marketing",
+      "reason": "Tiering let Recurly put spend where the upside was largest without breaking a test budget.",
+      "quote": "Tiering let spend go where upside was largest without breaking a test budget. [00:30:01]",
+      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 123"
+     }
+    ],
+    "closed lost reactivation": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "closed lost reactivation",
+      "to": "account scoring",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
@@ -12924,7 +13280,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "dWLu_pxswo8",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "J4snZzT7HzY"
    ]
   },
   "buying signals": {
@@ -13093,6 +13450,32 @@
      "quote": "| Second | People who are already active (detail unclear) | 00:02:26 |",
      "where": "Step 1: data, line 58",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "tool",
+     "interest": "Vector",
+     "text": "Vector tracked which contacts engaged and visited the page, and tracked buying intent before, during and after the gifting play. [00:40:56, 00:42:43]",
+     "quote": "Vector tracked which contacts engaged and visited the page. [00:40:56]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 193",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Vector",
+     "text": "Vector paid for the session, and in its ad Dave says Vector blends contact-level signals, scores accounts openly, puts ads before the buying committee and proves pipeline impact. [00:02:48, 00:03:18]",
+     "quote": "Sponsor: Vector paid for the session; Dave reads an ad for it. [00:02:48, 00:03:18]",
+     "where": "Side topics, line 229",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Vector",
+     "text": "Jordan praises Vector and its staff, notes it is the sponsor, and says he may buy it next year. [00:48:43, 00:49:07]",
+     "quote": "Jordan praises Vector and its staff, notes it is the sponsor, and says he may buy it next year. [00:48:43, 00:49:07]",
+     "where": "Side topics, line 233",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -13172,7 +13555,8 @@
     "DtiKujg-gfc",
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "J4snZzT7HzY"
    ]
   },
   "sales intelligence platforms": {
@@ -15019,6 +15403,15 @@
      "quote": "as a company grows its facts change",
      "where": "Differentiation, line 82",
      "source": "Wnwr4UOdpjQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The core message to closed-lost accounts: you said no to replacing your whole billing system; this is something else. [00:28:39]",
+     "quote": "Core message: you said no to replacing your whole billing system; this is something else. [00:28:39]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 114",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -15043,10 +15436,22 @@
       "quote": "segmentation leads to differentiation",
       "where": "Differentiation, line 62"
      }
+    ],
+    "closed lost reactivation": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "shapes",
+      "from": "positioning and differentiation",
+      "to": "closed lost reactivation",
+      "reason": "Loss reasons let Recurly reframe the offer for closed-lost buyers instead of teaching a new market.",
+      "quote": "Why closed-lost: buyers already knew Recurly and felt the pain, and loss reasons from sales allowed reframing instead of teaching a new market. [00:29:05]",
+      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 115"
+     }
     ]
    },
    "sources": [
-    "Wnwr4UOdpjQ"
+    "Wnwr4UOdpjQ",
+    "J4snZzT7HzY"
    ]
   },
   "sales enablement": {
@@ -15198,6 +15603,15 @@
      "quote": "reps may prefer attaching a file to linking out",
      "where": "One-pagers and what replaces them, line 223",
      "source": "Wnwr4UOdpjQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Sales got a prescriptive guide per stakeholder: what drives them, why they matter to the deal, and the re-entry hook for each role. [00:31:29, 00:31:50]",
+     "quote": "Sales got a prescriptive guide per stakeholder: what drives them, why they matter to the deal, and the re-entry hook for each role. [00:31:29, 00:31:50]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 133",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -15211,10 +15625,33 @@
       "quote": "collateral is part of the job",
       "where": "Shining in a sales-led company, line 205"
      }
+    ],
+    "sales and marketing alignment": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "sales and marketing alignment",
+      "to": "sales enablement",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "stakeholder mapping": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "shapes",
+      "from": "stakeholder mapping",
+      "to": "sales enablement",
+      "reason": "Sales got a guide per stakeholder built from the persona mapping.",
+      "quote": "Sales got a prescriptive guide per stakeholder: what drives them, why they matter to the deal, and the re-entry hook for each role. [00:31:29, 00:31:50]",
+      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 133"
+     }
     ]
    },
    "sources": [
-    "Wnwr4UOdpjQ"
+    "Wnwr4UOdpjQ",
+    "J4snZzT7HzY"
    ]
   },
   "launches and product messaging": {
@@ -16637,6 +17074,24 @@
      "quote": "do not delete non-responders",
      "where": "Pillar 3: the two touch rule, line 139",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06]",
+     "quote": "Sometimes do nothing: the relationship told him when to ease off and when to push. [00:23:52]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07]",
+     "quote": "SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 139",
+     "source": "J4snZzT7HzY"
     }
    ],
    "related": {
@@ -16653,7 +17108,8 @@
     ]
    },
    "sources": [
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "J4snZzT7HzY"
    ]
   },
   "career development": {
@@ -18024,6 +18480,1015 @@
    },
    "sources": [
     "pudUuhy5BgQ"
+   ]
+  },
+  "account based marketing": {
+   "name": "Account-based marketing",
+   "aliases": [
+    "ABM",
+    "ABM measurement",
+    "ABM pilots",
+    "ABM platform",
+    "one-to-one ABM"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "ABM gets marketing and sales on the same page. [00:02:10, 00:02:35]",
+     "quote": "Dave: ABM gets marketing and sales on the same page. [00:02:10, 00:02:35]",
+     "where": "Position, line 13",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For anyone who knows which customers they want, ABM is an obvious choice. [00:02:10]",
+     "quote": "Dasha: for anyone who knows which customers they want, ABM is an obvious choice. [00:02:10]",
+     "where": "Position, line 14",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "An Exit Five poll of 614 marketers found only 9% can prove their ABM works, and those 9% judge ABM by pipeline. [00:03:47, 00:04:17, 00:04:45]",
+     "quote": "Dasha: an Exit Five poll of 614 marketers found only 9% can prove their ABM works. [00:03:47, 00:04:17]",
+     "where": "Position, line 15",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Judging ABM by pipeline alone misses much of how marketing works, because not every effect can be tied directly to pipeline. [00:04:55]",
+     "quote": "Dave: pipeline alone misses much of how marketing works, because not every effect can be tied directly to pipeline. [00:04:55]",
+     "where": "Position, line 17",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "When Snowflake aimed a new feature for the first time at non-technical business personas such as marketers, it copied its executive so she could speak to the 25 most important accounts at once, through one-to-one personalized CMO demo videos run as ads. The personalization runs from the ad, where the CMO names the account, to the landing page, to sales follow-up. [00:08:21, 00:08:43, 00:11:26]",
+     "quote": "Idea: copy your executive so they can speak to the 25 most important accounts at once, through one-to-one personalized CMO demo videos run as ads. [00:08:21]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 30",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The audience for Snowflake's CMO video ads was decision makers at VP level and above only. [00:09:37]",
+     "quote": "Audience: decision makers at VP level and above only. [00:09:37]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 34",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start small with accounts: the urge is 50 accounts, but 25 kept the effort focused. [00:09:56]",
+     "quote": "Accounts: start small; the urge is 50 accounts, but 25 kept effort focused. [00:09:56]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 37",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The middle of each video was one base demo of how the CMO used the feature with her own team, which gave credibility with marketing buyers. [00:10:56]",
+     "quote": "Middle of each video: one base demo of how the CMO used the feature with her own team, which gave credibility with marketing buyers. [00:10:56]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 41",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Contacts who engaged with the CMO video ads went back to sales for follow-up conversations. [00:11:50]",
+     "quote": "Engaged contacts went back to sales for follow-up conversations. [00:11:50]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 43",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "42% of targeted accounts had meetings at VP level and above, and some meetings came inbound: VPs emailed the CMO or account owner after seeing the LinkedIn ad. [00:12:38, 00:13:00]",
+     "quote": "| 42% of targeted accounts had meetings at VP level and above | 00:12:38 |",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 55",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The play worked through human, peer-to-peer contact from an executive who already has credibility. [00:13:00]",
+     "quote": "Human, peer-to-peer contact from an executive who already has credibility. [00:13:00]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 60",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The play worked because a non-technical person demoed for a non-technical audience, not a technical CIO listing features. [00:13:27]",
+     "quote": "A non-technical person demoed for a non-technical audience, not a technical CIO listing features. [00:13:27]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 61",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Asked why use a real person rather than an AI avatar of the CMO: with so much AI content, the human element will stand out as marketing gets more automated. [00:14:52, 00:15:10]",
+     "quote": "Joicee: with so much AI content, the human element will stand out as marketing gets more automated. [00:14:52, 00:15:10]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 65",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Amsive also runs programmatic and one-to-few ABM, and has a \"random acts of ABM\" budget for sudden signals or open doors. [00:17:25]",
+     "quote": "Amsive also runs programmatic and one-to-few ABM. [00:17:25]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 70",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "ABM is often made too complicated; thorough plans have a place, but simple works too. His first one-to-one ABM build took two weeks at a small software company where he also ran demand gen and marketing ops. [00:17:55]",
+     "quote": "Jordan: his first one-to-one ABM build took two weeks at a small software company where he also ran demand gen and marketing ops. [00:17:55]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 72",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "One-to-one ABM is heavy enough that whole jobs exist for it. [00:17:55]",
+     "quote": "Jordan: one-to-one is heavy enough that whole jobs exist for it. [00:17:55]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 73",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Chet Holmes' book The Ultimate Sales Machine started the idea as the \"Dream 100\", the top 100 people to sell to, contacted one by one. [00:18:23, 00:18:47]",
+     "quote": "Dave: Chet Holmes' book The Ultimate Sales Machine started the idea as the \"Dream 100\", the top 100 people to sell to, contacted one by one. [00:18:23, 00:18:47]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 75",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "For an earlier media company target he hired Ghostbusters actor Ernie Hudson to record a video, plus landing pages and a private cocktail event at Death & Co in New York; it worked but took a lot of time. [00:19:16]",
+     "quote": "Earlier example: for a media company target he hired Ghostbusters actor Ernie Hudson to record a video. [00:19:16]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 76",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Amsive is a marketing agency whose founder is CEO and trusts marketing, so he has less reporting pressure on a long ABM cycle than most. [00:25:42]",
+     "quote": "Jordan: Amsive is a marketing agency whose founder is CEO and trusts marketing, so he has less reporting pressure than most. [00:25:42]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 101",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Marketing ran six things in parallel and watched signals to decide when sales stepped in: display ads and LinkedIn ads (both persona-mapped), C-level content, the revenue recovery benchmark Claude skill, email nurture from problem to offer, and events. [00:32:06, 00:32:35]",
+     "quote": "Marketing ran six things in parallel and watched signals to decide when sales stepped in. [00:32:06]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 134",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Marketing kept running to move accounts down the funnel and stay top of mind once opportunities opened. [00:33:35]",
+     "quote": "Marketing kept running to move accounts down the funnel and stay top of mind once opportunities opened. [00:33:35]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 140",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "A \"campaign on a page\" slide maps activation across funnel stages and channels; its contents are shown on screen only. [00:33:50]",
+     "quote": "A \"campaign on a page\" slide maps activation across funnel stages and channels; shown on screen. [00:33:50]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 142",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "ABM is a long game; set early indicators and long-term goals. [00:47:22, 00:47:49]",
+     "quote": "Jen: ABM is a long game; set early indicators and long-term goals. [00:47:22, 00:47:49]",
+     "where": "Panel Q&A, line 220",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "To persuade leadership to try ABM, present it as a two to three month pilot, longer for long plays, report progress clearly and own mistakes. [00:48:16]",
+     "quote": "Jordan: present it as a two to three month pilot, longer for long plays, report progress clearly and own mistakes. [00:48:16]",
+     "where": "Panel Q&A, line 222",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do meaningful things cheaply before spending $30,000 to $50,000 on an ABM platform. [00:48:43]",
+     "quote": "Jordan: do meaningful things cheaply before spending $30,000 to $50,000 on an ABM platform. [00:48:43]",
+     "where": "Panel Q&A, line 223",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start small; the win can be a sales champion who got a meeting and wants to repeat it, and that sales excitement moves leadership from one account to two, then 10, then 50. [00:49:07, 00:49:32]",
+     "quote": "Joicee: start small; the win can be a sales champion who got a meeting and wants to repeat it. [00:49:07, 00:49:32]",
+     "where": "Panel Q&A, line 224",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A booked meeting with a cold account can be the goal of an ABM play, not closed revenue. [00:49:52]",
+     "quote": "Dasha: a booked meeting with a cold account can be the goal, not closed revenue. [00:49:52]",
+     "where": "Panel Q&A, line 226",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Vector",
+     "text": "Vector's report \"The Reality of ABM\" surveyed over 200 marketers on where programs break down. [00:03:18]",
+     "quote": "Vector's report \"The Reality of ABM\" surveyed over 200 marketers on where programs break down. [00:03:18]",
+     "where": "Side topics, line 231",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Proton runs an ABM program that is going well. [00:02:10]",
+     "quote": "Dasha: Proton runs an ABM program that is going well. [00:02:10]",
+     "where": "Side topics, line 235",
+     "source": "J4snZzT7HzY"
+    }
+   ],
+   "related": {
+    "sales and marketing alignment": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "shapes",
+      "from": "account based marketing",
+      "to": "sales and marketing alignment",
+      "reason": "Dave says ABM gets marketing and sales on the same page.",
+      "quote": "Dave: ABM gets marketing and sales on the same page. [00:02:10, 00:02:35]",
+      "where": "Position, line 13"
+     }
+    ],
+    "paid advertising": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "part-of",
+      "from": "paid advertising",
+      "to": "account based marketing",
+      "reason": "Jordan builds familiarity with the target account through ad air cover.",
+      "quote": "Familiarity through air cover: webinars, emails, LinkedIn ads, programmatic ads. [00:21:57]",
+      "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86"
+     }
+    ],
+    "gifting": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "part-of",
+      "from": "gifting",
+      "to": "account based marketing",
+      "reason": "Shawn talks about gifting campaigns as part of ABM.",
+      "quote": "Claim: most ABM gifting campaigns are bribes. [00:37:18]",
+      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 153"
+     }
+    ],
+    "account scoring": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "account based marketing",
+      "reason": "Tiering let Recurly put spend where the upside was largest without breaking a test budget.",
+      "quote": "Tiering let spend go where upside was largest without breaking a test budget. [00:30:01]",
+      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 123"
+     }
+    ],
+    "stakeholder mapping": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "account based marketing",
+      "to": "stakeholder mapping",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "offer testing": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "tool-for",
+      "from": "account based marketing",
+      "to": "offer testing",
+      "reason": "Recurly used ABM to test a sales hunch about a standalone offer in the market.",
+      "quote": "ABM was used to test that hunch in the market first. [00:27:34]",
+      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 109"
+     }
+    ],
+    "relationship selling": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "relationship selling",
+      "to": "account based marketing",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "J4snZzT7HzY"
+   ]
+  },
+  "sales and marketing alignment": {
+   "name": "Sales and marketing alignment",
+   "aliases": [
+    "revenue team",
+    "sales and marketing on the same page",
+    "sales buy-in"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The common thread across all four ABM plays in the session is that sales was involved from account selection onward. [00:13:47, 00:34:32, 00:40:00]",
+     "quote": "Common thread across all four plays: sales involved from account selection onward. [00:13:47, 00:34:32, 00:40:00]",
+     "where": "Position, line 18",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Both the account owner and the regional sales VP agreed to Snowflake's CMO video program up front. [00:10:15]",
+     "quote": "Both the account owner and the regional sales VP agreed to the program up front. [00:10:15]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 39",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The results of the CMO video play raised sales buy-in. [00:13:00]",
+     "quote": "| The results raised sales buy-in | 00:13:00 |",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 57",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The play worked because sales was in from the start: account choice, script writing and keen follow-up. [00:13:47]",
+     "quote": "Sales was in from the start: account choice, script writing and keen follow-up. [00:13:47]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 62",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He joined the first call with sales: sales ran their qualification and he handled the relationship side. [00:20:33]",
+     "quote": "He joined the first call with sales: sales ran their qualification, he handled the relationship side. [00:20:33]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 83",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Sales and marketing should work as one revenue team; at Amsive they built rapport with sales through shared lunches and events. [00:20:33]",
+     "quote": "Jordan: sales and marketing should work as one revenue team. [00:20:33]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 95",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A common ABM problem is that marketing picks accounts and builds creative, and then sales never uses it. [00:26:36]",
+     "quote": "Problem: marketing picks accounts and builds creative, and then sales never uses it. [00:26:36]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 107",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The biggest ABM mistake is relying on tech without strategy and sales alignment; tech does little without them. [00:34:32, 00:47:22]",
+     "quote": "Jen: tech does little without strategy and sales alignment. [00:34:32]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 146",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The gifting play won sales alignment and executive buy-in internally. [00:43:58]",
+     "quote": "| Won sales alignment and executive buy-in internally | 00:43:58 |",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 166",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "At Lendio the AE is the centre of the marketing, appearing in ads, cold outreach, nurture, the handwritten note and the follow-up call, to build trust person-to-person, not only company-to-company. Prospects have said they saw the AE's face everywhere. [00:41:46, 00:42:12]",
+     "quote": "Rule at Lendio: the AE is the centre of the marketing, appearing in ads, cold outreach, nurture, the handwritten note and the follow-up call. [00:41:46]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 196",
+     "source": "J4snZzT7HzY"
+    }
+   ],
+   "related": {
+    "account based marketing": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "shapes",
+      "from": "account based marketing",
+      "to": "sales and marketing alignment",
+      "reason": "Dave says ABM gets marketing and sales on the same page.",
+      "quote": "Dave: ABM gets marketing and sales on the same page. [00:02:10, 00:02:35]",
+      "where": "Position, line 13"
+     }
+    ],
+    "sales enablement": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "sales and marketing alignment",
+      "to": "sales enablement",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "relationship selling": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "relationship selling",
+      "to": "sales and marketing alignment",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "J4snZzT7HzY"
+   ]
+  },
+  "paid advertising": {
+   "name": "Paid advertising",
+   "aliases": [
+    "CTV",
+    "LinkedIn ads",
+    "air cover",
+    "display ads",
+    "surround sound",
+    "video ads"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Snowflake used video because the product had to be shown, not described in text, and had to stand out with a human element. [00:09:11]",
+     "quote": "Reason for video: the product had to be shown, not described in text, and stand out with a human element. [00:09:11]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 33",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The CMO videos ran mainly on LinkedIn, for the best control over reaching the chosen accounts. [00:16:02]",
+     "quote": "Channel: mainly LinkedIn, for the best control over reaching the chosen accounts. [00:16:02]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 47",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The base demo also ran one-to-many to wider audiences. [00:16:02]",
+     "quote": "The base demo also ran one-to-many to wider audiences. [00:16:02]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 48",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The personalized CMO video ads got 3.3x the engagement of Snowflake's other static ads. [00:12:10]",
+     "quote": "| 3.3x the engagement of Snowflake's other static ads | 00:12:10 |",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 54",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "AI can still help scale ad delivery. [00:15:10]",
+     "quote": "Joicee: AI can still help scale ad delivery. [00:15:10]",
+     "where": "Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 66",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He built familiarity with the target through air cover: webinars, emails, LinkedIn ads and programmatic ads. [00:21:57]",
+     "quote": "Familiarity through air cover: webinars, emails, LinkedIn ads, programmatic ads. [00:21:57]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Before the gift, Lendio ran three to four weeks of surround sound: LinkedIn plus CTV, vertical-specific content and outreach to executives, department heads and the buying committee. [00:40:56]",
+     "quote": "Three to four weeks of surround sound first: LinkedIn plus CTV, vertical-specific content and outreach to executives, department heads and the buying committee. [00:40:56]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 192",
+     "source": "J4snZzT7HzY"
+    }
+   ],
+   "related": {
+    "account based marketing": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "part-of",
+      "from": "paid advertising",
+      "to": "account based marketing",
+      "reason": "Jordan builds familiarity with the target account through ad air cover.",
+      "quote": "Familiarity through air cover: webinars, emails, LinkedIn ads, programmatic ads. [00:21:57]",
+      "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86"
+     }
+    ],
+    "gifting": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "step-before",
+      "from": "paid advertising",
+      "to": "gifting",
+      "reason": "Lendio ran weeks of ads and outreach before the gift went out.",
+      "quote": "The gift went out once the account knew the product, brand and the AE; the podcast followed. [00:41:26]",
+      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 194"
+     }
+    ]
+   },
+   "sources": [
+    "J4snZzT7HzY"
+   ]
+  },
+  "gifting": {
+   "name": "Gifting",
+   "aliases": [
+    "ABM gifts",
+    "account gifting",
+    "direct mail"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The Lendio gifting play is not very scalable because it is manual; the next version aims to fix that. [00:51:55]",
+     "quote": "Shawn: the play is not very scalable because it is manual; the next version aims to fix that. [00:51:55]",
+     "where": "Next steps named, line 26",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Knicks tickets worked because the contact cared, unlike a generic invite to a casual fan. [00:21:57]",
+     "quote": "Example: Knicks tickets worked because the contact cared, unlike a generic invite to a casual fan. [00:21:57]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 85",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Most ABM gifting campaigns are bribes: gifts gated behind a demo feel transactional and people attend out of guilt. [00:37:18, 00:38:16]",
+     "quote": "Claim: most ABM gifting campaigns are bribes. [00:37:18]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 153",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Lendio sent the C-level of top accounts chosen with sales custom engraved AirPods, a card from handwriting software with a QR code to a personalized five-minute NotebookLM podcast (name not checked), and the AE's contact details. [00:37:18, 00:38:44]",
+     "quote": "Summary: custom AirPods plus a personalized five-minute podcast sent to the C-level of top accounts chosen with sales. [00:37:18]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 154",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The gifting play cost $8,000 and sourced $300K of pipeline. [00:37:18]",
+     "quote": "| $8,000 spend | 00:37:18 |",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 158",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The gifting play had a 30% account booked meeting rate; he also says \"30% in pipe\", not explained. [00:37:18, 00:43:05]",
+     "quote": "| 30% account booked meeting rate | 00:37:18, 00:43:05 |",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 160",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "All deals from the gifting play are still in later pipeline stages, none closed-lost. [00:43:05]",
+     "quote": "| All deals still in later pipeline stages, none closed-lost | 00:43:05 |",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 162",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Cold replies came directly from the C-suite, mostly not as replies to the rep's email, and were warm handoffs to the right buying committee member. [00:43:05, 00:43:32]",
+     "quote": "| Cold replies came directly from C-suite, mostly not as replies to the rep's email | 00:43:05, 00:43:32 |",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 163",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Some recipients called it clever marketing; one said they would teach their own marketing team to do it. [00:43:32]",
+     "quote": "| Some called it clever marketing; one said they would teach their own marketing team to do it | 00:43:32 |",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 165",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The play was inspired by Wildcard (name not checked); headphones are a common gift. [00:37:48]",
+     "quote": "Inspiration: Wildcard (name not checked); headphones are a common gift. [00:37:48]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 170",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ungate the gift and content, personalize it to the account, and use it to educate and show relevance to the account's own benefit. [00:38:16]",
+     "quote": "Fix: ungate gift and content, personalize it to the account, use it to educate and show relevance to the account's own benefit. [00:38:16]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 172",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "HQ addresses are easy to find, and he gambled on office addresses, betting most executives work in or near the office, which held. [00:39:35, 00:40:00, 00:45:57]",
+     "quote": "HQ addresses are easy to find, and he bet most executives work in or near the office, which held. [00:39:35, 00:40:00]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 186",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The gift went out once the account knew the product, brand and the AE; the podcast followed. [00:41:26]",
+     "quote": "The gift went out once the account knew the product, brand and the AE; the podcast followed. [00:41:26]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 194",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The podcast went on a QR code in a note written by handwriting software in the AE's name. [00:42:12, 00:42:43]",
+     "quote": "The podcast went on a QR code in a note written by handwriting software in the AE's name. [00:42:12, 00:42:43]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 203",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The sales sequence around the gift: a message with a picture of the coming gift, a tracking link on the day, then a follow-up with the podcast link. [00:45:37]",
+     "quote": "Sales sequence: a message with a picture of the coming gift, a tracking link on the day, then a follow-up with the podcast link. [00:45:37]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 208",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Spud Rule's idea (name not checked) was to address the gift to the office assistant to pass on, someone known to be in person. [00:45:57, 00:46:26]",
+     "quote": "Shawn: Spud Rule's idea was to address it to the office assistant to pass on, someone known to be in person. (name not checked) [00:45:57, 00:46:26]",
+     "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 211",
+     "source": "J4snZzT7HzY"
+    }
+   ],
+   "related": {
+    "account based marketing": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "part-of",
+      "from": "gifting",
+      "to": "account based marketing",
+      "reason": "Shawn talks about gifting campaigns as part of ABM.",
+      "quote": "Claim: most ABM gifting campaigns are bribes. [00:37:18]",
+      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 153"
+     }
+    ],
+    "paid advertising": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "step-before",
+      "from": "paid advertising",
+      "to": "gifting",
+      "reason": "Lendio ran weeks of ads and outreach before the gift went out.",
+      "quote": "The gift went out once the account knew the product, brand and the AE; the podcast followed. [00:41:26]",
+      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 194"
+     }
+    ],
+    "data enrichment": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "tool-for",
+      "from": "data enrichment",
+      "to": "gifting",
+      "reason": "Clay found the contacts and HQ addresses the gifts were sent to.",
+      "quote": "Shawn: Clay found contacts, confirmed they were in the United States and found the HQ address. [00:45:07]",
+      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 207"
+     }
+    ]
+   },
+   "sources": [
+    "J4snZzT7HzY"
+   ]
+  },
+  "closed lost reactivation": {
+   "name": "Closed-lost reactivation",
+   "aliases": [
+    "closed-lost campaigns",
+    "wake the dead",
+    "win-back"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "After two strong quarters, Recurly is widening the target list of its closed-lost play, giving sales more attempts at large brands. [00:35:55, 00:36:25]",
+     "quote": "Jen: Recurly is widening the target list after two strong quarters, giving sales more attempts at large brands. [00:35:55, 00:36:25]",
+     "where": "Next steps named, line 24",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Recurly targeted 200 closed-lost opportunities from the last two years that had evaluated the full platform and seen pricing or a demo. All CRM accounts were already tiered; she narrowed to closed-lost subscription management deals, then filtered further by firmographics, excluding Shopify merchants because the offer would not fit them. [00:27:51, 00:29:31, 00:35:27, 00:35:55]",
+     "quote": "Target: closed-lost opportunities from the last two years that had evaluated the full platform and seen pricing or a demo. [00:27:51]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 110",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The loss reasons were not the product: CTOs ruled out touching core billing, others lacked budget or needed board approval, and some only had a payments problem. They rejected a full rip-and-replace migration, not Recurly. [00:27:51, 00:28:21, 00:28:39]",
+     "quote": "Loss reasons were not the product: CTOs ruled out touching core billing, others lacked budget or needed board approval, some only had a payments problem. [00:27:51, 00:28:21]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 111",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Closed-lost accounts were chosen because buyers already knew Recurly and felt the pain, and loss reasons from sales allowed reframing instead of teaching a new market. [00:29:05]",
+     "quote": "Why closed-lost: buyers already knew Recurly and felt the pain, and loss reasons from sales allowed reframing instead of teaching a new market. [00:29:05]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 115",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "In the first two quarters the closed-lost play brought 20 new opportunities, from accounts both previously contacted and never contacted, and about $3.3M in total pipeline. [00:34:15]",
+     "quote": "Results in the first two quarters: 20 new opportunities, with accounts both previously contacted and never contacted. [00:34:15]",
+     "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 143",
+     "source": "J4snZzT7HzY"
+    }
+   ],
+   "related": {
+    "positioning and differentiation": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "shapes",
+      "from": "positioning and differentiation",
+      "to": "closed lost reactivation",
+      "reason": "Loss reasons let Recurly reframe the offer for closed-lost buyers instead of teaching a new market.",
+      "quote": "Why closed-lost: buyers already knew Recurly and felt the pain, and loss reasons from sales allowed reframing instead of teaching a new market. [00:29:05]",
+      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 115"
+     }
+    ],
+    "offer creation": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "closed lost reactivation",
+      "to": "offer creation",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "account scoring": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "closed lost reactivation",
+      "to": "account scoring",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "J4snZzT7HzY"
+   ]
+  },
+  "relationship selling": {
+   "name": "Relationship selling",
+   "aliases": [
+    "rapport building",
+    "referral programs",
+    "warm introductions"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Run one-to-one ABM, not one-to-many programmatic, by starting without a plan and building it as the relationship develops; let tactics evolve with the relationship and let the person lead. [00:07:16, 00:24:20]",
+     "quote": "Idea: start without a plan and build it as the relationship develops; one-to-one, not one-to-many programmatic. [00:07:16]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 69",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He set up an employee referral program for leads at Amsive, with bonuses of up to $10,000; a few people have earned it. [00:19:41]",
+     "quote": "Background: he set up an employee referral program for leads, with bonuses of up to $10,000; a few people have earned it. [00:19:41]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 80",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Leading by example, he built his own LinkedIn list and asked a former colleague, now head of HR at the target, to introduce him to the head of marketing; that intro started what became a 12-month program. [00:19:41, 00:20:10]",
+     "quote": "Leading by example, he built his own LinkedIn list and asked a former colleague, now head of HR at the target, to introduce him to the head of marketing. [00:19:41, 00:20:10]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 81",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He found a personal connection on the first call: the contact was a new dad, up for promotion, shared mutual contacts in their city, and cared about underserved neighborhoods, a focus of his company and a community Jordan once volunteered and lived in. Empathy matters, a point Dave made before the call. [00:21:29]",
+     "quote": "He found a personal connection on that call. [00:21:29]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 84",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Amsive AEO assessment",
+     "text": "For credibility and value he used a colleague's AEO assessment offer, his own agency's offer, personalized to show the target its gaps against competitors. [00:22:27]",
+     "quote": "Credibility and value: a colleague's AEO assessment offer, personalized to show the target its gaps against competitors. [00:22:27]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 87",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A partner from the partnership marketing program Amsive set up this year was also the target's client and recommended Amsive. [00:22:56]",
+     "quote": "A partner from the partnership marketing program Amsive set up this year was also the target's client and recommended Amsive. [00:22:56]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 88",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The target is an urgent care chain near his home; he became a patient with his son and left a good review. [00:23:21]",
+     "quote": "The target is an urgent care chain near his home; he became a patient with his son and left a good review. [00:23:21]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 89",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The one-to-one account is in final conversations, not closed, and the account is kept private. [00:23:21]",
+     "quote": "Status: in final conversations, not closed; account kept private. [00:23:21]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 97",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "What worked was familiarity, credibility, patience and human attention, not any single tactic. [00:24:20]",
+     "quote": "What worked: familiarity, credibility, patience and human attention, not any single tactic. [00:24:20]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 98",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Timing on when to back off or push came from close work with sales, who ran budget and qualification checks, and from knowing the incumbent. [00:25:42]",
+     "quote": "Jordan: timing came from close work with sales, who ran budget and qualification checks, and from knowing the incumbent. [00:25:42]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 102",
+     "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "His latest move was offering cocktails in Chicago; the contact declined but asked for a call the next week with the founder. [00:26:06, 00:26:36]",
+     "quote": "Latest move: he offered cocktails in Chicago; the contact declined but asked for a call the next week with the founder. [00:26:06, 00:26:36]",
+     "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 104",
+     "source": "J4snZzT7HzY"
+    }
+   ],
+   "related": {
+    "account based marketing": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "relationship selling",
+      "to": "account based marketing",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "sales and marketing alignment": [
+     {
+      "source": "J4snZzT7HzY",
+      "type": "unknown",
+      "from": "relationship selling",
+      "to": "sales and marketing alignment",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "J4snZzT7HzY"
    ]
   }
  }
