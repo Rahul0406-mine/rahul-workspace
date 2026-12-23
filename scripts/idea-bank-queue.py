@@ -794,9 +794,7 @@ def report(vs, path):
     t += "\n## Tokens per step\n" + table(["Step", "Calls", "Input", "Output"], [[k, len(R), *(f"{x:,}" for x in tok(R))] for k, R in sorted(by.items())])
     t += "\n## Tokens per video\n" + table(["Video", "Minutes", "Input", "Output"], [[who(v), round(I[v]["duration"] / 60), *(f"{x:,}" for x in tok([r for r in U if r["video_id"] == v]))] for v in vs])
     a, b = tok(U); mins = sum(I[v]["duration"] for v in vs) / 60; left = HOURS * 60 - mins
-    if vs and left > 0: t += f"
-Per minute of video: {a/mins:,.0f} input and {b/mins:,.0f} output. All {TOTAL} videos are about {HOURS} hours, so the rest needs about {a/mins*left/1e6:.1f} million input and {b/mins*left/1e6:.1f} million output. Long videos cost less per minute than short ones, so this is an upper guess when the finished ones are short.
-"
+    if vs and left > 0: t += f"\nPer minute of video: {a/mins:,.0f} input and {b/mins:,.0f} output. All {TOTAL} videos are about {HOURS} hours, so the rest needs about {a/mins*left/1e6:.1f} million input and {b/mins*left/1e6:.1f} million output. Long videos cost less per minute than short ones, so this is an upper guess when the finished ones are short.\n"
     if len(U) > 1 and U[0]["weekly_percent"] and U[-1]["weekly_percent"]: t += f"\nThe weekly limit stood at {U[0]['weekly_percent']} percent on the first call and {U[-1]['weekly_percent']} percent on the last. Other Claude work in that time is in this figure too, and it drops when the week resets.\n"
     save(path, t); return path
 
