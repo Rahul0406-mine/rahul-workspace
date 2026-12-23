@@ -126,7 +126,7 @@ None yet.
 - Repeat statements that auto research runs without you touching anything: merged into one line.
 - Captions say "Prospector", "Prospector.io" and "Prospector search", written Prospeo.
 - Captions say "WhisperFlow", written Wispr Flow.
-- Captions say "SmartLead instantly", written Smartlead or Instantly (name not checked).
+- Captions say "SmartLead instantly", written Smartlead or Instantly.
 - Captions say "CloudCode", written Claude Code.
 - Captions say "DynaDot", written Dynadot.
 - Captions say "open AI", written OpenAI.
