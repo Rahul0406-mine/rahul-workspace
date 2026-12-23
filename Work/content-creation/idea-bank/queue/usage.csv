@@ -29,3 +29,6 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 17:08,dvSdi86fa9A,3-extract,all,8823,0,25377,185,70.0,44.0
 2026-12-23 17:08,dvSdi86fa9A,3-topic-names,all,2706,0,166,4,72.0,44.0
 2026-12-23 17:09,dvSdi86fa9A,3-merge,all,8341,0,11936,88,72.0,44.0
+2026-12-23 17:10,dvSdi86fa9A,4-label,p35,50563,0,5533,47,73.0,44.0
+2026-12-23 17:10,dvSdi86fa9A,4-label,p1,42277,0,5901,52,73.0,44.0
+2026-12-23 17:10,dvSdi86fa9A,4-second,all,44125,0,1007,12,76.0,44.0
