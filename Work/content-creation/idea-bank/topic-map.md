@@ -1049,6 +1049,62 @@ Items:
 - claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Jordan praises Vector and its staff, notes it is the sponsor, and says he may buy it next year. [00:48:43, 00:49:07] Sells: Vector (partner). [J4snZzT7HzY; Side topics, line 233]
 - claim (explanation): Jayden Leilua says: For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35] [hpp8e7NZsDY; Apollo filtering, line 144]
 
+## Cold email deliverability
+
+Sources: 8
+Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
+
+Links:
+- is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
+- is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
+- is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
+- is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- is shaped by: Email warm-up. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
+- is shaped by: Email warm-up. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
+- is shaped by: Follow-up strategy. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
+- is shaped by: Market segmentation. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
+- is shaped by: Offer creation. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
+- is shaped by: Personalization. Personal lines on off-fit leads cut spam reports. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 195]
+- is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
+- is shaped by: Sending infrastructure. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
+- is shaped by: Sending infrastructure. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
+- is shaped by: Sending infrastructure. He says his emails reached the inbox once he put infrastructure first. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 48]
+- is shaped by: Sending infrastructure. He says infrastructure is the other 99% of deliverability. [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
+- is shaped by: Video in outreach. A video in the first cold email causes deliverability problems. [I8hLGFE2YNY; First email or second email, line 100]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
+- claim (advice): Jayden Leilua says: Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- claim (explanation): Jayden Leilua says: Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18] [xLgUmmygR2I; Position, line 12]
+- claim (explanation): Jayden Leilua says: Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41] [xLgUmmygR2I; Step 1: sending infrastructure, line 31]
+- claim (advice): Tim Yakubson says: Apollo's deliverability suite is reached via the settings icon bottom left, All settings, then searching "deliverability suite"; its Overview tab tracks deliverability across the account. [03:10, 03:14, 03:16, 03:22, 03:26] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 31]
+- claim (advice): Tim Yakubson says: Do not send cold email from your main domain: at 20 to 30 emails per inbox per day, a domain eventually gets flagged or blacklisted and mail lands in junk, promotions and spam, and if the main domain is flagged, mail to investors, friends, colleagues and existing customers lands in junk too. [04:07, 04:12, 04:22, 04:29, 04:32, 04:39, 04:48] [9ZgJyU9OCx0; Part 1: email deliverability, line 35]
+- claim (advice): Tim Yakubson says: Cold email signatures must have no links, attachments or images, or mail goes to spam. [09:06, 09:12, 09:16] [9ZgJyU9OCx0; Part 1: email deliverability, line 58]
+- claim (advice): Tim Yakubson says: To bulk edit signatures in Apollo, select all mailboxes, click Apply signature, then Add manually; the same bulk mailbox screen also sets sending limits and adds opt-out links. [09:26, 09:29, 09:30, 09:32, 09:34] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 59]
+- claim (advice): Tim Yakubson says: Disable open tracking on cold email, because it adds a pixel, which acts like a link or attachment and pushes mail toward promotions. [09:34, 09:38, 09:45, 09:50, 09:54] [9ZgJyU9OCx0; Part 1: email deliverability, line 61]
+- claim (advice): Tim Yakubson says: Send no more than 20 emails per day per mailbox. [10:12] [9ZgJyU9OCx0; Part 1: email deliverability, line 64]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Deliverability rule: a daily check for sharp drop-off on inboxes [00:27:50, 00:27:53] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- claim (advice): Alan D'Souza and Abhishek says: Only worry about major blacklists such as Spamhaus, not minor ones: a new email blacklist appears almost every other day, and email providers take very few blacklists into account. You know you are on a major blacklist because your bounce rate jumps to 90 percent. [00:17:13, 00:17:16, 00:17:20, 00:17:21, 00:17:25, 00:17:27, 00:17:33, 00:17:37, 00:17:38, 00:17:41] [EWSGECVxbCc; Position, line 15]
+- claim (explanation): Alan D'Souza and Abhishek says: Receiving-side inbox filters are AI too and learn which copy is irrelevant or overly personalised. [00:13:16, 00:13:17, 00:13:22] [EWSGECVxbCc; AI agents sending email, line 110]
+- claim (prediction): Alan D'Souza and Abhishek says: Over the next year inbox filters will get stronger. [00:15:05, 00:15:09] [EWSGECVxbCc; What comes next, line 119]
+- claim (explanation): Alan D'Souza and Abhishek says: SURBL is a minor blacklist that hits delivery to secure gateways such as Mimecast and Proofpoint; it targets patterns like main domain abc.com with sending domains such as try abc, get abc and abc hq. Its 4 signals are signal 1, similar domain names; signal 2, domains forwarding to the same location; signal 3, domains registered at the same or similar timestamps; and signal 4, domains registered at the same registrar, and when all 4 match they try to blacklist the domains and go after the practice. [00:15:37, 00:15:47, 00:15:51, 00:16:04, 00:16:08, 00:16:34, 00:16:35, 00:16:37, 00:16:39, 00:16:41, 00:16:43, 00:16:45, 00:16:48] [EWSGECVxbCc; Blacklists, line 124]
+- claim (explanation): Alan D'Souza and Abhishek says: Heatwave is a very recent blacklist that began in early September and aims at outbound practices by listing them. [00:16:56, 00:16:59, 00:17:01, 00:17:06, 00:17:08] [EWSGECVxbCc; Blacklists, line 135]
+- claim (opinion): Alan D'Souza and Abhishek says: With good practice, the right infrastructure and the right sequencer, there is nothing to worry about from blacklists. [00:17:45, 00:17:47, 00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Blacklists, line 140]
+- claim (explanation): Austin Schneider says: In 2024 Gmail and Yahoo brought in AI spam filters that spot mass campaign patterns, not only keywords, by looking at sender behaviour, engagement rates and campaign structure. Microsoft brought in the same kind of AI spam filtering in 2025. [00:29, 00:58] [h8u840Wm-BI; Why the old way stopped working, line 24]
+- claim (result): Austin Schneider says: Inbox placement for bulk senders fell 10 to 27 percent in Q1 2025 against Q1 2024. [00:58, 01:18] [h8u840Wm-BI; Why the old way stopped working, line 29]
+- claim (explanation): Austin Schneider says: Gmail and other providers now weigh engagement quality, not only sender reputation, and the engagement signals they measure are positive replies and clicks. [01:30] [h8u840Wm-BI; Why the old way stopped working, line 30]
+- claim (explanation): Austin Schneider says: Low engagement on cold emails hurts future deliverability. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 32]
+- claim (explanation): Austin Schneider says: Spray and pray cold email with only a personalized first line gets marked as spam and deleted, which costs reputation and deliverability and brings no replies. [01:49, 02:06] [h8u840Wm-BI; Why the old way stopped working, line 35]
+- claim (explanation): Jayden Leilua says: Landing in spam wipes out the value of the copy, list, targeting and offer. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 22]
+- claim (explanation): Jayden Leilua says: Subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
+- claim (advice): Jayden Leilua says: Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). Under about 80% inbox placement means the domain is probably burned; switch to batch B or buy new infrastructure. [00:14:30, 00:14:59] [hpp8e7NZsDY; Batch rotation and health checks, line 109]
+- claim (advice): Hoani Taylor says: Do not put the video in the first cold email, because it causes deliverability problems. [09:07, 09:34] [I8hLGFE2YNY; Position, line 20]
+- claim (explanation): Hoani Taylor says: Google and Microsoft dislike links sent to people never emailed before, because scams work by getting people to click links. [09:34] [I8hLGFE2YNY; First email or second email, line 101]
+- claim (result): Hoani Taylor says: A recent test of video in email one gave better results for only about six days, so Taylor says it is not worth it. [09:56] [I8hLGFE2YNY; First email or second email, line 103]
+
 ## Market segmentation
 
 Sources: 8
@@ -1091,138 +1147,9 @@ Items:
 - claim (advice): Jayden Leilua says: The total addressable market is everyone in the market you could email. Split it into lists with different copy, since SaaS copy will not work on staffing firms: the market is an ocean, and each fish needs its own bait. One email to everyone gets ignored and burns the infrastructure. [00:15:49, 00:16:19, 00:16:48] [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 121]
 - claim (advice): Jayden Leilua says: Before sending, decide who receives the email, what they want and what they gain. [00:16:48] [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 125]
 
-## Account scoring
-
-Sources: 7
-Also called: account tiering, account triage, account qualification
-
-Links:
-- shapes: Account-based marketing. Tiering let Recurly put spend where the upside was largest without breaking a test budget. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 123]
-- is done with: AI assistants in outbound. A custom AI prompt sorts prospects into ICP or bad fit. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
-- comes after: Buying signals. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
-- includes: Buying signals. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- is shaped by: Buying signals. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
-- is shaped by: Buying signals. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
-- link not explained: Closed-lost reactivation. [J4snZzT7HzY]
-- shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
-- is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
-- comes after: Data enrichment. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
-- link not explained: Data enrichment. [hpp8e7NZsDY]
-- is part of: GTM engineering. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
-- comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
-- comes before: Stakeholder mapping. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
-
-Items:
-- claim (method): Tom Bonagura (audience members ask questions) says: He calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27] [xcmKswWJSY0; Position, line 20]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05] [xcmKswWJSY0; The account states, line 65]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Triage recheck state, re-enrichment every 60 days brings back companies that were too small. [03:53, 03:55, 03:59] [xcmKswWJSY0; The account states, line 66]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25] [xcmKswWJSY0; The account states, line 69]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: The scoring algorithm helped the meeting booked rate a lot. [08:10, 08:13] [xcmKswWJSY0; Questions, line 110]
-- claim (advice): Tim Yakubson says: Apollo's scores filter is set up manually at first through Manage scores: create a score via settings, Scoring, Create score, name it and apply it to every prospect added to any list; the score then works as a filter. [19:27, 19:31, 19:33, 19:38, 19:41, 19:46, 19:50] [9ZgJyU9OCx0; Part 3: advanced filters, line 111]
-- claim (advice): Tim Yakubson says: Drag each signal into excellent, good and fair boxes, which takes a while; his example signals scored excellent are a new product or service and recent funding. [19:59, 20:01, 20:06, 20:09] [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- claim (product): Tim Yakubson says: Once Apollo scores are set, one click filters to excellent or good fits only. [20:15, 20:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 116]
-- example: His qualify prompt defines ideal prospects as associates at consulting firms and outputs "ICP" or "bad fit". [24:14, 24:17, 24:26] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
-- claim (advice): Tim Yakubson says: After Apply updates, each Apollo row shows its AI result, such as ICP; filter the AI custom field to ICP to drop prospects who do not fit. [24:40, 24:45, 24:52, 24:55, 25:02] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 135]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: At scale Krista hands the bot a list of companies from a large book of business: her skill pulls accounts from Salesforce and builds a Google Sheet with intent data, using job postings, engineering headcount growth and warmest contacts as signals [00:12:24, 00:12:35, 00:12:43, 00:12:48, 00:12:50, 00:13:25, 00:13:30, 00:13:34] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 78]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks top accounts, five at a time for Krista, though more is possible [00:12:53, 00:12:55] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 80]
-- claim (advice): Jai Toor says: Turn the signal audit result into a better outbound scoring or inbound qualification system. [09:41] [dvSdi86fa9A; Actions, line 27]
-- claim (explanation): Jai Toor says: In code, an agent can enrich accounts, score them, explain why, and back test against past wins and losses. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 54]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Snowflake selected accounts with sales using past pipeline, open engagement and product signals. They were mostly existing customers with white space for a new line of business, plus prospects already engaged or in late-stage pipeline. [00:10:15, 00:16:31] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 38]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Recurly split the list by loss reason and by whether there had been a prior conversation or the account was fully cold. Tier 1 was 50 accounts chosen with sales, with high personal touch: AEs and SDRs as one team on deep account research, stakeholder mapping, event invites and a Claude skill for rough revenue recovery math. Tiers 2 and 3 were 150 accounts with digital air cover, SDR outreach based on persona research, persona content and email nurture. Tiering let spend go where upside was largest without breaking a test budget. [00:29:31, 00:30:01, 00:35:27, 00:35:55] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 119]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: With sales, Lendio found home service platforms were likely the highest ACV, and each AE hand-picked accounts, 10 in total. All 10 were ice cold, with no engagement and little prior outreach, because the goal was only to see if one cold account could be activated. [00:40:27, 00:43:05] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 168]
-- claim (method): Jayden Leilua says: ICP confirmation agent in Clay: an AI column reads the company website and outputs 'yes' only for a fit, nothing otherwise. The prompt must describe your ideal customer, refined over several rounds. Leaving non-fits blank lets you filter the column to 'is not empty'. Other AI columns, such as a touch point, use the same method. [00:25:06, 00:25:36, 00:25:54, 00:26:23] [hpp8e7NZsDY; Clay enrichment, line 160]
-
-## Cold email deliverability
-
-Sources: 7
-Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
-
-Links:
-- is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
-- is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
-- is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
-- is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
-- is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- is shaped by: Email warm-up. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
-- is shaped by: Email warm-up. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
-- is shaped by: Follow-up strategy. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
-- is shaped by: Market segmentation. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
-- is shaped by: Offer creation. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
-- is shaped by: Personalization. Personal lines on off-fit leads cut spam reports. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 195]
-- is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
-- is shaped by: Sending infrastructure. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
-- is shaped by: Sending infrastructure. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
-- is shaped by: Sending infrastructure. He says his emails reached the inbox once he put infrastructure first. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 48]
-- is shaped by: Sending infrastructure. He says infrastructure is the other 99% of deliverability. [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
-- claim (advice): Jayden Leilua says: Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- claim (explanation): Jayden Leilua says: Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18] [xLgUmmygR2I; Position, line 12]
-- claim (explanation): Jayden Leilua says: Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41] [xLgUmmygR2I; Step 1: sending infrastructure, line 31]
-- claim (advice): Tim Yakubson says: Apollo's deliverability suite is reached via the settings icon bottom left, All settings, then searching "deliverability suite"; its Overview tab tracks deliverability across the account. [03:10, 03:14, 03:16, 03:22, 03:26] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 31]
-- claim (advice): Tim Yakubson says: Do not send cold email from your main domain: at 20 to 30 emails per inbox per day, a domain eventually gets flagged or blacklisted and mail lands in junk, promotions and spam, and if the main domain is flagged, mail to investors, friends, colleagues and existing customers lands in junk too. [04:07, 04:12, 04:22, 04:29, 04:32, 04:39, 04:48] [9ZgJyU9OCx0; Part 1: email deliverability, line 35]
-- claim (advice): Tim Yakubson says: Cold email signatures must have no links, attachments or images, or mail goes to spam. [09:06, 09:12, 09:16] [9ZgJyU9OCx0; Part 1: email deliverability, line 58]
-- claim (advice): Tim Yakubson says: To bulk edit signatures in Apollo, select all mailboxes, click Apply signature, then Add manually; the same bulk mailbox screen also sets sending limits and adds opt-out links. [09:26, 09:29, 09:30, 09:32, 09:34] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 59]
-- claim (advice): Tim Yakubson says: Disable open tracking on cold email, because it adds a pixel, which acts like a link or attachment and pushes mail toward promotions. [09:34, 09:38, 09:45, 09:50, 09:54] [9ZgJyU9OCx0; Part 1: email deliverability, line 61]
-- claim (advice): Tim Yakubson says: Send no more than 20 emails per day per mailbox. [10:12] [9ZgJyU9OCx0; Part 1: email deliverability, line 64]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Deliverability rule: a daily check for sharp drop-off on inboxes [00:27:50, 00:27:53] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
-- claim (advice): Alan D'Souza and Abhishek says: Only worry about major blacklists such as Spamhaus, not minor ones: a new email blacklist appears almost every other day, and email providers take very few blacklists into account. You know you are on a major blacklist because your bounce rate jumps to 90 percent. [00:17:13, 00:17:16, 00:17:20, 00:17:21, 00:17:25, 00:17:27, 00:17:33, 00:17:37, 00:17:38, 00:17:41] [EWSGECVxbCc; Position, line 15]
-- claim (explanation): Alan D'Souza and Abhishek says: Receiving-side inbox filters are AI too and learn which copy is irrelevant or overly personalised. [00:13:16, 00:13:17, 00:13:22] [EWSGECVxbCc; AI agents sending email, line 110]
-- claim (prediction): Alan D'Souza and Abhishek says: Over the next year inbox filters will get stronger. [00:15:05, 00:15:09] [EWSGECVxbCc; What comes next, line 119]
-- claim (explanation): Alan D'Souza and Abhishek says: SURBL is a minor blacklist that hits delivery to secure gateways such as Mimecast and Proofpoint; it targets patterns like main domain abc.com with sending domains such as try abc, get abc and abc hq. Its 4 signals are signal 1, similar domain names; signal 2, domains forwarding to the same location; signal 3, domains registered at the same or similar timestamps; and signal 4, domains registered at the same registrar, and when all 4 match they try to blacklist the domains and go after the practice. [00:15:37, 00:15:47, 00:15:51, 00:16:04, 00:16:08, 00:16:34, 00:16:35, 00:16:37, 00:16:39, 00:16:41, 00:16:43, 00:16:45, 00:16:48] [EWSGECVxbCc; Blacklists, line 124]
-- claim (explanation): Alan D'Souza and Abhishek says: Heatwave is a very recent blacklist that began in early September and aims at outbound practices by listing them. [00:16:56, 00:16:59, 00:17:01, 00:17:06, 00:17:08] [EWSGECVxbCc; Blacklists, line 135]
-- claim (opinion): Alan D'Souza and Abhishek says: With good practice, the right infrastructure and the right sequencer, there is nothing to worry about from blacklists. [00:17:45, 00:17:47, 00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Blacklists, line 140]
-- claim (explanation): Austin Schneider says: In 2024 Gmail and Yahoo brought in AI spam filters that spot mass campaign patterns, not only keywords, by looking at sender behaviour, engagement rates and campaign structure. Microsoft brought in the same kind of AI spam filtering in 2025. [00:29, 00:58] [h8u840Wm-BI; Why the old way stopped working, line 24]
-- claim (result): Austin Schneider says: Inbox placement for bulk senders fell 10 to 27 percent in Q1 2025 against Q1 2024. [00:58, 01:18] [h8u840Wm-BI; Why the old way stopped working, line 29]
-- claim (explanation): Austin Schneider says: Gmail and other providers now weigh engagement quality, not only sender reputation, and the engagement signals they measure are positive replies and clicks. [01:30] [h8u840Wm-BI; Why the old way stopped working, line 30]
-- claim (explanation): Austin Schneider says: Low engagement on cold emails hurts future deliverability. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 32]
-- claim (explanation): Austin Schneider says: Spray and pray cold email with only a personalized first line gets marked as spam and deleted, which costs reputation and deliverability and brings no replies. [01:49, 02:06] [h8u840Wm-BI; Why the old way stopped working, line 35]
-- claim (explanation): Jayden Leilua says: Landing in spam wipes out the value of the copy, list, targeting and offer. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 22]
-- claim (explanation): Jayden Leilua says: Subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
-- claim (advice): Jayden Leilua says: Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). Under about 80% inbox placement means the domain is probably burned; switch to batch B or buy new infrastructure. [00:14:30, 00:14:59] [hpp8e7NZsDY; Batch rotation and health checks, line 109]
-
-## Email warm-up
-
-Sources: 7
-Also called: inbox warming
-
-Links:
-- shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
-- shapes: Cold email deliverability. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- shapes: Cold email deliverability. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
-- shapes: Cold email deliverability. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
-- link not explained: Email sequencers. [xmaYkKmE0aM]
-- is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- comes after: Sending infrastructure. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
-- is shaped by: Sending infrastructure. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
-- is part of: Sending infrastructure. Alan counts warm-up emails inside the daily safe sending volume. [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
-- is part of: Sending infrastructure. Warm-up length is listed as one of the things infrastructure covers. [hpp8e7NZsDY; Part 1: email infrastructure, line 24]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- claim (advice): Jayden Leilua says: Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47] [xLgUmmygR2I; Step 2: warm-up, line 34]
-- claim (product): Christian Bonnier, Daniel says: Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 47]
-- claim (advice): Tim Yakubson says: Switch on the Start warmup toggle on each mailbox in Apollo; for mailboxes never warmed before, choose Apollo's automated warm-up option, which he calls critical, then after clicking Continue fill in personal and inbox details to start warm-up. [07:22, 07:26, 07:35, 07:41, 08:10, 08:16, 08:20] [9ZgJyU9OCx0; Part 1: email deliverability, line 49]
-- claim (explanation): Tim Yakubson says: Warm-up trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox; its purpose is to build sender reputation before real outreach starts. [07:48, 07:56, 08:03, 08:08] [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- claim (advice): Tim Yakubson says: When the deliverability column reaches 100%, switch the mailbox toggle to inbox ramp up, the point where cold outreach can begin. [08:26, 08:28, 08:35, 08:39, 08:41] [9ZgJyU9OCx0; Part 1: email deliverability, line 55]
-- claim (advice): Tim Yakubson says: Start ramp up at 10 emails per day per inbox, up to 2 per hour. [08:52, 08:56, 08:59] [9ZgJyU9OCx0; Part 1: email deliverability, line 57]
-- claim (advice): Tim Yakubson says: Warm inboxes for at least 2 weeks before sending cold email. [10:04, 10:05] [9ZgJyU9OCx0; Part 1: email deliverability, line 63]
-- claim (advice): Austin Schneider says: Warm up new email accounts before sending; do not start the day after buying. Warm-up builds sender reputation so mail lands in the inbox. [03:46, 03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 54]
-- claim (product): Austin Schneider says: Instantly runs warm-up automatically to keep sender reputation high and does the rest of the technical email setup for you. [04:55, 05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 67]
-- claim (product): Austin Schneider says: You can connect existing email accounts to Instantly and it warms them up, or you can buy pre-warmed email accounts in Instantly. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 72]
-- claim (advice): Austin Schneider says: Allow two weeks of warm-up and wait for a 100 percent health score before sending. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 74]
-- claim (advice): Jayden Leilua says: Warm-up settings: a Google inbox has a daily warm-up limit of 25, starts at 5 a day and rises by 3 a day; an Outlook inbox has a daily limit of 6, starts at 6 and has no daily increase. [00:12:36, 00:12:58] [hpp8e7NZsDY; Warm-up, line 96]
-- claim (product): Jayden Leilua says: Plus Vibe can select all accounts and enable warm-up in bulk with tailored settings; he recommends it and links it. [00:12:58] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Warm-up, line 100]
-- claim (advice): Jayden Leilua says: Warm up for two weeks before sending a single email, to build domain reputation. [00:13:28, 00:15:28] [hpp8e7NZsDY; Warm-up, line 101]
-
 ## Offer creation
 
-Sources: 7
+Sources: 8
 
 Links:
 - link not explained: Closed-lost reactivation. [J4snZzT7HzY]
@@ -1240,6 +1167,7 @@ Links:
 - comes after: Pain research. The problems found are the input for the offer. [xLgUmmygR2I; Step 4: offer, line 55]
 - comes after: Pain research. The pains are grouped first, then turned into an offer angle. [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
 - includes: Video in outreach. His front-end offer is a Loom showing the mechanism behind a client result. [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 317]
+- shapes: Video in outreach. The hand-recorded videos worked partly because the offer fitted the market. [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 41]
 
 Items:
 - claim (method): Jayden Leilua says: He uses four mechanisms in every offer but does not name them here. [08:12] [xmaYkKmE0aM; Step 3: offer, line 55]
@@ -1282,6 +1210,85 @@ Items:
 - claim (opinion): Jayden Leilua says: An offer is half the machine; the other half puts it before the right people. [00:52:04] [hpp8e7NZsDY; Seven-axis scorecard, line 304]
 - claim (method): Jayden Leilua says: Velocityflow builds the front-end offer with a custom GPT based on Hormozi's value equation, called $100M Offers. Example prompt: a front-end offer for a done-for-you cold email agency; then answer its questions. [00:54:08, 00:54:32] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 315]
 - claim (advice): Jayden Leilua says: Offer a 'complimentary audit' call; he avoids 'free audit' because it adds sales friction. [00:59:16] [hpp8e7NZsDY; His example script, line 341]
+- example: Example venue offer: help venues win more weekday events, especially corporate bookings, with payment only if bookings are delivered. The proof was that venues typically see three to five extra bookings a month, and the close asked whether they were open to a short chat. [02:41] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 37]
+- claim (explanation): Hoani Taylor says: The hand-recorded video outreach to venues worked partly because the offer fitted the market. [02:41] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 41]
+
+## Account scoring
+
+Sources: 7
+Also called: account tiering, account triage, account qualification
+
+Links:
+- shapes: Account-based marketing. Tiering let Recurly put spend where the upside was largest without breaking a test budget. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 123]
+- is done with: AI assistants in outbound. A custom AI prompt sorts prospects into ICP or bad fit. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
+- comes after: Buying signals. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
+- includes: Buying signals. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- is shaped by: Buying signals. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+- is shaped by: Buying signals. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
+- link not explained: Closed-lost reactivation. [J4snZzT7HzY]
+- shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
+- is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
+- comes after: Data enrichment. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
+- link not explained: Data enrichment. [hpp8e7NZsDY]
+- is part of: GTM engineering. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
+- comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
+- comes before: Stakeholder mapping. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+
+Items:
+- claim (method): Tom Bonagura (audience members ask questions) says: He calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27] [xcmKswWJSY0; Position, line 20]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05] [xcmKswWJSY0; The account states, line 65]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Triage recheck state, re-enrichment every 60 days brings back companies that were too small. [03:53, 03:55, 03:59] [xcmKswWJSY0; The account states, line 66]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25] [xcmKswWJSY0; The account states, line 69]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: The scoring algorithm helped the meeting booked rate a lot. [08:10, 08:13] [xcmKswWJSY0; Questions, line 110]
+- claim (advice): Tim Yakubson says: Apollo's scores filter is set up manually at first through Manage scores: create a score via settings, Scoring, Create score, name it and apply it to every prospect added to any list; the score then works as a filter. [19:27, 19:31, 19:33, 19:38, 19:41, 19:46, 19:50] [9ZgJyU9OCx0; Part 3: advanced filters, line 111]
+- claim (advice): Tim Yakubson says: Drag each signal into excellent, good and fair boxes, which takes a while; his example signals scored excellent are a new product or service and recent funding. [19:59, 20:01, 20:06, 20:09] [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- claim (product): Tim Yakubson says: Once Apollo scores are set, one click filters to excellent or good fits only. [20:15, 20:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 116]
+- example: His qualify prompt defines ideal prospects as associates at consulting firms and outputs "ICP" or "bad fit". [24:14, 24:17, 24:26] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
+- claim (advice): Tim Yakubson says: After Apply updates, each Apollo row shows its AI result, such as ICP; filter the AI custom field to ICP to drop prospects who do not fit. [24:40, 24:45, 24:52, 24:55, 25:02] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 135]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: At scale Krista hands the bot a list of companies from a large book of business: her skill pulls accounts from Salesforce and builds a Google Sheet with intent data, using job postings, engineering headcount growth and warmest contacts as signals [00:12:24, 00:12:35, 00:12:43, 00:12:48, 00:12:50, 00:13:25, 00:13:30, 00:13:34] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 78]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks top accounts, five at a time for Krista, though more is possible [00:12:53, 00:12:55] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 80]
+- claim (advice): Jai Toor says: Turn the signal audit result into a better outbound scoring or inbound qualification system. [09:41] [dvSdi86fa9A; Actions, line 27]
+- claim (explanation): Jai Toor says: In code, an agent can enrich accounts, score them, explain why, and back test against past wins and losses. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 54]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Snowflake selected accounts with sales using past pipeline, open engagement and product signals. They were mostly existing customers with white space for a new line of business, plus prospects already engaged or in late-stage pipeline. [00:10:15, 00:16:31] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 38]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Recurly split the list by loss reason and by whether there had been a prior conversation or the account was fully cold. Tier 1 was 50 accounts chosen with sales, with high personal touch: AEs and SDRs as one team on deep account research, stakeholder mapping, event invites and a Claude skill for rough revenue recovery math. Tiers 2 and 3 were 150 accounts with digital air cover, SDR outreach based on persona research, persona content and email nurture. Tiering let spend go where upside was largest without breaking a test budget. [00:29:31, 00:30:01, 00:35:27, 00:35:55] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 119]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: With sales, Lendio found home service platforms were likely the highest ACV, and each AE hand-picked accounts, 10 in total. All 10 were ice cold, with no engagement and little prior outreach, because the goal was only to see if one cold account could be activated. [00:40:27, 00:43:05] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 168]
+- claim (method): Jayden Leilua says: ICP confirmation agent in Clay: an AI column reads the company website and outputs 'yes' only for a fit, nothing otherwise. The prompt must describe your ideal customer, refined over several rounds. Leaving non-fits blank lets you filter the column to 'is not empty'. Other AI columns, such as a touch point, use the same method. [00:25:06, 00:25:36, 00:25:54, 00:26:23] [hpp8e7NZsDY; Clay enrichment, line 160]
+
+## Email warm-up
+
+Sources: 7
+Also called: inbox warming
+
+Links:
+- shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
+- shapes: Cold email deliverability. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- shapes: Cold email deliverability. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
+- shapes: Cold email deliverability. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
+- link not explained: Email sequencers. [xmaYkKmE0aM]
+- is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- comes after: Sending infrastructure. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
+- is shaped by: Sending infrastructure. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
+- is part of: Sending infrastructure. Alan counts warm-up emails inside the daily safe sending volume. [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
+- is part of: Sending infrastructure. Warm-up length is listed as one of the things infrastructure covers. [hpp8e7NZsDY; Part 1: email infrastructure, line 24]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- claim (advice): Jayden Leilua says: Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47] [xLgUmmygR2I; Step 2: warm-up, line 34]
+- claim (product): Christian Bonnier, Daniel says: Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 47]
+- claim (advice): Tim Yakubson says: Switch on the Start warmup toggle on each mailbox in Apollo; for mailboxes never warmed before, choose Apollo's automated warm-up option, which he calls critical, then after clicking Continue fill in personal and inbox details to start warm-up. [07:22, 07:26, 07:35, 07:41, 08:10, 08:16, 08:20] [9ZgJyU9OCx0; Part 1: email deliverability, line 49]
+- claim (explanation): Tim Yakubson says: Warm-up trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox; its purpose is to build sender reputation before real outreach starts. [07:48, 07:56, 08:03, 08:08] [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- claim (advice): Tim Yakubson says: When the deliverability column reaches 100%, switch the mailbox toggle to inbox ramp up, the point where cold outreach can begin. [08:26, 08:28, 08:35, 08:39, 08:41] [9ZgJyU9OCx0; Part 1: email deliverability, line 55]
+- claim (advice): Tim Yakubson says: Start ramp up at 10 emails per day per inbox, up to 2 per hour. [08:52, 08:56, 08:59] [9ZgJyU9OCx0; Part 1: email deliverability, line 57]
+- claim (advice): Tim Yakubson says: Warm inboxes for at least 2 weeks before sending cold email. [10:04, 10:05] [9ZgJyU9OCx0; Part 1: email deliverability, line 63]
+- claim (advice): Austin Schneider says: Warm up new email accounts before sending; do not start the day after buying. Warm-up builds sender reputation so mail lands in the inbox. [03:46, 03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 54]
+- claim (product): Austin Schneider says: Instantly runs warm-up automatically to keep sender reputation high and does the rest of the technical email setup for you. [04:55, 05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 67]
+- claim (product): Austin Schneider says: You can connect existing email accounts to Instantly and it warms them up, or you can buy pre-warmed email accounts in Instantly. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 72]
+- claim (advice): Austin Schneider says: Allow two weeks of warm-up and wait for a 100 percent health score before sending. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 74]
+- claim (advice): Jayden Leilua says: Warm-up settings: a Google inbox has a daily warm-up limit of 25, starts at 5 a day and rises by 3 a day; an Outlook inbox has a daily limit of 6, starts at 6 and has no daily increase. [00:12:36, 00:12:58] [hpp8e7NZsDY; Warm-up, line 96]
+- claim (product): Jayden Leilua says: Plus Vibe can select all accounts and enable warm-up in bulk with tailored settings; he recommends it and links it. [00:12:58] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Warm-up, line 100]
+- claim (advice): Jayden Leilua says: Warm up for two weeks before sending a single email, to build domain reputation. [00:13:28, 00:15:28] [hpp8e7NZsDY; Warm-up, line 101]
 
 ## GTM engineering
 
@@ -2174,6 +2181,81 @@ Items:
 - claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Reps may prefer attaching a file to linking out. [49:59] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 223]
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sales got a prescriptive guide per stakeholder: what drives them, why they matter to the deal, and the re-entry hook for each role. [00:31:29, 00:31:50] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 133]
 
+## Service business models
+
+Sources: 2
+Also called: agency model, consulting, pilot pricing, productised service, retainers
+
+Links:
+- link not explained: GTM engineering. [pudUuhy5BgQ]
+- link not explained: Hiring and job search. [pudUuhy5BgQ]
+
+Items:
+- claim (method): Michael Saruggia says: Consulting is his own business and the route he rates best and picks: a few high-ticket clients, a 90-day pilot then a retainer, embedded with the team, at a 10,000 a month retainer per client. The pilot is usually 25,000 dollars over 90 days with set KPIs and deliverables; after it he sells a retainer, selling a retainer directly happens far less often, and his pitch is working one to one with the team as an embedded operator. [00:08:40, 00:09:08, 00:10:07] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Three ways to earn, line 75]
+- claim (explanation): Michael Saruggia says: A productised service or agency charges pay per meeting, pay per lead or a small retainer, for example a 2K service across 50 clients. [00:09:08, 00:09:38, 00:10:07] [pudUuhy5BgQ; Three ways to earn, line 76]
+- claim (explanation): Michael Saruggia says: An agency has lower margin and profit because of costs and a pricier tech stack, while as a consultant he does not pay for the tech stack. [00:10:07] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Three ways to earn, line 84]
+- claim (product): Hoani Taylor says: Taylor invites B2B companies that want to scale outbound to book a call with his team. [12:05] Sells: Taylor's outbound service (own-offer). [I8hLGFE2YNY; Side topics, line 130]
+
+## Video in outreach
+
+Sources: 2
+Also called: Loom videos, VSL, personalized video, video sales letter
+
+Links:
+- shapes: Cold email deliverability. A video in the first cold email causes deliverability problems. [I8hLGFE2YNY; First email or second email, line 100]
+- is part of: Offer creation. His front-end offer is a Loom showing the mechanism behind a client result. [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 317]
+- is shaped by: Offer creation. The hand-recorded videos worked partly because the offer fitted the market. [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 41]
+- is set against: Personalization. He tells viewers to scale authority with one video, not personalization. [hpp8e7NZsDY; His example script, line 345]
+- link not explained: Reply handling. [hpp8e7NZsDY]
+
+Items:
+- claim (explanation): Jayden Leilua says: He says personalized Looms still work, but at scale they become a production line: per lead 60 seconds recording, 60 editing and 60 uploading to the sequencer. 1,000 leads at 60 seconds a video is about 16 hours of recording. [00:52:36, 00:53:05] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 307]
+- claim (result): Jayden Leilua says: Personalized Loom results are not even 10 times better than a good email; the lift is small at best. [00:53:05] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 309]
+- claim (explanation): Jayden Leilua says: Trust comes from showing expertise, not from naming their company, so scale authority, not personalization. [00:53:05, 00:53:39, 00:59:45] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 311]
+- claim (method): Jayden Leilua says: Think like a VSL, which sells strangers through content, real authority and a clear offer: record one video and send it to every interested reply. [00:53:39] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 312]
+- claim (opinion): Jayden Leilua says: Done right, one video sent to every interested reply beats any personalized Loom. [00:53:39, 00:54:08] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 314]
+- claim (method): Jayden Leilua says: His front-end offer is a Loom showing the mechanism that got a client a result. [00:54:32] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 317]
+- claim (result): Jayden Leilua says: He puts the chance that a 'yes' reply clicks the video at about 90%. [00:55:55] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 324]
+- claim (explanation): Jayden Leilua says: The video does the selling, so callers arrive warm. [00:55:55, 00:56:24] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 325]
+- claim (method): Jayden Leilua says: Two-part video framework: first disarm, acknowledging the format, such as a video being easier than a long email, before pitching, which lowers their guard, feels more personal than forced personalization and comes across like a free lead magnet they could act on alone; then proof, answering why they should listen and what you have done, such as a client result and how. [00:56:29, 00:56:58, 00:57:19] [hpp8e7NZsDY; Two-part video framework, line 328]
+- claim (advice): Jayden Leilua says: A video length of one to two minutes works best in his experience. [00:57:48] [hpp8e7NZsDY; Two-part video framework, line 332]
+- claim (advice): Jayden Leilua says: The video must sound real, or viewers leave in the first seconds. [00:57:48] [hpp8e7NZsDY; Two-part video framework, line 333]
+- example: His example video script: open by saying a quick video beats explaining over email, skipping 'hey first name' since it is not personalized; context: who he is, and that Velocityflow builds and runs cold email systems booking meetings for B2B clients in commercial services; difference: targeted infrastructure, specific domains, sequences and targeting on the real ICP, not blasts to huge lists; result: higher reply rates from qualified people, and intent-based targeting can be added; audit content: their situation, a campaign for their market, timing, volume and realistic results, theirs to use, no pressure; urgency: only a few established businesses wanting a steady outbound channel, reply to schedule. [00:58:18, 00:58:47, 00:59:16, 00:59:45] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; His example script, line 337]
+- claim (explanation): Hoani Taylor says: The main obstacle with personalised video is producing enough of it. One Loom recording can become thousands of personalised videos sent at scale. [00:00, 01:45] [I8hLGFE2YNY; Position, line 11]
+- claim (result): Hoani Taylor says: Taylor's team currently sends around half a million personalised videos a month, and he believes they are among the largest senders in this space. [00:00, 00:26] Sells: Taylor's outbound service (own-offer). [I8hLGFE2YNY; Position, line 12]
+- claim (result): Hoani Taylor says: Personalised video at scale has helped Taylor's team and their clients book more than 10,000 calls. [00:00] Sells: Taylor's outbound service (own-offer). [I8hLGFE2YNY; Position, line 13]
+- claim (advice): Hoani Taylor says: The outreach video's job is to build trust and convince the prospect there is something of value for them. It is not there to sell. [01:18, 01:45] [I8hLGFE2YNY; Position, line 16]
+- claim (opinion): Hoani Taylor says: Scaling personal video with a tool keeps most of its benefit, but not all of it. [01:45] [I8hLGFE2YNY; Position, line 19]
+- claim (explanation): Hoani Taylor says: A richer medium builds more trust, in rising order text, audio, video, in person, because face, gestures and tone persuade far better than words on paper or email. Moving up the scale improves the odds of turning a sceptical cold prospect into a trusting buyer. [00:26, 00:55, 01:18] [I8hLGFE2YNY; Why video, line 23]
+- claim (method): Hoani Taylor says: About two and a half to three years ago Taylor's team began by recording Loom after Loom in an Airbnb in the bush, each made on the prospect's own website. Daniel (name not checked) did the recording, and a clip of him is shown on screen. [02:12] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 29]
+- example: The hand-recorded video opens with a friendly greeting by first name and Daniel's own name, then says he wanted to get in touch and so made a quick Loom. [02:12, 02:41] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 32]
+- example: An example opener apologised for adding to the prospect's emails and said a quick video was made about their website. They then clicked the private events tab and mentioned seeing that the venue hosts private events. [02:12, 02:41] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 34]
+- claim (explanation): Hoani Taylor says: The hand-recorded videos also worked because the tone was genuine, knowing the subject helped and using industry jargon helped. [03:07] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 42]
+- claim (result): Hoani Taylor says: Recording by hand, about 80 videos a day was the most they could manage, giving about five booked calls, around 6 percent, which Taylor hedges as rough maths. [03:07] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 45]
+- claim (method): Hoani Taylor says: They learned what Charlie Morgan called the "Terminator Loom" method: one audio recording reused over a screen recording of someone scrolling each prospect's website, done by a full-time virtual assistant. Software later did the same job, with the speaker's video in a corner over the website. [03:26, 03:54, 04:04] [I8hLGFE2YNY; How scaling developed, line 49]
+- claim (method): Hoani Taylor says: To make the source video, make a free Loom account, record one video camera only and full screen, download it as an MP4 and upload it to the video platform. [05:02] [I8hLGFE2YNY; Tools, line 58]
+- tool: Sendr is a personalised video tool Taylor has used a lot and demonstrates. He says he is currently associated with it, and the video description carries a Sendr link. [04:04, 04:34] Sells: Sendr (partner). [I8hLGFE2YNY; Tools, line 59]
+- tool: Pitchlane is a personalised video tool Taylor has used a lot. [04:04, 04:34] [I8hLGFE2YNY; Tools, line 60]
+- tool: Weasley (name not checked) and Sendspark are listed as other personalised video tool options that Taylor has not used. [04:04] [I8hLGFE2YNY; Tools, line 61]
+- claim (opinion): Hoani Taylor says: Taylor thinks there are a few other such tools too, and that all of them do fundamentally the same thing: a richer medium at scale. [04:04, 04:34] [I8hLGFE2YNY; Tools, line 64]
+- claim (method): Hoani Taylor says: Add personalisation such as the prospect's website scrolling: in Sendr, create a template from scratch, upload the recording, choose edit media, then add magic, pick the dynamic background so the video sits over each lead's website, and save. [05:02, 05:29, 05:56, 06:24] Sells: Sendr (partner). [I8hLGFE2YNY; Workflow, line 72]
+- claim (product): Hoani Taylor says: Sendr builds a personalised landing page as well as the video, which Taylor finds a nice extra. A fuller page example shown on screen carries more information and can pull in businesses the company works with, and pages can be taken much further, though his demo focuses on the video. [05:56, 06:24, 06:54] Sells: Sendr (partner). [I8hLGFE2YNY; Sendr demonstration, line 80]
+- example: The Sendr demo lead list has company name, website, first name, email address and location. It is an old list already used for a client, about 135 leads. [06:54, 07:20] Sells: Sendr (partner). [I8hLGFE2YNY; Sendr demonstration, line 86]
+- claim (method): Hoani Taylor says: Upload a CSV of leads with names and websites from the home screen and import it. In data studio, choose the personalised page template, map the company and first name fields, set the website field for the GIF that goes into the email and as the dynamic background, run all rows and wait while the video renders over each lead's website. [05:02, 05:29, 07:20, 07:48, 08:16] Sells: Sendr (partner). [I8hLGFE2YNY; Workflow, line 73]
+- claim (method): Hoani Taylor says: Download the finished CSV with its custom embed code, upload it as leads in a new email campaign, bring the video in as a custom variable and put the embed code into the emails, as with a normal Loom. [05:29, 08:16, 08:45] Sells: Sendr (partner). [I8hLGFE2YNY; Workflow, line 75]
+- claim (advice): Hoani Taylor says: Preview the campaign email to check that each lead gets their own video. [09:07] Sells: Sendr (partner). [I8hLGFE2YNY; Sendr demonstration, line 96]
+- claim (product): Hoani Taylor says: The same Sendr process scales past the 121 leads mentioned in the demo to 1,000, 10,000, 100,000 or 1,000,000. [09:07] Sells: Sendr (partner). [I8hLGFE2YNY; Sendr demonstration, line 97]
+- claim (explanation): Hoani Taylor says: In the automated approach, email one can ask to send a video and everyone gets it in email two a day later, reply or not. It suits volume, is simpler and probably gives slightly more results short term. [09:56, 10:42] [I8hLGFE2YNY; First email or second email, line 107]
+- claim (explanation): Hoani Taylor says: In the permission approach, email one asks to send a video and only those who say yes get it, with an inbox manager typically rendering the page for each yes. It suits efficiency, uses fewer credits and its plain text helps long-term deliverability, but it is slower. [09:56, 10:22, 10:42] [I8hLGFE2YNY; First email or second email, line 108]
+- example: Example permission email: note what the prospect does, cite a result for a similar company, and ask to send a video explainer. [11:09] [I8hLGFE2YNY; First email or second email, line 111]
+- claim (advice): Hoani Taylor says: Both the automated and permission approaches work, and the choice depends on your situation and what you are optimising for, so test both. [10:42] [I8hLGFE2YNY; First email or second email, line 112]
+- claim (advice): Hoani Taylor says: The permission based approach to sending video is probably the place to start. [10:42] [I8hLGFE2YNY; First email or second email, line 115]
+- claim (explanation): Hoani Taylor says: Lip sync uses AI to change the mouth and audio to say each lead's name. It costs many more credits, and most platforms offer it. [11:09, 11:37] [I8hLGFE2YNY; Lip sync, audio sync or no name, line 121]
+- claim (opinion): Hoani Taylor says: Audio sync changes only the audio and not the lips. It is cheaper but looks somewhat janky. [11:37] [I8hLGFE2YNY; Lip sync, audio sync or no name, line 122]
+- claim (advice): Hoani Taylor says: Taylor recommends a no-name video, where the script never says the lead's name, as the cheapest and easiest option. [11:37, 12:05] [I8hLGFE2YNY; Lip sync, audio sync or no name, line 123]
+- example: A no-name video can open by admitting it is a bit odd to get a video by email. [11:37] [I8hLGFE2YNY; Lip sync, audio sync or no name, line 125]
+- claim (opinion): Hoani Taylor says: With a website background and a good offer, lip sync makes little difference, which Taylor calls his opinion. [12:05] [I8hLGFE2YNY; Lip sync, audio sync or no name, line 126]
+
 ## Account-based marketing
 
 Sources: 1
@@ -2660,44 +2742,6 @@ Items:
 - claim (prediction): Cody Schneider says: Cody Schneider says the basic version of the post is pretty good and will rank [08:35, 08:38] [paF4J941uqg; Example: versus keyword campaign, line 65]
 - claim (advice): Cody Schneider says: For better content, have an AI interview you for about 30 minutes on the topic and use the transcript for your perspective, opinions and point of view, combining it with the scraped pages, your tone of voice and a style guide as source material. Cody Schneider says writing from these together gives the best output [08:11, 08:13, 08:15, 08:16, 08:18, 08:24, 08:26, 08:29, 08:31, 08:33, 08:34] [paF4J941uqg; Better content (described, not shown), line 68]
 
-## Service business models
-
-Sources: 1
-Also called: agency model, consulting, pilot pricing, productised service, retainers
-
-Links:
-- link not explained: GTM engineering. [pudUuhy5BgQ]
-- link not explained: Hiring and job search. [pudUuhy5BgQ]
-
-Items:
-- claim (method): Michael Saruggia says: Consulting is his own business and the route he rates best and picks: a few high-ticket clients, a 90-day pilot then a retainer, embedded with the team, at a 10,000 a month retainer per client. The pilot is usually 25,000 dollars over 90 days with set KPIs and deliverables; after it he sells a retainer, selling a retainer directly happens far less often, and his pitch is working one to one with the team as an embedded operator. [00:08:40, 00:09:08, 00:10:07] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Three ways to earn, line 75]
-- claim (explanation): Michael Saruggia says: A productised service or agency charges pay per meeting, pay per lead or a small retainer, for example a 2K service across 50 clients. [00:09:08, 00:09:38, 00:10:07] [pudUuhy5BgQ; Three ways to earn, line 76]
-- claim (explanation): Michael Saruggia says: An agency has lower margin and profit because of costs and a pricier tech stack, while as a consultant he does not pay for the tech stack. [00:10:07] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Three ways to earn, line 84]
-
-## Video in outreach
-
-Sources: 1
-Also called: Loom videos, VSL, personalized video, video sales letter
-
-Links:
-- is part of: Offer creation. His front-end offer is a Loom showing the mechanism behind a client result. [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 317]
-- is set against: Personalization. He tells viewers to scale authority with one video, not personalization. [hpp8e7NZsDY; His example script, line 345]
-- link not explained: Reply handling. [hpp8e7NZsDY]
-
-Items:
-- claim (explanation): Jayden Leilua says: He says personalized Looms still work, but at scale they become a production line: per lead 60 seconds recording, 60 editing and 60 uploading to the sequencer. 1,000 leads at 60 seconds a video is about 16 hours of recording. [00:52:36, 00:53:05] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 307]
-- claim (result): Jayden Leilua says: Personalized Loom results are not even 10 times better than a good email; the lift is small at best. [00:53:05] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 309]
-- claim (explanation): Jayden Leilua says: Trust comes from showing expertise, not from naming their company, so scale authority, not personalization. [00:53:05, 00:53:39, 00:59:45] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 311]
-- claim (method): Jayden Leilua says: Think like a VSL, which sells strangers through content, real authority and a clear offer: record one video and send it to every interested reply. [00:53:39] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 312]
-- claim (opinion): Jayden Leilua says: Done right, one video sent to every interested reply beats any personalized Loom. [00:53:39, 00:54:08] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 314]
-- claim (method): Jayden Leilua says: His front-end offer is a Loom showing the mechanism that got a client a result. [00:54:32] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 317]
-- claim (result): Jayden Leilua says: He puts the chance that a 'yes' reply clicks the video at about 90%. [00:55:55] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 324]
-- claim (explanation): Jayden Leilua says: The video does the selling, so callers arrive warm. [00:55:55, 00:56:24] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 325]
-- claim (method): Jayden Leilua says: Two-part video framework: first disarm, acknowledging the format, such as a video being easier than a long email, before pitching, which lowers their guard, feels more personal than forced personalization and comes across like a free lead magnet they could act on alone; then proof, answering why they should listen and what you have done, such as a client result and how. [00:56:29, 00:56:58, 00:57:19] [hpp8e7NZsDY; Two-part video framework, line 328]
-- claim (advice): Jayden Leilua says: A video length of one to two minutes works best in his experience. [00:57:48] [hpp8e7NZsDY; Two-part video framework, line 332]
-- claim (advice): Jayden Leilua says: The video must sound real, or viewers leave in the first seconds. [00:57:48] [hpp8e7NZsDY; Two-part video framework, line 333]
-- example: His example video script: open by saying a quick video beats explaining over email, skipping 'hey first name' since it is not personalized; context: who he is, and that Velocityflow builds and runs cold email systems booking meetings for B2B clients in commercial services; difference: targeted infrastructure, specific domains, sequences and targeting on the real ICP, not blasts to huge lists; result: higher reply rates from qualified people, and intent-based targeting can be added; audit content: their situation, a campaign for their market, timing, volume and realistic results, theirs to use, no pressure; urgency: only a few established businesses wanting a steady outbound channel, reply to schedule. [00:58:18, 00:58:47, 00:59:16, 00:59:45] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; His example script, line 337]
-
 ## Web scraping tools
 
 Sources: 1
@@ -2768,6 +2812,7 @@ Items:
 - DtiKujg-gfc: Grok Bot for GTM with Krista Letz (Ent GTM, SpaceXAI) and Eric Nowoslawski (Founder, GrowthEngineX), Brendan Short (host), Krista Letz, Eric Nowoslawski. https://www.youtube.com/watch?v=DtiKujg-gfc
 - EWSGECVxbCc: Building Email Infra That Actually Scales w/ Alan DSouza | S02 EP03, Alan D'Souza and Abhishek. https://www.youtube.com/watch?v=EWSGECVxbCc
 - F1U-YNM3zoA: Where Outbound Goes to Die: The Only SDR Metrics That Actually Matter, Mark Bedard, Matt O'Connell, Matt Volm. https://www.youtube.com/watch?v=F1U-YNM3zoA
+- I8hLGFE2YNY: How I Send 500K Loom Outreach A Month With One Recording, Hoani Taylor. https://www.youtube.com/watch?v=I8hLGFE2YNY
 - J4snZzT7HzY: ABM That Works: 4 Marketers Show Their Best Campaigns, Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session). https://www.youtube.com/watch?v=J4snZzT7HzY
 - N_HAfuyMlpM: Watch Me Build a $200,000 Cold Email System for a Stranger in 30 minutes, Christian Bonnier, Daniel. https://www.youtube.com/watch?v=N_HAfuyMlpM
 - Ouq5ayjDmmI: Apify Tutorial / How to Scrape Leads 2026, Alex Vacca. https://www.youtube.com/watch?v=Ouq5ayjDmmI

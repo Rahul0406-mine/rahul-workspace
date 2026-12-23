@@ -553,6 +553,24 @@
      "where": "Side topics, line 430"
     }
    }
+  },
+  "I8hLGFE2YNY": {
+   "title": "How I Send 500K Loom Outreach A Month With One Recording",
+   "speaker": "Hoani Taylor",
+   "file": "Work/condensed/how-i-send-500k-loom-outreach-a-month.md",
+   "link": "https://www.youtube.com/watch?v=I8hLGFE2YNY",
+   "interests": {
+    "Sendr": {
+     "kind": "partner",
+     "seen_in": "I8hLGFE2YNY",
+     "where": "Side topics, line 129"
+    },
+    "Taylor's outbound service": {
+     "kind": "own-offer",
+     "seen_in": "I8hLGFE2YNY",
+     "where": "Side topics, line 130"
+    }
+   }
   }
  },
  "topics": {
@@ -2915,6 +2933,33 @@
      "quote": "Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). [00:14:30]",
      "where": "Batch rotation and health checks, line 109",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not put the video in the first cold email, because it causes deliverability problems. [09:07, 09:34]",
+     "quote": "Taylor: do not put the video in the first cold email. [09:07, 09:34]",
+     "where": "Position, line 20",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Google and Microsoft dislike links sent to people never emailed before, because scams work by getting people to click links. [09:34]",
+     "quote": "Taylor: Google and Microsoft dislike links sent to people never emailed before. [09:34]",
+     "where": "First email or second email, line 101",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "A recent test of video in email one gave better results for only about six days, so Taylor says it is not worth it. [09:56]",
+     "quote": "Taylor: a recent test of video in email one gave better results for only about six days, so he says it is not worth it. [09:56]",
+     "where": "First email or second email, line 103",
+     "source": "I8hLGFE2YNY"
     }
    ],
    "related": {
@@ -3097,6 +3142,17 @@
       "quote": "Reason: no database filters perfectly, and personal lines on off-fit leads cut spam reports. [00:36:32]",
       "where": "Part 3: Claude Code instead of Clay, line 195"
      }
+    ],
+    "video in outreach": [
+     {
+      "source": "I8hLGFE2YNY",
+      "type": "shapes",
+      "from": "video in outreach",
+      "to": "cold email deliverability",
+      "reason": "A video in the first cold email causes deliverability problems.",
+      "quote": "Taylor: a video in email one causes deliverability problems. [09:07]",
+      "where": "First email or second email, line 100"
+     }
     ]
    },
    "sources": [
@@ -3106,7 +3162,8 @@
     "DtiKujg-gfc",
     "EWSGECVxbCc",
     "h8u840Wm-BI",
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "I8hLGFE2YNY"
    ]
   },
   "email warm up": {
@@ -9038,6 +9095,23 @@
      "quote": "Offer: a \"complimentary audit\" call; he avoids \"free audit\" because it adds sales friction. [00:59:16]",
      "where": "His example script, line 341",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example venue offer: help venues win more weekday events, especially corporate bookings, with payment only if bookings are delivered. The proof was that venues typically see three to five extra bookings a month, and the close asked whether they were open to a short chat. [02:41]",
+     "quote": "Taylor: example offer: help venues win more weekday events, especially corporate bookings. [02:41]",
+     "where": "Where they started: hand-recorded Looms, line 37",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The hand-recorded video outreach to venues worked partly because the offer fitted the market. [02:41]",
+     "quote": "Taylor: it worked partly because the offer fitted the market. [02:41]",
+     "where": "Where they started: hand-recorded Looms, line 41",
+     "source": "I8hLGFE2YNY"
     }
    ],
    "related": {
@@ -9177,6 +9251,15 @@
       "reason": "His front-end offer is a Loom showing the mechanism behind a client result.",
       "quote": "His front-end offer: a Loom showing the mechanism that got a client a result. [00:54:32]",
       "where": "Part 5: one Loom video instead of personalized ones, line 317"
+     },
+     {
+      "source": "I8hLGFE2YNY",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "video in outreach",
+      "reason": "The hand-recorded videos worked partly because the offer fitted the market.",
+      "quote": "Taylor: it worked partly because the offer fitted the market. [02:41]",
+      "where": "Where they started: hand-recorded Looms, line 41"
      }
     ],
     "demand generation": [
@@ -9198,7 +9281,8 @@
     "N_HAfuyMlpM",
     "h8u840Wm-BI",
     "J4snZzT7HzY",
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "I8hLGFE2YNY"
    ]
   },
   "choosing an ai model for writing": {
@@ -20005,6 +20089,15 @@
      "quote": "Agency has lower margin and profit because of costs and a pricier tech stack. [00:10:07]",
      "where": "Three ways to earn, line 84",
      "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Taylor's outbound service",
+     "text": "Taylor invites B2B companies that want to scale outbound to book a call with his team. [12:05]",
+     "quote": "Taylor: invites B2B companies wanting to scale outbound to book a call with his team. [12:05]",
+     "where": "Side topics, line 130",
+     "source": "I8hLGFE2YNY"
     }
    ],
    "related": {
@@ -20032,7 +20125,8 @@
     ]
    },
    "sources": [
-    "pudUuhy5BgQ"
+    "pudUuhy5BgQ",
+    "I8hLGFE2YNY"
    ]
   },
   "winning first clients": {
@@ -21279,6 +21373,304 @@
      "quote": "Open: a quick video beats explaining over email; skip \"hey first name\" since it is not personalized. [00:58:18]",
      "where": "His example script, line 337",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The main obstacle with personalised video is producing enough of it. One Loom recording can become thousands of personalised videos sent at scale. [00:00, 01:45]",
+     "quote": "Taylor: one Loom recording can become thousands of personalised videos sent at scale. [00:00]",
+     "where": "Position, line 11",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Taylor's outbound service",
+     "text": "Taylor's team currently sends around half a million personalised videos a month, and he believes they are among the largest senders in this space. [00:00, 00:26]",
+     "quote": "Taylor: they currently send around half a million personalised videos a month. [00:00, 00:26]",
+     "where": "Position, line 12",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Taylor's outbound service",
+     "text": "Personalised video at scale has helped Taylor's team and their clients book more than 10,000 calls. [00:00]",
+     "quote": "Taylor: this has helped them and their clients book more than 10,000 calls. [00:00]",
+     "where": "Position, line 13",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The outreach video's job is to build trust and convince the prospect there is something of value for them. It is not there to sell. [01:18, 01:45]",
+     "quote": "Taylor: the video's job is to build trust. [01:18, 01:45]",
+     "where": "Position, line 16",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Scaling personal video with a tool keeps most of its benefit, but not all of it. [01:45]",
+     "quote": "Taylor: scaling with a tool keeps most of the benefit of personal video, but not all of it. [01:45]",
+     "where": "Position, line 19",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A richer medium builds more trust, in rising order text, audio, video, in person, because face, gestures and tone persuade far better than words on paper or email. Moving up the scale improves the odds of turning a sceptical cold prospect into a trusting buyer. [00:26, 00:55, 01:18]",
+     "quote": "Taylor: a richer medium builds more trust with a prospect. [00:26]",
+     "where": "Why video, line 23",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "About two and a half to three years ago Taylor's team began by recording Loom after Loom in an Airbnb in the bush, each made on the prospect's own website. Daniel (name not checked) did the recording, and a clip of him is shown on screen. [02:12]",
+     "quote": "Taylor: they began about two and a half to three years ago, recording Loom after Loom in an Airbnb in the bush. [02:12]",
+     "where": "Where they started: hand-recorded Looms, line 29",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The hand-recorded video opens with a friendly greeting by first name and Daniel's own name, then says he wanted to get in touch and so made a quick Loom. [02:12, 02:41]",
+     "quote": "Daniel: the video opens with a friendly greeting by first name and his own name. [02:12]",
+     "where": "Where they started: hand-recorded Looms, line 32",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "An example opener apologised for adding to the prospect's emails and said a quick video was made about their website. They then clicked the private events tab and mentioned seeing that the venue hosts private events. [02:12, 02:41]",
+     "quote": "Taylor: an example opener apologised for adding to the prospect's emails and said a quick video was made about their website. [02:12]",
+     "where": "Where they started: hand-recorded Looms, line 34",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The hand-recorded videos also worked because the tone was genuine, knowing the subject helped and using industry jargon helped. [03:07]",
+     "quote": "Taylor: it also worked because the tone was genuine. [03:07]",
+     "where": "Where they started: hand-recorded Looms, line 42",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Recording by hand, about 80 videos a day was the most they could manage, giving about five booked calls, around 6 percent, which Taylor hedges as rough maths. [03:07]",
+     "quote": "Taylor: about 80 videos a day was the most they could manage. [03:07]",
+     "where": "Where they started: hand-recorded Looms, line 45",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "They learned what Charlie Morgan called the \"Terminator Loom\" method: one audio recording reused over a screen recording of someone scrolling each prospect's website, done by a full-time virtual assistant. Software later did the same job, with the speaker's video in a corner over the website. [03:26, 03:54, 04:04]",
+     "quote": "Taylor: they learned from Charlie Morgan what Morgan called the \"Terminator Loom\" method. [03:26]",
+     "where": "How scaling developed, line 49",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "To make the source video, make a free Loom account, record one video camera only and full screen, download it as an MP4 and upload it to the video platform. [05:02]",
+     "quote": "| Loom | Taylor: used to record the source video, with a free account | [05:02] |",
+     "where": "Tools, line 58",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "tool",
+     "interest": "Sendr",
+     "text": "Sendr is a personalised video tool Taylor has used a lot and demonstrates. He says he is currently associated with it, and the video description carries a Sendr link. [04:04, 04:34]",
+     "quote": "| Sendr | Taylor: used a lot; he is associated with it and demonstrates it | [04:04, 04:34] |",
+     "where": "Tools, line 59",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Pitchlane is a personalised video tool Taylor has used a lot. [04:04, 04:34]",
+     "quote": "| Pitchlane | Taylor: used a lot | [04:04, 04:34] |",
+     "where": "Tools, line 60",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Weasley (name not checked) and Sendspark are listed as other personalised video tool options that Taylor has not used. [04:04]",
+     "quote": "| Weasley (name not checked) | Taylor: not used, listed as another option | [04:04] |",
+     "where": "Tools, line 61",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Taylor thinks there are a few other such tools too, and that all of them do fundamentally the same thing: a richer medium at scale. [04:04, 04:34]",
+     "quote": "Taylor: he thinks there are a few other such tools too. [04:04]",
+     "where": "Tools, line 64",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Sendr",
+     "text": "Add personalisation such as the prospect's website scrolling: in Sendr, create a template from scratch, upload the recording, choose edit media, then add magic, pick the dynamic background so the video sits over each lead's website, and save. [05:02, 05:29, 05:56, 06:24]",
+     "quote": "Taylor: add personalisation, such as the prospect's website scrolling. [05:02]",
+     "where": "Workflow, line 72",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Sendr",
+     "text": "Sendr builds a personalised landing page as well as the video, which Taylor finds a nice extra. A fuller page example shown on screen carries more information and can pull in businesses the company works with, and pages can be taken much further, though his demo focuses on the video. [05:56, 06:24, 06:54]",
+     "quote": "Taylor: Sendr builds a personalised landing page as well as the video, which he finds a nice extra. [05:56]",
+     "where": "Sendr demonstration, line 80",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "example",
+     "interest": "Sendr",
+     "text": "The Sendr demo lead list has company name, website, first name, email address and location. It is an old list already used for a client, about 135 leads. [06:54, 07:20]",
+     "quote": "Taylor: the demo lead list has company name, website, first name, email address and location. [06:54]",
+     "where": "Sendr demonstration, line 86",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Sendr",
+     "text": "Upload a CSV of leads with names and websites from the home screen and import it. In data studio, choose the personalised page template, map the company and first name fields, set the website field for the GIF that goes into the email and as the dynamic background, run all rows and wait while the video renders over each lead's website. [05:02, 05:29, 07:20, 07:48, 08:16]",
+     "quote": "Taylor: upload a CSV of leads with names and websites. [05:02, 05:29]",
+     "where": "Workflow, line 73",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Sendr",
+     "text": "Download the finished CSV with its custom embed code, upload it as leads in a new email campaign, bring the video in as a custom variable and put the embed code into the emails, as with a normal Loom. [05:29, 08:16, 08:45]",
+     "quote": "Taylor: get back a CSV with a custom embed code. [05:29]",
+     "where": "Workflow, line 75",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Sendr",
+     "text": "Preview the campaign email to check that each lead gets their own video. [09:07]",
+     "quote": "Taylor: preview the email to check that each lead gets their own video. [09:07]",
+     "where": "Sendr demonstration, line 96",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Sendr",
+     "text": "The same Sendr process scales past the 121 leads mentioned in the demo to 1,000, 10,000, 100,000 or 1,000,000. [09:07]",
+     "quote": "Taylor: the same process scales past the 121 leads he mentions here, to 1,000, 10,000, 100,000 or 1,000,000. [09:07]",
+     "where": "Sendr demonstration, line 97",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In the automated approach, email one can ask to send a video and everyone gets it in email two a day later, reply or not. It suits volume, is simpler and probably gives slightly more results short term. [09:56, 10:42]",
+     "quote": "| Automated | Taylor: email one can ask to send a video; everyone gets it in email two a day later, reply or not | Taylor: suits volume, simpler, probably slightly more results short term | [09:56, 10:42] |",
+     "where": "First email or second email, line 107",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In the permission approach, email one asks to send a video and only those who say yes get it, with an inbox manager typically rendering the page for each yes. It suits efficiency, uses fewer credits and its plain text helps long-term deliverability, but it is slower. [09:56, 10:22, 10:42]",
+     "quote": "| Permission based | Taylor: email one asks to send a video; only those who say yes get it | Taylor: suits efficiency, fewer credits, plain text helps long-term deliverability, but slower | [09:56, 10:22, 10:42] |",
+     "where": "First email or second email, line 108",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example permission email: note what the prospect does, cite a result for a similar company, and ask to send a video explainer. [11:09]",
+     "quote": "Taylor: example permission email: note what the prospect does, cite a result for a similar company, ask to send a video explainer. [11:09]",
+     "where": "First email or second email, line 111",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Both the automated and permission approaches work, and the choice depends on your situation and what you are optimising for, so test both. [10:42]",
+     "quote": "Taylor: both approaches work. [10:42]",
+     "where": "First email or second email, line 112",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The permission based approach to sending video is probably the place to start. [10:42]",
+     "quote": "Taylor: permission based is probably the place to start. [10:42]",
+     "where": "First email or second email, line 115",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Lip sync uses AI to change the mouth and audio to say each lead's name. It costs many more credits, and most platforms offer it. [11:09, 11:37]",
+     "quote": "| Lip sync | AI changes the mouth and audio to say each lead's name | Taylor: costs many more credits; most platforms offer it | [11:09, 11:37] |",
+     "where": "Lip sync, audio sync or no name, line 121",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Audio sync changes only the audio and not the lips. It is cheaper but looks somewhat janky. [11:37]",
+     "quote": "| Audio sync | Only the audio changes, lips do not | Taylor: cheaper but looks somewhat janky | [11:37] |",
+     "where": "Lip sync, audio sync or no name, line 122",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Taylor recommends a no-name video, where the script never says the lead's name, as the cheapest and easiest option. [11:37, 12:05]",
+     "quote": "| No name | The script never says the lead's name | Taylor: cheapest, easiest and his recommendation | [11:37, 12:05] |",
+     "where": "Lip sync, audio sync or no name, line 123",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A no-name video can open by admitting it is a bit odd to get a video by email. [11:37]",
+     "quote": "Taylor: a no-name video can open by admitting it is a bit odd to get a video by email. [11:37]",
+     "where": "Lip sync, audio sync or no name, line 125",
+     "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "With a website background and a good offer, lip sync makes little difference, which Taylor calls his opinion. [12:05]",
+     "quote": "Taylor: with a website background and a good offer, he thinks lip sync makes little difference, and calls this his opinion. [12:05]",
+     "where": "Lip sync, audio sync or no name, line 126",
+     "source": "I8hLGFE2YNY"
     }
    ],
    "related": {
@@ -21302,6 +21694,15 @@
       "reason": "His front-end offer is a Loom showing the mechanism behind a client result.",
       "quote": "His front-end offer: a Loom showing the mechanism that got a client a result. [00:54:32]",
       "where": "Part 5: one Loom video instead of personalized ones, line 317"
+     },
+     {
+      "source": "I8hLGFE2YNY",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "video in outreach",
+      "reason": "The hand-recorded videos worked partly because the offer fitted the market.",
+      "quote": "Taylor: it worked partly because the offer fitted the market. [02:41]",
+      "where": "Where they started: hand-recorded Looms, line 41"
      }
     ],
     "reply handling": [
@@ -21314,10 +21715,22 @@
       "quote": null,
       "where": null
      }
+    ],
+    "cold email deliverability": [
+     {
+      "source": "I8hLGFE2YNY",
+      "type": "shapes",
+      "from": "video in outreach",
+      "to": "cold email deliverability",
+      "reason": "A video in the first cold email causes deliverability problems.",
+      "quote": "Taylor: a video in email one causes deliverability problems. [09:07]",
+      "where": "First email or second email, line 100"
+     }
     ]
    },
    "sources": [
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "I8hLGFE2YNY"
    ]
   },
   "demand generation": {

@@ -105,3 +105,6 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 22:52,I8hLGFE2YNY,1-check,all,5994,9275,6592,39,82.0,52.0,5990,claude-sonnet-5-6
 2026-12-23 22:52,I8hLGFE2YNY,2-names-only,all,10514,0,2693,18,83.0,52.0,10512,claude-sonnet-5-6
 2026-12-23 22:52,I8hLGFE2YNY,2-names-only-rows1,all,2347,0,54,3,83.0,52.0,2345,claude-sonnet-5-6
+2026-12-23 22:53,I8hLGFE2YNY,3-points,all,9563,0,6988,42,83.0,52.0,9561,claude-sonnet-5-6
+2026-12-23 22:53,I8hLGFE2YNY,3-points-rows1,all,1297,0,445,5,84.0,52.0,1295,claude-sonnet-5-6
+2026-12-23 22:53,I8hLGFE2YNY,3-topic-names,all,3110,0,257,4,84.0,52.0,3108,claude-sonnet-5-6
