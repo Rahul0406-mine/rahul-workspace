@@ -70,7 +70,7 @@ None yet.
 - These agents write the code, pull data and run evaluations to check results. [04:35]
 - You can feed them many outcomes and examples and work back to the goal. [04:35]
 - The agent builds the system that enriches, checks, explains and improves itself over time, replacing manual work. [04:35]
-- Common mistake: giving the agent a task and spelling out every step, which he says gives weak AI results. [04:35, 05:04, 05:08]
+- Common mistake: giving the agent a task and spelling out every step, which he says gives weak AI results. (name not checked) [04:35, 05:04, 05:08]
 - Better: give examples of the target and let it iterate until it reproduces them exactly. [05:08]
 
 | Instead of | Give it | Time |
