@@ -136,7 +136,7 @@ None yet.
 - The "ninja" comparison at 00:11:11: no information beyond the points kept.
 - The fragment "and hope that it will improve" at 00:11:11: no context survives.
 - Speaker not named in the video: the description links Frank Sondors' LinkedIn, but the speaker is not confirmed.
-- The description also lists WarmForge and Agent Frank, which the video does not discuss.
+- The description also lists WarmForge and AgentFrank, which the video does not discuss.
 - Captions say "Salisforge" and "Salesforce", written Salesforge.
 - Captions say "LED Forge", written LeadsForge.
 - Captions say "StackForge", written Forge stack.
