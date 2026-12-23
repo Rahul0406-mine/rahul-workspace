@@ -428,6 +428,29 @@
      "where": "Side topics, line 160"
     }
    }
+  },
+  "DoPx2vGYkoA": {
+   "title": "Ultimate Guide to GTM Engineering for 2026",
+   "speaker": "Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed)",
+   "file": "Work/condensed/ultimate-guide-to-gtm-engineering-for-2026.md",
+   "link": "https://www.youtube.com/watch?v=DoPx2vGYkoA",
+   "interests": {
+    "Salesforge": {
+     "kind": "own-offer",
+     "seen_in": "DoPx2vGYkoA",
+     "where": "Side topics, line 118"
+    },
+    "LeadsForge": {
+     "kind": "own-offer",
+     "seen_in": "DoPx2vGYkoA",
+     "where": "Step 6: finding prospects with LeadsForge, line 99"
+    },
+    "Forge stack": {
+     "kind": "own-offer",
+     "seen_in": "DoPx2vGYkoA",
+     "where": "Side topics, line 120"
+    }
+   }
   }
  },
  "topics": {
@@ -738,6 +761,15 @@
      "quote": "sending 8.8 million emails a month",
      "where": "Side topics, line 166",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Salesforge",
+     "text": "Salesforge's own 5-person team books over 500 meetings a month, also described as over 500 demos a month, with this setup. Figures are the speaker's, not checked. [00:04:55, 00:10:12]",
+     "quote": "Proof offered: the speaker's team books over 500 meetings a month with this setup. [00:04:55]",
+     "where": "Position, line 15",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -842,6 +874,17 @@
       "quote": "campaigns under 50 recipients get 5.8 percent replies",
       "where": "Pillar 2: micro-targeted value campaigns, line 78"
      }
+    ],
+    "gtm engineering": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "cold email results",
+      "to": "gtm engineering",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
@@ -853,7 +896,8 @@
     "DtiKujg-gfc",
     "h8u840Wm-BI",
     "dWLu_pxswo8",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -1003,6 +1047,15 @@
      "quote": "Decision: test different calls to action.",
      "where": "Step 3: email copy, line 120",
      "source": "N_HAfuyMlpM"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as \"a week, not a week\". [00:00:58]",
+     "quote": "A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as \"a week, not a week\". [00:00:58]",
+     "where": "The role, line 33",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -1092,13 +1145,25 @@
       "quote": "Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35]",
       "where": "Step 4: write the copy, line 41"
      }
+    ],
+    "gtm engineering": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "part-of",
+      "from": "offer testing",
+      "to": "gtm engineering",
+      "reason": "Launching and reviewing tests of a new offer, persona or follow-up is given as part of the GTM engineer's work.",
+      "quote": "A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as \"a week, not a week\". [00:00:58]",
+      "where": "The role, line 33"
+     }
     ]
    },
    "sources": [
     "xmaYkKmE0aM",
     "xLgUmmygR2I",
     "t2G1N1pS_dY",
-    "N_HAfuyMlpM"
+    "N_HAfuyMlpM",
+    "DoPx2vGYkoA"
    ]
   },
   "reply handling": {
@@ -1217,6 +1282,24 @@
      "quote": "Replies land in the Unibox, where they can be answered",
      "where": "Launch in Instantly, line 152",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Salesforge",
+     "text": "Running dozens of inboxes and LinkedIn accounts makes conversations hard to track; the fix is that all conversations sit in one place (feature name not given), and from there you decide whether to reply. [00:09:49]",
+     "quote": "Running dozens of inboxes and LinkedIn accounts makes conversations hard to track. [00:09:49]",
+     "where": "Step 7: replies, line 111",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Salesforge",
+     "text": "Marking positive replies tells the AI what works. [00:09:49]",
+     "quote": "Marking positive replies tells the AI what works. [00:09:49]",
+     "where": "Step 7: replies, line 113",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -1239,12 +1322,35 @@
       "quote": "that outcome depends on Daniel keeping up with his inboxes and closing deals",
       "where": "Position, line 14"
      }
+    ],
+    "personalization": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "shapes",
+      "from": "reply handling",
+      "to": "personalization",
+      "reason": "Marking positive replies tells the AI that writes the emails what works.",
+      "quote": "Marking positive replies tells the AI what works. [00:09:49]",
+      "where": "Step 7: replies, line 113"
+     }
+    ],
+    "campaign monitoring": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "reply handling",
+      "to": "campaign monitoring",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
     "xmaYkKmE0aM",
     "N_HAfuyMlpM",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "DoPx2vGYkoA"
    ]
   },
   "sending infrastructure": {
@@ -2919,6 +3025,51 @@
      "quote": "when a client runs low, old leads are deleted",
      "where": "Tool 6: private lead database, line 136",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Salesforge",
+     "text": "The speaker recommends Salesforge to run this system; his team uses it because it scales both email and LinkedIn volume. [00:03:02]",
+     "quote": "The speaker recommends Salesforge to run this system. [00:03:02]",
+     "where": "Step 3: sequences in Salesforge, line 71",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "GTM engineers should have their own email sequence. The rest of the point falls in a caption gap. [00:03:02, 00:03:31]",
+     "quote": "GTM engineers should have their own email sequence. The rest of the point falls in a caption gap. [00:03:02, 00:03:31]",
+     "where": "Step 3: sequences in Salesforge, line 73",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Salesforge",
+     "text": "The Salesforge sequence branches on whether something is accepted, likely a LinkedIn connection request (captions unclear), as shown on screen. [00:04:01]",
+     "quote": "The sequence branches on whether something is accepted, likely a LinkedIn connection request (captions unclear). Shown on screen. [00:04:01]",
+     "where": "Step 3: sequences in Salesforge, line 74",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Salesforge",
+     "text": "In Salesforge the sequence steps come prebuilt; you only add your copy. [00:04:01]",
+     "quote": "The steps come prebuilt; you only add your copy. [00:04:01]",
+     "where": "Step 3: sequences in Salesforge, line 75",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Salesforge",
+     "text": "The captions say Salesforge allows a \"limited number\" of users and of LinkedIn accounts; the meaning is unclear and may be the reverse. [00:04:30]",
+     "quote": "The captions say this allows a \"limited number\" of users and of LinkedIn accounts; the meaning is unclear and may be the reverse. [00:04:30]",
+     "where": "Step 3: sequences in Salesforge, line 76",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -2996,6 +3147,28 @@
       "quote": "it pulls the Smartlead API daily for all domain analytics and replies and kills domains under 7 percent",
       "where": "Eric: use case 1, daily campaign monitoring, line 138"
      }
+    ],
+    "list building": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "step-before",
+      "from": "list building",
+      "to": "email sequencers",
+      "reason": "Prospects found in LeadsForge are exported to Salesforge with a workspace and tag.",
+      "quote": "Export to Salesforge, choose the workspace (captions say \"job area\", not checked) and add a tag. [00:08:51]",
+      "where": "Step 6: finding prospects with LeadsForge, line 108"
+     }
+    ],
+    "linkedin outreach": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "email sequencers",
+      "to": "linkedin outreach",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
@@ -3008,7 +3181,8 @@
     "F1U-YNM3zoA",
     "EWSGECVxbCc",
     "h8u840Wm-BI",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "list building": {
@@ -3784,6 +3958,47 @@
      "quote": "Clients never run out of leads.",
      "where": "Tool 6: private lead database, line 138",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Clay is the main GTM data source for many teams; in Clay you can connect 150 sources and signals. The captions say \"150 URLs\" (name not checked). [00:01:27]",
+     "quote": "Clay is the main GTM data source for many teams. [00:01:27]",
+     "where": "Step 1: data, line 51",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "tool",
+     "interest": "LeadsForge",
+     "text": "LeadsForge is built into Salesforge and searches for prospects from a plain description: you write your ICP and it returns sample prospects to review. [00:07:51, 00:08:21]",
+     "quote": "LeadsForge is built into Salesforge and searches for prospects from a plain description. [00:07:51]",
+     "where": "Step 6: finding prospects with LeadsForge, line 99",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "example",
+     "interest": "LeadsForge",
+     "text": "Example LeadsForge search: lead generation agencies in the USA with under 50 employees (name not checked), with the roles CEOs, directors, managers and sales roles. [00:07:51, 00:08:17]",
+     "quote": "Example search: lead generation agencies in the USA with under 50 employees (name not checked). [00:07:51]",
+     "where": "Step 6: finding prospects with LeadsForge, line 100",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "example",
+     "interest": "LeadsForge",
+     "text": "The example LeadsForge search returned 42,000 prospects; you can select all of them or only a few. [00:08:51]",
+     "quote": "Example result: 42,000 prospects; you can select all of them or only a few. [00:08:51]",
+     "where": "Step 6: finding prospects with LeadsForge, line 104",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "LeadsForge",
+     "text": "Export the prospects to Salesforge, choose the workspace (captions say \"job area\", not checked) and add a tag. [00:08:51]",
+     "quote": "Export to Salesforge, choose the workspace (captions say \"job area\", not checked) and add a tag. [00:08:51]",
+     "where": "Step 6: finding prospects with LeadsForge, line 108",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -3916,6 +4131,15 @@
       "reason": "After the Maps scrape, AI enrichment searches for contacts at each company.",
       "quote": "AI enrichment then searches public sources for contacts",
       "where": "Tool 1: Google Maps scraper, line 83"
+     },
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "part-of",
+      "from": "data enrichment",
+      "to": "list building",
+      "reason": "LeadsForge enriches the prospect data from the web as part of finding prospects.",
+      "quote": "It enriches the data from the web and sends it to Salesforge. [00:08:21]",
+      "where": "Step 6: finding prospects with LeadsForge, line 103"
      }
     ],
     "campaign monitoring": [
@@ -3960,6 +4184,37 @@
       "reason": "Ad library scrapes target companies running ads, which he treats as warmer leads.",
       "quote": "so they are warmer leads",
       "where": "Tool 3: ad library scrapers, line 107"
+     },
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "The lead categories let you reach warm leads first instead of fully cold contacts.",
+      "quote": "Using these categories, you reach warm leads first instead of fully cold contacts. [00:02:33]",
+      "where": "Step 1: data, line 61"
+     }
+    ],
+    "outbound system architecture": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "outbound system architecture",
+      "to": "list building",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "email sequencers": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "step-before",
+      "from": "list building",
+      "to": "email sequencers",
+      "reason": "Prospects found in LeadsForge are exported to Salesforge with a workspace and tag.",
+      "quote": "Export to Salesforge, choose the workspace (captions say \"job area\", not checked) and add a tag. [00:08:51]",
+      "where": "Step 6: finding prospects with LeadsForge, line 108"
      }
     ]
    },
@@ -3974,7 +4229,8 @@
     "F1U-YNM3zoA",
     "h8u840Wm-BI",
     "dWLu_pxswo8",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "market segmentation": {
@@ -6959,6 +7215,24 @@
      "quote": "Borrows what works for other ideal customers",
      "where": "Tool 4: executive summary, line 118",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Salesforge",
+     "text": "You describe what you sell by setting up a product: click create new product, enter a name, enter your website URL, click generate, then fill in the tables by answering the questions, using the examples given. [00:06:52]",
+     "quote": "You describe what you sell. [00:06:52]",
+     "where": "Step 4: AI-written emails, line 86",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Pick a tone for the AI-written emails and keep it. [00:06:52]",
+     "quote": "You pick a tone and keep it. [00:06:52]",
+     "where": "Step 4: AI-written emails, line 87",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -7107,6 +7381,15 @@
       "reason": "He calls the email excellent because it references a specific trigger.",
       "quote": "Overall he calls the email excellent because it references a specific trigger, heavy sales hiring.",
       "where": "The email Claude wrote, line 74"
+     },
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "personalization",
+      "to": "cold email copy",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "ai assistants in outbound": [
@@ -7158,6 +7441,15 @@
       "reason": "The press release use case drafts email copy after the account is researched.",
       "quote": "Draft email copy after detailed account research",
       "where": "Use cases from Clay's press release, line 36"
+     },
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "shapes",
+      "from": "account research",
+      "to": "cold email copy",
+      "reason": "Triggers give the prospect a reason to open the message.",
+      "quote": "Triggers give the prospect a reason to open the message. [00:02:33]",
+      "where": "Step 2: triggers, line 68"
      }
     ],
     "cold email deliverability": [
@@ -7203,7 +7495,8 @@
     "N_HAfuyMlpM",
     "9ZgJyU9OCx0",
     "EWSGECVxbCc",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "offer creation": {
@@ -8079,6 +8372,14 @@
      "quote": "clients pay $100k a month to send 5 million emails",
      "where": "Side topics, line 161",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "example",
+     "interest": "Salesforge",
+     "text": "The channel is Salesforge's own, so the recommended platform is the company's own product, and a free Salesforge signup is pushed through the first link in the description. [00:03:02]",
+     "quote": "The channel is Salesforge's own, so the recommended platform is the company's own product. [00:03:02]",
+     "where": "Side topics, line 118",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {},
@@ -8099,7 +8400,8 @@
     "h8u840Wm-BI",
     "dWLu_pxswo8",
     "dvSdi86fa9A",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "personalization": {
@@ -8298,6 +8600,32 @@
      "quote": "Rule: relevance comes from the prompt",
      "where": "Writing at scale with AI, line 109",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Salesforge",
+     "text": "The AI pulls data on each prospect from LinkedIn and from the company website. The captions say \"Microsoft Intellect\" (name not checked). [00:05:25]",
+     "quote": "AI pulls data on each prospect from LinkedIn and from the company website. The captions say \"Microsoft Intellect\" (name not checked). [00:05:25]",
+     "where": "Step 4: AI-written emails, line 81",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Salesforge",
+     "text": "The AI looks for the prospect problem that your product solves. [00:05:25]",
+     "quote": "The AI looks for the prospect problem that your product solves. [00:05:25]",
+     "where": "Step 4: AI-written emails, line 84",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "example",
+     "interest": "Salesforge",
+     "text": "In an example email shown on screen, the AI read the prospect's platform and what they do, named their problem as doing cold outreach without landing in spam, and used the prospect's name, their company and product details. [00:05:25, 00:06:52]",
+     "quote": "Example email: the AI read the prospect's platform and what they do. Shown on screen. [00:05:25]",
+     "where": "Step 4: AI-written emails, line 82",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -8341,6 +8669,15 @@
       "reason": "He calls the email excellent because it references a specific trigger.",
       "quote": "Overall he calls the email excellent because it references a specific trigger, heavy sales hiring.",
       "where": "The email Claude wrote, line 74"
+     },
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "personalization",
+      "to": "cold email copy",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "ai assistants in outbound": [
@@ -8382,6 +8719,17 @@
       "quote": "to reach Brendan she would have the bot scan his X feed and watch his YouTube videos, then personalise from that",
       "where": "Krista: GTM use cases, line 77"
      }
+    ],
+    "reply handling": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "shapes",
+      "from": "reply handling",
+      "to": "personalization",
+      "reason": "Marking positive replies tells the AI that writes the emails what works.",
+      "quote": "Marking positive replies tells the AI what works. [00:09:49]",
+      "where": "Step 7: replies, line 113"
+     }
     ]
    },
    "sources": [
@@ -8391,7 +8739,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "Wnwr4UOdpjQ",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "DoPx2vGYkoA"
    ]
   },
   "automated experimentation": {
@@ -9581,6 +9930,24 @@
      "quote": "tune the waterfall per client and industry",
      "where": "Tool 6: private lead database, line 135",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "LeadsForge",
+     "text": "LeadsForge enriches the prospect data from the web and passes it to Salesforge. [00:08:21]",
+     "quote": "It enriches the data from the web and sends it to Salesforge. [00:08:21]",
+     "where": "Step 6: finding prospects with LeadsForge, line 103",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "LeadsForge",
+     "text": "In LeadsForge you can look up each prospect's role, LinkedIn page and phone number. [00:08:51]",
+     "quote": "You can look up each prospect's role. [00:08:51]",
+     "where": "Step 6: finding prospects with LeadsForge, line 105",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -9660,6 +10027,15 @@
       "reason": "After the Maps scrape, AI enrichment searches for contacts at each company.",
       "quote": "AI enrichment then searches public sources for contacts",
       "where": "Tool 1: Google Maps scraper, line 83"
+     },
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "part-of",
+      "from": "data enrichment",
+      "to": "list building",
+      "reason": "LeadsForge enriches the prospect data from the web as part of finding prospects.",
+      "quote": "It enriches the data from the web and sends it to Salesforge. [00:08:21]",
+      "where": "Step 6: finding prospects with LeadsForge, line 103"
      }
     ],
     "outbound metrics": [
@@ -9736,7 +10112,8 @@
     "h8u840Wm-BI",
     "dWLu_pxswo8",
     "dvSdi86fa9A",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "account research": {
@@ -9806,6 +10183,24 @@
      "quote": "He estimates about one hour to build",
      "where": "First build: account research agent, line 128",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Every piece of the system runs on active triggers. [00:02:33]",
+     "quote": "Every piece of the system runs on active triggers. [00:02:33]",
+     "where": "Step 2: triggers, line 64",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33]",
+     "quote": "Trigger example: a new marketing director. [00:02:33]",
+     "where": "Step 2: triggers, line 65",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -9840,6 +10235,15 @@
       "reason": "The press release use case drafts email copy after the account is researched.",
       "quote": "Draft email copy after detailed account research",
       "where": "Use cases from Clay's press release, line 36"
+     },
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "shapes",
+      "from": "account research",
+      "to": "cold email copy",
+      "reason": "Triggers give the prospect a reason to open the message.",
+      "quote": "Triggers give the prospect a reason to open the message. [00:02:33]",
+      "where": "Step 2: triggers, line 68"
      }
     ],
     "personalization": [
@@ -9877,7 +10281,8 @@
    "sources": [
     "ko1iHUuk3vA",
     "DtiKujg-gfc",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "DoPx2vGYkoA"
    ]
   },
   "stakeholder mapping": {
@@ -10630,6 +11035,96 @@
      "quote": "should not take hundreds of hours of spreadsheet work",
      "where": "Why it changes now, line 143",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "GTM engineering is talked about more because the way companies build go-to-market has changed. [00:00:00]",
+     "quote": "Main claim: GTM engineering is talked about more because the way companies build go-to-market has changed. [00:00:00]",
+     "where": "Position, line 11",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "One GTM engineer can replace a whole SDR team. [00:00:58]",
+     "quote": "Main claim: one GTM engineer can replace a whole SDR team. [00:00:58]",
+     "where": "Position, line 13",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A team of 5 to 6 people running this system can produce output that rivals a 50-person team. [00:02:33, 00:03:02]",
+     "quote": "Main claim: a team of 5 to 6 people running this system can produce output that rivals a 50-person team. [00:02:33, 00:03:02]",
+     "where": "Position, line 14",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "To get started, build the system yourself in this order: pick the ICP, connect the tools, build the sequence (captions unclear), launch it (captions say \"download it\", not checked), and review the results. [00:11:40]",
+     "quote": "The speaker's advice for getting started is to build the system yourself, in this order: [00:11:40]",
+     "where": "Actions and next steps, line 19",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The GTM engineer role combines sales analysis, automation, engineering and ownership of sales results. [00:00:29]",
+     "quote": "The role combines sales analysis, automation, engineering and ownership of sales results. [00:00:29]",
+     "where": "The role, line 28",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "GTM engineering is a different way to organise a sales team: it changes the question of how many people a team needs to hit a given number. [00:00:29]",
+     "quote": "The speaker calls it a different way to organise a sales team. [00:00:29]",
+     "where": "The role, line 29",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A GTM engineer automates the work that supports the team, for example building lists, processes, workflows and CRM outcomes (captions garbled). [00:00:58]",
+     "quote": "A GTM engineer automates the work that supports the team. [00:00:58]",
+     "where": "The role, line 31",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Because a GTM engineer owns the whole system, they also own the go-to-market process end to end, a span running from targeting and data quality to data infrastructure and efficiency (captions unclear). [00:01:27]",
+     "quote": "Because they own the whole system, they also own the go-to-market process end to end. [00:01:27]",
+     "where": "The role, line 34",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "With a GTM engineer, go-to-market becomes something the system runs. The rest of the contrast is garbled in the captions. [00:01:27]",
+     "quote": "In the speaker's view, go-to-market becomes something the system runs. The rest of the contrast is garbled in the captions. [00:01:27]",
+     "where": "The role, line 36",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Anyone can take a workshop and build an outreach system; what sets a GTM engineer apart is building it well, with a return on investment, as a system that runs effectively. [00:11:11, 00:11:40]",
+     "quote": "The speaker says anyone can take a workshop and build an outreach system. [00:11:11]",
+     "where": "What to look for in a GTM engineer, line 46",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -10676,13 +11171,69 @@
       "quote": "Building systems and connecting tools",
       "where": "Skill stack, line 70"
      }
+    ],
+    "offer testing": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "part-of",
+      "from": "offer testing",
+      "to": "gtm engineering",
+      "reason": "Launching and reviewing tests of a new offer, persona or follow-up is given as part of the GTM engineer's work.",
+      "quote": "A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as \"a week, not a week\". [00:00:58]",
+      "where": "The role, line 33"
+     }
+    ],
+    "outbound system architecture": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "outbound system architecture",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "hiring and job search": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "hiring and job search",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "career development": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "career development",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "cold email results": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "cold email results",
+      "to": "gtm engineering",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
     "paF4J941uqg",
     "DtiKujg-gfc",
     "dWLu_pxswo8",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "DoPx2vGYkoA"
    ]
   },
   "seo content": {
@@ -11445,6 +11996,24 @@
      "quote": "Outfound will use a custom Postgres database.",
      "where": "Stack, line 67",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The GTM engineering system starts from a data foundation. [00:01:27]",
+     "quote": "The system starts from a data foundation. [00:01:27]",
+     "where": "Step 1: data, line 50",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Forge stack",
+     "text": "The speaker praises the Forge stack and says its parts work together: Salesforge for sending and sequences, LeadsForge for prospect data, and MailForge and InfraForge used for the emails. [00:08:21]",
+     "quote": "The speaker praises the Forge stack and says its parts work together: [00:08:21]",
+     "where": "Side topics, line 120",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -11478,13 +12047,36 @@
       "quote": "anyone can inspect, share and test the logic",
       "where": "Old way: piping data between tools, line 33"
      }
+    ],
+    "gtm engineering": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "outbound system architecture",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "list building": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "outbound system architecture",
+      "to": "list building",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
     "xcmKswWJSY0",
     "dWLu_pxswo8",
     "dvSdi86fa9A",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "account scoring": {
@@ -11901,6 +12493,15 @@
      "quote": "nobody else has this at their scale",
      "where": "Tool 3: ad library scrapers, line 108",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Sort leads into categories, including people who are already active (detail unclear) and people who already know the brand and engage with it, so you reach warm leads first instead of fully cold contacts. The first category is lost in a caption gap. [00:02:26, 00:02:33]",
+     "quote": "| Second | People who are already active (detail unclear) | 00:02:26 |",
+     "where": "Step 1: data, line 58",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -11962,6 +12563,15 @@
       "reason": "Ad library scrapes target companies running ads, which he treats as warmer leads.",
       "quote": "so they are warmer leads",
       "where": "Tool 3: ad library scrapers, line 107"
+     },
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "The lead categories let you reach warm leads first instead of fully cold contacts.",
+      "quote": "Using these categories, you reach warm leads first instead of fully cold contacts. [00:02:33]",
+      "where": "Step 1: data, line 61"
      }
     ]
    },
@@ -11970,7 +12580,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "dvSdi86fa9A",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "sales intelligence platforms": {
@@ -12736,6 +13347,15 @@
      "quote": "sends a report every Friday, hence the name",
      "where": "Tool 5: Friday Analytics, line 125",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Salesforge",
+     "text": "The same conversation view shows results, so you can iterate and add more contacts. [00:10:12]",
+     "quote": "The same view shows results, so you can iterate and add more contacts. [00:10:12]",
+     "where": "Step 7: replies, line 115",
+     "source": "DoPx2vGYkoA"
     }
    ],
    "related": {
@@ -12793,11 +13413,23 @@
       "quote": "It generates recommendations from the schema.",
       "where": "Tool 4: executive summary, line 116"
      }
+    ],
+    "reply handling": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "reply handling",
+      "to": "campaign monitoring",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
     "DtiKujg-gfc",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "DoPx2vGYkoA"
    ]
   },
   "evaluating ai tools": {
@@ -14347,12 +14979,52 @@
      "quote": "land a well-paid role, make an impact",
      "where": "Side topics, line 160",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A good GTM engineer thinks seriously about the system (captions unclear). [00:11:11]",
+     "quote": "Thinks seriously about the system (captions unclear). [00:11:11]",
+     "where": "What to look for in a GTM engineer, line 40",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A good GTM engineer sees the whole sales process, not only their own part, and understands what happens upstream and downstream of what they build. [00:11:11]",
+     "quote": "Sees the whole sales process, not only their own part. [00:11:11]",
+     "where": "What to look for in a GTM engineer, line 41",
+     "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A good GTM engineer owns a number, is not a support function, and owns pipeline and is accountable for results. [00:11:11]",
+     "quote": "Owns a number. [00:11:11]",
+     "where": "What to look for in a GTM engineer, line 43",
+     "source": "DoPx2vGYkoA"
     }
    ],
-   "related": {},
+   "related": {
+    "gtm engineering": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "hiring and job search",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
    "sources": [
     "Wnwr4UOdpjQ",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "DoPx2vGYkoA"
    ]
   },
   "outbound metrics": {
@@ -15227,11 +15899,33 @@
      "quote": "building this already counts as GTM engineering in practice",
      "where": "First build: account research agent, line 129",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "People who become GTM engineers stop waiting for others to build infrastructure and build it themselves. [00:11:40]",
+     "quote": "The speaker says people who become GTM engineers stop waiting for others to build infrastructure and build it themselves. [00:11:40]",
+     "where": "Actions and next steps, line 25",
+     "source": "DoPx2vGYkoA"
     }
    ],
-   "related": {},
+   "related": {
+    "gtm engineering": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "career development",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
    "sources": [
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "DoPx2vGYkoA"
    ]
   },
   "ideal customer profile": {
@@ -15924,6 +16618,40 @@
    "related": {},
    "sources": [
     "SIXvzGXWwPk"
+   ]
+  },
+  "linkedin outreach": {
+   "name": "LinkedIn outreach",
+   "aliases": [
+    "LinkedIn connection requests",
+    "LinkedIn limits"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "One LinkedIn profile is limited to about 10 to 20 connection requests a day; the workaround is to scale out across several profiles. [00:04:55]",
+     "quote": "One LinkedIn profile is limited to about 10 to 20 connection requests a day. [00:04:55]",
+     "where": "Step 3: sequences in Salesforge, line 77",
+     "source": "DoPx2vGYkoA"
+    }
+   ],
+   "related": {
+    "email sequencers": [
+     {
+      "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "email sequencers",
+      "to": "linkedin outreach",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "DoPx2vGYkoA"
    ]
   }
  }

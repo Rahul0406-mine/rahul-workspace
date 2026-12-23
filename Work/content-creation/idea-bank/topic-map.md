@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 17
+Sources: 18
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -61,6 +61,7 @@ Also called: selling through videos
 - claim (product): Taylor Haren says: His coldemailinfrastructure.com offers infrastructure setup, linked in the description but not said in the video [description] Sells: coldemailinfrastructure.com (own-offer). [Vo9VUnzYqpw; Side topics, line 159]
 - claim (product): Taylor Haren says: He co-founded Outfound, with a waitlist link in the description [05:15, 14:10] Sells: Outfound (own-offer). [Vo9VUnzYqpw; Side topics, line 160]
 - claim (product): Taylor Haren says: His agency's accelerator plan clients pay $100k a month to send 5 million emails, launched within one to three weeks of signing [15:11] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 161]
+- example: The channel is Salesforge's own, so the recommended platform is the company's own product, and a free Salesforge signup is pushed through the first link in the description. [00:03:02] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Side topics, line 118]
 
 ## AI assistants in outbound
 
@@ -369,7 +370,7 @@ Also called: guest background, who is speaking
 
 ## List building
 
-Sources: 11
+Sources: 12
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -379,15 +380,19 @@ Links:
 - is done with: AI assistants in outbound. He uses Claude Code plugged into databases to build and enrich lists. [RLHzU2_Xl5g; Position, line 14]
 - is shaped by: Automated experimentation. Auto research changes the lead list as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
 - is shaped by: Buying signals. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
+- is shaped by: Buying signals. The lead categories let you reach warm leads first instead of fully cold contacts. [DoPx2vGYkoA; Step 1: data, line 61]
 - is part of: Campaign monitoring. The daily check runs a Clay workflow to refill leads when the campaign falls below the floor. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 134]
 - comes before: Data enrichment. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is shaped by: Data enrichment. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
 - comes before: Data enrichment. After the Maps scrape, AI enrichment searches for contacts at each company. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
+- includes: Data enrichment. LeadsForge enriches the prospect data from the web as part of finding prospects. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
+- comes before: Email sequencers. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
 - comes before: Email verification. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
 - includes: Email verification. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
 - is shaped by: Market segmentation. The segments set how the lead search is split into campaigns. [xmaYkKmE0aM; Step 2: lead list, line 50]
 - is shaped by: Market segmentation. The target of coaches and consultants at $30,000 a month cannot be filtered directly, so the list filters only get as close as they can. [N_HAfuyMlpM; Step 2: lead list, line 56]
 - comes before: Outbound metrics. Creating (sourcing) comes before capturing in the five C's order. [F1U-YNM3zoA; Position, line 14]
+- link not explained: Outbound system architecture. [DoPx2vGYkoA]
 - shapes: Personalization. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
 - is done with: Sales intelligence platforms. ZoomInfo or Apollo connected to Claude Code are used to pull lead lists. [dWLu_pxswo8; Tool stack, line 135]
 
@@ -480,10 +485,15 @@ Items:
 - claim (method): Taylor Haren says: Their private lead database stores every lead ever pulled for a client unless an NDA forbids it [12:37] [Vo9VUnzYqpw; Tool 6: private lead database, line 129]
 - claim (method): Taylor Haren says: Most of the time his team buys no new data and fetches only people new to the market [13:06] [Vo9VUnzYqpw; Tool 6: private lead database, line 130]
 - claim (result): Taylor Haren says: With auto refill, his clients never run out of leads [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 138]
+- tool: Clay is the main GTM data source for many teams; in Clay you can connect 150 sources and signals. The captions say "150 URLs" (name not checked). [00:01:27] [DoPx2vGYkoA; Step 1: data, line 51]
+- tool: LeadsForge is built into Salesforge and searches for prospects from a plain description: you write your ICP and it returns sample prospects to review. [00:07:51, 00:08:21] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 99]
+- example: Example LeadsForge search: lead generation agencies in the USA with under 50 employees (name not checked), with the roles CEOs, directors, managers and sales roles. [00:07:51, 00:08:17] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 100]
+- example: The example LeadsForge search returned 42,000 prospects; you can select all of them or only a few. [00:08:51] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 104]
+- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Export the prospects to Salesforge, choose the workspace (captions say "job area", not checked) and add a tag. [00:08:51] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
 
 ## Email sequencers
 
-Sources: 10
+Sources: 11
 Also called: sending tools, sales engagement platform, SEP
 
 Links:
@@ -492,6 +502,8 @@ Links:
 - link not explained: Cold email workload. [N_HAfuyMlpM]
 - link not explained: Email warm-up. [xmaYkKmE0aM]
 - is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- link not explained: LinkedIn outreach. [DoPx2vGYkoA]
+- comes after: List building. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
 - is a tool for: Personalization. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
 - comes after: Sending infrastructure. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
 
@@ -522,14 +534,20 @@ Items:
 - tool: He is considering moving all sending to Email Bison because of per-lead billing. He names Smartlead and Email Bison alongside Instantly and says he likes Email Bison [12:37] [Vo9VUnzYqpw; Plans in progress (his), line 23]
 - tool: Their Friday Analytics tool automatically cleans out Instantly workspaces because Instantly bills by leads loaded, deleting leads from campaigns and loading the correct lead list into campaigns [12:08, 12:37] [Vo9VUnzYqpw; Tool 5: Friday Analytics, line 121]
 - claim (method): Taylor Haren says: Auto refill deletes old leads from Instantly and uploads new ones when a client runs low, which avoids paying to store leads not being emailed and cuts the Instantly bill [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 136]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The speaker recommends Salesforge to run this system; his team uses it because it scales both email and LinkedIn volume. [00:03:02] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 71]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: GTM engineers should have their own email sequence. The rest of the point falls in a caption gap. [00:03:02, 00:03:31] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 73]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The Salesforge sequence branches on whether something is accepted, likely a LinkedIn connection request (captions unclear), as shown on screen. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 74]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In Salesforge the sequence steps come prebuilt; you only add your copy. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 75]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The captions say Salesforge allows a "limited number" of users and of LinkedIn accounts; the meaning is unclear and may be the reverse. [00:04:30] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 76]
 
 ## Cold email copy
 
-Sources: 9
+Sources: 10
 Also called: copywriting
 
 Links:
 - comes after: Account research. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
+- is shaped by: Account research. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
 - is done with: AI assistants in outbound. Claude was used to build the copy grader by predicting campaign success from copy. [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
 - is done with: AI assistants in outbound. The email scripts were written with the AI script writer. [N_HAfuyMlpM; Step 3: email copy, line 125]
 - is set against: AI assistants in outbound. Alan sets strong copy that is not AI written against AI-written copy. [EWSGECVxbCc; AI agents sending email, line 111]
@@ -552,6 +570,7 @@ Links:
 - is shaped by: Pain research. Copy that misses the prospect's pain does not convert. [t2G1N1pS_dY; Position, line 11]
 - includes: Personalization. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
 - is shaped by: Personalization. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
+- link not explained: Personalization. [DoPx2vGYkoA]
 
 Items:
 - claim (opinion): Jayden Leilua says: Sender name: generated female names or a real first name makes no real difference, he says; his own first name works best because people can look him up. [04:35, 04:40] [xmaYkKmE0aM; Step 1: sending infrastructure, line 39]
@@ -598,16 +617,19 @@ Items:
 - claim (method): Taylor Haren says: Their copy analysis matches every email template to a schema covering subject line, question or curiosity statement, AI personalisation, hook type, call to action, body message category, social proof category and the client's ideal customer [11:40] [Vo9VUnzYqpw; Tool 4: executive summary, line 114]
 - claim (method): Taylor Haren says: The executive summary generates copy recommendations from the schema [11:40] [Vo9VUnzYqpw; Tool 4: executive summary, line 116]
 - claim (method): Taylor Haren says: The executive summary borrows what works for other ideal customers that could suit a client [12:08] [Vo9VUnzYqpw; Tool 4: executive summary, line 118]
+- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: You describe what you sell by setting up a product: click create new product, enter a name, enter your website URL, click generate, then fill in the tables by answering the questions, using the examples given. [00:06:52] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 86]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Pick a tone for the AI-written emails and keep it. [00:06:52] [DoPx2vGYkoA; Step 4: AI-written emails, line 87]
 
 ## Cold email results
 
-Sources: 9
+Sources: 10
 Also called: cold email benchmarks, meeting booked rate, Outbound results
 
 Links:
 - is shaped by: Account scoring. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
 - link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
 - link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
+- link not explained: GTM engineering. [DoPx2vGYkoA]
 - is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
 - is shaped by: Market segmentation. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
 - shapes: Offer testing. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
@@ -640,10 +662,11 @@ Items:
 - example: Covering Fyxer AI's whole market every 60 days would have meant $32.2 million recurring, counted as signups to paid [16:26, 16:55] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 164]
 - example: Directive Consulting books 15 to 20 meetings a day through cold email [16:55] [Vo9VUnzYqpw; Side topics, line 165]
 - example: He points to another video on the Fyxer AI setup sending 8.8 million emails a month [16:55, 17:24] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 166]
+- claim (result): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Salesforge's own 5-person team books over 500 meetings a month, also described as over 500 demos a month, with this setup. Figures are the speaker's, not checked. [00:04:55, 00:10:12] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Position, line 15]
 
 ## Data enrichment
 
-Sources: 9
+Sources: 10
 Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers
 
 Links:
@@ -658,6 +681,7 @@ Links:
 - comes after: List building. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - shapes: List building. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
 - comes after: List building. After the Maps scrape, AI enrichment searches for contacts at each company. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
+- is part of: List building. LeadsForge enriches the prospect data from the web as part of finding prospects. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
 - is shaped by: Market segmentation. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
 - comes before: Market segmentation. After enrichment, a second AI layer segments the companies further. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 84]
 - comes after: Outbound metrics. Capturing comes before contacting (coverage) in the five C's order. [F1U-YNM3zoA; Position, line 14]
@@ -698,6 +722,8 @@ Items:
 - claim (result): Taylor Haren says: Apollo or LinkedIn yield about 30% of a list validated, while their system reaches over 95% of target contacts with a valid email [09:41] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 100]
 - claim (method): Taylor Haren says: Their lead database tracks where each lead came from so vendors can be compared in real time on which has the most valid data for each ideal customer. For example, LeadMagic might lead on cybersecurity contacts while Wiza does better on ecommerce [13:06, 13:17, 13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
 - claim (method): Taylor Haren says: Vendor comparison lets his team tune the enrichment waterfall per client and industry [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 135]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: LeadsForge enriches the prospect data from the web and passes it to Salesforge. [00:08:21] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In LeadsForge you can look up each prospect's role, LinkedIn page and phone number. [00:08:51] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 105]
 
 ## Sending infrastructure
 
@@ -800,6 +826,50 @@ Items:
 - claim (product): Austin Schneider says: Instantly rotates sending across all loaded accounts to protect reputation. [13:37, 14:06] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 151]
 - claim (opinion): Taylor Haren says: Most senders cannot reach 100,000 emails a month, which his team treats as entry level [06:39] [Vo9VUnzYqpw; Stack, line 74]
 
+## Personalization
+
+Sources: 8
+Also called: custom fields
+
+Links:
+- is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes after: Account research. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
+- is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
+- is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
+- shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
+- link not explained: Cold email copy. [DoPx2vGYkoA]
+- is done with: Email sequencers. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
+- is shaped by: Reply handling. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
+
+Items:
+- example: Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07] [xLgUmmygR2I; Step 3: lead list, line 45]
+- claim (opinion): Jayden Leilua says: These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37] [xLgUmmygR2I; Step 3: lead list, line 46]
+- example: Demo prompt: write the decision maker a personalised email referencing the recent hiring in sales and growth, asking how he plans to ramp up and train new people, and offering a free trial of a cold calling training tool [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52] [ko1iHUuk3vA; Demo: from research to email, line 56]
+- claim (opinion): Hlib Storchak says: He calls the AI-written email excellent because it references a specific trigger, heavy sales hiring [06:41, 06:44, 06:47, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 74]
+- claim (opinion): Tim Yakubson says: The step that matters most is turning leads into personalised outreach at scale, which the video touched on only briefly. [35:09, 35:16] [9ZgJyU9OCx0; Position, line 20]
+- example: His icebreaker prompt first asks the AI to summarise anything personal about the prospect or company usable as an icebreaker, then asks for one sentence under 12 words with a non-obvious observation from the company, LinkedIn or recent news, and finally ties the line to automating and saving time on market research reports. [22:44, 22:46, 22:50, 22:57, 23:01, 23:04, 23:08] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 124]
+- example: A sample AI icebreaker, drawn from the prospect's LinkedIn headline and job description, said the prospect, Sura, automates military health surveys to reclaim research time. [23:35, 23:39, 23:40, 23:47] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 129]
+- claim (advice): Tim Yakubson says: He calls the AI icebreaker dry and suggests allowing more than 12 words for a better one. [23:54, 23:59, 24:05] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 131]
+- claim (product): Tim Yakubson says: In Apollo sequences, variables such as first name or company name come from the curly bracket bottom right; the preview showed a first name variable filled in as "Christian". [26:04, 26:11, 26:17, 26:25] [9ZgJyU9OCx0; Part 5: sequences, line 141]
+- claim (opinion): Tim Yakubson says: A strong Apollo list usually hits the same bottleneck: personalisation. [20:30, 20:36] [9ZgJyU9OCx0; Side topics, line 185]
+- claim (opinion): Tim Yakubson says: He claims the top 0.01% of teams personalise at scale in Clay. [20:46, 20:57] Sells: Unlock Clay course (own-offer). [9ZgJyU9OCx0; Side topics, line 186]
+- claim (opinion): Tim Yakubson says: He claims his free training beats Apollo's own AI personalisation. [21:20] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 188]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: In prospecting, personal hooks work better than general company news or growth figures [00:11:50, 00:12:01] [DtiKujg-gfc; Krista: GTM use cases, line 76]
+- example: To reach Brendan, Krista would have the bot scan his X feed and watch his YouTube videos, then personalise from that [00:12:06, 00:12:10, 00:12:14] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each sentence of each email is personalised from company age, description and recent coverage in major outlets [00:28:51, 00:28:54, 00:29:02] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 135]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Her reps want material that feels custom-made for the prospect, which risks off-brand messaging. [50:08, 50:16] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 224]
+- example: A startup had people such as product marketers personalise a one-pager template per company on a rep's request, with plans to move it to AI. [50:24, 50:37, 50:45, 50:47] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 225]
+- claim (prediction): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He expects a template that reads the Salesforce deal and the prospect's website and tailors itself. [50:57, 51:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 226]
+- claim (opinion): Austin Schneider says: He rejects the objection that narrow lists bring fewer replies and personal lines take forever. [06:36, 06:55] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 85]
+- tool: To write emails with AI in Instantly, click add a column, then use AI. He outputs the AI email to a new column and picks Claude as the model, generates test output to get a personalized email, and clicks generate to build the whole AI-written campaign. [07:37, 08:06, 08:41] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 103]
+- claim (advice): Austin Schneider says: Write an AI prompt that draws on the lead's headline, summary and company website, and give the AI-written email a template and clear direction. Data the AI prompt can use: company, industry, website, LinkedIn headline, email, employer and location. [07:37, 11:50, 12:13] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 104]
+- claim (advice): Austin Schneider says: Relevance in AI-written cold emails comes from the prompt; test and rewrite the AI prompt several times to raise relevance. [08:18, 11:50] [h8u840Wm-BI; Writing at scale with AI, line 109]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI pulls data on each prospect from LinkedIn and from the company website. The captions say "Microsoft Intellect" (name not checked). [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 81]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI looks for the prospect problem that your product solves. [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 84]
+- example: In an example email shown on screen, the AI read the prospect's platform and what they do, named their problem as doing cold outreach without landing in spam, and used the prospect's name, their company and product details. [00:05:25, 00:06:52] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 82]
+
 ## Market segmentation
 
 Sources: 7
@@ -838,44 +908,39 @@ Items:
 - claim (explanation): Austin Schneider says: More specific campaigns lead to more replies, which lifts deliverability and booked calls. [06:15, 06:36] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
 - claim (method): Taylor Haren says: A second AI layer segments scraped companies further, for example multi-location medical practice or 20 years in business, with a confidence score for each finding. Its purpose is to narrow to the ideal customer before any outreach [07:48, 08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 84]
 
-## Personalization
+## Buying signals
 
-Sources: 7
-Also called: custom fields
+Sources: 6
+Also called: intent signals
 
 Links:
-- is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
-- comes after: Account research. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
-- is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
-- is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
-- shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
-- is done with: Email sequencers. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
+- comes before: Account scoring. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
+- is part of: Account scoring. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- shapes: Account scoring. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+- shapes: Account scoring. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
+- is part of: Ideal customer profile. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
+- shapes: List building. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
+- shapes: List building. The lead categories let you reach warm leads first instead of fully cold contacts. [DoPx2vGYkoA; Step 1: data, line 61]
 
 Items:
-- example: Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07] [xLgUmmygR2I; Step 3: lead list, line 45]
-- claim (opinion): Jayden Leilua says: These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37] [xLgUmmygR2I; Step 3: lead list, line 46]
-- example: Demo prompt: write the decision maker a personalised email referencing the recent hiring in sales and growth, asking how he plans to ramp up and train new people, and offering a free trial of a cold calling training tool [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52] [ko1iHUuk3vA; Demo: from research to email, line 56]
-- claim (opinion): Hlib Storchak says: He calls the AI-written email excellent because it references a specific trigger, heavy sales hiring [06:41, 06:44, 06:47, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 74]
-- claim (opinion): Tim Yakubson says: The step that matters most is turning leads into personalised outreach at scale, which the video touched on only briefly. [35:09, 35:16] [9ZgJyU9OCx0; Position, line 20]
-- example: His icebreaker prompt first asks the AI to summarise anything personal about the prospect or company usable as an icebreaker, then asks for one sentence under 12 words with a non-obvious observation from the company, LinkedIn or recent news, and finally ties the line to automating and saving time on market research reports. [22:44, 22:46, 22:50, 22:57, 23:01, 23:04, 23:08] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 124]
-- example: A sample AI icebreaker, drawn from the prospect's LinkedIn headline and job description, said the prospect, Sura, automates military health surveys to reclaim research time. [23:35, 23:39, 23:40, 23:47] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 129]
-- claim (advice): Tim Yakubson says: He calls the AI icebreaker dry and suggests allowing more than 12 words for a better one. [23:54, 23:59, 24:05] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 131]
-- claim (product): Tim Yakubson says: In Apollo sequences, variables such as first name or company name come from the curly bracket bottom right; the preview showed a first name variable filled in as "Christian". [26:04, 26:11, 26:17, 26:25] [9ZgJyU9OCx0; Part 5: sequences, line 141]
-- claim (opinion): Tim Yakubson says: A strong Apollo list usually hits the same bottleneck: personalisation. [20:30, 20:36] [9ZgJyU9OCx0; Side topics, line 185]
-- claim (opinion): Tim Yakubson says: He claims the top 0.01% of teams personalise at scale in Clay. [20:46, 20:57] Sells: Unlock Clay course (own-offer). [9ZgJyU9OCx0; Side topics, line 186]
-- claim (opinion): Tim Yakubson says: He claims his free training beats Apollo's own AI personalisation. [21:20] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 188]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: In prospecting, personal hooks work better than general company news or growth figures [00:11:50, 00:12:01] [DtiKujg-gfc; Krista: GTM use cases, line 76]
-- example: To reach Brendan, Krista would have the bot scan his X feed and watch his YouTube videos, then personalise from that [00:12:06, 00:12:10, 00:12:14] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each sentence of each email is personalised from company age, description and recent coverage in major outlets [00:28:51, 00:28:54, 00:29:02] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 135]
-- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Her reps want material that feels custom-made for the prospect, which risks off-brand messaging. [50:08, 50:16] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 224]
-- example: A startup had people such as product marketers personalise a one-pager template per company on a rep's request, with plans to move it to AI. [50:24, 50:37, 50:45, 50:47] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 225]
-- claim (prediction): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He expects a template that reads the Salesforce deal and the prospect's website and tailors itself. [50:57, 51:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 226]
-- claim (opinion): Austin Schneider says: He rejects the objection that narrow lists bring fewer replies and personal lines take forever. [06:36, 06:55] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 85]
-- tool: To write emails with AI in Instantly, click add a column, then use AI. He outputs the AI email to a new column and picks Claude as the model, generates test output to get a personalized email, and clicks generate to build the whole AI-written campaign. [07:37, 08:06, 08:41] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 103]
-- claim (advice): Austin Schneider says: Write an AI prompt that draws on the lead's headline, summary and company website, and give the AI-written email a template and clear direction. Data the AI prompt can use: company, industry, website, LinkedIn headline, email, employer and location. [07:37, 11:50, 12:13] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 104]
-- claim (advice): Austin Schneider says: Relevance in AI-written cold emails comes from the prompt; test and rewrite the AI prompt several times to raise relevance. [08:18, 11:50] [h8u840Wm-BI; Writing at scale with AI, line 109]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Signals state, web visitors, recent hires, web scraping and any other signals feed in. [03:18, 03:20, 03:22] [xcmKswWJSY0; The account states, line 61]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Domain state, signals become a company domain. [03:24] [xcmKswWJSY0; The account states, line 62]
+- claim (product): Tim Yakubson says: Apollo's prospecting signals area covers scores, website visitors and lookalikes, all newly launched. [01:36, 01:41] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 25]
+- claim (explanation): Tim Yakubson says: A job change filter helps because new hires may be more open to tools that help them ramp up. [11:20, 11:27] [9ZgJyU9OCx0; Part 2: people and company lists, line 74]
+- claim (advice): Tim Yakubson says: Job postings show priorities, such as hiring compliance managers suggesting compliance matters; mention the opening in outreach. [12:42, 12:50] [9ZgJyU9OCx0; Part 2: people and company lists, line 81]
+- claim (product): Tim Yakubson says: Apollo's signals filter offers thousands of custom people or company signals, and its news filter covers acquisitions, expansions, new offerings and investments. [12:59, 13:04, 13:48, 13:51] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 2: people and company lists, line 82]
+- claim (product): Tim Yakubson says: Apollo's website visitors feature captures contact details of site visitors who never fill a form. [29:58, 30:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 161]
+- claim (advice): Tim Yakubson says: Set up Apollo website visitors via Inbound, Website visitors, Add website, paste the domain (his example is unlockclay.com), Save, then paste one Apollo code snippet onto the site; visitors then appear in the Website visitors tab. [30:12, 30:18, 30:23, 30:28, 30:39, 30:44, 30:52] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 162]
+- claim (advice): Jai Toor says: This week, run a signal evaluation on closed-won and closed-lost accounts if historical data exists, back testing which signals told wins from losses before the deal closed. [07:54, 08:19] [dvSdi86fa9A; Actions, line 24]
+- claim (advice): Jai Toor says: Gather as many signals as possible by script: contacts, intent, website changes, CRM, first-party and third-party data. [08:19] [dvSdi86fa9A; Actions, line 25]
+- claim (explanation): Jai Toor says: A signal audit sounds messy and once needed a data science team; what changed is that everything can be tested by script, cheaply and quickly, and even 50 wins and 20 losses give something interesting. [08:19, 08:42] [dvSdi86fa9A; Signal audit, line 114]
+- claim (explanation): Jai Toor says: Which signals matter is one of the two most common questions he gets; which data provider and which signals were hard questions that now get directional answers fast and cheaply. [08:42, 09:11] [dvSdi86fa9A; Signal audit, line 118]
+- claim (explanation): Jai Toor says: In a signal audit, agents pull data, compare providers, generate hypotheses, back test signals and show where assumptions hold or fail. [09:11] [dvSdi86fa9A; Signal audit, line 120]
+- claim (advice): Jai Toor says: The goal of a signal audit is to disprove what you believed, not build a statistically significant model. [09:11] [dvSdi86fa9A; Signal audit, line 121]
+- tool: His team built scrapers for the Google and LinkedIn ad libraries that find every company running ads in the last 30 or 60 days, or any window set, and can filter by how many ads a company runs [10:11] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 104]
+- claim (explanation): Taylor Haren says: Advertisers are trying to grow and likely have budget set aside for winning clients, so they are warmer leads [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
+- claim (opinion): Taylor Haren says: Nobody else has ad library scraping at his team's scale [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 108]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Sort leads into categories, including people who are already active (detail unclear) and people who already know the brand and engage with it, so you reach warm leads first instead of fully cold contacts. The first category is lost in a caption gap. [00:02:26, 00:02:33] [DoPx2vGYkoA; Step 1: data, line 58]
 
 ## Cold email deliverability
 
@@ -988,38 +1053,6 @@ Items:
 - claim (advice): Jai Toor says: Turn the signal audit result into a better outbound scoring or inbound qualification system. [09:41] [dvSdi86fa9A; Actions, line 27]
 - claim (explanation): Jai Toor says: In code, an agent can enrich accounts, score them, explain why, and back test against past wins and losses. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 54]
 
-## Buying signals
-
-Sources: 5
-Also called: intent signals
-
-Links:
-- comes before: Account scoring. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
-- is part of: Account scoring. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- shapes: Account scoring. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
-- shapes: Account scoring. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
-- is part of: Ideal customer profile. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
-- shapes: List building. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
-
-Items:
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Signals state, web visitors, recent hires, web scraping and any other signals feed in. [03:18, 03:20, 03:22] [xcmKswWJSY0; The account states, line 61]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Domain state, signals become a company domain. [03:24] [xcmKswWJSY0; The account states, line 62]
-- claim (product): Tim Yakubson says: Apollo's prospecting signals area covers scores, website visitors and lookalikes, all newly launched. [01:36, 01:41] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 25]
-- claim (explanation): Tim Yakubson says: A job change filter helps because new hires may be more open to tools that help them ramp up. [11:20, 11:27] [9ZgJyU9OCx0; Part 2: people and company lists, line 74]
-- claim (advice): Tim Yakubson says: Job postings show priorities, such as hiring compliance managers suggesting compliance matters; mention the opening in outreach. [12:42, 12:50] [9ZgJyU9OCx0; Part 2: people and company lists, line 81]
-- claim (product): Tim Yakubson says: Apollo's signals filter offers thousands of custom people or company signals, and its news filter covers acquisitions, expansions, new offerings and investments. [12:59, 13:04, 13:48, 13:51] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 2: people and company lists, line 82]
-- claim (product): Tim Yakubson says: Apollo's website visitors feature captures contact details of site visitors who never fill a form. [29:58, 30:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 161]
-- claim (advice): Tim Yakubson says: Set up Apollo website visitors via Inbound, Website visitors, Add website, paste the domain (his example is unlockclay.com), Save, then paste one Apollo code snippet onto the site; visitors then appear in the Website visitors tab. [30:12, 30:18, 30:23, 30:28, 30:39, 30:44, 30:52] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 162]
-- claim (advice): Jai Toor says: This week, run a signal evaluation on closed-won and closed-lost accounts if historical data exists, back testing which signals told wins from losses before the deal closed. [07:54, 08:19] [dvSdi86fa9A; Actions, line 24]
-- claim (advice): Jai Toor says: Gather as many signals as possible by script: contacts, intent, website changes, CRM, first-party and third-party data. [08:19] [dvSdi86fa9A; Actions, line 25]
-- claim (explanation): Jai Toor says: A signal audit sounds messy and once needed a data science team; what changed is that everything can be tested by script, cheaply and quickly, and even 50 wins and 20 losses give something interesting. [08:19, 08:42] [dvSdi86fa9A; Signal audit, line 114]
-- claim (explanation): Jai Toor says: Which signals matter is one of the two most common questions he gets; which data provider and which signals were hard questions that now get directional answers fast and cheaply. [08:42, 09:11] [dvSdi86fa9A; Signal audit, line 118]
-- claim (explanation): Jai Toor says: In a signal audit, agents pull data, compare providers, generate hypotheses, back test signals and show where assumptions hold or fail. [09:11] [dvSdi86fa9A; Signal audit, line 120]
-- claim (advice): Jai Toor says: The goal of a signal audit is to disprove what you believed, not build a statistically significant model. [09:11] [dvSdi86fa9A; Signal audit, line 121]
-- tool: His team built scrapers for the Google and LinkedIn ad libraries that find every company running ads in the last 30 or 60 days, or any window set, and can filter by how many ads a company runs [10:11] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 104]
-- claim (explanation): Taylor Haren says: Advertisers are trying to grow and likely have budget set aside for winning clients, so they are warmer leads [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
-- claim (opinion): Taylor Haren says: Nobody else has ad library scraping at his team's scale [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 108]
-
 ## Choosing an AI model for writing
 
 Sources: 5
@@ -1039,112 +1072,19 @@ Items:
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 58]
 
-## Offer creation
-
-Sources: 5
-
-Links:
-- shapes: Cold email copy. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
-- shapes: Cold email copy. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
-- shapes: Cold email copy. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
-- shapes: Cold email copy. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
-- shapes: Cold email deliverability. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
-- comes before: Offer testing. The first offer rarely wins, so several are written and then tested. [xmaYkKmE0aM; Step 3: offer, line 64]
-- comes before: Offer testing. At least two offers are made, then run side by side. [xLgUmmygR2I; Step 4: offer, line 59]
-- link not explained: Offer testing. [t2G1N1pS_dY]
-- comes after: Pain research. The problems found are the input for the offer. [xmaYkKmE0aM; Step 3: offer, line 62]
-- comes after: Pain research. The problems found are the input for the offer. [xLgUmmygR2I; Step 4: offer, line 55]
-- comes after: Pain research. The pains are grouped first, then turned into an offer angle. [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
-
-Items:
-- claim (method): Jayden Leilua says: He uses four mechanisms in every offer but does not name them here. [08:12] [xmaYkKmE0aM; Step 3: offer, line 55]
-- example: Step 3: give the problems; get back an offer, ranked by cluster [09:07] [xmaYkKmE0aM; Step 3: offer, line 62]
-- claim (opinion): Jayden Leilua says: Claim: cold email copy is 80 percent offer. [10:34] [xmaYkKmE0aM; Step 4: copy, line 69]
-- example: Step 3: give the problems; get back pains ranked in clusters by how many people raise them [10:08] [xLgUmmygR2I; Step 4: offer, line 55]
-- claim (opinion): Jayden Leilua says: Claim: the offer is 80 to 90 percent of a cold email. [10:38, 12:22] [xLgUmmygR2I; Step 4: offer, line 57]
-- claim (result): Jayden Leilua says: Claim: a strong offer put in the prospect's exact pain books the call nine times out of ten. [10:50] [xLgUmmygR2I; Step 4: offer, line 58]
-- claim (advice): Jayden Leilua says: You need a clear offer first; he points to another video for that. [01:01, 01:17] [t2G1N1pS_dY; Position, line 14]
-- claim (advice): Jayden Leilua says: Rule: pick the pain your offer fixes, not the most intense one; Claude advised the second pain for someone selling booked meetings. [06:23, 06:36] [t2G1N1pS_dY; Step 2: choose the problem, line 29]
-- claim (method): Jayden Leilua says: A third prompt groups the pains with evidence and the outcome people want. [06:59, 08:12] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
-- example: Example: not knowing if they charge enough; the wanted outcome is knowing their numbers so each job makes money. [08:10, 08:15] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 35]
-- example: Example: stuck in the field, so calls and cash slip away; this is the one he picks. [08:25, 08:30] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 36]
-- claim (method): Christian Bonnier, Daniel says: Daniel's front-end offer is a strategy document with four video ideas and scripts, which he says his agency makes well with AI [07:23, 07:27, 07:29, 07:44, 07:46] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 101]
-- claim (advice): Christian Bonnier, Daniel says: A speaker has heard from experienced cold emailers that a strong guarantee helps [08:20, 08:21, 08:22] [N_HAfuyMlpM; Step 3: email copy, line 109]
-- claim (product): Christian Bonnier, Daniel says: Daniel says his agency can guarantee at least five booked calls a month [08:30, 08:32, 08:34] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 110]
-- claim (advice): Christian Bonnier, Daniel says: Christian says to use the five booked calls guarantee in the emails [08:35] [N_HAfuyMlpM; Step 3: email copy, line 111]
-- claim (advice): Austin Schneider says: The cold email must solve a problem and get a yes, since engagement drives deliverability. The offer must be worth something to the recipient and solve the prospect's problem with a real action. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 115]
-- claim (advice): Austin Schneider says: Give away the first step of your service in the cold email, if it fits; he gives away free something he usually does for clients. Examples: an SEO agency offers to optimize the prospect's Google profile for free, a cold email company sends 100 leads and a sample email sequence, or email templates. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 117]
-- claim (opinion): Austin Schneider says: Finding a free offer takes some creativity. [08:41] [h8u840Wm-BI; The offer, line 122]
-- claim (opinion): Austin Schneider says: Asking for a call or sending a Loom video is not a valuable offer in 2026. [08:41] [h8u840Wm-BI; The offer, line 123]
-
-## Stakeholder mapping
-
-Sources: 5
-Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
-
-Links:
-- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
-- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
-- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
-- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
-- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
-- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
-- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
-- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
-- claim (method): Taylor Haren says: His team targets three leads per company from the Maps scrape [08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 87]
-- claim (method): Taylor Haren says: Their AI lead finder always tries to find three more contacts per company [09:01] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 94]
-
-## Automated experimentation
-
-Sources: 4
-Also called: auto research, autonomous campaign testing
-
-Links:
-- is done with: AI assistants in outbound. Claude Code runs the auto research loop repeatedly on its own. [RLHzU2_Xl5g; Use 4: auto research, line 90]
-- shapes: Cold email copy. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
-- is done with: Email sequencers. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
-- shapes: List building. Auto research changes the lead list as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
-
-Items:
-- claim (opinion): Eric Nowoslawski says: His fourth use of Claude Code is auto research, a new category of lead generation research that he calls the most important of the four, the most game-changing part of Claude Code and the biggest change to lead generation in a long time. [00:00:36, 00:00:43, 00:08:44, 00:08:57, 00:11:38] [RLHzU2_Xl5g; Position, line 16]
-- tool: Auto research is a repository by Andrej Karpathy, whom he says many see as a top AI researcher. [00:08:59, 00:09:02, 00:09:04] [RLHzU2_Xl5g; Use 4: auto research, line 89]
-- claim (explanation): Eric Nowoslawski says: He calls the auto research idea simple; the gain is Claude Code running it repeatedly on its own. [00:09:08, 00:09:12, 00:09:15] [RLHzU2_Xl5g; Use 4: auto research, line 90]
-- claim (explanation): Eric Nowoslawski says: The only input auto research needs is context up front on your business or an experiment, such as do not give services away free, plus rules on allowed experiments and one number to optimise, such as positive response rate or reply rate. [00:09:20, 00:09:25, 00:09:30, 00:10:12, 00:10:16, 00:10:18] [RLHzU2_Xl5g; Use 4: auto research, line 91]
-- claim (product): Eric Nowoslawski says: Outside cold email, auto research could optimise something like Google Ads bidding. [00:09:34, 00:09:36] [RLHzU2_Xl5g; Use 4: auto research, line 92]
-- claim (product): Eric Nowoslawski says: Auto research connects to the sending tool, such as Smartlead or Instantly, changes the copy and the lead list, and keeps running experiments without you, improving the result over time. [00:09:43, 00:09:48, 00:09:50, 00:10:20, 00:10:22, 00:10:24, 00:10:26] [RLHzU2_Xl5g; Use 4: auto research, line 93]
-- claim (explanation): Eric Nowoslawski says: He says auto research works for marketing because marketing is really just testing under a fancier name. [00:10:05, 00:10:07] [RLHzU2_Xl5g; Use 4: auto research, line 94]
-- claim (method): Eric Nowoslawski says: His agency created an offer campaign loop version of auto research, kept in their repository and visualised on screen. [00:10:30, 00:10:33, 00:10:35] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 98]
-- claim (method): Eric Nowoslawski says: For each customer his agency gives auto research the allowed experiment boundaries, allowed offers and the target audience. [00:10:44, 00:10:48, 00:10:51] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 99]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 1: pull recent results from the campaigns auto research is pointed at. [00:10:40, 00:10:42] [RLHzU2_Xl5g; Offer campaign loop, line 102]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 2: judge the latest experiment, such as yesterday's, as better or worse than baseline. [00:10:55, 00:10:57, 00:10:58] [RLHzU2_Xl5g; Offer campaign loop, line 103]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 3: reread the context file to choose new allowed experiments. [00:10:59, 00:11:01, 00:11:03] [RLHzU2_Xl5g; Offer campaign loop, line 104]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 4: change the list filter and the copy. [00:11:04, 00:11:06] [RLHzU2_Xl5g; Offer campaign loop, line 105]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 5: relaunch the campaigns autonomously. [00:11:08, 00:11:10] [RLHzU2_Xl5g; Offer campaign loop, line 106]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 6: store the new experiment so the best list filter and copy are learned over repeated rounds. [00:11:10, 00:11:16, 00:11:20] [RLHzU2_Xl5g; Offer campaign loop, line 107]
-- claim (result): Eric Nowoslawski says: His agency has installed auto research for two of their enterprise customers. [00:11:23, 00:11:27] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 109]
-- claim (method): Eric Nowoslawski says: His agency gives 10 percent of each customer's total volume to auto research. [00:11:29, 00:11:31] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 110]
-- claim (result): Eric Nowoslawski says: For one customer, auto research is starting to beat human-written campaigns. [00:11:33, 00:11:34] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 111]
-- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
-- claim (opinion): Jai Toor says: Testing and evaluation costs are falling toward zero. [10:39] [dvSdi86fa9A; Why it changes now, line 135]
-- claim (method): Taylor Haren says: His team plans to have the system create campaigns automatically from the report data [12:08] [Vo9VUnzYqpw; Plans in progress (his), line 25]
-
 ## GTM engineering
 
-Sources: 4
+Sources: 5
 Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits
 
 Links:
 - includes: Account scoring. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
+- link not explained: Career development. [DoPx2vGYkoA]
+- link not explained: Cold email results. [DoPx2vGYkoA]
 - includes: Data enrichment. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
+- link not explained: Hiring and job search. [DoPx2vGYkoA]
+- includes: Offer testing. Launching and reviewing tests of a new offer, persona or follow-up is given as part of the GTM engineer's work. [DoPx2vGYkoA; The role, line 33]
+- link not explained: Outbound system architecture. [DoPx2vGYkoA]
 - includes: SEO content. He lists SEO among the work the GTM engineering term now covers. [paF4J941uqg; Position, line 22]
 - includes: Workflow automation. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
 
@@ -1192,10 +1132,58 @@ Items:
 - claim (opinion): Jai Toor says: Knowledge is freely available everywhere. [10:39] [dvSdi86fa9A; Why it changes now, line 132]
 - claim (prediction): Jai Toor says: Fuzzy parts stay and matter more: defining the ICP, a qualified account, a buying signal and customer relationships. [11:35] [dvSdi86fa9A; Why it changes now, line 142]
 - claim (opinion): Jai Toor says: Defining the fuzzy parts should not take hundreds of hours of spreadsheet work. [11:55] [dvSdi86fa9A; Why it changes now, line 143]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: GTM engineering is talked about more because the way companies build go-to-market has changed. [00:00:00] [DoPx2vGYkoA; Position, line 11]
+- claim (opinion): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: One GTM engineer can replace a whole SDR team. [00:00:58] [DoPx2vGYkoA; Position, line 13]
+- claim (opinion): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A team of 5 to 6 people running this system can produce output that rivals a 50-person team. [00:02:33, 00:03:02] [DoPx2vGYkoA; Position, line 14]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: To get started, build the system yourself in this order: pick the ICP, connect the tools, build the sequence (captions unclear), launch it (captions say "download it", not checked), and review the results. [00:11:40] [DoPx2vGYkoA; Actions and next steps, line 19]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The GTM engineer role combines sales analysis, automation, engineering and ownership of sales results. [00:00:29] [DoPx2vGYkoA; The role, line 28]
+- claim (opinion): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: GTM engineering is a different way to organise a sales team: it changes the question of how many people a team needs to hit a given number. [00:00:29] [DoPx2vGYkoA; The role, line 29]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A GTM engineer automates the work that supports the team, for example building lists, processes, workflows and CRM outcomes (captions garbled). [00:00:58] [DoPx2vGYkoA; The role, line 31]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Because a GTM engineer owns the whole system, they also own the go-to-market process end to end, a span running from targeting and data quality to data infrastructure and efficiency (captions unclear). [00:01:27] [DoPx2vGYkoA; The role, line 34]
+- claim (opinion): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: With a GTM engineer, go-to-market becomes something the system runs. The rest of the contrast is garbled in the captions. [00:01:27] [DoPx2vGYkoA; The role, line 36]
+- claim (opinion): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Anyone can take a workshop and build an outreach system; what sets a GTM engineer apart is building it well, with a return on investment, as a system that runs effectively. [00:11:11, 00:11:40] [DoPx2vGYkoA; What to look for in a GTM engineer, line 46]
+
+## Offer creation
+
+Sources: 5
+
+Links:
+- shapes: Cold email copy. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
+- shapes: Cold email copy. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
+- shapes: Cold email copy. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
+- shapes: Cold email copy. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
+- shapes: Cold email deliverability. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
+- comes before: Offer testing. The first offer rarely wins, so several are written and then tested. [xmaYkKmE0aM; Step 3: offer, line 64]
+- comes before: Offer testing. At least two offers are made, then run side by side. [xLgUmmygR2I; Step 4: offer, line 59]
+- link not explained: Offer testing. [t2G1N1pS_dY]
+- comes after: Pain research. The problems found are the input for the offer. [xmaYkKmE0aM; Step 3: offer, line 62]
+- comes after: Pain research. The problems found are the input for the offer. [xLgUmmygR2I; Step 4: offer, line 55]
+- comes after: Pain research. The pains are grouped first, then turned into an offer angle. [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
+
+Items:
+- claim (method): Jayden Leilua says: He uses four mechanisms in every offer but does not name them here. [08:12] [xmaYkKmE0aM; Step 3: offer, line 55]
+- example: Step 3: give the problems; get back an offer, ranked by cluster [09:07] [xmaYkKmE0aM; Step 3: offer, line 62]
+- claim (opinion): Jayden Leilua says: Claim: cold email copy is 80 percent offer. [10:34] [xmaYkKmE0aM; Step 4: copy, line 69]
+- example: Step 3: give the problems; get back pains ranked in clusters by how many people raise them [10:08] [xLgUmmygR2I; Step 4: offer, line 55]
+- claim (opinion): Jayden Leilua says: Claim: the offer is 80 to 90 percent of a cold email. [10:38, 12:22] [xLgUmmygR2I; Step 4: offer, line 57]
+- claim (result): Jayden Leilua says: Claim: a strong offer put in the prospect's exact pain books the call nine times out of ten. [10:50] [xLgUmmygR2I; Step 4: offer, line 58]
+- claim (advice): Jayden Leilua says: You need a clear offer first; he points to another video for that. [01:01, 01:17] [t2G1N1pS_dY; Position, line 14]
+- claim (advice): Jayden Leilua says: Rule: pick the pain your offer fixes, not the most intense one; Claude advised the second pain for someone selling booked meetings. [06:23, 06:36] [t2G1N1pS_dY; Step 2: choose the problem, line 29]
+- claim (method): Jayden Leilua says: A third prompt groups the pains with evidence and the outcome people want. [06:59, 08:12] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
+- example: Example: not knowing if they charge enough; the wanted outcome is knowing their numbers so each job makes money. [08:10, 08:15] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 35]
+- example: Example: stuck in the field, so calls and cash slip away; this is the one he picks. [08:25, 08:30] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 36]
+- claim (method): Christian Bonnier, Daniel says: Daniel's front-end offer is a strategy document with four video ideas and scripts, which he says his agency makes well with AI [07:23, 07:27, 07:29, 07:44, 07:46] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 101]
+- claim (advice): Christian Bonnier, Daniel says: A speaker has heard from experienced cold emailers that a strong guarantee helps [08:20, 08:21, 08:22] [N_HAfuyMlpM; Step 3: email copy, line 109]
+- claim (product): Christian Bonnier, Daniel says: Daniel says his agency can guarantee at least five booked calls a month [08:30, 08:32, 08:34] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 110]
+- claim (advice): Christian Bonnier, Daniel says: Christian says to use the five booked calls guarantee in the emails [08:35] [N_HAfuyMlpM; Step 3: email copy, line 111]
+- claim (advice): Austin Schneider says: The cold email must solve a problem and get a yes, since engagement drives deliverability. The offer must be worth something to the recipient and solve the prospect's problem with a real action. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 115]
+- claim (advice): Austin Schneider says: Give away the first step of your service in the cold email, if it fits; he gives away free something he usually does for clients. Examples: an SEO agency offers to optimize the prospect's Google profile for free, a cold email company sends 100 leads and a sample email sequence, or email templates. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 117]
+- claim (opinion): Austin Schneider says: Finding a free offer takes some creativity. [08:41] [h8u840Wm-BI; The offer, line 122]
+- claim (opinion): Austin Schneider says: Asking for a call or sending a Loom video is not a valuable offer in 2026. [08:41] [h8u840Wm-BI; The offer, line 123]
 
 ## Offer testing
 
-Sources: 4
+Sources: 5
 Also called: split testing offers
 
 Links:
@@ -1205,6 +1193,7 @@ Links:
 - is shaped by: Cold email results. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
 - is shaped by: Cold email results. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
 - link not explained: Cold email results. [t2G1N1pS_dY]
+- is part of: GTM engineering. Launching and reviewing tests of a new offer, persona or follow-up is given as part of the GTM engineer's work. [DoPx2vGYkoA; The role, line 33]
 - comes after: Offer creation. The first offer rarely wins, so several are written and then tested. [xmaYkKmE0aM; Step 3: offer, line 64]
 - comes after: Offer creation. At least two offers are made, then run side by side. [xLgUmmygR2I; Step 4: offer, line 59]
 - link not explained: Offer creation. [t2G1N1pS_dY]
@@ -1218,15 +1207,18 @@ Items:
 - claim (method): Jayden Leilua says: Keep the winner and test it against a new offer until one clearly wins. [11:33] [xLgUmmygR2I; Step 4: offer, line 61]
 - claim (advice): Jayden Leilua says: Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35] [t2G1N1pS_dY; Step 4: write the copy, line 41]
 - example: Email variant 2 has a separate Loom call to action, as they decided to test different calls to action across the variants [09:06, 09:09, 09:10, 09:12] [N_HAfuyMlpM; Step 3: email copy, line 120]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as "a week, not a week". [00:00:58] [DoPx2vGYkoA; The role, line 33]
 
 ## Outbound system architecture
 
-Sources: 4
+Sources: 5
 Also called: GTM as code, outbound state machine, modular GTM code, versioning and rollback, Outbound iteration and testing
 
 Links:
 - is done with: AI assistants in outbound. Claude and Deepline built the outbound system from his whiteboard spec. [xcmKswWJSY0; How it was built, line 46]
 - is done with: AI assistants in outbound. Agents write and run the code that builds GTM systems. [dvSdi86fa9A; Why it changes now, line 134]
+- link not explained: GTM engineering. [DoPx2vGYkoA]
+- link not explained: List building. [DoPx2vGYkoA]
 - is set against: Workflow automation. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
 
 Items:
@@ -1285,16 +1277,45 @@ Items:
 - claim (method): Taylor Haren says: Workers are like little robots processing leads around the clock, and about 50 workers run at the same time in their lead system [03:54] [Vo9VUnzYqpw; Stack, line 62]
 - tool: An older n8n instance on Railway processed about 12 million items an hour [03:24, 03:54] [Vo9VUnzYqpw; Stack, line 66]
 - claim (opinion): Taylor Haren says: Convex is not for everything, and Outfound will use a custom Postgres database [04:52, 05:15] [Vo9VUnzYqpw; Stack, line 67]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The GTM engineering system starts from a data foundation. [00:01:27] [DoPx2vGYkoA; Step 1: data, line 50]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The speaker praises the Forge stack and says its parts work together: Salesforge for sending and sequences, LeadsForge for prospect data, and MailForge and InfraForge used for the emails. [00:08:21] Sells: Forge stack (own-offer). [DoPx2vGYkoA; Side topics, line 120]
+
+## Stakeholder mapping
+
+Sources: 5
+Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
+
+Links:
+- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
+- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
+- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
+- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
+- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
+- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
+- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
+- claim (method): Taylor Haren says: His team targets three leads per company from the Maps scrape [08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 87]
+- claim (method): Taylor Haren says: Their AI lead finder always tries to find three more contacts per company [09:01] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 94]
 
 ## Account research
 
-Sources: 3
+Sources: 4
 Also called: target account research, trigger events
 
 Links:
 - is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
 - shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
 - comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
+- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
 - shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
 - comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
 - comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
@@ -1307,6 +1328,70 @@ Items:
 - example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
 - claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
 - claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
+- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
+
+## Automated experimentation
+
+Sources: 4
+Also called: auto research, autonomous campaign testing
+
+Links:
+- is done with: AI assistants in outbound. Claude Code runs the auto research loop repeatedly on its own. [RLHzU2_Xl5g; Use 4: auto research, line 90]
+- shapes: Cold email copy. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
+- is done with: Email sequencers. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
+- shapes: List building. Auto research changes the lead list as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
+
+Items:
+- claim (opinion): Eric Nowoslawski says: His fourth use of Claude Code is auto research, a new category of lead generation research that he calls the most important of the four, the most game-changing part of Claude Code and the biggest change to lead generation in a long time. [00:00:36, 00:00:43, 00:08:44, 00:08:57, 00:11:38] [RLHzU2_Xl5g; Position, line 16]
+- tool: Auto research is a repository by Andrej Karpathy, whom he says many see as a top AI researcher. [00:08:59, 00:09:02, 00:09:04] [RLHzU2_Xl5g; Use 4: auto research, line 89]
+- claim (explanation): Eric Nowoslawski says: He calls the auto research idea simple; the gain is Claude Code running it repeatedly on its own. [00:09:08, 00:09:12, 00:09:15] [RLHzU2_Xl5g; Use 4: auto research, line 90]
+- claim (explanation): Eric Nowoslawski says: The only input auto research needs is context up front on your business or an experiment, such as do not give services away free, plus rules on allowed experiments and one number to optimise, such as positive response rate or reply rate. [00:09:20, 00:09:25, 00:09:30, 00:10:12, 00:10:16, 00:10:18] [RLHzU2_Xl5g; Use 4: auto research, line 91]
+- claim (product): Eric Nowoslawski says: Outside cold email, auto research could optimise something like Google Ads bidding. [00:09:34, 00:09:36] [RLHzU2_Xl5g; Use 4: auto research, line 92]
+- claim (product): Eric Nowoslawski says: Auto research connects to the sending tool, such as Smartlead or Instantly, changes the copy and the lead list, and keeps running experiments without you, improving the result over time. [00:09:43, 00:09:48, 00:09:50, 00:10:20, 00:10:22, 00:10:24, 00:10:26] [RLHzU2_Xl5g; Use 4: auto research, line 93]
+- claim (explanation): Eric Nowoslawski says: He says auto research works for marketing because marketing is really just testing under a fancier name. [00:10:05, 00:10:07] [RLHzU2_Xl5g; Use 4: auto research, line 94]
+- claim (method): Eric Nowoslawski says: His agency created an offer campaign loop version of auto research, kept in their repository and visualised on screen. [00:10:30, 00:10:33, 00:10:35] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 98]
+- claim (method): Eric Nowoslawski says: For each customer his agency gives auto research the allowed experiment boundaries, allowed offers and the target audience. [00:10:44, 00:10:48, 00:10:51] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 99]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 1: pull recent results from the campaigns auto research is pointed at. [00:10:40, 00:10:42] [RLHzU2_Xl5g; Offer campaign loop, line 102]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 2: judge the latest experiment, such as yesterday's, as better or worse than baseline. [00:10:55, 00:10:57, 00:10:58] [RLHzU2_Xl5g; Offer campaign loop, line 103]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 3: reread the context file to choose new allowed experiments. [00:10:59, 00:11:01, 00:11:03] [RLHzU2_Xl5g; Offer campaign loop, line 104]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 4: change the list filter and the copy. [00:11:04, 00:11:06] [RLHzU2_Xl5g; Offer campaign loop, line 105]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 5: relaunch the campaigns autonomously. [00:11:08, 00:11:10] [RLHzU2_Xl5g; Offer campaign loop, line 106]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 6: store the new experiment so the best list filter and copy are learned over repeated rounds. [00:11:10, 00:11:16, 00:11:20] [RLHzU2_Xl5g; Offer campaign loop, line 107]
+- claim (result): Eric Nowoslawski says: His agency has installed auto research for two of their enterprise customers. [00:11:23, 00:11:27] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 109]
+- claim (method): Eric Nowoslawski says: His agency gives 10 percent of each customer's total volume to auto research. [00:11:29, 00:11:31] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 110]
+- claim (result): Eric Nowoslawski says: For one customer, auto research is starting to beat human-written campaigns. [00:11:33, 00:11:34] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 111]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
+- claim (opinion): Jai Toor says: Testing and evaluation costs are falling toward zero. [10:39] [dvSdi86fa9A; Why it changes now, line 135]
+- claim (method): Taylor Haren says: His team plans to have the system create campaigns automatically from the report data [12:08] [Vo9VUnzYqpw; Plans in progress (his), line 25]
+
+## Reply handling
+
+Sources: 4
+Also called: booking calls from replies
+
+Links:
+- link not explained: Campaign monitoring. [DoPx2vGYkoA]
+- shapes: Cold email results. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
+- shapes: Cold email results. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
+- shapes: Personalization. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17] [xmaYkKmE0aM; Step 5: replies, line 82]
+- claim (method): Jayden Leilua says: Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53] [xmaYkKmE0aM; Step 5: replies, line 83]
+- example: Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41] [xmaYkKmE0aM; Step 5: replies, line 84]
+- claim (result): Jayden Leilua says: Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58] [xmaYkKmE0aM; Step 5: replies, line 85]
+- claim (explanation): Jayden Leilua says: Reason: a prospect who just replied is still in their inbox. [15:12] [xmaYkKmE0aM; Step 5: replies, line 86]
+- tool: Christian says replies arrive in the ListKit master inbox [11:00, 11:02] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 140]
+- tool: The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11] [N_HAfuyMlpM; Replies, line 141]
+- tool: Replies can be forwarded to the main inbox [11:12, 11:14] [N_HAfuyMlpM; Replies, line 143]
+- claim (advice): Christian Bonnier, Daniel says: Christian advises replying from inside the master inbox, as it is easier [11:14, 11:16, 11:17] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 144]
+- tool: Replies sent from the master inbox can include links, pictures and Loom videos [11:17, 11:19] [N_HAfuyMlpM; Replies, line 145]
+- claim (advice): Christian Bonnier, Daniel says: Christian strongly advises adding a thumbnail of the Loom video in replies [11:21] [N_HAfuyMlpM; Replies, line 146]
+- claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
+- tool: Replies land in Instantly's Unibox, where they can be answered and leads organized (name not checked). [14:06, 14:16] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 152]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Running dozens of inboxes and LinkedIn accounts makes conversations hard to track; the fix is that all conversations sit in one place (feature name not given), and from there you decide whether to reply. [00:09:49] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 111]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Marking positive replies tells the AI what works. [00:09:49] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 113]
 
 ## AI and jobs
 
@@ -1328,6 +1413,31 @@ Also called: job replacement, headcount
 - claim (prediction): Mike Molinet (guest), Sophie (host) says: Humans stay important but move to more advanced work instead of clicking send or making every call. [00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 113]
 - claim (prediction): Mike Molinet (guest), Sophie (host) says: Jobs will soon become mostly management of agents. [00:13:06, 00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 114]
 - claim (explanation): Mike Molinet (guest), Sophie (host) says: Moving from doing the work to running agents leaves people asking what their job now is. [00:13:29, 00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 116]
+
+## Campaign monitoring
+
+Sources: 3
+Also called: daily KPI checks, campaign health checks
+
+Links:
+- shapes: Cold email copy. The daily executive summary analyses templates and generates copy recommendations. [Vo9VUnzYqpw; Tool 4: executive summary, line 116]
+- includes: Cold email deliverability. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- is done with: Email sequencers. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
+- includes: List building. The daily check runs a Clay workflow to refill leads when the campaign falls below the floor. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 134]
+- link not explained: Reply handling. [DoPx2vGYkoA]
+- includes: Sending infrastructure. A Friday domain review that cancels weak domains is one of the monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 130]
+
+Items:
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Any GTM motion needs daily numbers checked against inputs and KPIs, plus something to fix problems [00:26:45, 00:26:57, 00:27:04] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 122]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: For one customer they have generated about 100 leads a day for a year, so the campaign is a math equation [00:27:12, 00:27:17, 00:27:22] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 123]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Lead floor rule: every day at least 100,000 leads are loaded in the campaign. The bot connects daily to Supabase, which holds about 950,000 leads ready for one customer, and to the Clay CLI, and runs a Clay workflow when the campaign is below 100,000 leads [00:27:29, 00:27:34, 00:28:27, 00:28:31, 00:28:37, 00:28:43, 00:28:45] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 127]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Noon send check: if too few emails are sent by 12 noon, the campaign is refilled with leads automatically [00:27:40, 00:27:45] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 128]
+- claim (method): Taylor Haren says: His team will soon turn the AI executive summary into weekly client reports [12:08] [Vo9VUnzYqpw; Plans in progress (his), line 24]
+- claim (method): Taylor Haren says: Their dashboards show what is happening across campaigns [05:40] [Vo9VUnzYqpw; Stack, line 72]
+- claim (explanation): Taylor Haren says: Fast lead processing lets a failing campaign switch to new lists almost at once [06:09] [Vo9VUnzYqpw; Stack, line 73]
+- tool: An AI reviews all campaigns and sends Taylor Haren and James a daily executive summary covering average rates, email-to-lead ratios and meetings per campaign, using the last week's sends plus each client's history. The summary shown is a snapshot of 15 randomly picked clients [10:38, 11:07, 11:11, 12:08] [Vo9VUnzYqpw; Tool 4: executive summary, line 111]
+- claim (method): Taylor Haren says: Friday Analytics tracks everything and sends a report every Friday, hence the name [12:37] [Vo9VUnzYqpw; Tool 5: Friday Analytics, line 125]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The same conversation view shows results, so you can iterate and add more contacts. [00:10:12] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 115]
 
 ## Cold email versus cold calling and ads
 
@@ -1357,6 +1467,44 @@ Items:
 - claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
 - claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
 - claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+
+## Hiring and job search
+
+Sources: 3
+Also called: hiring, interviewing, getting hired, compensation, job demand, job posts, pay negotiation, performance bonuses, salaries
+
+Links:
+- link not explained: GTM engineering. [DoPx2vGYkoA]
+
+Items:
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland has never hired anyone. [51:36] [Wnwr4UOdpjQ; Hiring a product marketer, line 229]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: His last two full-time roles came through people who knew his work, not through applications. [51:44, 51:52] [Wnwr4UOdpjQ; Hiring a product marketer, line 230]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring managers should ask people whose work they follow if they are open to a role. [51:59, 52:02, 52:14] [Wnwr4UOdpjQ; Hiring a product marketer, line 231]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Being hired for known work made his first weeks easier, as he could state his skills and where to start. [52:25, 52:29] [Wnwr4UOdpjQ; Hiring a product marketer, line 232]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring assignments gave him little, so he switched to a call where the candidate brings and walks through past work, such as writing, a launch or a sales deck, which shows actual work and reveals the candidate's process and how much came from them versus others. [52:38, 52:43, 52:44, 52:48, 52:53, 52:58, 53:05, 53:12] [Wnwr4UOdpjQ; Hiring a product marketer, line 233]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As the first product marketer hiring the second, he wanted a generalist, not a pricing or competitive intelligence specialist. [53:26, 53:34, 53:42] [Wnwr4UOdpjQ; Hiring a product marketer, line 237]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: She asks what candidates loved and liked less in their old job, where disliking order-taking suggests a strategic person, and why, a year in, they are glad they took the job, where strategic impact or a launch scores higher than having learned things; these questions are rarely asked this way, so candidates cannot give rehearsed answers. [53:52, 53:57, 54:05, 54:12, 54:19, 54:23, 54:29, 54:32] [Wnwr4UOdpjQ; Hiring a product marketer, line 240]
+- claim (opinion): Hlib Storchak says: No role in sales and go-to-market is growing faster or paying better than GTM engineer right now. [00:00, 00:30] [dWLu_pxswo8; Position, line 11]
+- claim (explanation): Hlib Storchak says: The GTM engineer role does not need a degree; in GTM engineering, employers look at what you can do, not at degrees. [00:30, 12:56] [dWLu_pxswo8; Position, line 12]
+- claim (advice): Hlib Storchak says: To land a GTM engineer role, build your first agents and systems while still in sales and put them in a portfolio. [12:30, 12:56] [dWLu_pxswo8; Actions: how to land the role, line 22]
+- claim (advice): Hlib Storchak says: Apply directly to GTM agencies and in-house GTM teams, which he says are hiring for the role now. [12:56] [dWLu_pxswo8; Actions: how to land the role, line 23]
+- claim (advice): Hlib Storchak says: Join Slack communities run by Clay and other tools to see job posts and changes in the field. [12:56, 13:26] [dWLu_pxswo8; Actions: how to land the role, line 24]
+- claim (advice): Hlib Storchak says: Connect with people across platforms so updates and news about the field keep reaching you. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 25]
+- claim (advice): Hlib Storchak says: Send a Loom of an agent you built plus your outbound results with each job application. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 26]
+- claim (advice): Hlib Storchak says: Show your proof of work even if it feels small, and present it as strongly as you can. [13:52] [dWLu_pxswo8; Actions: how to land the role, line 27]
+- claim (advice): Hlib Storchak says: Start before you feel ready; doing the work comes first and the GTM engineer title follows. [13:52] [dWLu_pxswo8; Actions: how to land the role, line 28]
+- claim (opinion): Hlib Storchak says: When applying for GTM engineer roles, proof of work wins over a resume every time. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 31]
+- claim (result): Hlib Storchak says: The GTM engineer role grew from 2024 onward, from around 1,400 job posts for GTM engineer or related roles in mid 2025 to over 3,000 active posts in January 2026, and he thinks it is higher now. He calls this 200 percent growth over a year, though 1,400 to 3,000 is about 114 percent, so his figures do not agree. [03:09, 03:37] [dWLu_pxswo8; Demand and market figures, line 51]
+- claim (result): Hlib Storchak says: GTM engineer job posts grow 13 times faster than the wider tech job market. [03:37] [dWLu_pxswo8; Demand and market figures, line 55]
+- claim (result): Hlib Storchak says: Average GTM engineer pay is 127,000 USD a year, and skilled, valuable GTM engineers can earn more than the average. [03:37] [dWLu_pxswo8; Demand and market figures, line 56]
+- claim (result): Hlib Storchak says: A GTM engineer starting out earns around 5,000 USD a month, a very good GTM engineer at an agency earns up to 10,000 USD or EUR a month in base plus performance bonuses, and one at a big company or funded startup earns up to 20,000 a month, possibly 30,000 for the best. [11:23, 11:47] [dWLu_pxswo8; Pay, line 143]
+- claim (advice): Hlib Storchak says: Always negotiate performance bonuses and keep improving your pay plan with bonuses tied to how many clients or projects you handle, to grow your earnings each year. [11:47, 12:07] [dWLu_pxswo8; Pay, line 147]
+- claim (explanation): Hlib Storchak says: Some companies hire a GTM engineer, then give them RevOps and other non-GTM work such as churn dashboards, churn analytics and inbound qualification. [12:07, 12:30] [dWLu_pxswo8; Scope, line 151]
+- claim (advice): Hlib Storchak says: Agree the scope of a GTM engineer role before signing the contract, so the company does not ask for work outside it. [12:30] [dWLu_pxswo8; Scope, line 153]
+- claim (prediction): Hlib Storchak says: He expects viewers who follow his roadmap to land a well-paid GTM engineer role, make an impact and build a personal brand. [14:18] [dWLu_pxswo8; Side topics, line 160]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer thinks seriously about the system (captions unclear). [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 40]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer sees the whole sales process, not only their own part, and understands what happens upstream and downstream of what they build. [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 41]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer owns a number, is not a support function, and owns pipeline and is accountable for results. [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 43]
 
 ## Is cold email dead
 
@@ -1412,30 +1560,6 @@ Items:
 - example: Data gap: Claude reported a nearly full disk, so the pains came from the first 192 items only; he went on. [07:47, 07:59] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 34]
 - claim (method): Jayden Leilua says: He uses the same research for new clients in fields he does not know. [11:47] [t2G1N1pS_dY; Step 4: write the copy, line 50]
 
-## Reply handling
-
-Sources: 3
-Also called: booking calls from replies
-
-Links:
-- shapes: Cold email results. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
-- shapes: Cold email results. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17] [xmaYkKmE0aM; Step 5: replies, line 82]
-- claim (method): Jayden Leilua says: Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53] [xmaYkKmE0aM; Step 5: replies, line 83]
-- example: Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41] [xmaYkKmE0aM; Step 5: replies, line 84]
-- claim (result): Jayden Leilua says: Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58] [xmaYkKmE0aM; Step 5: replies, line 85]
-- claim (explanation): Jayden Leilua says: Reason: a prospect who just replied is still in their inbox. [15:12] [xmaYkKmE0aM; Step 5: replies, line 86]
-- tool: Christian says replies arrive in the ListKit master inbox [11:00, 11:02] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 140]
-- tool: The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11] [N_HAfuyMlpM; Replies, line 141]
-- tool: Replies can be forwarded to the main inbox [11:12, 11:14] [N_HAfuyMlpM; Replies, line 143]
-- claim (advice): Christian Bonnier, Daniel says: Christian advises replying from inside the master inbox, as it is easier [11:14, 11:16, 11:17] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 144]
-- tool: Replies sent from the master inbox can include links, pictures and Loom videos [11:17, 11:19] [N_HAfuyMlpM; Replies, line 145]
-- claim (advice): Christian Bonnier, Daniel says: Christian strongly advises adding a thumbnail of the Loom video in replies [11:21] [N_HAfuyMlpM; Replies, line 146]
-- claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
-- tool: Replies land in Instantly's Unibox, where they can be answered and leads organized (name not checked). [14:06, 14:16] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 152]
-
 ## Sales intelligence platforms
 
 Sources: 3
@@ -1489,28 +1613,25 @@ Items:
 - claim (method): Mike Molinet (guest), Sophie (host) says: His agents answer support tickets at 2 a.m. while he sleeps. [00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 90]
 - claim (method): Mike Molinet (guest), Sophie (host) says: His agent sends check-in emails to users doing well, very well or poorly. [00:13:50] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 121]
 
-## Campaign monitoring
+## Career development
 
 Sources: 2
-Also called: daily KPI checks, campaign health checks
+Also called: career path, career switching, moving into a new role, skill building
 
 Links:
-- shapes: Cold email copy. The daily executive summary analyses templates and generates copy recommendations. [Vo9VUnzYqpw; Tool 4: executive summary, line 116]
-- includes: Cold email deliverability. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
-- is done with: Email sequencers. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
-- includes: List building. The daily check runs a Clay workflow to refill leads when the campaign falls below the floor. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 134]
-- includes: Sending infrastructure. A Friday domain review that cancels weak domains is one of the monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 130]
+- link not explained: GTM engineering. [DoPx2vGYkoA]
 
 Items:
-- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Any GTM motion needs daily numbers checked against inputs and KPIs, plus something to fix problems [00:26:45, 00:26:57, 00:27:04] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 122]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: For one customer they have generated about 100 leads a day for a year, so the campaign is a math equation [00:27:12, 00:27:17, 00:27:22] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 123]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Lead floor rule: every day at least 100,000 leads are loaded in the campaign. The bot connects daily to Supabase, which holds about 950,000 leads ready for one customer, and to the Clay CLI, and runs a Clay workflow when the campaign is below 100,000 leads [00:27:29, 00:27:34, 00:28:27, 00:28:31, 00:28:37, 00:28:43, 00:28:45] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 127]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Noon send check: if too few emails are sent by 12 noon, the campaign is refilled with leads automatically [00:27:40, 00:27:45] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 128]
-- claim (method): Taylor Haren says: His team will soon turn the AI executive summary into weekly client reports [12:08] [Vo9VUnzYqpw; Plans in progress (his), line 24]
-- claim (method): Taylor Haren says: Their dashboards show what is happening across campaigns [05:40] [Vo9VUnzYqpw; Stack, line 72]
-- claim (explanation): Taylor Haren says: Fast lead processing lets a failing campaign switch to new lists almost at once [06:09] [Vo9VUnzYqpw; Stack, line 73]
-- tool: An AI reviews all campaigns and sends Taylor Haren and James a daily executive summary covering average rates, email-to-lead ratios and meetings per campaign, using the last week's sends plus each client's history. The summary shown is a snapshot of 15 randomly picked clients [10:38, 11:07, 11:11, 12:08] [Vo9VUnzYqpw; Tool 4: executive summary, line 111]
-- claim (method): Taylor Haren says: Friday Analytics tracks everything and sends a report every Friday, hence the name [12:37] [Vo9VUnzYqpw; Tool 5: Friday Analytics, line 125]
+- claim (advice): Hlib Storchak says: Start from your current role; do not jump straight into GTM engineering. [07:15, 07:20] [dWLu_pxswo8; Path he recommends, line 105]
+- claim (advice): Hlib Storchak says: From sales or marketing, spend 6 to 12 months in your job building technical skills while improving at offers and selling. [07:20, 07:47] [dWLu_pxswo8; Path he recommends, line 106]
+- claim (advice): Hlib Storchak says: From a technical role, spend 6 to 12 months learning to sell, build offers and tell good accounts from bad. [07:47] [dWLu_pxswo8; Path he recommends, line 107]
+- claim (advice): Hlib Storchak says: After building the missing side, combine both and move into GTM engineering. [07:47] [dWLu_pxswo8; Path he recommends, line 108]
+- claim (opinion): Hlib Storchak says: Joining a GTM agency is the faster route into GTM engineering, the one he took: you deliver for a whole roster of clients at once so practice piles up quickly, you see many company types and their sales problems from the inside and learn to solve them, and what you learn can become case studies or proofs of concept to sell to other companies. [07:47, 08:15, 08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 111]
+- claim (opinion): Hlib Storchak says: 3 months at a GTM agency teaches more than 2 to 3 years in a corporate sales job. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 115]
+- claim (advice): Hlib Storchak says: If you get the chance to join a GTM agency, take it. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 116]
+- claim (advice): Hlib Storchak says: No new title or permission is needed; automate your own repetitive sales tasks with small agents, which makes you a GTM engineer in practice before on paper. [09:10] [dWLu_pxswo8; Start building while in sales, line 119]
+- claim (opinion): Hlib Storchak says: Building the account research agent already counts as GTM engineering in practice. [10:05] [dWLu_pxswo8; First build: account research agent, line 129]
+- claim (opinion): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: People who become GTM engineers stop waiting for others to build infrastructure and build it themselves. [00:11:40] [DoPx2vGYkoA; Actions and next steps, line 25]
 
 ## Cold calling
 
@@ -1563,37 +1684,6 @@ Also called: AI subscription costs, inference costs
 - tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
 - claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
 - claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
-
-## Hiring and job search
-
-Sources: 2
-Also called: hiring, interviewing, getting hired, compensation, job demand, job posts, pay negotiation, performance bonuses, salaries
-
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland has never hired anyone. [51:36] [Wnwr4UOdpjQ; Hiring a product marketer, line 229]
-- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: His last two full-time roles came through people who knew his work, not through applications. [51:44, 51:52] [Wnwr4UOdpjQ; Hiring a product marketer, line 230]
-- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring managers should ask people whose work they follow if they are open to a role. [51:59, 52:02, 52:14] [Wnwr4UOdpjQ; Hiring a product marketer, line 231]
-- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Being hired for known work made his first weeks easier, as he could state his skills and where to start. [52:25, 52:29] [Wnwr4UOdpjQ; Hiring a product marketer, line 232]
-- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring assignments gave him little, so he switched to a call where the candidate brings and walks through past work, such as writing, a launch or a sales deck, which shows actual work and reveals the candidate's process and how much came from them versus others. [52:38, 52:43, 52:44, 52:48, 52:53, 52:58, 53:05, 53:12] [Wnwr4UOdpjQ; Hiring a product marketer, line 233]
-- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As the first product marketer hiring the second, he wanted a generalist, not a pricing or competitive intelligence specialist. [53:26, 53:34, 53:42] [Wnwr4UOdpjQ; Hiring a product marketer, line 237]
-- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: She asks what candidates loved and liked less in their old job, where disliking order-taking suggests a strategic person, and why, a year in, they are glad they took the job, where strategic impact or a launch scores higher than having learned things; these questions are rarely asked this way, so candidates cannot give rehearsed answers. [53:52, 53:57, 54:05, 54:12, 54:19, 54:23, 54:29, 54:32] [Wnwr4UOdpjQ; Hiring a product marketer, line 240]
-- claim (opinion): Hlib Storchak says: No role in sales and go-to-market is growing faster or paying better than GTM engineer right now. [00:00, 00:30] [dWLu_pxswo8; Position, line 11]
-- claim (explanation): Hlib Storchak says: The GTM engineer role does not need a degree; in GTM engineering, employers look at what you can do, not at degrees. [00:30, 12:56] [dWLu_pxswo8; Position, line 12]
-- claim (advice): Hlib Storchak says: To land a GTM engineer role, build your first agents and systems while still in sales and put them in a portfolio. [12:30, 12:56] [dWLu_pxswo8; Actions: how to land the role, line 22]
-- claim (advice): Hlib Storchak says: Apply directly to GTM agencies and in-house GTM teams, which he says are hiring for the role now. [12:56] [dWLu_pxswo8; Actions: how to land the role, line 23]
-- claim (advice): Hlib Storchak says: Join Slack communities run by Clay and other tools to see job posts and changes in the field. [12:56, 13:26] [dWLu_pxswo8; Actions: how to land the role, line 24]
-- claim (advice): Hlib Storchak says: Connect with people across platforms so updates and news about the field keep reaching you. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 25]
-- claim (advice): Hlib Storchak says: Send a Loom of an agent you built plus your outbound results with each job application. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 26]
-- claim (advice): Hlib Storchak says: Show your proof of work even if it feels small, and present it as strongly as you can. [13:52] [dWLu_pxswo8; Actions: how to land the role, line 27]
-- claim (advice): Hlib Storchak says: Start before you feel ready; doing the work comes first and the GTM engineer title follows. [13:52] [dWLu_pxswo8; Actions: how to land the role, line 28]
-- claim (opinion): Hlib Storchak says: When applying for GTM engineer roles, proof of work wins over a resume every time. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 31]
-- claim (result): Hlib Storchak says: The GTM engineer role grew from 2024 onward, from around 1,400 job posts for GTM engineer or related roles in mid 2025 to over 3,000 active posts in January 2026, and he thinks it is higher now. He calls this 200 percent growth over a year, though 1,400 to 3,000 is about 114 percent, so his figures do not agree. [03:09, 03:37] [dWLu_pxswo8; Demand and market figures, line 51]
-- claim (result): Hlib Storchak says: GTM engineer job posts grow 13 times faster than the wider tech job market. [03:37] [dWLu_pxswo8; Demand and market figures, line 55]
-- claim (result): Hlib Storchak says: Average GTM engineer pay is 127,000 USD a year, and skilled, valuable GTM engineers can earn more than the average. [03:37] [dWLu_pxswo8; Demand and market figures, line 56]
-- claim (result): Hlib Storchak says: A GTM engineer starting out earns around 5,000 USD a month, a very good GTM engineer at an agency earns up to 10,000 USD or EUR a month in base plus performance bonuses, and one at a big company or funded startup earns up to 20,000 a month, possibly 30,000 for the best. [11:23, 11:47] [dWLu_pxswo8; Pay, line 143]
-- claim (advice): Hlib Storchak says: Always negotiate performance bonuses and keep improving your pay plan with bonuses tied to how many clients or projects you handle, to grow your earnings each year. [11:47, 12:07] [dWLu_pxswo8; Pay, line 147]
-- claim (explanation): Hlib Storchak says: Some companies hire a GTM engineer, then give them RevOps and other non-GTM work such as churn dashboards, churn analytics and inbound qualification. [12:07, 12:30] [dWLu_pxswo8; Scope, line 151]
-- claim (advice): Hlib Storchak says: Agree the scope of a GTM engineer role before signing the contract, so the company does not ask for work outside it. [12:30] [dWLu_pxswo8; Scope, line 153]
-- claim (prediction): Hlib Storchak says: He expects viewers who follow his roadmap to land a well-paid GTM engineer role, make an impact and build a personal brand. [14:18] [dWLu_pxswo8; Side topics, line 160]
 
 ## Ideal customer profile
 
@@ -1679,21 +1769,6 @@ Items:
 - claim (opinion): Taylor Haren says: Building your own still takes time and the tools are imperfect, but effort up front buys time back through automation [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 152]
 - claim (opinion): Taylor Haren says: What matters when building with AI is knowing the goal, not understanding the code [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 153]
 - claim (advice): Taylor Haren says: There are two paths: build your own lead system one piece at a time, or hire his agency [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Building your own (his advice), line 155]
-
-## Career development
-
-Sources: 1
-Also called: career path, career switching, moving into a new role, skill building
-
-- claim (advice): Hlib Storchak says: Start from your current role; do not jump straight into GTM engineering. [07:15, 07:20] [dWLu_pxswo8; Path he recommends, line 105]
-- claim (advice): Hlib Storchak says: From sales or marketing, spend 6 to 12 months in your job building technical skills while improving at offers and selling. [07:20, 07:47] [dWLu_pxswo8; Path he recommends, line 106]
-- claim (advice): Hlib Storchak says: From a technical role, spend 6 to 12 months learning to sell, build offers and tell good accounts from bad. [07:47] [dWLu_pxswo8; Path he recommends, line 107]
-- claim (advice): Hlib Storchak says: After building the missing side, combine both and move into GTM engineering. [07:47] [dWLu_pxswo8; Path he recommends, line 108]
-- claim (opinion): Hlib Storchak says: Joining a GTM agency is the faster route into GTM engineering, the one he took: you deliver for a whole roster of clients at once so practice piles up quickly, you see many company types and their sales problems from the inside and learn to solve them, and what you learn can become case studies or proofs of concept to sell to other companies. [07:47, 08:15, 08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 111]
-- claim (opinion): Hlib Storchak says: 3 months at a GTM agency teaches more than 2 to 3 years in a corporate sales job. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 115]
-- claim (advice): Hlib Storchak says: If you get the chance to join a GTM agency, take it. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 116]
-- claim (advice): Hlib Storchak says: No new title or permission is needed; automate your own repetitive sales tasks with small agents, which makes you a GTM engineer in practice before on paper. [09:10] [dWLu_pxswo8; Start building while in sales, line 119]
-- claim (opinion): Hlib Storchak says: Building the account research agent already counts as GTM engineering in practice. [10:05] [dWLu_pxswo8; First build: account research agent, line 129]
 
 ## Coding agents versus business agents
 
@@ -1817,6 +1892,17 @@ Also called: product launches, launch marketing, marketable moments, use case co
 - claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: When nothing is launching, make something, such as a deck, video and article on 15 little-known ways to use Clay. [24:44, 24:50, 24:53] [Wnwr4UOdpjQ; Launches and marketable moments, line 110]
 - example: Product marketing can drive momentum for the company: Drift held one launch every month, always on the first Tuesday, fixed on the calendar for a year, chosen early in the month to stack momentum based on its sales cycle. Its marketers sat with the product team and reviewed product plans for January to June; product gave three items, February, April and a large June launch, and Drift filled the remaining three monthly slots with marketing-driven moments, so the product-marketing-run calendar gave the company a constant narrative without always needing new product. [25:08, 25:12, 25:16, 25:20, 25:22, 25:27, 25:29, 25:34, 25:39, 25:44, 25:48, 25:53, 25:57, 26:00] [Wnwr4UOdpjQ; Launches and marketable moments, line 111]
 - claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Repetition and frequency matter, so repeat core messages in new formats instead of always needing something new, as Marc Benioff and Salesforce repeat the same three or four messages at dinners, road shows, events and on the website. [26:04, 26:16, 26:21, 26:25, 26:29, 26:32] [Wnwr4UOdpjQ; Launches and marketable moments, line 121]
+
+## LinkedIn outreach
+
+Sources: 1
+Also called: LinkedIn connection requests, LinkedIn limits
+
+Links:
+- link not explained: Email sequencers. [DoPx2vGYkoA]
+
+Items:
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: One LinkedIn profile is limited to about 10 to 20 connection requests a day; the workaround is to scale out across several profiles. [00:04:55] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 77]
 
 ## Managing AI agents
 
@@ -2089,6 +2175,7 @@ Items:
 ## Sources
 
 - 9ZgJyU9OCx0: How To Use Apollo.io 2026 - Full Tutorial, Tim Yakubson. https://www.youtube.com/watch?v=9ZgJyU9OCx0
+- DoPx2vGYkoA: Ultimate Guide to GTM Engineering for 2026, Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed). https://www.youtube.com/watch?v=DoPx2vGYkoA
 - DtiKujg-gfc: Grok Bot for GTM with Krista Letz (Ent GTM, SpaceXAI) and Eric Nowoslawski (Founder, GrowthEngineX), Brendan Short (host), Krista Letz, Eric Nowoslawski. https://www.youtube.com/watch?v=DtiKujg-gfc
 - EWSGECVxbCc: Building Email Infra That Actually Scales w/ Alan DSouza | S02 EP03, Alan D'Souza and Abhishek. https://www.youtube.com/watch?v=EWSGECVxbCc
 - F1U-YNM3zoA: Where Outbound Goes to Die: The Only SDR Metrics That Actually Matter, Mark Bedard, Matt O'Connell, Matt Volm. https://www.youtube.com/watch?v=F1U-YNM3zoA
