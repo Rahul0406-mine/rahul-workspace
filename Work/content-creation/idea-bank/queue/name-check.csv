@@ -1993,3 +1993,104 @@ jZR8ctZu8RI,GTM Engineering & AI,157,tool,ChatGPT,confirmed,,ChatGPT,transcript
 jZR8ctZu8RI,GTM Engineering & AI,157,tool,Claude,confirmed,,Claude,transcript
 jZR8ctZu8RI,GTM Engineering & AI,157,tool,Slack,confirmed,,Slack,title or description
 jZR8ctZu8RI,GTM Engineering & AI,178,number,Everett: example: route companies over 500 people to,confirmed,,500,transcript
+WJhUygkLl_0,Alex Zartarian,1,person,"Nick Abraham, guest",confirmed,,Nick Abraham,title or description
+WJhUygkLl_0,Alex Zartarian,3,person,"Alex Zartarian, host",confirmed,,Alex Zartarian,title or description
+WJhUygkLl_0,Alex Zartarian,3,company,"Leadbird, guest's agency",confirmed,,Leadbird,title or description
+WJhUygkLl_0,Alex Zartarian,3,company,"YouTube, source platform",not settled,,YouTube,none
+WJhUygkLl_0,Alex Zartarian,24,tool,"Dynadot, domain registrar",confirmed,,dynadot,transcript
+WJhUygkLl_0,Alex Zartarian,32,tool,"Mailshake, email sequencer",confirmed,,mailshake,transcript
+WJhUygkLl_0,Alex Zartarian,41,number,Lifetime value lower threshold,confirmed,,"two to $4,000",transcript
+WJhUygkLl_0,Alex Zartarian,54,number,"Abraham example: 3 to 4 years ago, a",confirmed,,3,transcript
+WJhUygkLl_0,Alex Zartarian,54,number,"Abraham example: 3 to 4 years ago, a",confirmed,,4,transcript
+WJhUygkLl_0,Alex Zartarian,61,person,"Hormozi, gym free trial example",confirmed,,Hormozi,transcript
+WJhUygkLl_0,Alex Zartarian,76,tool,"Apollo, lead database",confirmed,,apollo,transcript
+WJhUygkLl_0,Alex Zartarian,79,number,Abraham: a segment chosen for no reason gets,confirmed,,1,transcript
+WJhUygkLl_0,Alex Zartarian,79,number,Abraham: a segment chosen for no reason gets,confirmed,,5,transcript
+WJhUygkLl_0,Alex Zartarian,79,number,Abraham: a segment chosen for no reason gets,confirmed,,6,transcript
+WJhUygkLl_0,Alex Zartarian,93,company,"Google, inbox provider",confirmed,,google,transcript
+WJhUygkLl_0,Alex Zartarian,93,company,"Microsoft, inbox provider",confirmed,,microsoft,transcript
+WJhUygkLl_0,Alex Zartarian,96,tool,"Hypertide, backup inbox pool provider",confirmed,,HyperTide,transcript
+WJhUygkLl_0,Alex Zartarian,97,tool,"Microsoft Entra, inbox setup",confirmed,,Microsoft Entra,transcript
+WJhUygkLl_0,Alex Zartarian,97,number,"Abraham: they usually buy 12 domains per client,",confirmed,,12,transcript
+WJhUygkLl_0,Alex Zartarian,100,number,"First-month infrastructure saving, lower bound",confirmed,,25 to 30%,transcript
+WJhUygkLl_0,Alex Zartarian,101,number,Expected saving in months two and three,confirmed,,50%,transcript
+WJhUygkLl_0,Alex Zartarian,101,number,Abraham: he expects the saving to pass 50%,confirmed,,two,transcript
+WJhUygkLl_0,Alex Zartarian,101,number,Abraham: he expects the saving to pass 50%,confirmed,,three,transcript
+WJhUygkLl_0,Alex Zartarian,102,number,Abraham: a two-week warm-up is standard.,confirmed,,two,transcript
+WJhUygkLl_0,Alex Zartarian,107,number,Months infrastructure has stayed unchanged,confirmed,,six months to a year,transcript
+WJhUygkLl_0,Alex Zartarian,111,tool,"SURBL, domain blacklist",confirmed,,SURBL,transcript
+WJhUygkLl_0,Alex Zartarian,113,tool,"Proofpoint, email security gateway",confirmed,,Proofpoint,transcript
+WJhUygkLl_0,Alex Zartarian,113,tool,"Mimecast, email security gateway",confirmed,,Mimecast,transcript
+WJhUygkLl_0,Alex Zartarian,116,tool,"Claude, used for data analysis and copy",confirmed,,Claude,transcript
+WJhUygkLl_0,Alex Zartarian,120,tool,"Versatile, landing page tool (possibly Vercel)",not settled,,versatile,none
+WJhUygkLl_0,Alex Zartarian,132,tool,"DiscoLike, lookalike company finder",confirmed,,DiscoLike,transcript
+WJhUygkLl_0,Alex Zartarian,132,number,Stack order 1: DiscoLike,confirmed,,1,transcript
+WJhUygkLl_0,Alex Zartarian,133,tool,"Get Leads, enrichment tool",not settled,,get leads,none
+WJhUygkLl_0,Alex Zartarian,133,number,Stack order 2: Get Leads,confirmed,,2,transcript
+WJhUygkLl_0,Alex Zartarian,134,tool,"LeadMagic, email finder",confirmed,,LeadMagic,transcript
+WJhUygkLl_0,Alex Zartarian,134,number,Stack order 3: waterfall,confirmed,,3,transcript
+WJhUygkLl_0,Alex Zartarian,135,tool,"MillionVerifier, email validation",confirmed,,MillionVerifier,transcript
+WJhUygkLl_0,Alex Zartarian,135,number,Stack order 4: MillionVerifier,confirmed,,4,transcript
+WJhUygkLl_0,Alex Zartarian,136,tool,"Scrubby, catch-all verification",confirmed,,scrubby,transcript
+WJhUygkLl_0,Alex Zartarian,136,number,Stack order 5: Scrubby,confirmed,,5,transcript
+WJhUygkLl_0,Alex Zartarian,137,tool,"Parallel search, AI research",confirmed,,parallel search,transcript
+WJhUygkLl_0,Alex Zartarian,137,number,Stack order 6: Parallel search,confirmed,,6,transcript
+WJhUygkLl_0,Alex Zartarian,140,number,Yearly Apollo spend,confirmed,,96 000,transcript
+WJhUygkLl_0,Alex Zartarian,140,number,"Abraham: Leadbird paid Apollo about $96,000 last year",confirmed,,1 million,transcript
+WJhUygkLl_0,Alex Zartarian,140,number,"Abraham: Leadbird paid Apollo about $96,000 last year",confirmed,,12 million,transcript
+WJhUygkLl_0,Alex Zartarian,141,number,Abraham: he says he could pull 12 million,confirmed,,12 million,transcript
+WJhUygkLl_0,Alex Zartarian,145,number,Abraham example: a campaign to all their past,confirmed,,8,transcript
+WJhUygkLl_0,Alex Zartarian,145,number,Abraham example: a campaign to all their past,confirmed,,40,transcript
+WJhUygkLl_0,Alex Zartarian,146,company,"Twitter, where campaign was posted",confirmed,,twitter,transcript
+WJhUygkLl_0,Alex Zartarian,146,number,Abraham: he posted that campaign on Twitter about,confirmed,,3,transcript
+WJhUygkLl_0,Alex Zartarian,146,number,Abraham: he posted that campaign on Twitter about,confirmed,,4,transcript
+WJhUygkLl_0,Alex Zartarian,148,company,"LinkedIn, outreach and signal platform",confirmed,,LinkedIn,title or description
+WJhUygkLl_0,Alex Zartarian,168,number,Abraham: launch and let the market judge instead,confirmed,,10,transcript
+WJhUygkLl_0,Alex Zartarian,173,number,Abraham: run at least 3 to 4 campaigns,confirmed,,3,transcript
+WJhUygkLl_0,Alex Zartarian,173,number,Abraham: run at least 3 to 4 campaigns,confirmed,,4,transcript
+WJhUygkLl_0,Alex Zartarian,175,number,Underperformance lower bound for losing segment,confirmed,,30 to 40 percent,transcript
+WJhUygkLl_0,Alex Zartarian,175,number,Underperformance upper bound for losing segment,confirmed,,40 percent,transcript
+WJhUygkLl_0,Alex Zartarian,179,number,"Abraham: Leadbird sends 2 emails per contact, so",confirmed,,2,transcript
+WJhUygkLl_0,Alex Zartarian,180,number,Abraham: 400 to 500 contacts per lead is,confirmed,,400,transcript
+WJhUygkLl_0,Alex Zartarian,180,number,Abraham: 400 to 500 contacts per lead is,confirmed,,500,transcript
+WJhUygkLl_0,Alex Zartarian,180,number,Abraham: 400 to 500 contacts per lead is,confirmed,,"1,000",transcript
+WJhUygkLl_0,Alex Zartarian,181,number,"Monthly email volume, lower bound",confirmed,,100 150k,transcript
+WJhUygkLl_0,Alex Zartarian,181,number,Abraham: the best offers reach about a lead,confirmed,,90,transcript
+WJhUygkLl_0,Alex Zartarian,182,number,Computed emails: 90 contacts times 2,confirmed,,90,transcript
+WJhUygkLl_0,Alex Zartarian,182,number,Abraham: he puts that best case at a,confirmed,,200,transcript
+WJhUygkLl_0,Alex Zartarian,182,number,Abraham: he puts that best case at a,confirmed,,250,transcript
+WJhUygkLl_0,Alex Zartarian,182,number,Abraham: he puts that best case at a,confirmed,,2,transcript
+WJhUygkLl_0,Alex Zartarian,185,number,Third sequence step,confirmed,,three,transcript
+WJhUygkLl_0,Alex Zartarian,185,number,Fourth sequence step,confirmed,,four,transcript
+WJhUygkLl_0,Alex Zartarian,185,number,Abraham: they use 2-email sequences because their data,confirmed,,2,transcript
+WJhUygkLl_0,Alex Zartarian,192,number,Abraham: make the next step clear; three questions,confirmed,,three,transcript
+WJhUygkLl_0,Alex Zartarian,196,number,Abraham example: an agency's promise of 10 to,confirmed,,10,transcript
+WJhUygkLl_0,Alex Zartarian,196,number,Abraham example: an agency's promise of 10 to,confirmed,,20,transcript
+WJhUygkLl_0,Alex Zartarian,196,number,Abraham example: an agency's promise of 10 to,confirmed,,a hundred,transcript
+WJhUygkLl_0,Alex Zartarian,199,tool,"Luma, event invites",confirmed,,luma,transcript
+WJhUygkLl_0,Alex Zartarian,204,number,"Abraham: give it a rough idea, get 4",confirmed,,4,transcript
+WJhUygkLl_0,Alex Zartarian,204,number,"Abraham: give it a rough idea, get 4",confirmed,,5,transcript
+WJhUygkLl_0,Alex Zartarian,208,tool,"Wispr Flow, voice dictation",confirmed,,Wispr Flow,transcript
+WJhUygkLl_0,Alex Zartarian,208,number,Abraham: he dictates voice notes through Wispr Flow,confirmed,,5,transcript
+WJhUygkLl_0,Alex Zartarian,208,number,Abraham: he dictates voice notes through Wispr Flow,confirmed,,6,transcript
+WJhUygkLl_0,Alex Zartarian,233,number,Upper number of calls in 48 hours,confirmed,,two to three,transcript
+WJhUygkLl_0,Alex Zartarian,233,number,Abraham: call at least 2 to 3 times,confirmed,,48,transcript
+WJhUygkLl_0,Alex Zartarian,235,number,Abraham: the first 72 hours largely decide whether,confirmed,,72,transcript
+WJhUygkLl_0,Alex Zartarian,236,number,"Abraham: after 72 hours, give the lead a",confirmed,,72,transcript
+WJhUygkLl_0,Alex Zartarian,251,number,Abraham: Leadbird answers that doubt with 40 to,confirmed,,40,transcript
+WJhUygkLl_0,Alex Zartarian,251,number,Abraham: Leadbird answers that doubt with 40 to,confirmed,,50,transcript
+WJhUygkLl_0,Alex Zartarian,254,number,Abraham: a human inbox manager did not scale,confirmed,,100,transcript
+WJhUygkLl_0,Alex Zartarian,254,number,Abraham: a human inbox manager did not scale,confirmed,,150,transcript
+WJhUygkLl_0,Alex Zartarian,254,number,Abraham: a human inbox manager did not scale,confirmed,,"1,000",transcript
+WJhUygkLl_0,Alex Zartarian,257,company,"Callbox, lead gen firm",confirmed,,Callbox,transcript
+WJhUygkLl_0,Alex Zartarian,257,company,"Martal Group, lead gen firm",confirmed,,Martal Group,transcript
+WJhUygkLl_0,Alex Zartarian,257,company,"CIENCE, lead gen firm",confirmed,,CIENCE,transcript
+WJhUygkLl_0,Alex Zartarian,257,number,"Large firms' yearly revenue, lower bound",confirmed,,15 to $20 million,transcript
+WJhUygkLl_0,Alex Zartarian,263,number,"Abraham sells these services: he runs Leadbird, a",confirmed,,300,transcript
+WJhUygkLl_0,Alex Zartarian,263,number,"Abraham sells these services: he runs Leadbird, a",confirmed,,400,transcript
+WJhUygkLl_0,Alex Zartarian,264,company,"Cleverly, partner agency",confirmed,,Cleverly,title or description
+WJhUygkLl_0,Alex Zartarian,264,number,"Abraham is a partner in Cleverly, which he",confirmed,,"1,000",transcript
+WJhUygkLl_0,Alex Zartarian,266,company,"Premium Inboxes, sponsor",confirmed,,Premium Inboxes,title or description
+WJhUygkLl_0,Alex Zartarian,267,number,"Zartarian on Premium Inboxes: you buy domains, and",confirmed,,six,transcript
+WJhUygkLl_0,Alex Zartarian,268,number,"Zartarian on Premium Inboxes: it supports about 2,000",confirmed,,"2,000",transcript
+WJhUygkLl_0,Alex Zartarian,269,number,Zartarian's code Zartarian20 gives 20% off; the description,confirmed,,20,transcript

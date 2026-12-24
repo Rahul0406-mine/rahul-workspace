@@ -130,7 +130,7 @@ None yet.
 | Order | Tool | Use (Abraham) | Time |
 |---|---|---|---|
 | 1 | DiscoLike | Find lookalike companies for a unique micro segment | [26:57, 27:53] |
-| 2 | Get Leads | First enrichment of the whole list | [27:53] |
+| 2 | Get Leads | First enrichment of the whole list (name not checked) | [27:53] |
 | 3 | LeadMagic, among others | Top of a waterfall to find more emails, only if needed | [28:47] |
 | 4 | MillionVerifier | Standard SMTP validation | [28:47] |
 | 5 | Scrubby | Catch-all addresses | [28:47] |
