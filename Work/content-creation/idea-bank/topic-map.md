@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 28
+Sources: 29
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -90,10 +90,15 @@ Also called: selling through videos
 - example: He points to another of his videos about the Anika client, titled along the lines of "50 plus leads, eight weeks". [06:32] Sells: Tim Yakubson's client services (own-offer). [53XfM3wM7HI; Side topics, line 82]
 - claim (product): Aaron Shepherd says: He sells an accelerator programme with his system, scripts and frameworks, linked below the video. [03:39] Sells: Aaron Shepherd accelerator programme (own-offer). [BUG4J-NFA9A; Side topics, line 155]
 - claim (product): Aaron Shepherd says: He sells done-for-you cold email through his team, linked in the description. [03:39] Sells: GrowthFlare done-for-you cold email (own-offer). [BUG4J-NFA9A; Side topics, line 156]
+- claim (unknown): Sam Jacobs, Asad Zaman, AJ Bruno says: Sam Jacobs runs Pavilion, Asad Zaman runs Sales Talent Agency and AJ Bruno runs QuotaPath, and each firm is mentioned in the episode. [00:29] [eIO90LOus90; Side topics, line 211]
+- claim (product): Sam Jacobs, Asad Zaman, AJ Bruno says: Pavilion promotes GTM 2026 in New York City on October 1, its 10-year anniversary event, with a Topline track. [51:04] Sells: Pavilion (own-offer). [eIO90LOus90; Side topics, line 212]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Is writing an introduction to P&L fluency course for Pavilion. [32:41] Sells: Pavilion (own-offer). [eIO90LOus90; Side topics, line 213]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: His thesis will also be in his Topline newsletter. [12:43] Sells: Topline newsletter (own-offer). [eIO90LOus90; Side topics, line 214]
+- claim (product): Sam Jacobs, Asad Zaman, AJ Bruno says: Mentions QuotaPath's coming AI product. [25:58] Sells: QuotaPath (own-offer). [eIO90LOus90; Side topics, line 215]
 
 ## Speaker background
 
-Sources: 25
+Sources: 26
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -211,6 +216,12 @@ Also called: guest background, who is speaking
 - claim (unknown): Aaron Shepherd says: He points to a next video on getting 240 positive replies in one week. [11:53] [BUG4J-NFA9A; Side topics, line 157]
 - claim (product): Guillaume Jacquet and Matthew Volm says: Guillaume Jacquet sells Vasco, a revenue data layer for AI agents, and gains from the approach he recommends. [01:49, 18:24] Sells: Vasco (own-offer). [-dwof7n7ELE; Side topics, line 190]
 - claim (unknown): Guillaume Jacquet and Matthew Volm says: Matthew Volm runs RevOps Co-op, whose own podcast this is, and puts the community at more than 20,000 professionals. [00:26] Sells: RevOps Co-op (own-offer). [-dwof7n7ELE; Side topics, line 191]
+- claim (unknown): Sam Jacobs, Asad Zaman, AJ Bruno says: Another host made money on Google, and may still be making it. [30:31] [eIO90LOus90; Side topics, line 216]
+- claim (unknown): Sam Jacobs, Asad Zaman, AJ Bruno says: Is not yet a shareholder of STA (Sales Talent Agency) but the hosts are tied together in many ways. [49:22] [eIO90LOus90; Side topics, line 217]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Investing $300,000 a year from about age 40 at market rates, beating the market a little, could reach $50 to 60 million by 60. [49:47, 50:12] [eIO90LOus90; Side topics, line 218]
+- claim (unknown): Sam Jacobs, Asad Zaman, AJ Bruno says: The show is heading into year four. [47:57] [eIO90LOus90; Side topics, line 222]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Acquired and Founders took about nine years each to take off (name not checked). [48:23] [eIO90LOus90; Side topics, line 223]
+- example: Sam read one book over the break instead of 15: Slough House by Mick Herron, from the series behind Slow Horses. [01:26, 01:50] [eIO90LOus90; Side topics, line 219]
 
 ## AI assistants in outbound
 
@@ -2039,65 +2050,10 @@ Items:
 - claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
 - example: Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24] [-dwof7n7ELE; Results to show, line 151]
 
-## Sales intelligence platforms
-
-Sources: 6
-Also called: Apollo.io, prospecting platforms
-
-Links:
-- is a tool for: LinkedIn outreach. Sales Navigator is built into Aimfox for finding LinkedIn targets. [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
-- is a tool for: List building. ZoomInfo or Apollo connected to Claude Code are used to pull lead lists. [dWLu_pxswo8; Tool stack, line 135]
-- is a tool for: List building. The filtered Apollo search URL is what gets scraped into the lead list. [hpp8e7NZsDY; Scraping and verifying, line 147]
-- is a tool for: List building. Apollo is said to be needed for list building. [JV1rc3lbUZ4; Top tools besides Clay, line 275]
-
-Items:
-- claim (product): Tim Yakubson says: Apollo lets you prospect, enrich data and track results without harming email deliverability. [00:07, 00:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 11]
-- claim (product): Tim Yakubson says: He says Apollo has changed a lot recently, with additions including email warm-up, inbox ramp up and a full deliverability suite, plus AI research, AI filters, lookalikes and AI assisted workflows. [00:15, 00:17, 00:22, 00:30, 00:35] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 13]
-- claim (product): Tim Yakubson says: Everything shown in the demo is on Apollo's $79 Professional plan. [02:38, 02:41] [9ZgJyU9OCx0; Position, line 17]
-- claim (product): Tim Yakubson says: He calls Apollo a 50 or $100 subscription. [35:05] [9ZgJyU9OCx0; Position, line 18]
-- claim (opinion): Tim Yakubson says: Using only one of Apollo's five areas leaves most of the subscription's value unused. [02:17, 02:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 19]
-- tool: AI Ark, a favourite vendor found recently, has replaced Apollo for his team [08:35] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 92]
-- claim (product): Jayden Leilua says: Optional Apollo filters include technologies, revenue, funding and job posting signals. [00:21:06] [hpp8e7NZsDY; Apollo filtering, line 142]
-- tool: DiscoLike has its own contact feature, and Apollo or Clay are alternatives for getting contacts; he uses Apollo for simplicity. [19:34] [J04_XStLzP0; Apollo: find contacts, line 124]
-- tool: In Apollo, import the company list into the company section, remove companies marked false, paste the rest into the company filter, save and search, filter by job title (such as CEO, owner, founder or a marketing keyword), then email from inside Apollo or export a CSV. [19:34, 20:04, 20:21, 20:42] [J04_XStLzP0; Apollo: find contacts, line 127]
-- example: The demo found 426 people at 92 cold email tool companies, and he claims this takes only a few minutes if the tools are already set up. [20:21, 20:42] [J04_XStLzP0; Apollo: find contacts, line 133]
-- tool: Apollo is a top tool besides Clay, needed for list building, including through Apollo actors. [01:00:16] [JV1rc3lbUZ4; Top tools besides Clay, line 275]
-- tool: Apollo is the most common database; it has limits now, but its filters and keywords matter. [01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 286]
-
-## Stakeholder mapping
-
-Sources: 6
-Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
-
-Links:
-- link not explained: Account-based marketing. [J4snZzT7HzY]
-- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
-- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
-- shapes: Sales enablement. Sales got a guide per stakeholder built from the persona mapping. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 133]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
-- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
-- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
-- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
-- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
-- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
-- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
-- claim (method): Taylor Haren says: His team targets three leads per company from the Maps scrape [08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 87]
-- claim (method): Taylor Haren says: Their AI lead finder always tries to find three more contacts per company [09:01] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 94]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 124]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 183]
-
 ## AI and jobs
 
-Sources: 5
-Also called: job replacement, headcount
+Sources: 6
+Also called: job replacement, headcount, layoffs
 
 - claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
 - claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
@@ -2119,63 +2075,18 @@ Also called: job replacement, headcount
 - claim (explanation): Auré and an unnamed Cargo host says: Frontier labs have done very well at automating coding work, and knowledge work is AI's next target, with whole teams of AI engineers on it. [42:57, 43:26] [b5cY2WkqlXs; Where this is going, line 181]
 - claim (opinion): Guillaume Jacquet and Matthew Volm says: Operators ask whether agents will replace them, but in almost 18 years of work he has never had more to do than now. [27:16, 27:42] [-dwof7n7ELE; Jobs and the future of RevOps, line 136]
 - claim (prediction): Guillaume Jacquet and Matthew Volm says: Everyone can get a team of AI agents that sharply raises productivity. [28:31] [-dwof7n7ELE; Jobs and the future of RevOps, line 138]
-
-## Automated experimentation
-
-Sources: 5
-Also called: auto research, autonomous campaign testing
-
-Links:
-- is done with: AI assistants in outbound. Claude Code runs the auto research loop repeatedly on its own. [RLHzU2_Xl5g; Use 4: auto research, line 90]
-- shapes: Cold email copy. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
-- comes after: Data enrichment. Every wanted data point and signal is collected before experimenting. [qw0xdTtzK1w; Step 2: full TAM data up front, line 81]
-- is done with: Email sequencers. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
-- shapes: List building. Auto research changes the lead list as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
-- comes after: List building. The full TAM data is built before experiments are run. [qw0xdTtzK1w; Actions and next steps, line 26]
-
-Items:
-- claim (opinion): Eric Nowoslawski says: His fourth use of Claude Code is auto research, a new category of lead generation research that he calls the most important of the four, the most game-changing part of Claude Code and the biggest change to lead generation in a long time. [00:00:36, 00:00:43, 00:08:44, 00:08:57, 00:11:38] [RLHzU2_Xl5g; Position, line 16]
-- tool: Auto research is a repository by Andrej Karpathy, whom he says many see as a top AI researcher. [00:08:59, 00:09:02, 00:09:04] [RLHzU2_Xl5g; Use 4: auto research, line 89]
-- claim (explanation): Eric Nowoslawski says: He calls the auto research idea simple; the gain is Claude Code running it repeatedly on its own. [00:09:08, 00:09:12, 00:09:15] [RLHzU2_Xl5g; Use 4: auto research, line 90]
-- claim (explanation): Eric Nowoslawski says: The only input auto research needs is context up front on your business or an experiment, such as do not give services away free, plus rules on allowed experiments and one number to optimise, such as positive response rate or reply rate. [00:09:20, 00:09:25, 00:09:30, 00:10:12, 00:10:16, 00:10:18] [RLHzU2_Xl5g; Use 4: auto research, line 91]
-- claim (product): Eric Nowoslawski says: Outside cold email, auto research could optimise something like Google Ads bidding. [00:09:34, 00:09:36] [RLHzU2_Xl5g; Use 4: auto research, line 92]
-- claim (product): Eric Nowoslawski says: Auto research connects to the sending tool, such as Smartlead or Instantly, changes the copy and the lead list, and keeps running experiments without you, improving the result over time. [00:09:43, 00:09:48, 00:09:50, 00:10:20, 00:10:22, 00:10:24, 00:10:26] [RLHzU2_Xl5g; Use 4: auto research, line 93]
-- claim (explanation): Eric Nowoslawski says: He says auto research works for marketing because marketing is really just testing under a fancier name. [00:10:05, 00:10:07] [RLHzU2_Xl5g; Use 4: auto research, line 94]
-- claim (method): Eric Nowoslawski says: His agency created an offer campaign loop version of auto research, kept in their repository and visualised on screen. [00:10:30, 00:10:33, 00:10:35] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 98]
-- claim (method): Eric Nowoslawski says: For each customer his agency gives auto research the allowed experiment boundaries, allowed offers and the target audience. [00:10:44, 00:10:48, 00:10:51] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 99]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 1: pull recent results from the campaigns auto research is pointed at. [00:10:40, 00:10:42] [RLHzU2_Xl5g; Offer campaign loop, line 102]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 2: judge the latest experiment, such as yesterday's, as better or worse than baseline. [00:10:55, 00:10:57, 00:10:58] [RLHzU2_Xl5g; Offer campaign loop, line 103]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 3: reread the context file to choose new allowed experiments. [00:10:59, 00:11:01, 00:11:03] [RLHzU2_Xl5g; Offer campaign loop, line 104]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 4: change the list filter and the copy. [00:11:04, 00:11:06] [RLHzU2_Xl5g; Offer campaign loop, line 105]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 5: relaunch the campaigns autonomously. [00:11:08, 00:11:10] [RLHzU2_Xl5g; Offer campaign loop, line 106]
-- claim (method): Eric Nowoslawski says: Offer campaign loop step 6: store the new experiment so the best list filter and copy are learned over repeated rounds. [00:11:10, 00:11:16, 00:11:20] [RLHzU2_Xl5g; Offer campaign loop, line 107]
-- claim (result): Eric Nowoslawski says: His agency has installed auto research for two of their enterprise customers. [00:11:23, 00:11:27] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 109]
-- claim (method): Eric Nowoslawski says: His agency gives 10 percent of each customer's total volume to auto research. [00:11:29, 00:11:31] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 110]
-- claim (result): Eric Nowoslawski says: For one customer, auto research is starting to beat human-written campaigns. [00:11:33, 00:11:34] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 111]
-- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
-- claim (opinion): Jai Toor says: Testing and evaluation costs are falling toward zero. [10:39] [dvSdi86fa9A; Why it changes now, line 135]
-- claim (method): Taylor Haren says: His team plans to have the system create campaigns automatically from the report data [12:08] [Vo9VUnzYqpw; Plans in progress (his), line 25]
-- claim (method): Eric Nowoslawski says: The self-improving cold outbound system optimizes for positive reply rate. [01:27] [qw0xdTtzK1w; Decisions and current position, line 12]
-- claim (explanation): Eric Nowoslawski says: Andrej Karpathy, a software engineer formerly at OpenAI, built an open source auto-research repository to train a small local model on a computation, running an experiment every five minutes and improving itself, described as machine learning run straight from a MacBook. Claude Code dropped the repository itself as unnecessary, so only its idea is used. [00:58, 01:27] [qw0xdTtzK1w; Decisions and current position, line 13]
-- claim (opinion): Eric Nowoslawski says: The public repository is largely about gathering company context, and without very good context none of the rest matters. [02:04, 02:33] [qw0xdTtzK1w; Decisions and current position, line 14]
-- claim (method): Eric Nowoslawski says: In the public version user approval is hard coded: you approve which experiments and campaigns run, including the next week's, and approve the copy before anything launches or is pushed to Smartlead with the contacts. [07:14, 08:16, 08:45, 09:35, 10:03, 10:09] [qw0xdTtzK1w; Decisions and current position, line 16]
-- claim (prediction): Eric Nowoslawski says: The previous era of outbound was getting as much data as possible and seeing what could be done with it. In the next era of marketing AI gets all the context and data and runs far more variations, faster than people could, with the same shift expected in outbound, paid media and organic; others are already doing it. [10:09, 10:38, 10:46] [qw0xdTtzK1w; Decisions and current position, line 17]
-- tool: Install the public repository of Eric Nowoslawski's own company to run the system: https://github.com/growthenginenowoslawski/coldoutboundskills. [00:00] Sells: Growth Engine X lead generation service (own-offer). [qw0xdTtzK1w; Actions and next steps, line 24]
-- claim (method): Eric Nowoslawski says: The system reads the copy of all past campaigns and the leads and companies they targeted, compares negative and positive replies, finds the campaigns with the highest positive response rate, and does more of what works and less of what does not, so no human has to come up with all the new ideas. [01:56, 02:04] [qw0xdTtzK1w; The idea behind it, line 51]
-- claim (method): Eric Nowoslawski says: Give the system company context: enter your website so the skill learns what it can about the company and offer, run the automatic onboarding draft, then fill in the gaps. [02:33, 03:03] [qw0xdTtzK1w; Actions and next steps, line 25]
-- claim (advice): Eric Nowoslawski says: Go for a walk and record a voice memo on your dream campaigns and target customer, then give its transcript to Codex, Claude Code or whatever runs the system. [02:33, 03:03] [qw0xdTtzK1w; Step 1: company context, line 63]
-- claim (method): Eric Nowoslawski says: Onboarding builds Markdown files for the ideal customer profile (ICP), case study, value proposition and problem statement, plus what your customers care about and how you help them. [03:03, 03:32] [qw0xdTtzK1w; Step 1: company context, line 68]
-- example: Headcount data has no current use and is kept for possible experiments: companies with sales leadership but zero sales individual contributors, many sales individual contributors but no sales leader, many marketing leaders but no individual contributors, and the ratios between these roles. [05:16] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 119]
-- claim (method): Eric Nowoslawski says: Once it has social proof, context, TAM companies and data points, Claude or Codex creates the first round of experiments: some campaigns come from data points that can uncover a pain, others are broad campaigns that share value propositions. [06:54, 07:14] [qw0xdTtzK1w; Step 3: experiments, line 140]
-- claim (method): Eric Nowoslawski says: Launch takes the company list, contact list, offer context, experiments and copy. The first batch of campaigns is loaded into Smartlead and Instantly, and the system tracks who has and has not been contacted so new experiments can keep running. [07:55, 08:16, 10:09] [qw0xdTtzK1w; Step 5: launch and weekly loop, line 154]
-- claim (advice): Eric Nowoslawski says: Schedule a weekly review with a Claude Code routine or a Codex automation, for example every Friday, which reviews past performance, shows what was learned that week and helps propose the next campaigns. [08:16, 08:45, 09:35] [qw0xdTtzK1w; Actions and next steps, line 28]
-- claim (method): Eric Nowoslawski says: Internally his team has the system create and send campaigns automatically. He will not release or promise that automatic sending, though he expects you could prompt for it. [08:45] [qw0xdTtzK1w; Step 5: launch and weekly loop, line 162]
-- claim (advice): Eric Nowoslawski says: Keep the call to action locked, which he calls the most important part: a meeting-booking goal stays on booking meetings and a lead magnet offer stays on that lead magnet, while the wording may vary. The reason is a fear that a generated campaign might give a customer's software away free. [08:45, 09:11] [qw0xdTtzK1w; Guardrails he says to keep, line 166]
-- claim (explanation): Eric Nowoslawski says: He had shown customer company and TAM files stored in Supabase, but your copy runs locally from a CSV file, so no cloud setup is needed. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 174]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Layoffs will rise to 300,000 to 500,000 in 2026, possibly double 2023. AI benefits will spread, so more companies will lay off, and any company that gains from AI and can cut staff will do so. [39:56, 40:50] [eIO90LOus90; Position, line 17]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: In the US in 2025, about 100,000 and something people were laid off in tech, and 1.1 million people in tech took new jobs. [06:04, 06:33] [eIO90LOus90; Opening quiz: 2025 US figures, line 37]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: 1.1 million job changes against about 100,000 layoffs supports a positive view of AI. It shows labor mobility, with the market redesigning itself and displaced people finding work. [06:33, 07:03] [eIO90LOus90; Opening quiz: 2025 US figures, line 44]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Layoffs hit 260,000 people (also given as 264,000) at 1,100 companies (also given as 1,000) in 2023, averaging 221, and 112,000 at 218 companies in 2025, averaging 517. 2025 had fewer people laid off at fewer companies than previous years, but the average per company rose 86% year over year, so cuts were concentrated in fewer organizations. [39:11, 39:30, 43:25, 44:12] [eIO90LOus90; Chart: layoffs (Asad), line 188]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: The cuts were in areas where AI fits well, such as support, design, sales and engineering, so AI drove them to some extent. [39:30] [eIO90LOus90; Chart: layoffs (Asad), line 193]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: More upper mid-market and enterprise firms will learn to get AI benefits and then cut, without the average layoff per company falling much. [44:37] [eIO90LOus90; Chart: layoffs (Asad), line 197]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Laid-off people can still reskill into other jobs. [44:59] [eIO90LOus90; Chart: layoffs (Asad), line 198]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: The early big cutters were the leaders, and another tranche of companies will follow: after firms like Meta or Amazon, thousands of companies valued around $3 billion will work out how to cut. [46:10] [eIO90LOus90; Chart: layoffs (Asad), line 207]
 
 ## Career development
 
-Sources: 5
+Sources: 6
 Also called: career path, career switching, moving into a new role, skill building, GTM communities, GTM courses, creators to follow
 
 Links:
@@ -2301,59 +2212,14 @@ Items:
 - claim (advice): Tim Yakubson says: Practise daily on the Clay free trial: pick a company, build a lead list, qualify it, write prompts and research. [01:13:11, 01:13:41] [JV1rc3lbUZ4; Breaking in from zero, line 324]
 - claim (advice): Tim Yakubson says: To start today without paid courses, learn Clay first. [01:13:41] [JV1rc3lbUZ4; Breaking in from zero, line 325]
 - claim (advice): Patrick Spychalski says: Learn Claude Code and other CLI tools, which are essential for running a modern GTM org. [01:19:56, 01:20:25] [3jIhI-joTMc; Actions and next steps, line 79]
-
-## Choosing an AI model for writing
-
-Sources: 5
-
-Links:
-- is part of: AI assistants in outbound. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
-- is part of: AI assistants in outbound. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-- shapes: Cold email copy. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
-- shapes: Cold email copy. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
-
-Items:
-- tool: Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54] [xmaYkKmE0aM; Step 4: copy, line 71]
-- claim (product): Jayden Leilua says: Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16] [t2G1N1pS_dY; Step 4: write the copy, line 39]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Other AI tools produced writing full of em dashes that took longer to fix than to write herself [00:09:14, 00:09:24] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 43]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Composer 2.5 is the most overlooked model for GTM, given its speed and cost [00:25:42] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 112]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Writing customer emails does not need frontier intelligence if skill files back the model [00:25:51, 00:25:57] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 113]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 58]
-
-## GTM tool spend
-
-Sources: 5
-Also called: AI subscription costs, inference costs
-
-Links:
-- link not explained: Build versus buy. [hpp8e7NZsDY]
-- link not explained: Web scraping tools. [Ouq5ayjDmmI]
-
-Items:
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
-- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
-- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
-- claim (result): Taylor Haren says: The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40] [Vo9VUnzYqpw; Position, line 16]
-- tool: Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 44]
-- tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
-- claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
-- claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
-- claim (advice): Alex Vacca says: Start on the Apify free plan, test the actors you need, and upgrade once something works. [00:12:52] [Ouq5ayjDmmI; Position, line 21]
-- claim (product): Alex Vacca says: Some Apify actors are free and some are paid; paid actors are billed either by Apify or by community developers. Some actors, mostly community-built ones, add their own charge per result or per run on top of Apify credits, so check before running. [00:01:28, 00:12:23, 00:12:52] [Ouq5ayjDmmI; How Apify works, line 28]
-- claim (product): Alex Vacca says: Apify runs on credits and each run uses some, depending on data volume and run length. A free plan gives a limited monthly credit amount, usually enough to test actors and run small jobs; paid plans give more credits and are needed for heavy scraping, and pricing scales with usage. [00:12:07, 00:12:23] [Ouq5ayjDmmI; Pricing, line 175]
-- claim (opinion): Alex Vacca says: An upside he names: the same Apify credits can test many different scrapers. [00:12:23] [Ouq5ayjDmmI; Pricing, line 180]
-- claim (product): Jayden Leilua says: Clay charges credits, waterfall enrichments and AI credits per row, and bills reach the thousands. Clay plans: Launch at $185 a month with 15K credits, Growth at $495 a month, and Custom. He adds OpenAI and model credits on top of Clay, while his Claude Code run cost $20. [00:29:05, 00:37:01] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 174]
-- claim (product): Jayden Leilua says: Claude plans are $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 176]
-- claim (product): Remo Duzkale says: Clay raised its prices the week before recording and users are angry. Using your own HTTP APIs in Clay now costs about $500 a month. [00:00, 00:28] [CdHBkAhQHNc; Position, line 11]
-- claim (opinion): Remo Duzkale says: Clay raised its prices on purpose, to push out people who use third-party APIs. [00:00] [CdHBkAhQHNc; Position, line 13]
+- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: For a friend whose $1 million seed-funded startup is not working and who wants to return to an executive job, his advice is to shut down and find the best executive job, since investors knew the risk. [23:53, 24:22, 24:41, 26:27] [eIO90LOus90; Founder soft landings, line 112]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Many advise such a founder to find an acquirer that would also hire them, but that route offers a much smaller window of opportunity. [24:22, 25:04] [eIO90LOus90; Founder soft landings, line 113]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Agrees the founder should shut down, as cold outreach to about eight possible buyers would likely get no interest. [26:27, 26:54] [eIO90LOus90; Founder soft landings, line 117]
+- example: A former founder-CEO wound down, joined a much bigger company and is now interviewing at QuotaPath. That person's sales, customer-facing and product skills fit QuotaPath's AI product launch. [25:34, 25:58] [eIO90LOus90; Founder soft landings, line 121]
 
 ## Hiring and job search
 
-Sources: 5
+Sources: 6
 Also called: hiring, interviewing, getting hired, compensation, job demand, job posts, pay negotiation, performance bonuses, salaries
 
 Links:
@@ -2403,6 +2269,175 @@ Items:
 - example: Steady follow-up and comments on Yakubson's posts led to working with him. [01:09:58] [JV1rc3lbUZ4; Breaking in from zero, line 310]
 - claim (advice): Tim Yakubson says: Post what you learn each day, so LinkedIn works as your CV and proof. [01:11:48] [JV1rc3lbUZ4; Breaking in from zero, line 319]
 - claim (advice): Tim Yakubson says: Build a visible presence early, since competition grows daily and agency owners hire from what they see. [01:12:16] [JV1rc3lbUZ4; Breaking in from zero, line 320]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Hiring demand stays high while layoffs rise. 1.5 to 2 million people might find jobs in 2026, later put at 1.5 million, or staying around 1.1 million. [40:24, 45:11] [eIO90LOus90; Position, line 18]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Disputes that job switches can rise, given how negative the market mood is. [40:50] [eIO90LOus90; Position, line 19]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: After disputing the hiring demand, one speaker ends up agreeing with Asad Zaman. [45:11, 45:39] [eIO90LOus90; Position, line 20]
+- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: When a few conversations suggest the job market is tough, remember that experiences differ sharply across the market. [38:14, 38:44] [eIO90LOus90; Actions and next steps, line 27]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Junior hiring first fell while senior hiring rose. That trend is now reversing, and some companies now need university graduates because they are better with AI tools. [07:30] [eIO90LOus90; Opening quiz: 2025 US figures, line 46]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Asad Zaman has repeatedly said he would never hire a former CEO as CRO. [25:04] [eIO90LOus90; Founder soft landings, line 116]
+- example: Talent concentrated too: Cursor took much of the good talent in its space, having product-market fit and resources, and prioritized talent to keep its edge. [36:55, 37:21] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 176]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: There are two job markets, one for very good people, for whom "it's never been harder" per the captions (possible mishearing or slip), and one for everybody else. This concentration amounts to inequality, with very unequal experiences. [38:14, 38:44] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 180]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: He has never seen a harder job market. [40:24] [eIO90LOus90; Chart: layoffs (Asad), line 199]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Hiring will be across the board but driven heavily by early and growth stage companies. They still hire many people, only fewer than companies their size once did. [41:46, 42:09] [eIO90LOus90; Chart: layoffs (Asad), line 202]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Disagrees that early and growth stage companies will drive hiring, hearing that institutional investors push them to use AI and not hire. [41:46, 42:09] [eIO90LOus90; Chart: layoffs (Asad), line 203]
+- example: One top AI company at $150 million ARR has 30 salespeople, where it once would have had 60 to 90, and still has open sales roles it cannot fill fast enough. [42:09, 42:35] [eIO90LOus90; Chart: layoffs (Asad), line 205]
+
+## Sales intelligence platforms
+
+Sources: 6
+Also called: Apollo.io, prospecting platforms
+
+Links:
+- is a tool for: LinkedIn outreach. Sales Navigator is built into Aimfox for finding LinkedIn targets. [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
+- is a tool for: List building. ZoomInfo or Apollo connected to Claude Code are used to pull lead lists. [dWLu_pxswo8; Tool stack, line 135]
+- is a tool for: List building. The filtered Apollo search URL is what gets scraped into the lead list. [hpp8e7NZsDY; Scraping and verifying, line 147]
+- is a tool for: List building. Apollo is said to be needed for list building. [JV1rc3lbUZ4; Top tools besides Clay, line 275]
+
+Items:
+- claim (product): Tim Yakubson says: Apollo lets you prospect, enrich data and track results without harming email deliverability. [00:07, 00:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 11]
+- claim (product): Tim Yakubson says: He says Apollo has changed a lot recently, with additions including email warm-up, inbox ramp up and a full deliverability suite, plus AI research, AI filters, lookalikes and AI assisted workflows. [00:15, 00:17, 00:22, 00:30, 00:35] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 13]
+- claim (product): Tim Yakubson says: Everything shown in the demo is on Apollo's $79 Professional plan. [02:38, 02:41] [9ZgJyU9OCx0; Position, line 17]
+- claim (product): Tim Yakubson says: He calls Apollo a 50 or $100 subscription. [35:05] [9ZgJyU9OCx0; Position, line 18]
+- claim (opinion): Tim Yakubson says: Using only one of Apollo's five areas leaves most of the subscription's value unused. [02:17, 02:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 19]
+- tool: AI Ark, a favourite vendor found recently, has replaced Apollo for his team [08:35] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 92]
+- claim (product): Jayden Leilua says: Optional Apollo filters include technologies, revenue, funding and job posting signals. [00:21:06] [hpp8e7NZsDY; Apollo filtering, line 142]
+- tool: DiscoLike has its own contact feature, and Apollo or Clay are alternatives for getting contacts; he uses Apollo for simplicity. [19:34] [J04_XStLzP0; Apollo: find contacts, line 124]
+- tool: In Apollo, import the company list into the company section, remove companies marked false, paste the rest into the company filter, save and search, filter by job title (such as CEO, owner, founder or a marketing keyword), then email from inside Apollo or export a CSV. [19:34, 20:04, 20:21, 20:42] [J04_XStLzP0; Apollo: find contacts, line 127]
+- example: The demo found 426 people at 92 cold email tool companies, and he claims this takes only a few minutes if the tools are already set up. [20:21, 20:42] [J04_XStLzP0; Apollo: find contacts, line 133]
+- tool: Apollo is a top tool besides Clay, needed for list building, including through Apollo actors. [01:00:16] [JV1rc3lbUZ4; Top tools besides Clay, line 275]
+- tool: Apollo is the most common database; it has limits now, but its filters and keywords matter. [01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 286]
+
+## Stakeholder mapping
+
+Sources: 6
+Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
+
+Links:
+- link not explained: Account-based marketing. [J4snZzT7HzY]
+- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- shapes: Sales enablement. Sales got a guide per stakeholder built from the persona mapping. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 133]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
+- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
+- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
+- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
+- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
+- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
+- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
+- claim (method): Taylor Haren says: His team targets three leads per company from the Maps scrape [08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 87]
+- claim (method): Taylor Haren says: Their AI lead finder always tries to find three more contacts per company [09:01] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 94]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 124]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 183]
+
+## Automated experimentation
+
+Sources: 5
+Also called: auto research, autonomous campaign testing
+
+Links:
+- is done with: AI assistants in outbound. Claude Code runs the auto research loop repeatedly on its own. [RLHzU2_Xl5g; Use 4: auto research, line 90]
+- shapes: Cold email copy. Auto research changes the copy as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
+- comes after: Data enrichment. Every wanted data point and signal is collected before experimenting. [qw0xdTtzK1w; Step 2: full TAM data up front, line 81]
+- is done with: Email sequencers. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
+- shapes: List building. Auto research changes the lead list as part of its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 97]
+- comes after: List building. The full TAM data is built before experiments are run. [qw0xdTtzK1w; Actions and next steps, line 26]
+
+Items:
+- claim (opinion): Eric Nowoslawski says: His fourth use of Claude Code is auto research, a new category of lead generation research that he calls the most important of the four, the most game-changing part of Claude Code and the biggest change to lead generation in a long time. [00:00:36, 00:00:43, 00:08:44, 00:08:57, 00:11:38] [RLHzU2_Xl5g; Position, line 16]
+- tool: Auto research is a repository by Andrej Karpathy, whom he says many see as a top AI researcher. [00:08:59, 00:09:02, 00:09:04] [RLHzU2_Xl5g; Use 4: auto research, line 89]
+- claim (explanation): Eric Nowoslawski says: He calls the auto research idea simple; the gain is Claude Code running it repeatedly on its own. [00:09:08, 00:09:12, 00:09:15] [RLHzU2_Xl5g; Use 4: auto research, line 90]
+- claim (explanation): Eric Nowoslawski says: The only input auto research needs is context up front on your business or an experiment, such as do not give services away free, plus rules on allowed experiments and one number to optimise, such as positive response rate or reply rate. [00:09:20, 00:09:25, 00:09:30, 00:10:12, 00:10:16, 00:10:18] [RLHzU2_Xl5g; Use 4: auto research, line 91]
+- claim (product): Eric Nowoslawski says: Outside cold email, auto research could optimise something like Google Ads bidding. [00:09:34, 00:09:36] [RLHzU2_Xl5g; Use 4: auto research, line 92]
+- claim (product): Eric Nowoslawski says: Auto research connects to the sending tool, such as Smartlead or Instantly, changes the copy and the lead list, and keeps running experiments without you, improving the result over time. [00:09:43, 00:09:48, 00:09:50, 00:10:20, 00:10:22, 00:10:24, 00:10:26] [RLHzU2_Xl5g; Use 4: auto research, line 93]
+- claim (explanation): Eric Nowoslawski says: He says auto research works for marketing because marketing is really just testing under a fancier name. [00:10:05, 00:10:07] [RLHzU2_Xl5g; Use 4: auto research, line 94]
+- claim (method): Eric Nowoslawski says: His agency created an offer campaign loop version of auto research, kept in their repository and visualised on screen. [00:10:30, 00:10:33, 00:10:35] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 98]
+- claim (method): Eric Nowoslawski says: For each customer his agency gives auto research the allowed experiment boundaries, allowed offers and the target audience. [00:10:44, 00:10:48, 00:10:51] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Use 4: auto research, line 99]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 1: pull recent results from the campaigns auto research is pointed at. [00:10:40, 00:10:42] [RLHzU2_Xl5g; Offer campaign loop, line 102]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 2: judge the latest experiment, such as yesterday's, as better or worse than baseline. [00:10:55, 00:10:57, 00:10:58] [RLHzU2_Xl5g; Offer campaign loop, line 103]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 3: reread the context file to choose new allowed experiments. [00:10:59, 00:11:01, 00:11:03] [RLHzU2_Xl5g; Offer campaign loop, line 104]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 4: change the list filter and the copy. [00:11:04, 00:11:06] [RLHzU2_Xl5g; Offer campaign loop, line 105]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 5: relaunch the campaigns autonomously. [00:11:08, 00:11:10] [RLHzU2_Xl5g; Offer campaign loop, line 106]
+- claim (method): Eric Nowoslawski says: Offer campaign loop step 6: store the new experiment so the best list filter and copy are learned over repeated rounds. [00:11:10, 00:11:16, 00:11:20] [RLHzU2_Xl5g; Offer campaign loop, line 107]
+- claim (result): Eric Nowoslawski says: His agency has installed auto research for two of their enterprise customers. [00:11:23, 00:11:27] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 109]
+- claim (method): Eric Nowoslawski says: His agency gives 10 percent of each customer's total volume to auto research. [00:11:29, 00:11:31] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 110]
+- claim (result): Eric Nowoslawski says: For one customer, auto research is starting to beat human-written campaigns. [00:11:33, 00:11:34] Sells: Auto research installation (own-offer). [RLHzU2_Xl5g; Offer campaign loop, line 111]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: AI ideas for optimising marketing are better and faster than a human's, but check every AI suggestion for a campaign before acting on it, since an unnamed marketer warned that optimising only for conversion would turn every site into an adult site. Eric approved an AI idea to reach movie studios about animated film content and rejected one to ask plumbers for work orders, likely not digitised and unlikely to be shared [00:50:51, 00:51:08, 00:51:15, 00:51:18, 00:51:22, 00:51:56, 00:52:00, 00:52:05, 00:52:10, 00:52:18] [DtiKujg-gfc; Position, line 23]
+- claim (opinion): Jai Toor says: Testing and evaluation costs are falling toward zero. [10:39] [dvSdi86fa9A; Why it changes now, line 135]
+- claim (method): Taylor Haren says: His team plans to have the system create campaigns automatically from the report data [12:08] [Vo9VUnzYqpw; Plans in progress (his), line 25]
+- claim (method): Eric Nowoslawski says: The self-improving cold outbound system optimizes for positive reply rate. [01:27] [qw0xdTtzK1w; Decisions and current position, line 12]
+- claim (explanation): Eric Nowoslawski says: Andrej Karpathy, a software engineer formerly at OpenAI, built an open source auto-research repository to train a small local model on a computation, running an experiment every five minutes and improving itself, described as machine learning run straight from a MacBook. Claude Code dropped the repository itself as unnecessary, so only its idea is used. [00:58, 01:27] [qw0xdTtzK1w; Decisions and current position, line 13]
+- claim (opinion): Eric Nowoslawski says: The public repository is largely about gathering company context, and without very good context none of the rest matters. [02:04, 02:33] [qw0xdTtzK1w; Decisions and current position, line 14]
+- claim (method): Eric Nowoslawski says: In the public version user approval is hard coded: you approve which experiments and campaigns run, including the next week's, and approve the copy before anything launches or is pushed to Smartlead with the contacts. [07:14, 08:16, 08:45, 09:35, 10:03, 10:09] [qw0xdTtzK1w; Decisions and current position, line 16]
+- claim (prediction): Eric Nowoslawski says: The previous era of outbound was getting as much data as possible and seeing what could be done with it. In the next era of marketing AI gets all the context and data and runs far more variations, faster than people could, with the same shift expected in outbound, paid media and organic; others are already doing it. [10:09, 10:38, 10:46] [qw0xdTtzK1w; Decisions and current position, line 17]
+- tool: Install the public repository of Eric Nowoslawski's own company to run the system: https://github.com/growthenginenowoslawski/coldoutboundskills. [00:00] Sells: Growth Engine X lead generation service (own-offer). [qw0xdTtzK1w; Actions and next steps, line 24]
+- claim (method): Eric Nowoslawski says: The system reads the copy of all past campaigns and the leads and companies they targeted, compares negative and positive replies, finds the campaigns with the highest positive response rate, and does more of what works and less of what does not, so no human has to come up with all the new ideas. [01:56, 02:04] [qw0xdTtzK1w; The idea behind it, line 51]
+- claim (method): Eric Nowoslawski says: Give the system company context: enter your website so the skill learns what it can about the company and offer, run the automatic onboarding draft, then fill in the gaps. [02:33, 03:03] [qw0xdTtzK1w; Actions and next steps, line 25]
+- claim (advice): Eric Nowoslawski says: Go for a walk and record a voice memo on your dream campaigns and target customer, then give its transcript to Codex, Claude Code or whatever runs the system. [02:33, 03:03] [qw0xdTtzK1w; Step 1: company context, line 63]
+- claim (method): Eric Nowoslawski says: Onboarding builds Markdown files for the ideal customer profile (ICP), case study, value proposition and problem statement, plus what your customers care about and how you help them. [03:03, 03:32] [qw0xdTtzK1w; Step 1: company context, line 68]
+- example: Headcount data has no current use and is kept for possible experiments: companies with sales leadership but zero sales individual contributors, many sales individual contributors but no sales leader, many marketing leaders but no individual contributors, and the ratios between these roles. [05:16] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 119]
+- claim (method): Eric Nowoslawski says: Once it has social proof, context, TAM companies and data points, Claude or Codex creates the first round of experiments: some campaigns come from data points that can uncover a pain, others are broad campaigns that share value propositions. [06:54, 07:14] [qw0xdTtzK1w; Step 3: experiments, line 140]
+- claim (method): Eric Nowoslawski says: Launch takes the company list, contact list, offer context, experiments and copy. The first batch of campaigns is loaded into Smartlead and Instantly, and the system tracks who has and has not been contacted so new experiments can keep running. [07:55, 08:16, 10:09] [qw0xdTtzK1w; Step 5: launch and weekly loop, line 154]
+- claim (advice): Eric Nowoslawski says: Schedule a weekly review with a Claude Code routine or a Codex automation, for example every Friday, which reviews past performance, shows what was learned that week and helps propose the next campaigns. [08:16, 08:45, 09:35] [qw0xdTtzK1w; Actions and next steps, line 28]
+- claim (method): Eric Nowoslawski says: Internally his team has the system create and send campaigns automatically. He will not release or promise that automatic sending, though he expects you could prompt for it. [08:45] [qw0xdTtzK1w; Step 5: launch and weekly loop, line 162]
+- claim (advice): Eric Nowoslawski says: Keep the call to action locked, which he calls the most important part: a meeting-booking goal stays on booking meetings and a lead magnet offer stays on that lead magnet, while the wording may vary. The reason is a fear that a generated campaign might give a customer's software away free. [08:45, 09:11] [qw0xdTtzK1w; Guardrails he says to keep, line 166]
+- claim (explanation): Eric Nowoslawski says: He had shown customer company and TAM files stored in Supabase, but your copy runs locally from a CSV file, so no cloud setup is needed. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 174]
+
+## Choosing an AI model for writing
+
+Sources: 5
+
+Links:
+- is part of: AI assistants in outbound. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
+- is part of: AI assistants in outbound. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- shapes: Cold email copy. He picks the model he thinks writes the best cold email copy. [xmaYkKmE0aM; Step 4: copy, line 71]
+- shapes: Cold email copy. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
+
+Items:
+- tool: Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54] [xmaYkKmE0aM; Step 4: copy, line 71]
+- claim (product): Jayden Leilua says: Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16] [t2G1N1pS_dY; Step 4: write the copy, line 39]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Other AI tools produced writing full of em dashes that took longer to fix than to write herself [00:09:14, 00:09:24] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: how to set up bots, line 43]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Composer 2.5 is the most overlooked model for GTM, given its speed and cost [00:25:42] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 112]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Writing customer emails does not need frontier intelligence if skill files back the model [00:25:51, 00:25:57] [DtiKujg-gfc; Eric: what changed compared with earlier agents, line 113]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 58]
+
+## GTM tool spend
+
+Sources: 5
+Also called: AI subscription costs, inference costs
+
+Links:
+- link not explained: Build versus buy. [hpp8e7NZsDY]
+- link not explained: Web scraping tools. [Ouq5ayjDmmI]
+
+Items:
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
+- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
+- claim (result): Taylor Haren says: The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40] [Vo9VUnzYqpw; Position, line 16]
+- tool: Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 44]
+- tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
+- claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
+- claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
+- claim (advice): Alex Vacca says: Start on the Apify free plan, test the actors you need, and upgrade once something works. [00:12:52] [Ouq5ayjDmmI; Position, line 21]
+- claim (product): Alex Vacca says: Some Apify actors are free and some are paid; paid actors are billed either by Apify or by community developers. Some actors, mostly community-built ones, add their own charge per result or per run on top of Apify credits, so check before running. [00:01:28, 00:12:23, 00:12:52] [Ouq5ayjDmmI; How Apify works, line 28]
+- claim (product): Alex Vacca says: Apify runs on credits and each run uses some, depending on data volume and run length. A free plan gives a limited monthly credit amount, usually enough to test actors and run small jobs; paid plans give more credits and are needed for heavy scraping, and pricing scales with usage. [00:12:07, 00:12:23] [Ouq5ayjDmmI; Pricing, line 175]
+- claim (opinion): Alex Vacca says: An upside he names: the same Apify credits can test many different scrapers. [00:12:23] [Ouq5ayjDmmI; Pricing, line 180]
+- claim (product): Jayden Leilua says: Clay charges credits, waterfall enrichments and AI credits per row, and bills reach the thousands. Clay plans: Launch at $185 a month with 15K credits, Growth at $495 a month, and Custom. He adds OpenAI and model credits on top of Clay, while his Claude Code run cost $20. [00:29:05, 00:37:01] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 174]
+- claim (product): Jayden Leilua says: Claude plans are $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 176]
+- claim (product): Remo Duzkale says: Clay raised its prices the week before recording and users are angry. Using your own HTTP APIs in Clay now costs about $500 a month. [00:00, 00:28] [CdHBkAhQHNc; Position, line 11]
+- claim (opinion): Remo Duzkale says: Clay raised its prices on purpose, to push out people who use third-party APIs. [00:00] [CdHBkAhQHNc; Position, line 13]
 
 ## Reply handling
 
@@ -2498,6 +2533,37 @@ Items:
 - tool: html2text, an open source library, is used for website crawling to find keywords such as meeting booking wording. [06:14] [qw0xdTtzK1w; Data tools, line 133]
 - tool: Apify MCP is used for ads data and similar. [06:14] [qw0xdTtzK1w; Data tools, line 135]
 - claim (advice): Patrick Spychalski says: Government contractors and regulated, registered businesses appear in public databases that are legal to scrape: have Claude code a Python scraper, pull down the database or build one with Octoparse. Vendors sell the same data for more, so hire someone to scrape rather than pay about $50,000. [40:27, 40:49] [3jIhI-joTMc; Public-record industries, line 237]
+
+## AI adoption
+
+Sources: 4
+Also called: AI power users, how people use AI, what is an agent
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
+- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
+- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
+- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
+- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
+- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
+- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
+- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
+- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
+- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
+- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
 
 ## Build versus buy
 
@@ -2699,34 +2765,6 @@ Items:
 - claim (method): Jayden Leilua says: He uses the same research for new clients in fields he does not know. [11:47] [t2G1N1pS_dY; Step 4: write the copy, line 50]
 - claim (method): Remo Duzkale says: The automation researches the pain points each company is dealing with, so campaigns are well informed. [05:54] [CdHBkAhQHNc; Step 4: daily automated flow, line 106]
 
-## AI adoption
-
-Sources: 3
-Also called: AI power users, how people use AI, what is an agent
-
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
-- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
-- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
-- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
-- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
-- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
-- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
-- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
-- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
-- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
-- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
-
 ## Cold calling
 
 Sources: 3
@@ -2786,6 +2824,41 @@ Items:
 - claim (method): Jayden Leilua says: He usually turns off Sunday and sends from 9 a.m. to 7 p.m. in the prospect's time zone, with working hours as an option. Review the flow, then start; then you just reply to incoming leads and book them. [01:12:26, 01:12:56, 01:13:25, 01:13:44] [hpp8e7NZsDY; Schedule and launch, line 394]
 - claim (product): Jayden Leilua says: Aimfox costs about $50 a month per account, he believes, with a seven-day full trial he recommends. [01:13:44] [hpp8e7NZsDY; Schedule and launch, line 398]
 - claim (method): Tim Yakubson says: Then build LinkedIn sequences and fix what fails, in a repeating daily cycle. [00:13:25] [JV1rc3lbUZ4; Day to day, line 74]
+
+## Positioning and differentiation
+
+Sources: 3
+Also called: positioning, differentiation, product messaging, company narrative
+
+Links:
+- shapes: Closed-lost reactivation. Loss reasons let Recurly reframe the offer for closed-lost buyers instead of teaching a new market. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 115]
+- is shaped by: Market segmentation. Narrowing who you sell to makes differentiation easier, as said in the chat and agreed by Jason. [Wnwr4UOdpjQ; Differentiation, line 62]
+- shapes: Mergers and acquisitions. An AI story is needed to get a premium price in a sale. [eIO90LOus90; Position, line 14]
+- is part of: Product marketing role. Eric says product marketing must own positioning and messaging. [Wnwr4UOdpjQ; What product marketing should own, line 43]
+
+Items:
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Real differentiation comes from founders, executives and the roadmap, not from a marketing brainstorm with sticky notes. [08:21, 08:35, 08:42] [Wnwr4UOdpjQ; Position, line 13]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Early on at Navattic she focused on brand awareness and early demand generation because people did not know what interactive demos were. [11:38, 11:44] [Wnwr4UOdpjQ; Growth case: Navattic, line 47]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Three years in, the interactive demo category and Navattic are much better understood. [11:47, 11:55] [Wnwr4UOdpjQ; Growth case: Navattic, line 48]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Last year Navattic decided to focus on how it stands out rather than on explaining the category, since the interactive demo space now has more than 30 competitors, so her focus moved from education and lead generation to clear messaging on how Navattic differs. Her differentiation work includes strategic launches, the narrative and sales materials. [12:01, 12:07, 12:11, 12:22, 12:27, 12:31, 12:35] [Wnwr4UOdpjQ; Growth case: Navattic, line 49]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Most software companies are in crowded spaces now. [12:17] [Wnwr4UOdpjQ; Growth case: Navattic, line 51]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: April Dunford's book is probably the best one to read on positioning. [12:47, 12:52] [Wnwr4UOdpjQ; Differentiation, line 56]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Positioning templates are everywhere, and a ChatGPT positioning statement can be filled in and still be bad. [12:56, 13:02] [Wnwr4UOdpjQ; Differentiation, line 57]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The positioning framework is simple, but actually doing it is hard for most companies. [13:14, 13:18] [Wnwr4UOdpjQ; Differentiation, line 58]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Differentiation is knowing why someone should pick you over the alternatives. [14:17] [Wnwr4UOdpjQ; Differentiation, line 64]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The hardest part of differentiation is saying no and admitting what you are not good at; early-stage marketers tell her their chief executive will not let them say the product is weak anywhere, while Basecamp, in crowded productivity tools, chose simplicity and doing a few things well over full features. [14:39, 14:47, 14:56, 15:01, 15:03, 15:07, 15:12] [Wnwr4UOdpjQ; Differentiation, line 66]
+- example: Freckle, reworked by Fletch, skipped the usual context setting and positioned straight against Clay for non-technical users. [15:21, 15:26, 15:37] [Wnwr4UOdpjQ; Differentiation, line 72]
+- example: Freckle's headline calls it Clay with no learning curve, the Clay alternative for non-technical users with simple enrichment, research and list cleanup templates, which Dave Gerhardt calls a good example of early-stage differentiation. [15:58, 16:02, 16:11] [Wnwr4UOdpjQ; Differentiation, line 73]
+- example: Notion makes a broad product easy to grasp through templates for specific use cases, working with product marketers such as Jess Petrella on product marketing templates and pitching itself against ClickUp for that audience, AI included. [17:45, 17:56, 18:06, 18:17, 18:28] [Wnwr4UOdpjQ; Differentiation, line 74]
+- example: Figma still positions as the tool for designers against Adobe, though non-designers such as Eric, Tas Bober and Fletch use it. [18:52, 19:01, 19:09, 19:14] [Wnwr4UOdpjQ; Differentiation, line 76]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As a company grows, investor and board pressure adds personas until it calls itself an all-in-one platform, where differentiation gets hard. [16:21, 16:28, 16:37] [Wnwr4UOdpjQ; Differentiation, line 79]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Platform messaging gets broader, so a platform can either differentiate each product with its own go-to-market or lead with specific jobs and problems. [17:03, 17:11, 17:19, 17:26] [Wnwr4UOdpjQ; Differentiation, line 80]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As a company grows its facts change, so its claim can become being the biggest or having the most templates or designers. [19:45, 19:52, 20:01] [Wnwr4UOdpjQ; Differentiation, line 82]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The core message to closed-lost accounts: you said no to replacing your whole billing system; this is something else. [00:28:39] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 114]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: A company needs an AI-native story to get an M&A deal done. [15:20] [eIO90LOus90; Position, line 13]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: An AI story is needed only for a premium price, and non-AI companies can still sell. [15:46, 16:16] [eIO90LOus90; Position, line 14]
+- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: If you plan for 2026 at a traditional SaaS company, put your energy into the company's narrative. If your CEO is not working on that story, ask the hard questions. [15:46] [eIO90LOus90; Actions and next steps, line 23]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Buyers purchase to fill a need and do not want to be sold to. [15:46] [eIO90LOus90; Chart: venture money moved to AI (AJ), line 134]
 
 ## Sales call support
 
@@ -3120,6 +3193,26 @@ Items:
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90]
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 139]
 
+## Growing a software company
+
+Sources: 2
+Also called: startup growth, listening to users
+
+- claim (result): Alan D'Souza and Abhishek says: Zapmail announced 50 million dollars ARR this year. [00:00:45, 00:00:48] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 18]
+- claim (result): Alan D'Souza and Abhishek says: The video description says Zapmail went from zero to over 50 million dollars ARR in under 30 months, with over 25,000 customers. [description] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 19]
+- claim (result): Alan D'Souza and Abhishek says: Zapmail started in June 2024 at zero ARR, about 27 to 28 months before the interview. [00:01:10, 00:01:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 20]
+- example: In Zapmail's early days, around 10K ARR, the first 5 to 10 users asked for many changes. [00:01:21, 00:01:23, 00:01:28] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 21]
+- claim (method): Alan D'Souza and Abhishek says: The founder still works the support queue alongside his team. [00:01:36, 00:01:38] [EWSGECVxbCc; Zapmail growth story, line 22]
+- claim (method): Alan D'Souza and Abhishek says: The most important thing for his company is understanding what makes sense to users, so his team listens to users every day, runs tools that show what is breaking for users, and interviews users very regularly. [00:01:43, 00:01:44, 00:01:47, 00:01:50, 00:01:52, 00:01:54, 00:01:57] [EWSGECVxbCc; Zapmail growth story, line 23]
+- claim (advice): Alan D'Souza and Abhishek says: Build what users ask for, not what you picture. [00:02:02] [EWSGECVxbCc; Zapmail growth story, line 27]
+- claim (explanation): Alan D'Souza and Abhishek says: He credits Zapmail's growth to strong support and user love. [00:02:10] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 28]
+- claim (explanation): Alan D'Souza and Abhishek says: Fast delivery of requested features gives users confidence in what they are buying; a user told him issues raised and features requested appear on the Zapmail dashboard within about 2 weeks. [00:02:19, 00:02:28, 00:02:32, 00:02:34] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 29]
+- claim (prediction): Alan D'Souza and Abhishek says: Zapmail will keep scaling and adding what matters to users. [00:14:13, 00:14:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; What comes next, line 116]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Companies have three paths: AI-native companies chasing 400 to 500% growth, such as Owner.com, EliseAI and Lovable (Owner will not chase 300% at $100 million); AI-first but not AI-native SaaS companies adding AI to lift growth, which must show in growth or efficiency; and non-AI companies that retrench around long-term compounding value, which Pavilion will do. [11:21, 11:47] [eIO90LOus90; Three paths for companies (Sam), line 63]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Lovable says it reached its ARR mark faster than any company; captions give "4 billion" (figure not checked). [11:21] [eIO90LOus90; Three paths for companies (Sam), line 67]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Founders who have the energy now have a big chance to reinvent themselves, and those who quit now will regret it, given what is about to happen. [17:10, 17:38] [eIO90LOus90; Non-AI exits and tired founders, line 83]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Uber reached profit by raising prices, starving out Lyft and firing CEO Travis. [30:03] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 146]
+
 ## Market and competitor monitoring
 
 Sources: 2
@@ -3137,36 +3230,6 @@ Items:
 - example: Krista had a bot watch Amplitude's last launch and asked for a rundown of Decagon's latest launch video [00:11:19, 00:11:28, 00:11:35] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 75]
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan and Eric want GTM talk to move to X from LinkedIn [00:21:44, 00:21:51] [DtiKujg-gfc; Side topics, line 266]
 - claim (product): Alex Vacca says: With Apify, competitor research stops taking hours. [00:00:08, 00:00:37] [Ouq5ayjDmmI; Position, line 17]
-
-## Positioning and differentiation
-
-Sources: 2
-Also called: positioning, differentiation, product messaging
-
-Links:
-- shapes: Closed-lost reactivation. Loss reasons let Recurly reframe the offer for closed-lost buyers instead of teaching a new market. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 115]
-- is shaped by: Market segmentation. Narrowing who you sell to makes differentiation easier, as said in the chat and agreed by Jason. [Wnwr4UOdpjQ; Differentiation, line 62]
-- is part of: Product marketing role. Eric says product marketing must own positioning and messaging. [Wnwr4UOdpjQ; What product marketing should own, line 43]
-
-Items:
-- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Real differentiation comes from founders, executives and the roadmap, not from a marketing brainstorm with sticky notes. [08:21, 08:35, 08:42] [Wnwr4UOdpjQ; Position, line 13]
-- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Early on at Navattic she focused on brand awareness and early demand generation because people did not know what interactive demos were. [11:38, 11:44] [Wnwr4UOdpjQ; Growth case: Navattic, line 47]
-- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Three years in, the interactive demo category and Navattic are much better understood. [11:47, 11:55] [Wnwr4UOdpjQ; Growth case: Navattic, line 48]
-- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Last year Navattic decided to focus on how it stands out rather than on explaining the category, since the interactive demo space now has more than 30 competitors, so her focus moved from education and lead generation to clear messaging on how Navattic differs. Her differentiation work includes strategic launches, the narrative and sales materials. [12:01, 12:07, 12:11, 12:22, 12:27, 12:31, 12:35] [Wnwr4UOdpjQ; Growth case: Navattic, line 49]
-- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Most software companies are in crowded spaces now. [12:17] [Wnwr4UOdpjQ; Growth case: Navattic, line 51]
-- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: April Dunford's book is probably the best one to read on positioning. [12:47, 12:52] [Wnwr4UOdpjQ; Differentiation, line 56]
-- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Positioning templates are everywhere, and a ChatGPT positioning statement can be filled in and still be bad. [12:56, 13:02] [Wnwr4UOdpjQ; Differentiation, line 57]
-- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The positioning framework is simple, but actually doing it is hard for most companies. [13:14, 13:18] [Wnwr4UOdpjQ; Differentiation, line 58]
-- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Differentiation is knowing why someone should pick you over the alternatives. [14:17] [Wnwr4UOdpjQ; Differentiation, line 64]
-- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: The hardest part of differentiation is saying no and admitting what you are not good at; early-stage marketers tell her their chief executive will not let them say the product is weak anywhere, while Basecamp, in crowded productivity tools, chose simplicity and doing a few things well over full features. [14:39, 14:47, 14:56, 15:01, 15:03, 15:07, 15:12] [Wnwr4UOdpjQ; Differentiation, line 66]
-- example: Freckle, reworked by Fletch, skipped the usual context setting and positioned straight against Clay for non-technical users. [15:21, 15:26, 15:37] [Wnwr4UOdpjQ; Differentiation, line 72]
-- example: Freckle's headline calls it Clay with no learning curve, the Clay alternative for non-technical users with simple enrichment, research and list cleanup templates, which Dave Gerhardt calls a good example of early-stage differentiation. [15:58, 16:02, 16:11] [Wnwr4UOdpjQ; Differentiation, line 73]
-- example: Notion makes a broad product easy to grasp through templates for specific use cases, working with product marketers such as Jess Petrella on product marketing templates and pitching itself against ClickUp for that audience, AI included. [17:45, 17:56, 18:06, 18:17, 18:28] [Wnwr4UOdpjQ; Differentiation, line 74]
-- example: Figma still positions as the tool for designers against Adobe, though non-designers such as Eric, Tas Bober and Fletch use it. [18:52, 19:01, 19:09, 19:14] [Wnwr4UOdpjQ; Differentiation, line 76]
-- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As a company grows, investor and board pressure adds personas until it calls itself an all-in-one platform, where differentiation gets hard. [16:21, 16:28, 16:37] [Wnwr4UOdpjQ; Differentiation, line 79]
-- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Platform messaging gets broader, so a platform can either differentiate each product with its own go-to-market or lead with specific jobs and problems. [17:03, 17:11, 17:19, 17:26] [Wnwr4UOdpjQ; Differentiation, line 80]
-- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As a company grows its facts change, so its claim can become being the biggest or having the most templates or designers. [19:45, 19:52, 20:01] [Wnwr4UOdpjQ; Differentiation, line 82]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The core message to closed-lost accounts: you said no to replacing your whole billing system; this is something else. [00:28:39] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 114]
 
 ## Sales team management
 
@@ -3210,6 +3273,27 @@ Items:
 - claim (advice): Tim Yakubson says: About 80% of early problems will be cold email ones; get a client to pay for cold email services and grow from there. [00:55:20] [JV1rc3lbUZ4; Breaking in: general advice, line 252]
 - claim (advice): Tim Yakubson says: Start with your existing network. [00:58:35] [JV1rc3lbUZ4; Breaking in: general advice, line 264]
 - claim (advice): Tim Yakubson says: Find a client and an offer, and use your network to get a free list for the target audience. [01:08:48] [JV1rc3lbUZ4; Breaking in from zero, line 307]
+
+## AI company competition
+
+Sources: 1
+Also called: AI product stickiness, Anthropic, OpenAI
+
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Before OpenAI, the largest cumulative loss before profit was Uber's $40 billion over 13 years. OpenAI has already lost $150 billion over the last five years. [28:12, 28:37] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 137]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: The chart of losses before profit forecasts Anthropic at 2027. [28:37] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 139]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: He believes in AI and uses ChatGPT daily, but financial gravity still applies to OpenAI. [29:07] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 140]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: OpenAI has $1.4 trillion in commitments. [29:07] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 142]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: OpenAI has dropped vesting on employee equity. [29:07, 29:34] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 143]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Would not invest in OpenAI at a trillion-dollar valuation, but would invest in Anthropic. [29:34] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 144]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: OpenAI is a generational company but will be restructured. It will not be a top five public company within five years, though possibly after restructuring. [30:03, 30:31] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 147]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Sam Altman will not be OpenAI's CEO in 12 months. [30:03] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 148]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: OpenAI is at a structural disadvantage because rivals such as Alphabet and Meta generate cash and it does not, so it must keep borrowing or raising to fund data center build-outs. [30:31, 31:00] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 150]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT feels sticky while in use but has no real built-in stickiness: after shifting use toward Google and Anthropic as a test, they did not miss OpenAI much. [31:00, 31:27, 31:45] [eIO90LOus90; AI product stickiness, line 154]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: OpenAI leads with consumers and has resources, so its future is bright if it solves stickiness. [31:45] [eIO90LOus90; AI product stickiness, line 156]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: The balance sheet strategy is the strategy, so no company is exempt from it. [32:14, 32:41] [eIO90LOus90; AI product stickiness, line 159]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Alphabet builds AI into its other products, such as one-click tightening and beautifying in Google Slides, which OpenAI lacks. This is AI showing up inside other products, like electricity. [32:41, 33:10] [eIO90LOus90; AI product stickiness, line 160]
+- tool: Google's AI Mode on google.com is very good and preferable. Sherry (name not checked), described as at the forefront, said AI Mode was underrated. [33:10, 34:06] [eIO90LOus90; AI product stickiness, line 162]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Replit, Lovable and Bolt watch each other but mostly leave Cursor alone. Only far bigger, better capitalized firms such as Anthropic and OpenAI are comfortable competing with Cursor. [37:21] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 178]
 
 ## Closed-lost reactivation
 
@@ -3319,22 +3403,6 @@ Items:
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The sales sequence around the gift: a message with a picture of the coming gift, a tracking link on the day, then a follow-up with the podcast link. [00:45:37] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 208]
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Spud Rule's idea (name not checked) was to address the gift to the office assistant to pass on, someone known to be in person. [00:45:57, 00:46:26] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 211]
 
-## Growing a software company
-
-Sources: 1
-Also called: startup growth, listening to users
-
-- claim (result): Alan D'Souza and Abhishek says: Zapmail announced 50 million dollars ARR this year. [00:00:45, 00:00:48] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 18]
-- claim (result): Alan D'Souza and Abhishek says: The video description says Zapmail went from zero to over 50 million dollars ARR in under 30 months, with over 25,000 customers. [description] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 19]
-- claim (result): Alan D'Souza and Abhishek says: Zapmail started in June 2024 at zero ARR, about 27 to 28 months before the interview. [00:01:10, 00:01:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 20]
-- example: In Zapmail's early days, around 10K ARR, the first 5 to 10 users asked for many changes. [00:01:21, 00:01:23, 00:01:28] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 21]
-- claim (method): Alan D'Souza and Abhishek says: The founder still works the support queue alongside his team. [00:01:36, 00:01:38] [EWSGECVxbCc; Zapmail growth story, line 22]
-- claim (method): Alan D'Souza and Abhishek says: The most important thing for his company is understanding what makes sense to users, so his team listens to users every day, runs tools that show what is breaking for users, and interviews users very regularly. [00:01:43, 00:01:44, 00:01:47, 00:01:50, 00:01:52, 00:01:54, 00:01:57] [EWSGECVxbCc; Zapmail growth story, line 23]
-- claim (advice): Alan D'Souza and Abhishek says: Build what users ask for, not what you picture. [00:02:02] [EWSGECVxbCc; Zapmail growth story, line 27]
-- claim (explanation): Alan D'Souza and Abhishek says: He credits Zapmail's growth to strong support and user love. [00:02:10] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 28]
-- claim (explanation): Alan D'Souza and Abhishek says: Fast delivery of requested features gives users confidence in what they are buying; a user told him issues raised and features requested appear on the Zapmail dashboard within about 2 weeks. [00:02:19, 00:02:28, 00:02:32, 00:02:34] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 29]
-- claim (prediction): Alan D'Souza and Abhishek says: Zapmail will keep scaling and adding what matters to users. [00:14:13, 00:14:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; What comes next, line 116]
-
 ## Inbound lead capture and routing
 
 Sources: 1
@@ -3385,6 +3453,33 @@ Items:
 - tool: Cody Schneider pitches Graphed as an AI data analyst for go-to-market teams that unifies data, analyses it and builds reports and live dashboards [01:14, 01:17, 01:19, 01:22] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 89]
 - claim (product): Cody Schneider says: Cody Schneider says Graphed connects to Claude Code by MCP [01:26] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 90]
 - claim (product): Cody Schneider says: Cody Schneider says everything he showed in the video can be done in Graphed [12:34, 12:36] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 92]
+
+## Mergers and acquisitions
+
+Sources: 1
+Also called: M&A, company exits, exit valuations, founder exits and shutdowns
+
+Links:
+- is shaped by: Positioning and differentiation. An AI story is needed to get a premium price in a sale. [eIO90LOus90; Position, line 14]
+- is shaped by: Venture capital and investors. Investors must exit holdings because without a new fund they have no management fees. [eIO90LOus90; Why investors sell at a loss, line 96]
+
+Items:
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: 2026 is the year of the deal: M&A volume will beat 2025, and overall deal volume will keep surging. [08:46, 09:11, 10:28] [eIO90LOus90; Position, line 11]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Deals exist for companies without an AI story. [17:38] [eIO90LOus90; Position, line 15]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Global M&A value rose from $3 trillion in 2024 to $4.55 trillion in 2025. [09:11] [eIO90LOus90; Chart 1: M&A is back (Sam), line 51]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: 68 transactions over $10 billion closed in 2025, the year of the mega deal. [09:35] [eIO90LOus90; Chart 1: M&A is back (Sam), line 53]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Deals will flow down into the middle market in 2026, with more smaller transactions, which will not make everyone rich. [09:35, 10:56] [eIO90LOus90; Chart 1: M&A is back (Sam), line 54]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Deal structures will get more elaborate and creative, and founders will restructure deals to fit whichever company path they take. [09:35, 10:02, 11:47, 12:17] [eIO90LOus90; Chart 1: M&A is back (Sam), line 55]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Founders and CEOs are as tired as investors and now ready for deals they refused two years ago. [10:28] [eIO90LOus90; Chart 1: M&A is back (Sam), line 58]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: SaaS growing 30 to 40% with 10 to 20% EBITDA margin (rule of 50 to 60) will trade at about 6x ARR, not 10x. [10:56] [eIO90LOus90; Chart 1: M&A is back (Sam), line 60]
+- example: A business that grew from $10 million to $14 million claimed rule of 67 on a 27% EBITDA margin, but that margin was banker-adjusted and true EBITDA was 6%. It still sold for about 5.5 to 6x ARR, and the founder and investors made some money, less than hoped. [12:43, 13:00, 13:26] [eIO90LOus90; Deal structures and a case (Sam), line 73]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: In 2026 prices will finally clear, freeing companies to pursue their own growth path. [13:26] [eIO90LOus90; Deal structures and a case (Sam), line 77]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: A founder who has worked for 10 years will not be excited by a 4 to 6x deal. [16:16] [eIO90LOus90; Non-AI exits and tired founders, line 80]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Tired founders without a clear growth strategy will take the deal anyway to start over. Many exits last year made nobody money but allowed a restart. [16:42, 17:10] [eIO90LOus90; Non-AI exits and tired founders, line 81]
+- example: A founder completed a large acquisition of a bigger competitor and is in late stages on three more deals for the first half of 2026. The deals are cashless and have won a lot of customer market share. The targets could cut costs and survive but had no growth path or access to more risk capital, and many sellers take a stake in a better business with little or no cash up front. [17:38, 18:04, 18:32, 19:01] [eIO90LOus90; Non-AI exits and tired founders, line 85]
+- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: Where founders lack backing or resources, getting rid of the company and starting again is better. [19:28] [eIO90LOus90; Non-AI exits and tired founders, line 91]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: People see through an "exit" that returned no money, even after a $50 million raise. [27:17, 27:44] [eIO90LOus90; Founder soft landings, line 120]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: In M&A some companies had heavy demand while others tried desperately to sell. [36:26] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 175]
 
 ## Outbound metrics
 
@@ -3605,6 +3700,40 @@ Items:
 - claim (prediction): Cody Schneider says: Cody Schneider says the basic version of the post is pretty good and will rank [08:35, 08:38] [paF4J941uqg; Example: versus keyword campaign, line 65]
 - claim (advice): Cody Schneider says: For better content, have an AI interview you for about 30 minutes on the topic and use the transcript for your perspective, opinions and point of view, combining it with the scraped pages, your tone of voice and a style guide as source material. Cody Schneider says writing from these together gives the best output [08:11, 08:13, 08:15, 08:16, 08:18, 08:24, 08:26, 08:29, 08:31, 08:33, 08:34] [paF4J941uqg; Better content (described, not shown), line 68]
 
+## Venture capital and investors
+
+Sources: 1
+Also called: IPOs, board alignment, fund managers, venture funding
+
+Links:
+- shapes: Mergers and acquisitions. Investors must exit holdings because without a new fund they have no management fees. [eIO90LOus90; Why investors sell at a loss, line 96]
+
+Items:
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Concentration stays the same or rises about 10% in 2026. [37:45] [eIO90LOus90; Position, line 16]
+- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: View your company as a fund manager would, stack-ranking portfolio KPIs with retention first, and take the emotion out of the exercise. Seeing it as an objective investor exercise now keeps him less emotional. [22:22, 22:41, 23:25, 23:53] [eIO90LOus90; Actions and next steps, line 25]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: About 40,000 new tech companies were formed in the US in 2025. [03:14] [eIO90LOus90; Opening quiz: 2025 US figures, line 33]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: US venture capital deployed in 2025 was $529 billion, counting SoftBank's investment in OpenAI, and 41% of all venture capital went to only 10 companies. [03:42, 04:12, 04:39, 35:14] [eIO90LOus90; Opening quiz: 2025 US figures, line 34]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: There were 44 US tech company IPOs in 2025. [05:35] [eIO90LOus90; Opening quiz: 2025 US figures, line 36]
+- example: Figma was one of the big IPOs. [04:39] [eIO90LOus90; Opening quiz: 2025 US figures, line 41]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Names Whatnot as their top stock tip for 2026. [05:06] [eIO90LOus90; Opening quiz: 2025 US figures, line 42]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Stripe did not go public in 2025. [05:06] [eIO90LOus90; Opening quiz: 2025 US figures, line 43]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: The market still has to flush out 2021 vintage funds, and perhaps some 2022 ones. COVID-era investors are exhausted and want capital back to put into winners. [10:02, 10:28] [eIO90LOus90; Chart 1: M&A is back (Sam), line 56]
+- example: One deal structure offers a Series B investor pennies on the dollar, back to the Series A valuation, to leave the cap table. This removes a tired investor from a hyper-growth cap table so everyone remaining has upside. [12:17, 12:43] [eIO90LOus90; Deal structures and a case (Sam), line 71]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Exhausted, negative boards control spending and may block the moves a reinvention needs. [19:01, 19:28] [eIO90LOus90; Non-AI exits and tired founders, line 90]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: A cheap exit frees funds for a restart, but it forces a markdown, which shows poor DPI to LPs when raising the next fund. [19:28, 19:59, 20:19] [eIO90LOus90; Why investors sell at a loss, line 94]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Investors must exit because without a new fund they have no management fees to run the firm, and LPs are withholding new capital until the old funds are cleaned up. [20:19, 20:44] [eIO90LOus90; Why investors sell at a loss, line 96]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Liquidating at a loss is painful but ends the problem, which beats holding the investment too long. [21:04] [eIO90LOus90; Why investors sell at a loss, line 98]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Private equity firms sell holdings with no upside at a loss and return some capital. They put attention and recycled capital into the one or two that can still make money, endure a hard year, then sell those for a return. [21:04, 21:31, 22:00] [eIO90LOus90; Why investors sell at a loss, line 99]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: A 1.5x return on, say, a 2020 vintage could probably win a new fund. [22:00, 22:22] [eIO90LOus90; Why investors sell at a loss, line 102]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Fund managers want out of bottom-quartile companies quickly to redeploy the money. [22:41] [eIO90LOus90; Why investors sell at a loss, line 103]
+- example: An investor named as JR (name not checked) got him to see it from the fund manager's side, which led him to work on fixing retention in 2023. Once a fund manager held that view of the company, there was no way out of it. [22:41, 23:09] [eIO90LOus90; Why investors sell at a loss, line 104]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Without board alignment a CEO goes nowhere, even while making progress. The strain put him in hospital in 2023. [23:25] [eIO90LOus90; Why investors sell at a loss, line 107]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: A VC losing a $50,000 investment will get over it. Venture investors treat shutdowns as learning experience, so an exit is optional though it might help. [26:54, 27:17] [eIO90LOus90; Founder soft landings, line 118]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Crunchbase data on Silicon Valley scale-up investment shows $161 billion in 2021 with a 23% AI-native share ($37.7 billion), and $111 billion in 2025 through Q3 with a 93% AI-native share. [14:23, 14:51, 15:20] [eIO90LOus90; Chart: venture money moved to AI (AJ), line 125]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: The 2021 AI figure needs an asterisk, as "AI" then differs from today's generative AI. Gong is an example of a company that may have counted itself as AI back then. [14:51] [eIO90LOus90; Chart: venture money moved to AI (AJ), line 132]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: A Carta chart, shared by Peter Walker in the Topline editorial, compares early-stage dollars deployed with the number of companies raising. In each of 2023, 2024 and 2025 more capital went into fewer companies, as investors who used to spread bets widely now feel confident enough to concentrate them. [34:06, 34:35, 34:54, 35:14] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 166]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Concentration was a theme across the whole technology economy, not only venture, with about 10 companies or fewer driving most S&P 500 returns. Only a few big themes exist at a time, and knowing them helps because they strongly affect companies. [35:38, 35:59] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 171]
+
 ## Work logging and handoff
 
 Sources: 1
@@ -3648,6 +3777,7 @@ Items:
 - b5cY2WkqlXs: Build Your Self-Driving GTM Engine, Auré and an unnamed Cargo host. https://www.youtube.com/watch?v=b5cY2WkqlXs
 - dWLu_pxswo8: How to Become a GTM Engineer in 2026 (Even With No Experience), Hlib Storchak. https://www.youtube.com/watch?v=dWLu_pxswo8
 - dvSdi86fa9A: GTM Engineering Is About to Change Forever (and nobody even realizes), Jai Toor. https://www.youtube.com/watch?v=dvSdi86fa9A
+- eIO90LOus90: $250M CEO - These 6 Charts PREDICT 2026, Sam Jacobs, Asad Zaman, AJ Bruno. https://www.youtube.com/watch?v=eIO90LOus90
 - h8u840Wm-BI: The New Way of Cold Emailing in 2026, Austin Schneider. https://www.youtube.com/watch?v=h8u840Wm-BI
 - hpp8e7NZsDY: The Cold Outreach Blueprint That Prints Leads (1+ hours), Jayden Leilua. https://www.youtube.com/watch?v=hpp8e7NZsDY
 - ko1iHUuk3vA: You Can Now Use Clay INSIDE Claude (Full Demo), Hlib Storchak. https://www.youtube.com/watch?v=ko1iHUuk3vA
