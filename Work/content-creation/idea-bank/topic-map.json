@@ -1097,6 +1097,19 @@
      "where": "Side topics, line 139"
     }
    }
+  },
+  "iZn-AXStCB0": {
+   "title": "The NEW BEST Lead Generation Strategy for 2026",
+   "speaker": "Austin Schneider",
+   "file": "Work/condensed/the-new-best-lead-generation-strategy-for-2026.md",
+   "link": "https://www.youtube.com/watch?v=iZn-AXStCB0",
+   "interests": {
+    "Instantly": {
+     "kind": "own-offer",
+     "seen_in": "iZn-AXStCB0",
+     "where": "Side topics, line 144"
+    }
+   }
   }
  },
  "topics": {
@@ -1712,6 +1725,24 @@
      "quote": "| Study base, cold email (Outbound Squad, Gong, 30 Minutes to President's Club) | 85 million emails | [00:16:10] |",
      "where": "Performance benchmarks, line 76",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "AI-personalised outbound shows results within days. [02:34]",
+     "quote": "Claim: results show within days. [02:34]",
+     "where": "Why AI-personalised outbound works now, line 41",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Many will reply because the message reads as written for them. [09:36]",
+     "quote": "Claim: many will reply because the message reads as written for them. [09:36]",
+     "where": "Replies and targeting, line 130",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -1952,7 +1983,8 @@
     "26YGlf4IxQE",
     "XKXKCbAcsnA",
     "BGGD08Hponc",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "iZn-AXStCB0"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -2021,6 +2053,33 @@
      "quote": "Zartarian: the other growth channels are getting harder too, so judge cold email against them, not in isolation. [03:13]",
      "where": "Position, line 19",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "AI-personalised outbound at scale is the highest-impact way to get booked meetings now, and beats paid ads, content and referrals on the things that matter. [00:13, 02:34]",
+     "quote": "Main claim: AI-personalised outbound at scale is the highest-impact way to get booked meetings now. [00:13]",
+     "where": "Position, line 11",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "With AI-personalised outbound you control the volume and the timing, and can turn it up or down with capacity. [02:34]",
+     "quote": "You control the volume. [02:34]",
+     "where": "Why AI-personalised outbound works now, line 38",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The cost per message of AI-personalised outbound is a fraction of the ads equivalent. [02:34]",
+     "quote": "Claim: the cost per message is a fraction of the ads equivalent. [02:34]",
+     "where": "Why AI-personalised outbound works now, line 40",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -2061,7 +2120,8 @@
     "xLgUmmygR2I",
     "EWSGECVxbCc",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "iZn-AXStCB0"
    ]
   },
   "offer testing": {
@@ -2824,6 +2884,23 @@
      "quote": "Abraham: a human inbox manager did not scale across 100 to 150 accounts with differing preferences, let alone 1,000. [40:14, 40:43]",
      "where": "Advice for agencies, line 254",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "When someone replies, get on a call to understand them. [09:36]",
+     "quote": "Step: when someone replies, get on a call to understand them. [09:36]",
+     "where": "Replies and targeting, line 127",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "tool",
+     "interest": "Instantly",
+     "text": "Unibox collects responses in one place instead of several inboxes, and AI tags them automatically. [10:25, 10:42]",
+     "quote": "Responses collect in Unibox, one place instead of several inboxes. [10:25], [10:42]",
+     "where": "Replies and targeting, line 131",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -2910,7 +2987,8 @@
     "DoPx2vGYkoA",
     "hpp8e7NZsDY",
     "HTAf1pWvUcY",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "iZn-AXStCB0"
    ]
   },
   "sending infrastructure": {
@@ -3977,6 +4055,15 @@
      "quote": "Set up inboxes in fingerprintless browsers with residential IPs. [04:41]",
      "where": "Step 2: infrastructure, line 54",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "Do not send from your personal email. Create sending accounts with Instantly's done-for-you setup, using airmail (name not checked) or connected G Suite. [08:15]",
+     "quote": "Rule: do not send from your personal email. [08:15]",
+     "where": "Step 3: sending setup, line 99",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -4220,7 +4307,8 @@
     "b5cY2WkqlXs",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "iZn-AXStCB0"
    ]
   },
   "cold email deliverability": {
@@ -4726,6 +4814,15 @@
      "quote": "Some best practices hold roughly true across all clients. [09:51]",
      "where": "Copy and deliverability rules, line 101",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Cold email done wrong, with a giant list and one generic message, lands in spam and is ignored. [01:28]",
+     "quote": "| Cold email, done wrong | A giant list and one generic message lands in spam and is ignored | [01:28] |",
+     "where": "Why the usual channels are getting harder, line 27",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -4979,6 +5076,15 @@
       "reason": "Personal lines on off-fit leads cut spam reports.",
       "quote": "Reason: no database filters perfectly, and personal lines on off-fit leads cut spam reports. [00:36:32]",
       "where": "Part 3: Claude Code instead of Clay, line 195"
+     },
+     {
+      "source": "iZn-AXStCB0",
+      "type": "step-before",
+      "from": "personalization",
+      "to": "cold email deliverability",
+      "reason": "The outreach is written first and then sent so that it reaches the inbox.",
+      "quote": "Order: find the right people, write human-sounding outreach, then send it so it reaches the inbox. [00:13]",
+      "where": "Position, line 13"
      }
     ],
     "video in outreach": [
@@ -5032,7 +5138,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "XKXKCbAcsnA",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "iZn-AXStCB0"
    ]
   },
   "email warm up": {
@@ -5193,6 +5300,15 @@
      "quote": "Abraham: a two-week warm-up is standard. [18:41]",
      "where": "Sending infrastructure, line 102",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "Warm up the domains with Instantly's warm-up feature. [08:15, 08:43]",
+     "quote": "Warm up the domains with Instantly's warm-up feature. [08:15], [08:43]",
+     "where": "Step 3: sending setup, line 102",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -5320,7 +5436,8 @@
     "h8u840Wm-BI",
     "hpp8e7NZsDY",
     "3jIhI-joTMc",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "iZn-AXStCB0"
    ]
   },
   "email sequencers": {
@@ -5734,6 +5851,24 @@
      "quote": "Email campaigns inside Clay were added in the last few months or so. [02:26]",
      "where": "Uses, line 39",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not export the leads and copy and paste emails by hand. [08:15]",
+     "quote": "Rule: do not export the leads and copy and paste emails by hand. [08:15]",
+     "where": "Step 3: sending setup, line 100",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Instantly",
+     "text": "Campaign setup in Instantly: add a new campaign (here named for SEO agencies and three ideas), select all leads in the list and move them in with their AI lines, write the sequence with the first name and the three ideas variable plus a few more lines, preview the email, select the warmed-up sending accounts, enable stop on reply, disable open tracking and launch. [08:43, 09:07, 10:03]",
+     "quote": "Add a new campaign, named here for SEO agencies and three ideas. [08:43]",
+     "where": "Step 4: campaign and launch, line 105",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -5904,7 +6039,8 @@
     "qw0xdTtzK1w",
     "3jIhI-joTMc",
     "KBOk_ePE9Fk",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "iZn-AXStCB0"
    ]
   },
   "list building": {
@@ -7656,6 +7792,22 @@
      "quote": "| Custom scraping | | [09:30] |",
      "where": "System 3: outbound, line 117",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "tool",
+     "interest": "Instantly",
+     "text": "SuperSearch in Instantly finds the right people. He says it has over 450 million contacts, with filters including job titles, locations, job listing signals, news and funding time. [03:00]",
+     "quote": "Tool: SuperSearch in Instantly, for finding the right people. [03:00]",
+     "where": "Step 1: build the lead list, line 46",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "example",
+     "interest": "Instantly",
+     "text": "Example search: job title owner or founder of marketing agencies, location United States, industry marketing, keywords SEO, website, PPC and maybe digital, revenue up to $10 million. It returned about 12,000 people, and he then narrowed the example to SEO agencies only. [03:28, 03:56]",
+     "quote": "| Job title | Owner or founder of marketing agencies | [03:28] |",
+     "where": "Step 1: build the lead list, line 52",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -7771,6 +7923,15 @@
       "reason": "The reason the list was built supplies the relevance to put in the copy.",
       "quote": "Abraham: the reason the list was built supplies the relevance, so put it in the copy. [49:04]",
       "where": "Relevance and personalisation, line 211"
+     },
+     {
+      "source": "iZn-AXStCB0",
+      "type": "step-before",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "The order given is to find the right people, then write human-sounding outreach.",
+      "quote": "Order: find the right people, write human-sounding outreach, then send it so it reaches the inbox. [00:13]",
+      "where": "Position, line 13"
      }
     ],
     "automated experimentation": [
@@ -8153,7 +8314,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "iZn-AXStCB0"
    ]
   },
   "market segmentation": {
@@ -13373,6 +13535,14 @@
      "quote": "| Asking for a meeting at a set time | 44% lower | [00:24:59] |",
      "where": "Email ask data (studied with Gong), line 135",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Sample email: it opens by naming what the prospect's company is doing (AI autoresponders at Slater Rock, name not checked, to scale outreach), then gives ideas for reaching more small businesses that need marketing automation and booking discovery calls faster: add AI lead scoring to LinkedIn outreach, send personalised video audits and send ROI calculators specific to case studies. The proof line says they helped John's SEO company add three clients last week (name not checked), and the offer is a list of 100 leads with ready-to-paste messages. [09:07]",
+     "quote": "Opening: names what the prospect's company is doing, here AI autoresponders at Slater Rock (name not checked) to scale outreach. [09:07]",
+     "where": "Sample email and offer, line 116",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -13818,7 +13988,8 @@
     "26YGlf4IxQE",
     "XKXKCbAcsnA",
     "BGGD08Hponc",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "iZn-AXStCB0"
    ]
   },
   "offer creation": {
@@ -14754,6 +14925,15 @@
      "quote": "Q&A (pilot as offer): probably not, since pilots shouldn't go to unqualified buyers and need give and take. [00:33:57]",
      "where": "Assessments and free items, line 180",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The offer must be something tangible, not only a personalised message, and should solve the problem already raised by the message and ideas. [09:07, 09:36]",
+     "quote": "Rule: the offer must be something tangible, not only a personalised message. [09:07]",
+     "where": "Sample email and offer, line 123",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -15027,7 +15207,8 @@
     "WJhUygkLl_0",
     "XKXKCbAcsnA",
     "BGGD08Hponc",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "iZn-AXStCB0"
    ]
   },
   "choosing an ai model for writing": {
@@ -16842,6 +17023,75 @@
      "quote": "Personalisation can also be done at the contact layer. [04:56]",
      "where": "Enrichment design: four layers, line 68",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The old trade-off was deep personalisation for a few people, slowly, or generic volume that got no replies, and it capped the whole cold email channel. AI removes it, so each message can be researched and written for one person; the mechanics of cold email are unchanged, but the scale of personalisation is completely different. [02:05, 02:34]",
+     "quote": "Old trade-off: either deep personalisation for a few people, slowly, or generic volume that got no replies. [02:05]",
+     "where": "Why AI-personalised outbound works now, line 34",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Instantly",
+     "text": "The old method was to export the list and write lines by hand, and last year's was to generate them with a separate LLM. Now you add a column in Instantly and choose use AI. [05:00]",
+     "quote": "Old method: export the list and write lines by hand. [05:00]",
+     "where": "Step 2: write the personalised lines, line 66",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "tool",
+     "interest": "Instantly",
+     "text": "The AI column in Instantly can write a whole email, an opening line from the mapped columns, a subject line or a LinkedIn message, research or summarise a company, find competitors, clean or reformat data and identify pain points. You can use ChatGPT or another LLM of your choice, and the AI options include light speed agent (name not checked). [05:00, 05:25, 05:34]",
+     "quote": "AI can write a whole email. [05:00]",
+     "where": "Step 2: write the personalised lines, line 69",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "For AI lines, Option 1 is verified templates, where you check the result to confirm it works. Option 2 is a custom prompt built around your own business, which he prefers for really precise lines. [06:03]",
+     "quote": "Option 1: verified templates, where you check the result to confirm it works. [06:03]",
+     "where": "Step 2: write the personalised lines, line 81",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example prompt: the context states that you help marketing agencies win clients through outbound email and LinkedIn; the task is three short outbound growth ideas tailored to the company; the format is to open with something specific seen about them, then offer ideas for reaching a wanted outcome. The prompt is given the data tags it can draw on. [06:28, 06:53]",
+     "quote": "Example prompt context: state that you help marketing agencies win clients through outbound email and LinkedIn. [06:28]",
+     "where": "Step 2: write the personalised lines, line 83",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Instantly",
+     "text": "Paste the prompt into the instructions, choose the LLM, preview the result and keep refining if the output is not convincing; he compared a second LLM and picked Anthropic. He tweaks the prompt to bring in more of what the business does, tied to outbound, then generates the AI column for the enriched leads; the column can be edited and renamed, here to \"three ideas\". [06:53, 07:22, 07:40, 08:02, 08:15]",
+     "quote": "Step: paste the prompt into the instructions, choose the LLM and preview the result. [06:53]",
+     "where": "Step 2: write the personalised lines, line 87",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example generated ideas: send personalised video audits of prospects' wasted Google Ads spend to book qualified meetings, and target companies running their own Facebook campaigns with specific fixes to win retainer clients. [07:22]",
+     "quote": "Example idea: send personalised video audits of prospects' wasted Google Ads spend to book qualified meetings. [07:22]",
+     "where": "Step 2: write the personalised lines, line 90",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The line should add value specific to that person: relevance wins now, not generic \"saw your latest post\" AI slop. [07:40, 08:02]",
+     "quote": "Principle: the line should add value specific to that person. [07:40], [08:02]",
+     "where": "Step 2: write the personalised lines, line 94",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -16883,6 +17133,15 @@
       "reason": "The reason the list was built supplies the relevance to put in the copy.",
       "quote": "Abraham: the reason the list was built supplies the relevance, so put it in the copy. [49:04]",
       "where": "Relevance and personalisation, line 211"
+     },
+     {
+      "source": "iZn-AXStCB0",
+      "type": "step-before",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "The order given is to find the right people, then write human-sounding outreach.",
+      "quote": "Order: find the right people, write human-sounding outreach, then send it so it reaches the inbox. [00:13]",
+      "where": "Position, line 13"
      }
     ],
     "cold email copy": [
@@ -17001,6 +17260,15 @@
       "reason": "Personal lines on off-fit leads cut spam reports.",
       "quote": "Reason: no database filters perfectly, and personal lines on off-fit leads cut spam reports. [00:36:32]",
       "where": "Part 3: Claude Code instead of Clay, line 195"
+     },
+     {
+      "source": "iZn-AXStCB0",
+      "type": "step-before",
+      "from": "personalization",
+      "to": "cold email deliverability",
+      "reason": "The outreach is written first and then sent so that it reaches the inbox.",
+      "quote": "Order: find the right people, write human-sounding outreach, then send it so it reaches the inbox. [00:13]",
+      "where": "Position, line 13"
      }
     ],
     "data enrichment": [
@@ -17021,6 +17289,15 @@
       "reason": "Extra company details are gathered to personalise the emails with.",
       "quote": "Method: pull active job postings, then gather extra company details to personalise with. [01:19]",
       "where": "Campaign 1: active job posts, line 33"
+     },
+     {
+      "source": "iZn-AXStCB0",
+      "type": "shapes",
+      "from": "data enrichment",
+      "to": "personalization",
+      "reason": "Enriched profile data is called essential for AI personalisation.",
+      "quote": "Step: fully enrich profiles with job title, company info, location and more, which he calls essential for AI personalisation. [04:12]",
+      "where": "Step 1: build the lead list, line 61"
      }
     ],
     "video in outreach": [
@@ -17082,7 +17359,8 @@
     "26YGlf4IxQE",
     "XKXKCbAcsnA",
     "BGGD08Hponc",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "iZn-AXStCB0"
    ]
   },
   "automated experimentation": {
@@ -18816,6 +19094,24 @@
      "quote": "He says the agency has built systems in many B2B niches, including cybersecurity and marketing agencies. [00:24]",
      "where": "Side topics, line 141",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Instantly",
+     "text": "The speaker says Instantly has let him take part in more than 2 billion cold email sends, spanning upwards of 40,000 businesses. [00:00]",
+     "quote": "Credential: he says Instantly has let him take part in more than 2 billion cold email sends, spanning upwards of 40,000 businesses. [00:00]",
+     "where": "Position, line 12",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He points to another video on the lead gen tools he pays for, narrowed from over 100 tested. [11:17]",
+     "quote": "He points to another video on the lead gen tools he pays for, narrowed from over 100 tested. [11:17]",
+     "where": "Side topics, line 145",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {},
@@ -18857,7 +19153,8 @@
     "jEkDgA8hPmo",
     "BGGD08Hponc",
     "v3DIZLYgGrE",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "iZn-AXStCB0"
    ]
   },
   "data enrichment": {
@@ -19790,6 +20087,24 @@
      "quote": "Run the pre-enrichment check. [10:29]",
      "where": "System 3: outbound, line 129",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "Fully enrich profiles with job title, company info, location and more, which he calls essential for AI personalisation. In the example, enriching the first 25 leads took about a minute and showed data including contact headline, contact summary, company description and company domain. [04:12, 04:40]",
+     "quote": "Step: fully enrich profiles with job title, company info, location and more, which he calls essential for AI personalisation. [04:12]",
+     "where": "Step 1: build the lead list, line 61",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Instantly",
+     "text": "Different enrichment tools supply data that makes the messages more specific. [05:34]",
+     "quote": "Different enrichment tools supply data that makes the messages more specific. [05:34]",
+     "where": "Step 2: write the personalised lines, line 80",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -20018,6 +20333,15 @@
       "reason": "Extra company details are gathered to personalise the emails with.",
       "quote": "Method: pull active job postings, then gather extra company details to personalise with. [01:19]",
       "where": "Campaign 1: active job posts, line 33"
+     },
+     {
+      "source": "iZn-AXStCB0",
+      "type": "shapes",
+      "from": "data enrichment",
+      "to": "personalization",
+      "reason": "Enriched profile data is called essential for AI personalisation.",
+      "quote": "Step: fully enrich profiles with job title, company info, location and more, which he calls essential for AI personalisation. [04:12]",
+      "where": "Step 1: build the lead list, line 61"
      }
     ],
     "automated experimentation": [
@@ -20113,7 +20437,8 @@
     "WJhUygkLl_0",
     "xJBMTwArrWg",
     "jEkDgA8hPmo",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "iZn-AXStCB0"
    ]
   },
   "account research": {
@@ -20842,6 +21167,15 @@
      "quote": "avoiding writing 25 personal emails by hand",
      "where": "Writing at scale with AI, line 112",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Hundreds or thousands of personalised messages now take the time that 10 manual emails did. [02:05, 02:34]",
+     "quote": "Claim: hundreds or thousands of personalised messages now take the time that 10 manual emails did. [02:05], [02:34]",
+     "where": "Why AI-personalised outbound works now, line 37",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -20859,7 +21193,8 @@
    },
    "sources": [
     "N_HAfuyMlpM",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "iZn-AXStCB0"
    ]
   },
   "email verification": {
@@ -21008,6 +21343,15 @@
      "quote": "Each found email is validated between steps, since found does not mean good. [23:07]",
      "where": "Step 3: find work emails with a waterfall, line 145",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Instantly",
+     "text": "Click find emails to get verified addresses, so sends do not bounce. [04:12]",
+     "quote": "Step: click find emails to get verified addresses, so sends do not bounce. [04:12]",
+     "where": "Step 1: build the lead list, line 60",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -21143,7 +21487,8 @@
     "3jIhI-joTMc",
     "rAnJtbvq6xo",
     "WJhUygkLl_0",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "iZn-AXStCB0"
    ]
   },
   "gtm engineering": {
@@ -28276,6 +28621,15 @@
      "quote": "Everett: in his API series on LinkedIn he posted an app that used no Clay data and only monitored an inbound workflow's metadata. [19:00]",
      "where": "Ideas to extend the app, line 172",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Monitor campaign analytics after launch: check which emails get replies, which prompt works and which offer works, then improve. [10:03, 10:25, 11:00]",
+     "quote": "Monitor campaign analytics after launch. [10:03], [10:25]",
+     "where": "Replies and targeting, line 133",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -28351,7 +28705,8 @@
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
     "CdHBkAhQHNc",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "iZn-AXStCB0"
    ]
   },
   "evaluating ai tools": {
@@ -32340,6 +32695,15 @@
      "quote": "Send the whole market one email every 60 days with no follow-up sequence. [11:11]",
      "where": "Step 6: evergreen campaigns, line 115",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Add two follow-ups, two days apart. [10:03]",
+     "quote": "Add two follow-ups, two days apart. [10:03]",
+     "where": "Step 4: campaign and launch, line 109",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -32373,7 +32737,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "CFchTAjnMSQ",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "iZn-AXStCB0"
    ]
   },
   "career development": {
@@ -36213,6 +36578,15 @@
      "quote": "Abraham: large lead gen firms doing $15 to $20 million a year, such as Callbox, Martal Group and CIENCE, do not niche their marketing. [42:51, 43:15]",
      "where": "Advice for agencies, line 257",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "An unpredictable pipeline makes you needy, leads you to discount and makes you take poor-fit clients because you cannot afford to refuse. [01:28]",
+     "quote": "Claim: an unpredictable pipeline makes you needy. [01:28]",
+     "where": "Why the usual channels are getting harder, line 29",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -36246,7 +36620,8 @@
     "qw0xdTtzK1w",
     "BUG4J-NFA9A",
     "i_c2163FBtU",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "iZn-AXStCB0"
    ]
   },
   "winning first clients": {
@@ -37067,6 +37442,15 @@
      "quote": "Three to four weeks of surround sound first: LinkedIn plus CTV, vertical-specific content and outreach to executives, department heads and the buying committee. [00:40:56]",
      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 192",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Paid ads are getting harder: cost per booked meeting keeps rising, there is more competition, consumers are savvier about ads, and ads can burn money if run badly. [00:43]",
+     "quote": "| Paid ads | Cost per booked meeting keeps rising | [00:43] |",
+     "where": "Why the usual channels are getting harder, line 20",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -37094,7 +37478,8 @@
     ]
    },
    "sources": [
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "iZn-AXStCB0"
    ]
   },
   "gifting": {
@@ -37625,6 +38010,15 @@
      "quote": "Bussing: playing the long game with curiosity is the key to lasting success in sales and life. [38:18]",
      "where": "LinkedIn and text, line 191",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Referrals are great when they happen but are not a system, and losing the biggest client exposes that there is no predictable pipeline. [00:43, 01:08]",
+     "quote": "| Referrals | Great when they happen, but not a system | [00:43] |",
+     "where": "Why the usual channels are getting harder, line 24",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -37653,7 +38047,8 @@
    },
    "sources": [
     "J4snZzT7HzY",
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "iZn-AXStCB0"
    ]
   },
   "video in outreach": {
@@ -38212,6 +38607,15 @@
      "quote": "Outbound lets you take control of your own results. [00:17:43]",
      "where": "Why still do outbound, line 91",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Paid ads, referrals, content and cold email are all getting harder at once for service businesses. [00:43]",
+     "quote": "Claim: paid ads, referrals, content and cold email are all getting harder at once for service businesses. [00:43]",
+     "where": "Why the usual channels are getting harder, line 16",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -38240,7 +38644,8 @@
    },
    "sources": [
     "hpp8e7NZsDY",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "iZn-AXStCB0"
    ]
   },
   "inbound lead capture and routing": {
@@ -39937,6 +40342,15 @@
      "quote": "Everett: for live demos, hide attendee emails and company names. [12:45, 13:07]",
      "where": "Side topics, line 193",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Content takes 6 to 12 months to compound into pipeline. [01:08]",
+     "quote": "| Content | Takes 6 to 12 months to compound into pipeline | [01:08] |",
+     "where": "Why the usual channels are getting harder, line 26",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -39954,7 +40368,8 @@
    },
    "sources": [
     "i_c2163FBtU",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "iZn-AXStCB0"
    ]
   },
   "outbound channel fit": {
@@ -40755,6 +41170,15 @@
      "quote": "Old: scrape leads, write AI first lines, send a generic magnet, hope for 1% to 2% replies. [24:46]",
      "where": "Old and new playbook, line 160",
      "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Free value is meant to build reciprocity; keep the list very specific so free deliverables go only to ideal customers. [09:36]",
+     "quote": "The free value is meant to build reciprocity. [09:36]",
+     "where": "Replies and targeting, line 128",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {
@@ -40793,7 +41217,8 @@
     ]
    },
    "sources": [
-    "26YGlf4IxQE"
+    "26YGlf4IxQE",
+    "iZn-AXStCB0"
    ]
   },
   "outbound programme design": {
@@ -40865,11 +41290,39 @@
      "quote": "Sales math: work back from quota (example $1 million) to deals, intro calls and outbound activities. [00:19:42, 00:20:12]",
      "where": "Strategy contents, line 112",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Work in this order: find the right people, write human-sounding outreach, then send it so it reaches the inbox. [00:13]",
+     "quote": "Order: find the right people, write human-sounding outreach, then send it so it reaches the inbox. [00:13]",
+     "where": "Position, line 13",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Run outbound repeatedly and consistently. What usually kills it is not technical but treating it as a one-off campaign and quitting after a few replies; campaign improvements compound, and it only fails if you stop working on it. [10:42, 11:00, 11:17]",
+     "quote": "Claim: what usually kills it is not technical but treating outbound as a one-off campaign and quitting after a few replies. [10:42]",
+     "where": "Running it as a system, line 136",
+     "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "No reply rate is guaranteed; what outbound gives is control over pipeline and how many meetings you aim to generate. [11:00, 11:17]",
+     "quote": "No reply rate is guaranteed. [11:00]",
+     "where": "Running it as a system, line 139",
+     "source": "iZn-AXStCB0"
     }
    ],
    "related": {},
    "sources": [
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "iZn-AXStCB0"
    ]
   },
   "buyer behaviour and sales climate": {
