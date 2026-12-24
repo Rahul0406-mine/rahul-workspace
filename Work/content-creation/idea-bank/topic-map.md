@@ -136,7 +136,7 @@ Also called: selling through videos
 
 ## Speaker background
 
-Sources: 43
+Sources: 44
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -293,6 +293,9 @@ Also called: guest background, who is speaking
 - claim (unknown): Rob Sobers, interviewed by Dave says: Sobers is Varonis's CMO (15 years there), so his Varonis examples describe his own company and work. [01:57] [pGqypiAg7vE; Side topics, line 215]
 - claim (unknown): Sam Gong says: Sam Gong is SVP of Marketing at WorkSpan and says on air that he would love to sell to Snowflake. [00:00, 04:30] [oLlOx0lanhk; Position, line 11]
 - claim (explanation): Amos Bar Joseph says: Swan is Amos's third company, and having built two companies gave him the courage to drop the old playbook and design from scratch. [00:11:22, 00:35:08] [qlQKWvuLSU0; Why build lean, line 38]
+- claim (result): Chris Lee says: Lee was employee 11, before revenue, at Granular, an Andreessen Horowitz-backed farm software company (mainly financial software) serving farmers who ran multimillion-dollar businesses in spreadsheets. Granular reached $35M revenue and was bought for $300M, and he then worked for DuPont. [01:41, 03:03] [KGLfaDQWqKk; Lee's path to Deel, line 34]
+- example: Around 2014 to 2015 Lee picked agriculture by listing old-school industries software had yet to disrupt, with Procore, which built a billion-dollar company on construction software, as his reference case. [02:04, 02:33] [KGLfaDQWqKk; Lee's path to Deel, line 36]
+- claim (opinion): Chris Lee says: Lee's tech-enabled recruiting firm, started in January 2020, failed when the pandemic froze hiring. He would not do recruiting again, partly because it depends on LinkedIn, which cannot be scraped. [05:39, 06:08, 06:33] [KGLfaDQWqKk; Lee's path to Deel, line 46]
 
 ## AI assistants in outbound
 
@@ -2797,99 +2800,9 @@ Items:
 - claim (product): Matt Lucero says: In the Clay waterfall each found email is validated between steps, since found does not mean good. The validation provider can be switched, for example to ListMint. [23:07] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 145]
 - claim (advice): Austin Schneider says: Click find emails to get verified addresses, so sends do not bounce. [04:12] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 1: build the lead list, line 60]
 
-## Email warm-up
-
-Sources: 11
-Also called: inbox warming
-
-Links:
-- shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
-- shapes: Cold email deliverability. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- shapes: Cold email deliverability. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
-- shapes: Cold email deliverability. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
-- link not explained: Email sequencers. [xmaYkKmE0aM]
-- is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- comes after: Sending infrastructure. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
-- is shaped by: Sending infrastructure. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
-- is part of: Sending infrastructure. Alan counts warm-up emails inside the daily safe sending volume. [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
-- is part of: Sending infrastructure. Warm-up length is listed as one of the things infrastructure covers. [hpp8e7NZsDY; Part 1: email infrastructure, line 24]
-- is part of: Sending infrastructure. Warm-up of 2 to 4 weeks is listed as part of the sending setup. [RcTjoLcUtgw; Step 2: sending infrastructure, line 117]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- claim (advice): Jayden Leilua says: Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47] [xLgUmmygR2I; Step 2: warm-up, line 34]
-- claim (product): Christian Bonnier, Daniel says: Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 47]
-- claim (advice): Tim Yakubson says: Switch on the Start warmup toggle on each mailbox in Apollo; for mailboxes never warmed before, choose Apollo's automated warm-up option, which he calls critical, then after clicking Continue fill in personal and inbox details to start warm-up. [07:22, 07:26, 07:35, 07:41, 08:10, 08:16, 08:20] [9ZgJyU9OCx0; Part 1: email deliverability, line 49]
-- claim (explanation): Tim Yakubson says: Warm-up trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox; its purpose is to build sender reputation before real outreach starts. [07:48, 07:56, 08:03, 08:08] [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- claim (advice): Tim Yakubson says: When the deliverability column reaches 100%, switch the mailbox toggle to inbox ramp up, the point where cold outreach can begin. [08:26, 08:28, 08:35, 08:39, 08:41] [9ZgJyU9OCx0; Part 1: email deliverability, line 55]
-- claim (advice): Tim Yakubson says: Start ramp up at 10 emails per day per inbox, up to 2 per hour. [08:52, 08:56, 08:59] [9ZgJyU9OCx0; Part 1: email deliverability, line 57]
-- claim (advice): Tim Yakubson says: Warm inboxes for at least 2 weeks before sending cold email. [10:04, 10:05] [9ZgJyU9OCx0; Part 1: email deliverability, line 63]
-- claim (advice): Austin Schneider says: Warm up new email accounts before sending; do not start the day after buying. Warm-up builds sender reputation so mail lands in the inbox. [03:46, 03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 54]
-- claim (product): Austin Schneider says: Instantly runs warm-up automatically to keep sender reputation high and does the rest of the technical email setup for you. [04:55, 05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 67]
-- claim (product): Austin Schneider says: You can connect existing email accounts to Instantly and it warms them up, or you can buy pre-warmed email accounts in Instantly. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 72]
-- claim (advice): Austin Schneider says: Allow two weeks of warm-up and wait for a 100 percent health score before sending. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 74]
-- claim (advice): Jayden Leilua says: Warm-up settings: a Google inbox has a daily warm-up limit of 25, starts at 5 a day and rises by 3 a day; an Outlook inbox has a daily limit of 6, starts at 6 and has no daily increase. [00:12:36, 00:12:58] [hpp8e7NZsDY; Warm-up, line 96]
-- claim (product): Jayden Leilua says: Plus Vibe can select all accounts and enable warm-up in bulk with tailored settings; he recommends it and links it. [00:12:58] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Warm-up, line 100]
-- claim (advice): Jayden Leilua says: Warm up for two weeks before sending a single email, to build domain reputation. [00:13:28, 00:15:28] [hpp8e7NZsDY; Warm-up, line 101]
-- claim (explanation): Patrick Spychalski says: A failed inbox cannot just be replaced, because new ones need two weeks of warm-up. [46:17] [3jIhI-joTMc; Deliverability, line 274]
-- claim (advice): Nick Abraham says: A two-week warm-up is standard. [18:41] [WJhUygkLl_0; Sending infrastructure, line 102]
-- claim (advice): Austin Schneider says: Warm up the domains with Instantly's warm-up feature. [08:15, 08:43] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 3: sending setup, line 102]
-- claim (advice): Jordan Platten says: Never skip warm-up: 2 weeks minimum, up to 4, with the sending tool simulating healthy activity by sending and replying to emails. One example domain shows 55 warm-up emails in seven days, none in spam, 100% reaching the inbox. [12:59, 13:25] [RcTjoLcUtgw; Step 2: sending infrastructure, line 117]
-
-## Ideal customer profile
-
-Sources: 11
-Also called: ICP, ICP definition
-
-Links:
-- includes: Buying signals. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
-- shapes: Cold email copy. The goal is to know which copy elements to use for a given role and industry. [Vo9VUnzYqpw; Plans in progress (his), line 28]
-- is done with: CRM and pipeline management. Past closed-won deals in the CRM are used to shape the ICP. [3jIhI-joTMc; 1. ICP definition, line 90]
-- shapes: Data enrichment. The lead database compares which vendor has the most valid data for each ideal customer. [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
-- comes before: List building. The target (TAM, ICP or segments) is decided before opening any tool to build the list. [J04_XStLzP0; Strategy before scraping, line 44]
-- shapes: List building. Lookalike lists should start from proven best clients rather than an assumed ideal customer profile. [BUG4J-NFA9A; Method, line 102]
-- is done with: Managing AI agents. An ICP analyst agent is hired to work on the ICP. [-dwof7n7ELE; Worked example: an ICP analyst agent, line 104]
-- is part of: Market segmentation. The ideal customer profile is one of the segments. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 126]
-- is done with: Offer testing. With too few deals, messaging is tested on different ICPs. [3jIhI-joTMc; 1. ICP definition, line 97]
-
-Items:
-- claim (explanation): Jai Toor says: ICP enrichment and scoring is an example of logic spread across tools: outbound, inbound qualification, the CRM and the founder each define the ICP differently. Everyone thinks they mean the same customer, but the ICP rules differ. [02:41, 03:05] [dvSdi86fa9A; Problem: logic spread across tools, line 46]
-- claim (advice): Jai Toor says: Better to have one shared ICP system, or at least one place to see changes across systems, with the core rules in one place while segment or vertical adjustments are still allowed. [03:05, 03:33] [dvSdi86fa9A; Problem: logic spread across tools, line 49]
-- claim (explanation): Jai Toor says: The core ICP rule questions are what makes a good fit, what disqualifies and which signals count, and they are mostly qualitative and unstructured. [03:33, 03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 51]
-- claim (advice): Jai Toor says: Ask the agent to iterate until it recreates your wins and losses as an ICP definition. [05:46] [dvSdi86fa9A; Coding agents, line 86]
-- claim (advice): Jai Toor says: Ask the agent to send borderline accounts to you for feedback, which yields the ICP rules. [05:46, 06:14] [dvSdi86fa9A; Coding agents, line 87]
-- claim (explanation): Jai Toor says: You can declare any ICP, but reality may contradict it: a customer named HIPAA-compliant customers as their best fit, but the data showed lower win rates, longer sales cycles and lower ACVs for that group. He asked whether they really wanted HIPAA-compliant companies as the ICP, since more opportunity sat elsewhere. [09:11, 09:41] [dvSdi86fa9A; Signal audit, line 122]
-- claim (explanation): Taylor Haren says: Clients are sometimes confused when a reply comes from someone outside the ideal customer, because the person's other job is the fit [09:41, 10:11] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 101]
-- claim (explanation): Jayden Leilua says: The ideal customer profile is one of the market segments. Example profile: 10 to 50 employees, a set revenue, fashion and apparel. [00:16:48, 00:17:12] [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 126]
-- claim (advice): Matt Lucero says: Defining the terms TAM, ICP and segment before scraping makes scraping more efficient and avoids targeting the wrong people. [01:06] [J04_XStLzP0; Terms, line 20]
-- claim (explanation): Matt Lucero says: Total addressable market (TAM) is everyone able to buy the product or service, the biggest possible slice to reach. A private equity firm buying companies could define it as US companies or US business owners, leaving out anyone with no business or outside the buyer's geography. [01:35, 02:04] [J04_XStLzP0; Terms, line 24]
-- claim (explanation): Matt Lucero says: The ideal client profile (ICP) is the part of the TAM that is the best fit or most wanted, such as US manufacturers with at least $5 million yearly revenue. It can be narrowed to owner-operators or second-generation owners, and not every reachable title (CFO, COO) is one of the ideal people to contact. [02:04, 02:34, 03:03] [J04_XStLzP0; Terms, line 25]
-- example: The build includes ideal customer profile and scoring files for finding contacts. [05:33] [CdHBkAhQHNc; Step 3: what was built, line 76]
-- claim (opinion): Patrick Spychalski says: Clients from seed stage to enterprise often define the ICP by executive guesswork, which today's data and LLMs make unnecessary. [13:25, 13:54] [3jIhI-joTMc; 1. ICP definition, line 84]
-- example: Hypothetical: Chobani launches B2B SaaS and 90% of inbound forms come from pre-seed to Series A companies, with mid-market about 5% and enterprise 1% to 5%. Series A customers stay only three to four months while enterprise customers stay five years on average, so enterprise is the better ICP despite low volume. [14:24, 14:51, 15:20] [3jIhI-joTMc; 1. ICP definition, line 86]
-- claim (method): Patrick Spychalski says: Use past closed-won deals from the CRM to shape the ICP: feed all deal information to an LLM and ask which attributes predict longer retention. [15:49, 16:18] [3jIhI-joTMc; 1. ICP definition, line 90]
-- claim (advice): Patrick Spychalski says: For ICP analysis, about 100 closed-won deals is more than enough for significance (his slide shows 500). Use deals that have run their course or run for a long time. [15:49, 16:18] [3jIhI-joTMc; 1. ICP definition, line 91]
-- claim (advice): Patrick Spychalski says: LLM analysis of past deals needs CRM data that is clean, fairly current and accurate. [16:18, 16:48] [3jIhI-joTMc; 1. ICP definition, line 95]
-- claim (opinion): Patrick Spychalski says: LLM analysis of past deals is quick, cheap to do in-house and needs no agency, and usually surfaces findings that intuition or an analyst might miss. Many clients had not tried it for ICP work. [16:18, 16:48, 17:39] [3jIhI-joTMc; 1. ICP definition, line 94]
-- example: Hire an ICP analyst agent, because today the ICP sits in about five spreadsheets and Google Docs and keeps changing, and learning why customers buy or leave means hearing thousands of calls. [22:33, 22:58, 23:26] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 102]
-- example: The ICP analyst agent reports to the VP of Marketing or the CRO and outputs a quarterly ICP analysis. The team stops the yearly ICP debate from memory and arguing from the last closed deal. [23:26] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 105]
-- example: The job profile goes into Claude with little extra prompting, on top of correct data. The demo result shown on screen came from a single prompt using this method. [23:55, 24:10, 24:29] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 108]
-- example: The demo gave five defining customer traits, of which only some can be made out: B2B SaaS, a size range of 1 to 100 million (measure not clear), HubSpot as the main CRM, and selling into the US and Canada. [24:29] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 110]
-- example: The demo gave a combined ICP view with ACV range, close rate, the category the ICP sits in, and reasons for buying taken from calls on all deals closed in the last two quarters. [24:29, 24:55] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 115]
-- example: The demo listed customer pain points: CRM data integrity, channel attribution and reporting limits. [24:55, 25:16] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 120]
-- example: The demo listed buying triggers: a VP of RevOps is hired or promoted, and preparing QBRs takes a lot of manual work. [25:16] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 123]
-- example: The demo showed the spread of customers by company size and by geography, and performance by channel. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 125]
-- example: The demo gave targeting recommendations and what each function should do to improve. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 128]
-- example: The demo estimated that following the plan adds about 100 thousand (captions unclear on the measure) and cuts churn by 45 thousand. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 130]
-- claim (explanation): Nick Abraham says: Many founders do not know their ideal customer or what keeps that customer up at night. Weak lead gen usually comes from no product-market fit, or from not knowing the customer well enough to write compelling messages. [32:23, 32:52, 33:21] [WJhUygkLl_0; Segment and strategy, line 84]
-- claim (method): Jordan Platten says: Start the lead list by defining the ideal customer: industry, revenue, employees, geography and tech signals. [08:40, 09:09] [RcTjoLcUtgw; The waterfall (total list down to verified list), line 75]
-- claim (product): Amos Bar Joseph says: Swan's opinions suit small AI-native startups pushing to do more with agents, and Series A to C companies with an unfinished AI go-to-market shift that were not built on AI-native foundations. Amos says Swan does not understand large complex enterprises well enough and doubts it would fit an Uber or a Deloitte. [00:03:45, 00:04:30, 00:16:13, 00:16:45, 00:58:45, 00:59:06] Sells: Swan (own-offer). [qlQKWvuLSU0; Customers and fit, line 58]
-
 ## Career development
 
-Sources: 10
+Sources: 11
 Also called: career path, career switching, moving into a new role, skill building, GTM communities, GTM courses, creators to follow
 
 Links:
@@ -3027,6 +2940,153 @@ Items:
 - claim (product): Amos Bar Joseph says: Jared runs GTM Engineer School, which sells an eight-week live cohort with two live hours a week. Its stack is built on Claude, with access to Clay, Octave, Swan and Sumble, students get Swan access for a few months, it ends in a capstone project supported by practitioners, and registration for cohort five was due to close on Monday 28 September. [00:13:43, 00:15:25, 00:15:45, 01:01:09, 01:01:39] Sells: GTM Engineer School (own-offer). [qlQKWvuLSU0; Side topics, line 231]
 - claim (product): Amos Bar Joseph says: A webinar with Anthony Goldbloom of Sumble on prioritising and scoring was set for the next day (name not checked), and a context engineering session with Zach of Octave and Sam was set for Thursday (name not checked). [00:14:09, 00:14:39, 00:15:00] Sells: GTM Engineer School (own-offer). [qlQKWvuLSU0; Side topics, line 236]
 - claim (opinion): Amos Bar Joseph says: Jared recalls Guillaume Cabane (name not checked) as far ahead of others, names Yash of Clay as another standout guest (name not checked), and names Josh Woodfield (name not checked) as a practitioner who knows the pitfalls, the failed projects and where to start for quick value. [00:07:00, 00:07:30, 00:08:00] [qlQKWvuLSU0; Side topics, line 238]
+- claim (advice): Chris Lee says: Read widely instead of relying on trial and error, the slowest way for a new rep to learn, or expecting your manager to teach you, also slow; a book gives years of one expert's study. Lee studied finance and investing, then read every sales book he could, later leadership and culture, and says this let him rise fast, to being maybe 10 years younger than most heads of sales. [53:04, 53:34, 54:02, 54:31, 55:00, 55:29] [KGLfaDQWqKk; Systems thinking for sales, line 166]
+
+## Email warm-up
+
+Sources: 11
+Also called: inbox warming
+
+Links:
+- shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
+- shapes: Cold email deliverability. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- shapes: Cold email deliverability. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
+- shapes: Cold email deliverability. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
+- link not explained: Email sequencers. [xmaYkKmE0aM]
+- is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- comes after: Sending infrastructure. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
+- is shaped by: Sending infrastructure. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
+- is part of: Sending infrastructure. Alan counts warm-up emails inside the daily safe sending volume. [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
+- is part of: Sending infrastructure. Warm-up length is listed as one of the things infrastructure covers. [hpp8e7NZsDY; Part 1: email infrastructure, line 24]
+- is part of: Sending infrastructure. Warm-up of 2 to 4 weeks is listed as part of the sending setup. [RcTjoLcUtgw; Step 2: sending infrastructure, line 117]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- claim (advice): Jayden Leilua says: Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47] [xLgUmmygR2I; Step 2: warm-up, line 34]
+- claim (product): Christian Bonnier, Daniel says: Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 47]
+- claim (advice): Tim Yakubson says: Switch on the Start warmup toggle on each mailbox in Apollo; for mailboxes never warmed before, choose Apollo's automated warm-up option, which he calls critical, then after clicking Continue fill in personal and inbox details to start warm-up. [07:22, 07:26, 07:35, 07:41, 08:10, 08:16, 08:20] [9ZgJyU9OCx0; Part 1: email deliverability, line 49]
+- claim (explanation): Tim Yakubson says: Warm-up trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox; its purpose is to build sender reputation before real outreach starts. [07:48, 07:56, 08:03, 08:08] [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- claim (advice): Tim Yakubson says: When the deliverability column reaches 100%, switch the mailbox toggle to inbox ramp up, the point where cold outreach can begin. [08:26, 08:28, 08:35, 08:39, 08:41] [9ZgJyU9OCx0; Part 1: email deliverability, line 55]
+- claim (advice): Tim Yakubson says: Start ramp up at 10 emails per day per inbox, up to 2 per hour. [08:52, 08:56, 08:59] [9ZgJyU9OCx0; Part 1: email deliverability, line 57]
+- claim (advice): Tim Yakubson says: Warm inboxes for at least 2 weeks before sending cold email. [10:04, 10:05] [9ZgJyU9OCx0; Part 1: email deliverability, line 63]
+- claim (advice): Austin Schneider says: Warm up new email accounts before sending; do not start the day after buying. Warm-up builds sender reputation so mail lands in the inbox. [03:46, 03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 54]
+- claim (product): Austin Schneider says: Instantly runs warm-up automatically to keep sender reputation high and does the rest of the technical email setup for you. [04:55, 05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 67]
+- claim (product): Austin Schneider says: You can connect existing email accounts to Instantly and it warms them up, or you can buy pre-warmed email accounts in Instantly. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 72]
+- claim (advice): Austin Schneider says: Allow two weeks of warm-up and wait for a 100 percent health score before sending. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 74]
+- claim (advice): Jayden Leilua says: Warm-up settings: a Google inbox has a daily warm-up limit of 25, starts at 5 a day and rises by 3 a day; an Outlook inbox has a daily limit of 6, starts at 6 and has no daily increase. [00:12:36, 00:12:58] [hpp8e7NZsDY; Warm-up, line 96]
+- claim (product): Jayden Leilua says: Plus Vibe can select all accounts and enable warm-up in bulk with tailored settings; he recommends it and links it. [00:12:58] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Warm-up, line 100]
+- claim (advice): Jayden Leilua says: Warm up for two weeks before sending a single email, to build domain reputation. [00:13:28, 00:15:28] [hpp8e7NZsDY; Warm-up, line 101]
+- claim (explanation): Patrick Spychalski says: A failed inbox cannot just be replaced, because new ones need two weeks of warm-up. [46:17] [3jIhI-joTMc; Deliverability, line 274]
+- claim (advice): Nick Abraham says: A two-week warm-up is standard. [18:41] [WJhUygkLl_0; Sending infrastructure, line 102]
+- claim (advice): Austin Schneider says: Warm up the domains with Instantly's warm-up feature. [08:15, 08:43] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 3: sending setup, line 102]
+- claim (advice): Jordan Platten says: Never skip warm-up: 2 weeks minimum, up to 4, with the sending tool simulating healthy activity by sending and replying to emails. One example domain shows 55 warm-up emails in seven days, none in spam, 100% reaching the inbox. [12:59, 13:25] [RcTjoLcUtgw; Step 2: sending infrastructure, line 117]
+
+## Ideal customer profile
+
+Sources: 11
+Also called: ICP, ICP definition
+
+Links:
+- includes: Buying signals. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
+- shapes: Cold email copy. The goal is to know which copy elements to use for a given role and industry. [Vo9VUnzYqpw; Plans in progress (his), line 28]
+- is done with: CRM and pipeline management. Past closed-won deals in the CRM are used to shape the ICP. [3jIhI-joTMc; 1. ICP definition, line 90]
+- shapes: Data enrichment. The lead database compares which vendor has the most valid data for each ideal customer. [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
+- comes before: List building. The target (TAM, ICP or segments) is decided before opening any tool to build the list. [J04_XStLzP0; Strategy before scraping, line 44]
+- shapes: List building. Lookalike lists should start from proven best clients rather than an assumed ideal customer profile. [BUG4J-NFA9A; Method, line 102]
+- is done with: Managing AI agents. An ICP analyst agent is hired to work on the ICP. [-dwof7n7ELE; Worked example: an ICP analyst agent, line 104]
+- is part of: Market segmentation. The ideal customer profile is one of the segments. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 126]
+- is done with: Offer testing. With too few deals, messaging is tested on different ICPs. [3jIhI-joTMc; 1. ICP definition, line 97]
+
+Items:
+- claim (explanation): Jai Toor says: ICP enrichment and scoring is an example of logic spread across tools: outbound, inbound qualification, the CRM and the founder each define the ICP differently. Everyone thinks they mean the same customer, but the ICP rules differ. [02:41, 03:05] [dvSdi86fa9A; Problem: logic spread across tools, line 46]
+- claim (advice): Jai Toor says: Better to have one shared ICP system, or at least one place to see changes across systems, with the core rules in one place while segment or vertical adjustments are still allowed. [03:05, 03:33] [dvSdi86fa9A; Problem: logic spread across tools, line 49]
+- claim (explanation): Jai Toor says: The core ICP rule questions are what makes a good fit, what disqualifies and which signals count, and they are mostly qualitative and unstructured. [03:33, 03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 51]
+- claim (advice): Jai Toor says: Ask the agent to iterate until it recreates your wins and losses as an ICP definition. [05:46] [dvSdi86fa9A; Coding agents, line 86]
+- claim (advice): Jai Toor says: Ask the agent to send borderline accounts to you for feedback, which yields the ICP rules. [05:46, 06:14] [dvSdi86fa9A; Coding agents, line 87]
+- claim (explanation): Jai Toor says: You can declare any ICP, but reality may contradict it: a customer named HIPAA-compliant customers as their best fit, but the data showed lower win rates, longer sales cycles and lower ACVs for that group. He asked whether they really wanted HIPAA-compliant companies as the ICP, since more opportunity sat elsewhere. [09:11, 09:41] [dvSdi86fa9A; Signal audit, line 122]
+- claim (explanation): Taylor Haren says: Clients are sometimes confused when a reply comes from someone outside the ideal customer, because the person's other job is the fit [09:41, 10:11] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 101]
+- claim (explanation): Jayden Leilua says: The ideal customer profile is one of the market segments. Example profile: 10 to 50 employees, a set revenue, fashion and apparel. [00:16:48, 00:17:12] [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 126]
+- claim (advice): Matt Lucero says: Defining the terms TAM, ICP and segment before scraping makes scraping more efficient and avoids targeting the wrong people. [01:06] [J04_XStLzP0; Terms, line 20]
+- claim (explanation): Matt Lucero says: Total addressable market (TAM) is everyone able to buy the product or service, the biggest possible slice to reach. A private equity firm buying companies could define it as US companies or US business owners, leaving out anyone with no business or outside the buyer's geography. [01:35, 02:04] [J04_XStLzP0; Terms, line 24]
+- claim (explanation): Matt Lucero says: The ideal client profile (ICP) is the part of the TAM that is the best fit or most wanted, such as US manufacturers with at least $5 million yearly revenue. It can be narrowed to owner-operators or second-generation owners, and not every reachable title (CFO, COO) is one of the ideal people to contact. [02:04, 02:34, 03:03] [J04_XStLzP0; Terms, line 25]
+- example: The build includes ideal customer profile and scoring files for finding contacts. [05:33] [CdHBkAhQHNc; Step 3: what was built, line 76]
+- claim (opinion): Patrick Spychalski says: Clients from seed stage to enterprise often define the ICP by executive guesswork, which today's data and LLMs make unnecessary. [13:25, 13:54] [3jIhI-joTMc; 1. ICP definition, line 84]
+- example: Hypothetical: Chobani launches B2B SaaS and 90% of inbound forms come from pre-seed to Series A companies, with mid-market about 5% and enterprise 1% to 5%. Series A customers stay only three to four months while enterprise customers stay five years on average, so enterprise is the better ICP despite low volume. [14:24, 14:51, 15:20] [3jIhI-joTMc; 1. ICP definition, line 86]
+- claim (method): Patrick Spychalski says: Use past closed-won deals from the CRM to shape the ICP: feed all deal information to an LLM and ask which attributes predict longer retention. [15:49, 16:18] [3jIhI-joTMc; 1. ICP definition, line 90]
+- claim (advice): Patrick Spychalski says: For ICP analysis, about 100 closed-won deals is more than enough for significance (his slide shows 500). Use deals that have run their course or run for a long time. [15:49, 16:18] [3jIhI-joTMc; 1. ICP definition, line 91]
+- claim (advice): Patrick Spychalski says: LLM analysis of past deals needs CRM data that is clean, fairly current and accurate. [16:18, 16:48] [3jIhI-joTMc; 1. ICP definition, line 95]
+- claim (opinion): Patrick Spychalski says: LLM analysis of past deals is quick, cheap to do in-house and needs no agency, and usually surfaces findings that intuition or an analyst might miss. Many clients had not tried it for ICP work. [16:18, 16:48, 17:39] [3jIhI-joTMc; 1. ICP definition, line 94]
+- example: Hire an ICP analyst agent, because today the ICP sits in about five spreadsheets and Google Docs and keeps changing, and learning why customers buy or leave means hearing thousands of calls. [22:33, 22:58, 23:26] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 102]
+- example: The ICP analyst agent reports to the VP of Marketing or the CRO and outputs a quarterly ICP analysis. The team stops the yearly ICP debate from memory and arguing from the last closed deal. [23:26] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 105]
+- example: The job profile goes into Claude with little extra prompting, on top of correct data. The demo result shown on screen came from a single prompt using this method. [23:55, 24:10, 24:29] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 108]
+- example: The demo gave five defining customer traits, of which only some can be made out: B2B SaaS, a size range of 1 to 100 million (measure not clear), HubSpot as the main CRM, and selling into the US and Canada. [24:29] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 110]
+- example: The demo gave a combined ICP view with ACV range, close rate, the category the ICP sits in, and reasons for buying taken from calls on all deals closed in the last two quarters. [24:29, 24:55] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 115]
+- example: The demo listed customer pain points: CRM data integrity, channel attribution and reporting limits. [24:55, 25:16] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 120]
+- example: The demo listed buying triggers: a VP of RevOps is hired or promoted, and preparing QBRs takes a lot of manual work. [25:16] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 123]
+- example: The demo showed the spread of customers by company size and by geography, and performance by channel. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 125]
+- example: The demo gave targeting recommendations and what each function should do to improve. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 128]
+- example: The demo estimated that following the plan adds about 100 thousand (captions unclear on the measure) and cuts churn by 45 thousand. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 130]
+- claim (explanation): Nick Abraham says: Many founders do not know their ideal customer or what keeps that customer up at night. Weak lead gen usually comes from no product-market fit, or from not knowing the customer well enough to write compelling messages. [32:23, 32:52, 33:21] [WJhUygkLl_0; Segment and strategy, line 84]
+- claim (method): Jordan Platten says: Start the lead list by defining the ideal customer: industry, revenue, employees, geography and tech signals. [08:40, 09:09] [RcTjoLcUtgw; The waterfall (total list down to verified list), line 75]
+- claim (product): Amos Bar Joseph says: Swan's opinions suit small AI-native startups pushing to do more with agents, and Series A to C companies with an unfinished AI go-to-market shift that were not built on AI-native foundations. Amos says Swan does not understand large complex enterprises well enough and doubts it would fit an Uber or a Deloitte. [00:03:45, 00:04:30, 00:16:13, 00:16:45, 00:58:45, 00:59:06] Sells: Swan (own-offer). [qlQKWvuLSU0; Customers and fit, line 58]
+
+## AI adoption
+
+Sources: 10
+Also called: AI power users, how people use AI, what is an agent, AI transformation, AI-native teams
+
+Links:
+- link not explained: Lean AI-native company design. [qlQKWvuLSU0]
+
+Items:
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
+- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
+- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
+- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
+- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
+- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
+- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
+- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
+- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
+- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
+- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
+- claim (prediction): Crissy and Charlie says: AI is an incredible tool that will greatly improve what go-to-market teams can do and will open up things that were never possible before. [03:11, 04:09] [vguSh8vN00Y; Headcount, line 31]
+- claim (advice): Crissy and Charlie says: Some AI use cases do save much time, unlock value and cut people hours, so start with those with the most value and time saved and the least babysitting. Be careful with high-value, time-saving ones needing heavy babysitting, such as a home-built CRM; a value against babysitting matrix could probably be built. [09:40, 10:10, 10:38] [vguSh8vN00Y; Expectations and choosing use cases, line 73]
+- claim (explanation): Crissy and Charlie says: Level two of his maturity framework is a human working through a process with AI help, here Claude Code. [14:54] Sells: CS2 (own-offer). [vguSh8vN00Y; Which to use, line 101]
+- claim (advice): Crissy and Charlie says: Marketers should start from a clear goal for what they are building. [18:07] [vguSh8vN00Y; Which to use, line 111]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: If you cannot tell a computer what to do, you miss the value being created. [01:52] [xJBMTwArrWg; Clay's history, line 52]
+- claim (opinion): Rob Sobers, interviewed by Dave says: Gabby of Customer.io (name not checked) says the more work goes to AI, the harder original expression seems to keep. [42:38, 42:59] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 173]
+- claim (advice): Rob Sobers, interviewed by Dave says: Do not bring a meeting what Claude said; bring what you think. [42:59] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 174]
+- claim (opinion): Rob Sobers, interviewed by Dave says: Claude is a good thinking partner, but the human mind still matters a lot. [44:22] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 180]
+- claim (advice): Rob Sobers, interviewed by Dave says: Claude gives middle-of-the-road ideas, so build a culture that makes room for weird ones. [44:49] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 182]
+- claim (unknown): Rob Sobers, interviewed by Dave says: CMOs and marketing leaders most often ask how to do AI transformation when the team has no time to train. [50:22] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 201]
+- claim (advice): Rob Sobers, interviewed by Dave says: Leaders have to make time for people to learn AI; Sobers agrees with an article warning that "too busy to learn AI" is a fast route to getting a team fired. [50:48, 51:13] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 202]
+- claim (advice): Rob Sobers, interviewed by Dave says: Start bottom-up with access so everyone can tinker, and give people very good tools before asking for efficiency gains. [50:48, 51:13] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 204]
+- claim (advice): Rob Sobers, interviewed by Dave says: Get people talking to each other about what they build: a Friday AI show-and-share lets people demo skills and apps, post them and reuse each other's. [51:13, 51:43] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 206]
+- claim (method): Rob Sobers, interviewed by Dave says: The unsolved step is moving from personal tools to company-wide standard workflows. Sobers's answer is an applied AI team of software engineers inside marketing that scales the best ideas, so domain experts build version one without spending much extra time on GitHub, deployment or training others; he does not know if it will work, but so far it is going well. [51:43, 52:11] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 208]
+- claim (method): Sam Gong says: The aim at WorkSpan has been to speed up AI use across the whole team, with an unlock that moves the whole go-to-market org together, beyond prospecting or any single use case. [00:00, 00:28, 00:43] [oLlOx0lanhk; Position, line 12]
+- example: Gong spent two years experimenting with many tools: he built flows in n8n and tools in Clay, did a lot with Claude projects, and also went down the route of OpenAI agents. [00:00, 00:28] [oLlOx0lanhk; What was tried first, line 27]
+- claim (explanation): Amos Bar Joseph says: For more mature companies the hardest complexity is human process, more than systems or data: a 200-person company has more stakeholders, cross-department processes and differing governance. Shifting from processes built for humans doing most work to humans doing only the strategic work involves a lot of friction. [00:16:45, 00:17:13, 00:17:42] [qlQKWvuLSU0; Customers and fit, line 61]
+- claim (advice): Amos Bar Joseph says: Successful companies redesign the process instead of bolting on an LLM call for research, and starting from the redesign gets better results much faster. [00:18:07] [qlQKWvuLSU0; Customers and fit, line 65]
+- claim (opinion): Amos Bar Joseph says: Go-to-market users have become much more sophisticated in the last couple of years. [00:26:48, 00:27:18] [qlQKWvuLSU0; AI product onboarding, line 99]
+- claim (opinion): Chris Lee says: Using AI to give accounts a richer experience runs against the trend of using AI to cut human contact from sales. [45:10, 45:32] [KGLfaDQWqKk; Five-star sales experience, line 163]
+- claim (method): Chris Lee says: Lee feels he wasted countless hours fiddling with AI tools and building weak internal products, and went back to reading on first principles and systems thinking. [55:59, 57:24] [KGLfaDQWqKk; Systems thinking for sales, line 172]
 
 ## Follow-up strategy
 
@@ -3169,60 +3229,6 @@ Items:
 - claim (opinion): Rob Sobers, interviewed by Dave says: Campaigns often drop video because it takes too long, so demand is there, including from firms that manage one or two a year. [49:02] [pGqypiAg7vE; Audience Q&A: building a video agency today, line 198]
 - claim (prediction): Amos Bar Joseph says: An FDE is essentially a new name for implementation or professional services, and Amos predicts the FDE bubble will burst: companies spending heavily on services to cover a weak product on top of an LLM will not survive, while those with good unit economics will. [00:21:08, 00:21:38, 00:22:05] [qlQKWvuLSU0; Onboarding: self-serve and forward deployed, line 82]
 
-## AI adoption
-
-Sources: 9
-Also called: AI power users, how people use AI, what is an agent, AI transformation, AI-native teams
-
-Links:
-- link not explained: Lean AI-native company design. [qlQKWvuLSU0]
-
-Items:
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
-- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
-- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
-- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
-- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
-- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
-- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
-- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
-- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
-- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
-- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
-- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
-- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
-- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
-- claim (prediction): Crissy and Charlie says: AI is an incredible tool that will greatly improve what go-to-market teams can do and will open up things that were never possible before. [03:11, 04:09] [vguSh8vN00Y; Headcount, line 31]
-- claim (advice): Crissy and Charlie says: Some AI use cases do save much time, unlock value and cut people hours, so start with those with the most value and time saved and the least babysitting. Be careful with high-value, time-saving ones needing heavy babysitting, such as a home-built CRM; a value against babysitting matrix could probably be built. [09:40, 10:10, 10:38] [vguSh8vN00Y; Expectations and choosing use cases, line 73]
-- claim (explanation): Crissy and Charlie says: Level two of his maturity framework is a human working through a process with AI help, here Claude Code. [14:54] Sells: CS2 (own-offer). [vguSh8vN00Y; Which to use, line 101]
-- claim (advice): Crissy and Charlie says: Marketers should start from a clear goal for what they are building. [18:07] [vguSh8vN00Y; Which to use, line 111]
-- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: If you cannot tell a computer what to do, you miss the value being created. [01:52] [xJBMTwArrWg; Clay's history, line 52]
-- claim (opinion): Rob Sobers, interviewed by Dave says: Gabby of Customer.io (name not checked) says the more work goes to AI, the harder original expression seems to keep. [42:38, 42:59] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 173]
-- claim (advice): Rob Sobers, interviewed by Dave says: Do not bring a meeting what Claude said; bring what you think. [42:59] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 174]
-- claim (opinion): Rob Sobers, interviewed by Dave says: Claude is a good thinking partner, but the human mind still matters a lot. [44:22] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 180]
-- claim (advice): Rob Sobers, interviewed by Dave says: Claude gives middle-of-the-road ideas, so build a culture that makes room for weird ones. [44:49] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 182]
-- claim (unknown): Rob Sobers, interviewed by Dave says: CMOs and marketing leaders most often ask how to do AI transformation when the team has no time to train. [50:22] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 201]
-- claim (advice): Rob Sobers, interviewed by Dave says: Leaders have to make time for people to learn AI; Sobers agrees with an article warning that "too busy to learn AI" is a fast route to getting a team fired. [50:48, 51:13] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 202]
-- claim (advice): Rob Sobers, interviewed by Dave says: Start bottom-up with access so everyone can tinker, and give people very good tools before asking for efficiency gains. [50:48, 51:13] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 204]
-- claim (advice): Rob Sobers, interviewed by Dave says: Get people talking to each other about what they build: a Friday AI show-and-share lets people demo skills and apps, post them and reuse each other's. [51:13, 51:43] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 206]
-- claim (method): Rob Sobers, interviewed by Dave says: The unsolved step is moving from personal tools to company-wide standard workflows. Sobers's answer is an applied AI team of software engineers inside marketing that scales the best ideas, so domain experts build version one without spending much extra time on GitHub, deployment or training others; he does not know if it will work, but so far it is going well. [51:43, 52:11] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 208]
-- claim (method): Sam Gong says: The aim at WorkSpan has been to speed up AI use across the whole team, with an unlock that moves the whole go-to-market org together, beyond prospecting or any single use case. [00:00, 00:28, 00:43] [oLlOx0lanhk; Position, line 12]
-- example: Gong spent two years experimenting with many tools: he built flows in n8n and tools in Clay, did a lot with Claude projects, and also went down the route of OpenAI agents. [00:00, 00:28] [oLlOx0lanhk; What was tried first, line 27]
-- claim (explanation): Amos Bar Joseph says: For more mature companies the hardest complexity is human process, more than systems or data: a 200-person company has more stakeholders, cross-department processes and differing governance. Shifting from processes built for humans doing most work to humans doing only the strategic work involves a lot of friction. [00:16:45, 00:17:13, 00:17:42] [qlQKWvuLSU0; Customers and fit, line 61]
-- claim (advice): Amos Bar Joseph says: Successful companies redesign the process instead of bolting on an LLM call for research, and starting from the redesign gets better results much faster. [00:18:07] [qlQKWvuLSU0; Customers and fit, line 65]
-- claim (opinion): Amos Bar Joseph says: Go-to-market users have become much more sophisticated in the last couple of years. [00:26:48, 00:27:18] [qlQKWvuLSU0; AI product onboarding, line 99]
-
 ## AI and jobs
 
 Sources: 9
@@ -3315,7 +3321,7 @@ Items:
 
 ## Hiring and job search
 
-Sources: 8
+Sources: 9
 Also called: hiring, interviewing, getting hired, compensation, job demand, job posts, pay negotiation, performance bonuses, salaries
 
 Links:
@@ -3383,6 +3389,14 @@ Items:
 - claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Companies place the GTM engineer role in RevOps, growth or sales, so job descriptions differ widely under one title. [17:45] [xJBMTwArrWg; Job market, line 180]
 - example: One GTM engineer posting pays $190k to $230k, while another pays far less for basically a different job. [17:45, 18:14] [xJBMTwArrWg; Job market, line 181]
 - example: Swan recently hired a researcher instead of a marketer to run growth. [00:29:53] Sells: Swan (own-offer). [qlQKWvuLSU0; Roles and hiring, line 110]
+- claim (opinion): Chris Lee says: Hiring is Lee's top priority for his time because a bad leader hires bad people below them, the damage compounds down the layers, and a wrong leader can set a department back one to two years. [32:14, 32:41] [KGLfaDQWqKk; Position, line 13]
+- example: Wanting a company to commit 10 years to, Lee kept an Evernote list of Andreessen companies including Deel. With no US head of sales role posted, he applied for head of sales APAC (willing to move, having no family then) and also messaged founders Alex and Shuo on LinkedIn and email. His Australia launch experience got him into the process; after about eight interviews he was turned down for APAC and offered the US sales team. [06:33, 07:03, 07:33, 07:59] [KGLfaDQWqKk; Lee's path to Deel, line 48]
+- claim (result): Chris Lee says: Lee reports no voluntary or regrettable director attrition in five and a half years across his 14 current directors, and very low manager attrition, though he expects the zero record to end eventually. He credits hiring the right talent for each role, people who keep raising the team's level. [30:22, 30:48] Sells: Deel (own-offer). [KGLfaDQWqKk; Hiring and firing, line 121]
+- claim (result): Chris Lee says: Some hires with strong resumes, known employers and celebrity CEO references did not work out. [31:18, 31:47] [KGLfaDQWqKk; Hiring and firing, line 125]
+- claim (advice): Chris Lee says: Hire slow, fire fast: keeping a wrong hire too long is one of the biggest follow-on mistakes. The directors Lee let go left within a few months, and fast exits are also better for the person who is not working out. [31:47, 33:12] [KGLfaDQWqKk; Hiring and firing, line 126]
+- claim (opinion): Chris Lee says: Critical thinking and common sense are underrated hiring criteria, for leaders and first sales hires alike. [34:40, 35:08] [KGLfaDQWqKk; Hiring and firing, line 131]
+- claim (opinion): Chris Lee says: Lee rejects "tell me about a time" behavioural interview questions, which he thinks are STAR-style, because they reward whoever best invents a story on the spot, though he grants storytelling may be a skill. Most leaders use them, but he would be offended to be asked one and would probably hang up. [35:08, 35:34, 36:03] [KGLfaDQWqKk; Interview method, line 134]
+- claim (advice): Chris Lee says: In interviews, give a scenario every rep or leader has faced, ask how they would handle the sticking point, then push back and change the outcome to see how they think, since sales is unpredictable. [36:32, 36:58] [KGLfaDQWqKk; Interview method, line 138]
 
 ## Stakeholder mapping
 
@@ -4014,6 +4028,61 @@ Items:
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 58]
 
+## Growing a software company
+
+Sources: 5
+Also called: startup growth, listening to users, Deel speed, speed as advantage
+
+Links:
+- is shaped by: GTM engineering. A profession built around a product is a very strong distribution strategy. [xJBMTwArrWg; How Clay built the category, line 157]
+- is shaped by: Sales process and operations design. One broken process or slow SLA can clog the whole system. [KGLfaDQWqKk; Systems thinking for sales, line 180]
+
+Items:
+- claim (result): Alan D'Souza and Abhishek says: Zapmail announced 50 million dollars ARR this year. [00:00:45, 00:00:48] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 18]
+- claim (result): Alan D'Souza and Abhishek says: The video description says Zapmail went from zero to over 50 million dollars ARR in under 30 months, with over 25,000 customers. [description] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 19]
+- claim (result): Alan D'Souza and Abhishek says: Zapmail started in June 2024 at zero ARR, about 27 to 28 months before the interview. [00:01:10, 00:01:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 20]
+- example: In Zapmail's early days, around 10K ARR, the first 5 to 10 users asked for many changes. [00:01:21, 00:01:23, 00:01:28] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 21]
+- claim (method): Alan D'Souza and Abhishek says: The founder still works the support queue alongside his team. [00:01:36, 00:01:38] [EWSGECVxbCc; Zapmail growth story, line 22]
+- claim (method): Alan D'Souza and Abhishek says: The most important thing for his company is understanding what makes sense to users, so his team listens to users every day, runs tools that show what is breaking for users, and interviews users very regularly. [00:01:43, 00:01:44, 00:01:47, 00:01:50, 00:01:52, 00:01:54, 00:01:57] [EWSGECVxbCc; Zapmail growth story, line 23]
+- claim (advice): Alan D'Souza and Abhishek says: Build what users ask for, not what you picture. [00:02:02] [EWSGECVxbCc; Zapmail growth story, line 27]
+- claim (explanation): Alan D'Souza and Abhishek says: He credits Zapmail's growth to strong support and user love. [00:02:10] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 28]
+- claim (explanation): Alan D'Souza and Abhishek says: Fast delivery of requested features gives users confidence in what they are buying; a user told him issues raised and features requested appear on the Zapmail dashboard within about 2 weeks. [00:02:19, 00:02:28, 00:02:32, 00:02:34] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 29]
+- claim (prediction): Alan D'Souza and Abhishek says: Zapmail will keep scaling and adding what matters to users. [00:14:13, 00:14:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; What comes next, line 116]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Companies have three paths: AI-native companies chasing 400 to 500% growth, such as Owner.com, EliseAI and Lovable (Owner will not chase 300% at $100 million); AI-first but not AI-native SaaS companies adding AI to lift growth, which must show in growth or efficiency; and non-AI companies that retrench around long-term compounding value, which Pavilion will do. [11:21, 11:47] [eIO90LOus90; Three paths for companies (Sam), line 63]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Lovable says it reached its ARR mark faster than any company; captions give "4 billion" (figure not checked). [11:21] [eIO90LOus90; Three paths for companies (Sam), line 67]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Founders who have the energy now have a big chance to reinvent themselves, and those who quit now will regret it, given what is about to happen. [17:10, 17:38] [eIO90LOus90; Non-AI exits and tired founders, line 83]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Uber reached profit by raising prices, starving out Lyft and firing CEO Travis. [30:03] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 146]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay began in Brooklyn in 2017 with an idea unrelated to sales. Citing Forbes, Kareem Amin and Nicolae Rusan were working on what became Clay that year (name not checked). [01:25, 01:52] [xJBMTwArrWg; Clay's history, line 50]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Kareem Amin wanted people to have programmers' power without becoming software engineers. Clay's first aim was to make APIs and software tools easier for ordinary people through a spreadsheet, which is in effect programming with inputs, formulas, rules and dependencies. [01:25, 02:15, 23:48] [xJBMTwArrWg; Clay's history, line 51]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Varun Anand joined Clay in 2021, helped turn its focus into a go-to-market engine and later got the co-founder title for building it (partly citing Forbes). [01:52, 06:44] [xJBMTwArrWg; Clay's history, line 54]
+- example: Early users tried Clay for finding candidates (recruiters), prospecting (salespeople), a lightweight backend (engineers) and moving data into accounting software (one customer). Being able to do almost anything left no agreement on what Clay was for. [03:13, 03:39] [xJBMTwArrWg; The search for a customer, line 64]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's early years were more of a spiral than one decision that held. [04:08] Sells: Clay (own-offer). [xJBMTwArrWg; The search for a customer, line 70]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay kept building toward one interesting use case, then moving to the next. The product was powerful, but users often did not know what to return to it for daily. [04:08] [xJBMTwArrWg; The search for a customer, line 71]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing First Round, Clay still had close to zero revenue in spring 2022. Clay jokes that zero to one took about seven years, before much faster growth. [04:31] [xJBMTwArrWg; The search for a customer, line 73]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: Clay is an overnight success that was six years in the making. [04:31] [xJBMTwArrWg; The search for a customer, line 75]
+- example: The speaker once joined a webinar where nobody else showed up. [06:44] [xJBMTwArrWg; The search for a customer, line 76]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's breakthrough was to stop trying to serve everyone. Salespeople, growth teams and small agencies kept using it to find targets and get enough data to contact them. [04:58] [xJBMTwArrWg; The focus on outbound, line 79]
+- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: Customer testing kept turning up the same things from people doing outbound. [04:58] [xJBMTwArrWg; The focus on outbound, line 81]
+- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: The company chose go-to-market teams, specifically sales, starting with outbound. [05:52] [xJBMTwArrWg; The focus on outbound, line 85]
+- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Amin, to narrow its focus Clay removed features that did not fit the target customer, changed its marketing, updated internal documentation and forced itself to stop chasing random use cases. The narrower target felt smaller than the original dream but made the product far more valuable to its users. [06:22] Sells: Clay (own-offer). [xJBMTwArrWg; The focus on outbound, line 86]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing First Round, Clay's revenue grew about 10x in 2022, about 10x in 2023 and about 6x in 2024. [06:44] [xJBMTwArrWg; Growth and scale, line 96]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Clay, revenue grew 4x in 2025, it has more than 17,000 customers and it was on track for about $200 million in annual recurring revenue that quarter. Named customers include Anthropic, OpenAI, Google, Stripe, Visa and Siemens. [07:02] Sells: Clay (own-offer). [xJBMTwArrWg; Growth and scale, line 99]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Clay had raised $115 million by September 2026, at a valuation of $7.1 billion. [07:02] [xJBMTwArrWg; Growth and scale, line 100]
+- claim (result): Amos Bar Joseph says: In 2025 Swan went from zero to over 200 customers with three founders and no employees, which Amos confirms. Jared read that it has since passed 300 customers and is at seven figures of ARR, and he puts headcount at about seven. [00:09:56, 00:10:23] Sells: Swan (own-offer). [qlQKWvuLSU0; Company facts, line 28]
+- example: Speed can itself win the purchase. Coinbase, an early enterprise customer, wanted to expand into Japan and a legacy payroll vendor quoted nine months; Deel had no enterprise references but won mainly by offering onboarding in two months. [00:34, 23:15, 23:44, 24:14, 24:42] Sells: Deel (own-offer). [KGLfaDQWqKk; Position, line 11]
+- claim (result): Chris Lee says: Deel's revenue as Lee gives it: $1M with a couple hundred customers when he joined, about $50M at the end of the first year ("I think"), $300M the next year, then $500M or $600M (he is unsure), $1B within four years, and a public figure of $1.5B now. [00:07, 08:29, 19:00] Sells: Deel (own-offer). [KGLfaDQWqKk; Growth figures, line 22]
+- claim (result): Chris Lee says: Deel was rated the fastest-growing software company ever around 2023 to 2024, before the AI wave; a few companies, such as Claude and OpenAI, have since passed that pace. [19:29, 19:49] Sells: Deel (own-offer). [KGLfaDQWqKk; Growth figures, line 29]
+- claim (opinion): Chris Lee says: "Deel speed" is the company value Lee rates most, applied to decisions, processes and product, though he dismisses many company values as corporate jargon. Deel still keeps a culture of moving fast, and speed in decisions, operating style and culture sets it apart. [19:49, 22:50, 23:15, 25:08] Sells: Deel (own-offer). [KGLfaDQWqKk; Growth figures, line 31]
+- claim (result): Chris Lee says: When Lee joined Deel, founders did most of the selling with a few new reps, and there were early signs of success but it was not yet obvious it would take off. [07:59, 08:29] [KGLfaDQWqKk; Lee's path to Deel, line 54]
+- claim (method): Chris Lee says: Deel's product goals are to be fastest at onboarding from start to finish and fastest from funding payroll to employees being paid. [24:42] Sells: Deel (own-offer). [KGLfaDQWqKk; Deel speed, line 108]
+- example: Lee recommends Frank Slootman's book Amp It Up, which matched his views on fundamentals; Slootman was CEO of ServiceNow then Snowflake and took three companies public. Deel bought the book for everyone, and Lee reached Slootman through an introduction from Snowflake's finance leader while Deel was selling to Snowflake; Slootman opened the 2023 sales kickoff with a five-minute live remote talk. [26:56, 27:25, 27:43, 29:10, 29:33, 29:54] [KGLfaDQWqKk; Deel speed, line 111]
+- claim (advice): Chris Lee says: Apply Slootman's idea of compressing rivals' timelines, so their years become your months, their months your weeks and their weeks your days. [28:12] [KGLfaDQWqKk; Deel speed, line 113]
+- claim (opinion): Chris Lee says: Speed, hustle and work ethic win, not only the right idea: many companies went after the same problem first or alongside, and Deel dominated within a few years because of speed. [28:12, 28:42] Sells: Deel (own-offer). [KGLfaDQWqKk; Deel speed, line 114]
+- claim (explanation): Chris Lee says: Operating and decision speed decays with growth from 30 people to 7,000: startups begin with generalists, then add teams and SLAs that slow things unintentionally, so each team can hit its SLA while the customer still waits three or four days. The Ghostbuster role exists to build speed faster than it decays. [01:01:31, 01:02:00, 01:02:30, 01:02:59, 01:03:24] [KGLfaDQWqKk; Ghostbuster role, line 190]
+- claim (result): Chris Lee says: With the Ghostbuster role, Deel at 7,000 people has not slowed and keeps its startup mindset. [01:04:47] Sells: Deel (own-offer). [KGLfaDQWqKk; Ghostbuster role, line 197]
+- example: In the Amazon Prime example, US orders now often arrive same or next day, where they once took one to two weeks. Amazon became FedEx's largest customer and competed with other businesses for its peak-time capacity, and built its own logistics because relying on FedEx and UPS left it without control of customer experience, especially at holiday peaks. Its warehouses, vans and boxes enabled fast Prime delivery, which Lee calls a moat. [47:28, 47:54, 48:20, 48:50, 49:17] [KGLfaDQWqKk; Market vision and own infrastructure, line 206]
+- claim (opinion): Chris Lee says: Deel has had no near-death experience but growth has not been a straight line. No great public company has a flawless media record: larger companies draw negative press because bad news gets more clicks, and competitors try to cut down fast-growing firms, so rise above it and fight without giving up, with crying allowed for one day only. [51:34, 52:04, 52:34] Sells: Deel (own-offer). [KGLfaDQWqKk; Hard periods, line 219]
+
 ## Sales call support
 
 Sources: 5
@@ -4050,6 +4119,91 @@ Items:
 - claim (advice): Alex Lindahl and Everett (Clay) says: Email the people you are meeting a custom app relevant to the meeting. [22:36] [jZR8ctZu8RI; Ideas to extend the app, line 171]
 - example: After Jeremy, the VP (name not checked), holds a demo or scoping call, Swan reads the transcript, evaluates it against BANT and proposes a CRM update with a note, a deal stage move, a follow-up message and opening a deal room with chosen assets. [00:40:07, 00:40:36] Sells: Swan (own-offer). [qlQKWvuLSU0; After a sales call, line 140]
 - example: Jeremy approves Swan's post-call plan or changes it, such as holding the stage, adding an asset or disputing the BANT result. [00:40:36, 00:40:57] Sells: Swan (own-offer). [qlQKWvuLSU0; After a sales call, line 146]
+
+## Sales team management
+
+Sources: 5
+Also called: SDR management, rep performance, rep evaluation, sales soft skills
+
+Links:
+- shapes: Cold calling. Leaders joining call sessions brought a big lift in AE outbound at iHeartMedia. [v3DIZLYgGrE; Reinforcement (leaders), line 190]
+- is done with: Managing AI agents. Agents can take over managers' data work, call review and deal review. [-dwof7n7ELE; Results to show, line 168]
+- is shaped by: Outbound metrics. Without the metrics, rep judgments become guesses such as a PIP. [F1U-YNM3zoA; Converting: soft skills, line 191]
+
+Items:
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure reps against each other, including rep soft skills, only after the four upstream C's and upstream KPIs are fixed and equal across reps, and ICP and territory are uniform. [00:50:25, 00:50:27, 00:50:46, 00:50:55, 00:50:57] [F1U-YNM3zoA; Position, line 16]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The converting C covers rep soft skills such as objection handling. [00:50:06, 00:50:18] [F1U-YNM3zoA; Converting: soft skills, line 187]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Do not judge an SDR on top-line meetings booked without checking ICP, territory, data source and export flow. [00:50:59, 00:51:12, 00:51:16, 00:51:21] [F1U-YNM3zoA; Converting: soft skills, line 189]
+- claim (result): Guillaume Jacquet and Matthew Volm says: The SaaS benchmark for quota to OTE is 4 to 5 times, so a rep paid 200 thousand should book 800 thousand to 1 million. [31:53, 32:17] [-dwof7n7ELE; Results to show, line 159]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: The ratio of managers to individual contributors is usually 1 to 5 for reps or SDRs, and agents can make it 1 to 10 by taking over managers' data work, call review, playbook checks, alerts and deal review. A wider ratio lets a company scale with fewer managers and more contributors. [33:24, 33:54, 33:56] [-dwof7n7ELE; Results to show, line 160]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: Reps spend much of their time on account research. In the best case a rep's bookings reach 2 million as selling time rises from 30% to as much as 95%, and RevOps people who can show this metric moving become heroes. [32:17, 33:01] [-dwof7n7ELE; Results to show, line 164]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: An assistant that coaches the rep can also raise win rate. [33:01] [-dwof7n7ELE; Results to show, line 166]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Keeping deals without the budget signer out of your forecast spares you hard questions later. [10:33] [CFchTAjnMSQ; Qualifying out and scoping, line 83]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Forecasting deals that do not close costs you internal trust and reputation; Bussing has seen reps earn $800K at Databricks and be fired the next year for repeatedly missing forecast. [10:33, 11:01] [CFchTAjnMSQ; Qualifying out and scoping, line 84]
+- claim (advice): Jason Bay says: AEs expected to prospect need the tools and the data; a common mistake is telling them to prospect without the Outreach or Salesloft licence that SDRs get. [00:21:09] [v3DIZLYgGrE; Tech and measurement, line 120]
+- claim (advice): Jason Bay says: Leaders have to go first on outbound, show the team how it's done and make regular coaching and reinforcement a priority; his most successful clients have leaders doing the work beside reps. [00:34:29, 00:35:02, 00:36:30, 00:37:00] [v3DIZLYgGrE; Reinforcement (leaders), line 184]
+- example: He made about $30,000 in a summer in 2008 selling house painting door to door. As a manager the next year he left when reps had to knock doors, and they weren't doing it; his VP, Dan (name not checked), said skipping the work with reps costs respect and their accountability to do it. [00:35:02, 00:35:31, 00:36:01, 00:36:30] [v3DIZLYgGrE; Reinforcement (leaders), line 186]
+- example: iHeartMedia saw a big lift in AE outbound when leaders joined in. It runs mandatory sessions where AEs call together and leaders join, on what he thinks are three office days a week, and mandatory org-wide outbound blocks where every rep calls at the same time, whatever their tenure. [00:37:00, 00:37:31] [v3DIZLYgGrE; Reinforcement (leaders), line 190]
+- claim (advice): Jason Bay says: Leaders should make calls alongside reps in outbound blocks, which remotely can be a muted Zoom call or a virtual call floor such as Orum or Nooks; blocks can be for email as well as calls. [00:37:31, 00:38:00, 00:38:53] [v3DIZLYgGrE; Reinforcement (leaders), line 193]
+- claim (advice): Jason Bay says: Block dedicated time for call coaching, set a KPI for calls each manager coaches per week and check it with Outreach or Gong reports on which recordings managers open and coach. BuildOps SDRs had their best month of sales accepted opportunities, and their managers block coaching time. [00:38:00, 00:38:28, 00:38:53] [v3DIZLYgGrE; Reinforcement (leaders), line 196]
+- claim (advice): Chris Lee says: Leaders must sell and do frontline work before changing the sales organisation, not decide from an ivory tower. Lee arrived having managed about 50 reps with a drafted playbook, which CEO Alex Bouaziz rejected in week one, telling him to sell first. Every new Deel sales leader now spends the first 30 days taking inbound leads and selling, directors including Lee learn to pitch each new product, and an SDR leader he hires must cold call and do outbound, though many senior leaders are unwilling. [09:51, 10:19, 10:39, 33:55, 34:40] [KGLfaDQWqKk; Position, line 12]
+- claim (advice): Chris Lee says: Judging a sales team's problems from team surveys or a previous company's methods is a serious mistake. [34:16] [KGLfaDQWqKk; First 30 days for leaders, line 72]
+- claim (opinion): Chris Lee says: The lesson that leaders must do frontline work matters all the more with AI, as everyone is now a practitioner. [11:08] [KGLfaDQWqKk; First 30 days for leaders, line 74]
+- claim (opinion): Chris Lee says: Feeling the buyer's pain and being passionate when selling the product is very underrated. [09:21] [KGLfaDQWqKk; Lee's path to Deel, line 58]
+- claim (method): Chris Lee says: Lee's leaders bring problems as situation, problem and proposed solution; he does not want bare complaints, and they must work out why the problem matters. [01:00:15] [KGLfaDQWqKk; Systems thinking for sales, line 182]
+
+## Account-based marketing
+
+Sources: 4
+Also called: ABM, ABM measurement, ABM pilots, ABM platform, one-to-one ABM
+
+Links:
+- is shaped by: Account scoring. Tiering let Recurly put spend where the upside was largest without breaking a test budget. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 123]
+- includes: Gifting. Shawn talks about gifting campaigns as part of ABM. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 153]
+- is a tool for: Offer testing. Recurly used ABM to test a sales hunch about a standalone offer in the market. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 109]
+- includes: Paid advertising. Jordan builds familiarity with the target account through ad air cover. [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86]
+- link not explained: Relationship selling. [J4snZzT7HzY]
+- shapes: Sales and marketing alignment. Dave says ABM gets marketing and sales on the same page. [J4snZzT7HzY; Position, line 13]
+- link not explained: Stakeholder mapping. [J4snZzT7HzY]
+
+Items:
+- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: ABM gets marketing and sales on the same page. [00:02:10, 00:02:35] [J4snZzT7HzY; Position, line 13]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: For anyone who knows which customers they want, ABM is an obvious choice. [00:02:10] [J4snZzT7HzY; Position, line 14]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: An Exit Five poll of 614 marketers found only 9% can prove their ABM works, and those 9% judge ABM by pipeline. [00:03:47, 00:04:17, 00:04:45] [J4snZzT7HzY; Position, line 15]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Judging ABM by pipeline alone misses much of how marketing works, because not every effect can be tied directly to pipeline. [00:04:55] [J4snZzT7HzY; Position, line 17]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: When Snowflake aimed a new feature for the first time at non-technical business personas such as marketers, it copied its executive so she could speak to the 25 most important accounts at once, through one-to-one personalized CMO demo videos run as ads. The personalization runs from the ad, where the CMO names the account, to the landing page, to sales follow-up. [00:08:21, 00:08:43, 00:11:26] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 30]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The audience for Snowflake's CMO video ads was decision makers at VP level and above only. [00:09:37] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 34]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Start small with accounts: the urge is 50 accounts, but 25 kept the effort focused. [00:09:56] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 37]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The middle of each video was one base demo of how the CMO used the feature with her own team, which gave credibility with marketing buyers. [00:10:56] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 41]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Contacts who engaged with the CMO video ads went back to sales for follow-up conversations. [00:11:50] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 43]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: 42% of targeted accounts had meetings at VP level and above, and some meetings came inbound: VPs emailed the CMO or account owner after seeing the LinkedIn ad. [00:12:38, 00:13:00] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 55]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The play worked through human, peer-to-peer contact from an executive who already has credibility. [00:13:00] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 60]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The play worked because a non-technical person demoed for a non-technical audience, not a technical CIO listing features. [00:13:27] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 61]
+- claim (prediction): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Asked why use a real person rather than an AI avatar of the CMO: with so much AI content, the human element will stand out as marketing gets more automated. [00:14:52, 00:15:10] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 65]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Amsive also runs programmatic and one-to-few ABM, and has a "random acts of ABM" budget for sudden signals or open doors. [00:17:25] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 70]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: ABM is often made too complicated; thorough plans have a place, but simple works too. His first one-to-one ABM build took two weeks at a small software company where he also ran demand gen and marketing ops. [00:17:55] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 72]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: One-to-one ABM is heavy enough that whole jobs exist for it. [00:17:55] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 73]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Chet Holmes' book The Ultimate Sales Machine started the idea as the "Dream 100", the top 100 people to sell to, contacted one by one. [00:18:23, 00:18:47] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 75]
+- example: For an earlier media company target he hired Ghostbusters actor Ernie Hudson to record a video, plus landing pages and a private cocktail event at Death & Co in New York; it worked but took a lot of time. [00:19:16] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 76]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Amsive is a marketing agency whose founder is CEO and trusts marketing, so he has less reporting pressure on a long ABM cycle than most. [00:25:42] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 101]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Marketing ran six things in parallel and watched signals to decide when sales stepped in: display ads and LinkedIn ads (both persona-mapped), C-level content, the revenue recovery benchmark Claude skill, email nurture from problem to offer, and events. [00:32:06, 00:32:35] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 134]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Marketing kept running to move accounts down the funnel and stay top of mind once opportunities opened. [00:33:35] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 140]
+- tool: A "campaign on a page" slide maps activation across funnel stages and channels; its contents are shown on screen only. [00:33:50] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 142]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: ABM is a long game; set early indicators and long-term goals. [00:47:22, 00:47:49] [J4snZzT7HzY; Panel Q&A, line 220]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: To persuade leadership to try ABM, present it as a two to three month pilot, longer for long plays, report progress clearly and own mistakes. [00:48:16] [J4snZzT7HzY; Panel Q&A, line 222]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Do meaningful things cheaply before spending $30,000 to $50,000 on an ABM platform. [00:48:43] [J4snZzT7HzY; Panel Q&A, line 223]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Start small; the win can be a sales champion who got a meeting and wants to repeat it, and that sales excitement moves leadership from one account to two, then 10, then 50. [00:49:07, 00:49:32] [J4snZzT7HzY; Panel Q&A, line 224]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: A booked meeting with a cold account can be the goal of an ABM play, not closed revenue. [00:49:52] [J4snZzT7HzY; Panel Q&A, line 226]
+- claim (product): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Vector's report "The Reality of ABM" surveyed over 200 marketers on where programs break down. [00:03:18] Sells: Vector (partner). [J4snZzT7HzY; Side topics, line 231]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Proton runs an ABM program that is going well. [00:02:10] [J4snZzT7HzY; Side topics, line 235]
+- claim (explanation): Patrick Spychalski says: ABM has a high-touch outbound side, done heavily where contract values are large and usually best run as a GTM copilot motion, and a side that makes assets, examples or demos to impress high-value accounts. [57:33, 57:52] [3jIhI-joTMc; 10. ABM asset generation, line 334]
+- tool: Claude Design makes slides, PDFs and ads from uploaded brand assets with the lowest effort, but its look is increasingly recognizable; it suits audiences that do not know or care about the AI look. [58:20, 58:49, 59:13] [3jIhI-joTMc; 10. ABM asset generation, line 340]
+- claim (advice): Patrick Spychalski says: Claude skills with design MCPs make custom assets that look human (also used for LinkedIn content) but take hours and many iterations. Do not have Claude build assets from scratch, which gives poor, inconsistent results; use MCPs built for design. [59:13, 59:36, 01:00:32] [3jIhI-joTMc; 10. ABM asset generation, line 341]
+- tool: Canva, Higgsfield and Recraft interfaces give quick one-off designs with no skill or MCP. [01:01:27] [3jIhI-joTMc; 10. ABM asset generation, line 342]
+- tool: Hyperframes is free and easy, and good for motion such as GIFs and short videos. [01:00:05] [3jIhI-joTMc; 10. ABM asset generation, line 347]
+- tool: Higgsfield AI covers basic design up to long videos to send prospects; he thinks it reached about $700 million ARR in about eight months. [01:00:05] [3jIhI-joTMc; 10. ABM asset generation, line 348]
+- claim (advice): Patrick Spychalski says: Make a separate skill for each asset type (images, slide decks, GIFs) and roll them out as a plugin, alone or inside a wider sales plugin, which is the recommended option. The agency also uses it to make client tutorials with GIFs and images. [01:00:32, 01:00:59] [3jIhI-joTMc; 10. ABM asset generation, line 350]
+- claim (explanation): Chris Lee says: Account-based marketing means content personalised to a company, such as with its logo and for its persona. Its marketing workload limited it to enterprise, but AI now allows enterprise-grade, personalised buying experiences for smaller or any inbound accounts; an Amazon-sized inbound lead might get the founders contacting its decision maker. [41:10, 43:49, 44:17, 44:42, 45:10] [KGLfaDQWqKk; Position, line 15]
 
 ## Cold email workload
 
@@ -4152,47 +4306,6 @@ Items:
 - claim (advice): Amos Bar Joseph says: Keep CRM update logic in its own single skill, outside the demo skill, and keep demo request handling in one place too, to avoid later complexity. [00:56:03, 00:56:31] [qlQKWvuLSU0; GitHub, Notion and Swan, line 218]
 - claim (explanation): Amos Bar Joseph says: People in the chat, like Jared, are stringing together Claude, GitHub and other tools as their context layer. Connecting all go-to-market context lets AI take on more processes without a human guarding against big mistakes, which Amos agrees with. [01:03:07, 01:03:36] [qlQKWvuLSU0; The goal: a compounding engine, line 226]
 
-## Growing a software company
-
-Sources: 4
-Also called: startup growth, listening to users
-
-Links:
-- is shaped by: GTM engineering. A profession built around a product is a very strong distribution strategy. [xJBMTwArrWg; How Clay built the category, line 157]
-
-Items:
-- claim (result): Alan D'Souza and Abhishek says: Zapmail announced 50 million dollars ARR this year. [00:00:45, 00:00:48] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 18]
-- claim (result): Alan D'Souza and Abhishek says: The video description says Zapmail went from zero to over 50 million dollars ARR in under 30 months, with over 25,000 customers. [description] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 19]
-- claim (result): Alan D'Souza and Abhishek says: Zapmail started in June 2024 at zero ARR, about 27 to 28 months before the interview. [00:01:10, 00:01:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 20]
-- example: In Zapmail's early days, around 10K ARR, the first 5 to 10 users asked for many changes. [00:01:21, 00:01:23, 00:01:28] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 21]
-- claim (method): Alan D'Souza and Abhishek says: The founder still works the support queue alongside his team. [00:01:36, 00:01:38] [EWSGECVxbCc; Zapmail growth story, line 22]
-- claim (method): Alan D'Souza and Abhishek says: The most important thing for his company is understanding what makes sense to users, so his team listens to users every day, runs tools that show what is breaking for users, and interviews users very regularly. [00:01:43, 00:01:44, 00:01:47, 00:01:50, 00:01:52, 00:01:54, 00:01:57] [EWSGECVxbCc; Zapmail growth story, line 23]
-- claim (advice): Alan D'Souza and Abhishek says: Build what users ask for, not what you picture. [00:02:02] [EWSGECVxbCc; Zapmail growth story, line 27]
-- claim (explanation): Alan D'Souza and Abhishek says: He credits Zapmail's growth to strong support and user love. [00:02:10] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 28]
-- claim (explanation): Alan D'Souza and Abhishek says: Fast delivery of requested features gives users confidence in what they are buying; a user told him issues raised and features requested appear on the Zapmail dashboard within about 2 weeks. [00:02:19, 00:02:28, 00:02:32, 00:02:34] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 29]
-- claim (prediction): Alan D'Souza and Abhishek says: Zapmail will keep scaling and adding what matters to users. [00:14:13, 00:14:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; What comes next, line 116]
-- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Companies have three paths: AI-native companies chasing 400 to 500% growth, such as Owner.com, EliseAI and Lovable (Owner will not chase 300% at $100 million); AI-first but not AI-native SaaS companies adding AI to lift growth, which must show in growth or efficiency; and non-AI companies that retrench around long-term compounding value, which Pavilion will do. [11:21, 11:47] [eIO90LOus90; Three paths for companies (Sam), line 63]
-- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Lovable says it reached its ARR mark faster than any company; captions give "4 billion" (figure not checked). [11:21] [eIO90LOus90; Three paths for companies (Sam), line 67]
-- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Founders who have the energy now have a big chance to reinvent themselves, and those who quit now will regret it, given what is about to happen. [17:10, 17:38] [eIO90LOus90; Non-AI exits and tired founders, line 83]
-- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Uber reached profit by raising prices, starving out Lyft and firing CEO Travis. [30:03] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 146]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay began in Brooklyn in 2017 with an idea unrelated to sales. Citing Forbes, Kareem Amin and Nicolae Rusan were working on what became Clay that year (name not checked). [01:25, 01:52] [xJBMTwArrWg; Clay's history, line 50]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Kareem Amin wanted people to have programmers' power without becoming software engineers. Clay's first aim was to make APIs and software tools easier for ordinary people through a spreadsheet, which is in effect programming with inputs, formulas, rules and dependencies. [01:25, 02:15, 23:48] [xJBMTwArrWg; Clay's history, line 51]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Varun Anand joined Clay in 2021, helped turn its focus into a go-to-market engine and later got the co-founder title for building it (partly citing Forbes). [01:52, 06:44] [xJBMTwArrWg; Clay's history, line 54]
-- example: Early users tried Clay for finding candidates (recruiters), prospecting (salespeople), a lightweight backend (engineers) and moving data into accounting software (one customer). Being able to do almost anything left no agreement on what Clay was for. [03:13, 03:39] [xJBMTwArrWg; The search for a customer, line 64]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's early years were more of a spiral than one decision that held. [04:08] Sells: Clay (own-offer). [xJBMTwArrWg; The search for a customer, line 70]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay kept building toward one interesting use case, then moving to the next. The product was powerful, but users often did not know what to return to it for daily. [04:08] [xJBMTwArrWg; The search for a customer, line 71]
-- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing First Round, Clay still had close to zero revenue in spring 2022. Clay jokes that zero to one took about seven years, before much faster growth. [04:31] [xJBMTwArrWg; The search for a customer, line 73]
-- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: Clay is an overnight success that was six years in the making. [04:31] [xJBMTwArrWg; The search for a customer, line 75]
-- example: The speaker once joined a webinar where nobody else showed up. [06:44] [xJBMTwArrWg; The search for a customer, line 76]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's breakthrough was to stop trying to serve everyone. Salespeople, growth teams and small agencies kept using it to find targets and get enough data to contact them. [04:58] [xJBMTwArrWg; The focus on outbound, line 79]
-- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: Customer testing kept turning up the same things from people doing outbound. [04:58] [xJBMTwArrWg; The focus on outbound, line 81]
-- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: The company chose go-to-market teams, specifically sales, starting with outbound. [05:52] [xJBMTwArrWg; The focus on outbound, line 85]
-- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Amin, to narrow its focus Clay removed features that did not fit the target customer, changed its marketing, updated internal documentation and forced itself to stop chasing random use cases. The narrower target felt smaller than the original dream but made the product far more valuable to its users. [06:22] Sells: Clay (own-offer). [xJBMTwArrWg; The focus on outbound, line 86]
-- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing First Round, Clay's revenue grew about 10x in 2022, about 10x in 2023 and about 6x in 2024. [06:44] [xJBMTwArrWg; Growth and scale, line 96]
-- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Clay, revenue grew 4x in 2025, it has more than 17,000 customers and it was on track for about $200 million in annual recurring revenue that quarter. Named customers include Anthropic, OpenAI, Google, Stripe, Visa and Siemens. [07:02] Sells: Clay (own-offer). [xJBMTwArrWg; Growth and scale, line 99]
-- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Clay had raised $115 million by September 2026, at a valuation of $7.1 billion. [07:02] [xJBMTwArrWg; Growth and scale, line 100]
-- claim (result): Amos Bar Joseph says: In 2025 Swan went from zero to over 200 customers with three founders and no employees, which Amos confirms. Jared read that it has since passed 300 customers and is at seven figures of ARR, and he puts headcount at about seven. [00:09:56, 00:10:23] Sells: Swan (own-offer). [qlQKWvuLSU0; Company facts, line 28]
-
 ## Inbound lead capture and routing
 
 Sources: 4
@@ -4276,6 +4389,29 @@ Items:
 - claim (method): Jordan Platten says: The lead score decides spend per lead, so money is not spent equally: all leads get the email sequence; leads scoring above 50 also get WhatsApp or SMS by region and a voicemail drop; leads at 75 and up also get a handwritten letter. Priority leads get more touches because they are the most likely to convert. [11:57, 19:07, 19:33, 20:02, 20:28, 20:56] [RcTjoLcUtgw; His waterfall result, line 107]
 - claim (advice): Amos Bar Joseph says: Tooling follows the channel: if buyers are on LinkedIn the process needs LinkedIn automation, which Amos says Swan provides, and if outbound runs on email it may need good deliverability infrastructure. [00:57:53] Sells: Swan (own-offer). [qlQKWvuLSU0; Outbound tooling, line 186]
 
+## Paid advertising
+
+Sources: 4
+Also called: CTV, LinkedIn ads, air cover, display ads, surround sound, video ads, Google search ads, paid search
+
+Links:
+- is part of: Account-based marketing. Jordan builds familiarity with the target account through ad air cover. [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86]
+- comes before: Gifting. Lendio ran weeks of ads and outreach before the gift went out. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 194]
+
+Items:
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Snowflake used video because the product had to be shown, not described in text, and had to stand out with a human element. [00:09:11] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 33]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The CMO videos ran mainly on LinkedIn, for the best control over reaching the chosen accounts. [00:16:02] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 47]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The base demo also ran one-to-many to wider audiences. [00:16:02] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 48]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The personalized CMO video ads got 3.3x the engagement of Snowflake's other static ads. [00:12:10] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 54]
+- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: AI can still help scale ad delivery. [00:15:10] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 66]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He built familiarity with the target through air cover: webinars, emails, LinkedIn ads and programmatic ads. [00:21:57] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Before the gift, Lendio ran three to four weeks of surround sound: LinkedIn plus CTV, vertical-specific content and outreach to executives, department heads and the buying committee. [00:40:56] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 192]
+- claim (explanation): Austin Schneider says: Paid ads are getting harder: cost per booked meeting keeps rising, there is more competition, consumers are savvier about ads, and ads can burn money if run badly. [00:43] [iZn-AXStCB0; Why the usual channels are getting harder, line 20]
+- claim (advice): Rob Sobers, interviewed by Dave says: Google search ads have never been a great channel for Sobers, but if your data shows ad clicks and form fills, do not tear paid search down. [15:31, 16:24, 16:52] [pGqypiAg7vE; Channels, line 75]
+- claim (advice): Rob Sobers, interviewed by Dave says: Look at search as a consumer and notice how much sits above the first real result. [16:24] [pGqypiAg7vE; Channels, line 77]
+- claim (unknown): Rob Sobers, interviewed by Dave says: In the Exit Five community some question why they bid on their own brand keywords. [16:52] [pGqypiAg7vE; Channels, line 78]
+- tool: Sponsor read: Primer offers B2C ad channels with targeting and measurement for B2B marketers, excludes wrong audiences on Meta and Google before the impression is paid for, and does unlimited identification of accounts visiting your site with no per-reveal price, fed back into targeting. Code GTM15 at sayprimer.com gives a 45-day trial and 15% off a paid plan, exclusive to the GTMnow network, the channel's own media brand. [25:31, 26:00, 26:30] Sells: Primer (partner). [KGLfaDQWqKk; Side topics, line 227]
+
 ## Pain research
 
 Sources: 4
@@ -4354,85 +4490,6 @@ Items:
 - example: Avoid product voice, such as a jargon-heavy unified commerce platform across all retail touchpoints. Use customer voice: tell of a founder under competitive pressure with a costly e-commerce platform that clashes with point of sale, and end by asking how it compares with what they see. [00:40:25, 00:40:57, 00:41:27] [v3DIZLYgGrE; Messaging, line 206]
 - example: GoGuardian's SDR and AE teams raised qualified meetings set by 42% quarter over quarter, with the motto priorities over product. They formed a messaging team of about 8 to 12 (top SDRs, AEs, leaders and a marketer or two) that set messaging for everyone, rather than sales leaders or marketing alone. [00:41:55, 00:42:27] [v3DIZLYgGrE; Messaging team and matrix, line 212]
 - example: GoGuardian's team built a messaging matrix with a priorities column written from the customer's point of view and nothing about the product. For a curriculum director: priorities are unfinished learning, learning targets, test scores and graduation rates; the problem is assessment data that is inconsistent and arrives too late to act, causing year-end surprises; the desired outcome is consistent data that guides improvement in learning outcomes, targets and graduation rates. [00:42:56, 00:43:27, 00:44:00] [v3DIZLYgGrE; Messaging team and matrix, line 216]
-
-## Sales team management
-
-Sources: 4
-Also called: SDR management, rep performance, rep evaluation, sales soft skills
-
-Links:
-- shapes: Cold calling. Leaders joining call sessions brought a big lift in AE outbound at iHeartMedia. [v3DIZLYgGrE; Reinforcement (leaders), line 190]
-- is done with: Managing AI agents. Agents can take over managers' data work, call review and deal review. [-dwof7n7ELE; Results to show, line 168]
-- is shaped by: Outbound metrics. Without the metrics, rep judgments become guesses such as a PIP. [F1U-YNM3zoA; Converting: soft skills, line 191]
-
-Items:
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure reps against each other, including rep soft skills, only after the four upstream C's and upstream KPIs are fixed and equal across reps, and ICP and territory are uniform. [00:50:25, 00:50:27, 00:50:46, 00:50:55, 00:50:57] [F1U-YNM3zoA; Position, line 16]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The converting C covers rep soft skills such as objection handling. [00:50:06, 00:50:18] [F1U-YNM3zoA; Converting: soft skills, line 187]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Do not judge an SDR on top-line meetings booked without checking ICP, territory, data source and export flow. [00:50:59, 00:51:12, 00:51:16, 00:51:21] [F1U-YNM3zoA; Converting: soft skills, line 189]
-- claim (result): Guillaume Jacquet and Matthew Volm says: The SaaS benchmark for quota to OTE is 4 to 5 times, so a rep paid 200 thousand should book 800 thousand to 1 million. [31:53, 32:17] [-dwof7n7ELE; Results to show, line 159]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: The ratio of managers to individual contributors is usually 1 to 5 for reps or SDRs, and agents can make it 1 to 10 by taking over managers' data work, call review, playbook checks, alerts and deal review. A wider ratio lets a company scale with fewer managers and more contributors. [33:24, 33:54, 33:56] [-dwof7n7ELE; Results to show, line 160]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: Reps spend much of their time on account research. In the best case a rep's bookings reach 2 million as selling time rises from 30% to as much as 95%, and RevOps people who can show this metric moving become heroes. [32:17, 33:01] [-dwof7n7ELE; Results to show, line 164]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: An assistant that coaches the rep can also raise win rate. [33:01] [-dwof7n7ELE; Results to show, line 166]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Keeping deals without the budget signer out of your forecast spares you hard questions later. [10:33] [CFchTAjnMSQ; Qualifying out and scoping, line 83]
-- claim (explanation): Abhinav Goklani, Chris Bussing says: Forecasting deals that do not close costs you internal trust and reputation; Bussing has seen reps earn $800K at Databricks and be fired the next year for repeatedly missing forecast. [10:33, 11:01] [CFchTAjnMSQ; Qualifying out and scoping, line 84]
-- claim (advice): Jason Bay says: AEs expected to prospect need the tools and the data; a common mistake is telling them to prospect without the Outreach or Salesloft licence that SDRs get. [00:21:09] [v3DIZLYgGrE; Tech and measurement, line 120]
-- claim (advice): Jason Bay says: Leaders have to go first on outbound, show the team how it's done and make regular coaching and reinforcement a priority; his most successful clients have leaders doing the work beside reps. [00:34:29, 00:35:02, 00:36:30, 00:37:00] [v3DIZLYgGrE; Reinforcement (leaders), line 184]
-- example: He made about $30,000 in a summer in 2008 selling house painting door to door. As a manager the next year he left when reps had to knock doors, and they weren't doing it; his VP, Dan (name not checked), said skipping the work with reps costs respect and their accountability to do it. [00:35:02, 00:35:31, 00:36:01, 00:36:30] [v3DIZLYgGrE; Reinforcement (leaders), line 186]
-- example: iHeartMedia saw a big lift in AE outbound when leaders joined in. It runs mandatory sessions where AEs call together and leaders join, on what he thinks are three office days a week, and mandatory org-wide outbound blocks where every rep calls at the same time, whatever their tenure. [00:37:00, 00:37:31] [v3DIZLYgGrE; Reinforcement (leaders), line 190]
-- claim (advice): Jason Bay says: Leaders should make calls alongside reps in outbound blocks, which remotely can be a muted Zoom call or a virtual call floor such as Orum or Nooks; blocks can be for email as well as calls. [00:37:31, 00:38:00, 00:38:53] [v3DIZLYgGrE; Reinforcement (leaders), line 193]
-- claim (advice): Jason Bay says: Block dedicated time for call coaching, set a KPI for calls each manager coaches per week and check it with Outreach or Gong reports on which recordings managers open and coach. BuildOps SDRs had their best month of sales accepted opportunities, and their managers block coaching time. [00:38:00, 00:38:28, 00:38:53] [v3DIZLYgGrE; Reinforcement (leaders), line 196]
-
-## Account-based marketing
-
-Sources: 3
-Also called: ABM, ABM measurement, ABM pilots, ABM platform, one-to-one ABM
-
-Links:
-- is shaped by: Account scoring. Tiering let Recurly put spend where the upside was largest without breaking a test budget. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 123]
-- includes: Gifting. Shawn talks about gifting campaigns as part of ABM. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 153]
-- is a tool for: Offer testing. Recurly used ABM to test a sales hunch about a standalone offer in the market. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 109]
-- includes: Paid advertising. Jordan builds familiarity with the target account through ad air cover. [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86]
-- link not explained: Relationship selling. [J4snZzT7HzY]
-- shapes: Sales and marketing alignment. Dave says ABM gets marketing and sales on the same page. [J4snZzT7HzY; Position, line 13]
-- link not explained: Stakeholder mapping. [J4snZzT7HzY]
-
-Items:
-- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: ABM gets marketing and sales on the same page. [00:02:10, 00:02:35] [J4snZzT7HzY; Position, line 13]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: For anyone who knows which customers they want, ABM is an obvious choice. [00:02:10] [J4snZzT7HzY; Position, line 14]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: An Exit Five poll of 614 marketers found only 9% can prove their ABM works, and those 9% judge ABM by pipeline. [00:03:47, 00:04:17, 00:04:45] [J4snZzT7HzY; Position, line 15]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Judging ABM by pipeline alone misses much of how marketing works, because not every effect can be tied directly to pipeline. [00:04:55] [J4snZzT7HzY; Position, line 17]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: When Snowflake aimed a new feature for the first time at non-technical business personas such as marketers, it copied its executive so she could speak to the 25 most important accounts at once, through one-to-one personalized CMO demo videos run as ads. The personalization runs from the ad, where the CMO names the account, to the landing page, to sales follow-up. [00:08:21, 00:08:43, 00:11:26] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 30]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The audience for Snowflake's CMO video ads was decision makers at VP level and above only. [00:09:37] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 34]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Start small with accounts: the urge is 50 accounts, but 25 kept the effort focused. [00:09:56] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 37]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The middle of each video was one base demo of how the CMO used the feature with her own team, which gave credibility with marketing buyers. [00:10:56] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 41]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Contacts who engaged with the CMO video ads went back to sales for follow-up conversations. [00:11:50] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 43]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: 42% of targeted accounts had meetings at VP level and above, and some meetings came inbound: VPs emailed the CMO or account owner after seeing the LinkedIn ad. [00:12:38, 00:13:00] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 55]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The play worked through human, peer-to-peer contact from an executive who already has credibility. [00:13:00] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 60]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The play worked because a non-technical person demoed for a non-technical audience, not a technical CIO listing features. [00:13:27] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 61]
-- claim (prediction): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Asked why use a real person rather than an AI avatar of the CMO: with so much AI content, the human element will stand out as marketing gets more automated. [00:14:52, 00:15:10] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 65]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Amsive also runs programmatic and one-to-few ABM, and has a "random acts of ABM" budget for sudden signals or open doors. [00:17:25] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 70]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: ABM is often made too complicated; thorough plans have a place, but simple works too. His first one-to-one ABM build took two weeks at a small software company where he also ran demand gen and marketing ops. [00:17:55] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 72]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: One-to-one ABM is heavy enough that whole jobs exist for it. [00:17:55] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 73]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Chet Holmes' book The Ultimate Sales Machine started the idea as the "Dream 100", the top 100 people to sell to, contacted one by one. [00:18:23, 00:18:47] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 75]
-- example: For an earlier media company target he hired Ghostbusters actor Ernie Hudson to record a video, plus landing pages and a private cocktail event at Death & Co in New York; it worked but took a lot of time. [00:19:16] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 76]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Amsive is a marketing agency whose founder is CEO and trusts marketing, so he has less reporting pressure on a long ABM cycle than most. [00:25:42] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 101]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Marketing ran six things in parallel and watched signals to decide when sales stepped in: display ads and LinkedIn ads (both persona-mapped), C-level content, the revenue recovery benchmark Claude skill, email nurture from problem to offer, and events. [00:32:06, 00:32:35] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 134]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Marketing kept running to move accounts down the funnel and stay top of mind once opportunities opened. [00:33:35] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 140]
-- tool: A "campaign on a page" slide maps activation across funnel stages and channels; its contents are shown on screen only. [00:33:50] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 142]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: ABM is a long game; set early indicators and long-term goals. [00:47:22, 00:47:49] [J4snZzT7HzY; Panel Q&A, line 220]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: To persuade leadership to try ABM, present it as a two to three month pilot, longer for long plays, report progress clearly and own mistakes. [00:48:16] [J4snZzT7HzY; Panel Q&A, line 222]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Do meaningful things cheaply before spending $30,000 to $50,000 on an ABM platform. [00:48:43] [J4snZzT7HzY; Panel Q&A, line 223]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Start small; the win can be a sales champion who got a meeting and wants to repeat it, and that sales excitement moves leadership from one account to two, then 10, then 50. [00:49:07, 00:49:32] [J4snZzT7HzY; Panel Q&A, line 224]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: A booked meeting with a cold account can be the goal of an ABM play, not closed revenue. [00:49:52] [J4snZzT7HzY; Panel Q&A, line 226]
-- claim (product): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Vector's report "The Reality of ABM" surveyed over 200 marketers on where programs break down. [00:03:18] Sells: Vector (partner). [J4snZzT7HzY; Side topics, line 231]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Proton runs an ABM program that is going well. [00:02:10] [J4snZzT7HzY; Side topics, line 235]
-- claim (explanation): Patrick Spychalski says: ABM has a high-touch outbound side, done heavily where contract values are large and usually best run as a GTM copilot motion, and a side that makes assets, examples or demos to impress high-value accounts. [57:33, 57:52] [3jIhI-joTMc; 10. ABM asset generation, line 334]
-- tool: Claude Design makes slides, PDFs and ads from uploaded brand assets with the lowest effort, but its look is increasingly recognizable; it suits audiences that do not know or care about the AI look. [58:20, 58:49, 59:13] [3jIhI-joTMc; 10. ABM asset generation, line 340]
-- claim (advice): Patrick Spychalski says: Claude skills with design MCPs make custom assets that look human (also used for LinkedIn content) but take hours and many iterations. Do not have Claude build assets from scratch, which gives poor, inconsistent results; use MCPs built for design. [59:13, 59:36, 01:00:32] [3jIhI-joTMc; 10. ABM asset generation, line 341]
-- tool: Canva, Higgsfield and Recraft interfaces give quick one-off designs with no skill or MCP. [01:01:27] [3jIhI-joTMc; 10. ABM asset generation, line 342]
-- tool: Hyperframes is free and easy, and good for motion such as GIFs and short videos. [01:00:05] [3jIhI-joTMc; 10. ABM asset generation, line 347]
-- tool: Higgsfield AI covers basic design up to long videos to send prospects; he thinks it reached about $700 million ARR in about eight months. [01:00:05] [3jIhI-joTMc; 10. ABM asset generation, line 348]
-- claim (advice): Patrick Spychalski says: Make a separate skill for each asset type (images, slide decks, GIFs) and roll them out as a plugin, alone or inside a wider sales plugin, which is the recommended option. The agency also uses it to make client tutorials with GIFs and images. [01:00:32, 01:00:59] [3jIhI-joTMc; 10. ABM asset generation, line 350]
 
 ## Closed-lost reactivation
 
@@ -4646,28 +4703,6 @@ Items:
 - claim (advice): Taylor Haren says: Track emails needed per lead, per positive reply and per signup. [14:02, 14:30] [BGGD08Hponc; Step 7: tracking, line 134]
 - example: The campaign with the most positive replies was beaten by another on meetings booked, and that other campaign also had a higher show rate, visible only with proper analytics. [14:30, 14:59, 15:03] [BGGD08Hponc; Step 7: tracking, line 139]
 - claim (advice): Jason Bay says: Track conversion of calls and emails, meeting show rate and meeting-to-opportunity rate. [00:21:41] [v3DIZLYgGrE; Tech and measurement, line 122]
-
-## Paid advertising
-
-Sources: 3
-Also called: CTV, LinkedIn ads, air cover, display ads, surround sound, video ads, Google search ads, paid search
-
-Links:
-- is part of: Account-based marketing. Jordan builds familiarity with the target account through ad air cover. [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86]
-- comes before: Gifting. Lendio ran weeks of ads and outreach before the gift went out. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 194]
-
-Items:
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Snowflake used video because the product had to be shown, not described in text, and had to stand out with a human element. [00:09:11] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 33]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The CMO videos ran mainly on LinkedIn, for the best control over reaching the chosen accounts. [00:16:02] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 47]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The base demo also ran one-to-many to wider audiences. [00:16:02] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 48]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The personalized CMO video ads got 3.3x the engagement of Snowflake's other static ads. [00:12:10] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 54]
-- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: AI can still help scale ad delivery. [00:15:10] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 66]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He built familiarity with the target through air cover: webinars, emails, LinkedIn ads and programmatic ads. [00:21:57] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 86]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Before the gift, Lendio ran three to four weeks of surround sound: LinkedIn plus CTV, vertical-specific content and outreach to executives, department heads and the buying committee. [00:40:56] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 192]
-- claim (explanation): Austin Schneider says: Paid ads are getting harder: cost per booked meeting keeps rising, there is more competition, consumers are savvier about ads, and ads can burn money if run badly. [00:43] [iZn-AXStCB0; Why the usual channels are getting harder, line 20]
-- claim (advice): Rob Sobers, interviewed by Dave says: Google search ads have never been a great channel for Sobers, but if your data shows ad clicks and form fills, do not tear paid search down. [15:31, 16:24, 16:52] [pGqypiAg7vE; Channels, line 75]
-- claim (advice): Rob Sobers, interviewed by Dave says: Look at search as a consumer and notice how much sits above the first real result. [16:24] [pGqypiAg7vE; Channels, line 77]
-- claim (unknown): Rob Sobers, interviewed by Dave says: In the Exit Five community some question why they bid on their own brand keywords. [16:52] [pGqypiAg7vE; Channels, line 78]
 
 ## Relationship selling
 
@@ -5204,6 +5239,19 @@ Also called: booths, in-person events, mascots, trade shows
 - example: Sobers loves mascots and memorable brands: Varonis put a giant robotic cat, tied to its cat mascot, in the Las Vegas airport for trade show arrivals. [30:31, 31:00] [pGqypiAg7vE; Events and booths, line 131]
 - example: Varonis built an executive briefing center in Miami for meetings, counted as a marketing expense. [23:01] [pGqypiAg7vE; Side topics, line 217]
 
+## Global hiring and payroll
+
+Sources: 1
+Also called: HR and payroll platforms, international expansion, payroll engines
+
+- claim (prediction): Chris Lee says: The world leader in HR, payroll, IT and AI should be worth a trillion dollars, and Deel can become a trillion-dollar company, a view Lee calls controversial. [45:32, 46:57] Sells: Deel (own-offer). [KGLfaDQWqKk; Position, line 17]
+- example: Leading Granular's US sales team, Lee cold called and emailed Australian farmers at odd hours, which did not scale, and planned to move there for four to six months to start a team. The company had no global experience, though its executives did, and HR blocked his first Australian offers for lack of a local entity, compliance setup or way to pay, delaying the launch about nine months. [03:27, 03:56, 04:19, 04:42] [KGLfaDQWqKk; Lee's path to Deel, line 40]
+- claim (opinion): Chris Lee says: Lee joined because he had felt the problem himself: with Deel, Granular could have launched in Australia in two days. He expected other startups expanding globally to have the same need. [08:29, 08:58] Sells: Deel (own-offer). [KGLfaDQWqKk; Lee's path to Deel, line 56]
+- claim (product): Chris Lee says: Deel is a global HR, payroll, IT and AI platform with four verticals and over 20 products. [11:37, 21:16] Sells: Deel (own-offer). [KGLfaDQWqKk; What Deel sells, line 61]
+- claim (product): Chris Lee says: For US companies Deel handles hiring, pay and getting laptops to new hires by their start date; its differentiator is compliant hiring, pay and management in pretty much any non-sanctioned country. [12:00, 12:19] Sells: Deel (own-offer). [KGLfaDQWqKk; What Deel sells, line 62]
+- claim (explanation): Chris Lee says: Public HR and payroll companies are worth about $300B in market cap, plus a few hundred billion in private ones. Incumbents built for the US, the most mature market, but it is about 5% of world population (about 300 million people, far fewer on payroll), leaving 95% of the potential market outside; incumbents ignoring it is one reason Deel grew fast. [46:03, 46:29, 46:57] Sells: Deel (own-offer). [KGLfaDQWqKk; Market vision and own infrastructure, line 200]
+- claim (product): Chris Lee says: Many payroll companies rely on the same few outside vendors for payroll and tax calculation (tax owed, for example by visa and time spent in each country), while some, like ADP in the US, have their own engine. Deel builds its own to control speed and experience, with engines in about 60 or more countries including the US, more each quarter and, to Lee's knowledge, more than any other company, giving clients US-style payroll speed and experience wherever they hire through Deel. [49:47, 50:11, 50:40, 51:08] Sells: Deel (own-offer). [KGLfaDQWqKk; Market vision and own infrastructure, line 210]
+
 ## Influencer marketing
 
 Sources: 1
@@ -5278,6 +5326,19 @@ Also called: marketing management, player-coach managers
 - claim (prediction): Rob Sobers, interviewed by Dave says: Sobers expects the hands-on expert manager model may break at very large scale, having never worked somewhere Amazon's size. [34:14] [pGqypiAg7vE; Team design and leadership, line 149]
 - example: Airbnb also works with hands-on leaders, and its CEO talks about a communication tax: more managers who want to talk instead of writing copy or building campaigns. [34:39, 34:55] [pGqypiAg7vE; Team design and leadership, line 150]
 - claim (advice): Rob Sobers, interviewed by Dave says: Protect focus time; Sobers hung up after interrupting his VP of product marketing in deep work. [34:55, 35:19] [pGqypiAg7vE; Team design and leadership, line 151]
+
+## Moving upmarket to enterprise
+
+Sources: 1
+Also called: enterprise sales motion, multi-product sales
+
+- claim (explanation): Chris Lee says: Consolidating vendors is currently the main reason Deel wins deals: customers often have ten products patched together for global HR and payroll, and buyers want to drop old, disconnected, non-AI-native vendors for one platform. [20:46, 21:37, 21:56] Sells: Deel (own-offer). [KGLfaDQWqKk; Position, line 14]
+- claim (result): Chris Lee says: Deel started with one transactional product sold to SMBs, and the founders could often get a signup by phone within the first 30 minutes of the first call. [17:32, 17:54] Sells: Deel (own-offer). [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 90]
+- claim (explanation): Chris Lee says: Very large companies are rarely built on one product, so expansion needs a platform and more segments. Most companies take seven to ten years to reach this maturity; Deel had one to two years to build playbooks and process. [18:12, 18:32, 22:25] [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 92]
+- claim (explanation): Chris Lee says: Unlike many product-led AI companies, Deel scaled mainly through a sales-led motion. [20:19] Sells: Deel (own-offer). [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 94]
+- claim (explanation): Chris Lee says: Deel's products are too complex for a simple product-led motion, though Lee would like to see one. [20:19, 20:46] Sells: Deel (own-offer). [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 95]
+- claim (explanation): Chris Lee says: Replacing an HR system is hard because it is the source of truth, like a CRM is for sales. [21:16] [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 98]
+- claim (advice): Chris Lee says: Moving to mid-market and enterprise needed a different talent profile, plus enablement and training. [21:56, 22:25] [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 100]
 
 ## Objections and price questions
 
@@ -5390,6 +5451,48 @@ Also called: forward deployed engineers, user activation
 - claim (explanation): Amos Bar Joseph says: Older onboarding was a fixed checklist of steps that was not smart enough to take users further. [00:26:28] [qlQKWvuLSU0; AI product onboarding, line 97]
 - claim (explanation): Amos Bar Joseph says: Smarter models and the harnesses built on them now allow things in onboarding that were not possible before. [00:26:48] [qlQKWvuLSU0; AI product onboarding, line 98]
 
+## Remote teams
+
+Sources: 1
+Also called: remote sales team, remote work
+
+- claim (opinion): Chris Lee says: Deel was Lee's first remote job and he does not expect to want office work again. Remote is not very different from a large office where reps sit on video calls in closed rooms, saves commute time and money, lets people use their own setup, and makes scaling easier because he can hire anywhere in the US and Canada, not within 30 miles of an office. [13:09, 13:37, 14:07, 14:34, 15:03] [KGLfaDQWqKk; Remote sales team, line 77]
+- claim (method): Chris Lee says: Remote teams still build rapport through offsites and other gatherings. [15:26] [KGLfaDQWqKk; Remote sales team, line 81]
+- claim (method): Chris Lee says: Rapport-building includes an annual week-long international sales kickoff for the global team (in places such as Dubai and Spain), quarterly offsites, local hubs with WeWork days and dinners, and heavy Slack use including audio notes and videos. [15:50, 16:10] [KGLfaDQWqKk; Remote sales team, line 82]
+- claim (opinion): Chris Lee says: First in-person meetings after years of remote work feel like meeting an old friend. [16:33, 17:02] [KGLfaDQWqKk; Remote sales team, line 86]
+- claim (advice): Chris Lee says: Remote teams have to be deliberate about splitting time between work and rapport. [17:02] [KGLfaDQWqKk; Remote sales team, line 87]
+
+## Sales experience design
+
+Sources: 1
+Also called: buying experience, five-star sales experience
+
+- claim (advice): Chris Lee says: Manage sales experience, not only customer experience, like a five-star hotel: it has a gate, knows your arrival time, greets you by name at the car, takes payment and ID in advance so there is no queue, adds chocolates and has a concierge offer to book dinner. A three-star hotel is predictable, with about a 20-minute check-in wait and no wow moment. Lee has rarely discussed this publicly because others copy what works. [37:58, 38:25, 38:53, 39:17, 39:42, 40:10] [KGLfaDQWqKk; Five-star sales experience, line 142]
+- claim (advice): Chris Lee says: Map the whole current sales process end to end, starting from the inbound lead, rate today's experience at each step and define what one level or more higher looks like, even a 10-star version. [40:10, 40:40, 41:10] [KGLfaDQWqKk; Five-star sales experience, line 148]
+- claim (advice): Chris Lee says: Choose which sales experience improvements to invest in based on your product, persona and industry; some cost money and some do not. [41:10, 41:39] [KGLfaDQWqKk; Five-star sales experience, line 151]
+- claim (advice): Chris Lee says: Ask whether you are available on weekends when a founder wants to meet, as a five-star hotel is available 24/7. [41:39] [KGLfaDQWqKk; Five-star sales experience, line 152]
+- claim (method): Chris Lee says: During evaluation, senior leadership researches the prospect, introduces itself and promises to work hard for them, and the prospect gets contacts for the head of sales, director and the account executive's manager. Lee says he has given his cell number to thousands of people. [42:10, 42:34] [KGLfaDQWqKk; Five-star sales experience, line 153]
+- claim (method): Chris Lee says: Ask prospects what they liked, disliked and would improve in the sales process. Lee keeps an internal leaderboard of positive and negative prospect responses, unknown to most reps. [42:34, 43:01] [KGLfaDQWqKk; Five-star sales experience, line 156]
+- claim (explanation): Chris Lee says: Buyers are swayed by whether they like the seller, and want a competent guide through an expensive and possibly painful evaluation. [43:29, 43:49] [KGLfaDQWqKk; Five-star sales experience, line 158]
+
+## Sales process and operations design
+
+Sources: 1
+Also called: process bottlenecks, systems thinking for sales
+
+Links:
+- shapes: Growing a software company. One broken process or slow SLA can clog the whole system. [KGLfaDQWqKk; Systems thinking for sales, line 180]
+
+Items:
+- claim (advice): Chris Lee says: A founder starting today should build an AI-driven sales process before hiring a big sales team. [56:27] [KGLfaDQWqKk; Position, line 16]
+- claim (opinion): Chris Lee says: Lee does not want to hand AI process knowledge to operations or RevOps alone. [56:57] [KGLfaDQWqKk; Systems thinking for sales, line 174]
+- claim (explanation): Chris Lee says: A sales process is a branching system of if-then workflows that includes the talent you hire and incentives, which dictate team behaviour, and also depends on legal, deal desk, RevOps and onboarding. [57:24, 57:54, 58:23] [KGLfaDQWqKk; Systems thinking for sales, line 175]
+- claim (opinion): Chris Lee says: Lee wants a visual of the go-to-market system, like watch gears, but has not seen one exist. [58:23, 58:45] [KGLfaDQWqKk; Systems thinking for sales, line 179]
+- claim (advice): Chris Lee says: One broken process or slow SLA can clog the whole system, so break problems into their smallest constraints and optimise around them. [58:45, 59:15, 59:44, 01:00:44] [KGLfaDQWqKk; Systems thinking for sales, line 180]
+- claim (advice): Chris Lee says: Rebuild from first principles instead of copying a previous company. [01:00:44] [KGLfaDQWqKk; Systems thinking for sales, line 184]
+- claim (advice): Chris Lee says: Ghostbuster is a real, well-paid role listed on Deel's careers page, and Lee thinks other companies should be hiring Ghostbusters too. The profile is AI workflow experience, probably a consulting or operations background, and systems thinking. [01:01:10, 01:01:31] [KGLfaDQWqKk; Ghostbuster role, line 187]
+- claim (method): Chris Lee says: A Deel Ghostbuster analyses processes across the business and how long work takes, and automates formerly manual processes with AI. Lee can put one on any problem in any department to design a new workflow, carry it out and own it end to end; a neutral owner helps because one team's problem may not be another's priority. [01:03:24, 01:03:54, 01:04:18, 01:04:47] [KGLfaDQWqKk; Ghostbuster role, line 193]
+
 ## SEO content
 
 Sources: 1
@@ -5453,6 +5556,7 @@ Items:
 - JNs9AKrjT28: Alex Hormozi’s $200M+ Cold Email Strategy (Full Breakdown), Richard Illingworth. https://www.youtube.com/watch?v=JNs9AKrjT28
 - JV1rc3lbUZ4: How to Become a Go To Market Engineer (Advice from 20 Top GTMEs), Tim Yakubson. https://www.youtube.com/watch?v=JV1rc3lbUZ4
 - KBOk_ePE9Fk: $7M Founder: How I Use Claude for Cold Outreach (B2B sales), Alex Vacca. https://www.youtube.com/watch?v=KBOk_ePE9Fk
+- KGLfaDQWqKk: How Deel Scaled From $1M to $1.5B / Chris Lee, Chris Lee. https://www.youtube.com/watch?v=KGLfaDQWqKk
 - N_HAfuyMlpM: Watch Me Build a $200,000 Cold Email System for a Stranger in 30 minutes, Christian Bonnier, Daniel. https://www.youtube.com/watch?v=N_HAfuyMlpM
 - NjNHNa1R_OM: Grok Bot + Clay Just Broke B2B Lead Gen, Michael Gardiner. https://www.youtube.com/watch?v=NjNHNa1R_OM
 - Ouq5ayjDmmI: Apify Tutorial / How to Scrape Leads 2026, Alex Vacca. https://www.youtube.com/watch?v=Ouq5ayjDmmI
