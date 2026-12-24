@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 41
+Sources: 42
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -125,10 +125,11 @@ Also called: selling through videos
 - example: The deck's skills section covers the state of cold calling and his cold call framework, plus the state of cold email and examples of good emails, including one with an offer (shown on screen). [00:53:55] Sells: Outbound Squad (own-offer). [v3DIZLYgGrE; Prompts in his set, line 263]
 - claim (unknown): Jason Bay says: He is CEO of Outbound Squad, which sells sales training and consulting. It began in 2016 as an appointment-setting agency doing bulk email and LinkedIn outreach, then moved to training as mass blasting went out of style. Clients he names include Zoom, Gong and Shopify. [00:00:01, 00:00:29, 00:00:52] Sells: Outbound Squad (own-offer). [v3DIZLYgGrE; Side topics, line 274]
 - claim (product): Jason Bay says: He promotes a free cold calling audit with benchmarking, his own offer that serves his business, for sales or enablement leaders with 20 or more reps, about three spots a month. [00:56:32, 00:57:03, 00:57:32] Sells: Outbound Squad (own-offer). [v3DIZLYgGrE; Side topics, line 278]
+- claim (unknown): David Walker-Dobson says: The speaker founded a go-to-market engineering agency, heard as "10 Go-To-Market Engineering Agency" (name not checked), so he gains from selling these systems. The video description offers a booked call for the agency's growth systems and promotes his newsletter. [00:24] Sells: 10 Go-To-Market Engineering Agency (own-offer). [orVVn-APQMI; Side topics, line 139]
 
 ## Speaker background
 
-Sources: 37
+Sources: 38
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -275,6 +276,8 @@ Also called: guest background, who is speaking
 - claim (result): Matt Lucero says: Clay is one platform behind over a million cold emails a month for his agency and its clients, and just under 5,000 sales meetings have been booked for them. [00:00] Sells: His outbound agency (own-offer). [jEkDgA8hPmo; Position, line 13]
 - claim (result): Taylor Haren says: Taylor Haren says he has built cold email into a large revenue channel many times, that his agency sends over 12 million cold emails a month, and that it has sent over 50 million cold emails with this system. [00:00, 05:10, 15:32] Sells: Taylor Haren's cold email agency (own-offer). [BGGD08Hponc; Position, line 13]
 - claim (unknown): Jason Bay says: Gong is both a client and his partner for the data cited. [00:00:52, 00:16:10] [v3DIZLYgGrE; Side topics, line 277]
+- claim (unknown): David Walker-Dobson says: His next video covers Clay table architecture and will explain why table designs differ by circumstance. [10:58, 11:34] [orVVn-APQMI; Next steps, line 19]
+- claim (result): David Walker-Dobson says: He says the agency has built systems in many B2B niches, including cybersecurity and marketing agencies, and that the work spans the UK, US and Europe. [00:24] Sells: 10 Go-To-Market Engineering Agency (own-offer). [orVVn-APQMI; Side topics, line 141]
 
 ## AI assistants in outbound
 
@@ -653,7 +656,7 @@ Items:
 
 ## List building
 
-Sources: 29
+Sources: 30
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -680,6 +683,7 @@ Links:
 - is shaped by: Data enrichment. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
 - comes before: Data enrichment. After the Maps scrape, AI enrichment searches for contacts at each company. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
 - includes: Data enrichment. LeadsForge enriches the prospect data from the web as part of finding prospects. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
+- shapes: Data enrichment. The list data's source or format decides the order of enrichment. [orVVn-APQMI; System 3: outbound, line 123]
 - comes before: Email sequencers. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
 - comes before: Email sequencers. His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly. [Ouq5ayjDmmI; Which actors fit which agency, line 74]
 - comes before: Email verification. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
@@ -904,6 +908,151 @@ Items:
 - claim (method): Matt Lucero says: He capped the demo at 50 people to avoid burning credits and saved the results to a new workbook. Clay suggested enrichments (full profile, AI summary of LinkedIn, work email and professional posts), but he skipped extra enrichment and created the table of 50 or so leads. [09:43, 10:10, 10:39] [jEkDgA8hPmo; Step 1: build the lead list, line 93]
 - claim (product): Matt Lucero says: The whole list build can be done in a few minutes. [19:43] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 130]
 - claim (opinion): Matt Lucero says: Phone numbers or an AI personalised first line are optional further enrichments, but for his outbound a targeted list with emails is pretty much enough. [26:23] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 158]
+- claim (explanation): David Walker-Dobson says: Outbound systems are either static or signal-based (dynamic). [08:57] [orVVn-APQMI; System 3: outbound, line 113]
+- tool: Outbound list sources are custom scraping, market signals (dynamic list building), social signals (Trigify), public databases (Clutch, G2) and data providers, paid or scraped (Apollo, ZoomInfo, Crunchbase). [09:30] [orVVn-APQMI; System 3: outbound, line 117]
+
+## Data enrichment
+
+Sources: 26
+Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers, waterfall enrichment
+
+Links:
+- shapes: Account scoring. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
+- comes before: Account scoring. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
+- link not explained: Account scoring. [hpp8e7NZsDY]
+- comes after: Account scoring. Work emails are found after the leads are checked for fit. [jEkDgA8hPmo; Workflow order, line 26]
+- is done with: AI assistants in outbound. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
+- comes before: AI assistants in outbound. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- is done with: AI assistants in outbound. Claude Code, with company tools connected, is used to run enrichment logic. [dWLu_pxswo8; Tool stack, line 134]
+- comes before: Automated experimentation. Every wanted data point and signal is collected before experimenting. [qw0xdTtzK1w; Step 2: full TAM data up front, line 81]
+- includes: Buying signals. Signals and research is the fourth layer of the enrichment design. [orVVn-APQMI; Enrichment design: four layers, line 62]
+- is set against: Contact data quality. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- comes before: Email verification. Emails are found and then validated. [jEkDgA8hPmo; Workflow order, line 27]
+- is a tool for: Gifting. Clay found the contacts and HQ addresses the gifts were sent to. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 207]
+- is part of: GTM engineering. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
+- is part of: GTM engineering. Clay's definition of the role includes data enrichment. [xJBMTwArrWg; The role, line 21]
+- is part of: GTM engineering. Intelligence and enrichment is layer 2 of the architecture. [orVVn-APQMI; Three-layer architecture, line 27]
+- is shaped by: Ideal customer profile. The lead database compares which vendor has the most valid data for each ideal customer. [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
+- shapes: Inbound lead capture and routing. Form fields can only be removed with near full enrichment coverage. [3jIhI-joTMc; 7. Inbound forms and routing, line 304]
+- comes after: List building. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- shapes: List building. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
+- comes after: List building. After the Maps scrape, AI enrichment searches for contacts at each company. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
+- is part of: List building. LeadsForge enriches the prospect data from the web as part of finding prospects. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
+- is shaped by: List building. The list data's source or format decides the order of enrichment. [orVVn-APQMI; System 3: outbound, line 123]
+- is shaped by: Market segmentation. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
+- comes before: Market segmentation. After enrichment, a second AI layer segments the companies further. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 84]
+- comes after: Outbound metrics. Capturing comes before contacting (coverage) in the five C's order. [F1U-YNM3zoA; Position, line 14]
+- shapes: Personalization. A formula column turns the enriched top client or service into a line for the email. [hpp8e7NZsDY; Clay enrichment, line 166]
+- shapes: Personalization. Extra company details are gathered to personalise the emails with. [NjNHNa1R_OM; Campaign 1: active job posts, line 33]
+- is done with: Web scraping tools. A website crawling library is used to find keywords such as meeting booking wording. [qw0xdTtzK1w; Data tools, line 133]
+- is done with: Workflow automation. The Clay workflow takes the domain and runs enrichment. [jZR8ctZu8RI; Step 5: build the Clay workflow, line 98]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude can find email and phone details for ICP contacts: give a company domain, get decision makers' phone numbers, cold call them and book a meeting, which he says is best for SDRs [01:16, 01:23, 01:37, 01:44] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 34]
+- claim (product): Hlib Storchak says: Asked with the demo prompt to find the email address of the contact, Clay in Claude returned it, and he says it was correct. [07:11, 07:14, 07:18, 07:30, 07:34, 07:37] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 57]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring state, around 10 plays, each with its own provider, pull ad spend, tech stack, funding and other signals. [04:07, 04:09, 04:11, 04:14] [xcmKswWJSY0; The account states, line 68]
+- tool: Adyntel is one of his main providers, used for ad spend data. [08:23, 08:25, 08:26] [xcmKswWJSY0; Questions, line 112]
+- claim (result): Tim Yakubson says: Requiring phone numbers sharply cuts the number of Apollo search results: the mobile and valid phone filter qualifies at best 1 in 100 prospects, and it is a must for cold callers. [15:08, 15:11, 15:16, 15:21, 15:29, 15:35] [9ZgJyU9OCx0; Part 2: people and company lists, line 87]
+- claim (advice): Tim Yakubson says: To enrich a list in Apollo, go to the search icon, Lists, open the list, select all, Apply, then use Enrich emails to find prospect emails. [21:49, 21:54, 22:04, 22:11, 22:15] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 119]
+- claim (advice): Tim Yakubson says: Source the list first, enrich emails and phones next, then run Research with AI. [22:19, 22:25] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Pull a report of contacts created or exported in the past 2 to 3 months by provider and check phone and email fill rates. [00:35:04, 00:35:14, 00:35:26] [F1U-YNM3zoA; Actions and next steps, line 22]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The contacting C is coverage: whether you hold a channel to reach the person; Matthew Volm's name at RevOps Co-op is useless without a phone, email or LinkedIn URL. [00:27:12, 00:27:25, 00:27:27, 00:27:34] [F1U-YNM3zoA; Contacting: coverage, line 108]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure what share of prospects have email, phone, email or phone, and email and phone, split by segment, such as region or industry, because provider fill rates differ across them. [00:28:06, 00:28:15, 00:28:18, 00:28:28, 00:28:34] [F1U-YNM3zoA; Contacting: coverage, line 110]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: With several data providers, compare the fill rate of each to see which gives the best results. [00:28:44, 00:51:35, 00:51:40] [F1U-YNM3zoA; Contacting: coverage, line 112]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: A 50 to 80% phone and email fill rate is normal across providers. [00:35:33, 00:35:46] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 136]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Fill rates in the 90s, with reps exporting 25 contacts a day, are a red flag: they mean reps filter by phone and email in the provider before choosing contacts, such as an AE given Acme Inc who filters for phone and email first, then searches for CISOs. [00:36:00, 00:36:14, 00:36:28, 00:36:32, 00:36:43, 00:36:46, 00:36:48] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 137]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Filtering by phone and email halves the TAM; at a rough 50% provider fill, half of good-fit contacts are cut. [00:36:58, 00:37:07, 00:37:12] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The manager sign of fill-rate filtering is reps constantly asking for new accounts because they burned theirs. [00:37:35, 00:37:40] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 141]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Let ops enrich in CRM with several providers so all sourced good-fit contacts are used, which also lets them measure each provider's validity on the ICP. [00:37:57, 00:38:05, 00:38:17, 00:38:23] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 142]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Mono data orgs use one provider, such as ZoomInfo or Cognism, across the whole org; regionalized orgs use two to four providers, usually two, such as Apollo in the US and Lusha overseas; supplemental orgs, large and small, use many data providers, as in a 20-person sales org that had five providers as Chrome extensions, with the leader not knowing the passwords for three. [00:39:14, 00:39:20, 00:39:30, 00:39:36, 00:39:48, 00:39:54, 00:39:59, 00:40:13, 00:40:22] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 148]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, one respondent has five or more data providers and most use two to four. [00:40:30, 00:40:37] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 153]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: One data provider is usually not enough because of coverage gaps and correctness issues. [00:40:44, 00:40:48] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 154]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: No one in the poll answered that they use no data provider. [00:41:03] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 155]
+- claim (product): Austin Schneider says: In Instantly, click find emails to enrich each lead profile. The enrichment pulls the LinkedIn profile, headline and summary, and also verifies the email so it reaches the inbox. [07:24, 07:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Building the list in Instantly, line 98]
+- tool: Clay is still a valuable tool to learn, and for an in-house GTM engineer at one company it is worth learning alongside Claude Code or other tools. [10:55] [dWLu_pxswo8; Tool stack, line 136]
+- claim (explanation): Hlib Storchak says: Most GTM agencies serving many clients do not use Clay, as it does not suit the agency model. [10:55] [dWLu_pxswo8; Tool stack, line 137]
+- claim (opinion): Jai Toor says: There is no best data provider; it depends on needs, vertical and customer base. [08:42] [dvSdi86fa9A; Signal audit, line 117]
+- claim (opinion): Jai Toor says: Internet data is now effectively free and easy to access. [10:39] [dvSdi86fa9A; Why it changes now, line 133]
+- claim (method): Taylor Haren says: After a Maps scrape, AI enrichment searches public sources for contacts at each company [07:48] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
+- tool: Their AI lead finder was later added to the regular process, not only Maps scrapes, and can find anyone online [08:35] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 91]
+- claim (method): Taylor Haren says: When AI Ark has no match for a company, their AI search finds the contacts [08:35] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 93]
+- claim (method): Taylor Haren says: With no valid email for a person, their AI lead finder looks for their other emails, personal or from another job. Senior people often partner or consult at several companies, so they are contacted at the other address about the company that fits [09:01, 09:12] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 95]
+- claim (method): Taylor Haren says: The AI lead finder runs for every company where the first extraction returned data [09:12] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 97]
+- tool: The AI lead finder outputs a LinkedIn profile, confidence level and reasoning on fit for each lead [09:12] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 98]
+- claim (method): Taylor Haren says: Each LinkedIn URL goes through their usual waterfall to get the email [09:41] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 99]
+- claim (result): Taylor Haren says: Apollo or LinkedIn yield about 30% of a list validated, while their system reaches over 95% of target contacts with a valid email [09:41] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 100]
+- claim (method): Taylor Haren says: Their lead database tracks where each lead came from so vendors can be compared in real time on which has the most valid data for each ideal customer. For example, LeadMagic might lead on cybersecurity contacts while Wiza does better on ecommerce [13:06, 13:17, 13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
+- claim (method): Taylor Haren says: Vendor comparison lets his team tune the enrichment waterfall per client and industry [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 135]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: LeadsForge enriches the prospect data from the web and passes it to Salesforge. [00:08:21] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In LeadsForge you can look up each prospect's role, LinkedIn page and phone number. [00:08:51] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 105]
+- claim (product): Michael Saruggia says: Claude has no data of its own and needs Deepline to connect the stack, while Clay already has this built in. [00:03:03] [pudUuhy5BgQ; Tech stack, line 45]
+- tool: Clay found the contacts, confirmed they were in the United States and found the HQ address for the gifts. [00:45:07] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 207]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Proton also uses Clay and struggles to tell home workers from office workers. [00:45:57] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 209]
+- tool: In Clay, the normalize company name enrichment strips suffixes so copy sounds human, for example Connect Incorporation became Connect (name not checked). An enrichment can also join first and last name. [00:24:17, 00:24:46, 00:25:06] [hpp8e7NZsDY; Clay enrichment, line 158]
+- tool: Sculptor, Clay's built-in assistant, helps work around problems. [00:26:23, 00:26:52] [hpp8e7NZsDY; Clay enrichment, line 164]
+- claim (product): Jayden Leilua says: The skill's output fields are first name, last name, full name, email, status, title, seniority, department, LinkedIn URL, location and city. The full name column allows an email waterfall when scraping a small niche. [00:35:25, 00:35:54, 00:36:02] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 192]
+- claim (method): Tim Yakubson says: Umar first checks the inbound enrichment table in Clay for errors and edge cases; the tables run to about 115 or 120 columns. [00:11:01] [JV1rc3lbUZ4; Day to day, line 64]
+- claim (method): Tim Yakubson says: Umar looks for places to add enrichment providers, since reverse lookups start from only an email; the lookup finds the LinkedIn profile and company. [00:11:01, 00:11:30] [JV1rc3lbUZ4; Day to day, line 66]
+- tool: For data APIs such as Prospeo and Snov.io, know what data each returns (name not checked). [01:07:19] [JV1rc3lbUZ4; Top tools besides Clay, line 293]
+- tool: He reused his existing enrichment waterfall: Clearbit, Exa, RapidAPI, LinkUp, his own email finders and verifiers, and another "hidden" API that he does not name. [05:33] [CdHBkAhQHNc; Step 3: what was built, line 77]
+- claim (result): Remo Duzkale says: Leads were scraped for both demand and supply, but a run through the pipeline showed emails and statuses as false or missing. The main problem was that it could not pinpoint the decision maker, no verified emails were coming through and there were too few supply leads. [07:55, 08:15, 08:44] [CdHBkAhQHNc; Step 5: fixes during the build, line 117]
+- claim (method): Remo Duzkale says: The fix for missing contacts is to keep adding enrichment fallbacks; he added more fallback points to get more leads. [08:15, 08:44, 09:41] [CdHBkAhQHNc; Step 5: fixes during the build, line 119]
+- claim (result): Remo Duzkale says: A later check showed contacts found 10 out of 10, with emails found and verified. Enrichment was still low, put down to the Instantly API on EU industrial companies, and Exa is mentioned right after, apparently as part of the remedy. [09:11] [CdHBkAhQHNc; Step 5: fixes during the build, line 123]
+- tool: The standard company data shown in the B2B SaaS example can be had from Clay and its derived data points. The video description has his affiliate signup link for Clay. [04:25] Sells: Clay (partner). [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 87]
+- example: For a customer targeting B2B SaaS, custom data was collected on top of the standard data: the top need was knowing each company's sales motion and the second was each company's pricing. [04:25, 04:54] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 88]
+- example: Sales motion data points: demo booking call to action, contact sales call to action, soft match and matched text, and "Talk to sales", "Get a demo" and "Meet with somebody" buttons. [04:54] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 94]
+- example: Pricing data points: lowest and highest price listed on the website, enterprise plan and free trial. [05:16] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 100]
+- example: Team data points: number of sales leaders, sales individual contributors and marketing leaders, and whether there is a CRO, VP of sales, director of sales, CMO, VP of marketing or go-to-market engineer. [05:44] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 104]
+- example: Other data points: running Meta ads, running Google ads, having case studies on the website, which case studies are mentioned, and an offer summary. [05:44] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 113]
+- tool: Most of the data comes from RapidAPI, Apify, Prospeo and BlitzAPI (the BlitzAPI name is not checked). [06:14] [qw0xdTtzK1w; Data tools, line 129]
+- tool: The Batch API with GPT-5 Nano does some of the AI processing. [06:14] [qw0xdTtzK1w; Data tools, line 134]
+- claim (advice): Eric Nowoslawski says: To pick a data provider, tell Claude Code which data you want and ask who supplies it, or search Google. [06:43] [qw0xdTtzK1w; Data tools, line 137]
+- claim (method): Michael Gardiner says: After finding the skateboarding prospects, have Clay add email addresses and LinkedIn profiles where available. [07:10] Sells: Clay (partner). [NjNHNa1R_OM; Campaign 2: shared interests, line 70]
+- claim (method): Michael Gardiner says: Use each podcast guest's name to find their contact details, including email and LinkedIn. [11:53] [NjNHNa1R_OM; Campaign 5: podcast guests, line 111]
+- claim (advice): Patrick Spychalski says: Data is still the core of most GTM systems and sets their quality, so care about it as much as the system. For example, a poor email finder and validator giving 50% coverage leaves half the leads unused. [07:25, 07:54] [3jIhI-joTMc; Five tenets, line 27]
+- claim (advice): Patrick Spychalski says: Data quality varies hugely between providers, so use the best you can find. Aggregating providers in waterfalls can raise coverage well above what tools like ZoomInfo or Apollo give. [07:54, 08:23, 08:52] [3jIhI-joTMc; Tenet 4: data, line 55]
+- claim (advice): Patrick Spychalski says: Data waterfalls should follow your own internal data guidelines. [08:23] [3jIhI-joTMc; Tenet 4: data, line 57]
+- claim (advice): Patrick Spychalski says: Find local business emails and phones with Deepline waterfalls. Many small or less online companies have no email in any database, so if waterfalls underperform, scrape the company website or Better Business Bureau for a contact email. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 222]
+- tool: Clay covers qualification firmographics such as industry, funding and revenue, can scrape 10-Ks and find recent news for personalization, and can find contacts and rank them by seniority. [43:30] [3jIhI-joTMc; 5. Fully automated outbound, line 255]
+- claim (advice): Patrick Spychalski says: Skip any enrichment that does not affect scoring, qualification or the message. [43:30] [3jIhI-joTMc; 5. Fully automated outbound, line 258]
+- tool: Use a Clay or Deepline waterfall, or both together, to enrich inbound form leads. [51:52, 52:17] [3jIhI-joTMc; 7. Inbound forms and routing, line 306]
+- claim (advice): Patrick Spychalski says: For fields like funding rounds, enrich first, then compare with the CRM value. [01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 387]
+- tool: Deepline is an MCP that aggregates data providers for Claude workflows, with great coverage and waterfalls. [01:12:04] [3jIhI-joTMc; Other tools, line 417]
+- claim (advice): Crissy and Charlie says: Claude Code is very good for a one-off hunt for a specialist data point across all accounts, such as web research, tools used or job descriptions. [14:01, 14:29] [vguSh8vN00Y; Which to use, line 94]
+- claim (advice): Crissy and Charlie says: For building a proprietary data set with some core enrichment and then pushing the account list in, either Clay or Claude Code works, and Claude Code may be quicker without complex Clay tables. [14:29, 14:54, 15:21] [vguSh8vN00Y; Which to use, line 95]
+- claim (product): Crissy and Charlie says: Clay makes data types and sources easier to understand and access for GTM use cases. [17:37] [vguSh8vN00Y; Which to use, line 109]
+- claim (explanation): Crissy and Charlie says: Easy enrichment means fields such as industry and job title, while richer enrichment structures unstructured web data to find data points no database has yet. [18:37, 19:06] [vguSh8vN00Y; Enrichment and agents, line 116]
+- claim (advice): Crissy and Charlie says: Core enrichment, even complex agent-based research on unstructured data, should run the same way each time, so level three is enough; the freedom of a level four agent, which can decide to do things differently, might suit the edges, not the chosen core data points. A client example, finding job descriptions showing a change in how legal contracts are handled and pushing that to Salesforce, has little agency, and he questions whether it needs Claude Code at all. [19:06, 19:34, 20:02] [vguSh8vN00Y; Enrichment and agents, line 118]
+- claim (advice): Crissy and Charlie says: Plain contact finding and CRM refresh needs no AI or tokens, only enrichment vendors; in a client example a Clay process finds and refreshes CRM contacts for new accounts and accounts that meet thresholds. AI is needed to structure unstructured data such as job descriptions. [21:56, 22:27, 24:14] [vguSh8vN00Y; Enrichment and agents, line 127]
+- tool: The email finding waterfall runs AI Ark first, which has BounceBan built in for its emails at no extra cost, then Prospeo, which fills most of the gaps, then BetterContact. [11:31] [rAnJtbvq6xo; Step 6: find and verify emails, line 99]
+- claim (product): Alex Vacca says: Origami's own AI agent finds each lead's company, role and verified email. [02:26] [KBOk_ePE9Fk; Step 3: tools, line 51]
+- claim (advice): Alex Lindahl and Everett (Clay) says: Completed runs are not enough to judge quality: for example, 10 complete runs with only 2 LinkedIn profiles signals a needed change. [31:49] [jZR8ctZu8RI; Step 7: debug and check data quality, line 133]
+- tool: Step 2: Get Leads (name not checked) does the first enrichment of the whole list. It wins on its unlimited plan, while Apollo charges credits on export: Leadbird paid Apollo about $96,000 last year for about 1 million credits a month (12 million in total), and Abraham says he could pull 12 million from Get Leads in a single month. Its enrichment rate can be lower in some segments, but he rates it an easy first step for the price. [27:53, 28:21, 28:47] [WJhUygkLl_0; List building stack, line 133]
+- tool: Step 3: LeadMagic, among others, sits at the top of a waterfall to find more emails, only if needed. [28:47] [WJhUygkLl_0; List building stack, line 134]
+- tool: Clay linked a spreadsheet to the internet, so a row could pull outside data about a person or company without code, finding more from a company website or a person's name. Users combined APIs, databases and automation in one table, reaching workflows that once needed far more technical work. [02:45, 03:13] [xJBMTwArrWg; Clay's history, line 57]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's waterfall runs outside data providers in sequence in one workflow, moving on after a failure until there is a confident result or no options remain. For 10,000 work emails one provider might find 6,000 and others catch some of the rest; doing this by hand can mean paying for several tools and moving many CSV files. [07:29, 07:59] [xJBMTwArrWg; Waterfall enrichment, line 109]
+- claim (product): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's work email waterfall can query more than 100 providers. Elsewhere Clay promotes upwards of 150 or 200 data sources, varying by workflow. [08:20] Sells: Clay (own-offer). [xJBMTwArrWg; Waterfall enrichment, line 113]
+- claim (product): Matt Lucero says: Clay has hundreds of enrichments grouped in categories under "view all enrichments", with the tools section covering AI, data enrichment, company enrichment and work email finding. AI tools there can scrape or generate videos. [12:15] Sells: Clay (partner). [jEkDgA8hPmo; Integrations, line 75]
+- claim (explanation): Matt Lucero says: A waterfall tries several providers for each email for maximum coverage, whereas one provider such as Apollo or ZoomInfo might cover only about 50 percent of a list (his illustrative figure, number not checked). Clay runs five or ten providers in one click, with no separate exports. [21:10, 21:40, 22:09] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 136]
+- tool: The Clay work email enrichment shown uses 11 providers, including Findymail, Hunter, Prospeo, Kit (name not checked) and Datagma. [22:09, 22:38] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 141]
+- claim (product): Matt Lucero says: Work email enrichment inputs include full name, company website, company name and social profiles; optional fields improve results. [22:38] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 142]
+- claim (method): Matt Lucero says: Waterfall providers run in order and can be reordered. He puts providers he has API keys for first (LeadMagic is one), removes ones he may lack a key for, and moves Prospeo, which he likes using, to the front of the queue. [22:38, 23:07, 23:37] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 144]
+- claim (product): Matt Lucero says: Phone numbers are found by waterfall the same way, with 14 mobile providers, but full mobile coverage on cold leads is hard, unlike with opt-in form leads. [24:06] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 151]
+- claim (result): Matt Lucero says: The sample run gave valid emails for 9 of 10. The tenth had an email flagged invalid, including Hunter's result; he guesses the person may have left the job. [25:14, 25:43] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 155]
+- claim (explanation): David Walker-Dobson says: Enrichment can turn a single email or name into a data-backed research document on a prospect or account. [07:56] [orVVn-APQMI; Position, line 16]
+- tool: Clay is his choice among many intelligence and enrichment tools because it meets all his needs. [01:52] [orVVn-APQMI; Layer 2: intelligence and enrichment, line 40]
+- claim (explanation): David Walker-Dobson says: Clay is a temporary working layer that pulls records from HubSpot or the database. It can run some automations and do some data cleaning, and it decides what data gets sent back and where, typically with formulas. [02:25] [orVVn-APQMI; Layer 2: intelligence and enrichment, line 41]
+- claim (method): David Walker-Dobson says: Enrichment layer A of four is account-level firmographics: company size, industry, revenue range and location. [03:55] [orVVn-APQMI; Enrichment design: four layers, line 59]
+- claim (method): David Walker-Dobson says: Enrichment layer B is account-level technographics: CRM, marketing tools, data tools and website stack. This data is very hard to find, but obtainable if you know where to look. [03:55] [orVVn-APQMI; Enrichment design: four layers, line 60]
+- claim (method): David Walker-Dobson says: Enrichment layer C is contact-level role and persona mapping: seniority, department and decision-maker status. Check seniority and decision-maker status with true or false prompts in GPT or Claude, and do some data cleaning at this layer. [04:25] [orVVn-APQMI; Enrichment design: four layers, line 61]
+- tool: Most of the signals and research layer (market intelligence) can be done inside Clay. [05:27] [orVVn-APQMI; Enrichment design: four layers, line 77]
+- claim (method): David Walker-Dobson says: CRM enrichment starts from a trigger or schedule, such as an inbound lead, or a person running the process manually. The data is then pulled from the database, here HubSpot. [05:58, 06:28] [orVVn-APQMI; System 1: CRM enrichment, line 80]
+- claim (advice): David Walker-Dobson says: Before enriching, check whether the record needs it at all, and do not re-enrich a record that was enriched yesterday. This avoids wasted resources, duplicate enrichment and CRM pollution. [06:28, 06:56] [orVVn-APQMI; System 1: CRM enrichment, line 83]
+- claim (method): David Walker-Dobson says: After the pre-check, run the enrichment layers, then normalise the data with Clay formulas, possibly with some AI. [06:56] [orVVn-APQMI; System 1: CRM enrichment, line 84]
+- claim (advice): David Walker-Dobson says: Define write-back rules for what gets updated, in what format and whether it should be. The rules can live in Clay, n8n or custom code. [06:56, 07:23] [orVVn-APQMI; System 1: CRM enrichment, line 86]
+- claim (method): David Walker-Dobson says: Send the updates back to HubSpot, then route or activate the cleaned record, typically to an SDR or key stakeholder. [07:23] [orVVn-APQMI; System 1: CRM enrichment, line 87]
+- claim (advice): David Walker-Dobson says: The data's source or format decides the order of enrichment. For social scraper lists, clean and validate the contact first to confirm they are in the ideal customer profile before spending on company fit, then enrich and score the account. For Apollo or ZoomInfo lists, typically research the account first to confirm it fits, then the contact. [09:30, 10:02, 10:29] [orVVn-APQMI; System 3: outbound, line 123]
+- claim (method): David Walker-Dobson says: The outbound system runs the pre-enrichment check, runs the enrichment layer, normalises the data, applies write-back rules, syncs back to HubSpot and routes the leads. [10:29] [orVVn-APQMI; System 3: outbound, line 129]
 
 ## Cold email copy
 
@@ -1078,135 +1227,9 @@ Items:
 - claim (explanation): Taylor Haren says: What works differs sharply between clients: short punchy copy works very well for RB2B (name not checked), some clients fail with short copy and need a more analytical style, and others need softer, happier, marketing and storytelling copy. [08:49, 09:19] [BGGD08Hponc; Copy and deliverability rules, line 95]
 - claim (result): Jason Bay says: Email endings studied with Gong, by effect on reply rate: asking for a meeting at a set time is 44% lower; asking about their problems, usually open-ended (such as challenges with their cybersecurity posture), is 29% lower; asking whether they are interested in talking is 7% higher; offering something of value is 28% higher. [00:24:59, 00:25:31] [v3DIZLYgGrE; Email ask data (studied with Gong), line 135]
 
-## Data enrichment
-
-Sources: 25
-Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers, waterfall enrichment
-
-Links:
-- shapes: Account scoring. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
-- comes before: Account scoring. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
-- link not explained: Account scoring. [hpp8e7NZsDY]
-- comes after: Account scoring. Work emails are found after the leads are checked for fit. [jEkDgA8hPmo; Workflow order, line 26]
-- is done with: AI assistants in outbound. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
-- comes before: AI assistants in outbound. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
-- is done with: AI assistants in outbound. Claude Code, with company tools connected, is used to run enrichment logic. [dWLu_pxswo8; Tool stack, line 134]
-- comes before: Automated experimentation. Every wanted data point and signal is collected before experimenting. [qw0xdTtzK1w; Step 2: full TAM data up front, line 81]
-- is set against: Contact data quality. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
-- comes before: Email verification. Emails are found and then validated. [jEkDgA8hPmo; Workflow order, line 27]
-- is a tool for: Gifting. Clay found the contacts and HQ addresses the gifts were sent to. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 207]
-- is part of: GTM engineering. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
-- is part of: GTM engineering. Clay's definition of the role includes data enrichment. [xJBMTwArrWg; The role, line 21]
-- is shaped by: Ideal customer profile. The lead database compares which vendor has the most valid data for each ideal customer. [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
-- shapes: Inbound lead capture and routing. Form fields can only be removed with near full enrichment coverage. [3jIhI-joTMc; 7. Inbound forms and routing, line 304]
-- comes after: List building. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
-- shapes: List building. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
-- comes after: List building. After the Maps scrape, AI enrichment searches for contacts at each company. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
-- is part of: List building. LeadsForge enriches the prospect data from the web as part of finding prospects. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
-- is shaped by: Market segmentation. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
-- comes before: Market segmentation. After enrichment, a second AI layer segments the companies further. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 84]
-- comes after: Outbound metrics. Capturing comes before contacting (coverage) in the five C's order. [F1U-YNM3zoA; Position, line 14]
-- shapes: Personalization. A formula column turns the enriched top client or service into a line for the email. [hpp8e7NZsDY; Clay enrichment, line 166]
-- shapes: Personalization. Extra company details are gathered to personalise the emails with. [NjNHNa1R_OM; Campaign 1: active job posts, line 33]
-- is done with: Web scraping tools. A website crawling library is used to find keywords such as meeting booking wording. [qw0xdTtzK1w; Data tools, line 133]
-- is done with: Workflow automation. The Clay workflow takes the domain and runs enrichment. [jZR8ctZu8RI; Step 5: build the Clay workflow, line 98]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude can find email and phone details for ICP contacts: give a company domain, get decision makers' phone numbers, cold call them and book a meeting, which he says is best for SDRs [01:16, 01:23, 01:37, 01:44] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 34]
-- claim (product): Hlib Storchak says: Asked with the demo prompt to find the email address of the contact, Clay in Claude returned it, and he says it was correct. [07:11, 07:14, 07:18, 07:30, 07:34, 07:37] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 57]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring state, around 10 plays, each with its own provider, pull ad spend, tech stack, funding and other signals. [04:07, 04:09, 04:11, 04:14] [xcmKswWJSY0; The account states, line 68]
-- tool: Adyntel is one of his main providers, used for ad spend data. [08:23, 08:25, 08:26] [xcmKswWJSY0; Questions, line 112]
-- claim (result): Tim Yakubson says: Requiring phone numbers sharply cuts the number of Apollo search results: the mobile and valid phone filter qualifies at best 1 in 100 prospects, and it is a must for cold callers. [15:08, 15:11, 15:16, 15:21, 15:29, 15:35] [9ZgJyU9OCx0; Part 2: people and company lists, line 87]
-- claim (advice): Tim Yakubson says: To enrich a list in Apollo, go to the search icon, Lists, open the list, select all, Apply, then use Enrich emails to find prospect emails. [21:49, 21:54, 22:04, 22:11, 22:15] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 119]
-- claim (advice): Tim Yakubson says: Source the list first, enrich emails and phones next, then run Research with AI. [22:19, 22:25] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Pull a report of contacts created or exported in the past 2 to 3 months by provider and check phone and email fill rates. [00:35:04, 00:35:14, 00:35:26] [F1U-YNM3zoA; Actions and next steps, line 22]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The contacting C is coverage: whether you hold a channel to reach the person; Matthew Volm's name at RevOps Co-op is useless without a phone, email or LinkedIn URL. [00:27:12, 00:27:25, 00:27:27, 00:27:34] [F1U-YNM3zoA; Contacting: coverage, line 108]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure what share of prospects have email, phone, email or phone, and email and phone, split by segment, such as region or industry, because provider fill rates differ across them. [00:28:06, 00:28:15, 00:28:18, 00:28:28, 00:28:34] [F1U-YNM3zoA; Contacting: coverage, line 110]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: With several data providers, compare the fill rate of each to see which gives the best results. [00:28:44, 00:51:35, 00:51:40] [F1U-YNM3zoA; Contacting: coverage, line 112]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: A 50 to 80% phone and email fill rate is normal across providers. [00:35:33, 00:35:46] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 136]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Fill rates in the 90s, with reps exporting 25 contacts a day, are a red flag: they mean reps filter by phone and email in the provider before choosing contacts, such as an AE given Acme Inc who filters for phone and email first, then searches for CISOs. [00:36:00, 00:36:14, 00:36:28, 00:36:32, 00:36:43, 00:36:46, 00:36:48] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 137]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Filtering by phone and email halves the TAM; at a rough 50% provider fill, half of good-fit contacts are cut. [00:36:58, 00:37:07, 00:37:12] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The manager sign of fill-rate filtering is reps constantly asking for new accounts because they burned theirs. [00:37:35, 00:37:40] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 141]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Let ops enrich in CRM with several providers so all sourced good-fit contacts are used, which also lets them measure each provider's validity on the ICP. [00:37:57, 00:38:05, 00:38:17, 00:38:23] [F1U-YNM3zoA; Call out: high fill rates as a warning, line 142]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Mono data orgs use one provider, such as ZoomInfo or Cognism, across the whole org; regionalized orgs use two to four providers, usually two, such as Apollo in the US and Lusha overseas; supplemental orgs, large and small, use many data providers, as in a 20-person sales org that had five providers as Chrome extensions, with the leader not knowing the passwords for three. [00:39:14, 00:39:20, 00:39:30, 00:39:36, 00:39:48, 00:39:54, 00:39:59, 00:40:13, 00:40:22] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 148]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, one respondent has five or more data providers and most use two to four. [00:40:30, 00:40:37] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 153]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: One data provider is usually not enough because of coverage gaps and correctness issues. [00:40:44, 00:40:48] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 154]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: No one in the poll answered that they use no data provider. [00:41:03] [F1U-YNM3zoA; Poll and patterns: how many data providers, line 155]
-- claim (product): Austin Schneider says: In Instantly, click find emails to enrich each lead profile. The enrichment pulls the LinkedIn profile, headline and summary, and also verifies the email so it reaches the inbox. [07:24, 07:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Building the list in Instantly, line 98]
-- tool: Clay is still a valuable tool to learn, and for an in-house GTM engineer at one company it is worth learning alongside Claude Code or other tools. [10:55] [dWLu_pxswo8; Tool stack, line 136]
-- claim (explanation): Hlib Storchak says: Most GTM agencies serving many clients do not use Clay, as it does not suit the agency model. [10:55] [dWLu_pxswo8; Tool stack, line 137]
-- claim (opinion): Jai Toor says: There is no best data provider; it depends on needs, vertical and customer base. [08:42] [dvSdi86fa9A; Signal audit, line 117]
-- claim (opinion): Jai Toor says: Internet data is now effectively free and easy to access. [10:39] [dvSdi86fa9A; Why it changes now, line 133]
-- claim (method): Taylor Haren says: After a Maps scrape, AI enrichment searches public sources for contacts at each company [07:48] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
-- tool: Their AI lead finder was later added to the regular process, not only Maps scrapes, and can find anyone online [08:35] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 91]
-- claim (method): Taylor Haren says: When AI Ark has no match for a company, their AI search finds the contacts [08:35] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 93]
-- claim (method): Taylor Haren says: With no valid email for a person, their AI lead finder looks for their other emails, personal or from another job. Senior people often partner or consult at several companies, so they are contacted at the other address about the company that fits [09:01, 09:12] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 95]
-- claim (method): Taylor Haren says: The AI lead finder runs for every company where the first extraction returned data [09:12] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 97]
-- tool: The AI lead finder outputs a LinkedIn profile, confidence level and reasoning on fit for each lead [09:12] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 98]
-- claim (method): Taylor Haren says: Each LinkedIn URL goes through their usual waterfall to get the email [09:41] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 99]
-- claim (result): Taylor Haren says: Apollo or LinkedIn yield about 30% of a list validated, while their system reaches over 95% of target contacts with a valid email [09:41] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 100]
-- claim (method): Taylor Haren says: Their lead database tracks where each lead came from so vendors can be compared in real time on which has the most valid data for each ideal customer. For example, LeadMagic might lead on cybersecurity contacts while Wiza does better on ecommerce [13:06, 13:17, 13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
-- claim (method): Taylor Haren says: Vendor comparison lets his team tune the enrichment waterfall per client and industry [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 135]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: LeadsForge enriches the prospect data from the web and passes it to Salesforge. [00:08:21] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In LeadsForge you can look up each prospect's role, LinkedIn page and phone number. [00:08:51] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 105]
-- claim (product): Michael Saruggia says: Claude has no data of its own and needs Deepline to connect the stack, while Clay already has this built in. [00:03:03] [pudUuhy5BgQ; Tech stack, line 45]
-- tool: Clay found the contacts, confirmed they were in the United States and found the HQ address for the gifts. [00:45:07] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 207]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Proton also uses Clay and struggles to tell home workers from office workers. [00:45:57] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 209]
-- tool: In Clay, the normalize company name enrichment strips suffixes so copy sounds human, for example Connect Incorporation became Connect (name not checked). An enrichment can also join first and last name. [00:24:17, 00:24:46, 00:25:06] [hpp8e7NZsDY; Clay enrichment, line 158]
-- tool: Sculptor, Clay's built-in assistant, helps work around problems. [00:26:23, 00:26:52] [hpp8e7NZsDY; Clay enrichment, line 164]
-- claim (product): Jayden Leilua says: The skill's output fields are first name, last name, full name, email, status, title, seniority, department, LinkedIn URL, location and city. The full name column allows an email waterfall when scraping a small niche. [00:35:25, 00:35:54, 00:36:02] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 192]
-- claim (method): Tim Yakubson says: Umar first checks the inbound enrichment table in Clay for errors and edge cases; the tables run to about 115 or 120 columns. [00:11:01] [JV1rc3lbUZ4; Day to day, line 64]
-- claim (method): Tim Yakubson says: Umar looks for places to add enrichment providers, since reverse lookups start from only an email; the lookup finds the LinkedIn profile and company. [00:11:01, 00:11:30] [JV1rc3lbUZ4; Day to day, line 66]
-- tool: For data APIs such as Prospeo and Snov.io, know what data each returns (name not checked). [01:07:19] [JV1rc3lbUZ4; Top tools besides Clay, line 293]
-- tool: He reused his existing enrichment waterfall: Clearbit, Exa, RapidAPI, LinkUp, his own email finders and verifiers, and another "hidden" API that he does not name. [05:33] [CdHBkAhQHNc; Step 3: what was built, line 77]
-- claim (result): Remo Duzkale says: Leads were scraped for both demand and supply, but a run through the pipeline showed emails and statuses as false or missing. The main problem was that it could not pinpoint the decision maker, no verified emails were coming through and there were too few supply leads. [07:55, 08:15, 08:44] [CdHBkAhQHNc; Step 5: fixes during the build, line 117]
-- claim (method): Remo Duzkale says: The fix for missing contacts is to keep adding enrichment fallbacks; he added more fallback points to get more leads. [08:15, 08:44, 09:41] [CdHBkAhQHNc; Step 5: fixes during the build, line 119]
-- claim (result): Remo Duzkale says: A later check showed contacts found 10 out of 10, with emails found and verified. Enrichment was still low, put down to the Instantly API on EU industrial companies, and Exa is mentioned right after, apparently as part of the remedy. [09:11] [CdHBkAhQHNc; Step 5: fixes during the build, line 123]
-- tool: The standard company data shown in the B2B SaaS example can be had from Clay and its derived data points. The video description has his affiliate signup link for Clay. [04:25] Sells: Clay (partner). [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 87]
-- example: For a customer targeting B2B SaaS, custom data was collected on top of the standard data: the top need was knowing each company's sales motion and the second was each company's pricing. [04:25, 04:54] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 88]
-- example: Sales motion data points: demo booking call to action, contact sales call to action, soft match and matched text, and "Talk to sales", "Get a demo" and "Meet with somebody" buttons. [04:54] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 94]
-- example: Pricing data points: lowest and highest price listed on the website, enterprise plan and free trial. [05:16] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 100]
-- example: Team data points: number of sales leaders, sales individual contributors and marketing leaders, and whether there is a CRO, VP of sales, director of sales, CMO, VP of marketing or go-to-market engineer. [05:44] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 104]
-- example: Other data points: running Meta ads, running Google ads, having case studies on the website, which case studies are mentioned, and an offer summary. [05:44] [qw0xdTtzK1w; Example: data collected for a company targeting B2B SaaS, line 113]
-- tool: Most of the data comes from RapidAPI, Apify, Prospeo and BlitzAPI (the BlitzAPI name is not checked). [06:14] [qw0xdTtzK1w; Data tools, line 129]
-- tool: The Batch API with GPT-5 Nano does some of the AI processing. [06:14] [qw0xdTtzK1w; Data tools, line 134]
-- claim (advice): Eric Nowoslawski says: To pick a data provider, tell Claude Code which data you want and ask who supplies it, or search Google. [06:43] [qw0xdTtzK1w; Data tools, line 137]
-- claim (method): Michael Gardiner says: After finding the skateboarding prospects, have Clay add email addresses and LinkedIn profiles where available. [07:10] Sells: Clay (partner). [NjNHNa1R_OM; Campaign 2: shared interests, line 70]
-- claim (method): Michael Gardiner says: Use each podcast guest's name to find their contact details, including email and LinkedIn. [11:53] [NjNHNa1R_OM; Campaign 5: podcast guests, line 111]
-- claim (advice): Patrick Spychalski says: Data is still the core of most GTM systems and sets their quality, so care about it as much as the system. For example, a poor email finder and validator giving 50% coverage leaves half the leads unused. [07:25, 07:54] [3jIhI-joTMc; Five tenets, line 27]
-- claim (advice): Patrick Spychalski says: Data quality varies hugely between providers, so use the best you can find. Aggregating providers in waterfalls can raise coverage well above what tools like ZoomInfo or Apollo give. [07:54, 08:23, 08:52] [3jIhI-joTMc; Tenet 4: data, line 55]
-- claim (advice): Patrick Spychalski says: Data waterfalls should follow your own internal data guidelines. [08:23] [3jIhI-joTMc; Tenet 4: data, line 57]
-- claim (advice): Patrick Spychalski says: Find local business emails and phones with Deepline waterfalls. Many small or less online companies have no email in any database, so if waterfalls underperform, scrape the company website or Better Business Bureau for a contact email. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 222]
-- tool: Clay covers qualification firmographics such as industry, funding and revenue, can scrape 10-Ks and find recent news for personalization, and can find contacts and rank them by seniority. [43:30] [3jIhI-joTMc; 5. Fully automated outbound, line 255]
-- claim (advice): Patrick Spychalski says: Skip any enrichment that does not affect scoring, qualification or the message. [43:30] [3jIhI-joTMc; 5. Fully automated outbound, line 258]
-- tool: Use a Clay or Deepline waterfall, or both together, to enrich inbound form leads. [51:52, 52:17] [3jIhI-joTMc; 7. Inbound forms and routing, line 306]
-- claim (advice): Patrick Spychalski says: For fields like funding rounds, enrich first, then compare with the CRM value. [01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 387]
-- tool: Deepline is an MCP that aggregates data providers for Claude workflows, with great coverage and waterfalls. [01:12:04] [3jIhI-joTMc; Other tools, line 417]
-- claim (advice): Crissy and Charlie says: Claude Code is very good for a one-off hunt for a specialist data point across all accounts, such as web research, tools used or job descriptions. [14:01, 14:29] [vguSh8vN00Y; Which to use, line 94]
-- claim (advice): Crissy and Charlie says: For building a proprietary data set with some core enrichment and then pushing the account list in, either Clay or Claude Code works, and Claude Code may be quicker without complex Clay tables. [14:29, 14:54, 15:21] [vguSh8vN00Y; Which to use, line 95]
-- claim (product): Crissy and Charlie says: Clay makes data types and sources easier to understand and access for GTM use cases. [17:37] [vguSh8vN00Y; Which to use, line 109]
-- claim (explanation): Crissy and Charlie says: Easy enrichment means fields such as industry and job title, while richer enrichment structures unstructured web data to find data points no database has yet. [18:37, 19:06] [vguSh8vN00Y; Enrichment and agents, line 116]
-- claim (advice): Crissy and Charlie says: Core enrichment, even complex agent-based research on unstructured data, should run the same way each time, so level three is enough; the freedom of a level four agent, which can decide to do things differently, might suit the edges, not the chosen core data points. A client example, finding job descriptions showing a change in how legal contracts are handled and pushing that to Salesforce, has little agency, and he questions whether it needs Claude Code at all. [19:06, 19:34, 20:02] [vguSh8vN00Y; Enrichment and agents, line 118]
-- claim (advice): Crissy and Charlie says: Plain contact finding and CRM refresh needs no AI or tokens, only enrichment vendors; in a client example a Clay process finds and refreshes CRM contacts for new accounts and accounts that meet thresholds. AI is needed to structure unstructured data such as job descriptions. [21:56, 22:27, 24:14] [vguSh8vN00Y; Enrichment and agents, line 127]
-- tool: The email finding waterfall runs AI Ark first, which has BounceBan built in for its emails at no extra cost, then Prospeo, which fills most of the gaps, then BetterContact. [11:31] [rAnJtbvq6xo; Step 6: find and verify emails, line 99]
-- claim (product): Alex Vacca says: Origami's own AI agent finds each lead's company, role and verified email. [02:26] [KBOk_ePE9Fk; Step 3: tools, line 51]
-- claim (advice): Alex Lindahl and Everett (Clay) says: Completed runs are not enough to judge quality: for example, 10 complete runs with only 2 LinkedIn profiles signals a needed change. [31:49] [jZR8ctZu8RI; Step 7: debug and check data quality, line 133]
-- tool: Step 2: Get Leads (name not checked) does the first enrichment of the whole list. It wins on its unlimited plan, while Apollo charges credits on export: Leadbird paid Apollo about $96,000 last year for about 1 million credits a month (12 million in total), and Abraham says he could pull 12 million from Get Leads in a single month. Its enrichment rate can be lower in some segments, but he rates it an easy first step for the price. [27:53, 28:21, 28:47] [WJhUygkLl_0; List building stack, line 133]
-- tool: Step 3: LeadMagic, among others, sits at the top of a waterfall to find more emails, only if needed. [28:47] [WJhUygkLl_0; List building stack, line 134]
-- tool: Clay linked a spreadsheet to the internet, so a row could pull outside data about a person or company without code, finding more from a company website or a person's name. Users combined APIs, databases and automation in one table, reaching workflows that once needed far more technical work. [02:45, 03:13] [xJBMTwArrWg; Clay's history, line 57]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's waterfall runs outside data providers in sequence in one workflow, moving on after a failure until there is a confident result or no options remain. For 10,000 work emails one provider might find 6,000 and others catch some of the rest; doing this by hand can mean paying for several tools and moving many CSV files. [07:29, 07:59] [xJBMTwArrWg; Waterfall enrichment, line 109]
-- claim (product): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's work email waterfall can query more than 100 providers. Elsewhere Clay promotes upwards of 150 or 200 data sources, varying by workflow. [08:20] Sells: Clay (own-offer). [xJBMTwArrWg; Waterfall enrichment, line 113]
-- claim (product): Matt Lucero says: Clay has hundreds of enrichments grouped in categories under "view all enrichments", with the tools section covering AI, data enrichment, company enrichment and work email finding. AI tools there can scrape or generate videos. [12:15] Sells: Clay (partner). [jEkDgA8hPmo; Integrations, line 75]
-- claim (explanation): Matt Lucero says: A waterfall tries several providers for each email for maximum coverage, whereas one provider such as Apollo or ZoomInfo might cover only about 50 percent of a list (his illustrative figure, number not checked). Clay runs five or ten providers in one click, with no separate exports. [21:10, 21:40, 22:09] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 136]
-- tool: The Clay work email enrichment shown uses 11 providers, including Findymail, Hunter, Prospeo, Kit (name not checked) and Datagma. [22:09, 22:38] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 141]
-- claim (product): Matt Lucero says: Work email enrichment inputs include full name, company website, company name and social profiles; optional fields improve results. [22:38] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 142]
-- claim (method): Matt Lucero says: Waterfall providers run in order and can be reordered. He puts providers he has API keys for first (LeadMagic is one), removes ones he may lack a key for, and moves Prospeo, which he likes using, to the front of the queue. [22:38, 23:07, 23:37] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 144]
-- claim (product): Matt Lucero says: Phone numbers are found by waterfall the same way, with 14 mobile providers, but full mobile coverage on cold leads is hard, unlike with opt-in form leads. [24:06] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 151]
-- claim (result): Matt Lucero says: The sample run gave valid emails for 9 of 10. The tenth had an email flagged invalid, including Hunter's result; he guesses the person may have left the job. [25:14, 25:43] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 155]
-
 ## Personalization
 
-Sources: 24
+Sources: 25
 Also called: custom fields
 
 Links:
@@ -1301,89 +1324,11 @@ Items:
 - claim (opinion): Christian Plascencia says: AI personalization is hugely overhyped and mostly useless: about 90% of his campaigns have none, his best campaign ever had zero, and with one persona and segment per list the list becomes the message. Mentioning a recent LinkedIn post or praising who they sell to is useless, and in 2026 prospects know such lines are AI, not handwritten. [12:55, 13:23, 13:52, 14:20] [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 109]
 - claim (advice): Christian Plascencia says: When AI personalization is used, it should amplify the offer, for example AI writing campaign ideas for the prospect's company so they can picture what they would get. [13:23, 13:52] [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 113]
 - claim (advice): Taylor Haren says: Do not over-personalise cold emails with AI. [10:20] [BGGD08Hponc; Copy and deliverability rules, line 104]
-
-## Cold email results
-
-Sources: 21
-Also called: cold email benchmarks, meeting booked rate, Outbound results
-
-Links:
-- is shaped by: Account scoring. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
-- is shaped by: Buying signals. Signal campaigns get a far better email-to-lead ratio because of higher intent. [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 165]
-- link not explained: Cold email copy. [26YGlf4IxQE]
-- is shaped by: Cold email deliverability. The same offer, copy and targets can get completely different results based only on inbox setup. [JNs9AKrjT28; Deliverability and infrastructure, line 137]
-- link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
-- link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
-- link not explained: GTM engineering. [DoPx2vGYkoA]
-- is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
-- link not explained: Is cold email dead. [hpp8e7NZsDY]
-- is shaped by: Lead magnets. A better lead magnet generates more leads over the long term. [26YGlf4IxQE; Old and new playbook, line 165]
-- is shaped by: List building. He claims a lookalike list is far more relevant than a filtered one, and relevance is what gets replies. [BUG4J-NFA9A; Method, line 107]
-- is shaped by: Market segmentation. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
-- is shaped by: Market segmentation. He says an email that is not specific gets no replies, so campaigns should run on segments. [J04_XStLzP0; Strategy before scraping, line 41]
-- is shaped by: Offer creation. A good email and video still fail if the offer is not unique, because there is no reason to reply. [BUG4J-NFA9A; The problem, line 64]
-- is shaped by: Offer creation. Hormozi says the lead magnet makes or breaks a cold email. [JNs9AKrjT28; Give before you ask, line 79]
-- is shaped by: Offer creation. A worthless offer gets no results even with the best copy and deliverability. [BGGD08Hponc; Copy and deliverability rules, line 106]
-- shapes: Offer testing. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
-- shapes: Offer testing. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
-- link not explained: Offer testing. [t2G1N1pS_dY]
-- is shaped by: Reply handling. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
-- is shaped by: Reply handling. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
-
-Items:
-- example: Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 12]
-- example: Of those calls, about 55 showed up. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 13]
-- example: About 11 proposals went out that week. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 14]
-- claim (opinion): Jayden Leilua says: He says parts of the results dashboard, which he built with Claude, are not accurate. [15:46] [xmaYkKmE0aM; Position and results, line 15]
-- claim (prediction): Jayden Leilua says: His projection: a 10 percent close rate on 62 calls is five to six deals, stated as per month. [16:10] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 16]
-- claim (result): Jayden Leilua says: Credential: over 2 million emails sent and thousands of sales calls booked. [00:40] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 13]
-- claim (result): Jayden Leilua says: Credential: over a million cold emails sent; later in the video he says millions. [00:00, 11:39] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Position, line 12]
-- claim (prediction): Christian Bonnier, Daniel says: Christian says the campaign could bring Daniel up to a quarter million dollars in sales by year end, and that this outcome depends on Daniel keeping up with his inboxes and closing deals [00:25, 00:27, 00:29, 00:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 13]
-- claim (prediction): Christian Bonnier, Daniel says: Christian bases his projection on a single ListKit bundle campaign: 1,000 sends a day over 22 sending days a month, reaching 10,000 people a month, about 220 replies and 11 positive replies a month, 11 qualified leads a month, which he calls a very conservative figure, meetings with 4 of the 11 and 1 client closed a month. He puts one of Daniel's clients at $3,000 to $5,000 a month, assumes a client stays 6 months, and projects about $18,000 a month in lifetime value signed and over $100,000 to $200,000 a year in retainers from one campaign [00:58, 01:02, 01:04, 01:06, 01:09, 01:11, 01:13, 01:15, 01:17, 01:19, 01:22, 01:23, 01:25, 01:27, 01:29, 01:32, 01:33, 01:35] Sells: ListKit (own-offer). [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 28]
-- claim (unknown): Christian Bonnier, Daniel says: Condenser's check: 1,000 sends a day for 22 days is 22,000 sends, and Christian does not say how that becomes 10,000 people; the $18,000 lifetime value matches the low end of $3,000 a month for 6 months, and 12 times $18,000 is $216,000 [01:04, 01:11, 01:23, 01:29, 01:32] [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 41]
-- claim (result): Tom Bonagura (audience members ask questions) says: Meeting booked rate on assigned accounts went from 1% to over 6%, and is above 7% as of the talk. [01:09, 01:13, 01:15, 01:17] [xcmKswWJSY0; Position, line 17]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: He also credits his reps for the rise in meeting booked rate. [01:22, 01:23] [xcmKswWJSY0; Position, line 19]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the gain from 1% to 6% came from enrichment or from tuning copy and sequences. [07:47, 07:50, 07:54] [xcmKswWJSY0; Questions, line 107]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: Team and list size stayed the same during the rise in meeting booked rate, and copy has not changed once since the rise from 1% to 6%. [08:02, 08:04, 08:06, 08:08, 08:10] [xcmKswWJSY0; Questions, line 108]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot launched on Tuesday August 11 and by Wednesday had fixed everything, which Eric says doubled the customer's reply rate [00:30:42, 00:31:01, 00:31:03] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 139]
-- claim (result): Austin Schneider says: Top Instantly users get 5 to 10 percent reply rates with this system, against 1 to 5 percent for most senders, and they book hundreds of demos for their business or agency. [00:00] Sells: Instantly (own-offer). [h8u840Wm-BI; Position, line 12]
-- claim (result): Austin Schneider says: Cold email reply rates fell 1 percent from 2023 to 2024, and the current average cold email reply rate is 1 to 5 percent. [00:58] [h8u840Wm-BI; Why the old way stopped working, line 27]
-- claim (result): Hlib Storchak says: His team builds and runs outbound systems for B2B companies and claims to book over 1,500 sales calls a month using Clay, cold email, cold calling and LinkedIn. [description] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; Side topics, line 158]
-- example: RB2B reached $4 million annual recurring revenue in four months, 42% from his agency's cold email [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 162]
-- example: His agency generated $4.3 million annual pipeline for Fyxer AI [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 163]
-- example: Covering Fyxer AI's whole market every 60 days would have meant $32.2 million recurring, counted as signups to paid [16:26, 16:55] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 164]
-- example: Directive Consulting books 15 to 20 meetings a day through cold email [16:55] [Vo9VUnzYqpw; Side topics, line 165]
-- example: He points to another video on the Fyxer AI setup sending 8.8 million emails a month [16:55, 17:24] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 166]
-- claim (result): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Salesforge's own 5-person team books over 500 meetings a month, also described as over 500 demos a month, with this setup. Figures are the speaker's, not checked. [00:04:55, 00:10:12] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Position, line 15]
-- claim (result): Jayden Leilua says: He says this exact system runs daily and brings him hundreds of meetings. [01:19:22] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 19]
-- claim (result): Eric Nowoslawski says: Eric Nowoslawski's team has over 50 customers, and he reports giving 200 to 300 positive responses a day across them. [00:00] [qw0xdTtzK1w; Results he reports, line 31]
-- claim (result): Eric Nowoslawski says: An enterprise customer that was fully willing to try the idea, after being presented the strategy, saw reply rates double with the team writing no emails and uploading no leads by hand. [00:00, 01:27] [qw0xdTtzK1w; Results he reports, line 33]
-- claim (result): Eric Nowoslawski says: From April 6 to 17, with figures pulled through the Smartlead API, automatic campaigns got 20.71 replies per 1,000 against 10.71 (about 1%) for other campaigns. The automatic ones held their pace into the second week, so he does not see it as a fluke. [00:29, 00:58] [qw0xdTtzK1w; Results he reports, line 36]
-- claim (result): Aaron Shepherd says: He claims over 3,000 calls booked for clients in the past year and over 45 million in pipeline revenue for clients (currency not stated). [00:00, 03:39] Sells: GrowthFlare done-for-you cold email (own-offer). [BUG4J-NFA9A; Position, line 13]
-- example: One campaign built with a signal-based lead source and a tiering system had 830 leads and a 5.5% reply rate. [00:00] [KBOk_ePE9Fk; Position, line 16]
-- claim (explanation): Richard Illingworth says: A very relevant offer to the right person at the right time gets responses. [01:09, 01:39] [JNs9AKrjT28; Lead list and targeting, line 30]
-- claim (result): Richard Illingworth says: Small wins compound, taking reply rate from 0.5% to 1%, 2% and 5% over thousands of sends. [06:15] [JNs9AKrjT28; Testing and metrics, line 108]
-- claim (method): Richard Illingworth says: The metrics Hormozi cares about are reply rate and positive interest rate. [06:15] [JNs9AKrjT28; Testing and metrics, line 109]
-- claim (opinion): Richard Illingworth says: Open rate does not really matter to Hormozi, and Illingworth does not care about it either. [06:15] [JNs9AKrjT28; Testing and metrics, line 111]
-- claim (opinion): Richard Illingworth says: For revenue, booked calls is the only number that counts. [06:15] [JNs9AKrjT28; Testing and metrics, line 113]
-- claim (advice): Richard Illingworth says: Hormozi has a rule of 100 for volume: set no goal below 100 and keep going for at least 100 days. [06:15, 06:44] [JNs9AKrjT28; Volume, line 116]
-- claim (explanation): Richard Illingworth says: Cold outreach is often a numbers game: more people reached means more engaged leads. [06:44] [JNs9AKrjT28; Volume, line 117]
-- claim (unknown): Richard Illingworth says: Illingworth points viewers to another video on what works in cold email in 2026. [08:30] [JNs9AKrjT28; Side topics, line 146]
-- claim (opinion): Nick Abraham says: Volume, and launching campaigns faster, is what most separates the successful clients. [33:46, 36:34] [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 167]
-- claim (method): Nick Abraham says: Turn the email-to-lead ratio and the retainer into a cost per lead for the client. The client then applies appointment set, show and close rates to find the volume needed to profit, and that volume and its price show whether the channel is viable. [37:56, 38:20] [WJhUygkLl_0; Testing and judging, line 176]
-- claim (result): Nick Abraham says: Leadbird sends 2 emails per contact, so halve emails per lead to get contacts per lead. 400 to 500 contacts per lead is really good, roughly one lead per 1,000 emails. The best offers reach about a lead per 90 contacts and scale to 100,000 to 150,000 emails a month; Abraham puts that best case at a positive response every 200 to 250 emails (90 contacts at 2 emails each would be 180). [38:50, 39:18] [WJhUygkLl_0; Testing and judging, line 179]
-- claim (advice): Nick Abraham says: Outbound is not set-and-forget, and treating it so misses the hoped-for success. [59:23] [WJhUygkLl_0; Follow-up and show rate, line 247]
-- claim (result): Jay Feldman says: Micro SaaS lead magnets average about a 4% reply rate across the board, and work even in niches once thought impossible, such as AI automation agencies and cybersecurity firms. [00:28, 23:33] [26YGlf4IxQE; Position, line 12]
-- example: With a make.com perceived value magnet, Jay's campaign selling cold email services by cold email went from a 0.5% to almost 3% reply rate, in what he calls arguably the hardest niche there is. [02:46] [26YGlf4IxQE; Last year's method: perceived value magnet, line 27]
-- claim (result): Jay Feldman says: If done right, conversion from app click to booked call beats anything Jay has seen in cold email. [23:33, 24:00] [26YGlf4IxQE; Email sequence, line 151]
-- claim (result): Christian Plascencia says: His agency, Pipeline.tech, claims more than 10 million cold emails sent, over 30,000 positive responses from them, and over $70 million in pipeline value for B2B clients (captions give no currency). [00:00, 18:37] Sells: Pipeline.tech done-for-you outbound (own-offer). [XKXKCbAcsnA; Position, line 11]
-- example: At RB2B, cold email produced 42% of all revenue while the company grew from zero to $4M annual recurring revenue in four months. [00:00] Sells: Taylor Haren's cold email agency (own-offer). [BGGD08Hponc; Proof cited, line 16]
-- example: At Fyxer AI (name not checked), sending peaked at over 8.8 million cold emails a month, with over 4,200 user signups a month and $4.3M in annual pipeline revenue generated. The company went from product launch to a $10M Series A in 90 days and later reached $17M annual recurring revenue before raising a $30M Series B. [00:26] Sells: Taylor Haren's cold email agency (own-offer). [BGGD08Hponc; Proof cited, line 17]
-- claim (result): Jason Bay says: Study of 85 million cold emails (Outbound Squad, Gong, 30 Minutes to President's Club): the average rep books 3 meetings per 1,000 emails and a top 10% rep books 23. [00:16:10] [v3DIZLYgGrE; Performance benchmarks, line 76]
+- claim (advice): David Walker-Dobson says: Personalisation can also be done at the contact layer of enrichment. [04:56] [orVVn-APQMI; Enrichment design: four layers, line 68]
 
 ## Buying signals
 
-Sources: 20
+Sources: 21
 Also called: intent signals
 
 Links:
@@ -1394,6 +1339,7 @@ Links:
 - shapes: Account scoring. A strong cluster of signals can lift an account into a higher tier of outreach. [3jIhI-joTMc; 2. Account scoring, line 125]
 - is set against: Account scoring. Charlie says to rethink outbound with AI and signals instead of refining scoring and MQLs. [vguSh8vN00Y; Three audience groups (Charlie), line 194]
 - shapes: Cold email results. Signal campaigns get a far better email-to-lead ratio because of higher intent. [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 165]
+- is part of: Data enrichment. Signals and research is the fourth layer of the enrichment design. [orVVn-APQMI; Enrichment design: four layers, line 62]
 - is part of: Ideal customer profile. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
 - shapes: LinkedIn outreach. Only contacts with strong signals get LinkedIn as well as email. [rAnJtbvq6xo; Channel routing, line 134]
 - shapes: List building. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
@@ -1500,6 +1446,86 @@ Items:
 - example: The signal preview showed six companies with recent funding, with company, domain and news link; one had raised a Series B of over 110 million. [31:52] Sells: Clay (partner). [jEkDgA8hPmo; Step 5: signals, line 183]
 - claim (product): Matt Lucero says: Signal alerts can go to Slack, or update Salesforce or HubSpot. [31:52, 32:21] Sells: Clay (partner). [jEkDgA8hPmo; Step 5: signals, line 185]
 - claim (advice): Matt Lucero says: A signal can trigger outreach or serve as personalisation. [32:21, 32:50] [jEkDgA8hPmo; Step 5: signals, line 186]
+- claim (method): David Walker-Dobson says: Enrichment layer D is signals and research on events and changes at the contact or account: hiring activity, funding activity, website changes, recent posts from the contact, the contact being new in their role or recently leaving the company, and layoffs. These signals are very valuable if used properly. [04:56, 05:27] [orVVn-APQMI; Enrichment design: four layers, line 62]
+
+## Cold email results
+
+Sources: 21
+Also called: cold email benchmarks, meeting booked rate, Outbound results
+
+Links:
+- is shaped by: Account scoring. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
+- is shaped by: Buying signals. Signal campaigns get a far better email-to-lead ratio because of higher intent. [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 165]
+- link not explained: Cold email copy. [26YGlf4IxQE]
+- is shaped by: Cold email deliverability. The same offer, copy and targets can get completely different results based only on inbox setup. [JNs9AKrjT28; Deliverability and infrastructure, line 137]
+- link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
+- link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
+- link not explained: GTM engineering. [DoPx2vGYkoA]
+- is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
+- link not explained: Is cold email dead. [hpp8e7NZsDY]
+- is shaped by: Lead magnets. A better lead magnet generates more leads over the long term. [26YGlf4IxQE; Old and new playbook, line 165]
+- is shaped by: List building. He claims a lookalike list is far more relevant than a filtered one, and relevance is what gets replies. [BUG4J-NFA9A; Method, line 107]
+- is shaped by: Market segmentation. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
+- is shaped by: Market segmentation. He says an email that is not specific gets no replies, so campaigns should run on segments. [J04_XStLzP0; Strategy before scraping, line 41]
+- is shaped by: Offer creation. A good email and video still fail if the offer is not unique, because there is no reason to reply. [BUG4J-NFA9A; The problem, line 64]
+- is shaped by: Offer creation. Hormozi says the lead magnet makes or breaks a cold email. [JNs9AKrjT28; Give before you ask, line 79]
+- is shaped by: Offer creation. A worthless offer gets no results even with the best copy and deliverability. [BGGD08Hponc; Copy and deliverability rules, line 106]
+- shapes: Offer testing. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
+- shapes: Offer testing. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
+- link not explained: Offer testing. [t2G1N1pS_dY]
+- is shaped by: Reply handling. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
+- is shaped by: Reply handling. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
+
+Items:
+- example: Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 12]
+- example: Of those calls, about 55 showed up. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 13]
+- example: About 11 proposals went out that week. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 14]
+- claim (opinion): Jayden Leilua says: He says parts of the results dashboard, which he built with Claude, are not accurate. [15:46] [xmaYkKmE0aM; Position and results, line 15]
+- claim (prediction): Jayden Leilua says: His projection: a 10 percent close rate on 62 calls is five to six deals, stated as per month. [16:10] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 16]
+- claim (result): Jayden Leilua says: Credential: over 2 million emails sent and thousands of sales calls booked. [00:40] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 13]
+- claim (result): Jayden Leilua says: Credential: over a million cold emails sent; later in the video he says millions. [00:00, 11:39] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Position, line 12]
+- claim (prediction): Christian Bonnier, Daniel says: Christian says the campaign could bring Daniel up to a quarter million dollars in sales by year end, and that this outcome depends on Daniel keeping up with his inboxes and closing deals [00:25, 00:27, 00:29, 00:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 13]
+- claim (prediction): Christian Bonnier, Daniel says: Christian bases his projection on a single ListKit bundle campaign: 1,000 sends a day over 22 sending days a month, reaching 10,000 people a month, about 220 replies and 11 positive replies a month, 11 qualified leads a month, which he calls a very conservative figure, meetings with 4 of the 11 and 1 client closed a month. He puts one of Daniel's clients at $3,000 to $5,000 a month, assumes a client stays 6 months, and projects about $18,000 a month in lifetime value signed and over $100,000 to $200,000 a year in retainers from one campaign [00:58, 01:02, 01:04, 01:06, 01:09, 01:11, 01:13, 01:15, 01:17, 01:19, 01:22, 01:23, 01:25, 01:27, 01:29, 01:32, 01:33, 01:35] Sells: ListKit (own-offer). [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 28]
+- claim (unknown): Christian Bonnier, Daniel says: Condenser's check: 1,000 sends a day for 22 days is 22,000 sends, and Christian does not say how that becomes 10,000 people; the $18,000 lifetime value matches the low end of $3,000 a month for 6 months, and 12 times $18,000 is $216,000 [01:04, 01:11, 01:23, 01:29, 01:32] [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 41]
+- claim (result): Tom Bonagura (audience members ask questions) says: Meeting booked rate on assigned accounts went from 1% to over 6%, and is above 7% as of the talk. [01:09, 01:13, 01:15, 01:17] [xcmKswWJSY0; Position, line 17]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: He also credits his reps for the rise in meeting booked rate. [01:22, 01:23] [xcmKswWJSY0; Position, line 19]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the gain from 1% to 6% came from enrichment or from tuning copy and sequences. [07:47, 07:50, 07:54] [xcmKswWJSY0; Questions, line 107]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: Team and list size stayed the same during the rise in meeting booked rate, and copy has not changed once since the rise from 1% to 6%. [08:02, 08:04, 08:06, 08:08, 08:10] [xcmKswWJSY0; Questions, line 108]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot launched on Tuesday August 11 and by Wednesday had fixed everything, which Eric says doubled the customer's reply rate [00:30:42, 00:31:01, 00:31:03] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 139]
+- claim (result): Austin Schneider says: Top Instantly users get 5 to 10 percent reply rates with this system, against 1 to 5 percent for most senders, and they book hundreds of demos for their business or agency. [00:00] Sells: Instantly (own-offer). [h8u840Wm-BI; Position, line 12]
+- claim (result): Austin Schneider says: Cold email reply rates fell 1 percent from 2023 to 2024, and the current average cold email reply rate is 1 to 5 percent. [00:58] [h8u840Wm-BI; Why the old way stopped working, line 27]
+- claim (result): Hlib Storchak says: His team builds and runs outbound systems for B2B companies and claims to book over 1,500 sales calls a month using Clay, cold email, cold calling and LinkedIn. [description] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; Side topics, line 158]
+- example: RB2B reached $4 million annual recurring revenue in four months, 42% from his agency's cold email [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 162]
+- example: His agency generated $4.3 million annual pipeline for Fyxer AI [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 163]
+- example: Covering Fyxer AI's whole market every 60 days would have meant $32.2 million recurring, counted as signups to paid [16:26, 16:55] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 164]
+- example: Directive Consulting books 15 to 20 meetings a day through cold email [16:55] [Vo9VUnzYqpw; Side topics, line 165]
+- example: He points to another video on the Fyxer AI setup sending 8.8 million emails a month [16:55, 17:24] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 166]
+- claim (result): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Salesforge's own 5-person team books over 500 meetings a month, also described as over 500 demos a month, with this setup. Figures are the speaker's, not checked. [00:04:55, 00:10:12] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Position, line 15]
+- claim (result): Jayden Leilua says: He says this exact system runs daily and brings him hundreds of meetings. [01:19:22] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 19]
+- claim (result): Eric Nowoslawski says: Eric Nowoslawski's team has over 50 customers, and he reports giving 200 to 300 positive responses a day across them. [00:00] [qw0xdTtzK1w; Results he reports, line 31]
+- claim (result): Eric Nowoslawski says: An enterprise customer that was fully willing to try the idea, after being presented the strategy, saw reply rates double with the team writing no emails and uploading no leads by hand. [00:00, 01:27] [qw0xdTtzK1w; Results he reports, line 33]
+- claim (result): Eric Nowoslawski says: From April 6 to 17, with figures pulled through the Smartlead API, automatic campaigns got 20.71 replies per 1,000 against 10.71 (about 1%) for other campaigns. The automatic ones held their pace into the second week, so he does not see it as a fluke. [00:29, 00:58] [qw0xdTtzK1w; Results he reports, line 36]
+- claim (result): Aaron Shepherd says: He claims over 3,000 calls booked for clients in the past year and over 45 million in pipeline revenue for clients (currency not stated). [00:00, 03:39] Sells: GrowthFlare done-for-you cold email (own-offer). [BUG4J-NFA9A; Position, line 13]
+- example: One campaign built with a signal-based lead source and a tiering system had 830 leads and a 5.5% reply rate. [00:00] [KBOk_ePE9Fk; Position, line 16]
+- claim (explanation): Richard Illingworth says: A very relevant offer to the right person at the right time gets responses. [01:09, 01:39] [JNs9AKrjT28; Lead list and targeting, line 30]
+- claim (result): Richard Illingworth says: Small wins compound, taking reply rate from 0.5% to 1%, 2% and 5% over thousands of sends. [06:15] [JNs9AKrjT28; Testing and metrics, line 108]
+- claim (method): Richard Illingworth says: The metrics Hormozi cares about are reply rate and positive interest rate. [06:15] [JNs9AKrjT28; Testing and metrics, line 109]
+- claim (opinion): Richard Illingworth says: Open rate does not really matter to Hormozi, and Illingworth does not care about it either. [06:15] [JNs9AKrjT28; Testing and metrics, line 111]
+- claim (opinion): Richard Illingworth says: For revenue, booked calls is the only number that counts. [06:15] [JNs9AKrjT28; Testing and metrics, line 113]
+- claim (advice): Richard Illingworth says: Hormozi has a rule of 100 for volume: set no goal below 100 and keep going for at least 100 days. [06:15, 06:44] [JNs9AKrjT28; Volume, line 116]
+- claim (explanation): Richard Illingworth says: Cold outreach is often a numbers game: more people reached means more engaged leads. [06:44] [JNs9AKrjT28; Volume, line 117]
+- claim (unknown): Richard Illingworth says: Illingworth points viewers to another video on what works in cold email in 2026. [08:30] [JNs9AKrjT28; Side topics, line 146]
+- claim (opinion): Nick Abraham says: Volume, and launching campaigns faster, is what most separates the successful clients. [33:46, 36:34] [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 167]
+- claim (method): Nick Abraham says: Turn the email-to-lead ratio and the retainer into a cost per lead for the client. The client then applies appointment set, show and close rates to find the volume needed to profit, and that volume and its price show whether the channel is viable. [37:56, 38:20] [WJhUygkLl_0; Testing and judging, line 176]
+- claim (result): Nick Abraham says: Leadbird sends 2 emails per contact, so halve emails per lead to get contacts per lead. 400 to 500 contacts per lead is really good, roughly one lead per 1,000 emails. The best offers reach about a lead per 90 contacts and scale to 100,000 to 150,000 emails a month; Abraham puts that best case at a positive response every 200 to 250 emails (90 contacts at 2 emails each would be 180). [38:50, 39:18] [WJhUygkLl_0; Testing and judging, line 179]
+- claim (advice): Nick Abraham says: Outbound is not set-and-forget, and treating it so misses the hoped-for success. [59:23] [WJhUygkLl_0; Follow-up and show rate, line 247]
+- claim (result): Jay Feldman says: Micro SaaS lead magnets average about a 4% reply rate across the board, and work even in niches once thought impossible, such as AI automation agencies and cybersecurity firms. [00:28, 23:33] [26YGlf4IxQE; Position, line 12]
+- example: With a make.com perceived value magnet, Jay's campaign selling cold email services by cold email went from a 0.5% to almost 3% reply rate, in what he calls arguably the hardest niche there is. [02:46] [26YGlf4IxQE; Last year's method: perceived value magnet, line 27]
+- claim (result): Jay Feldman says: If done right, conversion from app click to booked call beats anything Jay has seen in cold email. [23:33, 24:00] [26YGlf4IxQE; Email sequence, line 151]
+- claim (result): Christian Plascencia says: His agency, Pipeline.tech, claims more than 10 million cold emails sent, over 30,000 positive responses from them, and over $70 million in pipeline value for B2B clients (captions give no currency). [00:00, 18:37] Sells: Pipeline.tech done-for-you outbound (own-offer). [XKXKCbAcsnA; Position, line 11]
+- example: At RB2B, cold email produced 42% of all revenue while the company grew from zero to $4M annual recurring revenue in four months. [00:00] Sells: Taylor Haren's cold email agency (own-offer). [BGGD08Hponc; Proof cited, line 16]
+- example: At Fyxer AI (name not checked), sending peaked at over 8.8 million cold emails a month, with over 4,200 user signups a month and $4.3M in annual pipeline revenue generated. The company went from product launch to a $10M Series A in 90 days and later reached $17M annual recurring revenue before raising a $30M Series B. [00:26] Sells: Taylor Haren's cold email agency (own-offer). [BGGD08Hponc; Proof cited, line 17]
+- claim (result): Jason Bay says: Study of 85 million cold emails (Outbound Squad, Gong, 30 Minutes to President's Club): the average rep books 3 meetings per 1,000 emails and a top 10% rep books 23. [00:16:10] [v3DIZLYgGrE; Performance benchmarks, line 76]
 
 ## Email sequencers
 
@@ -2021,7 +2047,7 @@ Items:
 
 ## Account scoring
 
-Sources: 14
+Sources: 15
 Also called: account tiering, account triage, account qualification, MQLs, lead scoring
 
 Links:
@@ -2044,6 +2070,7 @@ Links:
 - shapes: LinkedIn outreach. Each lead tier gets its own workflow, and tier 1 may include LinkedIn among several channels. [KBOk_ePE9Fk; Step 7: work each tier differently, line 98]
 - comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
 - comes after: List building. The workflow scrapes a lead list, then checks with AI that each lead fits. [jEkDgA8hPmo; Workflow order, line 25]
+- shapes: Multichannel outreach. The score decides whether a lead goes to an SDR, cold email or LinkedIn automation. [orVVn-APQMI; System 3: outbound, line 136]
 - comes before: Stakeholder mapping. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
 
 Items:
@@ -2103,10 +2130,11 @@ Items:
 - claim (method): Matt Lucero says: To set up AI qualification in Clay, open tools, choose "use AI" and describe the task in plain words, such as true if the company is B2B and false if not. The meta prompter expands a lazy prompt into a detailed one with role, true or false output, instructions and evidence, and sets up the output fields. A configure button allows more detail, and typing a slash inserts data from another column (the company domain was already inserted). [13:14, 13:43, 14:05, 15:33, 16:02, 16:31, 17:00] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 103]
 - example: The AI output adds a B2B checkbox, with reasoning in the response field. One lead qualified because its homepage copy was clearly aimed at businesses; a consumer sunscreen online shop was rejected, which he checked on its website. [18:15, 18:44] [jEkDgA8hPmo; Step 2: qualify with AI, line 123]
 - claim (opinion): Matt Lucero says: The web agent is pretty good with the right model, good prompts and best practices, but not perfect. [18:44, 19:14] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 126]
+- claim (advice): David Walker-Dobson says: After enriching a large scraped database, use the score to route leads to an SDR, cold email or LinkedIn automation. [10:29, 10:58] [orVVn-APQMI; System 3: outbound, line 136]
 
 ## Workflow automation
 
-Sources: 14
+Sources: 15
 Also called: workflows, tool integrations, Zapier, Clay workflows
 
 Links:
@@ -2117,6 +2145,7 @@ Links:
 - is part of: GTM engineering. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
 - is a tool for: GTM engineering. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
 - is part of: GTM engineering. Clay's definition of the role centres on automated revenue systems built with workflow automation. [xJBMTwArrWg; The role, line 21]
+- is part of: GTM engineering. Automation and governance is layer 3 of the architecture. [orVVn-APQMI; Three-layer architecture, line 28]
 - link not explained: LinkedIn outreach. [hpp8e7NZsDY]
 - is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
 - is a tool for: Reply handling. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
@@ -2194,10 +2223,12 @@ Items:
 - claim (advice): Matt Lucero says: Run 10 rows as a sample to check nothing breaks before running everything, then run the rest (here the remaining 40 for qualification, and later the empty or out-of-date rows for emails). [17:46, 19:14, 23:37, 25:43] [jEkDgA8hPmo; Step 2: qualify with AI, line 122]
 - claim (method): Matt Lucero says: Filter to rows with the B2B box checked (33 of 50) so the email enrichment runs only on those; an active table filter limits the run. Without a filter, set a run condition on the B2B checkbox. [20:12, 24:35, 25:04] [jEkDgA8hPmo; Step 2: qualify with AI, line 131]
 - claim (product): Matt Lucero says: New people, for example from signals, can be pushed into the same table to run through the workflow. [26:23] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 160]
+- claim (explanation): David Walker-Dobson says: The automation and governance layer controls when enrichment runs, how often data refreshes and what gets blocked. It also automates go-to-market tasks that Clay is not well built for. [02:55, 03:23] [orVVn-APQMI; Layer 3: automation and governance, line 47]
+- example: They built a custom social signal scraper in n8n because Clay did not offer this data at the time, though it does now. Clay also does not allow the same kind of customisation as n8n. [03:23] [orVVn-APQMI; Layer 3: automation and governance, line 51]
 
 ## GTM engineering
 
-Sources: 13
+Sources: 14
 Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits, building a profession around a product, creating a job category
 
 Links:
@@ -2206,9 +2237,12 @@ Links:
 - link not explained: Career development. [pudUuhy5BgQ]
 - includes: Cold email copy. The engineer writes the copy too. [JV1rc3lbUZ4; Scope beyond outbound, line 85]
 - link not explained: Cold email results. [DoPx2vGYkoA]
+- is shaped by: Contact data quality. Data quality makes a large difference to go-to-market impact. [orVVn-APQMI; Position, line 14]
 - includes: CRM and pipeline management. CRM is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 38]
+- includes: CRM and pipeline management. The system of record is layer 1 of the go-to-market engineering architecture. [orVVn-APQMI; Three-layer architecture, line 26]
 - includes: Data enrichment. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
 - includes: Data enrichment. Clay's definition of the role includes data enrichment. [xJBMTwArrWg; The role, line 21]
+- includes: Data enrichment. Intelligence and enrichment is layer 2 of the architecture. [orVVn-APQMI; Three-layer architecture, line 27]
 - includes: Email sequencers. Sending providers are one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 36]
 - shapes: Growing a software company. A profession built around a product is a very strong distribution strategy. [xJBMTwArrWg; How Clay built the category, line 157]
 - link not explained: Hiring and job search. [DoPx2vGYkoA]
@@ -2223,6 +2257,7 @@ Links:
 - includes: Workflow automation. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
 - is done with: Workflow automation. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
 - includes: Workflow automation. Clay's definition of the role centres on automated revenue systems built with workflow automation. [xJBMTwArrWg; The role, line 21]
+- includes: Workflow automation. Automation and governance is layer 3 of the architecture. [orVVn-APQMI; Three-layer architecture, line 28]
 
 Items:
 - claim (product): Cody Schneider says: Cody Schneider says Claude Code can run marketing, sales, customer experience and product work tied to growth [00:00, 00:07] [paF4J941uqg; Position, line 11]
@@ -2390,6 +2425,9 @@ Items:
 - claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's vision is a self-learning revenue engine that uses company data, outside signals and past results to pick the next action. [21:47] Sells: Clay (own-offer). [xJBMTwArrWg; Where it is heading, line 228]
 - claim (product): Narrator (AVRAGE), with inserted clips of other speakers says: The speaker says they are building that self-learning revenue engine. [22:14] Sells: Clay (own-offer). [xJBMTwArrWg; Where it is heading, line 229]
 - claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer may wire fewer rules and spend more time on goals, data, limits and checking decisions. [22:39] [xJBMTwArrWg; Where it is heading, line 232]
+- claim (explanation): David Walker-Dobson says: Go-to-market engineering architecture has three layers: 1, a system of record that owns contacts, companies and deals (such as HubSpot); 2, intelligence and enrichment that enriches, validates, scores and researches leads (such as Clay); and 3, automation and governance that controls what runs, when and what gets written back (n8n, Make, native workflows, custom code). [00:24, 00:53, 01:52, 02:25, 02:55] [orVVn-APQMI; Position, line 11]
+- claim (opinion): David Walker-Dobson says: CRM enrichment is arguably one of the most valuable systems in go-to-market engineering. [05:27, 05:58] Sells: 10 Go-To-Market Engineering Agency (own-offer). [orVVn-APQMI; Position, line 13]
+- claim (method): David Walker-Dobson says: Some version of the CRM enrichment process appears in every system built. [07:23, 07:56] [orVVn-APQMI; Position, line 15]
 
 ## Offer testing
 
@@ -3362,6 +3400,51 @@ Items:
 - claim (advice): Jason Bay says: Check pickup rate reports and time calls for when answers peak. [00:55:59] [v3DIZLYgGrE; Q&A on calling, line 270]
 - claim (advice): Jason Bay says: When a prospect accepts a LinkedIn request or opens an email, call right away. [00:55:59, 00:56:32] [v3DIZLYgGrE; Q&A on calling, line 271]
 
+## Contact data quality
+
+Sources: 6
+Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment, landline removal, phone number verification
+
+Links:
+- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- shapes: GTM engineering. Data quality makes a large difference to go-to-market impact. [orVVn-APQMI; Position, line 14]
+- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
+
+Items:
+- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
+- claim (opinion): Patrick Spychalski says: CRM hygiene and enrichment is arguably the most important use case. It is a major problem for mid-market and enterprise, and growing startups will hit it too, as years of old rules, hierarchy problems and stale data pile up. [01:03:38, 01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 367]
+- claim (advice): Patrick Spychalski says: A one-time CRM cleanup goes stale within a year, while a continuously updating system can solve this for good. [01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 370]
+- claim (explanation): Patrick Spychalski says: CRM data problems are stale (found years ago, e.g. 2015, probably wrong now), incorrect (entry errors or wrong provider data such as industry or revenue from ZoomInfo or Apollo), empty (missing email, headcount or location) and unstructured (mixed formats, such as headcount with and without a year, which hinders analysis). [01:04:00, 01:04:30, 01:04:59, 01:05:29] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 375]
+- claim (advice): Patrick Spychalski says: CRM enrichment is simple in theory but hard in CRMs with millions of records, such as at multi-billion-dollar firms, and fragile around hierarchy, deduplication, parent-child rules and workflow errors. Start by importing a low-stakes list into a tool like Clay. [01:05:29, 01:05:56, 01:06:24] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 380]
+- claim (advice): Patrick Spychalski says: Normalize data first so variants such as "fintech" and "financial technology" are not flagged as different. An agent comparison can treat them as the same; rigid matching causes false updates. [01:07:18, 01:07:46] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 383]
+- claim (product): Patrick Spychalski says: A well set up Clay flow keeps enriching new records from imported list views and only needs changes if the enrichment data changes in a major way. [01:08:09, 01:08:37] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 390]
+- claim (method): Michael Kyriakides says: Claude Code merges fields, fixes scraped personal names such as ones written fully in capitals, and cleans company names before they are used in copy. [10:44, 11:13] [rAnJtbvq6xo; Step 5: pick people and clean data, line 94]
+- tool: Exa gives a quick check through LinkedIn that the person still works at the company. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 106]
+- tool: A tool heard as "landline remover" (name not checked) can be used to clean landlines out of a list. [06:36] [HTAf1pWvUcY; Cleaning the data, line 84]
+- claim (advice): Hoani Taylor says: For now, send to the whole list, including Google Maps lists as they are, and accept that some texts hit landlines: Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. With unlimited or free data, adding numbers to double volume is cheaper than paying to verify and halving the list; at his goal of around 10,000 texts a day, and some days 30,000, validation would cost about $70 a day. [05:10, 05:39, 06:36, 07:07, 07:37] [HTAf1pWvUcY; Phone number data, line 72]
+- claim (advice): Hoani Taylor says: He has not seen texting unverified lists cause problems, but if many failures start causing issues, verification may be worth adding. [07:07, 07:37] [HTAf1pWvUcY; Cleaning the data, line 89]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Sales data decays as people change jobs, companies rename, emails fail and databases disagree. [08:33] [xJBMTwArrWg; Waterfall enrichment, line 115]
+- claim (opinion): David Walker-Dobson says: Data quality makes a night-and-day difference to go-to-market impact. [05:58] [orVVn-APQMI; Position, line 14]
+
 ## Is cold email dead
 
 Sources: 6
@@ -3622,48 +3705,39 @@ Items:
 - claim (opinion): Nick Abraham says: A mature business ends up using all channels, through an agency or internal teams. [03:41] [WJhUygkLl_0; Position, line 16]
 - claim (opinion): Nick Abraham says: Other growth channels are getting harder too, so judge cold email against them, not in isolation. [03:13] [WJhUygkLl_0; Position, line 19]
 
-## Contact data quality
+## CRM and pipeline management
 
 Sources: 5
-Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment, landline removal, phone number verification
+Also called: sales pipeline, deal tracking, sales tasks
 
 Links:
-- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
-- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
+- is part of: GTM engineering. CRM is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 38]
+- is part of: GTM engineering. The system of record is layer 1 of the go-to-market engineering architecture. [orVVn-APQMI; Three-layer architecture, line 26]
+- is a tool for: Ideal customer profile. Past closed-won deals in the CRM are used to shape the ICP. [3jIhI-joTMc; 1. ICP definition, line 90]
 
 Items:
-- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
-- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
-- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
-- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
-- claim (opinion): Patrick Spychalski says: CRM hygiene and enrichment is arguably the most important use case. It is a major problem for mid-market and enterprise, and growing startups will hit it too, as years of old rules, hierarchy problems and stale data pile up. [01:03:38, 01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 367]
-- claim (advice): Patrick Spychalski says: A one-time CRM cleanup goes stale within a year, while a continuously updating system can solve this for good. [01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 370]
-- claim (explanation): Patrick Spychalski says: CRM data problems are stale (found years ago, e.g. 2015, probably wrong now), incorrect (entry errors or wrong provider data such as industry or revenue from ZoomInfo or Apollo), empty (missing email, headcount or location) and unstructured (mixed formats, such as headcount with and without a year, which hinders analysis). [01:04:00, 01:04:30, 01:04:59, 01:05:29] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 375]
-- claim (advice): Patrick Spychalski says: CRM enrichment is simple in theory but hard in CRMs with millions of records, such as at multi-billion-dollar firms, and fragile around hierarchy, deduplication, parent-child rules and workflow errors. Start by importing a low-stakes list into a tool like Clay. [01:05:29, 01:05:56, 01:06:24] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 380]
-- claim (advice): Patrick Spychalski says: Normalize data first so variants such as "fintech" and "financial technology" are not flagged as different. An agent comparison can treat them as the same; rigid matching causes false updates. [01:07:18, 01:07:46] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 383]
-- claim (product): Patrick Spychalski says: A well set up Clay flow keeps enriching new records from imported list views and only needs changes if the enrichment data changes in a major way. [01:08:09, 01:08:37] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 390]
-- claim (method): Michael Kyriakides says: Claude Code merges fields, fixes scraped personal names such as ones written fully in capitals, and cleans company names before they are used in copy. [10:44, 11:13] [rAnJtbvq6xo; Step 5: pick people and clean data, line 94]
-- tool: Exa gives a quick check through LinkedIn that the person still works at the company. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 106]
-- tool: A tool heard as "landline remover" (name not checked) can be used to clean landlines out of a list. [06:36] [HTAf1pWvUcY; Cleaning the data, line 84]
-- claim (advice): Hoani Taylor says: For now, send to the whole list, including Google Maps lists as they are, and accept that some texts hit landlines: Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. With unlimited or free data, adding numbers to double volume is cheaper than paying to verify and halving the list; at his goal of around 10,000 texts a day, and some days 30,000, validation would cost about $70 a day. [05:10, 05:39, 06:36, 07:07, 07:37] [HTAf1pWvUcY; Phone number data, line 72]
-- claim (advice): Hoani Taylor says: He has not seen texting unverified lists cause problems, but if many failures start causing issues, verification may be worth adding. [07:07, 07:37] [HTAf1pWvUcY; Cleaning the data, line 89]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Sales data decays as people change jobs, companies rename, emails fail and databases disagree. [08:33] [xJBMTwArrWg; Waterfall enrichment, line 115]
+- claim (product): Tim Yakubson says: Apollo tasks are found under Tools and automations, Tasks, and a task can link to a prospect, account, company or pipeline opportunity. [31:01, 31:03, 31:07, 31:12] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 165]
+- claim (product): Tim Yakubson says: For teams without a CRM, Apollo's Win deals, Deals sets up a sales pipeline. [31:17, 31:24] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 167]
+- claim (advice): Tim Yakubson says: Create an Apollo pipeline via All pipelines, Manage pipelines, Create a pipeline, Save; his example stages are lead email sent, qualified, meeting booked, negotiation, proposal or contract sent, closed won and closed lost. [31:31, 31:35, 31:39, 31:49, 31:54, 31:57] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 168]
+- claim (advice): Tim Yakubson says: Create a deal for each opportunity so Apollo works as the CRM. [32:04, 32:10] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 170]
+- claim (advice): Michael Saruggia says: Layer 4 of the tech stack, CRM, holds customer records in HubSpot or Salesforce, which is where the money is. Attio is for broke companies, so he says not to learn it (Attio name not checked). [00:04:20] [pudUuhy5BgQ; Tech stack, line 38]
+- claim (advice): Michael Saruggia says: Only basic fluency in HubSpot or Salesforce is needed, not expertise, because client companies on these CRMs usually already have an admin and you just talk to them. [00:04:20, 00:04:48] [pudUuhy5BgQ; Tech stack, line 51]
+- example: Ask the HubSpot admin for a list of closed-lost deals, then pull it into Clay, or into Claude through Deepline. [00:04:48, 00:05:18] [pudUuhy5BgQ; Tech stack, line 53]
+- claim (product): Tim Yakubson says: Clay, n8n and similar tools can enrich and update a CRM regularly. [00:14:15] [JV1rc3lbUZ4; Scope beyond outbound, line 80]
+- claim (explanation): Tim Yakubson says: A GTM engineer may help a RevOps team with CRM hygiene. [00:16:05] [JV1rc3lbUZ4; Scope beyond outbound, line 88]
+- tool: CRMs such as Salesforce, HubSpot and Attio are needed for client CRM enrichment (name not checked). [01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 292]
+- claim (advice): Tim Yakubson says: Track leads in a Google Sheet CRM. [01:09:31] [JV1rc3lbUZ4; Breaking in from zero, line 309]
+- claim (method): Patrick Spychalski says: Post-meeting automation uses a similar design plus a CRM-connected agent that can update deal status and next steps and create activities and tasks, since reps enter CRM data inconsistently or not at all. [55:16, 55:38] [3jIhI-joTMc; 8. Meeting automation, line 321]
+- claim (advice): Patrick Spychalski says: Mid-market and enterprise should at least have a person accept or decline agent CRM updates in Slack or Teams. [55:16, 56:07] [3jIhI-joTMc; 8. Meeting automation, line 322]
+- claim (advice): Patrick Spychalski says: Use Clay for CRM enrichment: runs can be reviewed before pushing, it is safer and more compliant than Claude, and its Salesforce integration pushes deterministically, field to field. [01:07:46, 01:08:09] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 388]
+- claim (prediction): Patrick Spychalski says: CRMs will stay important and AI will not replace them soon, given their depth. [01:12:37, 01:13:03, 01:13:24] [3jIhI-joTMc; CRMs, line 437]
+- claim (prediction): Patrick Spychalski says: CRMs may get much more expensive. [01:13:36] [3jIhI-joTMc; CRMs, line 438]
+- claim (opinion): Patrick Spychalski says: CRMs have many built-in features that are easy to overlook, and great MCPs. [01:13:36] [3jIhI-joTMc; CRMs, line 439]
+- claim (opinion): Patrick Spychalski says: Salesforce is usually great for enterprise, with many niche features; Attio is the most AI-forward but misses key enterprise features; HubSpot, used at The Kiln, is simple, has enough features and a good MCP and is very AI-forward. [01:13:36, 01:14:04] [3jIhI-joTMc; CRMs, line 444]
+- claim (advice): Patrick Spychalski says: Clay is best for CRM updates for now, since agents should not yet run freely in a CRM. He hopes Claudeforce (name not checked) may solve the CRM safety issue. [01:16:43, 01:17:13] [3jIhI-joTMc; Will Claude Code replace Clay?, line 458]
+- claim (explanation): David Walker-Dobson says: The CRM, as system of record, should be a source of truth. The system of record is typically the final authority on truth and feeds marketing and sales. [00:53, 01:21] [orVVn-APQMI; Layer 1: system of record, line 31]
+- claim (advice): David Walker-Dobson says: In his opinion the CRM need not hold the whole total addressable market, which can sit in a separate database such as Supabase. Use the CRM for contacts engaged day to day, contacts who have shown some interest and working deals. [01:21, 01:52] [orVVn-APQMI; Position, line 12]
+- tool: Alternatives to HubSpot as the system of record are Google Sheets, Airtable, Attio, Close.io and Supabase. [00:53] [orVVn-APQMI; Layer 1: system of record, line 33]
 
 ## Sales enablement
 
@@ -3698,36 +3772,6 @@ Items:
 - claim (advice): Alex Lindahl and Everett (Clay) says: GTM engineers can codify how the best reps work and deploy it to everyone, raising the whole team's floor. [34:26] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay API vs Clay MCP, line 164]
 - claim (opinion): Alex Lindahl and Everett (Clay) says: Skills that call Clay and other tools suit distribution to a sales team through Codex, ChatGPT or Claude. [26:32] Sells: Clay (own-offer). [jZR8ctZu8RI; Side topics, line 196]
 - claim (advice): Jason Bay says: Keep a simple database, even a spreadsheet, of past customers with customer, industry and two or three sentences on the problem and what you did; he says Gong did this very well. It saves digging through long case studies not sorted by industry, AI can build it, and it serves account research, emails and messaging, including as a source your AI pulls from. [00:47:38, 00:48:08] [v3DIZLYgGrE; Customer snippet bank, line 233]
-
-## CRM and pipeline management
-
-Sources: 4
-Also called: sales pipeline, deal tracking, sales tasks
-
-Links:
-- is part of: GTM engineering. CRM is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 38]
-- is a tool for: Ideal customer profile. Past closed-won deals in the CRM are used to shape the ICP. [3jIhI-joTMc; 1. ICP definition, line 90]
-
-Items:
-- claim (product): Tim Yakubson says: Apollo tasks are found under Tools and automations, Tasks, and a task can link to a prospect, account, company or pipeline opportunity. [31:01, 31:03, 31:07, 31:12] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 165]
-- claim (product): Tim Yakubson says: For teams without a CRM, Apollo's Win deals, Deals sets up a sales pipeline. [31:17, 31:24] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 167]
-- claim (advice): Tim Yakubson says: Create an Apollo pipeline via All pipelines, Manage pipelines, Create a pipeline, Save; his example stages are lead email sent, qualified, meeting booked, negotiation, proposal or contract sent, closed won and closed lost. [31:31, 31:35, 31:39, 31:49, 31:54, 31:57] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 168]
-- claim (advice): Tim Yakubson says: Create a deal for each opportunity so Apollo works as the CRM. [32:04, 32:10] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 170]
-- claim (advice): Michael Saruggia says: Layer 4 of the tech stack, CRM, holds customer records in HubSpot or Salesforce, which is where the money is. Attio is for broke companies, so he says not to learn it (Attio name not checked). [00:04:20] [pudUuhy5BgQ; Tech stack, line 38]
-- claim (advice): Michael Saruggia says: Only basic fluency in HubSpot or Salesforce is needed, not expertise, because client companies on these CRMs usually already have an admin and you just talk to them. [00:04:20, 00:04:48] [pudUuhy5BgQ; Tech stack, line 51]
-- example: Ask the HubSpot admin for a list of closed-lost deals, then pull it into Clay, or into Claude through Deepline. [00:04:48, 00:05:18] [pudUuhy5BgQ; Tech stack, line 53]
-- claim (product): Tim Yakubson says: Clay, n8n and similar tools can enrich and update a CRM regularly. [00:14:15] [JV1rc3lbUZ4; Scope beyond outbound, line 80]
-- claim (explanation): Tim Yakubson says: A GTM engineer may help a RevOps team with CRM hygiene. [00:16:05] [JV1rc3lbUZ4; Scope beyond outbound, line 88]
-- tool: CRMs such as Salesforce, HubSpot and Attio are needed for client CRM enrichment (name not checked). [01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 292]
-- claim (advice): Tim Yakubson says: Track leads in a Google Sheet CRM. [01:09:31] [JV1rc3lbUZ4; Breaking in from zero, line 309]
-- claim (method): Patrick Spychalski says: Post-meeting automation uses a similar design plus a CRM-connected agent that can update deal status and next steps and create activities and tasks, since reps enter CRM data inconsistently or not at all. [55:16, 55:38] [3jIhI-joTMc; 8. Meeting automation, line 321]
-- claim (advice): Patrick Spychalski says: Mid-market and enterprise should at least have a person accept or decline agent CRM updates in Slack or Teams. [55:16, 56:07] [3jIhI-joTMc; 8. Meeting automation, line 322]
-- claim (advice): Patrick Spychalski says: Use Clay for CRM enrichment: runs can be reviewed before pushing, it is safer and more compliant than Claude, and its Salesforce integration pushes deterministically, field to field. [01:07:46, 01:08:09] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 388]
-- claim (prediction): Patrick Spychalski says: CRMs will stay important and AI will not replace them soon, given their depth. [01:12:37, 01:13:03, 01:13:24] [3jIhI-joTMc; CRMs, line 437]
-- claim (prediction): Patrick Spychalski says: CRMs may get much more expensive. [01:13:36] [3jIhI-joTMc; CRMs, line 438]
-- claim (opinion): Patrick Spychalski says: CRMs have many built-in features that are easy to overlook, and great MCPs. [01:13:36] [3jIhI-joTMc; CRMs, line 439]
-- claim (opinion): Patrick Spychalski says: Salesforce is usually great for enterprise, with many niche features; Attio is the most AI-forward but misses key enterprise features; HubSpot, used at The Kiln, is simple, has enough features and a good MCP and is very AI-forward. [01:13:36, 01:14:04] [3jIhI-joTMc; CRMs, line 444]
-- claim (advice): Patrick Spychalski says: Clay is best for CRM updates for now, since agents should not yet run freely in a CRM. He hopes Claudeforce (name not checked) may solve the CRM safety issue. [01:16:43, 01:17:13] [3jIhI-joTMc; Will Claude Code replace Clay?, line 458]
 
 ## Pain research
 
@@ -3933,6 +3977,24 @@ Items:
 - claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing First Round, Clay's revenue grew about 10x in 2022, about 10x in 2023 and about 6x in 2024. [06:44] [xJBMTwArrWg; Growth and scale, line 96]
 - claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Clay, revenue grew 4x in 2025, it has more than 17,000 customers and it was on track for about $200 million in annual recurring revenue that quarter. Named customers include Anthropic, OpenAI, Google, Stripe, Visa and Siemens. [07:02] Sells: Clay (own-offer). [xJBMTwArrWg; Growth and scale, line 99]
 - claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Clay had raised $115 million by September 2026, at a valuation of $7.1 billion. [07:02] [xJBMTwArrWg; Growth and scale, line 100]
+
+## Inbound lead capture and routing
+
+Sources: 3
+Also called: inbound forms, lead routing
+
+Links:
+- is shaped by: Data enrichment. Form fields can only be removed with near full enrichment coverage. [3jIhI-joTMc; 7. Inbound forms and routing, line 304]
+
+Items:
+- claim (advice): Patrick Spychalski says: Many forms ask 10 to 20 fields, but conversion drops fast with each extra field and cutting fields can double or triple it. Ask only name and work email, enrich company, size, industry, job title and phone, and keep "how did you hear about us", which enrichment cannot fill. [50:00, 50:28, 50:57] [3jIhI-joTMc; 7. Inbound forms and routing, line 299]
+- claim (advice): Patrick Spychalski says: Remove form fields only with near 100% enrichment coverage, or leads are lost (70% coverage would throw away 30% of leads). Near-full coverage is possible in some industries such as B2B SaaS, not all. [51:27, 51:52] [3jIhI-joTMc; 7. Inbound forms and routing, line 304]
+- claim (advice): Patrick Spychalski says: Keep lead routing in the CRM in most cases, and route after enrichment so routing does not act on missing or wrong data. [52:17, 52:45] [3jIhI-joTMc; 7. Inbound forms and routing, line 308]
+- claim (advice): Patrick Spychalski says: Product-led companies should audit product signup fields the same way, since more fields mean fewer signups. [52:45] [3jIhI-joTMc; 7. Inbound forms and routing, line 310]
+- claim (advice): Alex Lindahl and Everett (Clay) says: Use the Clay API to simulate inbound router changes before making them live; Clay often adjusts its own router and used to do so live and then watch the result. For example, route companies over 500 people to mid-market instead of enterprise and see the meetings mid-market reps would get. [19:46, 20:14] Sells: Clay (own-offer). [jZR8ctZu8RI; Ideas to extend the app, line 176]
+- claim (method): David Walker-Dobson says: The inbound system is very similar to CRM enrichment, with a marketing initiative as the trigger: pull the records from HubSpot, run the same enrichment process, sync the results back to HubSpot and route the lead onward. [07:56, 08:29, 08:57] [orVVn-APQMI; System 2: inbound, line 95]
+- example: Inbound triggers include organic content (for example the team's content monitored with Trigify, name not checked), webinars, opt-in forms and website visitor identification. [08:29] [orVVn-APQMI; System 2: inbound, line 99]
+- claim (advice): David Walker-Dobson says: Route very high-value accounts to an SDR; other leads can go straight into automated cold email or LinkedIn campaigns. [08:57] [orVVn-APQMI; System 2: inbound, line 109]
 
 ## Marketing analytics
 
@@ -4352,21 +4414,6 @@ Items:
 - claim (result): Patrick Spychalski says: A client got about 30 positive replies from 100 or 200 messages before Dreamforce, had more meetings than it could attend and got a lot of closed-won revenue from the play. [01:03:14] [3jIhI-joTMc; 11. Event plays, line 362]
 - claim (method): Hlib Storchak says: Conference outreach angle for Shoptalk: say you saw they are going to Shoptalk, you are going too, state what you do and ask to meet. [08:57] [i_c2163FBtU; Scraping a gated attendee list, line 93]
 
-## Inbound lead capture and routing
-
-Sources: 2
-Also called: inbound forms, lead routing
-
-Links:
-- is shaped by: Data enrichment. Form fields can only be removed with near full enrichment coverage. [3jIhI-joTMc; 7. Inbound forms and routing, line 304]
-
-Items:
-- claim (advice): Patrick Spychalski says: Many forms ask 10 to 20 fields, but conversion drops fast with each extra field and cutting fields can double or triple it. Ask only name and work email, enrich company, size, industry, job title and phone, and keep "how did you hear about us", which enrichment cannot fill. [50:00, 50:28, 50:57] [3jIhI-joTMc; 7. Inbound forms and routing, line 299]
-- claim (advice): Patrick Spychalski says: Remove form fields only with near 100% enrichment coverage, or leads are lost (70% coverage would throw away 30% of leads). Near-full coverage is possible in some industries such as B2B SaaS, not all. [51:27, 51:52] [3jIhI-joTMc; 7. Inbound forms and routing, line 304]
-- claim (advice): Patrick Spychalski says: Keep lead routing in the CRM in most cases, and route after enrichment so routing does not act on missing or wrong data. [52:17, 52:45] [3jIhI-joTMc; 7. Inbound forms and routing, line 308]
-- claim (advice): Patrick Spychalski says: Product-led companies should audit product signup fields the same way, since more fields mean fewer signups. [52:45] [3jIhI-joTMc; 7. Inbound forms and routing, line 310]
-- claim (advice): Alex Lindahl and Everett (Clay) says: Use the Clay API to simulate inbound router changes before making them live; Clay often adjusts its own router and used to do so live and then watch the result. For example, route companies over 500 people to mid-market instead of enterprise and see the meetings mid-market reps would get. [19:46, 20:14] Sells: Clay (own-offer). [jZR8ctZu8RI; Ideas to extend the app, line 176]
-
 ## Market and competitor monitoring
 
 Sources: 2
@@ -4384,6 +4431,23 @@ Items:
 - example: Krista had a bot watch Amplitude's last launch and asked for a rundown of Decagon's latest launch video [00:11:19, 00:11:28, 00:11:35] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 75]
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan and Eric want GTM talk to move to X from LinkedIn [00:21:44, 00:21:51] [DtiKujg-gfc; Side topics, line 266]
 - claim (product): Alex Vacca says: With Apify, competitor research stops taking hours. [00:00:08, 00:00:37] [Ouq5ayjDmmI; Position, line 17]
+
+## Multichannel outreach
+
+Sources: 2
+Also called: channel choice
+
+Links:
+- is shaped by: Account scoring. The score decides whether a lead goes to an SDR, cold email or LinkedIn automation. [orVVn-APQMI; System 3: outbound, line 136]
+
+Items:
+- claim (method): Abhinav Goklani, Chris Bussing says: After a voicemail, send an email that follows from it and carries a micro business case; it may include a small link showing whom you have helped with the same thing. [33:39] [CFchTAjnMSQ; Voicemail, line 166]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Close the email that follows a voicemail by asking how they handle this today, not by asking for a meeting. [34:08] [CFchTAjnMSQ; Voicemail, line 170]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Asking how they handle the problem today avoids insulting prospects who are already solving it somehow. [34:08] [CFchTAjnMSQ; Voicemail, line 171]
+- claim (result): Abhinav Goklani, Chris Bussing says: Data shows a voicemail that points to an email raises email response rates (source not named). [35:08] [CFchTAjnMSQ; Voicemail, line 173]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Keep the message consistent across platforms, since three different messages split attention, and keep building the micro business case. [41:30] [CFchTAjnMSQ; Cold email and channel choice, line 194]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask each prospect which channel they respond on best, so neither side has to chase. [41:59] [CFchTAjnMSQ; Cold email and channel choice, line 196]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Spread outbound across channels like a balanced investment portfolio. [40:37] [CFchTAjnMSQ; Cold email and channel choice, line 199]
 
 ## Outbound channel fit
 
@@ -4715,19 +4779,6 @@ Items:
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: People see through an "exit" that returned no money, even after a $50 million raise. [27:17, 27:44] [eIO90LOus90; Founder soft landings, line 120]
 - claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: In M&A some companies had heavy demand while others tried desperately to sell. [36:26] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 175]
 
-## Multichannel outreach
-
-Sources: 1
-Also called: channel choice
-
-- claim (method): Abhinav Goklani, Chris Bussing says: After a voicemail, send an email that follows from it and carries a micro business case; it may include a small link showing whom you have helped with the same thing. [33:39] [CFchTAjnMSQ; Voicemail, line 166]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Close the email that follows a voicemail by asking how they handle this today, not by asking for a meeting. [34:08] [CFchTAjnMSQ; Voicemail, line 170]
-- claim (explanation): Abhinav Goklani, Chris Bussing says: Asking how they handle the problem today avoids insulting prospects who are already solving it somehow. [34:08] [CFchTAjnMSQ; Voicemail, line 171]
-- claim (result): Abhinav Goklani, Chris Bussing says: Data shows a voicemail that points to an email raises email response rates (source not named). [35:08] [CFchTAjnMSQ; Voicemail, line 173]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Keep the message consistent across platforms, since three different messages split attention, and keep building the micro business case. [41:30] [CFchTAjnMSQ; Cold email and channel choice, line 194]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Ask each prospect which channel they respond on best, so neither side has to chase. [41:59] [CFchTAjnMSQ; Cold email and channel choice, line 196]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Spread outbound across channels like a balanced investment portfolio. [40:37] [CFchTAjnMSQ; Cold email and channel choice, line 199]
-
 ## Objections and price questions
 
 Sources: 1
@@ -4971,6 +5022,7 @@ Items:
 - jEkDgA8hPmo: FREE Clay.com Crash Course For 2026, Matt Lucero. https://www.youtube.com/watch?v=jEkDgA8hPmo
 - jZR8ctZu8RI: Clay + Codex = Build Anything, Alex Lindahl and Everett (Clay). https://www.youtube.com/watch?v=jZR8ctZu8RI
 - ko1iHUuk3vA: You Can Now Use Clay INSIDE Claude (Full Demo), Hlib Storchak. https://www.youtube.com/watch?v=ko1iHUuk3vA
+- orVVn-APQMI: 3 Key Systems GTM Engineers build(GTM Engineering Course), David Walker-Dobson. https://www.youtube.com/watch?v=orVVn-APQMI
 - paF4J941uqg: GTM Engineering with Claude Code Crash Course, Cody Schneider. https://www.youtube.com/watch?v=paF4J941uqg
 - pudUuhy5BgQ: If I Started as a GTM Engineer in 2026, I'd Do This, Michael Saruggia. https://www.youtube.com/watch?v=pudUuhy5BgQ
 - qw0xdTtzK1w: Claude Code + Karpathy Destroys Every Lead Gen Agency, Eric Nowoslawski. https://www.youtube.com/watch?v=qw0xdTtzK1w

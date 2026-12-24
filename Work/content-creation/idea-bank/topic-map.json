@@ -1084,6 +1084,19 @@
      "where": "Side topics, line 274"
     }
    }
+  },
+  "orVVn-APQMI": {
+   "title": "3 Key Systems GTM Engineers build(GTM Engineering Course)",
+   "speaker": "David Walker-Dobson",
+   "file": "Work/condensed/3-key-systems-gtm-engineers-build-gtm-engineering.md",
+   "link": "https://www.youtube.com/watch?v=orVVn-APQMI",
+   "interests": {
+    "10 Go-To-Market Engineering Agency": {
+     "kind": "own-offer",
+     "seen_in": "orVVn-APQMI",
+     "where": "Side topics, line 139"
+    }
+   }
   }
  },
  "topics": {
@@ -7626,6 +7639,23 @@
      "quote": "Optional further enrichments: phone numbers or an AI personalised first line. [26:23]",
      "where": "Step 3: find work emails with a waterfall, line 158",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Outbound systems are either static or signal-based (dynamic). [08:57]",
+     "quote": "Outbound systems are either static or signal-based (dynamic). [08:57]",
+     "where": "System 3: outbound, line 113",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Outbound list sources are custom scraping, market signals (dynamic list building), social signals (Trigify), public databases (Clutch, G2) and data providers, paid or scraped (Apollo, ZoomInfo, Crunchbase). [09:30]",
+     "quote": "| Custom scraping | | [09:30] |",
+     "where": "System 3: outbound, line 117",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -7857,6 +7887,15 @@
       "reason": "LeadsForge enriches the prospect data from the web as part of finding prospects.",
       "quote": "It enriches the data from the web and sends it to Salesforge. [00:08:21]",
       "where": "Step 6: finding prospects with LeadsForge, line 103"
+     },
+     {
+      "source": "orVVn-APQMI",
+      "type": "shapes",
+      "from": "list building",
+      "to": "data enrichment",
+      "reason": "The list data's source or format decides the order of enrichment.",
+      "quote": "The data's source or format decides the order of enrichment. [09:30, 10:02]",
+      "where": "System 3: outbound, line 123"
      }
     ],
     "campaign monitoring": [
@@ -8113,7 +8152,8 @@
     "KBOk_ePE9Fk",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "orVVn-APQMI"
    ]
   },
   "market segmentation": {
@@ -16135,6 +16175,15 @@
      "quote": "He promotes a free cold calling audit with benchmarking, which he calls his own offer; it serves his business. [00:56:32, 00:57:03]",
      "where": "Side topics, line 278",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "10 Go-To-Market Engineering Agency",
+     "text": "The speaker founded a go-to-market engineering agency, heard as \"10 Go-To-Market Engineering Agency\" (name not checked), so he gains from selling these systems. The video description offers a booked call for the agency's growth systems and promotes his newsletter. [00:24]",
+     "quote": "The speaker founded a go-to-market engineering agency, heard as \"10 Go-To-Market Engineering Agency\" (name not checked), so he gains from selling these systems. [00:24]",
+     "where": "Side topics, line 139",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {},
@@ -16179,7 +16228,8 @@
     "26YGlf4IxQE",
     "XKXKCbAcsnA",
     "BGGD08Hponc",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "orVVn-APQMI"
    ]
   },
   "personalization": {
@@ -16783,6 +16833,15 @@
      "quote": "Do not over-personalise with AI. [10:20]",
      "where": "Copy and deliverability rules, line 104",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Personalisation can also be done at the contact layer of enrichment. [04:56]",
+     "quote": "Personalisation can also be done at the contact layer. [04:56]",
+     "where": "Enrichment design: four layers, line 68",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -17022,7 +17081,8 @@
     "jEkDgA8hPmo",
     "26YGlf4IxQE",
     "XKXKCbAcsnA",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "orVVn-APQMI"
    ]
   },
   "automated experimentation": {
@@ -18738,6 +18798,24 @@
      "quote": "Gong is both a client and his partner for the data cited. [00:00:52, 00:16:10]",
      "where": "Side topics, line 277",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "His next video covers Clay table architecture and will explain why table designs differ by circumstance. [10:58, 11:34]",
+     "quote": "His next video covers Clay table architecture. [10:58]",
+     "where": "Next steps, line 19",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "10 Go-To-Market Engineering Agency",
+     "text": "He says the agency has built systems in many B2B niches, including cybersecurity and marketing agencies, and that the work spans the UK, US and Europe. [00:24]",
+     "quote": "He says the agency has built systems in many B2B niches, including cybersecurity and marketing agencies. [00:24]",
+     "where": "Side topics, line 141",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {},
@@ -18778,7 +18856,8 @@
     "CFchTAjnMSQ",
     "jEkDgA8hPmo",
     "BGGD08Hponc",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "orVVn-APQMI"
    ]
   },
   "data enrichment": {
@@ -19587,6 +19666,130 @@
      "quote": "Sample result: valid emails for 9 of 10. [25:14]",
      "where": "Step 3: find work emails with a waterfall, line 155",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Enrichment can turn a single email or name into a data-backed research document on a prospect or account. [07:56]",
+     "quote": "Enrichment can turn a single email or name into a data-backed research document on a prospect or account. [07:56]",
+     "where": "Position, line 16",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Clay is his choice among many intelligence and enrichment tools because it meets all his needs. [01:52]",
+     "quote": "Clay is his choice among many tools because it meets all his needs. [01:52]",
+     "where": "Layer 2: intelligence and enrichment, line 40",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Clay is a temporary working layer that pulls records from HubSpot or the database. It can run some automations and do some data cleaning, and it decides what data gets sent back and where, typically with formulas. [02:25]",
+     "quote": "Clay is a temporary working layer that pulls records from HubSpot or the database. [02:25]",
+     "where": "Layer 2: intelligence and enrichment, line 41",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Enrichment layer A of four is account-level firmographics: company size, industry, revenue range and location. [03:55]",
+     "quote": "| A. Firmographics | Account | Company size, industry, revenue range, location | [03:55] |",
+     "where": "Enrichment design: four layers, line 59",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Enrichment layer B is account-level technographics: CRM, marketing tools, data tools and website stack. This data is very hard to find, but obtainable if you know where to look. [03:55]",
+     "quote": "| B. Technographics | Account | CRM, marketing tools, data tools, website stack | [03:55] |",
+     "where": "Enrichment design: four layers, line 60",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Enrichment layer C is contact-level role and persona mapping: seniority, department and decision-maker status. Check seniority and decision-maker status with true or false prompts in GPT or Claude, and do some data cleaning at this layer. [04:25]",
+     "quote": "| C. Role and persona mapping | Contact | Seniority, department, decision-maker status | [04:25] |",
+     "where": "Enrichment design: four layers, line 61",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Most of the signals and research layer (market intelligence) can be done inside Clay. [05:27]",
+     "quote": "Most of this research layer (market intelligence) can be done inside Clay. [05:27]",
+     "where": "Enrichment design: four layers, line 77",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "CRM enrichment starts from a trigger or schedule, such as an inbound lead, or a person running the process manually. The data is then pulled from the database, here HubSpot. [05:58, 06:28]",
+     "quote": "Start from a trigger or schedule, such as an inbound lead. [05:58]",
+     "where": "System 1: CRM enrichment, line 80",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Before enriching, check whether the record needs it at all, and do not re-enrich a record that was enriched yesterday. This avoids wasted resources, duplicate enrichment and CRM pollution. [06:28, 06:56]",
+     "quote": "Run a pre-enrichment check on whether the record needs enriching at all. [06:28]",
+     "where": "System 1: CRM enrichment, line 83",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "After the pre-check, run the enrichment layers, then normalise the data with Clay formulas, possibly with some AI. [06:56]",
+     "quote": "Run the enrichment layers. [06:56]",
+     "where": "System 1: CRM enrichment, line 84",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Define write-back rules for what gets updated, in what format and whether it should be. The rules can live in Clay, n8n or custom code. [06:56, 07:23]",
+     "quote": "Define write-back rules: what gets updated, in what format and whether it should be. [06:56, 07:23]",
+     "where": "System 1: CRM enrichment, line 86",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Send the updates back to HubSpot, then route or activate the cleaned record, typically to an SDR or key stakeholder. [07:23]",
+     "quote": "Send the updates back to HubSpot. [07:23]",
+     "where": "System 1: CRM enrichment, line 87",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The data's source or format decides the order of enrichment. For social scraper lists, clean and validate the contact first to confirm they are in the ideal customer profile before spending on company fit, then enrich and score the account. For Apollo or ZoomInfo lists, typically research the account first to confirm it fits, then the contact. [09:30, 10:02, 10:29]",
+     "quote": "The data's source or format decides the order of enrichment. [09:30, 10:02]",
+     "where": "System 3: outbound, line 123",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The outbound system runs the pre-enrichment check, runs the enrichment layer, normalises the data, applies write-back rules, syncs back to HubSpot and routes the leads. [10:29]",
+     "quote": "Run the pre-enrichment check. [10:29]",
+     "where": "System 3: outbound, line 129",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -19693,6 +19896,15 @@
       "reason": "LeadsForge enriches the prospect data from the web as part of finding prospects.",
       "quote": "It enriches the data from the web and sends it to Salesforge. [00:08:21]",
       "where": "Step 6: finding prospects with LeadsForge, line 103"
+     },
+     {
+      "source": "orVVn-APQMI",
+      "type": "shapes",
+      "from": "list building",
+      "to": "data enrichment",
+      "reason": "The list data's source or format decides the order of enrichment.",
+      "quote": "The data's source or format decides the order of enrichment. [09:30, 10:02]",
+      "where": "System 3: outbound, line 123"
      }
     ],
     "outbound metrics": [
@@ -19755,6 +19967,15 @@
       "reason": "Clay's definition of the role includes data enrichment.",
       "quote": "Narrator: Clay's definition centres on automated revenue systems built with AI, data enrichment and workflow automation. [13:29]",
       "where": "The role, line 21"
+     },
+     {
+      "source": "orVVn-APQMI",
+      "type": "part-of",
+      "from": "data enrichment",
+      "to": "gtm engineering",
+      "reason": "Intelligence and enrichment is layer 2 of the architecture.",
+      "quote": "| 2. Intelligence and enrichment | Enriches, validates, scores and researches leads | Clay | [01:52, 02:25] |",
+      "where": "Three-layer architecture, line 27"
      }
     ],
     "ideal customer profile": [
@@ -19853,6 +20074,17 @@
       "quote": "Validate the emails. [00:58, 23:07]",
       "where": "Workflow order, line 27"
      }
+    ],
+    "buying signals": [
+     {
+      "source": "orVVn-APQMI",
+      "type": "part-of",
+      "from": "buying signals",
+      "to": "data enrichment",
+      "reason": "Signals and research is the fourth layer of the enrichment design.",
+      "quote": "| D. Signals and research | Contact and account | Events and changes at the person or company | [04:56, 05:27] |",
+      "where": "Enrichment design: four layers, line 62"
+     }
     ]
    },
    "sources": [
@@ -19880,7 +20112,8 @@
     "jZR8ctZu8RI",
     "WJhUygkLl_0",
     "xJBMTwArrWg",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "orVVn-APQMI"
    ]
   },
   "account research": {
@@ -22398,6 +22631,33 @@
      "quote": "Narrator: the engineer may wire fewer rules and spend more time on goals, data, limits and checking decisions. [22:39]",
      "where": "Where it is heading, line 232",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Go-to-market engineering architecture has three layers: 1, a system of record that owns contacts, companies and deals (such as HubSpot); 2, intelligence and enrichment that enriches, validates, scores and researches leads (such as Clay); and 3, automation and governance that controls what runs, when and what gets written back (n8n, Make, native workflows, custom code). [00:24, 00:53, 01:52, 02:25, 02:55]",
+     "quote": "The architecture has three layers: system of record, intelligence and enrichment, then automation and governance. [00:24, 00:53, 02:55]",
+     "where": "Position, line 11",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "10 Go-To-Market Engineering Agency",
+     "text": "CRM enrichment is arguably one of the most valuable systems in go-to-market engineering. [05:27, 05:58]",
+     "quote": "CRM enrichment is arguably one of the most valuable systems in go-to-market engineering. [05:27, 05:58]",
+     "where": "Position, line 13",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Some version of the CRM enrichment process appears in every system built. [07:23, 07:56]",
+     "quote": "Some version of the CRM enrichment process appears in every system built. [07:23, 07:56]",
+     "where": "Position, line 15",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -22430,6 +22690,15 @@
       "reason": "Clay's definition of the role includes data enrichment.",
       "quote": "Narrator: Clay's definition centres on automated revenue systems built with AI, data enrichment and workflow automation. [13:29]",
       "where": "The role, line 21"
+     },
+     {
+      "source": "orVVn-APQMI",
+      "type": "part-of",
+      "from": "data enrichment",
+      "to": "gtm engineering",
+      "reason": "Intelligence and enrichment is layer 2 of the architecture.",
+      "quote": "| 2. Intelligence and enrichment | Enriches, validates, scores and researches leads | Clay | [01:52, 02:25] |",
+      "where": "Three-layer architecture, line 27"
      }
     ],
     "account scoring": [
@@ -22479,6 +22748,15 @@
       "reason": "Clay's definition of the role centres on automated revenue systems built with workflow automation.",
       "quote": "Narrator: Clay's definition centres on automated revenue systems built with AI, data enrichment and workflow automation. [13:29]",
       "where": "The role, line 21"
+     },
+     {
+      "source": "orVVn-APQMI",
+      "type": "part-of",
+      "from": "workflow automation",
+      "to": "gtm engineering",
+      "reason": "Automation and governance is layer 3 of the architecture.",
+      "quote": "| 3. Automation and governance | Controls what runs, when and what gets written back | n8n, Make, native workflows, custom code | [02:55] |",
+      "where": "Three-layer architecture, line 28"
      }
     ],
     "offer testing": [
@@ -22596,6 +22874,15 @@
       "reason": "CRM is one layer of the GTM engineering stack.",
       "quote": "| 4. CRM | Customer records | HubSpot, Salesforce | 00:04:20 |",
       "where": "Tech stack, line 38"
+     },
+     {
+      "source": "orVVn-APQMI",
+      "type": "part-of",
+      "from": "crm and pipeline management",
+      "to": "gtm engineering",
+      "reason": "The system of record is layer 1 of the go-to-market engineering architecture.",
+      "quote": "| 1. System of record | Owns contacts, companies and deals | HubSpot | [00:53] |",
+      "where": "Three-layer architecture, line 26"
      }
     ],
     "cold email copy": [
@@ -22630,6 +22917,17 @@
       "quote": "Narrator: Clay's real contribution was joining these jobs around new tools and making the technical builder visible. [15:47]",
       "where": "Where the role came from, line 38"
      }
+    ],
+    "contact data quality": [
+     {
+      "source": "orVVn-APQMI",
+      "type": "shapes",
+      "from": "contact data quality",
+      "to": "gtm engineering",
+      "reason": "Data quality makes a large difference to go-to-market impact.",
+      "quote": "Data quality makes a night-and-day difference to go-to-market impact. [05:58]",
+      "where": "Position, line 14"
+     }
     ]
    },
    "sources": [
@@ -22645,7 +22943,8 @@
     "i_c2163FBtU",
     "KBOk_ePE9Fk",
     "jZR8ctZu8RI",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "orVVn-APQMI"
    ]
   },
   "seo content": {
@@ -24307,6 +24606,15 @@
      "quote": "The web agent is pretty good with the right model, good prompts and best practices, but not perfect. [18:44, 19:14]",
      "where": "Step 2: qualify with AI, line 126",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "After enriching a large scraped database, use the score to route leads to an SDR, cold email or LinkedIn automation. [10:29, 10:58]",
+     "quote": "After enriching a large scraped database, use the score to route leads to an SDR, cold email or LinkedIn automation. [10:29, 10:58]",
+     "where": "System 3: outbound, line 136",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -24509,6 +24817,17 @@
       "quote": "| 1 | All in, potentially multichannel with cold calls, email and LinkedIn | 06:19, 06:46 |",
       "where": "Step 7: work each tier differently, line 98"
      }
+    ],
+    "multichannel outreach": [
+     {
+      "source": "orVVn-APQMI",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "multichannel outreach",
+      "reason": "The score decides whether a lead goes to an SDR, cold email or LinkedIn automation.",
+      "quote": "After enriching a large scraped database, use the score to route leads to an SDR, cold email or LinkedIn automation. [10:29, 10:58]",
+      "where": "System 3: outbound, line 136"
+     }
     ]
    },
    "sources": [
@@ -24525,7 +24844,8 @@
     "rAnJtbvq6xo",
     "KBOk_ePE9Fk",
     "WJhUygkLl_0",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "orVVn-APQMI"
    ]
   },
   "buying signals": {
@@ -25368,6 +25688,15 @@
      "quote": "A signal can trigger outreach or serve as personalisation. [32:21, 32:50]",
      "where": "Step 5: signals, line 186",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Enrichment layer D is signals and research on events and changes at the contact or account: hiring activity, funding activity, website changes, recent posts from the contact, the contact being new in their role or recently leaving the company, and layoffs. These signals are very valuable if used properly. [04:56, 05:27]",
+     "quote": "| D. Signals and research | Contact and account | Events and changes at the person or company | [04:56, 05:27] |",
+     "where": "Enrichment design: four layers, line 62",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -25539,6 +25868,17 @@
       "quote": "A signal can trigger outreach or serve as personalisation. [32:21, 32:50]",
       "where": "Step 5: signals, line 186"
      }
+    ],
+    "data enrichment": [
+     {
+      "source": "orVVn-APQMI",
+      "type": "part-of",
+      "from": "buying signals",
+      "to": "data enrichment",
+      "reason": "Signals and research is the fourth layer of the enrichment design.",
+      "quote": "| D. Signals and research | Contact and account | Events and changes at the person or company | [04:56, 05:27] |",
+      "where": "Enrichment design: four layers, line 62"
+     }
     ]
    },
    "sources": [
@@ -25561,7 +25901,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "xJBMTwArrWg",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "orVVn-APQMI"
    ]
   },
   "sales intelligence platforms": {
@@ -26374,6 +26715,32 @@
      "quote": "CRM updates: Clay is best for now, since agents should not yet run freely in a CRM. [01:16:43, 01:17:13]",
      "where": "Will Claude Code replace Clay?, line 458",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The CRM, as system of record, should be a source of truth. The system of record is typically the final authority on truth and feeds marketing and sales. [00:53, 01:21]",
+     "quote": "The system of record is typically the final authority on truth. [00:53]",
+     "where": "Layer 1: system of record, line 31",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In his opinion the CRM need not hold the whole total addressable market, which can sit in a separate database such as Supabase. Use the CRM for contacts engaged day to day, contacts who have shown some interest and working deals. [01:21, 01:52]",
+     "quote": "The CRM should be a source of truth but need not hold the whole total addressable market (his opinion). [01:21]",
+     "where": "Position, line 12",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Alternatives to HubSpot as the system of record are Google Sheets, Airtable, Attio, Close.io and Supabase. [00:53]",
+     "quote": "Alternatives to HubSpot: Google Sheets, Airtable, Attio, Close.io, Supabase. [00:53]",
+     "where": "Layer 1: system of record, line 33",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -26386,6 +26753,15 @@
       "reason": "CRM is one layer of the GTM engineering stack.",
       "quote": "| 4. CRM | Customer records | HubSpot, Salesforce | 00:04:20 |",
       "where": "Tech stack, line 38"
+     },
+     {
+      "source": "orVVn-APQMI",
+      "type": "part-of",
+      "from": "crm and pipeline management",
+      "to": "gtm engineering",
+      "reason": "The system of record is layer 1 of the go-to-market engineering architecture.",
+      "quote": "| 1. System of record | Owns contacts, companies and deals | HubSpot | [00:53] |",
+      "where": "Three-layer architecture, line 26"
      }
     ],
     "ideal customer profile": [
@@ -26404,7 +26780,8 @@
     "9ZgJyU9OCx0",
     "pudUuhy5BgQ",
     "JV1rc3lbUZ4",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "orVVn-APQMI"
    ]
   },
   "workflow automation": {
@@ -27034,6 +27411,23 @@
      "quote": "New people, for example from signals, can be pushed into the same table to run through the workflow. [26:23]",
      "where": "Step 3: find work emails with a waterfall, line 160",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The automation and governance layer controls when enrichment runs, how often data refreshes and what gets blocked. It also automates go-to-market tasks that Clay is not well built for. [02:55, 03:23]",
+     "quote": "This layer controls when enrichment runs. [02:55]",
+     "where": "Layer 3: automation and governance, line 47",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "They built a custom social signal scraper in n8n because Clay did not offer this data at the time, though it does now. Clay also does not allow the same kind of customisation as n8n. [03:23]",
+     "quote": "Example: they built a custom social signal scraper in n8n. [03:23]",
+     "where": "Layer 3: automation and governance, line 51",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -27073,6 +27467,15 @@
       "reason": "Clay's definition of the role centres on automated revenue systems built with workflow automation.",
       "quote": "Narrator: Clay's definition centres on automated revenue systems built with AI, data enrichment and workflow automation. [13:29]",
       "where": "The role, line 21"
+     },
+     {
+      "source": "orVVn-APQMI",
+      "type": "part-of",
+      "from": "workflow automation",
+      "to": "gtm engineering",
+      "reason": "Automation and governance is layer 3 of the architecture.",
+      "quote": "| 3. Automation and governance | Controls what runs, when and what gets written back | n8n, Make, native workflows, custom code | [02:55] |",
+      "where": "Three-layer architecture, line 28"
      }
     ],
     "outbound system architecture": [
@@ -27165,7 +27568,8 @@
     "i_c2163FBtU",
     "jZR8ctZu8RI",
     "xJBMTwArrWg",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "orVVn-APQMI"
    ]
   },
   "work logging and handoff": {
@@ -31355,6 +31759,15 @@
      "quote": "Narrator: sales data decays as people change jobs, companies rename, emails fail and databases disagree. [08:33]",
      "where": "Waterfall enrichment, line 115",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Data quality makes a night-and-day difference to go-to-market impact. [05:58]",
+     "quote": "Data quality makes a night-and-day difference to go-to-market impact. [05:58]",
+     "where": "Position, line 14",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -31379,6 +31792,17 @@
       "quote": "a 10% call-to-connect rate with 5% wrong numbers is really a 5% correct connect rate",
       "where": "Connecting: correctness, line 161"
      }
+    ],
+    "gtm engineering": [
+     {
+      "source": "orVVn-APQMI",
+      "type": "shapes",
+      "from": "contact data quality",
+      "to": "gtm engineering",
+      "reason": "Data quality makes a large difference to go-to-market impact.",
+      "quote": "Data quality makes a night-and-day difference to go-to-market impact. [05:58]",
+      "where": "Position, line 14"
+     }
     ]
    },
    "sources": [
@@ -31386,7 +31810,8 @@
     "3jIhI-joTMc",
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "orVVn-APQMI"
    ]
   },
   "growing a software company": {
@@ -37869,6 +38294,32 @@
      "quote": "Everett: use the Clay API to simulate inbound router changes before making them live. [19:46, 20:14]",
      "where": "Ideas to extend the app, line 176",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The inbound system is very similar to CRM enrichment, with a marketing initiative as the trigger: pull the records from HubSpot, run the same enrichment process, sync the results back to HubSpot and route the lead onward. [07:56, 08:29, 08:57]",
+     "quote": "Inbound is very similar to CRM enrichment, with a marketing initiative as the trigger. [07:56, 08:29]",
+     "where": "System 2: inbound, line 95",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Inbound triggers include organic content (for example the team's content monitored with Trigify, name not checked), webinars, opt-in forms and website visitor identification. [08:29]",
+     "quote": "| Organic content, for example the team's content monitored with Trigify (name not checked) | [08:29] |",
+     "where": "System 2: inbound, line 99",
+     "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Route very high-value accounts to an SDR; other leads can go straight into automated cold email or LinkedIn campaigns. [08:57]",
+     "quote": "Route very high-value accounts to an SDR. [08:57]",
+     "where": "System 2: inbound, line 109",
+     "source": "orVVn-APQMI"
     }
    ],
    "related": {
@@ -37886,7 +38337,8 @@
    },
    "sources": [
     "3jIhI-joTMc",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "orVVn-APQMI"
    ]
   },
   "event based outreach": {
@@ -40075,9 +40527,22 @@
      "source": "CFchTAjnMSQ"
     }
    ],
-   "related": {},
+   "related": {
+    "account scoring": [
+     {
+      "source": "orVVn-APQMI",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "multichannel outreach",
+      "reason": "The score decides whether a lead goes to an SDR, cold email or LinkedIn automation.",
+      "quote": "After enriching a large scraped database, use the score to route leads to an SDR, cold email or LinkedIn automation. [10:29, 10:58]",
+      "where": "System 3: outbound, line 136"
+     }
+    ]
+   },
    "sources": [
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "orVVn-APQMI"
    ]
   },
   "lead magnets": {
