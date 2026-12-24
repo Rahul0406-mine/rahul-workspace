@@ -48,7 +48,7 @@ EMO = WT / "Work/content-creation/emotion-analysis"
 SKILLS = WT / ".claude/skills"
 ID = r"[A-Za-z0-9_-]{11}"
 TS = r"(?:\d\d:)?\d\d:\d\d"
-SWITCHES = ("add-only", "direct", "numbers", "rows", "talk", "check-changes", "codes", "names-low")
+SWITCHES = ("add-only", "direct", "numbers", "rows", "talk", "check-changes", "codes", "names-low", "one-advice")
 EFFORTS = ("low", "medium", "high", "xhigh", "max")      # Claude Code's own levels; Opus 5.5 runs on medium when none is named
 EFFORT_STEPS = {"condense": ("1-condense",), "check": ("1-check",), "names": ("2-names",), "points": ("3-extract", "3-merge", "3-points"), "topic-names": ("3-topic-names",),
                 "label": ("4-label",), "second": ("4-second",), "tag": ("5-tag",)}
@@ -714,6 +714,9 @@ Keep apart:
 Do not merge only because the topic is the same, and do not aim for a number of results."""
 
 
+ONE_ADVICE = """
+- Things that belong to one piece of advice go into one item. Example: "reply rate and positive interest rate matter", "open rate does not matter" and "booked calls is the only revenue number" are one item on which metrics count. "Change the offer for tier 1" and "do free work for tier 1" belong to the tier 1 item. All numbers, names, tools and conditions stay in the text. Different advice stays apart: no long catch-all items."""
+
 def points(vid, i, SYS, skill, tl, file, text):
     """Extraction and merging in one answer. Each point names the condensed lines it comes from, so a script can check that nothing was lost."""
     must, over = body_lines(text); f = QDIR / "name-check.csv"; N = [x for x in csv.DictReader(open(f, encoding="utf-8")) if x["video_id"] == vid] if f.exists() else []
@@ -763,7 +766,7 @@ Rules for this run:
 {FORM}
 - Every line of the script with a number in front that holds a claim, example or tool goes into an item. Name all lines an item comes from in "lines". A line may be in two items when it holds two points. A line that holds no claim, example or tool goes under "skipped" with the reason. No line may be left unnamed.
 - Rahul said: yes, merge them. He means the small points: single settings, keywords, filters, button clicks and lone facts that would be their own points, and points stated twice. So each item is one point that is worth knowing by itself.
-{MERGING}
+{MERGING}{ONE_ADVICE if "one-advice" in ON else ""}
 - Every detail stays: all numbers, names, tools, keywords, conditions and "not checked" notes of the lines are in the text. Add nothing. A point made of one line keeps the words of that line, made to stand alone.
 - "speaker" is the one person who says it, by full name if the file gives it.
 - New topics: broad enough to hold points from other videos, named in plain words. Aim for the fewest topics that keep different subjects apart. Remarks about the video itself or a person's background go under "Creator business model" only if they show how the creator earns; otherwise under "Speaker background".
