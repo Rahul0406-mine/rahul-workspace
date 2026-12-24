@@ -1110,6 +1110,24 @@
      "where": "Side topics, line 144"
     }
    }
+  },
+  "RcTjoLcUtgw": {
+   "title": "I Let Claude AI Get Me Clients for 30 Days (240 Meetings Booked)",
+   "speaker": "Jordan Platten",
+   "file": "Work/condensed/i-let-claude-ai-get-me-clients-for.md",
+   "link": "https://www.youtube.com/watch?v=RcTjoLcUtgw",
+   "interests": {
+    "Help building AI outbound systems": {
+     "kind": "own-offer",
+     "seen_in": "RcTjoLcUtgw",
+     "where": "Side topics, line 207"
+    },
+    "Affluent": {
+     "kind": "own-offer",
+     "seen_in": "RcTjoLcUtgw",
+     "where": "Side topics, line 208"
+    }
+   }
   }
  },
  "topics": {
@@ -1743,6 +1761,33 @@
      "quote": "Claim: many will reply because the message reads as written for them. [09:36]",
      "where": "Replies and targeting, line 130",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Help building AI outbound systems",
+     "text": "He says the system books 2 to 8 sales meetings a day (60 to 240 a month), from 880 new leads a day (52,000 over 90 days would be about 578), 3,000 personalised emails a day including roughly three follow-ups, and a 0.2% to 1% meeting book rate on total leads. At a 60% show rate benchmark for cold outreach that is 36 to 144 attended meetings a month, and at a 20% close rate on attendance, which he calls very conservative (his business-wide rate is 40%, helped by inbound), 7 to 29 new clients. With £60,000 lifetime value for the smaller leads reached, he states £420,000 to £870,000 of lifetime value added a month (29 clients at £60,000 would be £1,740,000). [00:00, 05:49, 06:18]",
+     "quote": "Main claim: his system books two to eight sales meetings a day. [00:00]",
+     "where": "Position, line 11",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Where the book rate lands between 0.2% and 1% depends on lead quality, where he says the AI system can make sure only the highest quality leads enter, and on outreach quality: each email should read as if written only for that person. [07:21, 07:45]",
+     "quote": "Lead quality is one driver of where the book rate lands between 0.2% and 1%. [07:21]",
+     "where": "His figures, line 64",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The average meeting book rate for cold email is 0.5%, and good personalisation, a matched case study and multi-channel follow-up raise it significantly. [08:00]",
+     "quote": "Benchmark: he gives 0.5% as the average meeting book rate for cold email. [08:00]",
+     "where": "His figures, line 69",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -1844,6 +1889,15 @@
       "reason": "Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot.",
       "quote": "the scoring algorithm helped a lot",
       "where": "Questions, line 110"
+     },
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "cold email results",
+      "reason": "Lead quality is one driver of where the book rate lands.",
+      "quote": "Lead quality is one driver of where the book rate lands between 0.2% and 1%. [07:21]",
+      "where": "His figures, line 64"
      }
     ],
     "market segmentation": [
@@ -1960,6 +2014,17 @@
       "quote": null,
       "where": null
      }
+    ],
+    "personalization": [
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "shapes",
+      "from": "personalization",
+      "to": "cold email results",
+      "reason": "He says personalisation, a matched case study and multi-channel follow-up raise the meeting book rate.",
+      "quote": "Claim: good personalisation, a matched case study and multi-channel follow-up raise it significantly. [08:00]",
+      "where": "His figures, line 70"
+     }
     ]
    },
    "sources": [
@@ -1984,7 +2049,8 @@
     "XKXKCbAcsnA",
     "BGGD08Hponc",
     "v3DIZLYgGrE",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -2405,6 +2471,15 @@
      "quote": "First expand wide to find targeting (he suggests calling this an accordion), then move to 70-20-10. [08:26]",
      "where": "Step 4: scale with 70-20-10, line 83",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Treat outreach like ads and test continually: every two weeks the system reviews replies, ignored emails and meetings booked with the right prospects, then writes new variants, runs split tests and replaces losing copy automatically. [18:14, 18:41]",
+     "quote": "Treat outreach like ads and test continually. [18:14, 18:41]",
+     "where": "Checks and testing, line 162",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -2552,7 +2627,8 @@
     "3jIhI-joTMc",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "RcTjoLcUtgw"
    ]
   },
   "reply handling": {
@@ -2901,6 +2977,33 @@
      "quote": "Responses collect in Unibox, one place instead of several inboxes. [10:25], [10:42]",
      "where": "Replies and targeting, line 131",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "On an interested reply the agent sends a booking link, suggests times from the integrated calendar and books the meeting. On \"not now\" or \"not interested\" it handles the objection using full context on the business, offer and customer, and keeps replying until the lead books or is removed for the time being. [20:56, 21:22, 21:50]",
+     "quote": "Interested reply: the agent sends a booking link. [20:56, 21:22]",
+     "where": "Step 5: AI appointment setting, line 185",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Email replies are arguably the best place to use AI appointment setting: it is far more persistent than a VA at high email volume, and VAs, even teams of them, easily get lazy with high volumes of replies. [21:50, 22:15]",
+     "quote": "Claim: it is far more persistent than a VA at high email volume. [21:50]",
+     "where": "Step 5: AI appointment setting, line 189",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Speed to lead: AI answers a 2am reply in seconds, while a VA might take eight hours, by which time the lead is cold. Replying within 10 minutes makes conversion 20 times more likely. [21:50]",
+     "quote": "Speed to lead: AI answers a 2am reply in seconds; a VA might take eight hours, by which time the lead is cold. [21:50]",
+     "where": "Step 5: AI appointment setting, line 190",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -2988,7 +3091,8 @@
     "hpp8e7NZsDY",
     "HTAf1pWvUcY",
     "WJhUygkLl_0",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "sending infrastructure": {
@@ -4064,6 +4168,42 @@
      "quote": "Rule: do not send from your personal email. [08:15]",
      "where": "Step 3: sending setup, line 99",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Set daily volume by calculation, not a guess: write down the total addressable market (every company in the niche), narrow to qualified companies matching the ideal customer profile, count those with a findable, verified decision-maker email, and divide that enriched market over three months (90 days). Three months because leads can be rotated back in that often, since they will have forgotten the sender. [04:39, 05:09, 05:20, 12:19]",
+     "quote": "Write down the total addressable market: every company in the niche. [04:39, 05:09]",
+     "where": "How to set daily volume, line 37",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Market size caps volume; a bigger market needs only more back-end infrastructure. [06:52]",
+     "quote": "Market size caps volume; a bigger market needs only more back-end infrastructure. [06:52]",
+     "where": "How to set daily volume, line 45",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Email accounts are daily sends divided by 10 (10 emails per account), and domains are accounts divided by 15 (15 accounts per domain). His campaign has 300 warmed accounts and about 20 domains bought at the start. The ratios have changed over time, so he says to follow the current ones closely. [01:19, 12:19, 12:45]",
+     "quote": "| Email accounts | Daily sends divided by 10 (10 emails per account) | [12:19] |",
+     "where": "Step 2: sending infrastructure, line 115",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep about 10% backup accounts warmed, because accounts can land in spam or get reported. [14:04]",
+     "quote": "| Backup accounts | About 10%, kept warmed | [14:04] |",
+     "where": "Step 2: sending infrastructure, line 118",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -4195,6 +4335,15 @@
       "reason": "Warm-up length is listed as one of the things infrastructure covers.",
       "quote": "Infrastructure covers domains, warm-up length, reputation and DNS records. [00:01:25]",
       "where": "Part 1: email infrastructure, line 24"
+     },
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "part-of",
+      "from": "email warm up",
+      "to": "sending infrastructure",
+      "reason": "Warm-up of 2 to 4 weeks is listed as part of the sending setup.",
+      "quote": "| Warm-up | 2 weeks minimum, up to 4 | [12:59] |",
+      "where": "Step 2: sending infrastructure, line 117"
      }
     ],
     "ai assistants in outbound": [
@@ -4289,6 +4438,17 @@
       "quote": "Order: map the market, build infrastructure, test widely, scale winners with 70-20-10, set up evergreen campaigns, track the data. [01:13, 02:55, 05:33, 08:26, 12:13, 12:46]",
       "where": "Position, line 12"
      }
+    ],
+    "list building": [
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "shapes",
+      "from": "list building",
+      "to": "sending infrastructure",
+      "reason": "The enriched market divided by 90 days sets daily sends, which sets the number of accounts and domains.",
+      "quote": "| Daily sends | Enriched market divided by 90 days | [12:19] |",
+      "where": "Step 2: sending infrastructure, line 114"
+     }
     ]
    },
    "sources": [
@@ -4308,7 +4468,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "BGGD08Hponc",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "cold email deliverability": {
@@ -4823,6 +4984,33 @@
      "quote": "| Cold email, done wrong | A giant list and one generic message lands in spam and is ignored | [01:28] |",
      "where": "Why the usual channels are getting harder, line 27",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Never send cold email from the main business domain used with clients. [13:46]",
+     "quote": "Rule: never send cold email from the main business domain used with clients. [13:46]",
+     "where": "Step 2: sending infrastructure, line 126",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Set up SPF, DKIM and DMARC on every domain; setup is tedious rather than hard. It can be done with Claude Code (name not checked), and he pays someone on Fiverr to do it, which he says is very cheap. [13:46, 14:23, 14:47]",
+     "quote": "Rule: set up SPF, DKIM and DMARC on every domain. [13:46]",
+     "where": "Step 2: sending infrastructure, line 127",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Deliverability matters more than everything else shown, since mail in spam is not read, and spam filters got stricter over the past year. [14:23]",
+     "quote": "Claim: deliverability matters more than everything else shown, since mail in spam is not read. [14:23]",
+     "where": "Step 2: sending infrastructure, line 131",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -5139,7 +5327,8 @@
     "WJhUygkLl_0",
     "XKXKCbAcsnA",
     "BGGD08Hponc",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "email warm up": {
@@ -5309,6 +5498,15 @@
      "quote": "Warm up the domains with Instantly's warm-up feature. [08:15], [08:43]",
      "where": "Step 3: sending setup, line 102",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Never skip warm-up: 2 weeks minimum, up to 4, with the sending tool simulating healthy activity by sending and replying to emails. One example domain shows 55 warm-up emails in seven days, none in spam, 100% reaching the inbox. [12:59, 13:25]",
+     "quote": "| Warm-up | 2 weeks minimum, up to 4 | [12:59] |",
+     "where": "Step 2: sending infrastructure, line 117",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -5357,6 +5555,15 @@
       "reason": "Warm-up length is listed as one of the things infrastructure covers.",
       "quote": "Infrastructure covers domains, warm-up length, reputation and DNS records. [00:01:25]",
       "where": "Part 1: email infrastructure, line 24"
+     },
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "part-of",
+      "from": "email warm up",
+      "to": "sending infrastructure",
+      "reason": "Warm-up of 2 to 4 weeks is listed as part of the sending setup.",
+      "quote": "| Warm-up | 2 weeks minimum, up to 4 | [12:59] |",
+      "where": "Step 2: sending infrastructure, line 117"
      }
     ],
     "cold email deliverability": [
@@ -5437,7 +5644,8 @@
     "hpp8e7NZsDY",
     "3jIhI-joTMc",
     "WJhUygkLl_0",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "email sequencers": {
@@ -5869,6 +6077,14 @@
      "quote": "Add a new campaign, named here for SEO agencies and three ideas. [08:43]",
      "where": "Step 4: campaign and launch, line 105",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Smartlead sends the emails. [01:19]",
+     "quote": "Tool: Smartlead sends the emails. [01:19]",
+     "where": "The system, line 29",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -6040,7 +6256,8 @@
     "3jIhI-joTMc",
     "KBOk_ePE9Fk",
     "jEkDgA8hPmo",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "list building": {
@@ -7808,6 +8025,24 @@
      "quote": "| Job title | Owner or founder of marketing agencies | [03:28] |",
      "where": "Step 1: build the lead list, line 52",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Scrape matching companies from database providers that suit the industry; Claude Code can help identify the right databases. [09:20]",
+     "quote": "Scrape matching companies from database providers that suit the industry. [09:20]",
+     "where": "The waterfall (total list down to verified list), line 76",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Find decision makers: the founder or CEO at smaller firms, the CMO or head of marketing at big ones. [09:20]",
+     "quote": "Find decision makers: founder or CEO at smaller firms, CMO or head of marketing at big ones. [09:20]",
+     "where": "The waterfall (total list down to verified list), line 77",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -8057,6 +8292,15 @@
       "reason": "The list data's source or format decides the order of enrichment.",
       "quote": "The data's source or format decides the order of enrichment. [09:30, 10:02]",
       "where": "System 3: outbound, line 123"
+     },
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "part-of",
+      "from": "data enrichment",
+      "to": "list building",
+      "reason": "Finding verified emails is one step of the lead list waterfall.",
+      "quote": "Find verified emails with a primary provider, then several fallbacks. [09:20]",
+      "where": "The waterfall (total list down to verified list), line 78"
      }
     ],
     "campaign monitoring": [
@@ -8282,6 +8526,17 @@
       "quote": "Abraham: the offer is where the work starts, but the list strongly shapes the copy and how the offer is presented. [29:42]",
       "where": "Offer, line 56"
      }
+    ],
+    "sending infrastructure": [
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "shapes",
+      "from": "list building",
+      "to": "sending infrastructure",
+      "reason": "The enriched market divided by 90 days sets daily sends, which sets the number of accounts and domains.",
+      "quote": "| Daily sends | Enriched market divided by 90 days | [12:19] |",
+      "where": "Step 2: sending infrastructure, line 114"
+     }
     ]
    },
    "sources": [
@@ -8315,7 +8570,8 @@
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
     "orVVn-APQMI",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "market segmentation": {
@@ -11723,6 +11979,14 @@
      "quote": "He personally uses the deal summary, follow-up email and business case prompts, pitched at full-cycle sellers. [00:52:56]",
      "where": "Prompts in his set, line 262",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Claude Code, run in VS Code, is the engine of the system. For example, one instance scores a batch of new leads while a second imports a case study of a business taken from 700K to 4 million in revenue for the copy engine. [01:44]",
+     "quote": "Tool: Claude Code, run in VS Code, is the engine of the system. [01:44]",
+     "where": "The system, line 30",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -12191,7 +12455,8 @@
     "jEkDgA8hPmo",
     "26YGlf4IxQE",
     "BGGD08Hponc",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "RcTjoLcUtgw"
    ]
   },
   "pain research": {
@@ -13543,6 +13808,42 @@
      "quote": "Opening: names what the prospect's company is doing, here AI autoresponders at Slater Rock (name not checked) to scale outreach. [09:07]",
      "where": "Sample email and offer, line 116",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The AI copywriter takes three inputs: a copywriting framework, a \"leverage library\" of case studies, testimonials, results, proof points and awards, and scraped data on each lead. [15:16, 15:40, 16:10]",
+     "quote": "A copywriting framework. [15:16]",
+     "where": "Three inputs, line 140",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The most common copy framework is AIDA: attention, interest, desire, and a call to action offering a call. [15:16]",
+     "quote": "Most common framework: AIDA (attention, interest, desire, call to action with the offer of a call). [15:16]",
+     "where": "Three inputs, line 144",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Output quality depends on the context fed in: with none it is generic, while with lead data, a relevant case study and a framework it reads as written by a person for one reader. [17:22, 17:50]",
+     "quote": "Claim: output quality depends on the context fed in; with none it is generic. [17:22, 17:50]",
+     "where": "Three inputs, line 152",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "An agent checks every email before it can send, for word count, spam triggers and number of questions; an email that fails any check is discarded and rewritten. [17:50, 18:14]",
+     "quote": "An agent checks every email before it can send. [17:50]",
+     "where": "Checks and testing, line 157",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -13989,7 +14290,8 @@
     "XKXKCbAcsnA",
     "BGGD08Hponc",
     "v3DIZLYgGrE",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "offer creation": {
@@ -16365,6 +16667,33 @@
      "quote": "The speaker founded a go-to-market engineering agency, heard as \"10 Go-To-Market Engineering Agency\" (name not checked), so he gains from selling these systems. [00:24]",
      "where": "Side topics, line 139",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Help building AI outbound systems",
+     "text": "Platten sells help building such systems, booked through a call link in the description. [23:59]",
+     "quote": "Platten sells help building such systems, booked through a call link in the description. [23:59]",
+     "where": "Side topics, line 207",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Help building AI outbound systems",
+     "text": "His lead magnet: follow @jordanplatten on Instagram and DM \"AI Outreach\" for the Notion document. [03:01, 03:22, 24:24]",
+     "quote": "Lead magnet: follow @jordanplatten on Instagram and DM \"AI Outreach\" for the Notion document. [03:01, 03:22, 24:24]",
+     "where": "Side topics, line 209",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Help building AI outbound systems",
+     "text": "He runs a competition: comment your biggest business obstacle, and one in every 100 wins a coaching call with a senior team member. [03:01, 03:22]",
+     "quote": "Competition: comment your biggest business obstacle; one in every 100 wins a coaching call with a senior team member. [03:01, 03:22]",
+     "where": "Side topics, line 210",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {},
@@ -16410,7 +16739,8 @@
     "XKXKCbAcsnA",
     "BGGD08Hponc",
     "v3DIZLYgGrE",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "RcTjoLcUtgw"
    ]
   },
   "personalization": {
@@ -17092,6 +17422,33 @@
      "quote": "Principle: the line should add value specific to that person. [07:40], [08:02]",
      "where": "Step 2: write the personalised lines, line 94",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "AI now writes whole emails per lead within the framework, not only the first line, where before only name and company fields were merged in. He says results could beat his estimates because of this. [07:45, 16:39]",
+     "quote": "AI now writes whole emails per lead, where before only name and company fields were merged in. [07:45]",
+     "where": "His figures, line 67",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "AI matches each lead to the most relevant proof using the lead's niche, score and data, and he says matched proof sharply raises reply and meeting book rates. [15:40, 16:10]",
+     "quote": "AI matches each lead to the most relevant proof using the lead's niche, score and data. [15:40, 16:10]",
+     "where": "Three inputs, line 145",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The lead data used is the company LinkedIn page, revenue level if public, tech stack, and recent social media or news activity. [16:10]",
+     "quote": "Lead data: company LinkedIn page. [16:10]",
+     "where": "Three inputs, line 147",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -17332,6 +17689,17 @@
       "quote": "With one persona and one segment per list, the script written for it is enough: the list becomes the message. [13:23]",
       "where": "10. AI personalization only where it makes sense, line 112"
      }
+    ],
+    "cold email results": [
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "shapes",
+      "from": "personalization",
+      "to": "cold email results",
+      "reason": "He says personalisation, a matched case study and multi-channel follow-up raise the meeting book rate.",
+      "quote": "Claim: good personalisation, a matched case study and multi-channel follow-up raise it significantly. [08:00]",
+      "where": "His figures, line 70"
+     }
     ]
    },
    "sources": [
@@ -17360,7 +17728,8 @@
     "XKXKCbAcsnA",
     "BGGD08Hponc",
     "orVVn-APQMI",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "automated experimentation": {
@@ -19112,6 +19481,24 @@
      "quote": "He points to another video on the lead gen tools he pays for, narrowed from over 100 tested. [11:17]",
      "where": "Side topics, line 145",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Affluent",
+     "text": "Platten has over 10 years in sales, has sent millions of cold emails, and built his own marketing agency, affluent.co, to eight figures in revenue; he names Affluent as the proof of results. [00:26]",
+     "quote": "Credential: over 10 years in sales. [00:26]",
+     "where": "Position, line 15",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He does not show his exact waterfall or email, so competitors cannot copy a live system. [16:39, 17:05]",
+     "quote": "He does not show his exact waterfall or email, so competitors cannot copy a live system. [16:39, 17:05]",
+     "where": "Three inputs, line 154",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {},
@@ -19154,7 +19541,8 @@
     "BGGD08Hponc",
     "v3DIZLYgGrE",
     "orVVn-APQMI",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "data enrichment": {
@@ -20105,6 +20493,40 @@
      "quote": "Different enrichment tools supply data that makes the messages more specific. [05:34]",
      "where": "Step 2: write the personalised lines, line 80",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Find verified emails with a primary provider, then several fallbacks, passing failed leads to providers with different data; AI allows fully custom waterfalls. Fallbacks include LeadMagic and Hunter.io with pattern guessing from name and domain (e.g. j.platten, jordan.platten), which AI runs to recover many more emails. [09:20, 09:49, 10:06, 11:07, 11:35]",
+     "quote": "Find verified emails with a primary provider, then several fallbacks. [09:20]",
+     "where": "The waterfall (total list down to verified list), line 78",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Clay is his favourite enrichment provider and, because it has built-in waterfalls, may beat the single-provider figure. [11:07]",
+     "quote": "Clay is his favourite enrichment provider and may beat that single-provider figure because it has built-in waterfalls. [11:07]",
+     "where": "His waterfall result, line 103",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "His waterfall result: about 76,000 scraped companies matched his profile, about 21,000 were contactable with one provider, leaving 55,000 without an email, and 52,000 were contactable after the waterfall. He calls the gain triple a single provider (52,000 against 21,000 is about 2.5 times). [11:07, 11:35, 11:57]",
+     "quote": "| Companies scraped that match his profile | About 76,000 | [11:07] |",
+     "where": "His waterfall result, line 98",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Find mobile numbers for top leads only, since they cost about five times more to find than emails. [10:35, 10:52]",
+     "quote": "Find mobile numbers for top leads only. [10:35]",
+     "where": "The waterfall (total list down to verified list), line 80",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -20220,6 +20642,15 @@
       "reason": "The list data's source or format decides the order of enrichment.",
       "quote": "The data's source or format decides the order of enrichment. [09:30, 10:02]",
       "where": "System 3: outbound, line 123"
+     },
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "part-of",
+      "from": "data enrichment",
+      "to": "list building",
+      "reason": "Finding verified emails is one step of the lead list waterfall.",
+      "quote": "Find verified emails with a primary provider, then several fallbacks. [09:20]",
+      "where": "The waterfall (total list down to verified list), line 78"
      }
     ],
     "outbound metrics": [
@@ -20438,7 +20869,8 @@
     "xJBMTwArrWg",
     "jEkDgA8hPmo",
     "orVVn-APQMI",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "account research": {
@@ -21176,6 +21608,24 @@
      "quote": "Claim: hundreds or thousands of personalised messages now take the time that 10 manual emails did. [02:05], [02:34]",
      "where": "Why AI-personalised outbound works now, line 37",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Outreach is finding people who need the offer, messaging them and following up, and the hard part is doing it consistently. Manual outreach stops when client work or a bad day gets in the way and the pipeline is dry weeks later, a pattern he says he has seen across thousands of agency owners, so he took the human out of it. [03:45, 04:14, 04:39]",
+     "quote": "Why he built it: manual outreach stops when client work or a bad day gets in the way, and the pipeline is dry weeks later. [03:45, 04:14]",
+     "where": "Position, line 19",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "By hand, one person handled 30 to 50 new leads a day, so teams hired several people. His system runs around the clock and, he says, avoids human error while keeping quality checked. [06:52, 07:21]",
+     "quote": "Manual baseline: one person handled 30 to 50 new leads a day, so teams hired several people. [06:52]",
+     "where": "How to set daily volume, line 44",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -21194,7 +21644,8 @@
    "sources": [
     "N_HAfuyMlpM",
     "h8u840Wm-BI",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "email verification": {
@@ -24372,6 +24823,50 @@
      "quote": "Example winner: Gmail-using SaaS founders, a specific sending inbox type, one conversion per 600 emails, a list of 300,000. [11:55]",
      "where": "Step 6: evergreen campaigns, line 121",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Help building AI outbound systems",
+     "text": "Platten's system finds leads, writes personalised emails without manual sending or follow-up, sends across five channels, handles replies and books meetings into the calendar, so his team only attends calls. [00:00]",
+     "quote": "It finds leads and writes personalised emails without manual sending or follow-up. [00:00]",
+     "where": "Position, line 12",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Help building AI outbound systems",
+     "text": "A system like this was not possible before now. [00:26]",
+     "quote": "Claim: a system like this was not possible before now. [00:26]",
+     "where": "Position, line 18",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The system has five parts: lead scraping and scoring, sending infrastructure, AI copywriter, multi-channel \"surround sound\" and AI appointment setting. [02:14, 02:43]",
+     "quote": "Five parts: lead scraping and scoring, sending infrastructure, AI copywriter, multi-channel \"surround sound\", AI appointment setting. [02:14, 02:43]",
+     "where": "The system, line 26",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Supabase is the database holding leads, campaigns and infrastructure; his holds 52,000 fully enriched leads, each with a quality score. [00:55, 01:19]",
+     "quote": "Tool: Supabase is the database holding leads, campaigns and infrastructure. [00:55, 01:19]",
+     "where": "The system, line 27",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start small: a basic lead list, a couple of scraping tools, a decent AI prompt and a copy framework alone puts you far ahead of people working manually. His own build took time, thought and experience, not one day, but he says the architecture and its principles work at any scale. [23:34]",
+     "quote": "He says the build took him time, thought and experience, not one day. [23:34]",
+     "where": "Starting small, line 201",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -24440,7 +24935,8 @@
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
     "jEkDgA8hPmo",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "RcTjoLcUtgw"
    ]
   },
   "account scoring": {
@@ -24960,6 +25456,15 @@
      "quote": "After enriching a large scraped database, use the score to route leads to an SDR, cold email or LinkedIn automation. [10:29, 10:58]",
      "where": "System 3: outbound, line 136",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Score every lead from 0 to 100 and store it in the database, with criteria that depend on the business. His signals are product level, the brand's ethics (word not checked), industry and sub-industry, and the personas the brand targets, aiming to predict return for the client and so spend and lifetime value. [10:06, 10:35]",
+     "quote": "Score every lead from 0 to 100 and store the score in the database. [10:06]",
+     "where": "The waterfall (total list down to verified list), line 79",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -24972,6 +25477,15 @@
       "reason": "Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot.",
       "quote": "the scoring algorithm helped a lot",
       "where": "Questions, line 110"
+     },
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "cold email results",
+      "reason": "Lead quality is one driver of where the book rate lands.",
+      "quote": "Lead quality is one driver of where the book rate lands between 0.2% and 1%. [07:21]",
+      "where": "His figures, line 64"
      }
     ],
     "buying signals": [
@@ -25172,6 +25686,15 @@
       "reason": "The score decides whether a lead goes to an SDR, cold email or LinkedIn automation.",
       "quote": "After enriching a large scraped database, use the score to route leads to an SDR, cold email or LinkedIn automation. [10:29, 10:58]",
       "where": "System 3: outbound, line 136"
+     },
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "multichannel outreach",
+      "reason": "The lead score decides which channels and how much spend each lead gets.",
+      "quote": "The lead score decides how much is spent per lead. [20:56]",
+      "where": "Step 4: surround sound (channels by score), line 182"
      }
     ]
    },
@@ -25190,7 +25713,8 @@
     "KBOk_ePE9Fk",
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "RcTjoLcUtgw"
    ]
   },
   "buying signals": {
@@ -29102,6 +29626,15 @@
      "quote": "Set a max cost to cap spend on an AI run. [16:31]",
      "where": "Step 2: qualify with AI, line 116",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "His running cost is about $2,000 a month at his volume; lower volumes can run in the low hundreds. [14:47]",
+     "quote": "His running cost: about $2,000 a month at his volume. [14:47]",
+     "where": "Step 2: sending infrastructure, line 134",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -29136,7 +29669,8 @@
     "CdHBkAhQHNc",
     "vguSh8vN00Y",
     "jZR8ctZu8RI",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "RcTjoLcUtgw"
    ]
   },
   "ai and jobs": {
@@ -32704,6 +33238,33 @@
      "quote": "Add two follow-ups, two days apart. [10:03]",
      "where": "Step 4: campaign and launch, line 109",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The email sequence is a cold opener, a short bump and a breakup email. He also tests a second bump, usually for three follow-ups, depending on volume and how the earlier ones perform. [19:07, 19:33]",
+     "quote": "Sequence: cold opener, short bump, breakup email. [19:07]",
+     "where": "Step 4: surround sound (channels by score), line 174",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Breakup email tactic: say you will give them one last chance before approaching their competitors. [19:07]",
+     "quote": "Breakup tactic: say you will give them one last chance before approaching their competitors. [19:07]",
+     "where": "Step 4: surround sound (channels by score), line 175",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Leads that did not convert or engage re-enter the sequence every 90 days, with a different message, angle and case study each round. The AI tracks which cycle a lead is on, which was too much effort by hand. [22:47, 23:15]",
+     "quote": "Leads that did not convert or engage re-enter the sequence every 90 days. [22:47]",
+     "where": "Step 6: recycle leads, line 196",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -32738,7 +33299,8 @@
     "WJhUygkLl_0",
     "CFchTAjnMSQ",
     "BGGD08Hponc",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "RcTjoLcUtgw"
    ]
   },
   "career development": {
@@ -34184,6 +34746,15 @@
      "quote": "Abraham: many founders do not know their ideal customer or what keeps that customer up at night. [32:23, 32:52]",
      "where": "Segment and strategy, line 84",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Start the lead list by defining the ideal customer: industry, revenue, employees, geography and tech signals. [08:40, 09:09]",
+     "quote": "Define the ideal customer: industry, revenue, employees, geography, tech signals. [08:40, 09:09]",
+     "where": "The waterfall (total list down to verified list), line 75",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -34294,7 +34865,8 @@
     "3jIhI-joTMc",
     "BUG4J-NFA9A",
     "-dwof7n7ELE",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "RcTjoLcUtgw"
    ]
   },
   "build versus buy": {
@@ -37630,6 +38202,15 @@
      "quote": "Shawn: Spud Rule's idea was to address it to the office assistant to pass on, someone known to be in person. (name not checked) [00:45:57, 00:46:26]",
      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 211",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Physical mail stands out in a digital world and works very well. Online services can send the handwritten letters, which cost more, so they go to top leads only. [20:28]",
+     "quote": "Online services can send the handwritten letters. [20:28]",
+     "where": "Step 4: surround sound (channels by score), line 178",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -37668,7 +38249,8 @@
     ]
    },
    "sources": [
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "RcTjoLcUtgw"
    ]
   },
   "closed lost reactivation": {
@@ -40940,6 +41522,24 @@
      "quote": "Bussing: spread outbound across channels like a balanced investment portfolio. [40:37]",
      "where": "Cold email and channel choice, line 199",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most people do volume alone; volume with personalisation and several channels performs very differently. Stacking channels compounds response, since most competitors use only email or DMs. [08:26, 20:56]",
+     "quote": "Claim: volume alone is what most people do; volume with personalisation and several channels performs very differently. [08:26]",
+     "where": "Position, line 23",
+     "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The lead score decides spend per lead, so money is not spent equally: all leads get the email sequence; leads scoring above 50 also get WhatsApp or SMS by region and a voicemail drop; leads at 75 and up also get a handwritten letter. Priority leads get more touches because they are the most likely to convert. [11:57, 19:07, 19:33, 20:02, 20:28, 20:56]",
+     "quote": "Scoring stops money being spent on every lead equally. [11:57]",
+     "where": "His waterfall result, line 107",
+     "source": "RcTjoLcUtgw"
     }
    ],
    "related": {
@@ -40952,12 +41552,22 @@
       "reason": "The score decides whether a lead goes to an SDR, cold email or LinkedIn automation.",
       "quote": "After enriching a large scraped database, use the score to route leads to an SDR, cold email or LinkedIn automation. [10:29, 10:58]",
       "where": "System 3: outbound, line 136"
+     },
+     {
+      "source": "RcTjoLcUtgw",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "multichannel outreach",
+      "reason": "The lead score decides which channels and how much spend each lead gets.",
+      "quote": "The lead score decides how much is spent per lead. [20:56]",
+      "where": "Step 4: surround sound (channels by score), line 182"
      }
     ]
    },
    "sources": [
     "CFchTAjnMSQ",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "RcTjoLcUtgw"
    ]
   },
   "lead magnets": {
