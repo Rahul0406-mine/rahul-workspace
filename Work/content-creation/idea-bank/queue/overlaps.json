@@ -1,0 +1,7484 @@
+{
+"groups": [
+{
+"question": "How much does the subject line matter?",
+"points": {
+"_uvWsGqWxr0-66": "lead",
+"J88": "adds"
+}
+},
+{
+"question": "How should the subject line be written?",
+"points": {
+"XKXKCbAcsnA-12": "lead",
+"JNs9AKrjT28-13": "adds",
+"_uvWsGqWxr0-63": "adds"
+}
+},
+{
+"question": "Which subject lines should be avoided?",
+"points": {
+"_uvWsGqWxr0-62": "lead",
+"_uvWsGqWxr0-61": "adds"
+}
+},
+{
+"question": "Should copy centre on the prospect's pain?",
+"points": {
+"J89": "lead",
+"J87": "adds",
+"J97": "adds",
+"J101": "adds"
+}
+},
+{
+"question": "How long should the email be?",
+"points": {
+"XKXKCbAcsnA-6": "lead",
+"rAnJtbvq6xo-41": "adds",
+"JNs9AKrjT28-15": "adds",
+"_uvWsGqWxr0-21": "adds"
+}
+},
+{
+"question": "Does short, plain copy work best?",
+"points": {
+"WJhUygkLl_0-86": "lead",
+"BUG4J-NFA9A-5": "adds",
+"WJhUygkLl_0-14": "adds",
+"fp5oFzSQUQQ-25": "adds"
+}
+},
+{
+"question": "How casual and human should it sound?",
+"points": {
+"XKXKCbAcsnA-11": "lead",
+"JNs9AKrjT28-11": "adds",
+"WJhUygkLl_0-3": "adds",
+"WJhUygkLl_0-87": "adds"
+}
+},
+{
+"question": "How to offer a short video by message?",
+"points": {
+"hpp8e7NZsDY-102": "lead",
+"J94": "adds",
+"hpp8e7NZsDY-103": "adds",
+"BUG4J-NFA9A-9": "adds",
+"BUG4J-NFA9A-10": "adds"
+}
+},
+{
+"question": "How to build a pain-question-then-offer email?",
+"points": {
+"XKXKCbAcsnA-27": "lead",
+"J95": "adds",
+"J96": "adds",
+"J99": "adds"
+}
+},
+{
+"question": "What parts should the email contain?",
+"points": {
+"hpp8e7NZsDY-88": "lead",
+"rAnJtbvq6xo-39": "adds",
+"WJhUygkLl_0-91": "adds",
+"_uvWsGqWxr0-3": "adds"
+}
+},
+{
+"question": "What call to action works best?",
+"points": {
+"JNs9AKrjT28-18": "lead",
+"WJhUygkLl_0-103": "adds"
+}
+},
+{
+"question": "What should the first email try to achieve?",
+"points": {
+"BUG4J-NFA9A-6": "lead",
+"BUG4J-NFA9A-8": "adds"
+}
+},
+{
+"question": "Should wording assume the meeting?",
+"points": {
+"_uvWsGqWxr0-18": "lead",
+"_uvWsGqWxr0-25": "adds"
+}
+},
+{
+"question": "How should social proof be used?",
+"points": {
+"XKXKCbAcsnA-17": "lead",
+"JNs9AKrjT28-16": "adds",
+"JNs9AKrjT28-17": "adds"
+}
+},
+{
+"question": "Should the email lead with a free offer?",
+"points": {
+"XKXKCbAcsnA-23": "lead",
+"WJhUygkLl_0-102": "adds",
+"XKXKCbAcsnA-14": "adds",
+"XKXKCbAcsnA-24": "adds"
+}
+},
+{
+"question": "How to pitch with a guarantee?",
+"points": {
+"XKXKCbAcsnA-25": "lead",
+"XKXKCbAcsnA-26": "adds"
+}
+},
+{
+"question": "How to use an observed website issue?",
+"points": {
+"XKXKCbAcsnA-29": "lead",
+"XKXKCbAcsnA-30": "adds",
+"XKXKCbAcsnA-31": "adds",
+"XKXKCbAcsnA-32": "adds"
+}
+},
+{
+"question": "Does specific beat general copy?",
+"points": {
+"JNs9AKrjT28-9": "lead",
+"WJhUygkLl_0-38": "adds"
+}
+},
+{
+"question": "How to stand out in the inbox?",
+"points": {
+"WJhUygkLl_0-89": "lead",
+"WJhUygkLl_0-101": "adds"
+}
+},
+{
+"question": "Does one copy style fit every client?",
+"points": {
+"BGGD08Hponc-21": "lead",
+"WJhUygkLl_0-90": "adds"
+}
+},
+{
+"question": "How are AI-written emails checked?",
+"points": {
+"rAnJtbvq6xo-44": "lead",
+"RcTjoLcUtgw-39": "adds"
+}
+},
+{
+"question": "What context does an AI copywriter need?",
+"points": {
+"RcTjoLcUtgw-37": "lead",
+"RcTjoLcUtgw-33": "adds"
+}
+},
+{
+"question": "How does the copy grader work?",
+"points": {
+"V1-16": "lead",
+"V1-19": "adds"
+}
+},
+{
+"question": "How are copy recommendations generated?",
+"points": {
+"Vo9VUnzYqpw-63": "lead",
+"Vo9VUnzYqpw-62": "adds",
+"Vo9VUnzYqpw-64": "adds"
+}
+},
+{
+"question": "How few people get real AI value?",
+"points": {
+"SIXvzGXWwPk-22": "lead",
+"SIXvzGXWwPk-21": "adds",
+"SIXvzGXWwPk-39": "adds",
+"SIXvzGXWwPk-40": "adds",
+"SIXvzGXWwPk-41": "adds"
+}
+},
+{
+"question": "When did people grasp what agents are?",
+"points": {
+"SIXvzGXWwPk-53": "lead",
+"SIXvzGXWwPk-51": "adds"
+}
+},
+{
+"question": "How do chat tools differ from agents?",
+"points": {
+"SIXvzGXWwPk-54": "lead",
+"SIXvzGXWwPk-55": "adds"
+}
+},
+{
+"question": "Which work should be automated first?",
+"points": {
+"vguSh8vN00Y-21": "lead",
+"b5cY2WkqlXs-49": "adds",
+"b5cY2WkqlXs-50": "adds"
+}
+},
+{
+"question": "Automate everything at once or in pieces?",
+"points": {
+"b5cY2WkqlXs-48": "lead",
+"b5cY2WkqlXs-46": "adds"
+}
+},
+{
+"question": "Is change harder in mature organizations?",
+"points": {
+"qlQKWvuLSU0-19": "lead",
+"b5cY2WkqlXs-51": "adds"
+}
+},
+{
+"question": "How to find time for AI learning?",
+"points": {
+"pGqypiAg7vE-97": "lead",
+"pGqypiAg7vE-96": "adds"
+}
+},
+{
+"question": "How much should humans still think themselves?",
+"points": {
+"pGqypiAg7vE-86": "lead",
+"pGqypiAg7vE-84": "adds",
+"pGqypiAg7vE-85": "adds",
+"pGqypiAg7vE-87": "adds"
+}
+},
+{
+"question": "Is repeated manual work worth automating?",
+"points": {
+"dvSdi86fa9A-58": "lead",
+"dvSdi86fa9A-57": "adds"
+}
+},
+{
+"question": "Does AI reduce how much people work?",
+"points": {
+"V6-148": "lead",
+"V6-145": "adds",
+"V6-147": "adds",
+"V6-150": "adds"
+}
+},
+{
+"question": "What will jobs become with agents?",
+"points": {
+"SIXvzGXWwPk-62": "lead",
+"SIXvzGXWwPk-57": "adds",
+"SIXvzGXWwPk-61": "adds",
+"SIXvzGXWwPk-64": "adds"
+}
+},
+{
+"question": "Will sales teams shrink like engineering?",
+"points": {
+"b5cY2WkqlXs-42": "lead",
+"b5cY2WkqlXs-43": "adds"
+}
+},
+{
+"question": "Will AI layoffs keep growing?",
+"points": {
+"eIO90LOus90-6": "lead",
+"eIO90LOus90-84": "adds",
+"eIO90LOus90-90": "adds"
+}
+},
+{
+"question": "Can laid-off people find new work?",
+"points": {
+"eIO90LOus90-20": "lead",
+"eIO90LOus90-19": "adds",
+"eIO90LOus90-85": "adds"
+}
+},
+{
+"question": "Will AI reduce the headcount companies need?",
+"points": {
+"vguSh8vN00Y-12": "lead",
+"vguSh8vN00Y-1": "adds",
+"vguSh8vN00Y-10": "adds",
+"vguSh8vN00Y-20": "adds"
+}
+},
+{
+"question": "Will agents replace GTM engineers?",
+"points": {
+"xJBMTwArrWg-78": "lead",
+"xJBMTwArrWg-77": "adds"
+}
+},
+{
+"question": "How many look-alike domains should you request?",
+"points": {
+"J63": "lead",
+"J65": "adds"
+}
+},
+{
+"question": "Which skill holds his cold email procedures?",
+"points": {
+"J64": "lead",
+"J68": "same"
+}
+},
+{
+"question": "Which voice dictation tool for prompting?",
+"points": {
+"hpp8e7NZsDY-21": "lead",
+"J66": "same",
+"V1-21": "same",
+"V5-25": "same"
+}
+},
+{
+"question": "What can Claude Code take over in GTM?",
+"points": {
+"V1-2": "lead",
+"V1-1": "adds"
+}
+},
+{
+"question": "How do coding agents differ from chatbots?",
+"points": {
+"dvSdi86fa9A-24": "lead",
+"V1-7": "adds",
+"i_c2163FBtU-8": "adds"
+}
+},
+{
+"question": "How hard or long is Claude Code setup?",
+"points": {
+"V5-3": "lead",
+"V1-8": "adds"
+}
+},
+{
+"question": "How do you install Claude Code?",
+"points": {
+"V1-9": "lead",
+"i_c2163FBtU-9": "adds"
+}
+},
+{
+"question": "How to set up the Claude Code work folder?",
+"points": {
+"V5-22": "lead",
+"V5-20": "adds",
+"V5-21": "adds",
+"V5-26": "adds"
+}
+},
+{
+"question": "Terminal, desktop app or IDE?",
+"points": {
+"i_c2163FBtU-25": "lead",
+"V5-23": "adds",
+"CdHBkAhQHNc-9": "adds"
+}
+},
+{
+"question": "How do you create a skill?",
+"points": {
+"V1-13": "lead",
+"hpp8e7NZsDY-65": "adds",
+"jZR8ctZu8RI-76": "adds"
+}
+},
+{
+"question": "What is in his skills repository?",
+"points": {
+"V1-15": "lead",
+"V1-20": "adds"
+}
+},
+{
+"question": "Why use sub agents for filtering?",
+"points": {
+"V1-5": "lead",
+"V1-32": "adds"
+}
+},
+{
+"question": "What is Clay inside Claude?",
+"points": {
+"V2-1": "lead",
+"jEkDgA8hPmo-17": "adds"
+}
+},
+{
+"question": "Who benefits most from Clay in Claude?",
+"points": {
+"V2-2": "lead",
+"V2-3": "adds",
+"V2-5": "adds",
+"V2-6": "adds"
+}
+},
+{
+"question": "How fast is Clay in Claude?",
+"points": {
+"V2-22": "lead",
+"V2-7": "adds"
+}
+},
+{
+"question": "How much editing does ListKit copy need?",
+"points": {
+"V4-61": "lead",
+"V4-57": "adds"
+}
+},
+{
+"question": "How much context should AI get?",
+"points": {
+"V4-42": "lead",
+"dvSdi86fa9A-43": "adds",
+"dvSdi86fa9A-44": "adds",
+"jZR8ctZu8RI-22": "adds"
+}
+},
+{
+"question": "How should you onboard an agent?",
+"points": {
+"V6-19": "lead",
+"V6-22": "adds",
+"V6-23": "adds",
+"v3DIZLYgGrE-65": "adds"
+}
+},
+{
+"question": "Should agents be treated as teammates?",
+"points": {
+"V6-5": "lead",
+"V6-4": "adds"
+}
+},
+{
+"question": "How ambitious should agent tasks be?",
+"points": {
+"V6-31": "lead",
+"V6-6": "adds"
+}
+},
+{
+"question": "Do bots keep working unattended?",
+"points": {
+"V6-9": "lead",
+"V6-8": "adds",
+"V6-11": "adds",
+"V6-64": "adds"
+}
+},
+{
+"question": "How to share bot templates?",
+"points": {
+"V6-16": "lead",
+"V6-14": "adds",
+"V6-15": "adds",
+"V6-17": "adds"
+}
+},
+{
+"question": "How does a bot learn by demonstration?",
+"points": {
+"V6-20": "lead",
+"V6-21": "adds"
+}
+},
+{
+"question": "Which specialist bots does Krista run?",
+"points": {
+"V6-33": "lead",
+"V6-34": "adds",
+"V6-35": "adds",
+"V6-36": "adds"
+}
+},
+{
+"question": "Which specialist bots does Eric run?",
+"points": {
+"V6-102": "lead",
+"V6-103": "adds"
+}
+},
+{
+"question": "One coordinator bot or direct specialists?",
+"points": {
+"V6-101": "lead",
+"V6-106": "adds",
+"V6-140": "adds",
+"V6-142": "adds"
+}
+},
+{
+"question": "How do you build a specialist bot?",
+"points": {
+"V6-109": "lead",
+"V6-107": "adds",
+"V6-108": "adds",
+"V6-110": "adds",
+"V6-111": "adds",
+"V6-112": "adds"
+}
+},
+{
+"question": "Is having many bots a problem?",
+"points": {
+"V6-116": "lead",
+"V6-76": "adds",
+"V6-117": "adds"
+}
+},
+{
+"question": "Must agents communicate and share context?",
+"points": {
+"SIXvzGXWwPk-32": "lead",
+"V6-28": "adds",
+"SIXvzGXWwPk-31": "adds",
+"SIXvzGXWwPk-38": "adds"
+}
+},
+{
+"question": "What do leading multi-agent setups look like?",
+"points": {
+"SIXvzGXWwPk-42": "lead",
+"SIXvzGXWwPk-43": "adds",
+"SIXvzGXWwPk-59": "adds"
+}
+},
+{
+"question": "Can different people's bots interact?",
+"points": {
+"V6-126": "lead",
+"V6-143": "adds"
+}
+},
+{
+"question": "How do you sign up for Dock?",
+"points": {
+"SIXvzGXWwPk-8": "lead",
+"SIXvzGXWwPk-7": "adds",
+"SIXvzGXWwPk-9": "adds"
+}
+},
+{
+"question": "Do Dock agents message you proactively?",
+"points": {
+"SIXvzGXWwPk-80": "lead",
+"SIXvzGXWwPk-77": "adds",
+"SIXvzGXWwPk-81": "adds"
+}
+},
+{
+"question": "What should stay human versus automated?",
+"points": {
+"dWLu_pxswo8-7": "lead",
+"dWLu_pxswo8-6": "adds",
+"dWLu_pxswo8-30": "adds",
+"dvSdi86fa9A-39": "adds"
+}
+},
+{
+"question": "What does the human do around runs?",
+"points": {
+"dvSdi86fa9A-40": "lead",
+"dvSdi86fa9A-41": "adds",
+"dvSdi86fa9A-42": "adds"
+}
+},
+{
+"question": "Who reviews outbound before it sends?",
+"points": {
+"rAnJtbvq6xo-47": "lead",
+"CdHBkAhQHNc-36": "adds",
+"rAnJtbvq6xo-48": "adds"
+}
+},
+{
+"question": "How should you brief a coding agent?",
+"points": {
+"dvSdi86fa9A-26": "lead",
+"dvSdi86fa9A-27": "adds",
+"dvSdi86fa9A-28": "adds",
+"dvSdi86fa9A-29": "adds"
+}
+},
+{
+"question": "Do you need many GTM tools?",
+"points": {
+"dWLu_pxswo8-50": "lead",
+"dWLu_pxswo8-48": "adds",
+"dWLu_pxswo8-49": "adds"
+}
+},
+{
+"question": "Do you need coding knowledge?",
+"points": {
+"JV1rc3lbUZ4-72": "lead",
+"JV1rc3lbUZ4-74": "adds",
+"jZR8ctZu8RI-3": "adds"
+}
+},
+{
+"question": "How should you plan before building?",
+"points": {
+"jZR8ctZu8RI-19": "lead",
+"CdHBkAhQHNc-11": "adds",
+"CdHBkAhQHNc-19": "adds",
+"CdHBkAhQHNc-20": "adds",
+"jZR8ctZu8RI-20": "adds",
+"26YGlf4IxQE-30": "adds"
+}
+},
+{
+"question": "Which model for which step?",
+"points": {
+"jZR8ctZu8RI-78": "lead",
+"V6-94": "adds"
+}
+},
+{
+"question": "What rules govern each campaign run?",
+"points": {
+"rAnJtbvq6xo-5": "lead",
+"rAnJtbvq6xo-45": "adds"
+}
+},
+{
+"question": "How to organize the workspace folders?",
+"points": {
+"CdHBkAhQHNc-10": "lead",
+"i_c2163FBtU-10": "adds"
+}
+},
+{
+"question": "What did Grok Bot build in Clay?",
+"points": {
+"V6-93": "lead",
+"V6-86": "adds",
+"V6-92": "adds"
+}
+},
+{
+"question": "How did Deepline build from the spec?",
+"points": {
+"V9-20": "lead",
+"V9-19": "adds"
+}
+},
+{
+"question": "How good was Deepline's first pass?",
+"points": {
+"V9-21": "lead",
+"V9-22": "adds"
+}
+},
+{
+"question": "Which tools built their lead tools?",
+"points": {
+"Vo9VUnzYqpw-25": "lead",
+"Vo9VUnzYqpw-42": "adds"
+}
+},
+{
+"question": "How does the lead pipeline skill run?",
+"points": {
+"hpp8e7NZsDY-66": "lead",
+"hpp8e7NZsDY-67": "adds"
+}
+},
+{
+"question": "Why use PredictLeads with AI tools?",
+"points": {
+"53XfM3wM7HI-2": "lead",
+"53XfM3wM7HI-3": "adds"
+}
+},
+{
+"question": "What is needed for the Codex build?",
+"points": {
+"jZR8ctZu8RI-9": "lead",
+"jZR8ctZu8RI-10": "adds"
+}
+},
+{
+"question": "How to shape the app's interface?",
+"points": {
+"jZR8ctZu8RI-23": "lead",
+"jZR8ctZu8RI-17": "adds",
+"jZR8ctZu8RI-31": "adds"
+}
+},
+{
+"question": "How to connect calendar and pull events?",
+"points": {
+"jZR8ctZu8RI-42": "lead",
+"jZR8ctZu8RI-40": "adds",
+"jZR8ctZu8RI-41": "adds"
+}
+},
+{
+"question": "What is Codex Sites?",
+"points": {
+"jZR8ctZu8RI-27": "lead",
+"jZR8ctZu8RI-28": "adds",
+"jZR8ctZu8RI-29": "adds"
+}
+},
+{
+"question": "How do you make AI copy sound human?",
+"points": {
+"WJhUygkLl_0-95": "lead",
+"WJhUygkLl_0-93": "adds",
+"WJhUygkLl_0-96": "adds"
+}
+},
+{
+"question": "How to brainstorm app ideas with AI?",
+"points": {
+"26YGlf4IxQE-24": "lead",
+"26YGlf4IxQE-26": "adds"
+}
+},
+{
+"question": "Which hosting and backend stack?",
+"points": {
+"26YGlf4IxQE-31": "lead",
+"26YGlf4IxQE-32": "adds"
+}
+},
+{
+"question": "No-code builders or Claude Code?",
+"points": {
+"26YGlf4IxQE-36": "lead",
+"26YGlf4IxQE-35": "adds"
+}
+},
+{
+"question": "How to build a messaging matrix?",
+"points": {
+"v3DIZLYgGrE-63": "lead",
+"v3DIZLYgGrE-61": "adds"
+}
+},
+{
+"question": "How to package sales prompts for reps?",
+"points": {
+"v3DIZLYgGrE-69": "lead",
+"v3DIZLYgGrE-70": "adds"
+}
+},
+{
+"question": "How to analyse campaign data with AI?",
+"points": {
+"WJhUygkLl_0-54": "lead",
+"BGGD08Hponc-11": "adds"
+}
+},
+{
+"question": "Does financial gravity threaten OpenAI?",
+"points": {
+"eIO90LOus90-67": "lead",
+"eIO90LOus90-58": "adds",
+"eIO90LOus90-60": "adds",
+"eIO90LOus90-61": "adds",
+"eIO90LOus90-72": "adds"
+}
+},
+{
+"question": "Is ChatGPT sticky enough to keep users?",
+"points": {
+"eIO90LOus90-68": "lead",
+"eIO90LOus90-69": "adds"
+}
+},
+{
+"question": "Does AI research replace clicking through sites?",
+"points": {
+"pGqypiAg7vE-31": "lead",
+"pGqypiAg7vE-32": "adds"
+}
+},
+{
+"question": "How should websites serve AI agents?",
+"points": {
+"pGqypiAg7vE-36": "lead",
+"pGqypiAg7vE-37": "adds"
+}
+},
+{
+"question": "How to track and manage AI answer sentiment?",
+"points": {
+"pGqypiAg7vE-40": "lead",
+"pGqypiAg7vE-41": "adds"
+}
+},
+{
+"question": "What customer content does the bot monitor?",
+"points": {
+"V6-37": "lead",
+"V6-42": "adds",
+"V6-53": "adds"
+}
+},
+{
+"question": "How does the bot follow up on fixes?",
+"points": {
+"V6-54": "lead",
+"V6-55": "adds"
+}
+},
+{
+"question": "How is the account plan kept and used?",
+"points": {
+"V6-56": "lead",
+"V6-57": "adds"
+}
+},
+{
+"question": "Land small and then expand?",
+"points": {
+"CFchTAjnMSQ-42": "lead",
+"CFchTAjnMSQ-45": "adds",
+"CFchTAjnMSQ-46": "adds",
+"CFchTAjnMSQ-72": "adds"
+}
+},
+{
+"question": "What should an account research agent deliver?",
+"points": {
+"dWLu_pxswo8-44": "lead",
+"V2-11": "adds",
+"dWLu_pxswo8-45": "adds",
+"dWLu_pxswo8-46": "adds"
+}
+},
+{
+"question": "How good is Clay's recent hires search?",
+"points": {
+"V2-15": "lead",
+"V2-16": "adds"
+}
+},
+{
+"question": "Which tools research company websites for fit?",
+"points": {
+"rAnJtbvq6xo-32": "lead",
+"WJhUygkLl_0-66": "adds"
+}
+},
+{
+"question": "What does Octave add over plain Claude?",
+"points": {
+"oLlOx0lanhk-17": "lead",
+"oLlOx0lanhk-16": "adds"
+}
+},
+{
+"question": "How to set up Apollo scoring?",
+"points": {
+"V3-57": "lead",
+"V3-58": "adds",
+"V3-59": "adds"
+}
+},
+{
+"question": "How to build an AI fit check?",
+"points": {
+"jEkDgA8hPmo-25": "lead",
+"V3-68": "adds",
+"V3-70": "adds",
+"hpp8e7NZsDY-54": "adds",
+"jEkDgA8hPmo-24": "adds",
+"jEkDgA8hPmo-32": "adds",
+"jEkDgA8hPmo-33": "adds"
+}
+},
+{
+"question": "How does the bot prioritise a large book?",
+"points": {
+"V6-50": "lead",
+"V6-51": "adds"
+}
+},
+{
+"question": "How do accounts move through scoring states?",
+"points": {
+"V9-31": "lead",
+"V9-28": "adds",
+"V9-29": "adds",
+"V9-47": "adds"
+}
+},
+{
+"question": "How to calibrate a scoring model?",
+"points": {
+"3jIhI-joTMc-38": "lead",
+"V9-7": "adds",
+"dvSdi86fa9A-20": "adds",
+"3jIhI-joTMc-39": "adds"
+}
+},
+{
+"question": "How do scores go stale or unexamined?",
+"points": {
+"3jIhI-joTMc-30": "lead",
+"3jIhI-joTMc-37": "adds"
+}
+},
+{
+"question": "Deterministic or agentic scoring?",
+"points": {
+"3jIhI-joTMc-31": "lead",
+"3jIhI-joTMc-32": "adds"
+}
+},
+{
+"question": "How to combine firmographic and signal scores?",
+"points": {
+"3jIhI-joTMc-33": "lead",
+"3jIhI-joTMc-34": "adds",
+"3jIhI-joTMc-35": "adds"
+}
+},
+{
+"question": "How should each tier be worked?",
+"points": {
+"3jIhI-joTMc-36": "lead",
+"J4snZzT7HzY-63": "adds",
+"KBOk_ePE9Fk-10": "adds",
+"KBOk_ePE9Fk-25": "adds",
+"KBOk_ePE9Fk-26": "adds",
+"KBOk_ePE9Fk-27": "adds",
+"orVVn-APQMI-32": "adds"
+}
+},
+{
+"question": "How to define tiers with Claude?",
+"points": {
+"KBOk_ePE9Fk-20": "lead",
+"KBOk_ePE9Fk-19": "adds"
+}
+},
+{
+"question": "Should scored MQLs go to sales?",
+"points": {
+"vguSh8vN00Y-6": "lead",
+"vguSh8vN00Y-7": "adds",
+"vguSh8vN00Y-9": "adds",
+"vguSh8vN00Y-52": "adds",
+"vguSh8vN00Y-53": "adds",
+"vguSh8vN00Y-54": "adds",
+"vguSh8vN00Y-70": "adds",
+"vguSh8vN00Y-79": "adds"
+}
+},
+{
+"question": "How broken is lead scoring in practice?",
+"points": {
+"vguSh8vN00Y-55": "lead",
+"vguSh8vN00Y-56": "adds"
+}
+},
+{
+"question": "Why filter lead lists before outreach?",
+"points": {
+"KBOk_ePE9Fk-9": "lead",
+"KBOk_ePE9Fk-8": "adds"
+}
+},
+{
+"question": "Should past positive repliers score higher?",
+"points": {
+"WJhUygkLl_0-68": "lead",
+"WJhUygkLl_0-67": "adds"
+}
+},
+{
+"question": "Why prioritise accounts by score?",
+"points": {
+"pGqypiAg7vE-45": "lead",
+"qlQKWvuLSU0-43": "adds"
+}
+},
+{
+"question": "Should ABM be judged by pipeline?",
+"points": {
+"J4snZzT7HzY-4": "lead",
+"J4snZzT7HzY-5": "adds"
+}
+},
+{
+"question": "Who did Snowflake's CMO videos target?",
+"points": {
+"J4snZzT7HzY-13": "lead",
+"J4snZzT7HzY-16": "adds"
+}
+},
+{
+"question": "What results did the CMO ads produce?",
+"points": {
+"J4snZzT7HzY-27": "lead",
+"J4snZzT7HzY-23": "adds"
+}
+},
+{
+"question": "Why did the CMO video play work?",
+"points": {
+"J4snZzT7HzY-29": "lead",
+"J4snZzT7HzY-21": "adds",
+"J4snZzT7HzY-30": "adds",
+"J4snZzT7HzY-32": "adds"
+}
+},
+{
+"question": "How to start ABM and win support?",
+"points": {
+"J4snZzT7HzY-104": "lead",
+"J4snZzT7HzY-17": "adds",
+"J4snZzT7HzY-102": "adds",
+"J4snZzT7HzY-103": "adds",
+"J4snZzT7HzY-105": "adds"
+}
+},
+{
+"question": "How heavy is one-to-one ABM?",
+"points": {
+"J4snZzT7HzY-36": "lead",
+"J4snZzT7HzY-37": "adds",
+"J4snZzT7HzY-39": "adds"
+}
+},
+{
+"question": "What did marketing run alongside sales?",
+"points": {
+"J4snZzT7HzY-66": "lead",
+"J4snZzT7HzY-69": "adds"
+}
+},
+{
+"question": "Which tools to make ABM assets with?",
+"points": {
+"3jIhI-joTMc-102": "lead",
+"3jIhI-joTMc-101": "adds",
+"3jIhI-joTMc-103": "adds",
+"3jIhI-joTMc-104": "adds",
+"3jIhI-joTMc-105": "adds",
+"3jIhI-joTMc-106": "adds"
+}
+},
+{
+"question": "What is auto research and why care?",
+"points": {
+"V1-6": "lead",
+"V1-34": "adds",
+"V1-35": "adds",
+"V1-39": "adds",
+"qw0xdTtzK1w-3": "adds"
+}
+},
+{
+"question": "What context does auto research need?",
+"points": {
+"qw0xdTtzK1w-4": "lead",
+"V1-36": "adds",
+"V1-41": "adds",
+"qw0xdTtzK1w-12": "adds",
+"qw0xdTtzK1w-13": "adds",
+"qw0xdTtzK1w-14": "adds"
+}
+},
+{
+"question": "What are the experiment loop's steps?",
+"points": {
+"V1-40": "lead",
+"V1-42": "adds",
+"V1-43": "adds",
+"V1-44": "adds",
+"V1-45": "adds",
+"V1-46": "adds",
+"V1-47": "adds"
+}
+},
+{
+"question": "How does the system improve campaigns?",
+"points": {
+"qw0xdTtzK1w-11": "lead",
+"V1-38": "adds",
+"qw0xdTtzK1w-2": "adds"
+}
+},
+{
+"question": "Should humans approve campaigns before launch?",
+"points": {
+"qw0xdTtzK1w-5": "lead",
+"V6-12": "adds",
+"Vo9VUnzYqpw-13": "adds",
+"qw0xdTtzK1w-34": "adds"
+}
+},
+{
+"question": "How is auto research used with customers?",
+"points": {
+"V1-48": "lead",
+"V1-49": "adds",
+"V1-50": "adds"
+}
+},
+{
+"question": "How are first campaigns created and launched?",
+"points": {
+"qw0xdTtzK1w-32": "lead",
+"qw0xdTtzK1w-29": "adds"
+}
+},
+{
+"question": "How to install and run the repository?",
+"points": {
+"qw0xdTtzK1w-7": "lead",
+"qw0xdTtzK1w-37": "adds"
+}
+},
+{
+"question": "Why did his team move off Clay?",
+"points": {
+"Vo9VUnzYqpw-18": "lead",
+"Vo9VUnzYqpw-4": "adds",
+"Vo9VUnzYqpw-7": "adds",
+"Vo9VUnzYqpw-8": "adds",
+"Vo9VUnzYqpw-17": "adds",
+"Vo9VUnzYqpw-19": "adds",
+"rAnJtbvq6xo-2": "adds"
+}
+},
+{
+"question": "Why is an in-house tool better?",
+"points": {
+"Vo9VUnzYqpw-20": "lead",
+"Vo9VUnzYqpw-21": "adds"
+}
+},
+{
+"question": "Can non-developers build their own tools?",
+"points": {
+"Vo9VUnzYqpw-74": "lead",
+"Vo9VUnzYqpw-3": "adds",
+"Vo9VUnzYqpw-82": "adds",
+"Vo9VUnzYqpw-84": "adds"
+}
+},
+{
+"question": "Where to start when building tools?",
+"points": {
+"Vo9VUnzYqpw-77": "lead",
+"Vo9VUnzYqpw-78": "adds",
+"Vo9VUnzYqpw-80": "adds"
+}
+},
+{
+"question": "Is Claude Code cheaper and better than Clay?",
+"points": {
+"hpp8e7NZsDY-59": "lead",
+"hpp8e7NZsDY-60": "adds",
+"CdHBkAhQHNc-3": "adds",
+"CdHBkAhQHNc-48": "adds",
+"3jIhI-joTMc-139": "adds",
+"rAnJtbvq6xo-3": "adds",
+"rAnJtbvq6xo-4": "adds"
+}
+},
+{
+"question": "Should a company use both tools?",
+"points": {
+"vguSh8vN00Y-3": "lead",
+"3jIhI-joTMc-138": "adds",
+"3jIhI-joTMc-142": "adds",
+"vguSh8vN00Y-4": "adds",
+"vguSh8vN00Y-5": "adds"
+}
+},
+{
+"question": "When does Clay keep the edge?",
+"points": {
+"vguSh8vN00Y-27": "lead",
+"3jIhI-joTMc-141": "adds",
+"vguSh8vN00Y-30": "adds",
+"vguSh8vN00Y-32": "adds",
+"vguSh8vN00Y-33": "adds",
+"vguSh8vN00Y-34": "adds"
+}
+},
+{
+"question": "What upkeep does building your own bring?",
+"points": {
+"vguSh8vN00Y-16": "lead",
+"Vo9VUnzYqpw-83": "adds",
+"vguSh8vN00Y-13": "adds",
+"vguSh8vN00Y-17": "adds",
+"vguSh8vN00Y-18": "adds",
+"vguSh8vN00Y-19": "adds",
+"vguSh8vN00Y-37": "adds"
+}
+},
+{
+"question": "Who handles guardrails after leaving Clay?",
+"points": {
+"vguSh8vN00Y-50": "lead",
+"vguSh8vN00Y-48": "adds"
+}
+},
+{
+"question": "What is a micro business case for?",
+"points": {
+"CFchTAjnMSQ-50": "lead",
+"CFchTAjnMSQ-9": "adds",
+"CFchTAjnMSQ-47": "adds"
+}
+},
+{
+"question": "How should problem cost compare with price?",
+"points": {
+"CFchTAjnMSQ-3": "lead",
+"CFchTAjnMSQ-49": "adds"
+}
+},
+{
+"question": "What do saved time or money buy?",
+"points": {
+"CFchTAjnMSQ-30": "lead",
+"CFchTAjnMSQ-53": "adds"
+}
+},
+{
+"question": "What gets a CFO's attention?",
+"points": {
+"CFchTAjnMSQ-111": "lead",
+"CFchTAjnMSQ-110": "adds"
+}
+},
+{
+"question": "Does a narrow role-pain pitch work?",
+"points": {
+"CFchTAjnMSQ-112": "lead",
+"CFchTAjnMSQ-113": "adds"
+}
+},
+{
+"question": "Why are deals harder now?",
+"points": {
+"v3DIZLYgGrE-18": "lead",
+"v3DIZLYgGrE-16": "adds",
+"v3DIZLYgGrE-17": "adds"
+}
+},
+{
+"question": "What signals and filters does Apollo offer?",
+"points": {
+"V3-41": "lead",
+"V3-10": "adds"
+}
+},
+{
+"question": "How to run a signal audit?",
+"points": {
+"dvSdi86fa9A-45": "lead",
+"dvSdi86fa9A-9": "adds",
+"dvSdi86fa9A-10": "adds",
+"dvSdi86fa9A-47": "adds",
+"dvSdi86fa9A-48": "adds",
+"dvSdi86fa9A-49": "adds"
+}
+},
+{
+"question": "Why scrape ad libraries?",
+"points": {
+"Vo9VUnzYqpw-58": "lead",
+"Vo9VUnzYqpw-59": "adds",
+"Vo9VUnzYqpw-60": "adds"
+}
+},
+{
+"question": "How to use job postings as signals?",
+"points": {
+"3jIhI-joTMc-46": "lead",
+"V3-40": "adds",
+"hpp8e7NZsDY-48": "adds",
+"53XfM3wM7HI-10": "adds",
+"vguSh8vN00Y-59": "adds",
+"WJhUygkLl_0-71": "adds"
+}
+},
+{
+"question": "Where to get job listing data?",
+"points": {
+"3jIhI-joTMc-47": "lead",
+"53XfM3wM7HI-16": "adds"
+}
+},
+{
+"question": "How to use website visitor signals?",
+"points": {
+"3jIhI-joTMc-43": "lead",
+"V3-83": "adds",
+"V3-84": "adds",
+"3jIhI-joTMc-44": "adds",
+"3jIhI-joTMc-45": "adds",
+"WJhUygkLl_0-72": "adds"
+}
+},
+{
+"question": "Why do event signals and timing matter?",
+"points": {
+"xJBMTwArrWg-39": "lead",
+"V3-36": "adds",
+"vguSh8vN00Y-58": "adds",
+"JNs9AKrjT28-8": "adds",
+"xJBMTwArrWg-40": "adds"
+}
+},
+{
+"question": "Why do signal alerts fail reps?",
+"points": {
+"3jIhI-joTMc-41": "lead",
+"vguSh8vN00Y-77": "adds",
+"vguSh8vN00Y-78": "adds"
+}
+},
+{
+"question": "How to get from signal to action?",
+"points": {
+"vguSh8vN00Y-71": "lead",
+"vguSh8vN00Y-72": "adds",
+"vguSh8vN00Y-73": "adds",
+"vguSh8vN00Y-74": "adds",
+"vguSh8vN00Y-75": "adds",
+"vguSh8vN00Y-76": "adds"
+}
+},
+{
+"question": "How to prioritise signals and accounts?",
+"points": {
+"3jIhI-joTMc-42": "lead",
+"vguSh8vN00Y-57": "adds"
+}
+},
+{
+"question": "How to track job changes of past users?",
+"points": {
+"3jIhI-joTMc-48": "lead",
+"3jIhI-joTMc-49": "adds"
+}
+},
+{
+"question": "Which product usage signals to use?",
+"points": {
+"3jIhI-joTMc-50": "lead",
+"3jIhI-joTMc-51": "adds",
+"3jIhI-joTMc-52": "adds",
+"3jIhI-joTMc-53": "adds"
+}
+},
+{
+"question": "Are common signals worth using?",
+"points": {
+"3jIhI-joTMc-55": "lead",
+"3jIhI-joTMc-56": "adds"
+}
+},
+{
+"question": "Are vendor intent signals any good?",
+"points": {
+"3jIhI-joTMc-40": "lead",
+"pGqypiAg7vE-47": "adds",
+"pGqypiAg7vE-48": "adds"
+}
+},
+{
+"question": "What does PredictLeads provide?",
+"points": {
+"rAnJtbvq6xo-33": "lead",
+"53XfM3wM7HI-1": "adds",
+"53XfM3wM7HI-7": "adds"
+}
+},
+{
+"question": "How to get started on PredictLeads?",
+"points": {
+"53XfM3wM7HI-4": "lead",
+"53XfM3wM7HI-5": "adds",
+"53XfM3wM7HI-6": "adds"
+}
+},
+{
+"question": "When does a signal justify outbound?",
+"points": {
+"vguSh8vN00Y-62": "lead",
+"vguSh8vN00Y-63": "adds",
+"vguSh8vN00Y-64": "adds"
+}
+},
+{
+"question": "Who should outbound focus on?",
+"points": {
+"vguSh8vN00Y-68": "lead",
+"vguSh8vN00Y-65": "adds"
+}
+},
+{
+"question": "Whose LinkedIn engagement to track?",
+"points": {
+"KBOk_ePE9Fk-6": "lead",
+"KBOk_ePE9Fk-5": "adds",
+"KBOk_ePE9Fk-7": "adds",
+"KBOk_ePE9Fk-18": "adds",
+"WJhUygkLl_0-74": "adds",
+"WJhUygkLl_0-75": "adds",
+"WJhUygkLl_0-76": "adds"
+}
+},
+{
+"question": "How do Clay Signals work?",
+"points": {
+"jEkDgA8hPmo-13": "lead",
+"jEkDgA8hPmo-49": "adds",
+"jEkDgA8hPmo-50": "adds",
+"jEkDgA8hPmo-51": "adds",
+"jEkDgA8hPmo-52": "adds",
+"jEkDgA8hPmo-53": "adds"
+}
+},
+{
+"question": "How to set up a pipeline in Apollo?",
+"points": {
+"V3-87": "lead",
+"V3-86": "adds",
+"V3-88": "adds"
+}
+},
+{
+"question": "How well must you know CRMs?",
+"points": {
+"pudUuhy5BgQ-25": "lead",
+"pudUuhy5BgQ-24": "adds"
+}
+},
+{
+"question": "What to use for CRM enrichment?",
+"points": {
+"3jIhI-joTMc-118": "lead",
+"JV1rc3lbUZ4-35": "adds",
+"3jIhI-joTMc-140": "adds"
+}
+},
+{
+"question": "How should agents update the CRM?",
+"points": {
+"3jIhI-joTMc-95": "lead",
+"3jIhI-joTMc-96": "adds"
+}
+},
+{
+"question": "Which CRM, and what are its strengths?",
+"points": {
+"3jIhI-joTMc-136": "lead",
+"3jIhI-joTMc-135": "adds"
+}
+},
+{
+"question": "What belongs in the CRM?",
+"points": {
+"orVVn-APQMI-8": "lead",
+"orVVn-APQMI-7": "adds"
+}
+},
+{
+"question": "Can something else replace the CRM?",
+"points": {
+"qlQKWvuLSU0-58": "lead",
+"orVVn-APQMI-9": "adds",
+"qlQKWvuLSU0-50": "adds",
+"qlQKWvuLSU0-59": "adds"
+}
+},
+{
+"question": "How to build the campaign crib sheet?",
+"points": {
+"rAnJtbvq6xo-7": "lead",
+"rAnJtbvq6xo-8": "adds",
+"rAnJtbvq6xo-10": "adds",
+"rAnJtbvq6xo-12": "adds",
+"i_c2163FBtU-11": "adds"
+}
+},
+{
+"question": "Who should the brief target or exclude?",
+"points": {
+"rAnJtbvq6xo-11": "lead",
+"rAnJtbvq6xo-13": "adds"
+}
+},
+{
+"question": "How to report on campaign performance?",
+"points": {
+"Vo9VUnzYqpw-61": "lead",
+"Vo9VUnzYqpw-12": "adds",
+"Vo9VUnzYqpw-38": "adds",
+"Vo9VUnzYqpw-66": "adds"
+}
+},
+{
+"question": "How to keep campaigns stocked with leads?",
+"points": {
+"V6-79": "lead",
+"V6-80": "adds",
+"Vo9VUnzYqpw-39": "adds"
+}
+},
+{
+"question": "What to check once campaigns run?",
+"points": {
+"iZn-AXStCB0-38": "lead",
+"V6-77": "adds"
+}
+},
+{
+"question": "How to monitor workflow runs?",
+"points": {
+"jZR8ctZu8RI-66": "lead",
+"CdHBkAhQHNc-49": "adds"
+}
+},
+{
+"question": "What should a one-sided newcomer learn first?",
+"points": {
+"JV1rc3lbUZ4-68": "lead",
+"dWLu_pxswo8-37": "adds",
+"dWLu_pxswo8-38": "adds",
+"dWLu_pxswo8-39": "adds",
+"JV1rc3lbUZ4-69": "adds",
+"JV1rc3lbUZ4-159": "adds",
+"JV1rc3lbUZ4-160": "adds"
+}
+},
+{
+"question": "Should you join a GTM agency?",
+"points": {
+"dWLu_pxswo8-40": "lead",
+"dWLu_pxswo8-41": "adds",
+"dWLu_pxswo8-42": "adds"
+}
+},
+{
+"question": "How to land the first GTM role?",
+"points": {
+"JV1rc3lbUZ4-79": "lead",
+"JV1rc3lbUZ4-162": "adds"
+}
+},
+{
+"question": "Does automating your own work count?",
+"points": {
+"dWLu_pxswo8-43": "lead",
+"dWLu_pxswo8-47": "adds"
+}
+},
+{
+"question": "Are certifications needed, or a first client?",
+"points": {
+"pudUuhy5BgQ-6": "lead",
+"pudUuhy5BgQ-31": "adds"
+}
+},
+{
+"question": "When to start doing real work?",
+"points": {
+"JV1rc3lbUZ4-156": "lead",
+"JV1rc3lbUZ4-3": "adds"
+}
+},
+{
+"question": "Which technical skills are needed?",
+"points": {
+"JV1rc3lbUZ4-62": "lead",
+"JV1rc3lbUZ4-70": "adds",
+"JV1rc3lbUZ4-171": "adds"
+}
+},
+{
+"question": "What business knowledge does the role need?",
+"points": {
+"JV1rc3lbUZ4-71": "lead",
+"JV1rc3lbUZ4-55": "adds",
+"JV1rc3lbUZ4-57": "adds"
+}
+},
+{
+"question": "Which personal qualities matter?",
+"points": {
+"JV1rc3lbUZ4-63": "lead",
+"JV1rc3lbUZ4-64": "adds",
+"JV1rc3lbUZ4-66": "adds"
+}
+},
+{
+"question": "Are there prerequisites to get in?",
+"points": {
+"JV1rc3lbUZ4-65": "lead",
+"JV1rc3lbUZ4-188": "adds"
+}
+},
+{
+"question": "Do fundamentals outlast specific tools?",
+"points": {
+"xJBMTwArrWg-71": "lead",
+"JV1rc3lbUZ4-185": "adds"
+}
+},
+{
+"question": "Where should a beginner start learning?",
+"points": {
+"JV1rc3lbUZ4-161": "lead",
+"JV1rc3lbUZ4-80": "adds",
+"JV1rc3lbUZ4-87": "adds",
+"JV1rc3lbUZ4-96": "adds",
+"JV1rc3lbUZ4-204": "adds"
+}
+},
+{
+"question": "Is Unlock Clay worth taking?",
+"points": {
+"JV1rc3lbUZ4-81": "lead",
+"JV1rc3lbUZ4-83": "adds",
+"JV1rc3lbUZ4-90": "adds",
+"JV1rc3lbUZ4-202": "adds",
+"JV1rc3lbUZ4-91": "adds"
+}
+},
+{
+"question": "Which paid courses are recommended?",
+"points": {
+"JV1rc3lbUZ4-86": "lead",
+"JV1rc3lbUZ4-92": "adds",
+"JV1rc3lbUZ4-93": "adds",
+"JV1rc3lbUZ4-201": "adds"
+}
+},
+{
+"question": "Is Clay Bootcamp worth choosing?",
+"points": {
+"JV1rc3lbUZ4-97": "lead",
+"JV1rc3lbUZ4-94": "adds"
+}
+},
+{
+"question": "Can you learn without a course?",
+"points": {
+"JV1rc3lbUZ4-99": "lead",
+"JV1rc3lbUZ4-100": "adds"
+}
+},
+{
+"question": "Whom to follow as a beginner?",
+"points": {
+"JV1rc3lbUZ4-110": "lead",
+"JV1rc3lbUZ4-104": "adds",
+"JV1rc3lbUZ4-115": "adds",
+"JV1rc3lbUZ4-122": "adds",
+"JV1rc3lbUZ4-124": "adds"
+}
+},
+{
+"question": "Whom to follow for Clay workflows?",
+"points": {
+"JV1rc3lbUZ4-109": "lead",
+"JV1rc3lbUZ4-126": "adds"
+}
+},
+{
+"question": "Whom to follow for technical and MCP?",
+"points": {
+"JV1rc3lbUZ4-108": "lead",
+"JV1rc3lbUZ4-61": "adds",
+"JV1rc3lbUZ4-105": "adds",
+"JV1rc3lbUZ4-123": "adds"
+}
+},
+{
+"question": "Whom to follow for strategy and copy?",
+"points": {
+"JV1rc3lbUZ4-125": "lead",
+"JV1rc3lbUZ4-114": "adds",
+"JV1rc3lbUZ4-118": "adds"
+}
+},
+{
+"question": "Is Alex Hormozi worth following?",
+"points": {
+"JV1rc3lbUZ4-103": "lead",
+"JV1rc3lbUZ4-116": "adds"
+}
+},
+{
+"question": "Is Michael Saruggia worth following?",
+"points": {
+"JV1rc3lbUZ4-117": "lead",
+"JV1rc3lbUZ4-119": "adds"
+}
+},
+{
+"question": "How to make your feed teach you?",
+"points": {
+"JV1rc3lbUZ4-127": "lead",
+"JV1rc3lbUZ4-98": "adds"
+}
+},
+{
+"question": "Which communities to join for learning?",
+"points": {
+"JV1rc3lbUZ4-135": "lead",
+"JV1rc3lbUZ4-128": "adds",
+"JV1rc3lbUZ4-134": "adds",
+"JV1rc3lbUZ4-142": "adds",
+"JV1rc3lbUZ4-147": "adds"
+}
+},
+{
+"question": "What does GTM Cafe offer?",
+"points": {
+"JV1rc3lbUZ4-141": "lead",
+"JV1rc3lbUZ4-131": "adds",
+"JV1rc3lbUZ4-144": "adds"
+}
+},
+{
+"question": "How to find a local group?",
+"points": {
+"JV1rc3lbUZ4-146": "lead",
+"JV1rc3lbUZ4-145": "adds"
+}
+},
+{
+"question": "What LinkedIn content gets deals?",
+"points": {
+"JV1rc3lbUZ4-195": "lead",
+"JV1rc3lbUZ4-158": "adds",
+"JV1rc3lbUZ4-194": "adds"
+}
+},
+{
+"question": "How to start posting on LinkedIn?",
+"points": {
+"JV1rc3lbUZ4-197": "lead",
+"JV1rc3lbUZ4-186": "adds",
+"JV1rc3lbUZ4-196": "adds",
+"JV1rc3lbUZ4-198": "adds"
+}
+},
+{
+"question": "Does AI write good posts and emails?",
+"points": {
+"SIXvzGXWwPk-28": "lead",
+"JV1rc3lbUZ4-187": "adds",
+"V6-25": "adds"
+}
+},
+{
+"question": "Which model should write emails?",
+"points": {
+"J114": "lead",
+"J115": "adds",
+"V6-71": "adds",
+"V6-115": "adds"
+}
+},
+{
+"question": "Should the struggling founder shut down?",
+"points": {
+"eIO90LOus90-48": "lead",
+"eIO90LOus90-49": "adds",
+"eIO90LOus90-51": "adds"
+}
+},
+{
+"question": "Is there a 10x seller yet?",
+"points": {
+"SIXvzGXWwPk-24": "lead",
+"SIXvzGXWwPk-2": "same"
+}
+},
+{
+"question": "How does business work differ from coding?",
+"points": {
+"SIXvzGXWwPk-27": "lead",
+"SIXvzGXWwPk-25": "adds",
+"SIXvzGXWwPk-26": "adds",
+"SIXvzGXWwPk-29": "adds",
+"SIXvzGXWwPk-30": "adds",
+"SIXvzGXWwPk-33": "adds",
+"SIXvzGXWwPk-44": "adds"
+}
+},
+{
+"question": "Do software factories apply to business work?",
+"points": {
+"SIXvzGXWwPk-47": "lead",
+"SIXvzGXWwPk-46": "adds"
+}
+},
+{
+"question": "Why work closed-lost accounts first?",
+"points": {
+"CFchTAjnMSQ-119": "lead",
+"J4snZzT7HzY-62": "adds",
+"CFchTAjnMSQ-122": "adds"
+}
+},
+{
+"question": "Which accounts did Recurly target?",
+"points": {
+"J4snZzT7HzY-58": "lead",
+"J4snZzT7HzY-10": "adds"
+}
+},
+{
+"question": "What is the goal of a cold call?",
+"points": {
+"CFchTAjnMSQ-1": "lead",
+"CFchTAjnMSQ-2": "adds",
+"CFchTAjnMSQ-37": "adds"
+}
+},
+{
+"question": "What demeanour should a caller have?",
+"points": {
+"CFchTAjnMSQ-11": "lead",
+"CFchTAjnMSQ-12": "adds",
+"CFchTAjnMSQ-13": "adds"
+}
+},
+{
+"question": "What cold call opener to use?",
+"points": {
+"CFchTAjnMSQ-19": "lead",
+"CFchTAjnMSQ-20": "adds",
+"CFchTAjnMSQ-22": "adds"
+}
+},
+{
+"question": "Should you stay silent on calls?",
+"points": {
+"CFchTAjnMSQ-24": "lead",
+"CFchTAjnMSQ-23": "same"
+}
+},
+{
+"question": "What should a voicemail contain?",
+"points": {
+"CFchTAjnMSQ-78": "lead",
+"CFchTAjnMSQ-82": "adds",
+"CFchTAjnMSQ-84": "adds",
+"CFchTAjnMSQ-85": "adds"
+}
+},
+{
+"question": "How to ask for the meeting?",
+"points": {
+"CFchTAjnMSQ-58": "lead",
+"CFchTAjnMSQ-59": "adds",
+"CFchTAjnMSQ-62": "adds"
+}
+},
+{
+"question": "How to reduce no-shows from cold calls?",
+"points": {
+"WJhUygkLl_0-111": "lead",
+"WJhUygkLl_0-112": "adds"
+}
+},
+{
+"question": "How to raise phone pickup rates?",
+"points": {
+"v3DIZLYgGrE-73": "lead",
+"WJhUygkLl_0-69": "adds",
+"v3DIZLYgGrE-74": "adds"
+}
+},
+{
+"question": "When should you call?",
+"points": {
+"v3DIZLYgGrE-75": "lead",
+"v3DIZLYgGrE-76": "adds"
+}
+},
+{
+"question": "How to place calls in Apollo?",
+"points": {
+"V3-80": "lead",
+"V3-78": "adds",
+"V3-79": "adds"
+}
+},
+{
+"question": "What calling features has Apollo added?",
+"points": {
+"V3-12": "lead",
+"V3-82": "adds"
+}
+},
+{
+"question": "Why does context come first for agents?",
+"points": {
+"b5cY2WkqlXs-28": "lead",
+"b5cY2WkqlXs-39": "adds"
+}
+},
+{
+"question": "How to keep company context updated?",
+"points": {
+"b5cY2WkqlXs-30": "lead",
+"oLlOx0lanhk-11": "adds"
+}
+},
+{
+"question": "What does a central context layer change?",
+"points": {
+"oLlOx0lanhk-14": "lead",
+"oLlOx0lanhk-5": "adds",
+"oLlOx0lanhk-13": "adds",
+"oLlOx0lanhk-15": "adds",
+"oLlOx0lanhk-21": "adds"
+}
+},
+{
+"question": "How was Octave set up and filled?",
+"points": {
+"oLlOx0lanhk-10": "lead",
+"oLlOx0lanhk-8": "adds",
+"oLlOx0lanhk-9": "adds"
+}
+},
+{
+"question": "Where should context live for non-developers?",
+"points": {
+"qlQKWvuLSU0-65": "lead",
+"qlQKWvuLSU0-7": "adds",
+"qlQKWvuLSU0-64": "adds"
+}
+},
+{
+"question": "How to structure CRM update skills?",
+"points": {
+"qlQKWvuLSU0-69": "lead",
+"qlQKWvuLSU0-67": "adds"
+}
+},
+{
+"question": "How often to refresh contact records?",
+"points": {
+"V8-57": "lead",
+"V8-60": "adds"
+}
+},
+{
+"question": "Is refreshing data worth the cost?",
+"points": {
+"V8-59": "lead",
+"V8-56": "adds",
+"V8-58": "adds",
+"V8-62": "adds"
+}
+},
+{
+"question": "Should data be refreshed at engagement time?",
+"points": {
+"V8-61": "lead",
+"V8-43": "adds",
+"V8-63": "adds"
+}
+},
+{
+"question": "What kinds of bad data exist?",
+"points": {
+"V8-77": "lead",
+"V8-75": "adds",
+"V8-78": "adds",
+"V8-79": "adds",
+"V8-85": "adds"
+}
+},
+{
+"question": "How fast does contact data go stale?",
+"points": {
+"xJBMTwArrWg-38": "lead",
+"V8-55": "adds",
+"V8-86": "adds"
+}
+},
+{
+"question": "How much does data quality matter?",
+"points": {
+"3jIhI-joTMc-111": "lead",
+"orVVn-APQMI-3": "adds"
+}
+},
+{
+"question": "One-time cleanup or continuous enrichment?",
+"points": {
+"3jIhI-joTMc-112": "lead",
+"3jIhI-joTMc-119": "adds"
+}
+},
+{
+"question": "How to normalize messy CRM values?",
+"points": {
+"3jIhI-joTMc-115": "lead",
+"rAnJtbvq6xo-28": "adds"
+}
+},
+{
+"question": "Should landlines be removed before texting?",
+"points": {
+"HTAf1pWvUcY-24": "lead",
+"HTAf1pWvUcY-23": "adds",
+"HTAf1pWvUcY-25": "adds"
+}
+},
+{
+"question": "Why scrape social platforms?",
+"points": {
+"Ouq5ayjDmmI-18": "lead",
+"Ouq5ayjDmmI-31": "adds"
+}
+},
+{
+"question": "What does Instagram Reel scraping give?",
+"points": {
+"Ouq5ayjDmmI-32": "lead",
+"Ouq5ayjDmmI-33": "adds",
+"Ouq5ayjDmmI-34": "adds"
+}
+},
+{
+"question": "What does TikTok scraping give?",
+"points": {
+"Ouq5ayjDmmI-35": "lead",
+"Ouq5ayjDmmI-36": "adds",
+"Ouq5ayjDmmI-37": "adds"
+}
+},
+{
+"question": "How to scrape YouTube for research?",
+"points": {
+"Ouq5ayjDmmI-38": "lead",
+"Ouq5ayjDmmI-39": "adds"
+}
+},
+{
+"question": "Sells done-for-you outbound via a call?",
+"points": {
+"V2-31": "lead",
+"hpp8e7NZsDY-135": "adds",
+"i_c2163FBtU-29": "adds",
+"BGGD08Hponc-35": "adds",
+"J116": "same",
+"J119": "same",
+"J121": "same",
+"XKXKCbAcsnA-33": "same"
+}
+},
+{
+"question": "What is the Outbound Room offer?",
+"points": {
+"J117": "lead",
+"J120": "adds",
+"hpp8e7NZsDY-136": "adds",
+"J122": "same"
+}
+},
+{
+"question": "What is the Clay referral link offer?",
+"points": {
+"jEkDgA8hPmo-55": "lead",
+"fp5oFzSQUQQ-39": "adds",
+"V1-53": "same"
+}
+},
+{
+"question": "Which tools carry his affiliate links?",
+"points": {
+"dWLu_pxswo8-60": "lead",
+"V2-30": "same"
+}
+},
+{
+"question": "What is Yakubson's Unlock Clay business?",
+"points": {
+"JV1rc3lbUZ4-205": "lead",
+"V3-94": "adds",
+"JV1rc3lbUZ4-143": "adds"
+}
+},
+{
+"question": "What does Exit Five offer Dave?",
+"points": {
+"pGqypiAg7vE-101": "lead",
+"V7-7": "adds",
+"V7-120": "adds"
+}
+},
+{
+"question": "What are Exit Five's live sessions?",
+"points": {
+"J4snZzT7HzY-12": "lead",
+"V7-118": "adds",
+"V7-119": "adds"
+}
+},
+{
+"question": "Who is building Outfound?",
+"points": {
+"Vo9VUnzYqpw-89": "lead",
+"Vo9VUnzYqpw-35": "adds"
+}
+},
+{
+"question": "Which ListKit calls are sold?",
+"points": {
+"V4-79": "lead",
+"V4-77": "adds"
+}
+},
+{
+"question": "Can Clay in Claude find contact details?",
+"points": {
+"V2-10": "lead",
+"V2-21": "adds"
+}
+},
+{
+"question": "Why waterfall instead of one data provider?",
+"points": {
+"jEkDgA8hPmo-38": "lead",
+"V8-71": "adds",
+"Vo9VUnzYqpw-56": "adds",
+"3jIhI-joTMc-13": "adds",
+"xJBMTwArrWg-36": "adds",
+"RcTjoLcUtgw-22": "adds"
+}
+},
+{
+"question": "How many data providers do teams use?",
+"points": {
+"V8-69": "lead",
+"V8-70": "adds"
+}
+},
+{
+"question": "How to measure provider fill rates?",
+"points": {
+"V8-53": "lead",
+"V8-10": "adds",
+"V8-54": "adds"
+}
+},
+{
+"question": "How to compare vendors per client segment?",
+"points": {
+"Vo9VUnzYqpw-70": "lead",
+"Vo9VUnzYqpw-71": "adds"
+}
+},
+{
+"question": "Should reps filter contacts by phone/email first?",
+"points": {
+"V8-65": "lead",
+"V8-66": "adds",
+"V8-67": "adds",
+"V8-68": "adds"
+}
+},
+{
+"question": "What when no email is found?",
+"points": {
+"RcTjoLcUtgw-20": "lead",
+"Vo9VUnzYqpw-50": "adds",
+"CdHBkAhQHNc-32": "adds",
+"3jIhI-joTMc-62": "adds"
+}
+},
+{
+"question": "When does the AI lead finder run?",
+"points": {
+"Vo9VUnzYqpw-52": "lead",
+"Vo9VUnzYqpw-48": "adds",
+"Vo9VUnzYqpw-53": "adds"
+}
+},
+{
+"question": "When does enrichment need an AI agent?",
+"points": {
+"vguSh8vN00Y-41": "lead",
+"vguSh8vN00Y-44": "adds"
+}
+},
+{
+"question": "What are the CRM enrichment workflow steps?",
+"points": {
+"orVVn-APQMI-31": "lead",
+"orVVn-APQMI-20": "adds",
+"orVVn-APQMI-21": "adds",
+"orVVn-APQMI-22": "adds",
+"orVVn-APQMI-23": "adds",
+"orVVn-APQMI-24": "adds"
+}
+},
+{
+"question": "How does Clay make outside data accessible?",
+"points": {
+"xJBMTwArrWg-21": "lead",
+"vguSh8vN00Y-36": "adds"
+}
+},
+{
+"question": "What does Instantly's lead enrichment pull?",
+"points": {
+"iZn-AXStCB0-18": "lead",
+"h8u840Wm-BI-36": "adds"
+}
+},
+{
+"question": "Are inbound and other channels getting harder?",
+"points": {
+"v3DIZLYgGrE-24": "lead",
+"iZn-AXStCB0-4": "adds"
+}
+},
+{
+"question": "How valuable is disqualifying early?",
+"points": {
+"CFchTAjnMSQ-34": "lead",
+"CFchTAjnMSQ-35": "adds",
+"CFchTAjnMSQ-36": "adds",
+"CFchTAjnMSQ-38": "adds"
+}
+},
+{
+"question": "How big is the problem's cost?",
+"points": {
+"CFchTAjnMSQ-26": "lead",
+"CFchTAjnMSQ-27": "adds"
+}
+},
+{
+"question": "How to benchmark AI tools?",
+"points": {
+"V6-129": "lead",
+"V6-128": "adds",
+"V6-130": "adds"
+}
+},
+{
+"question": "What to ask before buying a tool?",
+"points": {
+"3jIhI-joTMc-5": "lead",
+"V6-131": "adds"
+}
+},
+{
+"question": "How to make a trade show memorable?",
+"points": {
+"pGqypiAg7vE-56": "lead",
+"pGqypiAg7vE-57": "adds",
+"pGqypiAg7vE-58": "adds"
+}
+},
+{
+"question": "What does go-to-market mean and aim for?",
+"points": {
+"dWLu_pxswo8-3": "lead",
+"dWLu_pxswo8-4": "adds",
+"xJBMTwArrWg-6": "adds"
+}
+},
+{
+"question": "What work does GTM engineering cover?",
+"points": {
+"V5-12": "lead",
+"V5-1": "adds",
+"V5-10": "adds",
+"JV1rc3lbUZ4-16": "adds"
+}
+},
+{
+"question": "What is the GTM engineer's job?",
+"points": {
+"xJBMTwArrWg-9": "lead",
+"dWLu_pxswo8-5": "adds",
+"JV1rc3lbUZ4-1": "adds",
+"xJBMTwArrWg-5": "adds",
+"xJBMTwArrWg-7": "adds",
+"xJBMTwArrWg-8": "adds"
+}
+},
+{
+"question": "What does end-to-end Claude Code work look like?",
+"points": {
+"V5-5": "lead",
+"V5-4": "adds"
+}
+},
+{
+"question": "What is the human's role beside agents?",
+"points": {
+"3jIhI-joTMc-11": "lead",
+"V5-13": "adds",
+"V5-16": "adds",
+"dvSdi86fa9A-34": "adds",
+"xJBMTwArrWg-76": "adds"
+}
+},
+{
+"question": "Does the role replace salespeople?",
+"points": {
+"xJBMTwArrWg-11": "lead",
+"JV1rc3lbUZ4-14": "adds",
+"JV1rc3lbUZ4-50": "adds"
+}
+},
+{
+"question": "How much labour can one person cover?",
+"points": {
+"dWLu_pxswo8-21": "lead",
+"JV1rc3lbUZ4-17": "adds"
+}
+},
+{
+"question": "How many salespeople can one engineer support?",
+"points": {
+"dWLu_pxswo8-18": "lead",
+"dWLu_pxswo8-19": "adds"
+}
+},
+{
+"question": "Who is wrongly called a GTM engineer?",
+"points": {
+"JV1rc3lbUZ4-53": "lead",
+"dWLu_pxswo8-16": "adds",
+"JV1rc3lbUZ4-47": "adds",
+"JV1rc3lbUZ4-52": "adds"
+}
+},
+{
+"question": "Is tool skill enough to qualify?",
+"points": {
+"JV1rc3lbUZ4-2": "lead",
+"JV1rc3lbUZ4-46": "adds",
+"JV1rc3lbUZ4-56": "adds"
+}
+},
+{
+"question": "Which skill sides does the role need?",
+"points": {
+"dWLu_pxswo8-26": "lead",
+"pudUuhy5BgQ-40": "adds"
+}
+},
+{
+"question": "Which business skills are needed?",
+"points": {
+"pudUuhy5BgQ-42": "lead",
+"dWLu_pxswo8-27": "adds",
+"dvSdi86fa9A-33": "adds"
+}
+},
+{
+"question": "Which technical skills are needed?",
+"points": {
+"pudUuhy5BgQ-41": "lead",
+"dWLu_pxswo8-28": "adds"
+}
+},
+{
+"question": "Must a GTM engineer code?",
+"points": {
+"pudUuhy5BgQ-27": "lead",
+"JV1rc3lbUZ4-48": "adds",
+"i_c2163FBtU-4": "adds"
+}
+},
+{
+"question": "Do software engineers make good GTM engineers?",
+"points": {
+"dvSdi86fa9A-35": "lead",
+"pudUuhy5BgQ-44": "adds"
+}
+},
+{
+"question": "What gives the edge in AI-era GTM?",
+"points": {
+"dvSdi86fa9A-7": "lead",
+"dvSdi86fa9A-8": "adds",
+"3jIhI-joTMc-19": "adds",
+"3jIhI-joTMc-147": "adds",
+"jZR8ctZu8RI-73": "adds",
+"qlQKWvuLSU0-24": "adds"
+}
+},
+{
+"question": "What results should a GTM engineer deliver?",
+"points": {
+"pudUuhy5BgQ-45": "lead",
+"pudUuhy5BgQ-46": "adds",
+"JV1rc3lbUZ4-18": "adds"
+}
+},
+{
+"question": "How fast is the work changing?",
+"points": {
+"dvSdi86fa9A-1": "lead",
+"dvSdi86fa9A-3": "adds",
+"dvSdi86fa9A-6": "adds",
+"3jIhI-joTMc-2": "adds"
+}
+},
+{
+"question": "Will agents run GTM systems?",
+"points": {
+"3jIhI-joTMc-10": "lead",
+"3jIhI-joTMc-144": "adds",
+"b5cY2WkqlXs-23": "adds"
+}
+},
+{
+"question": "Does AI remove manual wiring and building?",
+"points": {
+"jZR8ctZu8RI-44": "lead",
+"KBOk_ePE9Fk-21": "adds"
+}
+},
+{
+"question": "How does the AI-driven GTM track compare?",
+"points": {
+"b5cY2WkqlXs-3": "lead",
+"b5cY2WkqlXs-4": "adds",
+"b5cY2WkqlXs-5": "adds"
+}
+},
+{
+"question": "What is the self-learning revenue engine?",
+"points": {
+"xJBMTwArrWg-73": "lead",
+"xJBMTwArrWg-74": "adds"
+}
+},
+{
+"question": "Are RevOps and GTM engineering merging?",
+"points": {
+"dvSdi86fa9A-37": "lead",
+"dvSdi86fa9A-36": "adds"
+}
+},
+{
+"question": "Will the role last and grow?",
+"points": {
+"pudUuhy5BgQ-47": "lead",
+"pudUuhy5BgQ-48": "adds",
+"pudUuhy5BgQ-49": "adds",
+"xJBMTwArrWg-3": "adds"
+}
+},
+{
+"question": "Who coined the GTM engineer title?",
+"points": {
+"xJBMTwArrWg-45": "lead",
+"V5-11": "adds",
+"dWLu_pxswo8-22": "adds",
+"xJBMTwArrWg-56": "adds"
+}
+},
+{
+"question": "How did Clay build the category?",
+"points": {
+"xJBMTwArrWg-46": "lead",
+"xJBMTwArrWg-2": "adds",
+"xJBMTwArrWg-54": "adds"
+}
+},
+{
+"question": "Why does creating a profession help Clay?",
+"points": {
+"xJBMTwArrWg-48": "lead",
+"xJBMTwArrWg-1": "adds",
+"xJBMTwArrWg-50": "adds",
+"xJBMTwArrWg-53": "adds"
+}
+},
+{
+"question": "Why did the new role emerge?",
+"points": {
+"xJBMTwArrWg-15": "lead",
+"xJBMTwArrWg-4": "adds",
+"xJBMTwArrWg-12": "adds",
+"xJBMTwArrWg-14": "adds",
+"xJBMTwArrWg-44": "adds",
+"xJBMTwArrWg-55": "adds"
+}
+},
+{
+"question": "How does Clay organise its GTM engineers?",
+"points": {
+"xJBMTwArrWg-62": "lead",
+"xJBMTwArrWg-63": "adds"
+}
+},
+{
+"question": "Should systems stay simple?",
+"points": {
+"3jIhI-joTMc-7": "lead",
+"JV1rc3lbUZ4-44": "adds",
+"3jIhI-joTMc-8": "adds",
+"3jIhI-joTMc-9": "adds"
+}
+},
+{
+"question": "Where should a build start?",
+"points": {
+"xJBMTwArrWg-68": "lead",
+"xJBMTwArrWg-10": "adds"
+}
+},
+{
+"question": "What are the steps of a campaign?",
+"points": {
+"JV1rc3lbUZ4-22": "lead",
+"JV1rc3lbUZ4-31": "adds",
+"JV1rc3lbUZ4-39": "adds"
+}
+},
+{
+"question": "What does Umar work on?",
+"points": {
+"JV1rc3lbUZ4-28": "lead",
+"JV1rc3lbUZ4-30": "adds"
+}
+},
+{
+"question": "What was the custom audit project?",
+"points": {
+"V6-89": "lead",
+"V6-88": "adds",
+"V6-90": "adds",
+"V6-91": "adds"
+}
+},
+{
+"question": "Which fuzzy things must people define?",
+"points": {
+"dvSdi86fa9A-62": "lead",
+"dvSdi86fa9A-63": "adds"
+}
+},
+{
+"question": "What layers make up the system architecture?",
+"points": {
+"orVVn-APQMI-1": "lead",
+"xJBMTwArrWg-70": "adds"
+}
+},
+{
+"question": "How does a builder design the workflow chain?",
+"points": {
+"qlQKWvuLSU0-34": "lead",
+"xJBMTwArrWg-69": "adds"
+}
+},
+{
+"question": "How central is CRM enrichment?",
+"points": {
+"orVVn-APQMI-2": "lead",
+"orVVn-APQMI-4": "adds"
+}
+},
+{
+"question": "Is Claude Code worth it versus Cursor?",
+"points": {
+"Vo9VUnzYqpw-23": "lead",
+"Vo9VUnzYqpw-22": "adds",
+"Vo9VUnzYqpw-76": "adds"
+}
+},
+{
+"question": "How does Apify charge?",
+"points": {
+"Ouq5ayjDmmI-43": "lead",
+"Ouq5ayjDmmI-11": "adds"
+}
+},
+{
+"question": "How to start on Apify cheaply?",
+"points": {
+"Ouq5ayjDmmI-8": "lead",
+"Ouq5ayjDmmI-44": "adds"
+}
+},
+{
+"question": "What do Clay plans cost and include?",
+"points": {
+"jEkDgA8hPmo-10": "lead",
+"hpp8e7NZsDY-61": "adds"
+}
+},
+{
+"question": "Why did Clay raise prices?",
+"points": {
+"CdHBkAhQHNc-1": "lead",
+"CdHBkAhQHNc-2": "adds"
+}
+},
+{
+"question": "Can Clay be cost-efficient?",
+"points": {
+"vguSh8vN00Y-49": "lead",
+"vguSh8vN00Y-35": "adds"
+}
+},
+{
+"question": "Do workflow runs consume credits?",
+"points": {
+"jZR8ctZu8RI-8": "lead",
+"jZR8ctZu8RI-43": "adds"
+}
+},
+{
+"question": "How to limit AI run costs?",
+"points": {
+"jEkDgA8hPmo-27": "lead",
+"jZR8ctZu8RI-80": "adds",
+"jEkDgA8hPmo-29": "adds"
+}
+},
+{
+"question": "How was the gift campaign sequenced?",
+"points": {
+"J4snZzT7HzY-74": "lead",
+"J4snZzT7HzY-90": "adds",
+"J4snZzT7HzY-94": "adds",
+"J4snZzT7HzY-96": "adds"
+}
+},
+{
+"question": "What results did the gift play bring?",
+"points": {
+"J4snZzT7HzY-75": "lead",
+"J4snZzT7HzY-76": "adds",
+"J4snZzT7HzY-77": "adds"
+}
+},
+{
+"question": "How did recipients react to the gift?",
+"points": {
+"J4snZzT7HzY-78": "lead",
+"J4snZzT7HzY-79": "adds"
+}
+},
+{
+"question": "What makes a gift land rather than bribe?",
+"points": {
+"J4snZzT7HzY-84": "lead",
+"J4snZzT7HzY-44": "adds",
+"J4snZzT7HzY-73": "adds"
+}
+},
+{
+"question": "Where should gifts be delivered?",
+"points": {
+"pGqypiAg7vE-53": "lead",
+"J4snZzT7HzY-87": "adds",
+"J4snZzT7HzY-98": "adds"
+}
+},
+{
+"question": "Are handwritten mail and direct mail worthwhile?",
+"points": {
+"RcTjoLcUtgw-43": "lead",
+"pGqypiAg7vE-49": "adds",
+"pGqypiAg7vE-50": "adds"
+}
+},
+{
+"question": "Can deliberately wrong mail work?",
+"points": {
+"pGqypiAg7vE-51": "lead",
+"pGqypiAg7vE-52": "adds"
+}
+},
+{
+"question": "Why did Lee join Deel?",
+"points": {
+"KGLfaDQWqKk-16": "lead",
+"KGLfaDQWqKk-20": "adds"
+}
+},
+{
+"question": "What does Deel offer?",
+"points": {
+"KGLfaDQWqKk-22": "lead",
+"KGLfaDQWqKk-23": "adds"
+}
+},
+{
+"question": "How fast did Zapmail grow?",
+"points": {
+"V10-7": "lead",
+"V10-8": "adds",
+"V10-6": "same"
+}
+},
+{
+"question": "How should a company stay close to users?",
+"points": {
+"V10-11": "lead",
+"V10-10": "adds",
+"V10-12": "adds",
+"V10-13": "adds",
+"V10-14": "adds",
+"V10-53": "same"
+}
+},
+{
+"question": "What did Clay first set out to do?",
+"points": {
+"xJBMTwArrWg-18": "lead",
+"xJBMTwArrWg-17": "adds"
+}
+},
+{
+"question": "Why did early Clay lack focus?",
+"points": {
+"xJBMTwArrWg-22": "lead",
+"xJBMTwArrWg-23": "adds",
+"xJBMTwArrWg-24": "adds"
+}
+},
+{
+"question": "How long before Clay took off?",
+"points": {
+"xJBMTwArrWg-25": "lead",
+"xJBMTwArrWg-26": "adds"
+}
+},
+{
+"question": "How did Clay narrow its focus?",
+"points": {
+"xJBMTwArrWg-32": "lead",
+"xJBMTwArrWg-28": "adds",
+"xJBMTwArrWg-29": "adds",
+"xJBMTwArrWg-31": "adds"
+}
+},
+{
+"question": "How fast has Clay's revenue grown?",
+"points": {
+"xJBMTwArrWg-34": "lead",
+"xJBMTwArrWg-33": "adds"
+}
+},
+{
+"question": "How small is Swan's team for its size?",
+"points": {
+"qlQKWvuLSU0-9": "lead",
+"qlQKWvuLSU0-10": "adds"
+}
+},
+{
+"question": "What ARR per employee does Swan target?",
+"points": {
+"qlQKWvuLSU0-1": "lead",
+"qlQKWvuLSU0-2": "adds"
+}
+},
+{
+"question": "How big would the old approach be?",
+"points": {
+"qlQKWvuLSU0-15": "lead",
+"qlQKWvuLSU0-13": "adds"
+}
+},
+{
+"question": "How fast did Deel grow?",
+"points": {
+"KGLfaDQWqKk-11": "lead",
+"KGLfaDQWqKk-12": "adds"
+}
+},
+{
+"question": "Does speed beat rivals?",
+"points": {
+"KGLfaDQWqKk-38": "lead",
+"KGLfaDQWqKk-1": "adds",
+"KGLfaDQWqKk-37": "adds"
+}
+},
+{
+"question": "How to keep speed while growing?",
+"points": {
+"KGLfaDQWqKk-61": "lead",
+"KGLfaDQWqKk-63": "adds"
+}
+},
+{
+"question": "Do known work and contacts land roles?",
+"points": {
+"V7-112": "lead",
+"V7-114": "adds",
+"JV1rc3lbUZ4-192": "adds"
+}
+},
+{
+"question": "How to prove skills when applying?",
+"points": {
+"dWLu_pxswo8-15": "lead",
+"dWLu_pxswo8-8": "adds",
+"dWLu_pxswo8-12": "adds",
+"dWLu_pxswo8-13": "adds",
+"JV1rc3lbUZ4-82": "adds"
+}
+},
+{
+"question": "Should job seekers post their work publicly?",
+"points": {
+"JV1rc3lbUZ4-199": "lead",
+"JV1rc3lbUZ4-200": "adds"
+}
+},
+{
+"question": "How to run a revealing interview?",
+"points": {
+"KGLfaDQWqKk-44": "lead",
+"KGLfaDQWqKk-43": "adds"
+}
+},
+{
+"question": "How fast is GTM engineer demand growing?",
+"points": {
+"dWLu_pxswo8-23": "lead",
+"dWLu_pxswo8-1": "adds",
+"dWLu_pxswo8-24": "adds",
+"xJBMTwArrWg-57": "adds",
+"xJBMTwArrWg-58": "adds"
+}
+},
+{
+"question": "Where to find GTM engineer openings?",
+"points": {
+"dWLu_pxswo8-10": "lead",
+"dWLu_pxswo8-9": "adds",
+"dWLu_pxswo8-11": "adds",
+"JV1rc3lbUZ4-132": "adds",
+"JV1rc3lbUZ4-133": "adds",
+"JV1rc3lbUZ4-139": "adds",
+"JV1rc3lbUZ4-140": "adds"
+}
+},
+{
+"question": "What do GTM engineers get paid?",
+"points": {
+"dWLu_pxswo8-53": "lead",
+"dWLu_pxswo8-25": "adds",
+"pudUuhy5BgQ-32": "adds",
+"pudUuhy5BgQ-37": "adds"
+}
+},
+{
+"question": "Is the GTM engineer role consistent across companies?",
+"points": {
+"xJBMTwArrWg-60": "lead",
+"xJBMTwArrWg-59": "adds",
+"xJBMTwArrWg-61": "adds"
+}
+},
+{
+"question": "How to guard GTM engineer role scope?",
+"points": {
+"dWLu_pxswo8-56": "lead",
+"dWLu_pxswo8-55": "adds"
+}
+},
+{
+"question": "How tough is the job market?",
+"points": {
+"eIO90LOus90-81": "lead",
+"eIO90LOus90-12": "adds",
+"eIO90LOus90-86": "adds"
+}
+},
+{
+"question": "Will companies still hire many people?",
+"points": {
+"eIO90LOus90-87": "lead",
+"eIO90LOus90-89": "adds"
+}
+},
+{
+"question": "How costly is keeping a wrong hire?",
+"points": {
+"KGLfaDQWqKk-41": "lead",
+"KGLfaDQWqKk-5": "adds"
+}
+},
+{
+"question": "Should the ICP be defined in one place?",
+"points": {
+"dvSdi86fa9A-17": "lead",
+"dvSdi86fa9A-16": "adds"
+}
+},
+{
+"question": "How to derive the ICP from evidence?",
+"points": {
+"3jIhI-joTMc-25": "lead",
+"dvSdi86fa9A-30": "adds",
+"dvSdi86fa9A-31": "adds",
+"dvSdi86fa9A-50": "adds",
+"3jIhI-joTMc-23": "adds",
+"3jIhI-joTMc-24": "adds",
+"3jIhI-joTMc-26": "adds",
+"3jIhI-joTMc-28": "adds"
+}
+},
+{
+"question": "What is the ICP relative to TAM?",
+"points": {
+"J04_XStLzP0-5": "lead",
+"hpp8e7NZsDY-39": "adds",
+"J04_XStLzP0-3": "adds",
+"J04_XStLzP0-4": "adds",
+"RcTjoLcUtgw-17": "adds"
+}
+},
+{
+"question": "How many fields should signup forms ask?",
+"points": {
+"3jIhI-joTMc-88": "lead",
+"3jIhI-joTMc-89": "adds",
+"3jIhI-joTMc-92": "adds"
+}
+},
+{
+"question": "When should inbound leads be routed?",
+"points": {
+"3jIhI-joTMc-91": "lead",
+"orVVn-APQMI-25": "adds"
+}
+},
+{
+"question": "What to say between big launches?",
+"points": {
+"V7-54": "lead",
+"V7-46": "adds",
+"V7-47": "adds",
+"V7-49": "adds",
+"V7-51": "adds",
+"V7-52": "adds"
+}
+},
+{
+"question": "How to announce many small features?",
+"points": {
+"pGqypiAg7vE-89": "lead",
+"V7-43": "adds"
+}
+},
+{
+"question": "Why replace traditional lead magnets?",
+"points": {
+"26YGlf4IxQE-6": "lead",
+"26YGlf4IxQE-7": "adds",
+"26YGlf4IxQE-8": "adds"
+}
+},
+{
+"question": "Are micro SaaS apps the lead magnet now?",
+"points": {
+"26YGlf4IxQE-1": "lead",
+"26YGlf4IxQE-4": "adds"
+}
+},
+{
+"question": "How much effort is a lead magnet app?",
+"points": {
+"26YGlf4IxQE-11": "lead",
+"26YGlf4IxQE-3": "adds",
+"26YGlf4IxQE-13": "adds"
+}
+},
+{
+"question": "Why does an app lead magnet convert?",
+"points": {
+"26YGlf4IxQE-20": "lead",
+"26YGlf4IxQE-19": "adds"
+}
+},
+{
+"question": "How to choose which app to build?",
+"points": {
+"26YGlf4IxQE-25": "lead",
+"26YGlf4IxQE-23": "adds",
+"26YGlf4IxQE-27": "adds"
+}
+},
+{
+"question": "What are the steps of the app play?",
+"points": {
+"26YGlf4IxQE-41": "lead",
+"26YGlf4IxQE-18": "adds"
+}
+},
+{
+"question": "How noisy are Apollo lists?",
+"points": {
+"J58": "lead",
+"J51": "adds"
+}
+},
+{
+"question": "What is Get Leads?",
+"points": {
+"J04_XStLzP0-13": "lead",
+"J52": "adds",
+"J57": "adds"
+}
+},
+{
+"question": "What does Get Leads cost?",
+"points": {
+"HTAf1pWvUcY-19": "lead",
+"J04_XStLzP0-15": "adds"
+}
+},
+{
+"question": "How to build lists with Claude and Get Leads?",
+"points": {
+"J04_XStLzP0-12": "lead",
+"HTAf1pWvUcY-20": "adds"
+}
+},
+{
+"question": "What does an example list prompt look like?",
+"points": {
+"J53": "lead",
+"J59": "adds"
+}
+},
+{
+"question": "Why start with Get Leads?",
+"points": {
+"J04_XStLzP0-20": "lead",
+"J04_XStLzP0-21": "adds"
+}
+},
+{
+"question": "Why combine several data tools?",
+"points": {
+"J04_XStLzP0-22": "lead",
+"rAnJtbvq6xo-23": "adds"
+}
+},
+{
+"question": "What order for the multi-tool stack?",
+"points": {
+"J04_XStLzP0-24": "lead",
+"WJhUygkLl_0-62": "adds"
+}
+},
+{
+"question": "How to confirm companies are the right type?",
+"points": {
+"fp5oFzSQUQQ-32": "lead",
+"V1-28": "adds",
+"J04_XStLzP0-28": "adds"
+}
+},
+{
+"question": "How to use Apollo's SIC/NAICS filter?",
+"points": {
+"V3-50": "lead",
+"V3-49": "adds",
+"V3-51": "adds"
+}
+},
+{
+"question": "How to use company lookalikes?",
+"points": {
+"BUG4J-NFA9A-24": "lead",
+"V3-54": "adds",
+"J04_XStLzP0-27": "adds",
+"53XfM3wM7HI-8": "adds",
+"BUG4J-NFA9A-25": "adds",
+"BUG4J-NFA9A-26": "adds"
+}
+},
+{
+"question": "How to use people lookalikes?",
+"points": {
+"V3-56": "lead",
+"V3-55": "adds"
+}
+},
+{
+"question": "Why does Ocean.io beat standard filtering?",
+"points": {
+"BUG4J-NFA9A-32": "lead",
+"BUG4J-NFA9A-30": "adds",
+"BUG4J-NFA9A-31": "adds"
+}
+},
+{
+"question": "How to handle broad keyword matches?",
+"points": {
+"V4-22": "lead",
+"V4-23": "adds"
+}
+},
+{
+"question": "How many job titles to select?",
+"points": {
+"hpp8e7NZsDY-46": "lead",
+"V4-34": "adds"
+}
+},
+{
+"question": "Which decision-maker titles to target?",
+"points": {
+"RcTjoLcUtgw-19": "lead",
+"V4-33": "adds",
+"Ouq5ayjDmmI-29": "adds"
+}
+},
+{
+"question": "Start narrow or broad?",
+"points": {
+"Ouq5ayjDmmI-30": "lead",
+"V4-36": "adds"
+}
+},
+{
+"question": "Decide list purpose before building?",
+"points": {
+"J04_XStLzP0-8": "lead",
+"WJhUygkLl_0-36": "adds"
+}
+},
+{
+"question": "How much does list quality matter?",
+"points": {
+"JNs9AKrjT28-5": "lead",
+"qw0xdTtzK1w-30": "adds",
+"fp5oFzSQUQQ-30": "adds"
+}
+},
+{
+"question": "How to organise list segments?",
+"points": {
+"_uvWsGqWxr0-4": "lead",
+"_uvWsGqWxr0-24": "adds"
+}
+},
+{
+"question": "Where to get local business leads?",
+"points": {
+"3jIhI-joTMc-61": "lead",
+"Ouq5ayjDmmI-15": "adds"
+}
+},
+{
+"question": "Why scrape Google Maps by zip code?",
+"points": {
+"Vo9VUnzYqpw-43": "lead",
+"V6-98": "adds"
+}
+},
+{
+"question": "How to scrape dealer websites?",
+"points": {
+"V6-99": "lead",
+"V6-100": "adds"
+}
+},
+{
+"question": "How to scrape LinkedIn profiles from URLs?",
+"points": {
+"Ouq5ayjDmmI-25": "lead",
+"Ouq5ayjDmmI-26": "adds"
+}
+},
+{
+"question": "How to use a LinkedIn search scraper?",
+"points": {
+"Ouq5ayjDmmI-27": "lead",
+"Ouq5ayjDmmI-28": "adds"
+}
+},
+{
+"question": "Which tool for LinkedIn-based sourcing?",
+"points": {
+"3jIhI-joTMc-60": "lead",
+"3jIhI-joTMc-59": "adds",
+"fp5oFzSQUQQ-31": "adds"
+}
+},
+{
+"question": "How to search in Instantly SuperSearch?",
+"points": {
+"iZn-AXStCB0-15": "lead",
+"h8u840Wm-BI-34": "adds"
+}
+},
+{
+"question": "Store leads to avoid buying twice?",
+"points": {
+"rAnJtbvq6xo-24": "lead",
+"Vo9VUnzYqpw-68": "adds"
+}
+},
+{
+"question": "Why does low sourcing miss goal?",
+"points": {
+"V8-16": "lead",
+"V8-12": "adds"
+}
+},
+{
+"question": "How to set daily sourcing targets?",
+"points": {
+"V8-20": "lead",
+"V8-19": "adds",
+"V8-21": "adds"
+}
+},
+{
+"question": "How to keep sourcing steady?",
+"points": {
+"V8-18": "lead",
+"V8-23": "adds"
+}
+},
+{
+"question": "How did the sourcing poll turn out?",
+"points": {
+"V8-35": "lead",
+"V8-34": "adds"
+}
+},
+{
+"question": "What is the human's role with agents?",
+"points": {
+"SIXvzGXWwPk-48": "lead",
+"SIXvzGXWwPk-4": "adds",
+"qlQKWvuLSU0-5": "adds"
+}
+},
+{
+"question": "What skill does managing agents need?",
+"points": {
+"SIXvzGXWwPk-5": "lead",
+"SIXvzGXWwPk-63": "adds",
+"SIXvzGXWwPk-65": "adds"
+}
+},
+{
+"question": "How are agents like human teams?",
+"points": {
+"SIXvzGXWwPk-69": "lead",
+"SIXvzGXWwPk-70": "adds",
+"SIXvzGXWwPk-72": "adds"
+}
+},
+{
+"question": "How many agents per person?",
+"points": {
+"SIXvzGXWwPk-71": "lead",
+"SIXvzGXWwPk-6": "adds",
+"SIXvzGXWwPk-60": "adds",
+"SIXvzGXWwPk-67": "adds"
+}
+},
+{
+"question": "What must an agent know up front?",
+"points": {
+"b5cY2WkqlXs-41": "lead",
+"b5cY2WkqlXs-38": "adds"
+}
+},
+{
+"question": "What does Cargo's system do itself?",
+"points": {
+"b5cY2WkqlXs-37": "lead",
+"b5cY2WkqlXs-36": "adds"
+}
+},
+{
+"question": "Where does the reasoning agent sit?",
+"points": {
+"vguSh8vN00Y-45": "lead",
+"vguSh8vN00Y-46": "adds"
+}
+},
+{
+"question": "Where should a human review?",
+"points": {
+"qlQKWvuLSU0-47": "lead",
+"qlQKWvuLSU0-46": "adds"
+}
+},
+{
+"question": "How to work while agents run?",
+"points": {
+"jZR8ctZu8RI-38": "lead",
+"jZR8ctZu8RI-71": "adds",
+"jZR8ctZu8RI-72": "adds"
+}
+},
+{
+"question": "How to show work to managers?",
+"points": {
+"pGqypiAg7vE-81": "lead",
+"pGqypiAg7vE-83": "adds"
+}
+},
+{
+"question": "Why follow trends on X?",
+"points": {
+"V6-45": "lead",
+"V6-44": "adds",
+"V6-161": "adds"
+}
+},
+{
+"question": "How to monitor competitors with tools?",
+"points": {
+"pGqypiAg7vE-59": "lead",
+"V6-47": "adds",
+"Ouq5ayjDmmI-5": "adds",
+"pGqypiAg7vE-44": "adds"
+}
+},
+{
+"question": "Why narrow the target instead of going broad?",
+"points": {
+"V7-28": "lead",
+"J60": "adds",
+"h8u840Wm-BI-32": "adds",
+"J04_XStLzP0-7": "adds",
+"JNs9AKrjT28-6": "adds",
+"WJhUygkLl_0-33": "adds",
+"V7-30": "adds"
+}
+},
+{
+"question": "Do smaller lists get more replies?",
+"points": {
+"h8u840Wm-BI-31": "lead",
+"h8u840Wm-BI-30": "adds"
+}
+},
+{
+"question": "Do relevance and offer beat mass sending?",
+"points": {
+"V10-57": "lead",
+"V10-52": "adds",
+"V10-58": "adds"
+}
+},
+{
+"question": "How to map and split the market first?",
+"points": {
+"BGGD08Hponc-6": "lead",
+"J61": "adds",
+"hpp8e7NZsDY-37": "adds",
+"JV1rc3lbUZ4-24": "adds"
+}
+},
+{
+"question": "What counts as a segment?",
+"points": {
+"J04_XStLzP0-6": "lead",
+"J62": "adds"
+}
+},
+{
+"question": "Which segment to target first?",
+"points": {
+"WJhUygkLl_0-35": "lead",
+"WJhUygkLl_0-34": "adds",
+"BGGD08Hponc-7": "adds"
+}
+},
+{
+"question": "How should messaging differ by role or persona?",
+"points": {
+"_uvWsGqWxr0-48": "lead",
+"XKXKCbAcsnA-10": "adds",
+"_uvWsGqWxr0-23": "adds",
+"_uvWsGqWxr0-49": "adds",
+"_uvWsGqWxr0-50": "adds"
+}
+},
+{
+"question": "Which buyers suit Daniel's service?",
+"points": {
+"V4-18": "lead",
+"V4-17": "adds",
+"V4-21": "adds",
+"V4-26": "adds",
+"V4-31": "adds"
+}
+},
+{
+"question": "How to build the Graphed search dashboard?",
+"points": {
+"V5-41": "lead",
+"V5-39": "adds",
+"V5-40": "adds"
+}
+},
+{
+"question": "How to get optimisation advice from Claude Code?",
+"points": {
+"V5-42": "lead",
+"V5-43": "adds"
+}
+},
+{
+"question": "How to keep improving published versus content?",
+"points": {
+"V5-44": "lead",
+"V5-38": "adds"
+}
+},
+{
+"question": "Fund work that attribution cannot prove?",
+"points": {
+"pGqypiAg7vE-20": "lead",
+"pGqypiAg7vE-11": "adds",
+"pGqypiAg7vE-18": "adds",
+"pGqypiAg7vE-23": "adds",
+"pGqypiAg7vE-24": "adds",
+"pGqypiAg7vE-25": "adds",
+"pGqypiAg7vE-26": "adds",
+"pGqypiAg7vE-74": "adds"
+}
+},
+{
+"question": "How to attribute results that arrive later?",
+"points": {
+"BGGD08Hponc-33": "lead",
+"pGqypiAg7vE-75": "adds",
+"pGqypiAg7vE-76": "adds"
+}
+},
+{
+"question": "Which metrics show whether things work?",
+"points": {
+"pGqypiAg7vE-16": "lead",
+"pGqypiAg7vE-15": "adds",
+"pGqypiAg7vE-17": "adds"
+}
+},
+{
+"question": "What goals should marketing set?",
+"points": {
+"pGqypiAg7vE-7": "lead",
+"pGqypiAg7vE-9": "adds",
+"pGqypiAg7vE-10": "adds",
+"pGqypiAg7vE-12": "adds"
+}
+},
+{
+"question": "How to start annual marketing planning?",
+"points": {
+"pGqypiAg7vE-1": "lead",
+"pGqypiAg7vE-2": "adds"
+}
+},
+{
+"question": "Strategy thinking before tactics and numbers?",
+"points": {
+"pGqypiAg7vE-4": "lead",
+"pGqypiAg7vE-77": "adds"
+}
+},
+{
+"question": "How much process and framework should leaders impose?",
+"points": {
+"pGqypiAg7vE-5": "lead",
+"pGqypiAg7vE-19": "adds",
+"pGqypiAg7vE-14": "adds"
+}
+},
+{
+"question": "Should managers be hands-on experts?",
+"points": {
+"pGqypiAg7vE-63": "lead",
+"pGqypiAg7vE-64": "adds",
+"pGqypiAg7vE-66": "adds",
+"pGqypiAg7vE-67": "adds",
+"pGqypiAg7vE-68": "adds"
+}
+},
+{
+"question": "What should a meeting invite say?",
+"points": {
+"_uvWsGqWxr0-70": "lead",
+"_uvWsGqWxr0-68": "adds",
+"_uvWsGqWxr0-71": "adds"
+}
+},
+{
+"question": "What speeds up writing invites?",
+"points": {
+"_uvWsGqWxr0-72": "lead",
+"_uvWsGqWxr0-69": "adds",
+"_uvWsGqWxr0-74": "adds"
+}
+},
+{
+"question": "Will M&A activity grow?",
+"points": {
+"eIO90LOus90-1": "lead",
+"eIO90LOus90-22": "adds",
+"eIO90LOus90-23": "adds",
+"eIO90LOus90-24": "adds"
+}
+},
+{
+"question": "Will founders accept lower-value deals now?",
+"points": {
+"eIO90LOus90-35": "lead",
+"eIO90LOus90-27": "adds",
+"eIO90LOus90-39": "adds"
+}
+},
+{
+"question": "What multiple will SaaS companies sell for?",
+"points": {
+"eIO90LOus90-28": "lead",
+"eIO90LOus90-32": "adds"
+}
+},
+{
+"question": "What deal structures are emerging?",
+"points": {
+"eIO90LOus90-37": "lead",
+"eIO90LOus90-25": "adds"
+}
+},
+{
+"question": "Sales-led or product-led motion at Deel?",
+"points": {
+"KGLfaDQWqKk-31": "lead",
+"KGLfaDQWqKk-29": "adds",
+"KGLfaDQWqKk-32": "adds"
+}
+},
+{
+"question": "What does moving upmarket require?",
+"points": {
+"KGLfaDQWqKk-30": "lead",
+"KGLfaDQWqKk-34": "adds"
+}
+},
+{
+"question": "How to quote price when asked early?",
+"points": {
+"CFchTAjnMSQ-64": "lead",
+"CFchTAjnMSQ-63": "adds"
+}
+},
+{
+"question": "How to handle an existing competitor contract?",
+"points": {
+"CFchTAjnMSQ-67": "lead",
+"CFchTAjnMSQ-68": "adds",
+"CFchTAjnMSQ-70": "adds",
+"CFchTAjnMSQ-71": "adds"
+}
+},
+{
+"question": "How to reply to objections by email?",
+"points": {
+"_uvWsGqWxr0-55": "lead",
+"_uvWsGqWxr0-56": "adds",
+"_uvWsGqWxr0-57": "adds",
+"_uvWsGqWxr0-58": "adds",
+"_uvWsGqWxr0-59": "adds",
+"_uvWsGqWxr0-60": "adds"
+}
+},
+{
+"question": "how much does the offer matter in cold email?",
+"points": {
+"fp5oFzSQUQQ-1": "lead",
+"J107": "adds",
+"J108": "adds",
+"3jIhI-joTMc-82": "adds",
+"WJhUygkLl_0-15": "adds",
+"BGGD08Hponc-25": "adds",
+"J105": "adds"
+}
+},
+{
+"question": "what does the pain research step return?",
+"points": {
+"J111": "lead",
+"J104": "adds",
+"J106": "adds"
+}
+},
+{
+"question": "which pain should the offer target?",
+"points": {
+"J110": "lead",
+"J113": "adds"
+}
+},
+{
+"question": "what guarantee does Daniel's agency give?",
+"points": {
+"V4-48": "lead",
+"V4-49": "adds"
+}
+},
+{
+"question": "is asking for a call an offer?",
+"points": {
+"fp5oFzSQUQQ-17": "lead",
+"h8u840Wm-BI-44": "adds"
+}
+},
+{
+"question": "should the offer state results, not service?",
+"points": {
+"hpp8e7NZsDY-74": "lead",
+"hpp8e7NZsDY-79": "adds",
+"hpp8e7NZsDY-87": "adds"
+}
+},
+{
+"question": "what parts must an offer contain?",
+"points": {
+"hpp8e7NZsDY-75": "lead",
+"hpp8e7NZsDY-73": "adds"
+}
+},
+{
+"question": "how to use Hormozi's value equation?",
+"points": {
+"hpp8e7NZsDY-82": "lead",
+"hpp8e7NZsDY-100": "adds",
+"fp5oFzSQUQQ-21": "adds"
+}
+},
+{
+"question": "how to raise perceived likelihood?",
+"points": {
+"hpp8e7NZsDY-83": "lead",
+"hpp8e7NZsDY-84": "adds"
+}
+},
+{
+"question": "should promises be backed by proof?",
+"points": {
+"hpp8e7NZsDY-77": "lead",
+"fp5oFzSQUQQ-24": "adds"
+}
+},
+{
+"question": "how to score and fix an offer?",
+"points": {
+"hpp8e7NZsDY-91": "lead",
+"hpp8e7NZsDY-93": "adds"
+}
+},
+{
+"question": "why do familiar offers get no replies?",
+"points": {
+"BUG4J-NFA9A-14": "lead",
+"BUG4J-NFA9A-16": "adds",
+"WJhUygkLl_0-13": "adds"
+}
+},
+{
+"question": "how to stand out in crowded markets?",
+"points": {
+"BUG4J-NFA9A-15": "lead",
+"WJhUygkLl_0-20": "adds"
+}
+},
+{
+"question": "should the offer fit the prospect's pain?",
+"points": {
+"XKXKCbAcsnA-18": "lead",
+"iZn-AXStCB0-33": "adds",
+"fp5oFzSQUQQ-23": "adds"
+}
+},
+{
+"question": "give value before asking?",
+"points": {
+"JNs9AKrjT28-26": "lead",
+"JNs9AKrjT28-21": "adds",
+"JNs9AKrjT28-22": "adds"
+}
+},
+{
+"question": "give part of the service free?",
+"points": {
+"h8u840Wm-BI-42": "lead",
+"BUG4J-NFA9A-19": "adds",
+"BUG4J-NFA9A-20": "adds"
+}
+},
+{
+"question": "lead cold traffic with a front-end offer?",
+"points": {
+"hpp8e7NZsDY-86": "lead",
+"WJhUygkLl_0-21": "adds",
+"XKXKCbAcsnA-7": "adds"
+}
+},
+{
+"question": "what makes a good lead magnet?",
+"points": {
+"JNs9AKrjT28-24": "lead",
+"JNs9AKrjT28-23": "adds",
+"JNs9AKrjT28-25": "adds"
+}
+},
+{
+"question": "what happens after the front-end offer?",
+"points": {
+"XKXKCbAcsnA-8": "lead",
+"BUG4J-NFA9A-21": "adds"
+}
+},
+{
+"question": "who gets the free thing, and when?",
+"points": {
+"BUG4J-NFA9A-18": "lead",
+"BUG4J-NFA9A-22": "adds"
+}
+},
+{
+"question": "when is a free offer worth it?",
+"points": {
+"WJhUygkLl_0-25": "lead",
+"WJhUygkLl_0-29": "adds",
+"WJhUygkLl_0-32": "adds"
+}
+},
+{
+"question": "how to judge whether free offers pay?",
+"points": {
+"WJhUygkLl_0-27": "lead",
+"WJhUygkLl_0-28": "adds"
+}
+},
+{
+"question": "change the approach for tier 1 leads?",
+"points": {
+"KBOk_ePE9Fk-29": "lead",
+"KBOk_ePE9Fk-28": "adds"
+}
+},
+{
+"question": "should you test several offers and messages?",
+"points": {
+"BGGD08Hponc-1": "lead",
+"J11": "adds",
+"J14": "adds",
+"J17": "adds",
+"JV1rc3lbUZ4-23": "adds",
+"JV1rc3lbUZ4-25": "adds",
+"WJhUygkLl_0-80": "adds",
+"BGGD08Hponc-17": "adds"
+}
+},
+{
+"question": "how many sends to judge an offer?",
+"points": {
+"J15": "lead",
+"J12": "adds",
+"JNs9AKrjT28-31": "adds"
+}
+},
+{
+"question": "what to do after finding winners?",
+"points": {
+"BGGD08Hponc-20": "lead",
+"J16": "adds",
+"RcTjoLcUtgw-40": "adds"
+}
+},
+{
+"question": "change one variable per test?",
+"points": {
+"JNs9AKrjT28-32": "lead",
+"BGGD08Hponc-18": "adds"
+}
+},
+{
+"question": "why measure outbound at all?",
+"points": {
+"V8-7": "lead",
+"V8-90": "adds",
+"BGGD08Hponc-29": "adds"
+}
+},
+{
+"question": "which metric to start measuring first?",
+"points": {
+"V8-8": "lead",
+"V8-9": "adds"
+}
+},
+{
+"question": "are metric definitions standard?",
+"points": {
+"V8-31": "lead",
+"V8-29": "same"
+}
+},
+{
+"question": "where do records get lost before outreach?",
+"points": {
+"V8-46": "lead",
+"V8-44": "adds",
+"V8-45": "adds"
+}
+},
+{
+"question": "how to handle CRM export blockers?",
+"points": {
+"V8-39": "lead",
+"V8-40": "adds",
+"V8-47": "adds"
+}
+},
+{
+"question": "who goes into CRM, and when qualified?",
+"points": {
+"V8-48": "lead",
+"V8-49": "adds",
+"V8-50": "adds"
+}
+},
+{
+"question": "how to tag connects and replies accurately?",
+"points": {
+"V8-74": "lead",
+"V8-81": "adds"
+}
+},
+{
+"question": "which conversion metrics to track?",
+"points": {
+"v3DIZLYgGrE-32": "lead",
+"BGGD08Hponc-32": "adds"
+}
+},
+{
+"question": "Why does logic spread across tools fail?",
+"points": {
+"dvSdi86fa9A-14": "lead",
+"V9-9": "adds",
+"V9-10": "adds",
+"V9-11": "adds",
+"dvSdi86fa9A-15": "adds"
+}
+},
+{
+"question": "Should system parts be modular and swappable?",
+"points": {
+"V9-23": "lead",
+"V9-3": "adds",
+"V9-35": "adds"
+}
+},
+{
+"question": "Should outbound run as a state machine?",
+"points": {
+"V9-4": "lead",
+"V9-15": "adds",
+"V9-17": "adds"
+}
+},
+{
+"question": "What happens to a record that fails?",
+"points": {
+"V9-16": "lead",
+"V9-12": "adds",
+"V9-36": "adds"
+}
+},
+{
+"question": "Is every record's status visible and explainable?",
+"points": {
+"V9-34": "lead",
+"V9-33": "adds"
+}
+},
+{
+"question": "How did his earlier no-code setup fare?",
+"points": {
+"V9-14": "lead",
+"V9-13": "adds"
+}
+},
+{
+"question": "How to test and ship changes?",
+"points": {
+"V9-51": "lead",
+"V9-8": "adds",
+"V9-38": "adds"
+}
+},
+{
+"question": "Why keep GTM versioned in code?",
+"points": {
+"b5cY2WkqlXs-22": "lead",
+"V9-39": "adds"
+}
+},
+{
+"question": "Where should GTM logic live?",
+"points": {
+"dvSdi86fa9A-5": "lead",
+"dvSdi86fa9A-19": "adds",
+"dvSdi86fa9A-23": "adds",
+"dvSdi86fa9A-60": "adds",
+"dvSdi86fa9A-61": "adds"
+}
+},
+{
+"question": "Is GTM moving to shared, standard systems?",
+"points": {
+"dvSdi86fa9A-51": "lead",
+"dvSdi86fa9A-52": "adds",
+"qlQKWvuLSU0-70": "adds"
+}
+},
+{
+"question": "Where to start: define what good is?",
+"points": {
+"dvSdi86fa9A-22": "lead",
+"dvSdi86fa9A-59": "adds"
+}
+},
+{
+"question": "How is each step evaluated?",
+"points": {
+"V9-53": "lead",
+"V9-52": "adds"
+}
+},
+{
+"question": "Why declarative files over imperative agent calls?",
+"points": {
+"b5cY2WkqlXs-20": "lead",
+"b5cY2WkqlXs-8": "adds"
+}
+},
+{
+"question": "What goes in the agent-readable repo?",
+"points": {
+"b5cY2WkqlXs-25": "lead",
+"b5cY2WkqlXs-18": "adds",
+"b5cY2WkqlXs-19": "adds"
+}
+},
+{
+"question": "How are Cargo cookbooks installed and used?",
+"points": {
+"b5cY2WkqlXs-29": "lead",
+"b5cY2WkqlXs-31": "adds"
+}
+},
+{
+"question": "Which database holds lead data?",
+"points": {
+"Vo9VUnzYqpw-10": "lead",
+"Vo9VUnzYqpw-28": "adds",
+"Vo9VUnzYqpw-33": "adds",
+"CdHBkAhQHNc-8": "adds",
+"RcTjoLcUtgw-8": "adds"
+}
+},
+{
+"question": "Plan and map before building?",
+"points": {
+"JV1rc3lbUZ4-170": "lead",
+"V9-18": "adds"
+}
+},
+{
+"question": "What are the parts of automated outbound?",
+"points": {
+"RcTjoLcUtgw-7": "lead",
+"3jIhI-joTMc-69": "adds",
+"jEkDgA8hPmo-7": "adds",
+"RcTjoLcUtgw-1": "adds"
+}
+},
+{
+"question": "How to scale winning campaigns?",
+"points": {
+"BGGD08Hponc-28": "lead",
+"BGGD08Hponc-2": "adds"
+}
+},
+{
+"question": "How much should a human stay involved?",
+"points": {
+"3jIhI-joTMc-68": "lead",
+"3jIhI-joTMc-84": "adds",
+"3jIhI-joTMc-87": "adds"
+}
+},
+{
+"question": "How were Snowflake's CMO videos distributed?",
+"points": {
+"J4snZzT7HzY-24": "lead",
+"J4snZzT7HzY-25": "adds"
+}
+},
+{
+"question": "How to warm accounts with air cover?",
+"points": {
+"J4snZzT7HzY-88": "lead",
+"J4snZzT7HzY-45": "adds"
+}
+},
+{
+"question": "Is bidding on paid search worthwhile?",
+"points": {
+"pGqypiAg7vE-27": "lead",
+"pGqypiAg7vE-28": "adds",
+"pGqypiAg7vE-29": "adds"
+}
+},
+{
+"question": "How to research pains in unfamiliar markets?",
+"points": {
+"J78": "lead",
+"J69": "adds",
+"J73": "adds",
+"J79": "adds",
+"J85": "adds"
+}
+},
+{
+"question": "What does Reddit mining step 1 return?",
+"points": {
+"J70": "lead",
+"J74": "same",
+"J80": "same"
+}
+},
+{
+"question": "What does Reddit mining step 2 return?",
+"points": {
+"J71": "lead",
+"J75": "same"
+}
+},
+{
+"question": "What example pains came back?",
+"points": {
+"J82": "lead",
+"J72": "adds",
+"J81": "adds",
+"J83": "adds"
+}
+},
+{
+"question": "What should messaging be built on?",
+"points": {
+"v3DIZLYgGrE-55": "lead",
+"J76": "adds",
+"eIO90LOus90-57": "adds",
+"v3DIZLYgGrE-57": "adds",
+"v3DIZLYgGrE-59": "adds",
+"v3DIZLYgGrE-60": "adds"
+}
+},
+{
+"question": "What limits strong lists from converting?",
+"points": {
+"V3-8": "lead",
+"V3-95": "adds"
+}
+},
+{
+"question": "What trigger-based AI email looks good?",
+"points": {
+"V2-28": "lead",
+"V2-20": "adds"
+}
+},
+{
+"question": "How to write an AI icebreaker?",
+"points": {
+"V3-63": "lead",
+"V3-66": "adds",
+"V3-67": "adds"
+}
+},
+{
+"question": "How to add name variables to emails?",
+"points": {
+"CdHBkAhQHNc-40": "lead",
+"V3-73": "adds"
+}
+},
+{
+"question": "How to generate AI emails in Instantly?",
+"points": {
+"h8u840Wm-BI-37": "lead",
+"iZn-AXStCB0-19": "adds",
+"iZn-AXStCB0-20": "adds"
+}
+},
+{
+"question": "How to prompt AI for relevant lines?",
+"points": {
+"h8u840Wm-BI-38": "lead",
+"h8u840Wm-BI-39": "adds",
+"iZn-AXStCB0-22": "adds",
+"iZn-AXStCB0-24": "adds"
+}
+},
+{
+"question": "What does the idea-generating prompt produce?",
+"points": {
+"iZn-AXStCB0-23": "lead",
+"iZn-AXStCB0-25": "adds"
+}
+},
+{
+"question": "How much of the email is variable?",
+"points": {
+"3jIhI-joTMc-74": "lead",
+"V6-84": "adds",
+"RcTjoLcUtgw-15": "adds"
+}
+},
+{
+"question": "How to tailor one-pagers per account?",
+"points": {
+"V7-110": "lead",
+"V7-109": "adds"
+}
+},
+{
+"question": "Who records personalised video intros?",
+"points": {
+"J4snZzT7HzY-20": "lead",
+"J4snZzT7HzY-9": "adds"
+}
+},
+{
+"question": "How to add client proof lines in Clay?",
+"points": {
+"hpp8e7NZsDY-56": "lead",
+"hpp8e7NZsDY-70": "adds",
+"hpp8e7NZsDY-72": "adds"
+}
+},
+{
+"question": "Does generic blasting still work?",
+"points": {
+"JV1rc3lbUZ4-54": "lead",
+"JV1rc3lbUZ4-32": "adds"
+}
+},
+{
+"question": "Does AI-written personalisation still work?",
+"points": {
+"XKXKCbAcsnA-19": "lead",
+"BUG4J-NFA9A-4": "adds",
+"26YGlf4IxQE-10": "adds",
+"BGGD08Hponc-24": "adds"
+}
+},
+{
+"question": "What has AI changed about personalisation scale?",
+"points": {
+"iZn-AXStCB0-10": "lead",
+"BUG4J-NFA9A-3": "adds"
+}
+},
+{
+"question": "Does relevance beat personal details?",
+"points": {
+"iZn-AXStCB0-26": "lead",
+"WJhUygkLl_0-98": "adds",
+"pGqypiAg7vE-46": "adds",
+"WJhUygkLl_0-97": "adds"
+}
+},
+{
+"question": "Do elaborate personalisation frameworks work?",
+"points": {
+"_uvWsGqWxr0-17": "lead",
+"_uvWsGqWxr0-19": "adds"
+}
+},
+{
+"question": "Should offer and proof match each lead?",
+"points": {
+"RcTjoLcUtgw-35": "lead",
+"fp5oFzSQUQQ-33": "adds"
+}
+},
+{
+"question": "Can visuals show effort to prospects?",
+"points": {
+"JV1rc3lbUZ4-130": "lead",
+"JV1rc3lbUZ4-129": "adds"
+}
+},
+{
+"question": "How did Navattic's positioning focus shift?",
+"points": {
+"V7-23": "lead",
+"V7-21": "adds",
+"V7-22": "adds"
+}
+},
+{
+"question": "Is good positioning easy to do?",
+"points": {
+"V7-27": "lead",
+"V7-26": "adds"
+}
+},
+{
+"question": "How did Freckle position against Clay?",
+"points": {
+"V7-35": "lead",
+"V7-34": "adds"
+}
+},
+{
+"question": "How does positioning change as companies grow?",
+"points": {
+"V7-39": "lead",
+"V7-38": "adds",
+"V7-40": "adds"
+}
+},
+{
+"question": "Is an AI story necessary?",
+"points": {
+"eIO90LOus90-10": "lead",
+"eIO90LOus90-2": "adds",
+"eIO90LOus90-3": "adds"
+}
+},
+{
+"question": "How to plan product marketing goals?",
+"points": {
+"V7-66": "lead",
+"V7-67": "adds",
+"V7-68": "adds",
+"V7-71": "adds"
+}
+},
+{
+"question": "How to tie enablement to company results?",
+"points": {
+"V7-69": "lead",
+"V7-70": "adds"
+}
+},
+{
+"question": "How to track sales asset use?",
+"points": {
+"V7-77": "lead",
+"V7-76": "adds",
+"V7-78": "adds",
+"V7-79": "adds",
+"V7-80": "adds",
+"V7-83": "adds"
+}
+},
+{
+"question": "How much collateral to change at once?",
+"points": {
+"V7-82": "lead",
+"V7-81": "adds"
+}
+},
+{
+"question": "How important is product marketing?",
+"points": {
+"V7-2": "lead",
+"V7-1": "adds"
+}
+},
+{
+"question": "What does product marketing own?",
+"points": {
+"V7-16": "lead",
+"V7-19": "adds"
+}
+},
+{
+"question": "Should product marketing or brand own positioning?",
+"points": {
+"V7-86": "lead",
+"V7-85": "adds",
+"V7-87": "adds",
+"V7-88": "adds"
+}
+},
+{
+"question": "Is product marketing just taking asset orders?",
+"points": {
+"V7-45": "lead",
+"V7-18": "adds",
+"V7-44": "adds",
+"V7-61": "adds"
+}
+},
+{
+"question": "Is a product marketing charter worthwhile?",
+"points": {
+"V7-56": "lead",
+"V7-55": "adds",
+"V7-63": "adds",
+"V7-64": "adds"
+}
+},
+{
+"question": "What to do first in a new role?",
+"points": {
+"V7-58": "lead",
+"V7-57": "adds",
+"V7-62": "adds"
+}
+},
+{
+"question": "How to get ahead of sales requests?",
+"points": {
+"V7-59": "lead",
+"V7-60": "adds"
+}
+},
+{
+"question": "How does product marketing get close to sales?",
+"points": {
+"V7-93": "lead",
+"V7-94": "adds"
+}
+},
+{
+"question": "What replaces one-pagers?",
+"points": {
+"V7-100": "lead",
+"V7-20": "adds",
+"V7-99": "adds",
+"V7-101": "adds",
+"V7-102": "adds"
+}
+},
+{
+"question": "Web page or file for sales content?",
+"points": {
+"V7-106": "lead",
+"V7-105": "adds",
+"V7-107": "adds"
+}
+},
+{
+"question": "How to handle requests for unread one-pagers?",
+"points": {
+"V7-104": "lead",
+"V7-103": "adds"
+}
+},
+{
+"question": "Who gets self-serve versus forward deployed help?",
+"points": {
+"qlQKWvuLSU0-22": "lead",
+"qlQKWvuLSU0-21": "adds",
+"qlQKWvuLSU0-27": "adds"
+}
+},
+{
+"question": "Should AI products guide users like an FDE?",
+"points": {
+"qlQKWvuLSU0-29": "lead",
+"qlQKWvuLSU0-28": "adds"
+}
+},
+{
+"question": "How have AI models changed onboarding?",
+"points": {
+"qlQKWvuLSU0-32": "lead",
+"qlQKWvuLSU0-31": "adds"
+}
+},
+{
+"question": "How to build human rapport with prospects?",
+"points": {
+"CFchTAjnMSQ-15": "lead",
+"J4snZzT7HzY-43": "adds",
+"CFchTAjnMSQ-14": "adds",
+"CFchTAjnMSQ-17": "adds",
+"CFchTAjnMSQ-55": "adds"
+}
+},
+{
+"question": "How to give prospects value beyond product?",
+"points": {
+"CFchTAjnMSQ-92": "lead",
+"CFchTAjnMSQ-91": "adds",
+"CFchTAjnMSQ-93": "adds"
+}
+},
+{
+"question": "What wins a relationship-led account over time?",
+"points": {
+"J4snZzT7HzY-52": "lead",
+"J4snZzT7HzY-34": "adds",
+"CFchTAjnMSQ-94": "adds"
+}
+},
+{
+"question": "Do warm non-hand-raisers come forward unprompted?",
+"points": {
+"vguSh8vN00Y-67": "lead",
+"vguSh8vN00Y-69": "adds"
+}
+},
+{
+"question": "How do remote teams build rapport?",
+"points": {
+"KGLfaDQWqKk-26": "lead",
+"KGLfaDQWqKk-25": "adds",
+"KGLfaDQWqKk-28": "adds"
+}
+},
+{
+"question": "How to make AI SEO content good?",
+"points": {
+"V5-37": "lead",
+"V5-17": "adds",
+"V5-19": "adds"
+}
+},
+{
+"question": "How to align sales on ABM plays?",
+"points": {
+"J4snZzT7HzY-6": "lead",
+"J4snZzT7HzY-19": "adds",
+"J4snZzT7HzY-31": "adds",
+"J4snZzT7HzY-56": "adds",
+"J4snZzT7HzY-72": "adds"
+}
+},
+{
+"question": "How to answer technical questions during calls?",
+"points": {
+"V6-32": "lead",
+"V6-39": "adds",
+"V6-41": "adds"
+}
+},
+{
+"question": "How to build a live customer deck?",
+"points": {
+"V6-38": "lead",
+"V6-59": "adds"
+}
+},
+{
+"question": "How to automate post-call follow-up?",
+"points": {
+"qlQKWvuLSU0-48": "lead",
+"V6-63": "adds",
+"SIXvzGXWwPk-74": "adds",
+"qlQKWvuLSU0-49": "adds"
+}
+},
+{
+"question": "How to automate pre-meeting prep?",
+"points": {
+"3jIhI-joTMc-93": "lead",
+"3jIhI-joTMc-94": "adds",
+"jZR8ctZu8RI-15": "adds",
+"jZR8ctZu8RI-64": "adds"
+}
+},
+{
+"question": "How to automate proposal drafting?",
+"points": {
+"3jIhI-joTMc-98": "lead",
+"3jIhI-joTMc-97": "adds"
+}
+},
+{
+"question": "How to scale best practices to reps?",
+"points": {
+"jZR8ctZu8RI-59": "lead",
+"jZR8ctZu8RI-60": "adds",
+"jZR8ctZu8RI-77": "adds"
+}
+},
+{
+"question": "How to train sellers on new plays?",
+"points": {
+"oLlOx0lanhk-19": "lead",
+"oLlOx0lanhk-18": "adds"
+}
+},
+{
+"question": "What does a five-star sales experience include?",
+"points": {
+"KGLfaDQWqKk-45": "lead",
+"KGLfaDQWqKk-48": "adds",
+"KGLfaDQWqKk-49": "adds"
+}
+},
+{
+"question": "What features does Apollo offer?",
+"points": {
+"V3-3": "lead",
+"V3-1": "adds"
+}
+},
+{
+"question": "What does Apollo cost?",
+"points": {
+"V3-5": "lead",
+"V3-6": "adds"
+}
+},
+{
+"question": "Is Apollo a core list-building tool?",
+"points": {
+"JV1rc3lbUZ4-163": "lead",
+"JV1rc3lbUZ4-174": "adds"
+}
+},
+{
+"question": "Should you copy a previous company's methods?",
+"points": {
+"KGLfaDQWqKk-3": "lead",
+"KGLfaDQWqKk-59": "adds"
+}
+},
+{
+"question": "What is Deel's Ghostbuster role?",
+"points": {
+"KGLfaDQWqKk-62": "lead",
+"KGLfaDQWqKk-60": "adds"
+}
+},
+{
+"question": "What to check before judging rep performance?",
+"points": {
+"V8-6": "lead",
+"V8-89": "adds"
+}
+},
+{
+"question": "Why keep weak deals out of forecast?",
+"points": {
+"CFchTAjnMSQ-41": "lead",
+"CFchTAjnMSQ-40": "adds"
+}
+},
+{
+"question": "Should sales leaders do frontline work themselves?",
+"points": {
+"KGLfaDQWqKk-2": "lead",
+"v3DIZLYgGrE-50": "adds",
+"v3DIZLYgGrE-51": "adds",
+"KGLfaDQWqKk-4": "adds"
+}
+},
+{
+"question": "How to run team outbound blocks?",
+"points": {
+"v3DIZLYgGrE-52": "lead",
+"v3DIZLYgGrE-53": "adds"
+}
+},
+{
+"question": "How many emails per inbox per day?",
+"points": {
+"V10-44": "lead",
+"J24": "adds",
+"h8u840Wm-BI-16": "adds",
+"hpp8e7NZsDY-15": "adds",
+"3jIhI-joTMc-76": "adds",
+"JNs9AKrjT28-39": "adds",
+"RcTjoLcUtgw-26": "adds"
+}
+},
+{
+"question": "How many Azure inboxes per domain?",
+"points": {
+"J38": "lead",
+"J26": "same",
+"J39": "adds"
+}
+},
+{
+"question": "What do inboxes cost?",
+"points": {
+"hpp8e7NZsDY-26": "lead",
+"J28": "adds",
+"h8u840Wm-BI-22": "adds"
+}
+},
+{
+"question": "What do sending domains cost?",
+"points": {
+"hpp8e7NZsDY-22": "lead",
+"J29": "adds",
+"V3-21": "adds"
+}
+},
+{
+"question": "What does Peeker AI do?",
+"points": {
+"J30": "lead",
+"J34": "same",
+"J31": "adds"
+}
+},
+{
+"question": "Does infrastructure decide whether campaigns work?",
+"points": {
+"WJhUygkLl_0-39": "lead",
+"J33": "same",
+"V10-2": "adds",
+"V10-3": "adds"
+}
+},
+{
+"question": "Build infrastructure before rushing to send?",
+"points": {
+"h8u840Wm-BI-14": "lead",
+"h8u840Wm-BI-13": "adds"
+}
+},
+{
+"question": "Google or Microsoft inboxes?",
+"points": {
+"hpp8e7NZsDY-16": "lead",
+"J35": "adds",
+"J36": "adds",
+"J37": "adds"
+}
+},
+{
+"question": "Which types of email provider to avoid?",
+"points": {
+"WJhUygkLl_0-40": "lead",
+"V10-16": "adds",
+"3jIhI-joTMc-78": "adds"
+}
+},
+{
+"question": "Check whether mailboxes are Google or Microsoft?",
+"points": {
+"V10-19": "lead",
+"V10-24": "adds",
+"V10-43": "adds"
+}
+},
+{
+"question": "Mix inbox types and tools for redundancy?",
+"points": {
+"BGGD08Hponc-8": "lead",
+"hpp8e7NZsDY-33": "adds",
+"fp5oFzSQUQQ-28": "adds"
+}
+},
+{
+"question": "Send cold email from the main domain?",
+"points": {
+"hpp8e7NZsDY-11": "lead",
+"V3-18": "adds",
+"hpp8e7NZsDY-12": "adds",
+"iZn-AXStCB0-27": "adds"
+}
+},
+{
+"question": "How to generate look-alike domain names?",
+"points": {
+"hpp8e7NZsDY-20": "lead",
+"V3-19": "adds"
+}
+},
+{
+"question": "Where should sending domains redirect?",
+"points": {
+"hpp8e7NZsDY-24": "lead",
+"V3-20": "adds"
+}
+},
+{
+"question": "What does Premium Inboxes offer?",
+"points": {
+"JNs9AKrjT28-46": "lead",
+"hpp8e7NZsDY-23": "adds",
+"hpp8e7NZsDY-25": "adds",
+"JNs9AKrjT28-47": "adds",
+"WJhUygkLl_0-125": "adds"
+}
+},
+{
+"question": "How fast do mailboxes go live?",
+"points": {
+"V10-20": "lead",
+"V4-16": "adds",
+"V10-23": "adds"
+}
+},
+{
+"question": "How to calculate domains and inboxes needed?",
+"points": {
+"hpp8e7NZsDY-17": "lead",
+"V3-23": "adds",
+"hpp8e7NZsDY-18": "adds"
+}
+},
+{
+"question": "How to set volume from market size?",
+"points": {
+"RcTjoLcUtgw-11": "lead",
+"RcTjoLcUtgw-12": "adds"
+}
+},
+{
+"question": "When to replace weak domains or inboxes?",
+"points": {
+"WJhUygkLl_0-48": "lead",
+"V6-82": "adds",
+"fp5oFzSQUQQ-29": "adds"
+}
+},
+{
+"question": "Keep backup inboxes warming?",
+"points": {
+"WJhUygkLl_0-43": "lead",
+"WJhUygkLl_0-45": "adds",
+"RcTjoLcUtgw-28": "adds"
+}
+},
+{
+"question": "Rotate sending sets on a schedule?",
+"points": {
+"hpp8e7NZsDY-31": "lead",
+"hpp8e7NZsDY-32": "adds",
+"WJhUygkLl_0-47": "adds",
+"BGGD08Hponc-9": "adds"
+}
+},
+{
+"question": "How long does a sending domain last?",
+"points": {
+"V10-4": "lead",
+"V10-45": "adds",
+"V10-46": "adds",
+"V10-47": "adds"
+}
+},
+{
+"question": "What shady tactics did providers use?",
+"points": {
+"V10-26": "lead",
+"V10-27": "adds",
+"V10-28": "adds"
+}
+},
+{
+"question": "How many mailboxes per tenant?",
+"points": {
+"V10-33": "lead",
+"V10-31": "adds",
+"V10-32": "adds",
+"V10-34": "adds"
+}
+},
+{
+"question": "Do providers scrape users' mailboxes?",
+"points": {
+"V10-62": "lead",
+"V10-63": "adds"
+}
+},
+{
+"question": "What are Microsoft's tenant sending limits?",
+"points": {
+"V10-40": "lead",
+"V10-39": "adds",
+"V10-41": "adds",
+"V10-42": "adds"
+}
+},
+{
+"question": "What technical email authentication is needed?",
+"points": {
+"h8u840Wm-BI-15": "lead",
+"h8u840Wm-BI-17": "same"
+}
+},
+{
+"question": "Rotate sending across inboxes?",
+"points": {
+"h8u840Wm-BI-54": "lead",
+"h8u840Wm-BI-18": "same"
+}
+},
+{
+"question": "Use .info or .co domains?",
+"points": {
+"hpp8e7NZsDY-14": "lead",
+"hpp8e7NZsDY-13": "adds"
+}
+},
+{
+"question": "Consulting or agency model?",
+"points": {
+"pudUuhy5BgQ-34": "lead",
+"pudUuhy5BgQ-35": "adds",
+"pudUuhy5BgQ-36": "adds"
+}
+},
+{
+"question": "How to handle weak proof or quality doubts?",
+"points": {
+"WJhUygkLl_0-115": "lead",
+"WJhUygkLl_0-116": "adds",
+"WJhUygkLl_0-117": "adds"
+}
+},
+{
+"question": "Should an agency niche down?",
+"points": {
+"WJhUygkLl_0-119": "lead",
+"WJhUygkLl_0-120": "adds"
+}
+},
+{
+"question": "Does speed matter for video work?",
+"points": {
+"pGqypiAg7vE-92": "lead",
+"pGqypiAg7vE-91": "adds",
+"pGqypiAg7vE-94": "adds"
+}
+},
+{
+"question": "How do creators pitch their own services?",
+"points": {
+"CdHBkAhQHNc-53": "lead",
+"I8hLGFE2YNY-40": "adds",
+"CdHBkAhQHNc-52": "adds"
+}
+},
+{
+"question": "Who runs the DemoDash demo agency?",
+"points": {
+"V7-14": "lead",
+"V7-12": "same",
+"V7-13": "adds"
+}
+},
+{
+"question": "What is Natalie Marcotullio's role at Navattic?",
+"points": {
+"V7-9": "lead",
+"V7-121": "adds"
+}
+},
+{
+"question": "How did Alan come to found Zapmail?",
+"points": {
+"V10-25": "lead",
+"V10-15": "adds",
+"V10-64": "adds"
+}
+},
+{
+"question": "How is GTMfund tied to Molinet's Dock?",
+"points": {
+"SIXvzGXWwPk-83": "lead",
+"SIXvzGXWwPk-82": "adds"
+}
+},
+{
+"question": "Why did Shawn White's talk win?",
+"points": {
+"J4snZzT7HzY-99": "lead",
+"J4snZzT7HzY-100": "adds"
+}
+},
+{
+"question": "How is Javeria Shah tied to Kellen Casebeer?",
+"points": {
+"JV1rc3lbUZ4-5": "lead",
+"JV1rc3lbUZ4-210": "adds"
+}
+},
+{
+"question": "What is Alex Vacca's agency and offer?",
+"points": {
+"KBOk_ePE9Fk-2": "lead",
+"KBOk_ePE9Fk-30": "adds"
+}
+},
+{
+"question": "How big are Abraham's agencies?",
+"points": {
+"WJhUygkLl_0-121": "lead",
+"WJhUygkLl_0-122": "adds"
+}
+},
+{
+"question": "How did dating shape Goklani's sales approach?",
+"points": {
+"CFchTAjnMSQ-134": "lead",
+"CFchTAjnMSQ-7": "adds"
+}
+},
+{
+"question": "How well does Clay in Claude work?",
+"points": {
+"V2-19": "lead",
+"V2-8": "adds"
+}
+},
+{
+"question": "How many contacts per company to target?",
+"points": {
+"rAnJtbvq6xo-26": "lead",
+"V6-52": "adds",
+"Vo9VUnzYqpw-46": "adds",
+"Vo9VUnzYqpw-51": "adds"
+}
+},
+{
+"question": "Depth or spread within accounts?",
+"points": {
+"V8-26": "lead",
+"V8-25": "adds"
+}
+},
+{
+"question": "Why target the whole buying committee?",
+"points": {
+"J4snZzT7HzY-64": "lead",
+"V2-13": "adds",
+"CFchTAjnMSQ-32": "adds",
+"CFchTAjnMSQ-117": "adds"
+}
+},
+{
+"question": "How to decide which personas to target?",
+"points": {
+"rAnJtbvq6xo-21": "lead",
+"rAnJtbvq6xo-22": "adds"
+}
+},
+{
+"question": "Should you contact every C-level leader?",
+"points": {
+"J4snZzT7HzY-86": "lead",
+"V2-14": "adds"
+}
+},
+{
+"question": "Are contacts without decision authority worth approaching?",
+"points": {
+"CFchTAjnMSQ-76": "lead",
+"CFchTAjnMSQ-74": "adds"
+}
+},
+{
+"question": "Is venture capital concentrating in fewer companies?",
+"points": {
+"eIO90LOus90-75": "lead",
+"eIO90LOus90-5": "adds",
+"eIO90LOus90-14": "adds",
+"eIO90LOus90-76": "adds"
+}
+},
+{
+"question": "How large is the AI-native funding share?",
+"points": {
+"eIO90LOus90-55": "lead",
+"eIO90LOus90-56": "adds"
+}
+},
+{
+"question": "Why do investors want out of weak companies?",
+"points": {
+"eIO90LOus90-41": "lead",
+"eIO90LOus90-26": "adds",
+"eIO90LOus90-45": "adds"
+}
+},
+{
+"question": "Should investors sell losers at a loss?",
+"points": {
+"eIO90LOus90-43": "lead",
+"eIO90LOus90-42": "adds"
+}
+},
+{
+"question": "How should founders view their company objectively?",
+"points": {
+"eIO90LOus90-11": "lead",
+"eIO90LOus90-46": "adds"
+}
+},
+{
+"question": "What happens when the board is not aligned?",
+"points": {
+"eIO90LOus90-47": "lead",
+"eIO90LOus90-38": "adds"
+}
+},
+{
+"question": "Which data can Apify scrape?",
+"points": {
+"Ouq5ayjDmmI-2": "lead",
+"Ouq5ayjDmmI-1": "adds",
+"Ouq5ayjDmmI-7": "adds",
+"JV1rc3lbUZ4-175": "adds"
+}
+},
+{
+"question": "What is Apify and its actor model?",
+"points": {
+"Ouq5ayjDmmI-10": "lead",
+"KBOk_ePE9Fk-12": "adds"
+}
+},
+{
+"question": "What is Firecrawl used for?",
+"points": {
+"i_c2163FBtU-22": "lead",
+"i_c2163FBtU-23": "adds"
+}
+},
+{
+"question": "Should you build your own scraper?",
+"points": {
+"3jIhI-joTMc-66": "lead",
+"JV1rc3lbUZ4-88": "adds"
+}
+},
+{
+"question": "How should you position yourself to attract leads?",
+"points": {
+"pudUuhy5BgQ-8": "lead",
+"pudUuhy5BgQ-9": "adds"
+}
+},
+{
+"question": "Whom to approach first for clients?",
+"points": {
+"pudUuhy5BgQ-10": "lead",
+"JV1rc3lbUZ4-157": "same",
+"JV1rc3lbUZ4-189": "adds"
+}
+},
+{
+"question": "How to generate lead generation ideas?",
+"points": {
+"pudUuhy5BgQ-11": "lead",
+"pudUuhy5BgQ-16": "adds"
+}
+},
+{
+"question": "Where to get help landing a first client?",
+"points": {
+"JV1rc3lbUZ4-137": "lead",
+"JV1rc3lbUZ4-138": "adds"
+}
+},
+{
+"question": "Why log work in ClickUp?",
+"points": {
+"V6-123": "lead",
+"V6-120": "adds",
+"V6-124": "adds",
+"V6-125": "adds"
+}
+},
+{
+"question": "Where should finished work and logs go?",
+"points": {
+"V6-122": "lead",
+"V6-121": "adds"
+}
+},
+{
+"question": "Is n8n or Make worth using?",
+"points": {
+"JV1rc3lbUZ4-166": "lead",
+"JV1rc3lbUZ4-76": "adds",
+"JV1rc3lbUZ4-169": "adds",
+"JV1rc3lbUZ4-178": "adds",
+"3jIhI-joTMc-128": "adds"
+}
+},
+{
+"question": "Can Claude replace automation tools like n8n?",
+"points": {
+"vguSh8vN00Y-25": "lead",
+"pudUuhy5BgQ-23": "adds"
+}
+},
+{
+"question": "When to use AI versus fixed rules?",
+"points": {
+"vguSh8vN00Y-47": "lead",
+"vguSh8vN00Y-26": "adds"
+}
+},
+{
+"question": "What technical skills for connecting tools?",
+"points": {
+"JV1rc3lbUZ4-59": "lead",
+"JV1rc3lbUZ4-75": "adds"
+}
+},
+{
+"question": "What should happen before automating?",
+"points": {
+"qlQKWvuLSU0-4": "lead",
+"qlQKWvuLSU0-3": "adds",
+"xJBMTwArrWg-67": "adds"
+}
+},
+{
+"question": "What makes Clay valuable as orchestrator?",
+"points": {
+"3jIhI-joTMc-123": "lead",
+"jEkDgA8hPmo-3": "adds",
+"jEkDgA8hPmo-4": "adds",
+"jEkDgA8hPmo-20": "adds"
+}
+},
+{
+"question": "What can you use Clay for?",
+"points": {
+"jEkDgA8hPmo-9": "lead",
+"jEkDgA8hPmo-8": "adds"
+}
+},
+{
+"question": "How to estimate Clay credit costs?",
+"points": {
+"3jIhI-joTMc-124": "lead",
+"3jIhI-joTMc-125": "adds"
+}
+},
+{
+"question": "How to check and debug Clay workflows?",
+"points": {
+"jZR8ctZu8RI-47": "lead",
+"jZR8ctZu8RI-34": "adds",
+"jZR8ctZu8RI-48": "adds",
+"jZR8ctZu8RI-49": "adds"
+}
+},
+{
+"question": "Clay tables or Clay workflows?",
+"points": {
+"jZR8ctZu8RI-55": "lead",
+"jZR8ctZu8RI-53": "adds",
+"jZR8ctZu8RI-54": "adds",
+"jZR8ctZu8RI-56": "adds",
+"jZR8ctZu8RI-57": "adds"
+}
+},
+{
+"question": "How to limit which rows run?",
+"points": {
+"jEkDgA8hPmo-36": "lead",
+"jEkDgA8hPmo-30": "adds"
+}
+},
+{
+"question": "What SMS reply rate to expect?",
+"points": {
+"HTAf1pWvUcY-7": "lead",
+"HTAf1pWvUcY-8": "adds",
+"HTAf1pWvUcY-6": "adds"
+}
+},
+{
+"question": "How hard is cold SMS setup?",
+"points": {
+"HTAf1pWvUcY-26": "lead",
+"HTAf1pWvUcY-35": "adds"
+}
+},
+{
+"question": "Who to ask about cold SMS?",
+"points": {
+"HTAf1pWvUcY-38": "lead",
+"HTAf1pWvUcY-36": "adds"
+}
+},
+{
+"question": "How does B2C SMS outreach work?",
+"points": {
+"HTAf1pWvUcY-10": "lead",
+"HTAf1pWvUcY-11": "adds"
+}
+},
+{
+"question": "Should the text sell or start conversations?",
+"points": {
+"HTAf1pWvUcY-13": "lead",
+"HTAf1pWvUcY-14": "adds"
+}
+},
+{
+"question": "How much does deliverability matter?",
+"points": {
+"JNs9AKrjT28-4": "lead",
+"J40": "adds",
+"hpp8e7NZsDY-8": "adds",
+"3jIhI-joTMc-75": "adds",
+"XKXKCbAcsnA-5": "adds",
+"RcTjoLcUtgw-31": "adds"
+}
+},
+{
+"question": "Why forward look-alike domains?",
+"points": {
+"J41": "lead",
+"J43": "adds"
+}
+},
+{
+"question": "Send cold email from the main domain?",
+"points": {
+"V3-17": "lead",
+"RcTjoLcUtgw-29": "same"
+}
+},
+{
+"question": "Links or video in cold email?",
+"points": {
+"BGGD08Hponc-23": "lead",
+"V3-28": "adds",
+"I8hLGFE2YNY-27": "adds",
+"I8hLGFE2YNY-28": "adds",
+"I8hLGFE2YNY-29": "adds"
+}
+},
+{
+"question": "Should you track opens?",
+"points": {
+"fp5oFzSQUQQ-5": "lead",
+"V3-30": "adds",
+"CdHBkAhQHNc-45": "adds",
+"JNs9AKrjT28-35": "adds"
+}
+},
+{
+"question": "How much should blacklists worry you?",
+"points": {
+"V10-5": "lead",
+"V10-61": "adds"
+}
+},
+{
+"question": "How much does SURBL matter?",
+"points": {
+"WJhUygkLl_0-52": "lead",
+"V10-59": "adds",
+"WJhUygkLl_0-53": "adds"
+}
+},
+{
+"question": "How do AI spam filters judge mail?",
+"points": {
+"h8u840Wm-BI-5": "lead",
+"V10-50": "adds",
+"V10-56": "adds"
+}
+},
+{
+"question": "How to vary copy against filters?",
+"points": {
+"XKXKCbAcsnA-15": "lead",
+"WJhUygkLl_0-49": "adds"
+}
+},
+{
+"question": "Does engagement affect deliverability?",
+"points": {
+"h8u840Wm-BI-8": "lead",
+"h8u840Wm-BI-9": "adds"
+}
+},
+{
+"question": "What happens with generic mass email?",
+"points": {
+"h8u840Wm-BI-11": "lead",
+"iZn-AXStCB0-8": "adds"
+}
+},
+{
+"question": "How to monitor inbox placement?",
+"points": {
+"fp5oFzSQUQQ-6": "lead",
+"V6-81": "adds",
+"hpp8e7NZsDY-35": "adds",
+"fp5oFzSQUQQ-7": "adds"
+}
+},
+{
+"question": "Which inbox type should send to whom?",
+"points": {
+"BGGD08Hponc-12": "lead",
+"CdHBkAhQHNc-47": "adds",
+"3jIhI-joTMc-80": "adds"
+}
+},
+{
+"question": "How to set up SPF, DKIM, DMARC?",
+"points": {
+"RcTjoLcUtgw-30": "lead",
+"JNs9AKrjT28-40": "adds"
+}
+},
+{
+"question": "Has cold email got harder?",
+"points": {
+"WJhUygkLl_0-12": "lead",
+"WJhUygkLl_0-61": "adds",
+"_uvWsGqWxr0-2": "adds",
+"WJhUygkLl_0-9": "adds"
+}
+},
+{
+"question": "How to avoid a domain footprint?",
+"points": {
+"WJhUygkLl_0-57": "lead",
+"WJhUygkLl_0-55": "adds",
+"WJhUygkLl_0-56": "adds"
+}
+},
+{
+"question": "Do small deliverability tweaks matter?",
+"points": {
+"WJhUygkLl_0-59": "lead",
+"WJhUygkLl_0-60": "adds"
+}
+},
+{
+"question": "Do small reply rate gains matter?",
+"points": {
+"_uvWsGqWxr0-9": "lead",
+"JNs9AKrjT28-33": "adds",
+"_uvWsGqWxr0-12": "adds",
+"_uvWsGqWxr0-16": "adds"
+}
+},
+{
+"question": "What did the 62,000-email campaign produce?",
+"points": {
+"J2": "lead",
+"J3": "adds",
+"J4": "adds",
+"J6": "adds"
+}
+},
+{
+"question": "How many cold emails has he sent?",
+"points": {
+"J7": "lead",
+"J8": "same"
+}
+},
+{
+"question": "What could Daniel's campaign earn?",
+"points": {
+"V4-11": "lead",
+"V4-3": "adds",
+"V4-12": "adds"
+}
+},
+{
+"question": "What drove the meeting rate rise?",
+"points": {
+"V9-5": "lead",
+"V9-6": "adds",
+"V9-45": "adds",
+"V9-46": "adds"
+}
+},
+{
+"question": "What reply rate is typical?",
+"points": {
+"h8u840Wm-BI-2": "lead",
+"h8u840Wm-BI-6": "adds"
+}
+},
+{
+"question": "What meeting booking rate to expect?",
+"points": {
+"RcTjoLcUtgw-16": "lead",
+"v3DIZLYgGrE-23": "adds",
+"RcTjoLcUtgw-13": "adds",
+"RcTjoLcUtgw-14": "adds"
+}
+},
+{
+"question": "What did cold email do for RB2B?",
+"points": {
+"BGGD08Hponc-4": "lead",
+"Vo9VUnzYqpw-91": "same"
+}
+},
+{
+"question": "What did Fyxer AI's outbound achieve?",
+"points": {
+"BGGD08Hponc-5": "lead",
+"Vo9VUnzYqpw-92": "adds",
+"Vo9VUnzYqpw-93": "adds",
+"Vo9VUnzYqpw-95": "adds"
+}
+},
+{
+"question": "Which outreach metrics matter most?",
+"points": {
+"fp5oFzSQUQQ-15": "lead",
+"JNs9AKrjT28-34": "adds",
+"JNs9AKrjT28-36": "adds",
+"fp5oFzSQUQQ-8": "adds",
+"fp5oFzSQUQQ-12": "adds"
+}
+},
+{
+"question": "How much does volume matter?",
+"points": {
+"fp5oFzSQUQQ-26": "lead",
+"JNs9AKrjT28-37": "adds",
+"JNs9AKrjT28-38": "adds",
+"WJhUygkLl_0-79": "adds"
+}
+},
+{
+"question": "Does relevance and timing drive replies?",
+"points": {
+"_uvWsGqWxr0-8": "lead",
+"JNs9AKrjT28-10": "adds",
+"_uvWsGqWxr0-36": "adds"
+}
+},
+{
+"question": "How many emails per lead is good?",
+"points": {
+"WJhUygkLl_0-84": "lead",
+"fp5oFzSQUQQ-9": "adds",
+"fp5oFzSQUQQ-10": "adds"
+}
+},
+{
+"question": "How well do lead magnets reply?",
+"points": {
+"26YGlf4IxQE-2": "lead",
+"26YGlf4IxQE-9": "adds"
+}
+},
+{
+"question": "How fast does email bring results?",
+"points": {
+"_uvWsGqWxr0-6": "lead",
+"iZn-AXStCB0-14": "adds"
+}
+},
+{
+"question": "Is cold email the best channel?",
+"points": {
+"WJhUygkLl_0-5": "lead",
+"J9": "adds",
+"V10-55": "adds",
+"JNs9AKrjT28-7": "adds",
+"iZn-AXStCB0-1": "adds",
+"iZn-AXStCB0-13": "adds"
+}
+},
+{
+"question": "How quickly can a campaign launch?",
+"points": {
+"V4-2": "lead",
+"V4-6": "adds",
+"V4-7": "adds",
+"V4-8": "adds",
+"V4-9": "adds"
+}
+},
+{
+"question": "Is infrastructure setup daunting?",
+"points": {
+"h8u840Wm-BI-26": "lead",
+"h8u840Wm-BI-20": "adds"
+}
+},
+{
+"question": "How much manual work does AI save?",
+"points": {
+"RcTjoLcUtgw-5": "lead",
+"h8u840Wm-BI-40": "adds",
+"iZn-AXStCB0-11": "adds",
+"RcTjoLcUtgw-4": "adds"
+}
+},
+{
+"question": "Which email sequencer should you use?",
+"points": {
+"J46": "lead",
+"J48": "adds",
+"J49": "adds",
+"hpp8e7NZsDY-27": "adds",
+"JV1rc3lbUZ4-164": "adds",
+"JV1rc3lbUZ4-167": "adds",
+"JV1rc3lbUZ4-179": "adds",
+"3jIhI-joTMc-70": "adds"
+}
+},
+{
+"question": "Does the choice of sequencer matter?",
+"points": {
+"V10-38": "lead",
+"V10-66": "same"
+}
+},
+{
+"question": "How to launch a campaign in Instantly?",
+"points": {
+"iZn-AXStCB0-30": "lead",
+"h8u840Wm-BI-51": "adds",
+"h8u840Wm-BI-52": "adds",
+"h8u840Wm-BI-53": "adds"
+}
+},
+{
+"question": "How to build an Apollo sequence?",
+"points": {
+"V3-71": "lead",
+"V3-72": "adds",
+"V3-76": "adds",
+"V3-77": "adds"
+}
+},
+{
+"question": "How to launch a campaign in ListKit?",
+"points": {
+"V4-62": "lead",
+"V4-63": "adds",
+"V4-66": "adds",
+"V4-67": "adds"
+}
+},
+{
+"question": "How to avoid paying for stale Instantly leads?",
+"points": {
+"Vo9VUnzYqpw-72": "lead",
+"Vo9VUnzYqpw-65": "adds"
+}
+},
+{
+"question": "Send from Clay or a standalone sequencer?",
+"points": {
+"jEkDgA8hPmo-5": "lead",
+"jEkDgA8hPmo-6": "adds",
+"jEkDgA8hPmo-47": "adds"
+}
+},
+{
+"question": "Does ListKit remove CSV and verification work?",
+"points": {
+"V4-38": "lead",
+"V4-65": "adds",
+"V4-64": "adds"
+}
+},
+{
+"question": "Should every email be verified before sending?",
+"points": {
+"rAnJtbvq6xo-30": "lead",
+"hpp8e7NZsDY-50": "adds",
+"CdHBkAhQHNc-34": "adds",
+"qw0xdTtzK1w-36": "adds",
+"3jIhI-joTMc-63": "adds",
+"iZn-AXStCB0-17": "adds"
+}
+},
+{
+"question": "Which verification tools to use?",
+"points": {
+"hpp8e7NZsDY-51": "lead",
+"J04_XStLzP0-32": "adds",
+"WJhUygkLl_0-65": "adds"
+}
+},
+{
+"question": "How to validate within a waterfall?",
+"points": {
+"jEkDgA8hPmo-42": "lead",
+"3jIhI-joTMc-116": "adds"
+}
+},
+{
+"question": "How long to warm up new inboxes?",
+"points": {
+"RcTjoLcUtgw-27": "lead",
+"J44": "adds",
+"J45": "adds",
+"h8u840Wm-BI-28": "adds",
+"3jIhI-joTMc-79": "adds",
+"V3-31": "adds",
+"hpp8e7NZsDY-30": "adds",
+"WJhUygkLl_0-46": "adds"
+}
+},
+{
+"question": "What does warm-up do?",
+"points": {
+"V3-25": "lead",
+"h8u840Wm-BI-19": "adds"
+}
+},
+{
+"question": "How does Instantly handle warm-up?",
+"points": {
+"h8u840Wm-BI-27": "lead",
+"h8u840Wm-BI-23": "adds",
+"iZn-AXStCB0-29": "adds"
+}
+},
+{
+"question": "How to ramp volume after warm-up?",
+"points": {
+"V3-27": "lead",
+"V3-26": "adds"
+}
+},
+{
+"question": "How to run outreach around events?",
+"points": {
+"3jIhI-joTMc-109": "lead",
+"3jIhI-joTMc-110": "adds",
+"i_c2163FBtU-24": "adds"
+}
+},
+{
+"question": "How many follow-ups to send?",
+"points": {
+"_uvWsGqWxr0-28": "lead",
+"h8u840Wm-BI-45": "adds",
+"h8u840Wm-BI-46": "adds",
+"h8u840Wm-BI-47": "adds",
+"h8u840Wm-BI-48": "adds",
+"WJhUygkLl_0-85": "adds",
+"iZn-AXStCB0-31": "adds",
+"RcTjoLcUtgw-41": "adds"
+}
+},
+{
+"question": "How soon to send follow-ups?",
+"points": {
+"_uvWsGqWxr0-29": "lead",
+"V4-58": "adds"
+}
+},
+{
+"question": "Should follow-ups add value or just bump?",
+"points": {
+"JNs9AKrjT28-20": "lead",
+"h8u840Wm-BI-49": "adds",
+"rAnJtbvq6xo-42": "adds",
+"CFchTAjnMSQ-100": "adds",
+"CFchTAjnMSQ-105": "adds"
+}
+},
+{
+"question": "How to read a silent prospect?",
+"points": {
+"CFchTAjnMSQ-102": "lead",
+"CFchTAjnMSQ-103": "adds",
+"CFchTAjnMSQ-104": "adds"
+}
+},
+{
+"question": "When to re-contact non-responders?",
+"points": {
+"RcTjoLcUtgw-47": "lead",
+"h8u840Wm-BI-50": "adds",
+"BGGD08Hponc-27": "adds",
+"_uvWsGqWxr0-53": "adds"
+}
+},
+{
+"question": "Do follow-ups pay off?",
+"points": {
+"_uvWsGqWxr0-5": "lead",
+"CFchTAjnMSQ-106": "adds"
+}
+},
+{
+"question": "Should you move from email to phone?",
+"points": {
+"CFchTAjnMSQ-108": "lead",
+"CFchTAjnMSQ-109": "adds"
+}
+},
+{
+"question": "Is cold email dead?",
+"points": {
+"J1": "lead",
+"V8-1": "adds",
+"WJhUygkLl_0-8": "adds",
+"fp5oFzSQUQQ-3": "adds",
+"_uvWsGqWxr0-1": "adds"
+}
+},
+{
+"question": "Has cold email become harder?",
+"points": {
+"WJhUygkLl_0-7": "lead",
+"h8u840Wm-BI-10": "adds",
+"h8u840Wm-BI-12": "adds",
+"WJhUygkLl_0-1": "adds",
+"WJhUygkLl_0-4": "adds"
+}
+},
+{
+"question": "What replaces the old cold email method?",
+"points": {
+"h8u840Wm-BI-3": "lead",
+"h8u840Wm-BI-1": "adds",
+"h8u840Wm-BI-4": "adds"
+}
+},
+{
+"question": "Is cold outreach simple?",
+"points": {
+"hpp8e7NZsDY-4": "lead",
+"hpp8e7NZsDY-3": "adds"
+}
+},
+{
+"question": "Is LinkedIn worth it for B2B?",
+"points": {
+"hpp8e7NZsDY-114": "lead",
+"hpp8e7NZsDY-115": "adds"
+}
+},
+{
+"question": "What are safe LinkedIn sending limits?",
+"points": {
+"hpp8e7NZsDY-118": "lead",
+"rAnJtbvq6xo-38": "adds"
+}
+},
+{
+"question": "Which leads get which channels?",
+"points": {
+"rAnJtbvq6xo-37": "lead",
+"rAnJtbvq6xo-49": "adds",
+"RcTjoLcUtgw-25": "adds"
+}
+},
+{
+"question": "How to follow a voicemail with email?",
+"points": {
+"CFchTAjnMSQ-79": "lead",
+"CFchTAjnMSQ-83": "adds"
+}
+},
+{
+"question": "How to close the post-voicemail email?",
+"points": {
+"CFchTAjnMSQ-80": "lead",
+"CFchTAjnMSQ-81": "adds"
+}
+},
+{
+"question": "Why spread outreach across channels?",
+"points": {
+"RcTjoLcUtgw-6": "lead",
+"CFchTAjnMSQ-99": "adds"
+}
+},
+{
+"question": "Is cold SMS legal?",
+"points": {
+"HTAf1pWvUcY-4": "lead",
+"HTAf1pWvUcY-5": "adds"
+}
+},
+{
+"question": "How fast to answer a reply?",
+"points": {
+"RcTjoLcUtgw-46": "lead",
+"J18": "adds",
+"J21": "adds",
+"J22": "adds",
+"hpp8e7NZsDY-131": "adds",
+"WJhUygkLl_0-104": "adds",
+"fp5oFzSQUQQ-35": "adds"
+}
+},
+{
+"question": "How to answer interested replies and objections?",
+"points": {
+"hpp8e7NZsDY-128": "lead",
+"J19": "adds",
+"J20": "adds",
+"hpp8e7NZsDY-129": "adds"
+}
+},
+{
+"question": "How does ListKit's master inbox work?",
+"points": {
+"V4-69": "lead",
+"V4-68": "adds",
+"V4-70": "adds",
+"V4-71": "adds",
+"V4-72": "adds",
+"V4-73": "adds",
+"V4-74": "adds"
+}
+},
+{
+"question": "Where do replies get managed centrally?",
+"points": {
+"iZn-AXStCB0-37": "lead",
+"h8u840Wm-BI-55": "adds"
+}
+},
+{
+"question": "Should you call positive replies?",
+"points": {
+"HTAf1pWvUcY-27": "lead",
+"hpp8e7NZsDY-132": "adds",
+"hpp8e7NZsDY-133": "adds",
+"WJhUygkLl_0-105": "adds",
+"iZn-AXStCB0-34": "adds",
+"fp5oFzSQUQQ-34": "adds"
+}
+},
+{
+"question": "Should AI handle replies?",
+"points": {
+"RcTjoLcUtgw-45": "lead",
+"HTAf1pWvUcY-33": "adds",
+"HTAf1pWvUcY-34": "adds",
+"WJhUygkLl_0-118": "adds",
+"RcTjoLcUtgw-44": "adds"
+}
+},
+{
+"question": "How long to keep chasing positive replies?",
+"points": {
+"WJhUygkLl_0-107": "lead",
+"WJhUygkLl_0-108": "adds"
+}
+},
+{
+"question": "How to get booked leads to show?",
+"points": {
+"fp5oFzSQUQQ-14": "lead",
+"fp5oFzSQUQQ-13": "adds"
+}
+},
+{
+"question": "How to behave on the call?",
+"points": {
+"HTAf1pWvUcY-28": "lead",
+"HTAf1pWvUcY-29": "adds"
+}
+},
+{
+"question": "How to avoid sounding automated in replies?",
+"points": {
+"WJhUygkLl_0-109": "lead",
+"WJhUygkLl_0-113": "adds"
+}
+},
+{
+"question": "Are personalised Looms worth it versus one video?",
+"points": {
+"hpp8e7NZsDY-99": "lead",
+"hpp8e7NZsDY-95": "adds",
+"hpp8e7NZsDY-96": "adds",
+"hpp8e7NZsDY-97": "adds",
+"hpp8e7NZsDY-98": "adds"
+}
+},
+{
+"question": "How to scale personalised video?",
+"points": {
+"I8hLGFE2YNY-1": "lead",
+"I8hLGFE2YNY-14": "adds",
+"I8hLGFE2YNY-26": "adds"
+}
+},
+{
+"question": "How big is Taylor's video results record?",
+"points": {
+"I8hLGFE2YNY-3": "lead",
+"I8hLGFE2YNY-2": "adds"
+}
+},
+{
+"question": "What is the outreach video's job?",
+"points": {
+"I8hLGFE2YNY-4": "lead",
+"hpp8e7NZsDY-105": "adds",
+"BUG4J-NFA9A-13": "adds"
+}
+},
+{
+"question": "How to structure the video script?",
+"points": {
+"hpp8e7NZsDY-110": "lead",
+"hpp8e7NZsDY-106": "adds"
+}
+},
+{
+"question": "What makes a video sound genuine?",
+"points": {
+"I8hLGFE2YNY-12": "lead",
+"hpp8e7NZsDY-108": "adds"
+}
+},
+{
+"question": "How to open a hand-recorded video?",
+"points": {
+"I8hLGFE2YNY-9": "lead",
+"I8hLGFE2YNY-8": "adds"
+}
+},
+{
+"question": "Which personalised video tools exist?",
+"points": {
+"I8hLGFE2YNY-16": "lead",
+"I8hLGFE2YNY-17": "adds",
+"I8hLGFE2YNY-18": "adds",
+"I8hLGFE2YNY-19": "adds"
+}
+},
+{
+"question": "How to build the video campaign in Sendr?",
+"points": {
+"I8hLGFE2YNY-23": "lead",
+"I8hLGFE2YNY-20": "adds"
+}
+},
+{
+"question": "How to put videos into emails?",
+"points": {
+"I8hLGFE2YNY-24": "lead",
+"I8hLGFE2YNY-25": "adds"
+}
+},
+{
+"question": "Send video automatically or ask permission first?",
+"points": {
+"I8hLGFE2YNY-33": "lead",
+"I8hLGFE2YNY-30": "adds",
+"I8hLGFE2YNY-31": "adds",
+"I8hLGFE2YNY-34": "adds"
+}
+},
+{
+"question": "Should the video use the lead's name?",
+"points": {
+"I8hLGFE2YNY-37": "lead",
+"I8hLGFE2YNY-35": "adds",
+"I8hLGFE2YNY-36": "adds",
+"I8hLGFE2YNY-39": "adds"
+}
+}
+],
+"disagreements": [
+{
+"points": [
+"J88",
+"_uvWsGqWxr0-61"
+],
+"differs": "whether subject lines can sink an email"
+},
+{
+"points": [
+"J102",
+"XKXKCbAcsnA-16"
+],
+"differs": "guaranteed winning copy versus ongoing testing"
+},
+{
+"points": [
+"3jIhI-joTMc-73",
+"V2-12"
+],
+"differs": "AI drafting copy: avoid it or praise it"
+},
+{
+"points": [
+"3jIhI-joTMc-73",
+"RcTjoLcUtgw-33"
+],
+"differs": "AI copywriter versus hiring a human copywriter"
+},
+{
+"points": [
+"fp5oFzSQUQQ-27",
+"3jIhI-joTMc-18"
+],
+"differs": "wording barely matters versus every detail matters"
+},
+{
+"points": [
+"fp5oFzSQUQQ-27",
+"J97"
+],
+"differs": "offer first versus pain-matched copy decisive"
+},
+{
+"points": [
+"V4-54",
+"V4-55"
+],
+"differs": "drop thumbnails or send them"
+},
+{
+"points": [
+"hpp8e7NZsDY-90",
+"rAnJtbvq6xo-17"
+],
+"differs": "never ask 15 minutes versus asking 20"
+},
+{
+"points": [
+"v3DIZLYgGrE-35",
+"WJhUygkLl_0-14"
+],
+"differs": "proposing meeting times hurts or books calls"
+},
+{
+"points": [
+"v3DIZLYgGrE-35",
+"_uvWsGqWxr0-37"
+],
+"differs": "set meeting times in the closing ask"
+},
+{
+"points": [
+"_uvWsGqWxr0-22",
+"WJhUygkLl_0-103"
+],
+"differs": "interest-based call to action: avoid or use"
+},
+{
+"points": [
+"_uvWsGqWxr0-22",
+"v3DIZLYgGrE-35"
+],
+"differs": "asking about interest loses or gains replies"
+},
+{
+"points": [
+"_uvWsGqWxr0-22",
+"XKXKCbAcsnA-23"
+],
+"differs": "\"interested in\" opener versus banning interest asks"
+},
+{
+"points": [
+"hpp8e7NZsDY-88",
+"WJhUygkLl_0-90"
+],
+"differs": "fixed structure versus structure varying by client"
+},
+{
+"points": [
+"WJhUygkLl_0-86",
+"BGGD08Hponc-21"
+],
+"differs": "short copy always wins versus client-dependent"
+},
+{
+"points": [
+"XKXKCbAcsnA-6",
+"_uvWsGqWxr0-34"
+],
+"differs": "under 65 words versus long detailed template"
+},
+{
+"points": [
+"XKXKCbAcsnA-11",
+"_uvWsGqWxr0-37"
+],
+"differs": "casual texting tone versus formal template"
+},
+{
+"points": [
+"_uvWsGqWxr0-27",
+"XKXKCbAcsnA-29"
+],
+"differs": "no research versus researched signals per prospect"
+},
+{
+"points": [
+"V6-146",
+"V6-148"
+],
+"differs": "cut staff as replaced vs no replacement seen"
+},
+{
+"points": [
+"eIO90LOus90-6",
+"vguSh8vN00Y-12"
+],
+"differs": "rising AI layoffs vs more hiring needed"
+},
+{
+"points": [
+"V6-148",
+"eIO90LOus90-83"
+],
+"differs": "AI not replacing people vs AI drove cuts"
+},
+{
+"points": [
+"vguSh8vN00Y-12",
+"xJBMTwArrWg-66"
+],
+"differs": "more ops hires vs engineer replacing many SDRs"
+},
+{
+"points": [
+"SIXvzGXWwPk-15",
+"vguSh8vN00Y-12"
+],
+"differs": "two-person scale vs much larger in-house teams"
+},
+{
+"points": [
+"SIXvzGXWwPk-56",
+"eIO90LOus90-6"
+],
+"differs": "year unpredictable vs firm 2026 layoff forecast"
+},
+{
+"points": [
+"pGqypiAg7vE-98",
+"KGLfaDQWqKk-53"
+],
+"differs": "let everyone tinker vs tinkering wasted hours"
+},
+{
+"points": [
+"b5cY2WkqlXs-47",
+"b5cY2WkqlXs-48"
+],
+"differs": "automate everything vs start with specific initiatives"
+},
+{
+"points": [
+"J63",
+"J65"
+],
+"differs": "26 look-alike domains versus three"
+},
+{
+"points": [
+"V1-9",
+"CdHBkAhQHNc-9"
+],
+"differs": "Avoid VS Code at first, or IDE easier"
+},
+{
+"points": [
+"V5-7",
+"26YGlf4IxQE-37"
+],
+"differs": "Beginners start in Claude Code or Bolt/Lovable"
+},
+{
+"points": [
+"hpp8e7NZsDY-68",
+"26YGlf4IxQE-30"
+],
+"differs": "Auto mode versus plan mode, no auto-accept"
+},
+{
+"points": [
+"JV1rc3lbUZ4-72",
+"jZR8ctZu8RI-19"
+],
+"differs": "Understand the code logic, or never read it"
+},
+{
+"points": [
+"V4-57",
+"WJhUygkLl_0-93"
+],
+"differs": "AI copy nearly ready versus sounds unnatural"
+},
+{
+"points": [
+"V6-101",
+"V6-140"
+],
+"differs": "Route everything through taskmaster, or use specialists"
+},
+{
+"points": [
+"V6-113",
+"V6-114"
+],
+"differs": "No bot maintenance versus weekly audit"
+},
+{
+"points": [
+"SIXvzGXWwPk-11",
+"rAnJtbvq6xo-47"
+],
+"differs": "Agents send follow-ups alone versus human approval"
+},
+{
+"points": [
+"b5cY2WkqlXs-34",
+"CdHBkAhQHNc-36"
+],
+"differs": "Agent emails autonomously versus review before sending"
+},
+{
+"points": [
+"dWLu_pxswo8-49",
+"jZR8ctZu8RI-62"
+],
+"differs": "Clay often unneeded versus Clay workflows power apps"
+},
+{
+"points": [
+"V1-11",
+"v3DIZLYgGrE-68"
+],
+"differs": "Custom GPTs only okay versus recommended for reps"
+},
+{
+"points": [
+"3jIhI-joTMc-122",
+"v3DIZLYgGrE-70"
+],
+"differs": "Systems owner controls follow-ups, or reps do"
+},
+{
+"points": [
+"pGqypiAg7vE-30",
+"pGqypiAg7vE-31"
+],
+"differs": "Same searches moved, or new agent research"
+},
+{
+"points": [
+"J4snZzT7HzY-4",
+"J4snZzT7HzY-5"
+],
+"differs": "Pipeline as ABM proof versus too narrow"
+},
+{
+"points": [
+"J4snZzT7HzY-36",
+"J4snZzT7HzY-37"
+],
+"differs": "One-to-one ABM simple versus very heavy"
+},
+{
+"points": [
+"3jIhI-joTMc-36",
+"V3-68"
+],
+"differs": "At least three tiers versus binary fit"
+},
+{
+"points": [
+"3jIhI-joTMc-36",
+"KBOk_ePE9Fk-26"
+],
+"differs": "Tier 2 automated or SDR versus AE manual"
+},
+{
+"points": [
+"vguSh8vN00Y-6",
+"vguSh8vN00Y-51"
+],
+"differs": "Send only hand raisers versus also MQLs"
+},
+{
+"points": [
+"3jIhI-joTMc-38",
+"vguSh8vN00Y-70"
+],
+"differs": "Refine scoring versus rethink outbound instead"
+},
+{
+"points": [
+"V1-46",
+"qw0xdTtzK1w-5"
+],
+"differs": "Autonomous relaunch versus required human approval"
+},
+{
+"points": [
+"V1-38",
+"V6-12"
+],
+"differs": "Runs unattended versus check every AI suggestion"
+},
+{
+"points": [
+"Vo9VUnzYqpw-4",
+"vguSh8vN00Y-4"
+],
+"differs": "Drop Clay entirely versus keep both"
+},
+{
+"points": [
+"hpp8e7NZsDY-59",
+"vguSh8vN00Y-27"
+],
+"differs": "Claude Code replaces Clay versus Clay stays"
+},
+{
+"points": [
+"Vo9VUnzYqpw-74",
+"vguSh8vN00Y-16"
+],
+"differs": "Building is easy versus upkeep dominates"
+},
+{
+"points": [
+"CFchTAjnMSQ-30",
+"CFchTAjnMSQ-51"
+],
+"differs": "Whether pitching saved time works"
+},
+{
+"points": [
+"3jIhI-joTMc-43",
+"vguSh8vN00Y-62"
+],
+"differs": "Website visits: recommended signal or weak one"
+},
+{
+"points": [
+"vguSh8vN00Y-60",
+"JNs9AKrjT28-8"
+],
+"differs": "Whether funding alone is a good trigger"
+},
+{
+"points": [
+"pudUuhy5BgQ-24",
+"3jIhI-joTMc-136"
+],
+"differs": "Attio: skip it, or strong AI-forward CRM"
+},
+{
+"points": [
+"3jIhI-joTMc-133",
+"qlQKWvuLSU0-58"
+],
+"differs": "Whether AI tools can replace a CRM"
+},
+{
+"points": [
+"dvSdi86fa9A-10",
+"3jIhI-joTMc-42"
+],
+"differs": "Gather every signal, or choose precisely"
+},
+{
+"points": [
+"3jIhI-joTMc-95",
+"3jIhI-joTMc-140"
+],
+"differs": "Whether agents should update the CRM yet"
+},
+{
+"points": [
+"pudUuhy5BgQ-6",
+"JV1rc3lbUZ4-70"
+],
+"differs": "skip learning code vs learn it now"
+},
+{
+"points": [
+"pudUuhy5BgQ-31",
+"JV1rc3lbUZ4-159"
+],
+"differs": "unpaid work worthless vs intern unpaid"
+},
+{
+"points": [
+"pudUuhy5BgQ-31",
+"JV1rc3lbUZ4-162"
+],
+"differs": "unpaid work worthless vs volunteer to intern"
+},
+{
+"points": [
+"dWLu_pxswo8-37",
+"JV1rc3lbUZ4-79"
+],
+"differs": "stay in current job vs get role quickly"
+},
+{
+"points": [
+"JV1rc3lbUZ4-99",
+"JV1rc3lbUZ4-193"
+],
+"differs": "no course needed vs course is fastest"
+},
+{
+"points": [
+"pudUuhy5BgQ-7",
+"JV1rc3lbUZ4-151"
+],
+"differs": "earning most vs more work, not money"
+},
+{
+"points": [
+"J114",
+"SIXvzGXWwPk-28"
+],
+"differs": "Claude best for emails vs LLM slop"
+},
+{
+"points": [
+"i_c2163FBtU-28",
+"SIXvzGXWwPk-28"
+],
+"differs": "Claude writes posts well vs AI slop"
+},
+{
+"points": [
+"i_c2163FBtU-28",
+"JV1rc3lbUZ4-187"
+],
+"differs": "use Claude for posts vs no GPT"
+},
+{
+"points": [
+"WJhUygkLl_0-110",
+"CFchTAjnMSQ-85"
+],
+"differs": "quirky gimmick voicemail vs clear business value"
+},
+{
+"points": [
+"V8-57",
+"V8-61"
+],
+"differs": "scheduled CRM refresh vs refresh at engagement"
+},
+{
+"points": [
+"V8-61",
+"3jIhI-joTMc-111"
+],
+"differs": "stale CRM tolerable vs CRM hygiene crucial"
+},
+{
+"points": [
+"HTAf1pWvUcY-24",
+"V8-85"
+],
+"differs": "text unverified lists vs keep data clean"
+},
+{
+"points": [
+"b5cY2WkqlXs-30",
+"qlQKWvuLSU0-65"
+],
+"differs": "GitHub context updates vs GitHub fails non-developers"
+},
+{
+"points": [
+"CFchTAjnMSQ-127",
+"CFchTAjnMSQ-128"
+],
+"differs": "$1,200 per opportunity versus $500 for two"
+},
+{
+"points": [
+"V3-44",
+"V8-66"
+],
+"differs": "Phone filter a must versus halves TAM"
+},
+{
+"points": [
+"V8-64",
+"Vo9VUnzYqpw-56"
+],
+"differs": "Normal fill 50-80% versus Apollo about 30%"
+},
+{
+"points": [
+"V3-61",
+"orVVn-APQMI-30"
+],
+"differs": "Contacts enriched first versus account research first"
+},
+{
+"points": [
+"3jIhI-joTMc-72",
+"iZn-AXStCB0-18"
+],
+"differs": "Enrich only what matters versus fully enrich"
+},
+{
+"points": [
+"dWLu_pxswo8-52",
+"orVVn-APQMI-10"
+],
+"differs": "Agencies skip Clay versus Clay meets all needs"
+},
+{
+"points": [
+"dvSdi86fa9A-54",
+"orVVn-APQMI-15"
+],
+"differs": "Data effectively free versus very hard to find"
+},
+{
+"points": [
+"V5-12",
+"JV1rc3lbUZ4-58"
+],
+"differs": "covers whole GTM versus mostly top-of-funnel"
+},
+{
+"points": [
+"dWLu_pxswo8-21",
+"JV1rc3lbUZ4-50"
+],
+"differs": "replaces much SDR work versus doesn't replace"
+},
+{
+"points": [
+"dWLu_pxswo8-22",
+"xJBMTwArrWg-45"
+],
+"differs": "who coined the title: Yash or Varun"
+},
+{
+"points": [
+"dvSdi86fa9A-32",
+"pudUuhy5BgQ-44"
+],
+"differs": "resemble software engineers versus engineers fit poorly"
+},
+{
+"points": [
+"pudUuhy5BgQ-18",
+"pudUuhy5BgQ-20"
+],
+"differs": "only Claude and Clay versus adding Deepline"
+},
+{
+"points": [
+"pudUuhy5BgQ-18",
+"JV1rc3lbUZ4-172"
+],
+"differs": "Claude and Clay versus Clay and Apollo"
+},
+{
+"points": [
+"pudUuhy5BgQ-17",
+"orVVn-APQMI-1"
+],
+"differs": "four or five layers versus three"
+},
+{
+"points": [
+"V5-14",
+"JV1rc3lbUZ4-20"
+],
+"differs": "always have agents work versus partial automation"
+},
+{
+"points": [
+"V6-136",
+"Vo9VUnzYqpw-76"
+],
+"differs": "cancelling Claude versus Claude best money spent"
+},
+{
+"points": [
+"hpp8e7NZsDY-61",
+"vguSh8vN00Y-49"
+],
+"differs": "Clay bills thousands versus data basically free"
+},
+{
+"points": [
+"hpp8e7NZsDY-61",
+"jEkDgA8hPmo-10"
+],
+"differs": "Launch plan credits: 15K versus 2,500"
+},
+{
+"points": [
+"RcTjoLcUtgw-43",
+"pGqypiAg7vE-50"
+],
+"differs": "handwriting services versus writing notes by hand"
+},
+{
+"points": [
+"J4snZzT7HzY-94",
+"pGqypiAg7vE-50"
+],
+"differs": "software handwriting versus real, even bad, handwriting"
+},
+{
+"points": [
+"V7-115",
+"KGLfaDQWqKk-44"
+],
+"differs": "Interview on past work versus hypothetical scenarios"
+},
+{
+"points": [
+"pudUuhy5BgQ-38",
+"JV1rc3lbUZ4-200"
+],
+"differs": "Few applicants versus competition growing daily"
+},
+{
+"points": [
+"dWLu_pxswo8-14",
+"pudUuhy5BgQ-33"
+],
+"differs": "Start before ready versus prior experience needed"
+},
+{
+"points": [
+"dWLu_pxswo8-25",
+"pudUuhy5BgQ-32"
+],
+"differs": "Average pay 127K versus 150K to 200K"
+},
+{
+"points": [
+"dWLu_pxswo8-53",
+"pudUuhy5BgQ-32"
+],
+"differs": "Agency pay abroad versus no full-time roles abroad"
+},
+{
+"points": [
+"eIO90LOus90-7",
+"eIO90LOus90-86"
+],
+"differs": "Hiring demand high versus hardest market seen"
+},
+{
+"points": [
+"eIO90LOus90-7",
+"eIO90LOus90-8"
+],
+"differs": "Job switches rising versus doubt given market mood"
+},
+{
+"points": [
+"eIO90LOus90-87",
+"eIO90LOus90-88"
+],
+"differs": "Early-stage firms hire versus pushed not to"
+},
+{
+"points": [
+"V7-53",
+"pGqypiAg7vE-89"
+],
+"differs": "Monthly launch cadence versus bundling into one moment"
+},
+{
+"points": [
+"26YGlf4IxQE-6",
+"fp5oFzSQUQQ-18"
+],
+"differs": "PDF magnets fail versus use small PDFs"
+},
+{
+"points": [
+"orVVn-APQMI-27",
+"qlQKWvuLSU0-10"
+],
+"differs": "Route to SDR versus using no SDRs"
+},
+{
+"points": [
+"V3-37",
+"hpp8e7NZsDY-41"
+],
+"differs": "Industry filter is a must versus skip it"
+},
+{
+"points": [
+"V4-28",
+"hpp8e7NZsDY-41"
+],
+"differs": "Adds industry filters versus skipping them"
+},
+{
+"points": [
+"Ouq5ayjDmmI-30",
+"hpp8e7NZsDY-36"
+],
+"differs": "Small tight lists versus 10,000 before sending"
+},
+{
+"points": [
+"Ouq5ayjDmmI-30",
+"qw0xdTtzK1w-15"
+],
+"differs": "Small lists first versus entire TAM first"
+},
+{
+"points": [
+"J04_XStLzP0-20",
+"J04_XStLzP0-22"
+],
+"differs": "One all-in-one tool versus several combined"
+},
+{
+"points": [
+"J54",
+"3jIhI-joTMc-60"
+],
+"differs": "Clay does not matter versus use Clay"
+},
+{
+"points": [
+"BUG4J-NFA9A-23",
+"KBOk_ePE9Fk-4"
+],
+"differs": "Apollo-filtered lists crowded versus Apollo great"
+},
+{
+"points": [
+"b5cY2WkqlXs-24",
+"qlQKWvuLSU0-47"
+],
+"differs": "No human review versus review costly errors"
+},
+{
+"points": [
+"3jIhI-joTMc-143",
+"b5cY2WkqlXs-45"
+],
+"differs": "Agents run everything versus only some parts"
+},
+{
+"points": [
+"J04_XStLzP0-7",
+"WJhUygkLl_0-16"
+],
+"differs": "Specific copy required versus generic copy winning niches"
+},
+{
+"points": [
+"JNs9AKrjT28-6",
+"_uvWsGqWxr0-47"
+],
+"differs": "Very narrow avatar first versus broader start"
+},
+{
+"points": [
+"WJhUygkLl_0-33",
+"_uvWsGqWxr0-47"
+],
+"differs": "Micro segment now versus start broader"
+},
+{
+"points": [
+"BGGD08Hponc-33",
+"pGqypiAg7vE-23"
+],
+"differs": "Build detailed attribution versus not demanding it"
+},
+{
+"points": [
+"eIO90LOus90-34",
+"eIO90LOus90-35"
+],
+"differs": "Founders reject low multiples versus accept them"
+},
+{
+"points": [
+"_uvWsGqWxr0-56",
+"_uvWsGqWxr0-60"
+],
+"differs": "No customer proof by email versus sharing it"
+},
+{
+"points": [
+"V8-29",
+"V8-30"
+],
+"differs": "whether win rate has one correct definition"
+},
+{
+"points": [
+"h8u840Wm-BI-44",
+"JNs9AKrjT28-25"
+],
+"differs": "whether a Loom video is valuable"
+},
+{
+"points": [
+"h8u840Wm-BI-44",
+"fp5oFzSQUQQ-20"
+],
+"differs": "whether a direct call ask is worth testing"
+},
+{
+"points": [
+"hpp8e7NZsDY-86",
+"hpp8e7NZsDY-111"
+],
+"differs": "whether to call it a \"free audit\""
+},
+{
+"points": [
+"hpp8e7NZsDY-86",
+"rAnJtbvq6xo-40"
+],
+"differs": "whether a white paper works as offer"
+},
+{
+"points": [
+"JNs9AKrjT28-25",
+"WJhUygkLl_0-22"
+],
+"differs": "whether audit offers still work"
+},
+{
+"points": [
+"hpp8e7NZsDY-87",
+"BUG4J-NFA9A-15"
+],
+"differs": "whether big guaranteed promises make offers strong"
+},
+{
+"points": [
+"WJhUygkLl_0-26",
+"WJhUygkLl_0-32"
+],
+"differs": "free work before the sales process is proven"
+},
+{
+"points": [
+"BGGD08Hponc-25",
+"BGGD08Hponc-19"
+],
+"differs": "whether offer or copy angle drives results"
+},
+{
+"points": [
+"CdHBkAhQHNc-46",
+"BGGD08Hponc-34"
+],
+"differs": "reply rate or meetings decides the winner"
+},
+{
+"points": [
+"JNs9AKrjT28-32",
+"BGGD08Hponc-17"
+],
+"differs": "change one element or everything at once"
+},
+{
+"points": [
+"WJhUygkLl_0-11",
+"iZn-AXStCB0-39"
+],
+"differs": "expect quick success or compounding over time"
+},
+{
+"points": [
+"WJhUygkLl_0-11",
+"BGGD08Hponc-14"
+],
+"differs": "quick verdict or three-month pilot"
+},
+{
+"points": [
+"BUG4J-NFA9A-18",
+"fp5oFzSQUQQ-22"
+],
+"differs": "require a call or keep friction low"
+},
+{
+"points": [
+"V4-48",
+"iZn-AXStCB0-40"
+],
+"differs": "guarantee booked calls or promise no rate"
+},
+{
+"points": [
+"V9-42",
+"dWLu_pxswo8-20"
+],
+"differs": "system keeps changing versus build once, run daily"
+},
+{
+"points": [
+"V9-42",
+"CdHBkAhQHNc-51"
+],
+"differs": "ongoing changes versus good for the year"
+},
+{
+"points": [
+"RcTjoLcUtgw-1",
+"3jIhI-joTMc-85"
+],
+"differs": "fully automated sending versus human touch winning"
+},
+{
+"points": [
+"V6-48",
+"iZn-AXStCB0-26"
+],
+"differs": "personal hooks versus relevance over \"saw your post\""
+},
+{
+"points": [
+"V6-48",
+"pGqypiAg7vE-46"
+],
+"differs": "personal hooks win versus use case matters"
+},
+{
+"points": [
+"JV1rc3lbUZ4-130",
+"pGqypiAg7vE-46"
+],
+"differs": "logo images to impress versus logos feel fake"
+},
+{
+"points": [
+"rAnJtbvq6xo-34",
+"XKXKCbAcsnA-19"
+],
+"differs": "hyper-personalise every message versus mostly none"
+},
+{
+"points": [
+"XKXKCbAcsnA-19",
+"RcTjoLcUtgw-15"
+],
+"differs": "AI personalisation useless versus AI writes whole emails"
+},
+{
+"points": [
+"XKXKCbAcsnA-19",
+"iZn-AXStCB0-10"
+],
+"differs": "AI personalisation overhyped versus transforms cold email"
+},
+{
+"points": [
+"h8u840Wm-BI-33",
+"_uvWsGqWxr0-19"
+],
+"differs": "personal lines scale versus too slow for quotas"
+},
+{
+"points": [
+"CdHBkAhQHNc-37",
+"RcTjoLcUtgw-15"
+],
+"differs": "no AI writing versus AI writes each email"
+},
+{
+"points": [
+"rAnJtbvq6xo-34",
+"_uvWsGqWxr0-44"
+],
+"differs": "hyper-personalised versus changing only name and company"
+},
+{
+"points": [
+"26YGlf4IxQE-5",
+"RcTjoLcUtgw-15"
+],
+"differs": "lead magnets replace AI personalisation versus AI emails"
+},
+{
+"points": [
+"eIO90LOus90-2",
+"eIO90LOus90-3"
+],
+"differs": "AI story required for M&A versus only premium"
+},
+{
+"points": [
+"V7-55",
+"V7-64"
+],
+"differs": "charter is a mistake versus still useful"
+},
+{
+"points": [
+"V7-55",
+"V7-63"
+],
+"differs": "skip charters versus write after listening tour"
+},
+{
+"points": [
+"V7-58",
+"V7-62"
+],
+"differs": "don't ask sales versus ask everyone internally"
+},
+{
+"points": [
+"V7-58",
+"V7-95"
+],
+"differs": "don't ask sales versus ask sales needs"
+},
+{
+"points": [
+"V7-20",
+"V7-100"
+],
+"differs": "replace one-pagers versus keep for enterprise"
+},
+{
+"points": [
+"V7-106",
+"V7-107"
+],
+"differs": "link to web page versus attach file"
+},
+{
+"points": [
+"V7-86",
+"V7-91"
+],
+"differs": "product marketing owns messaging versus depends on people"
+},
+{
+"points": [
+"vguSh8vN00Y-67",
+"vguSh8vN00Y-69"
+],
+"differs": "warm contacts will reach out versus doubtful"
+},
+{
+"points": [
+"V5-19",
+"V5-36"
+],
+"differs": "needs later improvement versus basic post ranks"
+},
+{
+"points": [
+"Vo9VUnzYqpw-49",
+"JV1rc3lbUZ4-163"
+],
+"differs": "Apollo replaced versus Apollo still needed"
+},
+{
+"points": [
+"JV1rc3lbUZ4-163",
+"qlQKWvuLSU0-60"
+],
+"differs": "Apollo needed versus Swan replaces it"
+},
+{
+"points": [
+"J24",
+"h8u840Wm-BI-16"
+],
+"differs": "5 sends per inbox versus 30 to 50"
+},
+{
+"points": [
+"V10-44",
+"h8u840Wm-BI-16"
+],
+"differs": "15 cold sends versus 30 to 50"
+},
+{
+"points": [
+"h8u840Wm-BI-16",
+"3jIhI-joTMc-76"
+],
+"differs": "30 to 50 sends versus 15 to 20"
+},
+{
+"points": [
+"J26",
+"hpp8e7NZsDY-15"
+],
+"differs": "99 Azure inboxes versus about 49 recommended"
+},
+{
+"points": [
+"h8u840Wm-BI-16",
+"RcTjoLcUtgw-26"
+],
+"differs": "5 accounts per domain versus 15"
+},
+{
+"points": [
+"hpp8e7NZsDY-15",
+"RcTjoLcUtgw-26"
+],
+"differs": "2 Google inboxes per domain versus 15"
+},
+{
+"points": [
+"V10-4",
+"V10-46"
+],
+"differs": "No lifetime limit versus a year being stretch"
+},
+{
+"points": [
+"hpp8e7NZsDY-31",
+"WJhUygkLl_0-47"
+],
+"differs": "Monthly A/B swapping versus no rotation"
+},
+{
+"points": [
+"WJhUygkLl_0-47",
+"BGGD08Hponc-9"
+],
+"differs": "No rotation versus half-month odd/even sets"
+},
+{
+"points": [
+"J37",
+"hpp8e7NZsDY-16"
+],
+"differs": "Microsoft on budget versus mostly Google"
+},
+{
+"points": [
+"V10-1",
+"J37"
+],
+"differs": "Cheap is expensive versus budget Azure choice"
+},
+{
+"points": [
+"WJhUygkLl_0-40",
+"BGGD08Hponc-8"
+],
+"differs": "Only Google/Microsoft versus adding SMTP inboxes"
+},
+{
+"points": [
+"3jIhI-joTMc-78",
+"fp5oFzSQUQQ-28"
+],
+"differs": "Avoid private servers versus mixing in SMTP"
+},
+{
+"points": [
+"V10-31",
+"V10-33"
+],
+"differs": "One mailbox per tenant versus up to five"
+},
+{
+"points": [
+"hpp8e7NZsDY-25",
+"WJhUygkLl_0-125"
+],
+"differs": "Setup takes 24 hours versus six"
+},
+{
+"points": [
+"BUG4J-NFA9A-33",
+"WJhUygkLl_0-119"
+],
+"differs": "Target similar clients versus don't niche"
+},
+{
+"points": [
+"V2-14",
+"rAnJtbvq6xo-26"
+],
+"differs": "every C-suite contact vs two-to-three cap"
+},
+{
+"points": [
+"V2-14",
+"V8-27"
+],
+"differs": "contact all executives vs avoid overworking accounts"
+},
+{
+"points": [
+"V6-52",
+"rAnJtbvq6xo-26"
+],
+"differs": "five contacts per account vs two-three"
+},
+{
+"points": [
+"CFchTAjnMSQ-39",
+"CFchTAjnMSQ-76"
+],
+"differs": "skip meetings without CEO vs talk anyway"
+},
+{
+"points": [
+"CFchTAjnMSQ-39",
+"CFchTAjnMSQ-74"
+],
+"differs": "cancel without top executive vs ask anyway"
+},
+{
+"points": [
+"pudUuhy5BgQ-23",
+"JV1rc3lbUZ4-166"
+],
+"differs": "n8n useless versus top pick"
+},
+{
+"points": [
+"jZR8ctZu8RI-32",
+"jZR8ctZu8RI-33"
+],
+"differs": "short request enough versus naming each step"
+},
+{
+"points": [
+"J41",
+"V10-59"
+],
+"differs": "forwarding domains advised versus blacklist signal"
+},
+{
+"points": [
+"V10-61",
+"WJhUygkLl_0-12"
+],
+"differs": "nothing to worry about versus uncontrollable parts"
+},
+{
+"points": [
+"WJhUygkLl_0-12",
+"WJhUygkLl_0-61"
+],
+"differs": "deliverability much tougher versus mainly competition"
+},
+{
+"points": [
+"JNs9AKrjT28-34",
+"JNs9AKrjT28-36"
+],
+"differs": "reply rates matter versus only booked calls"
+},
+{
+"points": [
+"J10",
+"_uvWsGqWxr0-7"
+],
+"differs": "calling wastes hours versus most valuable"
+},
+{
+"points": [
+"V4-8",
+"_uvWsGqWxr0-10"
+],
+"differs": "learning curve gone versus hard to learn"
+},
+{
+"points": [
+"V4-14",
+"RcTjoLcUtgw-27"
+],
+"differs": "pre-warmed skips warm-up vs never skip"
+},
+{
+"points": [
+"h8u840Wm-BI-45",
+"_uvWsGqWxr0-28"
+],
+"differs": "one follow-up vs three to four"
+},
+{
+"points": [
+"h8u840Wm-BI-45",
+"fp5oFzSQUQQ-36"
+],
+"differs": "one follow-up vs three or four"
+},
+{
+"points": [
+"WJhUygkLl_0-85",
+"_uvWsGqWxr0-5"
+],
+"differs": "replies from first email vs from follow-ups"
+},
+{
+"points": [
+"BGGD08Hponc-22",
+"_uvWsGqWxr0-5"
+],
+"differs": "follow-ups achieve nothing vs are mandatory"
+},
+{
+"points": [
+"BGGD08Hponc-27",
+"_uvWsGqWxr0-28"
+],
+"differs": "no follow-ups vs short follow-up sequence"
+},
+{
+"points": [
+"J4snZzT7HzY-49",
+"_uvWsGqWxr0-5"
+],
+"differs": "no chasers vs mandatory follow-ups"
+},
+{
+"points": [
+"h8u840Wm-BI-48",
+"_uvWsGqWxr0-52"
+],
+"differs": "silence means disinterest vs often timing"
+},
+{
+"points": [
+"rAnJtbvq6xo-42",
+"CFchTAjnMSQ-100"
+],
+"differs": "new angle each time vs same bump"
+},
+{
+"points": [
+"JNs9AKrjT28-20",
+"CFchTAjnMSQ-100"
+],
+"differs": "bare bump ignored vs keep bumping"
+},
+{
+"points": [
+"JNs9AKrjT28-20",
+"_uvWsGqWxr0-51"
+],
+"differs": "add new proof vs avoid new examples"
+},
+{
+"points": [
+"rAnJtbvq6xo-43",
+"_uvWsGqWxr0-51"
+],
+"differs": "no early call ask vs push meeting"
+},
+{
+"points": [
+"h8u840Wm-BI-3",
+"fp5oFzSQUQQ-3"
+],
+"differs": "micro-targeted campaigns vs large volume"
+},
+{
+"points": [
+"hpp8e7NZsDY-112",
+"CFchTAjnMSQ-90"
+],
+"differs": "manual LinkedIn DMs dead vs manual approach"
+},
+{
+"points": [
+"J18",
+"hpp8e7NZsDY-131"
+],
+"differs": "3-5 minutes vs 15-30 minutes"
+},
+{
+"points": [
+"HTAf1pWvUcY-27",
+"HTAf1pWvUcY-32"
+],
+"differs": "call replies vs answer by text"
+},
+{
+"points": [
+"WJhUygkLl_0-109",
+"RcTjoLcUtgw-45"
+],
+"differs": "visible human effort vs AI reply handling"
+},
+{
+"points": [
+"hpp8e7NZsDY-96",
+"I8hLGFE2YNY-3"
+],
+"differs": "small lift claimed vs thousands of calls"
+},
+{
+"points": [
+"hpp8e7NZsDY-99",
+"I8hLGFE2YNY-1"
+],
+"differs": "one generic video vs personalised videos"
+},
+{
+"points": [
+"hpp8e7NZsDY-110",
+"I8hLGFE2YNY-8"
+],
+"differs": "skip first name vs greet by name"
+}
+]
+}
