@@ -1148,6 +1148,24 @@
    "file": "Work/condensed/how-to-build-a-headless-context-layer-so.md",
    "link": "https://www.youtube.com/watch?v=oLlOx0lanhk",
    "interests": {}
+  },
+  "qlQKWvuLSU0": {
+   "title": "No SDRs, No CS, 7 People: Inside Swan's AI-Native GTM / Amos Bar Joseph",
+   "speaker": "Amos Bar Joseph",
+   "file": "Work/condensed/no-sdrs-no-cs-7-people-inside-swans.md",
+   "link": "https://www.youtube.com/watch?v=qlQKWvuLSU0",
+   "interests": {
+    "Swan": {
+     "kind": "own-offer",
+     "seen_in": "qlQKWvuLSU0",
+     "where": "Side topics, line 230"
+    },
+    "GTM Engineer School": {
+     "kind": "own-offer",
+     "seen_in": "qlQKWvuLSU0",
+     "where": "Side topics, line 231"
+    }
+   }
   }
  },
  "topics": {
@@ -13874,6 +13892,15 @@
      "quote": "An agent checks every email before it can send. [17:50]",
      "where": "Checks and testing, line 157",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The messages are all lowercase, Jeremy's style, meant to signal that the sender is not beneath the reader. [00:45:32, 00:45:46]",
+     "quote": "Amos: the messages are all lowercase, Jeremy's style, meant to signal that the sender is not beneath the reader. [00:45:32, 00:45:46]",
+     "where": "Screen share: the morning routine, line 167",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -14321,7 +14348,8 @@
     "BGGD08Hponc",
     "v3DIZLYgGrE",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "qlQKWvuLSU0"
    ]
   },
   "offer creation": {
@@ -19575,6 +19603,15 @@
      "quote": "Gong: is SVP of Marketing at WorkSpan. [00:00]",
      "where": "Position, line 11",
      "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Swan is Amos's third company, and having built two companies gave him the courage to drop the old playbook and design from scratch. [00:11:22, 00:35:08]",
+     "quote": "Amos: this is his third company. [00:11:22]",
+     "where": "Why build lean, line 38",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {},
@@ -19620,7 +19657,8 @@
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
     "pGqypiAg7vE",
-    "oLlOx0lanhk"
+    "oLlOx0lanhk",
+    "qlQKWvuLSU0"
    ]
   },
   "data enrichment": {
@@ -20605,6 +20643,24 @@
      "quote": "Find mobile numbers for top leads only. [10:35]",
      "where": "The waterfall (total list down to verified list), line 80",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Swan",
+     "text": "A new Swan pricing change due in the month after the recording date will make data extremely cheap. Swan aims for near-zero margin on data because it is an AI company and data is its wedge. [01:01:09]",
+     "quote": "Amos: a new Swan pricing change due in the next month (from the recording date) will make data extremely cheap. [01:01:09]",
+     "where": "Actions and next steps, line 25",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Swan",
+     "text": "Swan's data comes from dozens of enrichment providers through a marketplace and is paid for with pay-as-you-go credits. [01:00:41]",
+     "quote": "Amos: data comes from dozens of enrichment providers through a marketplace. [01:00:41]",
+     "where": "CRM and data, line 181",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -20948,7 +21004,8 @@
     "jEkDgA8hPmo",
     "orVVn-APQMI",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "qlQKWvuLSU0"
    ]
   },
   "account research": {
@@ -23561,6 +23618,33 @@
      "quote": "Some version of the CRM enrichment process appears in every system built. [07:23, 07:56]",
      "where": "Position, line 15",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "In an AI-native world the builders' opinions matter more than coding speed, which can just produce slop. [00:19:44]",
+     "quote": "Amos: in an AI-native world the builders' opinions matter more than coding speed, which can just produce slop. [00:19:44]",
+     "where": "Onboarding: self-serve and forward deployed, line 79",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A less advanced builder focuses on single tasks such as sending, personalising or researching, while an AI-native builder designs the chain: account signal, research, score, draft, approve or auto-send. [00:27:47]",
+     "quote": "Amos: a less advanced builder focuses on single tasks such as sending, personalising or researching. [00:27:47]",
+     "where": "Builders and process, line 102",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "AI is less about replacing work than moving humans to think about the process: software developers stopped writing code yet work twice as hard, now on how software gets built, and the same shift applies to go-to-market engineering. [00:28:11, 00:28:34]",
+     "quote": "Amos: AI is less about replacing work than moving humans to think about the process. [00:28:11]",
+     "where": "Builders and process, line 104",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -23847,7 +23931,8 @@
     "KBOk_ePE9Fk",
     "jZR8ctZu8RI",
     "xJBMTwArrWg",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "qlQKWvuLSU0"
    ]
   },
   "seo content": {
@@ -25131,6 +25216,15 @@
      "quote": "He says the build took him time, thought and experience, not one day. [23:34]",
      "where": "Starting small, line 201",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The aim is one system that unifies workflows so they compound: pipeline, inbound, ABM, deal acceleration and expansion engines should be cohesive, scalable and compounding on one shared layer. [01:02:05, 01:02:37]",
+     "quote": "Amos: the aim is one system that unifies pipeline workflows so that they compound. [01:02:05]",
+     "where": "The goal: a compounding engine, line 223",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -25200,7 +25294,8 @@
     "b5cY2WkqlXs",
     "jEkDgA8hPmo",
     "BGGD08Hponc",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "qlQKWvuLSU0"
    ]
   },
   "account scoring": {
@@ -25739,6 +25834,24 @@
      "quote": "Sobers: prioritizing accounts matters; ABM-style personalization mostly does not work on him or Varonis. [23:30, 23:59]",
      "where": "Position, line 15",
      "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Amos splits go-to-market into pipeline generation, deals and expansion. In pipeline generation, scoring is the mechanism that decides where human time goes. [00:36:58, 00:37:56]",
+     "quote": "Amos: he splits go-to-market into pipeline generation, deals and expansion. [00:36:58]",
+     "where": "Who decides: machine or human, line 127",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Swan",
+     "text": "Perfecting a score is hard, but building one in Swan is simple. [00:37:56]",
+     "quote": "Amos: perfecting a score is hard, but building one in Swan is simple. [00:37:56]",
+     "where": "Who decides: machine or human, line 129",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -25979,6 +26092,17 @@
       "quote": "The lead score decides how much is spent per lead. [20:56]",
       "where": "Step 4: surround sound (channels by score), line 182"
      }
+    ],
+    "managing ai agents": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "managing ai agents",
+      "reason": "Scoring decides where human time goes and which accounts run fully automated.",
+      "quote": "Amos: in pipeline generation, scoring is the mechanism that decides where human time goes. [00:37:56]",
+      "where": "Who decides: machine or human, line 128"
+     }
     ]
    },
    "sources": [
@@ -25998,7 +26122,8 @@
     "jEkDgA8hPmo",
     "orVVn-APQMI",
     "RcTjoLcUtgw",
-    "pGqypiAg7vE"
+    "pGqypiAg7vE",
+    "qlQKWvuLSU0"
    ]
   },
   "buying signals": {
@@ -26868,6 +26993,14 @@
      "quote": "Sobers: vendor intent signals, such as whether an account reads cybersecurity articles on Bloomberg, are very weak to him. [24:55]",
      "where": "ABM and account prioritization, line 111",
      "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Two separate touches from one account, such as a site visit and another action, can be seen together and given their own process. [01:02:05, 01:02:20]",
+     "quote": "Amos example: two separate touches from one account, such as a site visit and another action, can be seen together and given their own process. [01:02:05, 01:02:20]",
+     "where": "The goal: a compounding engine, line 224",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -27059,6 +27192,17 @@
       "quote": "| D. Signals and research | Contact and account | Events and changes at the person or company | [04:56, 05:27] |",
       "where": "Enrichment design: four layers, line 62"
      }
+    ],
+    "closed lost reactivation": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "tool-for",
+      "from": "buying signals",
+      "to": "closed lost reactivation",
+      "reason": "A CEO liking a post flagged a closed-lost account for reactivation.",
+      "quote": "Amos example: Flinks (name not checked) was flagged as a closed-lost reactivation after its CEO liked a post by Amos. [00:43:07]",
+      "where": "Screen share: the morning routine, line 154"
+     }
     ]
    },
    "sources": [
@@ -27083,7 +27227,8 @@
     "xJBMTwArrWg",
     "jEkDgA8hPmo",
     "orVVn-APQMI",
-    "pGqypiAg7vE"
+    "pGqypiAg7vE",
+    "qlQKWvuLSU0"
    ]
   },
   "sales intelligence platforms": {
@@ -27194,6 +27339,15 @@
      "quote": "| A speaker | Apollo | Most common database; has limits now but its filters and keywords matter | [01:05:21] |",
      "where": "Top tools besides Clay, line 286",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Swan",
+     "text": "Swan says it replaces Clay, Apollo, ZoomInfo and sales engagement tools, offering context, orchestration and apps as go-to-market infrastructure for agentic processes. It does not aim to replace Claude, which people keep using as a thought partner and for other work. [00:59:53, 01:00:11]",
+     "quote": "Amos: Swan says it replaces Clay, Apollo, ZoomInfo and sales engagement tools. [00:59:53]",
+     "where": "CRM and data, line 178",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -27244,7 +27398,8 @@
     "Vo9VUnzYqpw",
     "hpp8e7NZsDY",
     "J04_XStLzP0",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "qlQKWvuLSU0"
    ]
   },
   "cold calling": {
@@ -27922,6 +28077,32 @@
      "quote": "Alternatives to HubSpot: Google Sheets, Airtable, Attio, Close.io, Supabase. [00:53]",
      "where": "Layer 1: system of record, line 33",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "tool",
+     "interest": "Swan",
+     "text": "Swan can now build apps on top of the company's back end. Amos's pipeline review app lists the companies under consideration, gives summaries and account breakdowns (shown on screen) and lets him chat with Swan about the pipeline from inside the app. [00:42:10, 00:42:38]",
+     "quote": "Amos: Swan can build apps on top of the company's back end, a new capability. [00:42:10]",
+     "where": "Screen share: the morning routine, line 149",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Swan",
+     "text": "Technically Swan could replace a CRM, though in principle it depends on the company. For many companies Swan is the system of record for TAM and top of funnel, including awareness, MQLs and closed-lost re-engagement, while they keep a CRM as the record for pipeline, where clean, reliable data matters. [00:46:11, 00:46:40, 00:47:09]",
+     "quote": "Amos: technically Swan could replace a CRM; in principle it depends on the company. [00:46:11]",
+     "where": "CRM and data, line 172",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Swan",
+     "text": "Swan runs HubSpot as its CRM, but has needed it less and less as it has grown, and Amos had not opened the HubSpot interface in about six months. [00:57:01]",
+     "quote": "Amos: Swan itself runs HubSpot as its CRM. [00:57:01]",
+     "where": "CRM and data, line 175",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -27962,7 +28143,8 @@
     "pudUuhy5BgQ",
     "JV1rc3lbUZ4",
     "3jIhI-joTMc",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "qlQKWvuLSU0"
    ]
   },
   "workflow automation": {
@@ -28609,6 +28791,24 @@
      "quote": "Example: they built a custom social signal scraper in n8n. [03:23]",
      "where": "Layer 3: automation and governance, line 51",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The process matters most: define it first, then iterate on it hard and repeatedly, optimising for iteration rather than perfection. [00:27:47, 00:28:11, 00:29:04, 00:58:23]",
+     "quote": "Amos: the process matters most, and the work is then repeated iteration on it. [00:27:47, 00:28:11]",
+     "where": "Position, line 14",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For any go-to-market function, first map the process, second map the systems it uses, and third set the best practices, meaning what to do and what to avoid. [00:57:53, 00:58:23]",
+     "quote": "Amos: for any go-to-market function, first map the process. [00:57:53, 00:58:23]",
+     "where": "Actions and next steps, line 21",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -28750,7 +28950,8 @@
     "jZR8ctZu8RI",
     "xJBMTwArrWg",
     "jEkDgA8hPmo",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "qlQKWvuLSU0"
    ]
   },
   "work logging and handoff": {
@@ -29041,6 +29242,22 @@
      "quote": "Everett: email the people you are meeting a custom app relevant to the meeting. [22:36]",
      "where": "Ideas to extend the app, line 171",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "After Jeremy, the VP (name not checked), holds a demo or scoping call, Swan reads the transcript, evaluates it against BANT and proposes a CRM update with a note, a deal stage move, a follow-up message and opening a deal room with chosen assets. [00:40:07, 00:40:36]",
+     "quote": "Amos: Jeremy, the VP, holds a demo or scoping call. (name not checked) [00:40:07]",
+     "where": "After a sales call, line 140",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "Jeremy approves Swan's post-call plan or changes it, such as holding the stage, adding an asset or disputing the BANT result. [00:40:36, 00:40:57]",
+     "quote": "Amos: Jeremy approves the plan or changes it, such as holding the stage, adding an asset or disputing the BANT result. [00:40:36, 00:40:57]",
+     "where": "After a sales call, line 146",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -29091,7 +29308,8 @@
     "DtiKujg-gfc",
     "SIXvzGXWwPk",
     "3jIhI-joTMc",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "qlQKWvuLSU0"
    ]
   },
   "account management": {
@@ -29234,6 +29452,15 @@
      "quote": "Sobers: in big enterprises the CSM may not know the team you need to expand into, so marketing has to reach it. [10:15]",
      "where": "Goals, line 43",
      "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In a good AI product most revenue should come after the first sale, so the new post-sale role goes on the attack for expansion as well as keeping customers successful. [00:31:39, 00:31:51]",
+     "quote": "Amos: in a good AI product most revenue should come after the first sale. [00:31:39]",
+     "where": "Roles and hiring, line 115",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -29247,13 +29474,25 @@
       "quote": null,
       "where": null
      }
+    ],
+    "customer support": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "unknown",
+      "from": "customer support",
+      "to": "account management",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
     "DtiKujg-gfc",
     "SIXvzGXWwPk",
     "CFchTAjnMSQ",
-    "pGqypiAg7vE"
+    "pGqypiAg7vE",
+    "qlQKWvuLSU0"
    ]
   },
   "market and competitor monitoring": {
@@ -32162,6 +32401,14 @@
      "quote": "A speaker: one GTM engineer posting pays $190k to $230k, while another pays far less for basically a different job. [17:45, 18:14]",
      "where": "Job market, line 181",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "Swan recently hired a researcher instead of a marketer to run growth. [00:29:53]",
+     "quote": "Jared: Swan recently hired a researcher instead of a marketer to run growth. [00:29:53]",
+     "where": "Roles and hiring, line 110",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -32204,7 +32451,8 @@
     "pudUuhy5BgQ",
     "JV1rc3lbUZ4",
     "eIO90LOus90",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "qlQKWvuLSU0"
    ]
   },
   "outbound metrics": {
@@ -33399,6 +33647,15 @@
      "quote": "| Narrator | Raised by September 2026 | $115 million | [07:02] |",
      "where": "Growth and scale, line 100",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Swan",
+     "text": "In 2025 Swan went from zero to over 200 customers with three founders and no employees, which Amos confirms. Jared read that it has since passed 300 customers and is at seven figures of ARR, and he puts headcount at about seven. [00:09:56, 00:10:23]",
+     "quote": "Jared: in 2025 Swan went from zero to over 200 customers with three founders and no employees, which Amos confirms. [00:09:56]",
+     "where": "Company facts, line 28",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -33417,7 +33674,8 @@
    "sources": [
     "EWSGECVxbCc",
     "eIO90LOus90",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "qlQKWvuLSU0"
    ]
   },
   "follow up strategy": {
@@ -34878,6 +35136,33 @@
      "quote": "Bussing: company choice limits a rep's growth, so move to a company where you can win. [40:10]",
      "where": "Side topics, line 251",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "GTM Engineer School",
+     "text": "Jared runs GTM Engineer School, which sells an eight-week live cohort with two live hours a week. Its stack is built on Claude, with access to Clay, Octave, Swan and Sumble, students get Swan access for a few months, it ends in a capstone project supported by practitioners, and registration for cohort five was due to close on Monday 28 September. [00:13:43, 00:15:25, 00:15:45, 01:01:09, 01:01:39]",
+     "quote": "Jared runs GTM Engineer School, which sells an eight-week live cohort with two live hours a week. [00:13:43, 00:15:25, 00:15:45]",
+     "where": "Side topics, line 231",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "GTM Engineer School",
+     "text": "A webinar with Anthony Goldbloom of Sumble on prioritising and scoring was set for the next day (name not checked), and a context engineering session with Zach of Octave and Sam was set for Thursday (name not checked). [00:14:09, 00:14:39, 00:15:00]",
+     "quote": "Jared: a webinar with Anthony Goldbloom of Sumble on prioritising and scoring was set for the next day. (name not checked) [00:14:09, 00:14:39]",
+     "where": "Side topics, line 236",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Jared recalls Guillaume Cabane (name not checked) as far ahead of others, names Yash of Clay as another standout guest (name not checked), and names Josh Woodfield (name not checked) as a practitioner who knows the pitfalls, the failed projects and where to start for quick value. [00:07:00, 00:07:30, 00:08:00]",
+     "quote": "Jared: he recalls Guillaume Cabane (name not checked) as far ahead of others. [00:07:00]",
+     "where": "Side topics, line 238",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -34911,7 +35196,8 @@
     "eIO90LOus90",
     "vguSh8vN00Y",
     "xJBMTwArrWg",
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "qlQKWvuLSU0"
    ]
   },
   "ideal customer profile": {
@@ -35178,6 +35464,15 @@
      "quote": "Define the ideal customer: industry, revenue, employees, geography, tech signals. [08:40, 09:09]",
      "where": "The waterfall (total list down to verified list), line 75",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Swan",
+     "text": "Swan's opinions suit small AI-native startups pushing to do more with agents, and Series A to C companies with an unfinished AI go-to-market shift that were not built on AI-native foundations. Amos says Swan does not understand large complex enterprises well enough and doubts it would fit an Uber or a Deloitte. [00:03:45, 00:04:30, 00:16:13, 00:16:45, 00:58:45, 00:59:06]",
+     "quote": "Amos: one customer type is small AI-native startups pushing to do more with agents. [00:04:30, 00:16:13]",
+     "where": "Customers and fit, line 58",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -35289,7 +35584,8 @@
     "BUG4J-NFA9A",
     "-dwof7n7ELE",
     "WJhUygkLl_0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "qlQKWvuLSU0"
    ]
   },
   "build versus buy": {
@@ -36320,9 +36616,48 @@
      "quote": "Gong: spent two years experimenting with many tools. [00:00, 00:28]",
      "where": "What was tried first, line 27",
      "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "For more mature companies the hardest complexity is human process, more than systems or data: a 200-person company has more stakeholders, cross-department processes and differing governance. Shifting from processes built for humans doing most work to humans doing only the strategic work involves a lot of friction. [00:16:45, 00:17:13, 00:17:42]",
+     "quote": "Amos: for the more mature ones the hardest complexity is human process, more than systems or data. [00:16:45, 00:17:13]",
+     "where": "Customers and fit, line 61",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Successful companies redesign the process instead of bolting on an LLM call for research, and starting from the redesign gets better results much faster. [00:18:07]",
+     "quote": "Amos: successful companies redesign the process instead of bolting on an LLM call for research. [00:18:07]",
+     "where": "Customers and fit, line 65",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Go-to-market users have become much more sophisticated in the last couple of years. [00:26:48, 00:27:18]",
+     "quote": "Amos: go-to-market users have also become much more sophisticated in the last couple of years. [00:26:48, 00:27:18]",
+     "where": "AI product onboarding, line 99",
+     "source": "qlQKWvuLSU0"
     }
    ],
-   "related": {},
+   "related": {
+    "lean ai native company design": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "unknown",
+      "from": "lean ai native company design",
+      "to": "ai adoption",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
    "sources": [
     "SIXvzGXWwPk",
     "b5cY2WkqlXs",
@@ -36331,7 +36666,8 @@
     "vguSh8vN00Y",
     "xJBMTwArrWg",
     "pGqypiAg7vE",
-    "oLlOx0lanhk"
+    "oLlOx0lanhk",
+    "qlQKWvuLSU0"
    ]
   },
   "managing ai agents": {
@@ -36681,6 +37017,42 @@
      "quote": "Everett: many go-to-market engineers may soon have builds running even away from the computer, with very large productivity gains. [09:53]",
      "where": "Side topics, line 185",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Humans are the most valuable resource, so they should get the most strategic tasks, with everything else flowing below. [00:37:26]",
+     "quote": "Amos: humans are the most valuable resource, so they get the most strategic tasks and everything else flows below. [00:37:26]",
+     "where": "Position, line 15",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "AI can run pipeline end to end: signal monitoring, research, CRM check, scoring, draft, then send or escalate. [00:38:20]",
+     "quote": "Amos: AI can run pipeline end to end: signal monitoring, research, CRM check, scoring, draft, then send or escalate. [00:38:20]",
+     "where": "Who decides: machine or human, line 130",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Strategic high-value accounts get a human decision on how to engage, because the human adds intuition from years in the trade and may synthesise the AI's context better. Less strategic accounts run fully automated, end to end. [00:38:46, 00:39:13]",
+     "quote": "Amos: strategic high-value accounts get a human decision on how to engage. [00:38:46, 00:39:13]",
+     "where": "Who decides: machine or human, line 131",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For deals the better test of where to put a human is cost of error, since an AE cares about every deal, though deal size potential can still help allocate effort. Where an error would be very costly a human reviews, which cuts the cost of error to almost zero and lets the operation scale. [00:39:13, 00:39:39, 00:40:07, 00:41:14]",
+     "quote": "Amos: for deals the better test is cost of error, since an AE cares about every deal. [00:39:13, 00:39:39]",
+     "where": "Who decides: machine or human, line 134",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -36693,6 +37065,15 @@
       "reason": "An agent is only as good as the data under it.",
       "quote": "Jacquet: an agent is only as good as the data under it, and that data has been RevOps' job. [01:49]",
       "where": "Position, line 12"
+     },
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "shapes",
+      "from": "company context for agents",
+      "to": "managing ai agents",
+      "reason": "Connecting all go-to-market context lets AI take on more processes without a human guarding against big mistakes.",
+      "quote": "Jared: connecting all go-to-market context lets AI take on more processes without a human guarding against big mistakes, which Amos agrees with. [01:03:07, 01:03:36]",
+      "where": "The goal: a compounding engine, line 227"
      }
     ],
     "ideal customer profile": [
@@ -36727,6 +37108,17 @@
       "quote": "Jacquet: agents can take over managers' data work, call review, playbook checks, alerts and deal review. [33:24]",
       "where": "Results to show, line 168"
      }
+    ],
+    "account scoring": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "managing ai agents",
+      "reason": "Scoring decides where human time goes and which accounts run fully automated.",
+      "quote": "Amos: in pipeline generation, scoring is the mechanism that decides where human time goes. [00:37:56]",
+      "where": "Who decides: machine or human, line 128"
+     }
     ]
    },
    "sources": [
@@ -36735,7 +37127,8 @@
     "b5cY2WkqlXs",
     "-dwof7n7ELE",
     "vguSh8vN00Y",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "qlQKWvuLSU0"
    ]
   },
   "linkedin outreach": {
@@ -37730,6 +38123,15 @@
      "quote": "Sobers: campaigns often drop video because it takes too long, so demand is there, including firms that manage one or two a year. [49:02]",
      "where": "Audience Q&A: building a video agency today, line 198",
      "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "An FDE is essentially a new name for implementation or professional services, and Amos predicts the FDE bubble will burst: companies spending heavily on services to cover a weak product on top of an LLM will not survive, while those with good unit economics will. [00:21:08, 00:21:38, 00:22:05]",
+     "quote": "Amos: an FDE is essentially a new name for implementation or professional services. [00:21:08]",
+     "where": "Onboarding: self-serve and forward deployed, line 82",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -37765,7 +38167,8 @@
     "i_c2163FBtU",
     "WJhUygkLl_0",
     "iZn-AXStCB0",
-    "pGqypiAg7vE"
+    "pGqypiAg7vE",
+    "qlQKWvuLSU0"
    ]
   },
   "winning first clients": {
@@ -39031,6 +39434,38 @@
      "quote": "Bussing: balance this targeting with sheer volume of conversations. [53:46]",
      "where": "Pareto prospecting (who to call first), line 246",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "Flinks (name not checked) was flagged as a closed-lost reactivation after its CEO liked Amos's post about his Anthropic bills. The account had visited the website a couple of times, had a demo and reached legal review, was lost because Swan lacked SOC 2 (which it now has), had wanted to be told when SOC 2 was ready, and is tiered gold, below diamond, and worth Jeremy's attention. [00:43:07, 00:43:32, 00:43:57]",
+     "quote": "Amos example: Flinks (name not checked) was flagged as a closed-lost reactivation after its CEO liked a post by Amos. [00:43:07]",
+     "where": "Screen share: the morning routine, line 154",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "A one-line prompt asks for outreach based on the closed-lost re-engagement part of the outreach skill, with two sequences, one from Ido (name not checked), from product, who ran the demo, and one from Amos (name not checked). Amos sends a separate CEO-to-CEO message, a practice Swan likes. [00:43:57, 00:44:17, 00:44:35, 00:45:03]",
+     "quote": "Amos example: a one-line prompt asks for outreach based on the closed-lost re-engagement part of the outreach skill. [00:43:57, 00:44:17]",
+     "where": "Screen share: the morning routine, line 160",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "The reactivation email says the SOC 2 blocker that paused legal review is cleared, so it is worth revisiting. The sequence includes a connection request and shares assets inside it. [00:45:03, 00:45:46]",
+     "quote": "Amos example: the email says the SOC 2 blocker that paused legal review is cleared, so it is worth revisiting. [00:45:03]",
+     "where": "Screen share: the morning routine, line 163",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "The user then approves and sends the sequence Swan drafted. [00:45:46]",
+     "quote": "Amos: the user then approves and sends. [00:45:46]",
+     "where": "Screen share: the morning routine, line 169",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -39066,11 +39501,34 @@
       "quote": null,
       "where": null
      }
+    ],
+    "company context for agents": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "shapes",
+      "from": "company context for agents",
+      "to": "closed lost reactivation",
+      "reason": "A short outreach prompt works only because the process was defined in the context layer beforehand.",
+      "quote": "Amos: a short prompt works only because the process was defined and iterated in the context layer beforehand. [00:44:17, 00:44:35]",
+      "where": "Screen share: the morning routine, line 162"
+     }
+    ],
+    "buying signals": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "tool-for",
+      "from": "buying signals",
+      "to": "closed lost reactivation",
+      "reason": "A CEO liking a post flagged a closed-lost account for reactivation.",
+      "quote": "Amos example: Flinks (name not checked) was flagged as a closed-lost reactivation after its CEO liked a post by Amos. [00:43:07]",
+      "where": "Screen share: the morning routine, line 154"
+     }
     ]
    },
    "sources": [
     "J4snZzT7HzY",
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "qlQKWvuLSU0"
    ]
   },
   "relationship selling": {
@@ -39971,6 +40429,15 @@
      "quote": "Route very high-value accounts to an SDR. [08:57]",
      "where": "System 2: inbound, line 109",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Swan",
+     "text": "For top of funnel Amos works in Slack, where strategic MQLs arrive. [00:42:38, 00:43:07]",
+     "quote": "Amos: for top of funnel he works in Slack, where strategic MQLs arrive. [00:42:38, 00:43:07]",
+     "where": "Screen share: the morning routine, line 153",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -39989,7 +40456,8 @@
    "sources": [
     "3jIhI-joTMc",
     "jZR8ctZu8RI",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "qlQKWvuLSU0"
    ]
   },
   "event based outreach": {
@@ -40515,6 +40983,111 @@
      "quote": "Short: keeping context up to date in this layer is one of the big unlocks. [07:12]",
      "where": "Host's view, line 102",
      "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Where the context layer lives is arguably today's most important go-to-market question. [00:47:51]",
+     "quote": "Amos: where the context layer lives is arguably today's most important go-to-market question. [00:47:51]",
+     "where": "Position, line 16",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A context layer is only good if both humans and agents can read and understand it, seeing what they are reading, what they change and how to reach each folder. A cloud setup with a good interface for both simplifies a lot by itself. [00:52:07, 00:52:57, 00:54:49]",
+     "quote": "Amos: a context layer is only good if both humans and agents can read and understand it. [00:52:57]",
+     "where": "Position, line 17",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Swan",
+     "text": "Swan carries the team's opinions and taste in go-to-market: its file system says how to write a scoring skill or handle a demo request, and it pushes back while you define a process. Infrastructure for agentic workflows is not enough without opinions on how to build on it, and this built-in taste in context design is the main edge of a go-to-market-specific tool. [00:19:21, 00:19:44, 00:25:04, 00:55:48, 00:56:03, 00:56:31]",
+     "quote": "Amos: Swan carries the team's opinions and taste in go-to-market. [00:19:21, 00:19:44]",
+     "where": "Onboarding: self-serve and forward deployed, line 78",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A short prompt works only because the process was defined and iterated in the context layer beforehand. [00:44:17, 00:44:35]",
+     "quote": "Amos: a short prompt works only because the process was defined and iterated in the context layer beforehand. [00:44:17, 00:44:35]",
+     "where": "Screen share: the morning routine, line 162",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Swan",
+     "text": "A context stack has six stages: (1) chatting with a Claude or ChatGPT subscription, the starting point; (2) the assistant connected to the CRM and other tools, so you can question your own data; (3) small specialised agents doing async work, with much repeated effort; (4) local files such as an ICP file read by Claude Code or similar, which agents reuse on each task; (5) GitHub in the cloud, enough for a solo builder but breaking down for team collaboration; (6) a shared layer for agents, builders and non-technical staff, the end goal, for which Amos uses Swan. [00:47:51, 00:48:20, 00:48:44, 00:49:13, 00:49:34, 00:50:27, 00:50:42]",
+     "quote": "| 1 | A Claude or ChatGPT subscription that you chat with | Starting point | [00:47:51] |",
+     "where": "The six stages of a context stack, line 192",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "More mature companies often go back from GitHub to Notion or Google Drive for go-to-market documentation, so the VP of Marketing can contribute messaging and the CRO can explain how BANT is applied. Non-technical people usually hold the most important context. [00:49:34, 00:49:57, 00:50:42]",
+     "quote": "Amos: more mature companies often go back from GitHub to Notion or Google Drive for go-to-market documentation. [00:49:34, 00:49:57]",
+     "where": "The six stages of a context stack, line 199",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "GitHub suits agents and fails people who are not developers, who see no reason to learn versioning to explain messaging or ICP changes. Notion suits people, but its API limits agents badly. [00:51:38, 00:52:30]",
+     "quote": "Amos: GitHub suits agents and fails people who are not developers, who see no reason to learn versioning to explain messaging or ICP changes. [00:51:38, 00:52:30]",
+     "where": "GitHub, Notion and Swan, line 205",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "tool",
+     "interest": "Swan",
+     "text": "Swan holds skills and a workspace, with hundreds of skills at Amos's company. Skills have version history, users can chat with Swan about an open skill and change it, and there are personal and organisational file systems. [00:52:57, 00:53:23, 00:53:45, 00:54:04]",
+     "quote": "Amos: Swan holds skills and a workspace, with hundreds of skills at his company. [00:52:57, 00:53:23]",
+     "where": "GitHub, Notion and Swan, line 208",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "A \"handle demo request\" skill reads as numbered steps (shown on screen) and points to a separate CRM update skill that can be opened from it. [00:53:23, 00:53:45, 00:54:04]",
+     "quote": "Amos example: a \"handle demo request\" skill reads as numbered steps (shown on screen). [00:53:23, 00:53:45]",
+     "where": "GitHub, Notion and Swan, line 209",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "tool",
+     "interest": "Swan",
+     "text": "Claude can push a finished document, such as an ICP doc, into Swan's context through MCP. [00:55:20]",
+     "quote": "Amos: Claude can push a finished document, such as an ICP doc, into Swan's context through MCP. [00:55:20]",
+     "where": "GitHub, Notion and Swan, line 215",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep CRM update logic in its own single skill, outside the demo skill, and keep demo request handling in one place too, to avoid later complexity. [00:56:03, 00:56:31]",
+     "quote": "Amos: keep CRM update logic in its own single skill, outside the demo skill, to avoid later complexity. [00:56:03, 00:56:31]",
+     "where": "GitHub, Notion and Swan, line 218",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "People in the chat, like Jared, are stringing together Claude, GitHub and other tools as their context layer. Connecting all go-to-market context lets AI take on more processes without a human guarding against big mistakes, which Amos agrees with. [01:03:07, 01:03:36]",
+     "quote": "Jared: people in the chat, like him, are stringing together Claude, GitHub and other tools as their context layer. [01:03:07]",
+     "where": "The goal: a compounding engine, line 226",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -40549,6 +41122,15 @@
       "reason": "An agent is only as good as the data under it.",
       "quote": "Jacquet: an agent is only as good as the data under it, and that data has been RevOps' job. [01:49]",
       "where": "Position, line 12"
+     },
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "shapes",
+      "from": "company context for agents",
+      "to": "managing ai agents",
+      "reason": "Connecting all go-to-market context lets AI take on more processes without a human guarding against big mistakes.",
+      "quote": "Jared: connecting all go-to-market context lets AI take on more processes without a human guarding against big mistakes, which Amos agrees with. [01:03:07, 01:03:36]",
+      "where": "The goal: a compounding engine, line 227"
      }
     ],
     "revops role": [
@@ -40583,12 +41165,24 @@
       "quote": "Gong: he added it to Octave and announced it on Slack. [05:39]",
       "where": "Use case: rolling out a new sales play, line 88"
      }
+    ],
+    "closed lost reactivation": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "shapes",
+      "from": "company context for agents",
+      "to": "closed lost reactivation",
+      "reason": "A short outreach prompt works only because the process was defined in the context layer beforehand.",
+      "quote": "Amos: a short prompt works only because the process was defined and iterated in the context layer beforehand. [00:44:17, 00:44:35]",
+      "where": "Screen share: the morning routine, line 162"
+     }
     ]
    },
    "sources": [
     "b5cY2WkqlXs",
     "-dwof7n7ELE",
-    "oLlOx0lanhk"
+    "oLlOx0lanhk",
+    "qlQKWvuLSU0"
    ]
   },
   "revops role": {
@@ -41175,6 +41769,24 @@
      "quote": "Asad: concentration was a theme across the whole technology economy, not only venture. [35:38]",
      "where": "Chart: concentration in venture capital (Asad), line 171",
      "source": "eIO90LOus90"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Swan",
+     "text": "Swan raised about $6M in February. [00:10:23]",
+     "quote": "Jared: Swan raised about $6M in February. [00:10:23]",
+     "where": "Company facts, line 34",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Jared, who works in VC, says companies are now valued differently: investors want ARR growing much faster than the team, and team growth no longer impresses. [00:12:45]",
+     "quote": "Jared: investors now want ARR growing much faster than the team; team growth no longer impresses. [00:12:45]",
+     "where": "Why build lean, line 43",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -41191,7 +41803,8 @@
     ]
    },
    "sources": [
-    "eIO90LOus90"
+    "eIO90LOus90",
+    "qlQKWvuLSU0"
    ]
   },
   "ai company competition": {
@@ -42349,6 +42962,15 @@
      "quote": "Scoring stops money being spent on every lead equally. [11:57]",
      "where": "His waterfall result, line 107",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Swan",
+     "text": "Tooling follows the channel: if buyers are on LinkedIn the process needs LinkedIn automation, which Amos says Swan provides, and if outbound runs on email it may need good deliverability infrastructure. [00:57:53]",
+     "quote": "Amos: if buyers are on LinkedIn, the process needs LinkedIn automation, which he says Swan provides. [00:57:53]",
+     "where": "Outbound tooling, line 186",
+     "source": "qlQKWvuLSU0"
     }
    ],
    "related": {
@@ -42376,7 +42998,8 @@
    "sources": [
     "CFchTAjnMSQ",
     "orVVn-APQMI",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "qlQKWvuLSU0"
    ]
   },
   "lead magnets": {
@@ -43416,6 +44039,254 @@
    "related": {},
    "sources": [
     "pGqypiAg7vE"
+   ]
+  },
+  "lean ai native company design": {
+   "name": "Lean AI-native company design",
+   "aliases": [
+    "ARR per employee",
+    "small team company building"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Swan",
+     "text": "Swan is designed to scale through intelligence instead of headcount. Its organising metric is ARR per employee, which keeps the human at the centre and uses AI to raise that person's output. [00:11:48, 00:12:18, 00:12:45]",
+     "quote": "Amos: the company is designed to scale through intelligence instead of headcount. [00:11:48]",
+     "where": "Position, line 11",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Swan",
+     "text": "Swan's target is $10M ARR per employee, which Jared thinks it is closing in on but has not reached. [00:10:52]",
+     "quote": "Jared: Swan's target is $10M ARR per employee, which he thinks it is closing in on but has not reached. [00:10:52]",
+     "where": "Position, line 13",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Swan",
+     "text": "Swan uses no SDRs and has no ad spend, and Amos personally is the go-to-market function at a seven-figure company with a handful of people. [00:10:23, 00:14:09]",
+     "quote": "Jared: Swan uses no SDRs. [00:10:23]",
+     "where": "Company facts, line 32",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In the old pattern, which Amos lived twice, a company raises heavily before knowing its buyer and reaches 30 to 40 people before its first $1M of revenue. The bloat makes learnings hard to apply because so many people must be taught them, and this lasts until around Series B, when a serious investor cuts the excess. [00:11:22, 00:11:48]",
+     "quote": "Amos: in the old pattern he lived twice, a company raises heavily before knowing its buyer. [00:11:22]",
+     "where": "Why build lean, line 39",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Swan",
+     "text": "At the same revenue, Amos's old approach would have meant at least four to five times the headcount, including support, customer success and SDRs, a bigger marketing team, bigger R&D, more QA and more layers of managers. [00:34:06, 00:34:29]",
+     "quote": "Amos: at the same revenue, his old approach would have meant at least four to five times the headcount. [00:34:29]",
+     "where": "Why build lean, line 45",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Better AI tooling is a large part of why the company can be so much smaller, and agents are getting usable at work at an accelerating pace. [00:34:54]",
+     "quote": "Amos: better AI tooling is a large part of the difference. [00:34:54]",
+     "where": "Why build lean, line 51",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An AI-native organisation is a moat, because it speeds up as AI improves even against a similar product. The AI-native culture also spreads into product design, go-to-market thinking, brand and positioning. [00:35:08, 00:35:36, 00:36:02]",
+     "quote": "Amos: an AI-native organisation is a moat, because it speeds up as AI improves even against a similar product. [00:35:08, 00:35:36]",
+     "where": "Why build lean, line 54",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Swan avoids standard titles so people solve problems from first principles and write their own playbook: a VP of Autonomous GTM holds what would traditionally be the VP of Sales job, and a founding growth engineer stands in place of a VP of Marketing. [00:30:21, 00:30:47, 00:31:11]",
+     "quote": "Amos: Swan avoids standard titles so people solve problems from first principles and write their own playbook. [00:30:21, 00:30:47]",
+     "where": "Roles and hiring, line 109",
+     "source": "qlQKWvuLSU0"
+    }
+   ],
+   "related": {
+    "ai adoption": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "unknown",
+      "from": "lean ai native company design",
+      "to": "ai adoption",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "qlQKWvuLSU0"
+   ]
+  },
+  "customer support": {
+   "name": "Customer support",
+   "aliases": [
+    "support agents"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Swan",
+     "text": "Swan has no customer success team and no support team, because Amos thinks AI breaks the old model of both. Traditional support mostly answers questions and routes the rest to R&D, which AI does well from documentation. [00:31:11, 00:32:17]",
+     "quote": "Amos: Swan has no customer success team. [00:31:11]",
+     "where": "Roles and hiring, line 113",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "In Swan's agent-run support, the AI takes the user's question, judges whether it can answer it, and if not escalates to engineering agents that evaluate the issue. [00:32:39]",
+     "quote": "Amos: the AI takes the user's question and judges whether it can answer it. [00:32:39]",
+     "where": "Support run by agents, line 120",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "The engineering agents fix low-priority, low-risk issues and push them to production, and for higher-risk ones prepare pull requests for R&D to review. [00:32:39, 00:33:07]",
+     "quote": "Amos: low-priority, low-risk issues are fixed by the agents and pushed to production. [00:32:39]",
+     "where": "Support run by agents, line 122",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "example",
+     "interest": "Swan",
+     "text": "Users often get a message that their problem is fixed, without being told no human fixed it. [00:33:36]",
+     "quote": "Amos: users often get a message that the problem is fixed, without being told no human fixed it. [00:33:36]",
+     "where": "Support run by agents, line 124",
+     "source": "qlQKWvuLSU0"
+    }
+   ],
+   "related": {
+    "account management": [
+     {
+      "source": "qlQKWvuLSU0",
+      "type": "unknown",
+      "from": "customer support",
+      "to": "account management",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "qlQKWvuLSU0"
+   ]
+  },
+  "product onboarding": {
+   "name": "Product onboarding",
+   "aliases": [
+    "forward deployed engineers",
+    "user activation"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Swan",
+     "text": "Swan's self-serve motion is for teams with go-to-market engineering capacity: the customer's builder, who can be an AI-native SDR or a founder (the title does not matter), redesigns processes by brainstorming with Swan. It needs the mental capacity and a builder's orientation, not coding. [00:18:34, 00:18:59, 00:19:21, 00:20:12]",
+     "quote": "| Self-serve | Teams with go-to-market engineering capacity | The customer's builder redesigns processes by brainstorming with Swan | [00:18:34, 00:20:12] |",
+     "where": "Onboarding: self-serve and forward deployed, line 73",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Swan",
+     "text": "Bigger, more complex companies needing help to transform get a forward deployed (FDE) motion: top implementation partners, Swan super users who know how to run transformation in mature companies, educate, enable and help build the agentic processes. Partners do it because an in-house FDE team is incompatible with reaching $10M ARR per employee. [00:20:12, 00:20:39, 00:21:08]",
+     "quote": "| Forward deployed (FDE) | Bigger, more complex companies needing help to transform | Top implementation partners educate, enable and help build the agentic processes | [00:20:12, 00:20:39] |",
+     "where": "Onboarding: self-serve and forward deployed, line 74",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Jared frames self-serve as the long-term motion, and Amos does not address that directly. [00:22:33]",
+     "quote": "Jared: he frames self-serve as the long-term motion, and Amos does not address that directly. [00:22:33]",
+     "where": "Onboarding: self-serve and forward deployed, line 85",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Swan",
+     "text": "Swan is trying to build a system for bringing in an FDE when a customer would benefit from one. [00:22:05]",
+     "quote": "Amos: Swan is trying to build a system for bringing in an FDE when a customer would benefit from one. [00:22:05]",
+     "where": "Onboarding: self-serve and forward deployed, line 86",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A good AI product should act like an AI forward deployed engineer for its user; an application layer that does not help people use the model to solve their problem is failing. [00:23:52, 00:24:22, 00:24:35]",
+     "quote": "Amos: a good AI product should act like an AI forward deployed engineer for its user. [00:23:52]",
+     "where": "AI product onboarding, line 89",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Swan",
+     "text": "Swan is meant to act as a thinking partner that guides the user through goals, process mapping, systems, data and redesign. Its limit is that it cannot physically pull stakeholders into a call and direct them. [00:24:35, 00:25:04]",
+     "quote": "Amos: Swan is meant to guide the user through goals, process mapping, systems, data and redesign. [00:24:35]",
+     "where": "AI product onboarding, line 91",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Weak onboarding wastes marketing, because people sign up and do not know what to do. Jared took a Reforge program on activation and says the subject has a lot of science behind it. [00:25:33, 00:26:03]",
+     "quote": "Jared: weak onboarding wastes marketing, because people sign up and do not know what to do. [00:25:33]",
+     "where": "AI product onboarding, line 95",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Older onboarding was a fixed checklist of steps that was not smart enough to take users further. [00:26:28]",
+     "quote": "Jared: older onboarding was a fixed checklist of steps that was not smart enough to take users further. [00:26:28]",
+     "where": "AI product onboarding, line 97",
+     "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Smarter models and the harnesses built on them now allow things in onboarding that were not possible before. [00:26:48]",
+     "quote": "Amos: smarter models and the harnesses built on them now allow things that were not possible before. [00:26:48]",
+     "where": "AI product onboarding, line 98",
+     "source": "qlQKWvuLSU0"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "qlQKWvuLSU0"
    ]
   }
  }
