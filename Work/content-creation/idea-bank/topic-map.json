@@ -1141,6 +1141,13 @@
      "where": "Side topics, line 214"
     }
    }
+  },
+  "oLlOx0lanhk": {
+   "title": "How to Build a Headless Context Layer so Reps Get Everything They Need Directly in Claude (Sam Gong)",
+   "speaker": "Sam Gong",
+   "file": "Work/condensed/how-to-build-a-headless-context-layer-so.md",
+   "link": "https://www.youtube.com/watch?v=oLlOx0lanhk",
+   "interests": {}
   }
  },
  "topics": {
@@ -19559,6 +19566,15 @@
      "quote": "Sobers is Varonis's CMO (15 years there), so his Varonis examples describe his own company and work. [01:57]",
      "where": "Side topics, line 215",
      "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Sam Gong is SVP of Marketing at WorkSpan and says on air that he would love to sell to Snowflake. [00:00, 04:30]",
+     "quote": "Gong: is SVP of Marketing at WorkSpan. [00:00]",
+     "where": "Position, line 11",
+     "source": "oLlOx0lanhk"
     }
    ],
    "related": {},
@@ -19603,7 +19619,8 @@
     "orVVn-APQMI",
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
-    "pGqypiAg7vE"
+    "pGqypiAg7vE",
+    "oLlOx0lanhk"
    ]
   },
   "data enrichment": {
@@ -21094,6 +21111,23 @@
      "quote": "Shopify marketing and sales built an internal GPT that puts account insights in a dashboard. [00:27:33, 00:28:02]",
      "where": "Show the problem, line 157",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A seller can simply ask Claude how to sell to Snowflake. Told not to use Octave, Claude relies on web research and what else it can assemble, and a Claude project loaded with documents does not come close to Claude connected to the concept graph. [04:30]",
+     "quote": "Gong: a seller can simply ask Claude how to sell to Snowflake. [04:30]",
+     "where": "Use case: selling to an account (Snowflake example), line 76",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "In the Snowflake example, the Octave-connected prompt pulls in relevant customer reference points and the product use cases and features that fit what is known about the account, and can build an account plan; the short version shown had four potential plays drawn from those prioritised this quarter. [04:58, 05:18]",
+     "quote": "Gong: the connected prompt pulls in relevant customer reference points. [04:58]",
+     "where": "Use case: selling to an account (Snowflake example), line 79",
+     "source": "oLlOx0lanhk"
     }
    ],
    "related": {
@@ -21211,6 +21245,17 @@
       "quote": "Show the problem with data on their account. [00:27:33]",
       "where": "Offer types, line 145"
      }
+    ],
+    "company context for agents": [
+     {
+      "source": "oLlOx0lanhk",
+      "type": "tool-for",
+      "from": "company context for agents",
+      "to": "account research",
+      "reason": "Claude connected to the Octave context pulls in reference points, use cases and features that fit the account.",
+      "quote": "Gong: the connected prompt pulls in relevant customer reference points. [04:58]",
+      "where": "Use case: selling to an account (Snowflake example), line 79"
+     }
     ]
    },
    "sources": [
@@ -21224,7 +21269,8 @@
     "jZR8ctZu8RI",
     "WJhUygkLl_0",
     "xJBMTwArrWg",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "oLlOx0lanhk"
    ]
   },
   "stakeholder mapping": {
@@ -31172,6 +31218,40 @@
      "quote": "Keep a simple database, even a spreadsheet, of past customers; he says Gong did this very well. [00:47:38]",
      "where": "Customer snippet bank, line 233",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A play for an AWS migration mandate that AWS partners must meet by June, which applies to Snowflake as a big AWS partner, went live without a Monday slide session to train sales: Gong added it to Octave and announced it on Slack, telling sellers to watch for it on relevant accounts. [05:18, 05:39]",
+     "quote": "Gong: the live example is an AWS migration mandate that AWS partners must meet by June. [05:18]",
+     "where": "Use case: rolling out a new sales play, line 85",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Every seller prefers learning by doing, then asking on Slack or at office hours, to an hour of enablement. [05:39]",
+     "quote": "Gong: claims every seller prefers learning by doing, then asking on Slack or at office hours, to an hour of enablement. [05:39]",
+     "where": "Use case: rolling out a new sales play, line 90",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The team began rebuilding onboarding for new sellers and BDRs as a Lovable app covering core concepts, for people new to partnership selling with its many terms and acronyms. Claude Code acted as instructional designer, turned niche partner knowledge into a training module with admin and trainee modes in essentially one attempt, compared the concepts with what a newcomer is unlikely to know, and wrote metaphors to teach them. [05:55, 06:14]",
+     "quote": "Gong: the team began rebuilding onboarding as a Lovable app covering core concepts. [05:55]",
+     "where": "Use case: onboarding new sellers and BDRs, line 93",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "With this much AI help, rolling out new things becomes fun and less of a chore. [07:40]",
+     "quote": "A speaker: with this much AI help, rolling out new things becomes fun and less of a chore. [07:40]",
+     "where": "Host's view, line 106",
+     "source": "oLlOx0lanhk"
     }
    ],
    "related": {
@@ -31207,6 +31287,17 @@
       "quote": "Sales got a prescriptive guide per stakeholder: what drives them, why they matter to the deal, and the re-entry hook for each role. [00:31:29, 00:31:50]",
       "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 133"
      }
+    ],
+    "company context for agents": [
+     {
+      "source": "oLlOx0lanhk",
+      "type": "tool-for",
+      "from": "company context for agents",
+      "to": "sales enablement",
+      "reason": "A new AWS sales play was added to Octave and announced on Slack instead of being trained in a slide session.",
+      "quote": "Gong: he added it to Octave and announced it on Slack. [05:39]",
+      "where": "Use case: rolling out a new sales play, line 88"
+     }
     ]
    },
    "sources": [
@@ -31214,7 +31305,8 @@
     "J4snZzT7HzY",
     "3jIhI-joTMc",
     "jZR8ctZu8RI",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "oLlOx0lanhk"
    ]
   },
   "launches and product messaging": {
@@ -36211,6 +36303,23 @@
      "quote": "Sobers: the unsolved step is moving from personal tools to company-wide standard workflows. [51:43]",
      "where": "Audience Q&A: making a team AI-native, line 208",
      "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The aim at WorkSpan has been to speed up AI use across the whole team, with an unlock that moves the whole go-to-market org together, beyond prospecting or any single use case. [00:00, 00:28, 00:43]",
+     "quote": "Gong: the aim has been to speed up AI use across the whole team. [00:00]",
+     "where": "Position, line 12",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Gong spent two years experimenting with many tools: he built flows in n8n and tools in Clay, did a lot with Claude projects, and also went down the route of OpenAI agents. [00:00, 00:28]",
+     "quote": "Gong: spent two years experimenting with many tools. [00:00, 00:28]",
+     "where": "What was tried first, line 27",
+     "source": "oLlOx0lanhk"
     }
    ],
    "related": {},
@@ -36221,7 +36330,8 @@
     "eIO90LOus90",
     "vguSh8vN00Y",
     "xJBMTwArrWg",
-    "pGqypiAg7vE"
+    "pGqypiAg7vE",
+    "oLlOx0lanhk"
    ]
   },
   "managing ai agents": {
@@ -40293,6 +40403,118 @@
      "quote": "Jacquet: much unseen groundwork comes first, such as writing job descriptions nobody enjoys writing. [35:37]",
      "where": "The trap and the cost of waiting, line 176",
      "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "WorkSpan's current answer is a shared context layer in Octave, still in progress at about half built and half deployed, which Gong calls a complete game changer and a point of acceleration for the team. [00:00, 00:43, 03:41, 06:43]",
+     "quote": "Gong: the current answer is a shared context layer in Octave. [00:00, 00:43]",
+     "where": "Position, line 14",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "WorkSpan has a complex buyer and product, so every AI deployment needed a lot of context that went stale quickly: a new feature release meant finding and updating prompts across about 15 n8n flows and then in the team's Lovable app. [00:43, 04:04]",
+     "quote": "Gong: WorkSpan has a complex buyer. [00:43]",
+     "where": "The problem, line 19",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "People are building weighted concept graphs of what their company cares about; Gong points to the Karpathy wiki approach to managing context, which he says takes about five minutes to set up. [01:13]",
+     "quote": "Gong: points to the Karpathy wiki approach to managing context, which he says takes about five minutes to set up. [01:13]",
+     "where": "What the context layer is, line 34",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Octave is a much cleaner, shared version of a company concept graph, connected through MCP. It works as a dictionary of products, segments, buyers and use cases, and also holds go-to-market strategy and the sales plays run into each buyer. [01:26, 03:17]",
+     "quote": "Gong: Octave is a much cleaner, shared version of that idea, connected through MCP. [01:26]",
+     "where": "What the context layer is, line 36",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Gong rejected Octave about a year ago despite a good pitch, because nobody on his team could fill in some 50 objects with pages of text. [01:26, 01:56]",
+     "quote": "Gong: rejected Octave about a year ago despite a good pitch. [01:26]",
+     "where": "Setup, line 41",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "An MCP that writes into Octave was the prerequisite that made it usable, because it lets the AI learn Octave's building blocks and load the company context into them. [01:56, 02:23]",
+     "quote": "Gong: an MCP that writes into Octave was the prerequisite that made it usable. [01:56, 02:23]",
+     "where": "Setup, line 43",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The Octave team spent an hour on a call setting it up with Gong in Claude Code and advised uploading transcripts of sales kickoff (SKO) workshops, positioning and training; one hour and three days of SKO content got it about 60% built. [01:56, 02:23]",
+     "quote": "Gong: the Octave team spent an hour on a call setting it up with him in Claude Code. [01:56]",
+     "where": "Setup, line 45",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "To keep Octave current, take new transcripts and slide decks, such as from a product team meeting about a new integration, and ask Claude whether Octave needs updating and how the news changes positioning and what goes out to the market. Claude then updates the product positioning in Octave straight from the transcripts. [02:23, 02:51]",
+     "quote": "Gong: take new transcripts and slide decks, such as from a product team meeting about a new integration. [02:23, 02:51]",
+     "where": "Keeping it current, line 50",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The Octave plugin for Claude saves tokens and helps Claude pick the right lookups. [02:51]",
+     "quote": "Gong: the Octave plugin for Claude saves tokens. [02:51]",
+     "where": "Keeping it current, line 55",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Wider use of the shared context layer gives more reason to keep it updated, because each addition compounds. [03:17]",
+     "quote": "Gong: wider use gives more reason to keep it updated, because each addition compounds. [03:17]",
+     "where": "Keeping it current, line 57",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Context is now updated in one place instead of in each tool, and once the context layer is built and working it can be deployed everywhere, with each connected tool working right away. [03:41, 04:04, 06:43]",
+     "quote": "Gong: context is now updated in one place instead of in each tool. [04:04, 06:43]",
+     "where": "Keeping it current, line 58",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Every tool in use at WorkSpan that can take an MCP now reads go-to-market context from Octave; the places named are email, Slack, Claude sessions, n8n, Lovable apps, Canva, websites and ABM templates. [03:41, 04:04, 06:14, 06:43]",
+     "quote": "Gong: every tool in use that can take an MCP now reads go-to-market context from Octave. [04:04]",
+     "where": "Where it is plugged in, line 62",
+     "source": "oLlOx0lanhk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Keeping context up to date in a living layer that can update itself is a big unlock and a striking change. Short felt the pain firsthand in enablement and in building AI systems and automations: even about five years ago, a new sequence or competitor could mean enabling 100 reps on new positioning, which gets more painful with scale. [07:12, 07:40]",
+     "quote": "Short: keeping context up to date in this layer is one of the big unlocks. [07:12]",
+     "where": "Host's view, line 102",
+     "source": "oLlOx0lanhk"
     }
    ],
    "related": {
@@ -40339,11 +40561,34 @@
       "quote": "A speaker: RevOps, not a data team lacking business detail, should own how metrics are measured. [14:54]",
       "where": "Jobs and the future of RevOps, line 146"
      }
+    ],
+    "account research": [
+     {
+      "source": "oLlOx0lanhk",
+      "type": "tool-for",
+      "from": "company context for agents",
+      "to": "account research",
+      "reason": "Claude connected to the Octave context pulls in reference points, use cases and features that fit the account.",
+      "quote": "Gong: the connected prompt pulls in relevant customer reference points. [04:58]",
+      "where": "Use case: selling to an account (Snowflake example), line 79"
+     }
+    ],
+    "sales enablement": [
+     {
+      "source": "oLlOx0lanhk",
+      "type": "tool-for",
+      "from": "company context for agents",
+      "to": "sales enablement",
+      "reason": "A new AWS sales play was added to Octave and announced on Slack instead of being trained in a slide session.",
+      "quote": "Gong: he added it to Octave and announced it on Slack. [05:39]",
+      "where": "Use case: rolling out a new sales play, line 88"
+     }
     ]
    },
    "sources": [
     "b5cY2WkqlXs",
-    "-dwof7n7ELE"
+    "-dwof7n7ELE",
+    "oLlOx0lanhk"
    ]
   },
   "revops role": {
