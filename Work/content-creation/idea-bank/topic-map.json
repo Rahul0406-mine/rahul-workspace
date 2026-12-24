@@ -894,6 +894,19 @@
      "where": "Side topics, line 108"
     }
    }
+  },
+  "JNs9AKrjT28": {
+   "title": "Alex Hormozi’s $200M+ Cold Email Strategy (Full Breakdown)",
+   "speaker": "Richard Illingworth",
+   "file": "Work/condensed/alex-hormozi-s-200m-cold-email-strategy-full.md",
+   "link": "https://www.youtube.com/watch?v=JNs9AKrjT28",
+   "interests": {
+    "Premium Inboxes": {
+     "kind": "own-offer",
+     "seen_in": "JNs9AKrjT28",
+     "where": "Side topics, line 141"
+    }
+   }
   }
  },
  "topics": {
@@ -1294,6 +1307,78 @@
      "quote": "Result cited: one campaign built this way had 830 leads and a 5.5% reply rate. [00:00]",
      "where": "Position, line 16",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A very relevant offer to the right person at the right time gets responses. [01:09, 01:39]",
+     "quote": "A very relevant offer to the right person at the right time gets responses. [01:09, 01:39]",
+     "where": "Lead list and targeting, line 30",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Small wins compound, taking reply rate from 0.5% to 1%, 2% and 5% over thousands of sends. [06:15]",
+     "quote": "Small wins compound, taking reply rate from 0.5% to 1%, 2% and 5% over thousands of sends. [06:15]",
+     "where": "Testing and metrics, line 108",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The metrics Hormozi cares about are reply rate and positive interest rate. [06:15]",
+     "quote": "Metric Hormozi cares about: reply rate. [06:15]",
+     "where": "Testing and metrics, line 109",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Open rate does not really matter to Hormozi, and Illingworth does not care about it either. [06:15]",
+     "quote": "Open rate does not really matter to Hormozi. [06:15]",
+     "where": "Testing and metrics, line 111",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "For revenue, booked calls is the only number that counts. [06:15]",
+     "quote": "For revenue, booked calls is the only number that counts. [06:15]",
+     "where": "Testing and metrics, line 113",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Hormozi has a rule of 100 for volume: set no goal below 100 and keep going for at least 100 days. [06:15, 06:44]",
+     "quote": "Hormozi has a rule of 100 for volume. [06:15]",
+     "where": "Volume, line 116",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Cold outreach is often a numbers game: more people reached means more engaged leads. [06:44]",
+     "quote": "Cold outreach is often a numbers game: more people reached means more engaged leads. [06:44]",
+     "where": "Volume, line 117",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Illingworth points viewers to another video on what works in cold email in 2026. [08:30]",
+     "quote": "He points viewers to another video on what works in cold email in 2026. [08:30]",
+     "where": "Side topics, line 146",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -1437,6 +1522,15 @@
       "reason": "A good email and video still fail if the offer is not unique, because there is no reason to reply.",
       "quote": "A good email and VSL still fail if the offer is not unique, because there is no reason to reply. [04:08]",
       "where": "The problem, line 64"
+     },
+     {
+      "source": "JNs9AKrjT28",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email results",
+      "reason": "Hormozi says the lead magnet makes or breaks a cold email.",
+      "quote": "Hormozi: the lead magnet makes or breaks a cold email. [04:18]",
+      "where": "Give before you ask, line 79"
      }
     ],
     "list building": [
@@ -1448,6 +1542,17 @@
       "reason": "He claims a lookalike list is far more relevant than a filtered one, and relevance is what gets replies.",
       "quote": "Claim: a lookalike list is far more relevant than a filtered one, and relevance is what gets replies. [08:08]",
       "where": "Method, line 107"
+     }
+    ],
+    "cold email deliverability": [
+     {
+      "source": "JNs9AKrjT28",
+      "type": "shapes",
+      "from": "cold email deliverability",
+      "to": "cold email results",
+      "reason": "The same offer, copy and targets can get completely different results based only on inbox setup.",
+      "quote": "Same offer, copy and targets can give completely different results based only on inbox setup. [08:00]",
+      "where": "Deliverability and infrastructure, line 137"
      }
     ]
    },
@@ -1466,7 +1571,8 @@
     "J04_XStLzP0",
     "qw0xdTtzK1w",
     "BUG4J-NFA9A",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "JNs9AKrjT28"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -1499,6 +1605,15 @@
      "quote": "email has delivered the best outcomes for the longest time, and he has never seen a channel beat it at scale",
      "where": "What comes next, line 118",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Hormozi's book $100M Leads says cold outreach can be targeted more precisely than any other advertising. [00:29, 00:58]",
+     "quote": "Hormozi's book $100M Leads says cold outreach can be targeted more precisely than any other advertising. [00:29, 00:58]",
+     "where": "Lead list and targeting, line 22",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -1537,7 +1652,8 @@
    "sources": [
     "xmaYkKmE0aM",
     "xLgUmmygR2I",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "JNs9AKrjT28"
    ]
   },
   "offer testing": {
@@ -1679,6 +1795,33 @@
      "quote": "Most remaining work is adjusting lists, keeping deliverability high and testing copy, personalization and offer. [47:01]",
      "where": "Iteration and failure causes, line 281",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Hormozi treats cold email like a science experiment: he measures everything to know what works and what does not, and makes small improvements over thousands of sends. [05:46, 06:15]",
+     "quote": "Hormozi treats cold email like a science experiment. [05:46]",
+     "where": "Testing and metrics, line 102",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A common mistake is to send a few hundred emails, get too few replies and decide cold email does not work. [05:46]",
+     "quote": "Common mistake: send a few hundred emails, get too few replies and decide cold email does not work. [05:46]",
+     "where": "Testing and metrics, line 103",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The \"one rule\" for testing is to change only one of offer, subject line or call to action at a time. Changing subject, offer, list and call to action at once leaves the cause of any change unknown. [05:46, 06:15]",
+     "quote": "Opposite mistake: change subject, offer, list and call to action at once, so the cause of any change is unknown. [05:46]",
+     "where": "Testing and metrics, line 104",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -1812,7 +1955,8 @@
     "J4snZzT7HzY",
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "JNs9AKrjT28"
    ]
   },
   "reply handling": {
@@ -3074,6 +3218,32 @@
      "quote": "Host (audience question from David): how do you set up outbound with this? (name not checked) [34:25]",
      "where": "Outbound setup, line 129",
      "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Premium Inboxes",
+     "text": "Do not send 100 emails from one inbox. Spread volume over many inboxes at about 10 to 15 sends each, which keeps each one healthy. [06:44]",
+     "quote": "Do not send 100 emails from one inbox. [06:44]",
+     "where": "Volume, line 120",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "tool",
+     "interest": "Premium Inboxes",
+     "text": "Premium Inboxes, Illingworth's own company, sells official Google Workspace and Microsoft 365 accounts with DNS records and warm-up handled, and uploads them into your sequencer. He gains from the infrastructure advice and pitches the company twice, with a link in the description. [03:12, 03:42, 07:43, 08:00, 08:30]",
+     "quote": "Premium Inboxes is Illingworth's own company, so he gains from the infrastructure advice; he pitches it twice, with a link in the description. [03:12, 07:43, 08:00]",
+     "where": "Side topics, line 141",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Premium Inboxes",
+     "text": "Illingworth says Premium Inboxes has tested thousands of setups and builds its offer on what works. [08:00, 08:30]",
+     "quote": "He says they have tested thousands of setups and build the offer on what works. [08:00, 08:30]",
+     "where": "Side topics, line 144",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -3131,6 +3301,15 @@
       "reason": "He says infrastructure is the other 99% of deliverability.",
       "quote": "Claim: subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25]",
       "where": "Part 1: email infrastructure, line 23"
+     },
+     {
+      "source": "JNs9AKrjT28",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged.",
+      "quote": "| IP reputation | Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged | [07:14] |",
+      "where": "Deliverability and infrastructure, line 130"
      }
     ],
     "email warm up": [
@@ -3265,7 +3444,8 @@
     "hpp8e7NZsDY",
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
-    "b5cY2WkqlXs"
+    "b5cY2WkqlXs",
+    "JNs9AKrjT28"
    ]
   },
   "cold email deliverability": {
@@ -3574,6 +3754,60 @@
      "quote": "Claim: the short format helps keep emails out of spam. [01:39]",
      "where": "What the email should do, line 33",
      "source": "BUG4J-NFA9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Premium Inboxes",
+     "text": "List, offer and copy count for nothing if emails land in spam. The same offer, copy and targets can give completely different results based only on inbox setup, which decides whether a Hormozi-style email is seen at all. [03:12, 07:14, 08:00]",
+     "quote": "List, offer and copy count for nothing if the emails land in spam. [03:12, 07:14]",
+     "where": "Position, line 16",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Premium Inboxes",
+     "text": "SPF, DKIM and DMARC DNS records must be configured properly for deliverability. [07:14]",
+     "quote": "| DNS records | SPF, DKIM and DMARC must be configured properly | [07:14] |",
+     "where": "Deliverability and infrastructure, line 127",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Premium Inboxes",
+     "text": "Domain age and reputation affect deliverability and take time to build. [07:14]",
+     "quote": "| Domain age and reputation | Takes time to build | [07:14] |",
+     "where": "Deliverability and infrastructure, line 128",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Premium Inboxes",
+     "text": "Sending volume and pattern affect deliverability: ramping too fast gets you flagged. [07:14]",
+     "quote": "| Sending volume and pattern | Ramping too fast gets you flagged | [07:14] |",
+     "where": "Deliverability and infrastructure, line 129",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Premium Inboxes",
+     "text": "IP reputation matters: cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged. [07:14]",
+     "quote": "| IP reputation | Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged | [07:14] |",
+     "where": "Deliverability and infrastructure, line 130",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Premium Inboxes",
+     "text": "Warm-up builds trust with Google and Outlook before real sending. [07:14, 07:43]",
+     "quote": "| Warm-up | Builds trust with Google and Outlook before real sending | [07:14, 07:43] |",
+     "where": "Deliverability and infrastructure, line 131",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -3631,6 +3865,15 @@
       "reason": "He says infrastructure is the other 99% of deliverability.",
       "quote": "Claim: subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25]",
       "where": "Part 1: email infrastructure, line 23"
+     },
+     {
+      "source": "JNs9AKrjT28",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged.",
+      "quote": "| IP reputation | Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged | [07:14] |",
+      "where": "Deliverability and infrastructure, line 130"
      }
     ],
     "email warm up": [
@@ -3720,6 +3963,15 @@
       "reason": "He says more specific targeting brings more replies, which lifts deliverability.",
       "quote": "more specific leads to more replies, which lifts deliverability",
       "where": "Pillar 2: micro-targeted value campaigns, line 84"
+     },
+     {
+      "source": "JNs9AKrjT28",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email deliverability",
+      "reason": "Being specific about the problem gets more replies, which he links to better deliverability.",
+      "quote": "Being specific about the problem you solve gets more replies, which Illingworth links to better deliverability and campaign results. [01:09]",
+      "where": "Lead list and targeting, line 29"
      }
     ],
     "email verification": [
@@ -3805,6 +4057,17 @@
       "quote": "Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. [05:10, 05:39]",
       "where": "Phone number data, line 72"
      }
+    ],
+    "cold email results": [
+     {
+      "source": "JNs9AKrjT28",
+      "type": "shapes",
+      "from": "cold email deliverability",
+      "to": "cold email results",
+      "reason": "The same offer, copy and targets can get completely different results based only on inbox setup.",
+      "quote": "Same offer, copy and targets can give completely different results based only on inbox setup. [08:00]",
+      "where": "Deliverability and infrastructure, line 137"
+     }
     ]
    },
    "sources": [
@@ -3820,7 +4083,8 @@
     "3jIhI-joTMc",
     "BUG4J-NFA9A",
     "rAnJtbvq6xo",
-    "HTAf1pWvUcY"
+    "HTAf1pWvUcY",
+    "JNs9AKrjT28"
    ]
   },
   "email warm up": {
@@ -6294,6 +6558,15 @@
      "quote": "Most outreach systems rely on a single lead source. [00:29]",
      "where": "Step 1: signal-based lead source, line 20",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Hormozi is obsessive about lead quality while most people focus on sending more, because a bad list kills a campaign before any email is sent. [00:00, 00:29]",
+     "quote": "Hormozi is obsessive about lead quality, while most people focus on sending more. [00:00]",
+     "where": "Lead list and targeting, line 19",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -6740,7 +7013,8 @@
     "BUG4J-NFA9A",
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "JNs9AKrjT28"
    ]
   },
   "market segmentation": {
@@ -6988,6 +7262,15 @@
      "quote": "Target: UK custom cloud and software engineering consultancies. [04:23]",
      "where": "The demo brief, line 44",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Hormozi targets one very narrow avatar at a time instead of \"business owners\" or \"marketing managers\". Examples: only hedge fund managers who manage over $1 billion, or only \"Golfer Power\" (name not checked) retail store owners with over $3 million in sales. [00:29, 00:58]",
+     "quote": "Hormozi's method is one avatar at a time: a very narrow target instead of \"business owners\" or \"marketing managers\". [00:29]",
+     "where": "Lead list and targeting, line 21",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -7111,6 +7394,15 @@
       "reason": "He says more specific targeting brings more replies, which lifts deliverability.",
       "quote": "more specific leads to more replies, which lifts deliverability",
       "where": "Pillar 2: micro-targeted value campaigns, line 84"
+     },
+     {
+      "source": "JNs9AKrjT28",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email deliverability",
+      "reason": "Being specific about the problem gets more replies, which he links to better deliverability.",
+      "quote": "Being specific about the problem you solve gets more replies, which Illingworth links to better deliverability and campaign results. [01:09]",
+      "where": "Lead list and targeting, line 29"
      }
     ],
     "ideal customer profile": [
@@ -7137,7 +7429,8 @@
     "J04_XStLzP0",
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "JNs9AKrjT28"
    ]
   },
   "ai assistants in outbound": {
@@ -10767,6 +11060,78 @@
      "quote": "Example observation: 12 open roles including a senior data engineer, read as a focus on delivery over outbound. [00:00, 20:47]",
      "where": "The finished demo campaign, line 183",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Being specific about the problem you solve gets more replies, which Illingworth links to better deliverability and campaign results. [01:09]",
+     "quote": "Being specific about the problem you solve gets more replies, which Illingworth links to better deliverability and campaign results. [01:09]",
+     "where": "Lead list and targeting, line 29",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Hormozi's emails do not sound like emails: the surest way to be ignored is to make a one-to-one message look like mass mail. It should look like it comes from someone the reader knows, so cold outreach reads like warm outreach. [01:39, 01:58]",
+     "quote": "The big difference between Hormozi's emails and most people's is tone: his do not sound like emails. [01:39]",
+     "where": "Email copy, line 33",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Part 1 of the email is the subject line: keep it to 2 to 6 words with no hype, such as \"quick idea for\" plus first name. [01:58]",
+     "quote": "| 1 | Subject line | 2 to 6 words with no hype, such as \"quick idea for\" plus first name | [01:58] |",
+     "where": "Email copy, line 41",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Part 3 of a cold email is the value statement: use one clear one. [01:58, 02:27]",
+     "quote": "| 3 | Value statement | One clear one | [01:58, 02:27] |",
+     "where": "Email copy, line 43",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Hormozi's book says cold emails are rarely over half a page. Illingworth puts the length at 3 to 5 sentences, not paragraphs. [01:58]",
+     "quote": "Length: Hormozi's book says cold emails are rarely over half a page; Illingworth puts it at 3 to 5 sentences, not paragraphs. [01:58]",
+     "where": "Email copy, line 47",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Part 4 of the email is social proof: one casual line, not bragging, placed just before the call to action. [02:27]",
+     "quote": "| 4 | Social proof | One casual line, not bragging | [02:27] |",
+     "where": "Email copy, line 44",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Social proof should be specific and about results, such as helping a company raise sales 28% in 60 days, not a generic line such as \"trusted by 100 clients\". Match it to the prospect, such as SaaS proof for SaaS and e-commerce proof for e-commerce. [02:27]",
+     "quote": "Social proof should be specific and about results, not a generic line such as \"trusted by 100 clients\". [02:27]",
+     "where": "Email copy, line 48",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Part 5 of the email is a simple, short, disarming call to action that is easy to say yes to, such as \"would it be crazy to have a quick call?\", \"is this worth exploring?\" or \"is the timing right?\". Avoid \"let me know a good time\", a calendar link or a list of options. [02:27, 02:56]",
+     "quote": "| 5 | Call to action | A simple, easy ask | [02:27] |",
+     "where": "Email copy, line 45",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -10951,6 +11316,15 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "JNs9AKrjT28",
+      "type": "part-of",
+      "from": "personalization",
+      "to": "cold email copy",
+      "reason": "A personal opening line is one of the parts of the email.",
+      "quote": "| 2 | Opening line | Personal, showing you looked into them | [01:58] |",
+      "where": "Email copy, line 42"
      }
     ],
     "ai assistants in outbound": [
@@ -11118,7 +11492,8 @@
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
     "BUG4J-NFA9A",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "JNs9AKrjT28"
    ]
   },
   "offer creation": {
@@ -11687,6 +12062,76 @@
      "quote": "For tier 1, consider free work to get a foot in the door. [06:46]",
      "where": "Step 7: work each tier differently, line 103",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Illingworth calls this probably the most distinctive part of Hormozi's strategy: most cold emails open with a request, but Hormozi gives something first. [03:49]",
+     "quote": "Illingworth calls this probably the most distinctive part of Hormozi's strategy. [03:49]",
+     "where": "Give before you ask, line 72",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Hormozi's golden rule is to give before asking, and to give twice as much as you take. [03:49]",
+     "quote": "Hormozi's golden rule: give before asking. [03:49]",
+     "where": "Give before you ask, line 74",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Give away something free that people would normally pay for, so they want it, and keep adding to the offer until saying no feels stupid. [03:49, 04:18]",
+     "quote": "Give away something free that people would normally pay for, so they want it. [03:49]",
+     "where": "Give before you ask, line 77",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Hormozi says the lead magnet makes or breaks a cold email, and his book says to show big value as fast as possible. A lead magnet is not a generic PDF or a website link; it should be specific, fast and clearly, tangibly useful. [03:49, 04:18]",
+     "quote": "Hormozi's book: show big value as fast as possible. [03:49]",
+     "where": "Give before you ask, line 76",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Lead magnet examples: a mini audit as a 2 minute Loom teardown of their funnel; a tactical checklist such as three changes that cut churn in 45 days (number not checked); or a script or template that actually worked for someone else. [04:18]",
+     "quote": "| Mini audit | A 2 minute Loom teardown of their funnel | [04:18] |",
+     "where": "Give before you ask, line 85",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Giving value first works because value is already delivered so the offer is an easy yes, reciprocity makes people feel they should reply, and it shows you know your subject and are not just asking for their time. [04:18, 04:48]",
+     "quote": "Why it works: value is already delivered, so the offer is an easy yes. [04:18]",
+     "where": "Give before you ask, line 89",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "To scale, turn the free value into a system: keep the same structure, talking points and format and swap only the prospect's details. With a templated Loom audit of a landing page you can do 10 in an hour instead of one per hour. [04:48]",
+     "quote": "To scale, turn the free value into a system. [04:48]",
+     "where": "Give before you ask, line 92",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Aidan (name not checked), pitching LinkedIn management, made Illingworth two weeks of free LinkedIn content and also a lead magnet. That outreach got a call with Illingworth, though no deal yet. [05:17]",
+     "quote": "Example: Aidan, pitching LinkedIn management, made Illingworth two weeks of free LinkedIn content. (name not checked) [05:17]",
+     "where": "Give before you ask, line 95",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -11868,6 +12313,15 @@
       "reason": "A good email and video still fail if the offer is not unique, because there is no reason to reply.",
       "quote": "A good email and VSL still fail if the offer is not unique, because there is no reason to reply. [04:08]",
       "where": "The problem, line 64"
+     },
+     {
+      "source": "JNs9AKrjT28",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email results",
+      "reason": "Hormozi says the lead magnet makes or breaks a cold email.",
+      "quote": "Hormozi: the lead magnet makes or breaks a cold email. [04:18]",
+      "where": "Give before you ask, line 79"
      }
     ],
     "cold sms outreach": [
@@ -11908,7 +12362,8 @@
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
     "i_c2163FBtU",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "JNs9AKrjT28"
    ]
   },
   "choosing an ai model for writing": {
@@ -12835,6 +13290,23 @@
      "quote": "He sells what is shown: the description offers a paid build and run of outbound systems by his agency, starting with a discovery call. [00:00]",
      "where": "Side topics, line 108",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Premium Inboxes",
+     "text": "Illingworth says he has helped over 2,000 businesses set up cold email infrastructure, and that over 2,000 teams use the setup to reach the primary inbox and book calls. [00:00, 08:30]",
+     "quote": "Illingworth's credential: he has helped over 2,000 businesses set up cold email infrastructure. [00:00]",
+     "where": "Position, line 14",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "example",
+     "interest": "Premium Inboxes",
+     "text": "In 2018, while in a corporate job, Illingworth ran cold email for himself and clients. He lost three of those clients in one week because their emails landed in spam; they were not getting results and he found the cause far too late. That problem is why he built Premium Inboxes. [07:43, 08:00]",
+     "quote": "Illingworth ran cold email in 2018 for himself and clients while in a corporate job. [07:43]",
+     "where": "Deliverability and infrastructure, line 133",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {},
@@ -12871,7 +13343,8 @@
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "JNs9AKrjT28"
    ]
   },
   "personalization": {
@@ -13377,6 +13850,24 @@
      "quote": "Spintax in Instantly makes each message slightly different. [20:20]",
      "where": "The finished demo campaign, line 182",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Know something real about the person you contact. Part 2 of the email, the opening line, should be personal and show you looked into them. [01:58]",
+     "quote": "Know something real about the person you contact. [01:58]",
+     "where": "Email copy, line 36",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Illingworth does not know if Aidan used a system with a GPT or one-to-one research, but the outreach felt very personal, and he calls it some of the best he has seen in a very long time. [05:17, 05:46]",
+     "quote": "Illingworth does not know if Aidan used a system with a GPT or one-to-one research, but it felt very personal. [05:17]",
+     "where": "Give before you ask, line 98",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -13438,6 +13929,15 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "JNs9AKrjT28",
+      "type": "part-of",
+      "from": "personalization",
+      "to": "cold email copy",
+      "reason": "A personal opening line is one of the parts of the email.",
+      "quote": "| 2 | Opening line | Personal, showing you looked into them | [01:58] |",
+      "where": "Email copy, line 42"
      }
     ],
     "ai assistants in outbound": [
@@ -13570,7 +14070,8 @@
     "3jIhI-joTMc",
     "53XfM3wM7HI",
     "BUG4J-NFA9A",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "JNs9AKrjT28"
    ]
   },
   "automated experimentation": {
@@ -15134,6 +15635,24 @@
      "quote": "Alex's own agency, Frontal, sells a single B2B pipeline system that joins RevOps, content, ads and outbound. [02:55]",
      "where": "Side topics, line 107",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Hormozi makes $200 million a year, with cold email one of the main tools that got him there. [00:00]",
+     "quote": "Hormozi makes $200 million a year, with cold email one of the main tools that got him there. [00:00]",
+     "where": "Position, line 11",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Illingworth says he has gone through all that Hormozi has shared on cold email and has also personally heard from Hormozi. [00:00, 00:29]",
+     "quote": "Illingworth says he has gone through all that Hormozi has shared on cold email. [00:00]",
+     "where": "Position, line 12",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {},
@@ -15166,7 +15685,8 @@
     "eIO90LOus90",
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "JNs9AKrjT28"
    ]
   },
   "data enrichment": {
@@ -20698,6 +21218,15 @@
      "quote": "Pick your recent posts; Alex uses three of his own. [03:24, 03:53]",
      "where": "Step 5: scrape and tier (live build), line 63",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Target when to reach out as well as whom. Hormozi looks for behaviour signals, called pain triggers, such as recent funding (cash and urgency) or heavy hiring (fast scaling). [01:09]",
+     "quote": "Hormozi also looks for behaviour signals, called pain triggers, that show the timing is right. [01:09]",
+     "where": "Lead list and targeting, line 25",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -20865,7 +21394,8 @@
     "53XfM3wM7HI",
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "JNs9AKrjT28"
    ]
   },
   "sales intelligence platforms": {
@@ -25699,6 +26229,24 @@
      "quote": "Do not ask for a call in email 1. [17:44]",
      "where": "Step 9: write the copy, line 155",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Follow up without annoying people. Hormozi's book says to contact each lead several times in several ways, which raises the chance of reaching them. [03:12]",
+     "quote": "Follow up without annoying people. [03:12]",
+     "where": "Follow-ups, line 59",
+     "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Each follow-up must add something new, such as a case study, a resource or new social proof. A bare \"bumping this up\" is the fastest way to be ignored. [03:12]",
+     "quote": "Each follow-up must add something new. [03:12]",
+     "where": "Follow-ups, line 61",
+     "source": "JNs9AKrjT28"
     }
    ],
    "related": {
@@ -25717,7 +26265,8 @@
    "sources": [
     "h8u840Wm-BI",
     "J4snZzT7HzY",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "JNs9AKrjT28"
    ]
   },
   "career development": {

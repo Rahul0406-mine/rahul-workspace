@@ -259,3 +259,4 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-24 23:51,JNs9AKrjT28,3-points-rows1,all,3415,0,2376,16,19.0,59.0,3413,claude-sonnet-5-6
 2026-12-24 23:51,KBOk_ePE9Fk,5-tag,p1,10296,0,3937,25,18.0,59.0,10294,claude-sonnet-5-6
 2026-12-24 23:51,KBOk_ePE9Fk,5-tag-rows1,p1,1068,3016,36,5,19.0,59.0,1066,claude-sonnet-5-6
+2026-12-24 23:51,JNs9AKrjT28,3-points-rows2,all,1825,0,507,13,19.0,59.0,1823,claude-sonnet-5-6
