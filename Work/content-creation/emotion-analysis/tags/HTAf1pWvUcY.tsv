@@ -1,0 +1,140 @@
+n	ts	move	function	devices	stance	feeling	intensity
+1	00:00:00	Start:-	Hook:bold claim	superlative	confident	curious	3
+2	00:00:00	Continue:explain	Problem:pain	rule of three or repetition; direct "you"	matter-of-fact	called out	2
+3	00:00:00	Answer:delivers a promise	Hook:outcome promise	tease of what's coming	confident	hopeful	2
+4	00:00:00	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+5	00:00:24	Continue:add	Teach:warning	direct "you"	calm teacher	informed	1
+6	00:00:24	Pivot:new topic	Proof:case study	named person or brand	matter-of-fact	curious	1
+7	00:00:52	Continue:explain	Proof:number	specific number	confident	impressed	2
+8	00:00:52	Continue:add	Proof:number	specific number; tease of what's coming	matter-of-fact	curious	1
+9	00:00:52	Continue:add	Proof:number	specific number	confident	informed	1
+10	00:00:52	Continue:add	Proof:number	specific number; tease of what's coming	matter-of-fact	curious	1
+11	00:00:52	Continue:add	Setup:context	-	matter-of-fact	informed	1
+12	00:00:52	Continue:add	Proof:number	specific number	confident	informed	1
+13	00:01:22	Continue:explain	Setup:definition	-	calm teacher	informed	1
+14	00:01:22	Continue:explain	Claim:rule	tease of what's coming	calm teacher	informed	1
+15	00:01:22	Continue:explain	Setup:rhetorical question	unanswered question	calm teacher	curious	1
+16	00:01:53	Answer:answers own question	Setup:definition	-	calm teacher	informed	1
+17	00:01:53	Continue:explain	Claim:prediction	specific number; direct "you"	confident	hopeful	1
+18	00:01:53	Pivot:new topic	Setup:rhetorical question	unanswered question	calm teacher	curious	1
+19	00:01:53	Answer:answers own question	Setup:context	list counter	calm teacher	informed	1
+20	00:01:53	Continue:example-of	Setup:definition	-	sincere	informed	1
+21	00:01:53	Continue:add	Setup:context	-	matter-of-fact	informed	1
+22	00:01:53	Continue:add	Setup:context	-	humble	informed	1
+23	00:01:53	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1
+24	00:02:22	Continue:add	Teach:tip	direct "you"; named person or brand	calm teacher	informed	1
+25	00:02:22	Continue:explain	Setup:context	rule of three or repetition	matter-of-fact	informed	1
+26	00:02:22	Continue:add	Setup:context	-	matter-of-fact	informed	1
+27	00:02:22	Continue:explain	Proof:example	-	calm teacher	informed	1
+28	00:02:43	Continue:add	Proof:example	-	matter-of-fact	informed	1
+29	00:02:43	Continue:add	Proof:example	-	matter-of-fact	informed	1
+30	00:02:43	Continue:add	Aside:self-talk or meta	-	humble	informed	1
+31	00:02:43	Pivot:new topic	Teach:tip	-	calm teacher	informed	1
+32	00:02:43	Continue:example-of	Teach:warning	direct "you"	calm teacher	informed	2
+33	00:03:13	Continue:explain	Claim:assertion	-	confident	informed	1
+34	00:03:13	Continue:explain	Claim:generalization	superlative	matter-of-fact	informed	2
+35	00:03:13	Disagree:rebut	Claim:assertion	list counter; superlative	confident	hopeful	2
+36	00:03:13	Continue:explain	Proof:example	direct "you"	calm teacher	informed	1
+37	00:03:42	Continue:add	Proof:example	-	confident	hopeful	1
+38	00:03:42	Continue:add	Teach:step	-	matter-of-fact	informed	1
+39	00:03:42	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+40	00:03:42	Judge:verdict	Claim:assertion	-	confident	informed	1
+41	00:03:42	Continue:add	Claim:assertion	list counter	confident	informed	2
+42	00:03:42	Continue:explain	Solution:benefit	direct "you"	calm teacher	informed	1
+43	00:03:42	Continue:example-of	Proof:example	rule of three or repetition; direct "you"	calm teacher	informed	1
+44	00:03:42	Continue:add	Proof:example	-	confident	hopeful	1
+45	00:03:42	Continue:add	Teach:step	-	matter-of-fact	informed	1
+46	00:03:42	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+47	00:03:42	Pivot:to CTA	CTA:link	specific number; direct "you"	confident	wanting	2
+48	00:04:11	Continue:explain	Teach:step	named person or brand; direct "you"	calm teacher	motivated	1
+49	00:04:11	Pivot:new topic	Setup:context	-	humble	informed	1
+50	00:04:41	Continue:add	Setup:context	-	skeptical	doubtful	1
+51	00:04:41	Continue:add	Aside:self-talk or meta	-	humble	informed	1
+52	00:04:41	Continue:add	Aside:self-talk or meta	-	humble	informed	1
+53	00:04:41	Continue:explain	Setup:context	-	matter-of-fact	informed	1
+54	00:04:41	Pivot:back to main topic	Setup:context	-	calm teacher	informed	1
+55	00:04:41	Continue:example-of	Solution:reveal	direct "you"	matter-of-fact	wanting	1
+56	00:05:10	Continue:add	Solution:price or free or access	direct "you"	matter-of-fact	wanting	2
+57	00:05:10	Continue:add	Solution:feature	-	matter-of-fact	informed	1
+58	00:05:10	Continue:add	Solution:feature	-	matter-of-fact	informed	1
+59	00:05:10	Continue:add	Proof:demo	-	matter-of-fact	curious	1
+60	00:05:10	Continue:add	Proof:demo	direct "you"	matter-of-fact	informed	1
+61	00:05:10	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+62	00:05:10	Answer:delivers a promise	Problem:obstacle	-	matter-of-fact	informed	2
+63	00:05:10	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1
+64	00:05:10	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1
+65	00:05:10	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1
+66	00:05:10	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1
+67	00:05:10	Disagree:rebut	Proof:authority or quote	-	confident	relieved	2
+68	00:05:39	Agree:yes-and	Teach:tip	specific number; direct "you"	calm teacher	wanting	1
+69	00:05:39	Continue:explain	Teach:step	named person or brand	calm teacher	informed	1
+70	00:06:08	Continue:add	Proof:example	specific number; direct "you"	calm teacher	impressed	1
+71	00:06:08	Pivot:to CTA	CTA:link	specific number; direct "you"	confident	wanting	1
+72	00:06:08	Continue:add	CTA:link	direct "you"	matter-of-fact	wanting	1
+73	00:06:36	Pivot:new topic	Setup:context	-	calm teacher	informed	1
+74	00:06:36	Continue:add	Solution:reveal	named person or brand	matter-of-fact	informed	1
+75	00:06:36	Continue:explain	Setup:context	-	matter-of-fact	informed	1
+76	00:06:36	Continue:explain	Claim:assertion	-	confident	relieved	2
+77	00:07:07	Continue:explain	Proof:personal story	specific number	matter-of-fact	impressed	1
+78	00:07:07	Continue:add	Problem:pain	specific number	matter-of-fact	informed	1
+79	00:07:07	Judge:verdict	Payoff:conclusion	-	matter-of-fact	informed	1
+80	00:07:07	Continue:add	Proof:personal story	-	confident	relieved	1
+81	00:07:07	Continue:add	Claim:hypothetical	-	calm teacher	informed	1
+82	00:07:37	Continue:add	Teach:tip	direct "you"	calm teacher	relieved	1
+83	00:07:37	Pivot:new topic	Solution:how it works	named person or brand	matter-of-fact	informed	1
+84	00:07:37	Continue:add	Solution:how it works	-	matter-of-fact	informed	1
+85	00:08:04	Continue:explain	Solution:benefit	-	matter-of-fact	relieved	1
+86	00:08:04	Continue:add	Solution:benefit	rule of three or repetition	matter-of-fact	relieved	1
+87	00:08:04	Continue:add	Solution:price or free or access	-	confident	relieved	1
+88	00:08:04	Continue:explain	Solution:price or free or access	specific number	matter-of-fact	informed	1
+89	00:08:04	Continue:add	Solution:price or free or access	specific number	matter-of-fact	relieved	1
+90	00:08:33	Judge:verdict	Claim:assertion	rule of three or repetition	confident	informed	1
+91	00:08:33	Pivot:to CTA	CTA:link	-	sincere	informed	1
+92	00:08:33	Continue:add	CTA:link	named person or brand; direct "you"	sincere	informed	1
+93	00:08:33	Continue:add	Teach:tip	direct "you"	calm teacher	informed	1
+94	00:08:33	Judge:praise	Claim:assertion	-	sincere	informed	1
+95	00:08:33	Continue:add	CTA:soft CTA	-	sincere	informed	1
+96	00:09:03	Pivot:new topic	Setup:rhetorical question	unanswered question	curious	curious	2
+97	00:09:03	Answer:answers own question	Setup:context	list counter; specific number	calm teacher	curious	1
+98	00:09:03	Continue:explain	Teach:step	direct "you"	confident	informed	2
+99	00:09:03	Continue:explain	Claim:generalization	superlative; rule of three or repetition	matter-of-fact	informed	1
+100	00:09:03	Continue:explain	Claim:rule	direct "you"	confident	informed	2
+101	00:09:03	Continue:add	Claim:assertion	-	confident	informed	1
+102	00:09:27	Continue:add	Teach:step	direct "you"	calm teacher	informed	1
+103	00:09:27	Continue:add	Teach:step	rule of three or repetition; direct "you"	calm teacher	informed	1
+104	00:09:27	Continue:add	Teach:step	rule of three or repetition; direct "you"	calm teacher	informed	1
+105	00:09:27	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1
+106	00:09:27	Continue:add	Setup:context	-	matter-of-fact	informed	1
+107	00:09:27	Continue:add	Teach:tip	-	calm teacher	informed	1
+108	00:09:27	Continue:add	Teach:step	direct "you"	confident	hopeful	1
+109	00:09:27	Continue:add	Teach:tip	-	confident	informed	1
+110	00:09:27	Continue:add	Claim:rule	rule of three or repetition	confident	informed	1
+111	00:09:27	Continue:explain	Teach:warning	direct "you"; rule of three or repetition	calm teacher	informed	1
+112	00:09:54	Continue:add	Teach:step	direct "you"	calm teacher	informed	1
+113	00:09:54	Continue:add	Solution:feature	-	matter-of-fact	informed	1
+114	00:09:54	Continue:add	Solution:feature	-	matter-of-fact	curious	1
+115	00:10:22	Continue:add	Problem:obstacle	-	vulnerable	validated	1
+116	00:10:22	Continue:add	Teach:tip	-	calm teacher	informed	1
+117	00:10:22	Continue:explain	Solution:benefit	direct "you"	matter-of-fact	hopeful	1
+118	00:10:22	Continue:explain	Solution:how it works	direct "you"	confident	hopeful	1
+119	00:10:52	Judge:verdict	CTA:soft CTA	-	matter-of-fact	informed	1
+120	00:10:52	Pivot:new topic	Setup:context	tease of what's coming	matter-of-fact	curious	1
+121	00:10:52	Continue:example-of	Contrast:them vs us	-	confident	hopeful	2
+122	00:10:52	Judge:praise	Claim:assertion	topper	confident	hopeful	2
+123	00:10:52	Continue:add	Solution:benefit	rule of three or repetition; direct "you"	excited	motivated	2
+124	00:10:52	Disagree:rebut	Teach:warning	direct "you"	sincere	anxious or FOMO	2
+125	00:10:52	Continue:explain	Connect:care or values	direct "you"	sincere	validated	2
+126	00:11:19	Pivot:to CTA	CTA:link	-	sincere	informed	1
+127	00:11:19	Continue:add	CTA:link	direct "you"	sincere	informed	1
+128	00:11:19	Continue:add	CTA:link	specific number; direct "you"	matter-of-fact	wanting	1
+129	00:11:19	Continue:add	Teach:tip	named person or brand	confident	informed	1
+130	00:11:48	Continue:explain	Proof:example	direct "you"	calm teacher	informed	1
+131	00:11:48	Continue:add	Proof:example	direct "you"	calm teacher	informed	1
+132	00:11:48	Continue:explain	Teach:tip	-	calm teacher	motivated	1
+133	00:11:48	Pivot:to CTA	CTA:link	direct "you"	matter-of-fact	wanting	1
+134	00:12:15	Continue:add	Teach:step	-	calm teacher	informed	1
+135	00:12:15	Continue:add	Solution:price or free or access	direct "you"	matter-of-fact	relieved	1
+136	00:12:15	Continue:add	CTA:link	specific number	matter-of-fact	wanting	1
+137	00:12:15	Pivot:new topic	Connect:gratitude	-	sincere	validated	1
+138	00:12:15	Continue:add	Connect:sign-off	signature phrase or ritual	sincere	informed	1
+139	00:12:15	Continue:add	Connect:sign-off	-	sincere	informed	1
