@@ -1166,6 +1166,29 @@
      "where": "Side topics, line 231"
     }
    }
+  },
+  "fp5oFzSQUQQ": {
+   "title": "I Sent 1.3M Cold Emails in 90 Days using AI. Here's What Actually Matters.",
+   "speaker": "Oliver Marshall",
+   "file": "Work/condensed/i-sent-1-3m-cold-emails-in-90.md",
+   "link": "https://www.youtube.com/watch?v=fp5oFzSQUQQ",
+   "interests": {
+    "Oliver Marshall's agency": {
+     "kind": "own-offer",
+     "seen_in": "fp5oFzSQUQQ",
+     "where": "Side topics, line 135"
+    },
+    "Clay, Instantly and Smartlead referral links": {
+     "kind": "partner",
+     "seen_in": "fp5oFzSQUQQ",
+     "where": "Side topics, line 137"
+    },
+    "Gumroad guide, coaching and newsletter": {
+     "kind": "own-offer",
+     "seen_in": "fp5oFzSQUQQ",
+     "where": "Side topics, line 138"
+    }
+   }
   }
  },
  "topics": {
@@ -1301,6 +1324,15 @@
      "quote": "Main claim: average skill no longer scales in outbound. [00:15:43, 00:16:10]",
      "where": "Position, line 11",
      "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Cold email is not dead and still returns ROI at large volume with a good offer. [14:52]",
+     "quote": "Claim: cold email is not dead and still returns ROI at large volume with a good offer. [14:52]",
+     "where": "Position, line 17",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -1342,7 +1374,8 @@
     "h8u840Wm-BI",
     "hpp8e7NZsDY",
     "WJhUygkLl_0",
-    "v3DIZLYgGrE"
+    "v3DIZLYgGrE",
+    "fp5oFzSQUQQ"
    ]
   },
   "cold email results": {
@@ -1826,6 +1859,68 @@
      "quote": "Benchmark: he gives 0.5% as the average meeting book rate for cold email. [08:00]",
      "where": "His figures, line 69",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "For one client since the start of the year: over 1.3 million emails sent, close to 2,000 leads, over 400 calls booked (he says \"I think\") and around 50,000 or more in revenue so far (he says \"I think\"). [00:00, 05:11]",
+     "quote": "| Emails sent for one client since the start of the year | Over 1.3 million | [00:00] |",
+     "where": "Client results quoted, line 23",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Track total leads and interested replies, and how many emails it takes to get one interested person. [03:10]",
+     "quote": "Track total leads and interested replies. [03:10]",
+     "where": "Email-to-lead ratio, line 44",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Email-to-lead benchmarks vary with industry, offer and many other factors, so do not be distracted by the ones people post online. One lead per 100 emails could be good. [03:39, 03:54]",
+     "quote": "Benchmarks vary with industry, offer and many other factors. [03:39]",
+     "where": "Email-to-lead ratio, line 46",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A quoted one lead per 50 emails may come from only 200 emails to a narrow or intent-signal list, which does not scale. Avoid needing huge numbers of narrowly sub-segmented campaigns. Scale comes from a good offer put in front of the right people in a large enough market. [03:54, 04:22]",
+     "quote": "A quoted one per 50 may come from only 200 emails to a narrow or intent-signal list, which does not scale. [03:54]",
+     "where": "Email-to-lead ratio, line 49",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Track meetings booked and target 20% to 40% of leads becoming booked meetings. He thinks this client sits at about 20% to 30%. [05:11, 06:03]",
+     "quote": "Track meetings booked. [05:11]",
+     "where": "Lead-to-meeting and show rate, line 56",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Every generated lead has to turn into revenue and ROI, so focus on revenue generated and pipeline value over other metrics. Lead count is only the first step; check meetings, revenue and ROI. [06:50, 14:24, 14:52, 15:45]",
+     "quote": "Every generated lead has to turn into revenue and ROI. [06:50, 14:24]",
+     "where": "Revenue, line 65",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Once the offer works, pipeline is mostly a matter of feeding enough volume into the top of the funnel. [12:08]",
+     "quote": "Once the offer works, pipeline is mostly a matter of feeding enough volume into the top of the funnel. [12:08]",
+     "where": "Copy, line 96",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -1916,6 +2011,15 @@
       "reason": "Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals.",
       "quote": "that outcome depends on Daniel keeping up with his inboxes and closing deals",
       "where": "Position, line 14"
+     },
+     {
+      "source": "fp5oFzSQUQQ",
+      "type": "shapes",
+      "from": "reply handling",
+      "to": "cold email results",
+      "reason": "Speed to lead is called the biggest driver of lead-to-booking conversion.",
+      "quote": "Speed to lead is the biggest driver of lead-to-booking conversion. [07:18]",
+      "where": "After the lead: booking and closing, line 125"
      }
     ],
     "account scoring": [
@@ -1996,6 +2100,15 @@
       "reason": "A worthless offer gets no results even with the best copy and deliverability.",
       "quote": "Example: even with the best copy and deliverability, a worthless free offer would not get results. [10:20]",
       "where": "Copy and deliverability rules, line 106"
+     },
+     {
+      "source": "fp5oFzSQUQQ",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email results",
+      "reason": "The offer is called the biggest lever on results.",
+      "quote": "The offer is the biggest lever on results. [08:32, 12:08]",
+      "where": "Position, line 11"
      }
     ],
     "list building": [
@@ -2018,6 +2131,15 @@
       "reason": "The same offer, copy and targets can get completely different results based only on inbox setup.",
       "quote": "Same offer, copy and targets can give completely different results based only on inbox setup. [08:00]",
       "where": "Deliverability and infrastructure, line 137"
+     },
+     {
+      "source": "fp5oFzSQUQQ",
+      "type": "shapes",
+      "from": "cold email deliverability",
+      "to": "cold email results",
+      "reason": "Deliverability is called the second lever on results.",
+      "quote": "Deliverability is the second lever, roughly tied with the first. [12:08]",
+      "where": "Position, line 12"
      }
     ],
     "buying signals": [
@@ -2088,7 +2210,8 @@
     "BGGD08Hponc",
     "v3DIZLYgGrE",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "fp5oFzSQUQQ"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -2518,6 +2641,24 @@
      "quote": "Treat outreach like ads and test continually. [18:14, 18:41]",
      "where": "Checks and testing, line 162",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "When a change performs worse, go back to the previous version and keep testing. In this campaign the usual 10% to 11% fell to about 6% after copy and offer changes (he does not clearly name the metric). [04:50, 05:11]",
+     "quote": "Example: this campaign's usual 10% to 11% fell to about 6% after copy and offer changes (he does not clearly name the metric). [04:50]",
+     "where": "Email-to-lead ratio, line 52",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Run lead magnets alongside a more direct interest question. A direct book-a-call offer can be tested, but works only if the offer is relevant to the people receiving it. [09:49]",
+     "quote": "Run lead magnets alongside a more direct interest question. [09:49]",
+     "where": "Lead magnets and call asks, line 80",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -2666,7 +2807,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "BGGD08Hponc",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "fp5oFzSQUQQ"
    ]
   },
   "reply handling": {
@@ -3042,6 +3184,42 @@
      "quote": "Speed to lead: AI answers a 2am reply in seconds; a VA might take eight hours, by which time the lead is cold. [21:50]",
      "where": "Step 5: AI appointment setting, line 190",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Expected show rate is about 75% to 80%. Meetings booked within one to two days get a much higher show rate than ones booked one to two weeks out. [06:22]",
+     "quote": "Expected show rate is about 75% to 80%. [06:22]",
+     "where": "Lead-to-meeting and show rate, line 59",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Set up pre-call flows so booked leads show up: send materials before the call and call the prospect on the day of the meeting. [06:22, 14:24]",
+     "quote": "Send materials before the call. [06:22]",
+     "where": "Lead-to-meeting and show rate, line 61",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "An SDR team calls each lead as soon as they reply, aiming for an initial response and then a call with qualifying questions to filter. Without an SDR team, use an autoresponder that drafts a reply so the lead hears back fast. [05:34, 06:03]",
+     "quote": "An SDR team calls each lead as soon as they reply. [05:34]",
+     "where": "After the lead: booking and closing, line 122",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Speed to lead is the biggest driver of lead-to-booking conversion. Usually have someone dedicated to calling leads and following up. [07:18]",
+     "quote": "Speed to lead is the biggest driver of lead-to-booking conversion. [07:18]",
+     "where": "After the lead: booking and closing, line 125",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -3063,6 +3241,15 @@
       "reason": "Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals.",
       "quote": "that outcome depends on Daniel keeping up with his inboxes and closing deals",
       "where": "Position, line 14"
+     },
+     {
+      "source": "fp5oFzSQUQQ",
+      "type": "shapes",
+      "from": "reply handling",
+      "to": "cold email results",
+      "reason": "Speed to lead is called the biggest driver of lead-to-booking conversion.",
+      "quote": "Speed to lead is the biggest driver of lead-to-booking conversion. [07:18]",
+      "where": "After the lead: booking and closing, line 125"
      }
     ],
     "personalization": [
@@ -3130,7 +3317,8 @@
     "HTAf1pWvUcY",
     "WJhUygkLl_0",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "fp5oFzSQUQQ"
    ]
   },
   "sending infrastructure": {
@@ -4242,6 +4430,23 @@
      "quote": "| Backup accounts | About 10%, kept warmed | [14:04] |",
      "where": "Step 2: sending infrastructure, line 118",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Have good sending infrastructure. His team mixes Google, Microsoft and SMTP inboxes and uses Scaledmail (name not checked), which he calls a very good provider that has helped them for something like a year and a half. [12:08, 12:37]",
+     "quote": "Have good sending infrastructure; they use Scaledmail. (name not checked) [12:08]",
+     "where": "Lever 2: deliverability, line 101",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Hold many mailboxes for a high-volume client, flag those whose reply rate and health are declining, and proactively swap them for fresh ones from the warm-up bench to keep volume consistent. [12:37, 12:55]",
+     "quote": "Hold many mailboxes for a high-volume client. [12:37]",
+     "where": "Lever 2: deliverability, line 104",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -4507,7 +4712,8 @@
     "WJhUygkLl_0",
     "BGGD08Hponc",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "fp5oFzSQUQQ"
    ]
   },
   "cold email deliverability": {
@@ -5049,6 +5255,33 @@
      "quote": "Claim: deliverability matters more than everything else shown, since mail in spam is not read. [14:23]",
      "where": "Step 2: sending infrastructure, line 131",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Ignore open rates and do not track them. His team turns open tracking off because it causes deliverability problems at large scale. [01:24, 01:44]",
+     "quote": "Ignore open rates; they do not track them. [01:24]",
+     "where": "Reply rate and deliverability, line 31",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Judge inbox placement by replies and reply rate, counting manual replies (interested and not interested), out-of-office messages and autoresponders. A spam-foldered email cannot trigger an out-of-office, while one in the primary inbox can. [01:44, 02:27, 02:43]",
+     "quote": "Use replies and reply rate to judge whether mail reaches the inbox. [01:44, 02:27]",
+     "where": "Reply rate and deliverability, line 33",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Build a reply rate baseline over time and compare current figures with it. A fall from a steady 5% to 1.5% or 2% in a month may signal a problem in copy, targeting or deliverability, so troubleshoot which. Where 2% has always been the median, 1.5% is acceptable variance but below 1% might not be good. [01:44, 02:03, 02:43, 03:10]",
+     "quote": "Build a reply rate baseline over time and compare current figures with it. [01:44, 03:10]",
+     "where": "Reply rate and deliverability, line 37",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -5344,6 +5577,15 @@
       "reason": "The same offer, copy and targets can get completely different results based only on inbox setup.",
       "quote": "Same offer, copy and targets can give completely different results based only on inbox setup. [08:00]",
       "where": "Deliverability and infrastructure, line 137"
+     },
+     {
+      "source": "fp5oFzSQUQQ",
+      "type": "shapes",
+      "from": "cold email deliverability",
+      "to": "cold email results",
+      "reason": "Deliverability is called the second lever on results.",
+      "quote": "Deliverability is the second lever, roughly tied with the first. [12:08]",
+      "where": "Position, line 12"
      }
     ]
    },
@@ -5366,7 +5608,8 @@
     "XKXKCbAcsnA",
     "BGGD08Hponc",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "fp5oFzSQUQQ"
    ]
   },
   "email warm up": {
@@ -8081,6 +8324,32 @@
      "quote": "Find decision makers: founder or CEO at smaller firms, CMO or head of marketing at big ones. [09:20]",
      "where": "The waterfall (total list down to verified list), line 77",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Targeting matters hugely: keep the list as clean as possible and the bounce rate low. [12:55]",
+     "quote": "Targeting matters hugely: keep the list as clean as possible. [12:55]",
+     "where": "Lead list, line 110",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "His team uses Blitz API (name not checked) to pull lead lists at much larger scale. [13:24]",
+     "quote": "They use Blitz API to pull lead lists at much larger scale. (name not checked) [13:24]",
+     "where": "Lead list, line 112",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "After pulling a list, classify companies to confirm they are the right type, for example whether they are B2B, have a given keyword on the website, use product-led or sales-led growth, have SOC 2 compliance or have a pricing page. [13:24]",
+     "quote": "Classify companies after pulling to confirm they are the right type. [13:24]",
+     "where": "Lead list, line 113",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -8205,6 +8474,15 @@
       "reason": "The order given is to find the right people, then write human-sounding outreach.",
       "quote": "Order: find the right people, write human-sounding outreach, then send it so it reaches the inbox. [00:13]",
       "where": "Position, line 13"
+     },
+     {
+      "source": "fp5oFzSQUQQ",
+      "type": "shapes",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "Company classifications decide how offer and copy are adjusted.",
+      "quote": "Adjust the offer and copy to each classification to make emails more relevant. [13:24, 13:54]",
+      "where": "Lead list, line 119"
      }
     ],
     "automated experimentation": [
@@ -8609,7 +8887,8 @@
     "jEkDgA8hPmo",
     "orVVn-APQMI",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "fp5oFzSQUQQ"
    ]
   },
   "market segmentation": {
@@ -13901,6 +14180,24 @@
      "quote": "Amos: the messages are all lowercase, Jeremy's style, meant to signal that the sender is not beneath the reader. [00:45:32, 00:45:46]",
      "where": "Screen share: the morning routine, line 167",
      "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "What has worked for his team is a short, direct email with a good offer. Fancy or long copy does not work on cold traffic that does not know you. [11:44]",
+     "quote": "What has worked for them is a short, direct email with a good offer. [11:44]",
+     "where": "Copy, line 94",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Copy and personalisation matter far less than the offer, so spend 80% of the time on what to offer rather than on the wording. [13:54]",
+     "quote": "Copy and personalisation matter far less than the offer. [13:54]",
+     "where": "Copy, line 97",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -14349,7 +14646,8 @@
     "v3DIZLYgGrE",
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
-    "qlQKWvuLSU0"
+    "qlQKWvuLSU0",
+    "fp5oFzSQUQQ"
    ]
   },
   "offer creation": {
@@ -15294,6 +15592,60 @@
      "quote": "Rule: the offer must be something tangible, not only a personalised message. [09:07]",
      "where": "Sample email and offer, line 123",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The offer is the biggest lever on cold email results. Deliverability is the second lever, roughly tied with the first. [08:32, 12:08]",
+     "quote": "The offer is the biggest lever on results. [08:32, 12:08]",
+     "where": "Position, line 11",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Asking for a call with nothing in it for the prospect is not an offer. A stranger will not give 30 minutes without a clear value proposition, a felt pain or something for them. [08:32, 08:59]",
+     "quote": "Asking for a call with nothing in it for the prospect is not an offer. [08:32]",
+     "where": "Lever 1: offer, line 71",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Build the offer with Hormozi's value equation: start with the perceived value to the prospect, weigh the effort and sacrifice the prospect must make, and include risk reversal. [10:16, 11:16]",
+     "quote": "Use Hormozi's value equation: start with the perceived value to the prospect. [10:16]",
+     "where": "Building the offer, line 84",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep the offer frictionless, because too many hoops make the time and risk outweigh the value. Add friction, such as forms or call CTAs, only once responses are coming in volume. [10:16, 10:46]",
+     "quote": "Too many hoops make the time and risk outweigh the value, so keep it frictionless. [10:16, 10:46]",
+     "where": "Building the offer, line 87",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "State specifically what the prospect gets for replying, such as a document, a lead or a result, and tie the offer to the prospect's pain point. [11:16]",
+     "quote": "State specifically what the prospect gets for replying: a document, a lead or a result. [11:16]",
+     "where": "Building the offer, line 89",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "If the offer promises a result, back it with social proof, because big promises are now common in cold email. [11:16]",
+     "quote": "If promising a result, back it with social proof, because big promises are now common in cold email. [11:16]",
+     "where": "Building the offer, line 90",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -15511,6 +15863,15 @@
       "reason": "A worthless offer gets no results even with the best copy and deliverability.",
       "quote": "Example: even with the best copy and deliverability, a worthless free offer would not get results. [10:20]",
       "where": "Copy and deliverability rules, line 106"
+     },
+     {
+      "source": "fp5oFzSQUQQ",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email results",
+      "reason": "The offer is called the biggest lever on results.",
+      "quote": "The offer is the biggest lever on results. [08:32, 12:08]",
+      "where": "Position, line 11"
      }
     ],
     "cold sms outreach": [
@@ -15568,7 +15929,8 @@
     "XKXKCbAcsnA",
     "BGGD08Hponc",
     "v3DIZLYgGrE",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "fp5oFzSQUQQ"
    ]
   },
   "choosing an ai model for writing": {
@@ -16761,6 +17123,33 @@
      "quote": "Dave founded Exit Five and gains from its community, events (including Drive) and podcast, all mentioned here. [00:29, 30:02]",
      "where": "Side topics, line 214",
      "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Oliver Marshall's agency",
+     "text": "He sells done-for-you cold email campaigns and offer work through his agency and invites viewers to book a call. The description says the agency works with B2B firms for 30+ qualified calls a month on a performance basis. [04:22, 15:18]",
+     "quote": "He sells done-for-you cold email campaigns and offer work through his agency, and invites viewers to book a call. [04:22, 15:18]",
+     "where": "Side topics, line 135",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Clay, Instantly and Smartlead referral links",
+     "text": "The video description has referral links for Clay, Instantly and Smartlead, so he gains from sign-ups.",
+     "quote": "The description has referral links for Clay, Instantly and Smartlead, so he gains from sign-ups. [description]",
+     "where": "Side topics, line 137",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Gumroad guide, coaching and newsletter",
+     "text": "The video description promotes a Gumroad guide, paid 1-on-1 coaching and free Clay templates through a newsletter.",
+     "quote": "The description also promotes a Gumroad guide, paid 1-on-1 coaching and free Clay templates through a newsletter. [description]",
+     "where": "Side topics, line 138",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {},
@@ -16808,7 +17197,8 @@
     "v3DIZLYgGrE",
     "orVVn-APQMI",
     "RcTjoLcUtgw",
-    "pGqypiAg7vE"
+    "pGqypiAg7vE",
+    "fp5oFzSQUQQ"
    ]
   },
   "personalization": {
@@ -17526,6 +17916,15 @@
      "quote": "Sobers: prioritizing accounts matters; ABM-style personalization mostly does not work on him or Varonis. [23:30, 23:59]",
      "where": "Position, line 15",
      "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Adjust the offer and copy to each company classification to make emails more relevant. [13:24, 13:54]",
+     "quote": "Adjust the offer and copy to each classification to make emails more relevant. [13:24, 13:54]",
+     "where": "Lead list, line 119",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -17576,6 +17975,15 @@
       "reason": "The order given is to find the right people, then write human-sounding outreach.",
       "quote": "Order: find the right people, write human-sounding outreach, then send it so it reaches the inbox. [00:13]",
       "where": "Position, line 13"
+     },
+     {
+      "source": "fp5oFzSQUQQ",
+      "type": "shapes",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "Company classifications decide how offer and copy are adjusted.",
+      "quote": "Adjust the offer and copy to each classification to make emails more relevant. [13:24, 13:54]",
+      "where": "Lead list, line 119"
      }
     ],
     "cold email copy": [
@@ -17807,7 +18215,8 @@
     "orVVn-APQMI",
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
-    "pGqypiAg7vE"
+    "pGqypiAg7vE",
+    "fp5oFzSQUQQ"
    ]
   },
   "automated experimentation": {
@@ -28103,6 +28512,24 @@
      "quote": "Amos: Swan itself runs HubSpot as its CRM. [00:57:01]",
      "where": "CRM and data, line 175",
      "source": "qlQKWvuLSU0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Predictable pipeline needs all the system's elements in place and always running, not just lead generation. [06:50]",
+     "quote": "Predictable pipeline needs all the system's elements in place and always running, not just lead generation. [06:50]",
+     "where": "Revenue, line 68",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Close cycle depends on deal size, sales cycle and what is offered, so pipeline generated in month one may not show until month three. The system is meant to compound as each month builds pipeline for later months. [08:03]",
+     "quote": "Close cycle depends on deal size, sales cycle and what is offered. [08:03]",
+     "where": "After the lead: booking and closing, line 130",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -28144,7 +28571,8 @@
     "JV1rc3lbUZ4",
     "3jIhI-joTMc",
     "orVVn-APQMI",
-    "qlQKWvuLSU0"
+    "qlQKWvuLSU0",
+    "fp5oFzSQUQQ"
    ]
   },
   "workflow automation": {
@@ -33946,6 +34374,15 @@
      "quote": "Leads that did not convert or engage re-enter the sequence every 90 days. [22:47]",
      "where": "Step 6: recycle leads, line 196",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Send three or four follow-ups to interested leads who have not booked, and run background nurture sequences to get them booked. [07:46]",
+     "quote": "Send three or four follow-ups to interested leads who have not booked. [07:46]",
+     "where": "After the lead: booking and closing, line 127",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -33981,7 +34418,8 @@
     "CFchTAjnMSQ",
     "BGGD08Hponc",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "fp5oFzSQUQQ"
    ]
   },
   "career development": {
@@ -42417,12 +42855,22 @@
      "quote": "The 33 leads can be reached on LinkedIn, manually or with a sequencing tool. [20:41]",
      "where": "Step 3: find work emails with a waterfall, line 134",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "This high-volume method is for companies with a very large market and a good offer, with at least 100,000 reachable prospects, for example across Europe or the US. It will probably fail for enterprise or mid-market targeting with fewer than about 10,000 to 20,000 total prospects. [00:27, 00:54]",
+     "quote": "Scope: the method is for companies with a very large market. [00:27]",
+     "where": "Position, line 13",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {},
    "sources": [
     "WJhUygkLl_0",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "fp5oFzSQUQQ"
    ]
   },
   "discovery and qualification": {
@@ -43221,6 +43669,24 @@
      "quote": "The free value is meant to build reciprocity. [09:36]",
      "where": "Replies and targeting, line 128",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "At large scale, use lead magnets such as videos, small PDFs or generated documents. His team generates custom strategy documents. [08:59, 09:29]",
+     "quote": "At large scale, use lead magnets such as videos, small PDFs or generated documents. [08:59]",
+     "where": "Lead magnets and call asks, line 75",
+     "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Free lead magnets may bring more leads, but they generally convert a little lower. Put those leads into nurture and reach out again at three or six months, which builds compounding short, mid and long-term pipeline. [09:29, 09:49]",
+     "quote": "Trade-off: free lead magnets may bring more leads, but they generally convert a little lower. [09:29]",
+     "where": "Lead magnets and call asks, line 77",
+     "source": "fp5oFzSQUQQ"
     }
    ],
    "related": {
@@ -43260,7 +43726,8 @@
    },
    "sources": [
     "26YGlf4IxQE",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "fp5oFzSQUQQ"
    ]
   },
   "outbound programme design": {
