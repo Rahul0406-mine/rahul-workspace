@@ -96,7 +96,7 @@ Clay also does not allow the same kind of customisation as n8n. [03:23]
 
 | Inbound trigger example | Time |
 |---|---|
-| Organic content, for example the team's content monitored with Trigify | [08:29] |
+| Organic content, for example the team's content monitored with Trigify (name not checked) | [08:29] |
 | Webinar | [08:29] |
 | Opt-in form | [08:29] |
 | Website visitor identification | [08:29] |

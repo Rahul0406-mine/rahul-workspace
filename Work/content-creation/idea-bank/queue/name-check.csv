@@ -2700,3 +2700,29 @@ BGGD08Hponc,Taylor Haren,148,company,Client named Testimonial Hero,not settled,,
 BGGD08Hponc,Taylor Haren,148,company,Client named Abe,not settled,,Abe,none
 BGGD08Hponc,Taylor Haren,149,number,Promotes his video on building a $32M cold,confirmed,,$32M,transcript
 BGGD08Hponc,Taylor Haren,155,company,Infrastructure service domain,confirmed,,coldemailinfrastructure.com,title or description
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,3,person,"David Walker-Dobson, speaker and channel",confirmed,,David Walker-Dobson,title or description
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,3,tool,"YouTube, video platform",not settled,,YouTube,none
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,11,number,"The architecture has three layers: system of record,",confirmed,,three,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,26,tool,HubSpot CRM,confirmed,,HubSpot,title or description
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,26,number,"Layer number 1, system of record",confirmed,,first,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,27,tool,Clay enrichment tool,confirmed,,Clay,title or description
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,27,number,"2. Intelligence and enrichment Enriches, validates, scores and",confirmed,,2,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,28,tool,n8n automation tool,confirmed,,n8n,title or description
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,28,tool,Make automation tool,confirmed,,Make,title or description
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,28,number,"3. Automation and governance Controls what runs, when",confirmed,,3,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,33,tool,Google Sheets,confirmed,,Google Sheets,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,33,tool,Airtable,confirmed,,Airtable,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,33,tool,Attio CRM,confirmed,,Attio,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,33,tool,Close.io CRM,confirmed,,Close.io,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,33,tool,Supabase database,confirmed,,Supabase,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,65,tool,"GPT, used for true/false prompts",confirmed,,GPT,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,65,tool,"Claude, used for true/false prompts",confirmed,,Claude,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,99,tool,"Trigify, content monitoring tool",not settled,,Trigify,none
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,110,tool,LinkedIn,confirmed,,LinkedIn,title or description
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,120,company,"Clutch, public database",confirmed,,Clutch,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,120,company,"G2, public database",confirmed,,G2,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,121,tool,"Apollo, data provider",confirmed,,Apollo,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,121,tool,"ZoomInfo, data provider",confirmed,,ZoomInfo,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,121,tool,"Crunchbase, data provider",confirmed,,Crunchbase,transcript
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,139,company,Speaker's agency name,not settled,,10 Go-To-Market Engineering Agency,none
+orVVn-APQMI,David Walker-Dobson - GTM Engineer,139,number,"The speaker founded a go-to-market engineering agency, heard",confirmed,,10,transcript
