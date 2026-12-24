@@ -1,11 +1,11 @@
 ---
 name: write-long
-description: DRAFT. Write a long-form video script (5 to 30 minutes, YouTube) in Rahul's own voice: the opening word for word plus a beat card for the rest, using the long-form rules from the creator analysis, then run the anti-ai and de-slop check pass. Use when Rahul asks for a long video, a YouTube script, an intro or a beat card. Never publishes.
+description: DRAFT. Write a full long article or long video script (5 to 30 minutes, YouTube) in Rahul's own voice from an approved plan and his interview, section by section, with three openings to choose from; for a video also the beat card. Step 4 of the long pieces order. Use when Rahul asks for a long video, a YouTube script, a long article, an intro or a beat card, or after plan-long. Never publishes.
 ---
 
-# Write a long video (draft)
+# Write a long piece (draft)
 
-Status: draft, Dec 20, 2026. Not yet tested by Rahul reading it out loud.
+Status: draft, first version Dec 20, 2026, changed Dec 25 for full scripts and articles. Not yet tested by Rahul reading it out loud.
 
 ## FIXED: Rahul's rules (only Rahul changes this section)
 
@@ -35,28 +35,31 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
 ## GTM results rule (Rahul, Dec 20)
 A script about GTM results only uses work done through the GTM pipeline (v2.1, `Work/gtm/`). The older company research (the 120 company docs) did not follow the pipeline and is never used as an example. If no pipeline work exists for the topic yet, stop and ask Rahul; never invent an example or borrow one from older work. A "let's say" hypothetical is allowed only to explain an idea, never presented as a result.
 
+## Read first
+`Work/content-creation/long-form/README.md`: folders, headers, IDs and what is always left out.
+
 ## Layers, in this order
-1. **Voice (always first):** `.claude/skills/write-like-rahul/SKILL.md` and the files it loads (`Work/content-creation/taste/voice-profile.md`, `writing-rules.md`, `examples.md`). Voice wins over format.
-2. **Format:** `Work/content-creation/taste/long-form.md`.
-3. **Check pass:** `Work/content-creation/taste/check-pass.md` (anti-ai reader-mode audit, then de-slop).
+1. **Voice (always first):** `.claude/skills/write-like-rahul/SKILL.md`. Skip its steps 1, 4 and 6: here his lines come only from the source sheet, and `review-long` runs the checks, so don't load `check-pass.md`. Read, one file at a time: `Work/content-creation/taste/voice-profile.md` (traits, word bank, words he doesn't use), `writing-rules.md`, `examples.md`, and `Work/content-creation/voice-and-audience.md`. Voice wins over format.
+2. **Format:** video `Work/content-creation/taste/long-form.md`; article `Work/content-creation/taste/long-form-article.md`. Load only the one you need. The steps below replace the output part at the end of `long-form.md`.
+3. **Writing guide,** for a video: how 56 GTM videos are written. Its counts say what creators do, not what works. Take how they build, never their words or its sample phrases; voice and format win over it.
+   ```bash
+   G=Work/content-creation/script-system/writing-study/writing-guide.md
+   (cat $G 2>/dev/null || git show origin/content/script-system:$G) | grep -v "^ *- In:\|^ *In:\|^- Pitch in:\|^- Next video in:" | sed -n '/^### Opening/,/^### Across/p; /^## Weak spots/,$p'
+   ```
+
+## In
+`3-plan.md` with status `approved` and `2b-sources.md`. No approved plan: go back to `plan-long`. If Rahul asks only for an intro or a beat card, do that part and say which step is missing. File formats are in `template.md`.
 
 ## Steps
-1. **Facts.** Get them from a real source: his work record, a repo file, his own message. No source, no script. Never invent results, clients or numbers. Say plainly what AI did, what he did, and what is synthetic or hypothetical.
-2. **His lines first.** Search `Work/content-creation/taste/sources/` and his chat messages for what he already said on the topic. Build from those and trim.
-3. **Spine question.** One question the video answers, asked in the first minute, answered near the end (long-form.md rule 4).
-4. **Opening, word for word, 45 to 60 seconds** (130 to 180 words): a moment, the stakes, why the viewer, proof, what they get by the end (rules 1 to 3).
-5. **Beat card, 6 to 8 beats** in a tight order: for each, the point, the proof to show on screen, one anchor line in his words, and the turn into the next beat in his turn words (rules 5 to 9).
-6. **Honest turn and ending** (rules 11 and 12), written word for word.
-7. **Writing checklist** in `writing-rules.md`.
-8. **Check pass** in `check-pass.md` on every word-for-word part. Fix hits that are not on its clash list.
-9. **Hand over:** the opening and ending with a line table (line, whose words it rests on, clash flag), the beat card, the check results, and at most three clash flags as questions.
-
-## Output
-- Opening and ending, word for word.
-- Beat card for the middle.
-- If Rahul asks for it: the full middle written out too, at the Cleaned level.
-- The anti-ai tally and the de-slop scorecard verdict.
-- Clash flags for Rahul to decide.
+1. **Three openings** in `4a-openings.md`, each on a different real moment or fact from the plan's opening material: a video 45 to 60 seconds (130 to 180 words), an article up to 150 words. Each keeps the title's promise and says early what the piece will settle. None gives away what the plan holds back. Say which one you'd take. He picks; note his words in the header.
+2. **Section by section** in `4b-draft-1.md`, starting after the opening's moment without telling it again. For each: take his sentences (R) for that section and clean them, put the facts (F) between them, then write only the links that are missing. End on the turn the plan gives. What goes on screen stays in the plan and the card, not in the text.
+3. **Source note** at the end of every paragraph: `<!-- R2, F1 -->`. A paragraph that only connects gets `<!-- link -->` and holds no claim, number or result. A thing without an ID doesn't go in. Something only he says, with no F behind it, is written as his memory or view ("as far as I saw"), not as a fact. A hope isn't a result: no "better", "more accurate" or "more replies" unless an F says so.
+4. **His section** is the one the plan marks "Rahul writes". Leave its place as `[Rahul: what this section has to do, and the facts it needs]` with `<!-- slot: R3, F2 -->`. When he has given it, compare both ways of working with him.
+5. **The ending is his.** Leave the same kind of place with what the ending has to do, and offer his own lines (R) that could close it. Write one only if he asks.
+6. **Check:** `python3 -I Work/content-creation/long-form/scripts/check_piece.py FOLDER`. It also gives the middle sentence length beside that of his own lines in the sheet (about 21 words in his long recordings). Much lower than his lines means they were chopped. Then show him the clean text and ask him to say out loud what feels wrong.
+7. **Redraft at most twice.** Save each as the next `4b-draft-N.md` and change only what he named; if you can't tell which part he means, ask by its heading. If he adds something new, save his words in `2a-talk.md`, give them an ID in the sheet (no record: his memory), add the ID to the plan's section, then redraft. The plan needs a new yes only if the order, a section or a cut changes. If it's still wrong after two, the problem is in the plan or the material: go back there.
+8. **Fill in his parts.** When he has given his section and the ending, put them in the next draft as he said them, cleaned like the rest. Keep his exact words in the Notes; they need a new ID only if they hold a new fact. This doesn't count as a redraft.
+9. **Next is `review-long`.** He gives the final yes to the full text, with nothing missing. Then copy it to `final.md` with his words in the header. For a video, make the beat card from it in `6-card.md`: 6 to 8 beats, each with the point, what to show, one line of his to hit if he has one, and the turn into the next.
 
 ## Don't
 - Don't publish, post or schedule.
@@ -64,3 +67,4 @@ A script about GTM results only uses work done through the GTM pipeline (v2.1, `
 - Don't use hype reactions ("Boom", "insane"), jokes or profanity unless Rahul adds them.
 - Don't write the short "It's not X. It's Y." line, one-word fragments or em dashes.
 - Don't bring in his personal life.
+- Don't add a side story or a joke that doesn't serve the section's point.
