@@ -1410,3 +1410,80 @@ BUG4J-NFA9A,Aaron Shepherd (GrowthFlare),143,number,"E-commerce brands around 10
 BUG4J-NFA9A,Aaron Shepherd (GrowthFlare),148,tool,"Sales Navigator, lead database tool",confirmed,,sales nav,transcript
 BUG4J-NFA9A,Aaron Shepherd (GrowthFlare),157,number,Points to a next video on getting 240,confirmed,,240,transcript
 BUG4J-NFA9A,Aaron Shepherd (GrowthFlare),164,tool,"Clay, free credits link in description",confirmed,,Clay,title or description
+-dwof7n7ELE,RevOps Co-op,3,person,"Guillaume Jacquet, speaker",confirmed,,Guillaume Jacquet,title or description
+-dwof7n7ELE,RevOps Co-op,3,person,"Matthew Volm, host",confirmed,,Matthew Volm,title or description
+-dwof7n7ELE,RevOps Co-op,3,company,"RevOps Co-op, channel and community",confirmed,,RevOps Co-op,title or description
+-dwof7n7ELE,RevOps Co-op,3,other,RevOpsAF Podcast name,confirmed,,RevOpsAF Podcast,title or description
+-dwof7n7ELE,RevOps Co-op,3,tool,"YouTube, video platform",not settled,,YouTube,none
+-dwof7n7ELE,RevOps Co-op,4,company,"Vasco, Jacquet's company",confirmed,,Vasco,title or description
+-dwof7n7ELE,RevOps Co-op,24,number,Make the many spreadsheet versions (he says 16),confirmed,,16,transcript
+-dwof7n7ELE,RevOps Co-op,25,tool,"BigQuery, data warehouse",confirmed,,BigQuery,transcript
+-dwof7n7ELE,RevOps Co-op,31,tool,"Claude, AI model",confirmed,,Claude,transcript
+-dwof7n7ELE,RevOps Co-op,31,number,Volm: Claude made him feel he had superpowers,confirmed,,two,transcript
+-dwof7n7ELE,RevOps Co-op,33,tool,"Stripe, data source",confirmed,,Stripe,transcript
+-dwof7n7ELE,RevOps Co-op,33,tool,"Gong, data source",confirmed,,Gong,transcript
+-dwof7n7ELE,RevOps Co-op,33,tool,"HubSpot, CRM",confirmed,,HubSpot,transcript
+-dwof7n7ELE,RevOps Co-op,33,tool,"Salesforce, CRM",confirmed,,Salesforce,transcript
+-dwof7n7ELE,RevOps Co-op,33,tool,"Slack, messaging tool",confirmed,,Slack,transcript
+-dwof7n7ELE,RevOps Co-op,33,tool,"MCP, connection protocol",confirmed,,MCP,transcript
+-dwof7n7ELE,RevOps Co-op,36,tool,"Zenith, connected system in scenario",not settled,,Zenith,none
+-dwof7n7ELE,RevOps Co-op,39,number,"Jacquet's scenario: everything looked on plan, yet the",confirmed,,21,transcript
+-dwof7n7ELE,RevOps Co-op,54,tool,"Intercom, messaging tool",confirmed,,Intercom,transcript
+-dwof7n7ELE,RevOps Co-op,62,number,11% lower accuracy figure,confirmed,,11,title or description
+-dwof7n7ELE,RevOps Co-op,62,number,"Jacquet: with a context graph built for LLMs,",confirmed,,30,transcript
+-dwof7n7ELE,RevOps Co-op,62,number,"Jacquet: with a context graph built for LLMs,",confirmed,,98,transcript
+-dwof7n7ELE,RevOps Co-op,64,number,"11%, accuracy too low for decisions",confirmed,,11,title or description
+-dwof7n7ELE,RevOps Co-op,64,number,"30%, upper end of low accuracy",confirmed,,30,title or description
+-dwof7n7ELE,RevOps Co-op,64,number,98% accuracy usable for decisions,confirmed,,98,title or description
+-dwof7n7ELE,RevOps Co-op,70,tool,"Looker, BI tool",confirmed,,Looker,transcript
+-dwof7n7ELE,RevOps Co-op,70,tool,"Tableau, BI tool",confirmed,,Tableau,transcript
+-dwof7n7ELE,RevOps Co-op,70,tool,"Power BI, BI tool",confirmed,,Power BI,transcript
+-dwof7n7ELE,RevOps Co-op,70,number,"Jacquet: BI tools such as Looker, Tableau and",confirmed,,10,transcript
+-dwof7n7ELE,RevOps Co-op,72,company,"Gartner, cited for BI failure rate",confirmed,,Gartner,transcript
+-dwof7n7ELE,RevOps Co-op,72,number,"80%, upper BI project failure rate",confirmed,,80,transcript
+-dwof7n7ELE,RevOps Co-op,72,number,Jacquet cites Gartner: about 70 to 80% of,confirmed,,70,transcript
+-dwof7n7ELE,RevOps Co-op,81,number,98% agent accuracy when set up well,confirmed,,98,transcript
+-dwof7n7ELE,RevOps Co-op,81,number,"10%, Volm's lower accuracy without setup",confirmed,,10,transcript
+-dwof7n7ELE,RevOps Co-op,81,number,"30%, Volm's upper accuracy without setup",confirmed,,30,transcript
+-dwof7n7ELE,RevOps Co-op,102,tool,"Google Docs, where ICP sits",confirmed,,Google Docs,transcript
+-dwof7n7ELE,RevOps Co-op,102,number,Jacquet: today the ICP sits in about five,confirmed,,five,transcript
+-dwof7n7ELE,RevOps Co-op,110,number,Five defining customer traits,confirmed,,five,transcript
+-dwof7n7ELE,RevOps Co-op,112,number,"1, lower end of size range",confirmed,,1,transcript
+-dwof7n7ELE,RevOps Co-op,112,number,"100 million, upper end of size range",confirmed,,100 million,transcript
+-dwof7n7ELE,RevOps Co-op,119,number,Two quarters of closed deals' calls,confirmed,,two,transcript
+-dwof7n7ELE,RevOps Co-op,130,number,100 thousand estimated gain,confirmed,,100 thousand,transcript
+-dwof7n7ELE,RevOps Co-op,131,number,45 thousand estimated churn cut,confirmed,,45 thousand,transcript
+-dwof7n7ELE,RevOps Co-op,132,number,Volm: reporting becomes easy and accurate when it,confirmed,,four,transcript
+-dwof7n7ELE,RevOps Co-op,137,number,"Volm: in almost 18 years of work, he",confirmed,,18,transcript
+-dwof7n7ELE,RevOps Co-op,155,number,Jacquet: four metrics sit at the centre of,confirmed,,four,transcript
+-dwof7n7ELE,RevOps Co-op,159,number,"4 times, lower quota to OTE benchmark",confirmed,,4,transcript
+-dwof7n7ELE,RevOps Co-op,159,number,"5 times, upper quota to OTE benchmark",confirmed,,5,transcript
+-dwof7n7ELE,RevOps Co-op,159,number,200 thousand rep pay,confirmed,,200 thousand,transcript
+-dwof7n7ELE,RevOps Co-op,159,number,800 thousand lower booked revenue,confirmed,,800 thousand,transcript
+-dwof7n7ELE,RevOps Co-op,159,number,1 million upper booked revenue,confirmed,,1 million,transcript
+-dwof7n7ELE,RevOps Co-op,160,number,Manager to individual contributor Usually 1 to 5,confirmed,,1,transcript
+-dwof7n7ELE,RevOps Co-op,160,number,Manager to individual contributor Usually 1 to 5,confirmed,,5,transcript
+-dwof7n7ELE,RevOps Co-op,160,number,Manager to individual contributor Usually 1 to 5,confirmed,,1,transcript
+-dwof7n7ELE,RevOps Co-op,160,number,Manager to individual contributor Usually 1 to 5,confirmed,,10,transcript
+-dwof7n7ELE,RevOps Co-op,161,number,RevOps time on system building About 30% goes,confirmed,,30,transcript
+-dwof7n7ELE,RevOps Co-op,161,number,RevOps time on system building About 30% goes,confirmed,,70,transcript
+-dwof7n7ELE,RevOps Co-op,165,number,2 million best-case rep bookings,confirmed,,2 million,transcript
+-dwof7n7ELE,RevOps Co-op,165,number,30% starting selling share,confirmed,,30,transcript
+-dwof7n7ELE,RevOps Co-op,165,number,95% best-case selling share,confirmed,,95,transcript
+-dwof7n7ELE,RevOps Co-op,171,number,"5 million, lower ARR in model",confirmed,,5,transcript
+-dwof7n7ELE,RevOps Co-op,171,number,"20 million, upper ARR in model",confirmed,,20 million,transcript
+-dwof7n7ELE,RevOps Co-op,171,number,"1.2 million, lower modelled impact",confirmed,,1.2,transcript
+-dwof7n7ELE,RevOps Co-op,171,number,"3.4 million, upper modelled impact",confirmed,,3.4 million,transcript
+-dwof7n7ELE,RevOps Co-op,172,number,"Almost 30% of revenue, Jacquet's claim",confirmed,,30,transcript
+-dwof7n7ELE,RevOps Co-op,172,number,1.2 million in percentage check,confirmed,,1.2,transcript
+-dwof7n7ELE,RevOps Co-op,172,number,5 million ARR in percentage check,confirmed,,5,transcript
+-dwof7n7ELE,RevOps Co-op,172,number,"24%, computed from 1.2 on 5",confirmed,,24,transcript
+-dwof7n7ELE,RevOps Co-op,172,number,3.4 million in percentage check,confirmed,,3.4,transcript
+-dwof7n7ELE,RevOps Co-op,172,number,20 million ARR in percentage check,confirmed,,20,transcript
+-dwof7n7ELE,RevOps Co-op,172,number,"17%, computed from 3.4 on 20",confirmed,,17,transcript
+-dwof7n7ELE,RevOps Co-op,179,number,"Jacquet: a CRO's job lasts about 18 months,",confirmed,,18,transcript
+-dwof7n7ELE,RevOps Co-op,179,number,"Jacquet: a CRO's job lasts about 18 months,",confirmed,,two,transcript
+-dwof7n7ELE,RevOps Co-op,185,tool,"ChatGPT, AI tool",confirmed,,ChatGPT,transcript
+-dwof7n7ELE,RevOps Co-op,186,number,50 people asking unapproved tools,confirmed,,50,transcript
+-dwof7n7ELE,RevOps Co-op,186,number,50 versions of one number,confirmed,,50,transcript
+-dwof7n7ELE,RevOps Co-op,191,number,"Volm runs RevOps Co-op, whose own podcast this",confirmed,,"20,000",transcript
