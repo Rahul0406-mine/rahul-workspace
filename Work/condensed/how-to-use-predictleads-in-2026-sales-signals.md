@@ -27,7 +27,7 @@ None yet.
 - His offer in the captions is over 50,000 free API credits, but the description says 5,000 ($150 value), so the figures do not agree. [03:15]
 - The offer window is the first 14 days after signing up for a free account. [03:15]
 - To claim it, message the PredictLeads web chat at the bottom right. [03:15, 07:44]
-- Mention Tim Yakubson, Unlock, Unlock GTME or Unlock Clay in that message. [03:34, 07:44]
+- Mention Tim Yakubson, Unlock, Unlock GTME or Unlock Clay in that message. (name not checked) [03:34, 07:44]
 - Their support should then add the free credits to your account. [03:57, 07:44]
 - He assumes that if the data proves itself, you can then afford a paid plan from their website. [03:34, 03:57]
 
