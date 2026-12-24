@@ -98,7 +98,7 @@ None yet.
 - Spend 80% of the time on what to offer rather than on the wording. [13:54]
 
 ## Lever 2: deliverability
-- Have good sending infrastructure; they use Scaledmail. [12:08]
+- Have good sending infrastructure; they use Scaledmail. (name not checked) [12:08]
 - They mix Google, Microsoft and SMTP inboxes. [12:08]
 - He calls Scaledmail a very good provider that has helped them for something like a year and a half. [12:08, 12:37]
 - Hold many mailboxes for a high-volume client. [12:37]
@@ -109,7 +109,7 @@ None yet.
 ## Lead list
 - Targeting matters hugely: keep the list as clean as possible. [12:55]
 - Keep the bounce rate low. [12:55]
-- They use Blitz API to pull lead lists at much larger scale. [13:24]
+- They use Blitz API to pull lead lists at much larger scale. (name not checked) [13:24]
 - Classify companies after pulling to confirm they are the right type. [13:24]
 - Classification example: whether the company is B2B. [13:24]
 - Classification example: a given keyword on the website. [13:24]
