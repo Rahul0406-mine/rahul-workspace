@@ -925,6 +925,29 @@
      "where": "Side topics, line 182"
     }
    }
+  },
+  "WJhUygkLl_0": {
+   "title": "After Working With 1,000+ Clients, This Is How to Run Cold Email in 2027 / W/ Nick Abraham",
+   "speaker": "Nick Abraham",
+   "file": "Work/condensed/after-working-with-1-000-clients-this-is.md",
+   "link": "https://www.youtube.com/watch?v=WJhUygkLl_0",
+   "interests": {
+    "Leadbird": {
+     "kind": "own-offer",
+     "seen_in": "WJhUygkLl_0",
+     "where": "Side topics, line 263"
+    },
+    "Cleverly": {
+     "kind": "own-offer",
+     "seen_in": "WJhUygkLl_0",
+     "where": "Side topics, line 264"
+    },
+    "Premium Inboxes": {
+     "kind": "partner",
+     "seen_in": "WJhUygkLl_0",
+     "where": "Side topics, line 266"
+    }
+   }
   }
  },
  "topics": {
@@ -1015,6 +1038,42 @@
      "quote": "He calls cold outreach simple once the parts fit, but not easy. [00:00:00]",
      "where": "Position, line 13",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Leadbird",
+     "text": "Cold email is more competitive, but a strong offer still stands out. [01:50]",
+     "quote": "Abraham: cold email is more competitive, but a strong offer still stands out. [01:50]",
+     "where": "Position, line 11",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Leadbird",
+     "text": "With good deliverability cold email still scales, though a lead may take more emails than a year earlier. [02:20]",
+     "quote": "Abraham: with good deliverability it still scales, though a lead may take more emails than a year earlier. [02:20]",
+     "where": "Position, line 14",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Getting campaigns working takes more effort than when Abraham started. [03:41]",
+     "quote": "Abraham: getting campaigns working takes more effort than when he started. [03:41]",
+     "where": "Position, line 17",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Leadbird",
+     "text": "Cold email is still a healthy channel, with much more to come and a good future. [03:13]",
+     "quote": "Abraham: he still finds the channel healthy, with much more to come and a good future. [03:13]",
+     "where": "Position, line 18",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -1054,7 +1113,8 @@
     "xmaYkKmE0aM",
     "F1U-YNM3zoA",
     "h8u840Wm-BI",
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "WJhUygkLl_0"
    ]
   },
   "cold email results": {
@@ -1397,6 +1457,42 @@
      "quote": "He points viewers to another video on what works in cold email in 2026. [08:30]",
      "where": "Side topics, line 146",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Volume, and launching campaigns faster, is what most separates the successful clients. [33:46, 36:34]",
+     "quote": "Abraham: volume, and launching campaigns faster, is what most separates the successful clients. [33:46, 36:34]",
+     "where": "Signal-based plays (launch as many as possible in month one), line 167",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Turn the email-to-lead ratio and the retainer into a cost per lead for the client. The client then applies appointment set, show and close rates to find the volume needed to profit, and that volume and its price show whether the channel is viable. [37:56, 38:20]",
+     "quote": "Abraham: turn the ratio and the retainer into a cost per lead for the client. [37:56]",
+     "where": "Testing and judging, line 176",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Leadbird sends 2 emails per contact, so halve emails per lead to get contacts per lead. 400 to 500 contacts per lead is really good, roughly one lead per 1,000 emails. The best offers reach about a lead per 90 contacts and scale to 100,000 to 150,000 emails a month; Abraham puts that best case at a positive response every 200 to 250 emails (90 contacts at 2 emails each would be 180). [38:50, 39:18]",
+     "quote": "Abraham: Leadbird sends 2 emails per contact, so halve emails per lead to get contacts per lead. [38:50]",
+     "where": "Testing and judging, line 179",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Outbound is not set-and-forget, and treating it so misses the hoped-for success. [59:23]",
+     "quote": "Abraham: outbound is not set-and-forget, and treating it so misses the hoped-for success. [59:23]",
+     "where": "Follow-up and show rate, line 247",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -1572,6 +1668,17 @@
       "quote": "Same offer, copy and targets can give completely different results based only on inbox setup. [08:00]",
       "where": "Deliverability and infrastructure, line 137"
      }
+    ],
+    "buying signals": [
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "cold email results",
+      "reason": "Signal campaigns get a far better email-to-lead ratio because of higher intent.",
+      "quote": "Abraham: signal campaigns get a far better email-to-lead ratio because of higher intent. [36:34]",
+      "where": "Signal-based plays (launch as many as possible in month one), line 165"
+     }
     ]
    },
    "sources": [
@@ -1590,7 +1697,8 @@
     "qw0xdTtzK1w",
     "BUG4J-NFA9A",
     "KBOk_ePE9Fk",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -1632,6 +1740,33 @@
      "quote": "Hormozi's book $100M Leads says cold outreach can be targeted more precisely than any other advertising. [00:29, 00:58]",
      "where": "Lead list and targeting, line 22",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Leadbird",
+     "text": "For high-ticket B2B, no other channel beats the acquisition cost of outbound, cold email especially. [02:44]",
+     "quote": "Abraham: for high-ticket B2B, no other channel beats the acquisition cost of outbound, cold email especially. [02:44]",
+     "where": "Position, line 15",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A mature business ends up using all channels, through an agency or internal teams. [03:41]",
+     "quote": "Abraham: a mature business ends up using all channels, through an agency or internal teams. [03:41]",
+     "where": "Position, line 16",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Other growth channels are getting harder too, so judge cold email against them, not in isolation. [03:13]",
+     "quote": "Zartarian: the other growth channels are getting harder too, so judge cold email against them, not in isolation. [03:13]",
+     "where": "Position, line 19",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -1671,7 +1806,8 @@
     "xmaYkKmE0aM",
     "xLgUmmygR2I",
     "EWSGECVxbCc",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "offer testing": {
@@ -1840,6 +1976,51 @@
      "quote": "Opposite mistake: change subject, offer, list and call to action at once, so the cause of any change is unknown. [05:46]",
      "where": "Testing and metrics, line 104",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Launch fast, let the market judge and optimise later, instead of polishing a 10-step sequence or asking peers to review copy. Campaigns that do very well tend to show success almost at once. [34:14, 01:00:15]",
+     "quote": "Abraham: the campaigns that do very well tend to show success almost at once, so launch fast and optimise later. [01:00:15]",
+     "where": "Position, line 21",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Judge a free offer on the full funnel, comparing cash collected with a plain direct offer. [13:45]",
+     "quote": "Abraham: judge a free offer on the full funnel, comparing cash collected with a plain direct offer. [13:45]",
+     "where": "Free offers, line 67",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Test different segments, audiences and offers. [37:02]",
+     "quote": "Abraham: test different segments, audiences and offers. [37:02]",
+     "where": "Testing and judging, line 171",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Changing the offer is possible with an SMB founder, but not with someone like an enterprise demand gen director. [37:02]",
+     "quote": "Abraham: changing the offer is possible with an SMB founder, but not with someone like an enterprise demand gen director. [37:02]",
+     "where": "Testing and judging, line 172",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Run at least 3 to 4 campaigns to find the client's average email-to-lead ratio, and aim for each new campaign to beat it. A segment underperforming the average by about 30% to 40% can be counted as a loser. [37:29]",
+     "quote": "Abraham: run at least 3 to 4 campaigns to find the client's average email-to-lead ratio. [37:29]",
+     "where": "Testing and judging, line 173",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -1974,7 +2155,8 @@
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "reply handling": {
@@ -2234,6 +2416,78 @@
      "quote": "They tried this (apparently handling replies by hand) and found it very hard because of the reply volume. [10:22]",
      "where": "When someone replies, line 114",
      "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Speed of reply is huge, and reply agents make it much easier. [53:30]",
+     "quote": "Abraham: speed of reply is huge, and reply agents make it much easier. [53:30]",
+     "where": "After a positive reply, line 228",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Enrich each positive reply for a phone number and call it, because calling sets more appointments than email back and forth. Use a reply agent if you cannot call yourself. [53:30, 53:59]",
+     "quote": "Abraham: calling positive replies sets more appointments than email back and forth. [53:30]",
+     "where": "After a positive reply, line 229",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Many senders write off cold email after failing to follow positive replies all the way through. [53:59]",
+     "quote": "Abraham: many senders write off cold email after failing to follow positive replies all the way through. [53:59]",
+     "where": "After a positive reply, line 230",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Call a positive reply at least 2 to 3 times in the next 48 hours, and also text, leave voicemails and layer in email. The first 72 hours largely decide whether an appointment gets set, with a clear drop after. [54:27, 54:54]",
+     "quote": "Abraham: call at least 2 to 3 times in the next 48 hours. [54:27]",
+     "where": "After a positive reply, line 233",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "After 72 hours, give the lead a CRM status and message that group every quarter. [54:54]",
+     "quote": "Abraham: after 72 hours, give the lead a CRM status and message that group every quarter. [54:54]",
+     "where": "After a positive reply, line 236",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Automated follow-up sounds robotic and uncaring. Add humour and visible human effort, using memes and uncommon wording in follow-ups and reply handling to break the pattern. [56:21, 58:53]",
+     "quote": "Abraham: automated follow-up sounds robotic and uncaring; add humour and visible human effort. [56:21]",
+     "where": "Follow-up and show rate, line 239",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "When everything sounds like AI, a pattern interrupt that shows a real human often gets the job done. [58:53]",
+     "quote": "Zartarian: when everything sounds like AI, a pattern interrupt that shows a real human often gets the job done. [58:53]",
+     "where": "Follow-up and show rate, line 246",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A human inbox manager did not scale across 100 to 150 accounts with differing preferences, let alone 1,000. Abraham wants to return to reply agents now that AI makes custom ones workable. [40:14, 40:43]",
+     "quote": "Abraham: a human inbox manager did not scale across 100 to 150 accounts with differing preferences, let alone 1,000. [40:14, 40:43]",
+     "where": "Advice for agencies, line 254",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -2319,7 +2573,8 @@
     "h8u840Wm-BI",
     "DoPx2vGYkoA",
     "hpp8e7NZsDY",
-    "HTAf1pWvUcY"
+    "HTAf1pWvUcY",
+    "WJhUygkLl_0"
    ]
   },
   "sending infrastructure": {
@@ -3262,6 +3517,103 @@
      "quote": "He says they have tested thousands of setups and build the offer on what works. [08:00, 08:30]",
      "where": "Side topics, line 144",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Premium Inboxes",
+     "text": "Infrastructure decides whether a campaign has any chance, since good lists and scripts are useless if mail does not arrive. Broken infrastructure is costly and takes a lot of time to fix. [09:17, 09:40]",
+     "quote": "Zartarian: infrastructure decides whether a campaign has any chance; good lists and scripts are useless if mail does not arrive. [09:17, 09:40]",
+     "where": "Sending infrastructure, line 89",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Send only from Google or Microsoft, because other options swing much more. [16:23]",
+     "quote": "Abraham: send only from Google or Microsoft; other options swing much more. [16:23]",
+     "where": "Sending infrastructure, line 93",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Outbound needs consistency more than big highs and lows. [16:23]",
+     "quote": "Abraham: outbound needs consistency more than big highs and lows. [16:23]",
+     "where": "Sending infrastructure, line 94",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Infrastructure is now the main cost, since leads and sequencing cost close to nothing. [16:53]",
+     "quote": "Abraham: infrastructure is now the main cost, since leads and sequencing cost close to nothing. [16:53]",
+     "where": "Sending infrastructure, line 95",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "A backup inbox pool is crucial, and Leadbird uses Hypertide for it. Backup inboxes sit in the pool warming, are billed only when brought into use and can start sending in a campaign on the first day they are needed. [16:53, 17:20, 17:47, 19:10]",
+     "quote": "Abraham: a backup inbox pool is crucial, and Leadbird uses Hypertide for it. [16:53, 17:20]",
+     "where": "Sending infrastructure, line 96",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Leadbird usually buys 12 domains per client, with inboxes on both Microsoft Entra and Google. [17:20]",
+     "quote": "Abraham: they usually buy 12 domains per client, with inboxes on both Microsoft Entra and Google. [17:20]",
+     "where": "Sending infrastructure, line 97",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The backup inbox pool cut the infrastructure bill almost 25% to 30% in the first month, and Abraham expects the saving to pass 50% in months two and three. [18:17]",
+     "quote": "Abraham: the pool cut the infrastructure bill almost 25% to 30% in the first month. [18:17]",
+     "where": "Sending infrastructure, line 100",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Monthly A/B rotation of domains is no longer needed. Launch with the capacity the month requires. [18:41]",
+     "quote": "Abraham: monthly A/B rotation is no longer needed; launch with the capacity the month requires. [18:41]",
+     "where": "Sending infrastructure, line 103",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Pull a domain as soon as it underperforms and replace it from the backup pool. The pool tool keeps the sending pattern going and relays replies from the old domain to the replacement. [18:41, 19:10, 19:38]",
+     "quote": "Abraham: pull a domain as soon as it underperforms and replace it from the backup pool. [18:41, 19:10]",
+     "where": "Sending infrastructure, line 104",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Apart from these changes, Leadbird's infrastructure has not really changed in about 6 to 12 months. [20:08]",
+     "quote": "Abraham: otherwise their infrastructure has not really changed in about 6 to 12 months. [20:08]",
+     "where": "Sending infrastructure, line 107",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "tool",
+     "interest": "Premium Inboxes",
+     "text": "With Premium Inboxes you buy domains, and it sets up Google and Microsoft inboxes and connects your sequencer within six hours of the order. It supports about 2,000 businesses, and pretty much all of Zartarian's campaigns run on its inboxes. [10:09, 10:26]",
+     "quote": "Zartarian on Premium Inboxes: you buy domains, and it sets up Google and Microsoft inboxes and connects your sequencer within six hours of the order. [10:09]",
+     "where": "Side topics, line 267",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -3328,6 +3680,15 @@
       "reason": "Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged.",
       "quote": "| IP reputation | Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged | [07:14] |",
       "where": "Deliverability and infrastructure, line 130"
+     },
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "Good lists and scripts are useless if the infrastructure does not get mail delivered.",
+      "quote": "Zartarian: infrastructure decides whether a campaign has any chance; good lists and scripts are useless if mail does not arrive. [09:17, 09:40]",
+      "where": "Sending infrastructure, line 89"
      }
     ],
     "email warm up": [
@@ -3463,7 +3824,8 @@
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "cold email deliverability": {
@@ -3826,6 +4188,113 @@
      "quote": "| Warm-up | Builds trust with Google and Outlook before real sending | [07:14, 07:43] |",
      "where": "Deliverability and infrastructure, line 131",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Deliverability is much tougher than before, although its mechanics have changed little. Some parts of it are outside your control. [02:44, 15:59]",
+     "quote": "Abraham: deliverability is much tougher than before. [02:44]",
+     "where": "What has got harder, line 29",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Copy gets flagged faster now, so write more variants and start new campaigns more often. [19:38, 20:08]",
+     "quote": "Abraham: copy gets flagged faster now, so write more variants and start new campaigns more often. [19:38, 20:08]",
+     "where": "Sending infrastructure, line 106",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": ".info domains have performed slightly worse for Zartarian. [20:26]",
+     "quote": "Zartarian: .info domains have performed slightly worse for him. [20:26]",
+     "where": "Domains and blacklists, line 110",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "For most of Abraham's clients, SMBs selling to SMBs, SURBL blacklisting has had little effect and overall reply rate showed none. It matters when many prospects sit behind secure email gateways such as Proofpoint or Mimecast: that client subsegment took a clear hit, and infrastructure is replaced and adjusted only for that subset of clients. [20:56, 21:21, 21:40, 22:08]",
+     "quote": "Abraham: for most of his clients, SMBs selling to SMBs, SURBL blacklisting has had little effect. [20:56, 21:21]",
+     "where": "Domains and blacklists, line 111",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The loud SURBL warnings mostly come from infrastructure providers, who may gain from replacements, so rely on your own data. [20:56, 21:21]",
+     "quote": "Abraham: the loud SURBL warnings mostly come from infrastructure providers, who may gain from replacements; rely on your own data. [20:56, 21:21]",
+     "where": "Domains and blacklists, line 112",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "To avoid flags, name domains with industry keywords instead of the client's company name. [22:37]",
+     "quote": "Abraham: to avoid flags, name domains with industry keywords instead of the client's company name. [22:37]",
+     "where": "Domains and blacklists, line 117",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Spread bulk domain purchases across providers. Hypertide spreads theirs across several DNS providers. [22:59]",
+     "quote": "Abraham: spread bulk domain purchases across providers; Hypertide spreads theirs across several DNS providers. [22:59]",
+     "where": "Domains and blacklists, line 118",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Plain domain forwarding is another way cold senders get identified. Leadbird uses Versatile (name not checked) to make landing pages that mimic the client's site. Dynadot's stealth toggle builds such a copy of the destination site at purchase, which is much easier, and Leadbird will probably adopt it in the next week or so. They recently began domain masking, without enough data to say these changes help. [22:59, 23:23, 23:43]",
+     "quote": "Abraham: plain domain forwarding is another way cold senders get identified. [22:59, 23:23]",
+     "where": "Domains and blacklists, line 119",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Zartarian removes secure email gateway contacts from campaigns. With enterprise targets a large share sat behind gateways. [23:43, 24:11]",
+     "quote": "Zartarian: he removes secure email gateway contacts from campaigns; with enterprise targets a large share sat behind gateways. [23:43, 24:11]",
+     "where": "Domains and blacklists, line 123",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Apply cheap, scalable micro-optimisations, because stacked together they make a significant difference over time. [24:11, 24:36]",
+     "quote": "Abraham: apply cheap, scalable micro-optimisations, because stacked together they make a significant difference over time. [24:11, 24:36]",
+     "where": "Domains and blacklists, line 124",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Small deliverability optimisations matter for agencies with hundreds of clients, and may matter less for one company sending for itself. [25:01]",
+     "quote": "Zartarian: these matter for agencies with hundreds of clients, and may matter less for one company sending for itself. [25:01]",
+     "where": "Domains and blacklists, line 125",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The difficulty comes from more competitive inboxes more than worse deliverability, and very high reply rates are still possible. [25:01]",
+     "quote": "Abraham: he puts the difficulty down to more competitive inboxes more than worse deliverability, and says very high reply rates are still possible. [25:01]",
+     "where": "Domains and blacklists, line 126",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -3892,6 +4361,15 @@
       "reason": "Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged.",
       "quote": "| IP reputation | Cheap reseller inboxes may share a sending IP with spammers that Gmail has already flagged | [07:14] |",
       "where": "Deliverability and infrastructure, line 130"
+     },
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "Good lists and scripts are useless if the infrastructure does not get mail delivered.",
+      "quote": "Zartarian: infrastructure decides whether a campaign has any chance; good lists and scripts are useless if mail does not arrive. [09:17, 09:40]",
+      "where": "Sending infrastructure, line 89"
      }
     ],
     "email warm up": [
@@ -4102,7 +4580,8 @@
     "BUG4J-NFA9A",
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "email warm up": {
@@ -4254,6 +4733,15 @@
      "quote": "A failed inbox cannot just be replaced, because new ones need two weeks of warm-up. [46:17]",
      "where": "Deliverability, line 274",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A two-week warm-up is standard. [18:41]",
+     "quote": "Abraham: a two-week warm-up is standard. [18:41]",
+     "where": "Sending infrastructure, line 102",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -4380,7 +4868,8 @@
     "EWSGECVxbCc",
     "h8u840Wm-BI",
     "hpp8e7NZsDY",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "WJhUygkLl_0"
    ]
   },
   "email sequencers": {
@@ -6585,6 +7074,23 @@
      "quote": "Hormozi is obsessive about lead quality, while most people focus on sending more. [00:00]",
      "where": "Lead list and targeting, line 19",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Many companies go straight to list building with no strategy to justify the list. [29:42]",
+     "quote": "Zartarian: many companies go straight to list building with no strategy to justify the list. [29:42]",
+     "where": "Segment and strategy, line 83",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Step 1 of the list stack: DiscoLike finds lookalike companies for a unique micro segment. [26:57, 27:53]",
+     "quote": "| 1 | DiscoLike | Find lookalike companies for a unique micro segment | [26:57, 27:53] |",
+     "where": "List building stack, line 132",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -6662,6 +7168,15 @@
       "reason": "Everyone who could be emailed is listed, then segmented.",
       "quote": "A speaker: lists everyone in the client's market who could be emailed, then segments them. [00:10:33]",
       "where": "Day to day, line 62"
+     },
+     {
+      "source": "WJhUygkLl_0",
+      "type": "step-before",
+      "from": "market segmentation",
+      "to": "list building",
+      "reason": "A strategy should justify the list before it is built.",
+      "quote": "Zartarian: many companies go straight to list building with no strategy to justify the list. [29:42]",
+      "where": "Segment and strategy, line 83"
      }
     ],
     "personalization": [
@@ -6682,6 +7197,15 @@
       "reason": "Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach.",
       "quote": "Use: enough to qualify the lead and personalise outreach. [00:07:32]",
       "where": "Use case 2: B2B leads from LinkedIn, line 110"
+     },
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "The reason the list was built supplies the relevance to put in the copy.",
+      "quote": "Abraham: the reason the list was built supplies the relevance, so put it in the copy. [49:04]",
+      "where": "Relevance and personalisation, line 211"
      }
     ],
     "automated experimentation": [
@@ -7003,6 +7527,17 @@
       "quote": "Reply rate depends mostly on list quality and the offer. [01:22]",
       "where": "Results to expect, line 38"
      }
+    ],
+    "cold email copy": [
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "list building",
+      "to": "cold email copy",
+      "reason": "The list strongly shapes the copy and how the offer is presented.",
+      "quote": "Abraham: the offer is where the work starts, but the list strongly shapes the copy and how the offer is presented. [29:42]",
+      "where": "Offer, line 56"
+     }
     ]
    },
    "sources": [
@@ -7032,7 +7567,8 @@
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
     "KBOk_ePE9Fk",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "market segmentation": {
@@ -7289,6 +7825,42 @@
      "quote": "Hormozi's method is one avatar at a time: a very narrow target instead of \"business owners\" or \"marketing managers\". [00:29]",
      "where": "Lead list and targeting, line 21",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Niche offers to rarely targeted industries and roles still get excellent reply rates, even with direct copy. For example, a client selling yoga to local businesses as an HR benefit faces no competing cold email, and basic unpersonalised copy for it far outperforms an SEO agency offering a free quarter. [05:05, 05:31, 05:58, 06:25]",
+     "quote": "Abraham: niche offers to rarely targeted industries and roles still get excellent reply rates, even with direct copy. [05:05, 05:31]",
+     "where": "What has got harder, line 34",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A list pulled with Apollo's native filters for a broad group is no longer enough. Pick a micro segment such as SEO agencies: a narrow segment lets the copy be far more compelling and is the biggest edge now. [27:24, 27:53]",
+     "quote": "Abraham: a list pulled with Apollo's native filters for a broad group is no longer enough; pick a micro segment such as SEO agencies. [27:24]",
+     "where": "Segment and strategy, line 76",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask the client why they want a segment: a favourite, or something unique they do for it. A segment can rest on things such as a case study, depending on what the client has. One chosen for no reason gets average results, about a 1% reply rate with 5% to 6% of replies interested. [30:10, 30:40]",
+     "quote": "Abraham: ask the client why they want a segment: a favourite, or something unique they do for it. [30:10]",
+     "where": "Segment and strategy, line 78",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The best segment is where the problem you solve is most relevant and painful. For lead gen, for example, narrow from all businesses to small ones with no acquisition channel, then to services with higher lifetime value. [31:11, 31:41, 32:04]",
+     "quote": "Abraham: the best segment is where the problem you solve is most relevant and painful. [31:11, 32:04]",
+     "where": "Segment and strategy, line 81",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -7319,6 +7891,15 @@
       "reason": "Everyone who could be emailed is listed, then segmented.",
       "quote": "A speaker: lists everyone in the client's market who could be emailed, then segments them. [00:10:33]",
       "where": "Day to day, line 62"
+     },
+     {
+      "source": "WJhUygkLl_0",
+      "type": "step-before",
+      "from": "market segmentation",
+      "to": "list building",
+      "reason": "A strategy should justify the list before it is built.",
+      "quote": "Zartarian: many companies go straight to list building with no strategy to justify the list. [29:42]",
+      "where": "Segment and strategy, line 83"
      }
     ],
     "pain research": [
@@ -7350,6 +7931,15 @@
       "reason": "Each segment of the market gets its own copy.",
       "quote": "Rule: split the market into lists with different copy; SaaS copy will not work on staffing firms. [00:15:49, 00:16:19]",
       "where": "Part 2: list building (manual, Apollo to Clay), line 122"
+     },
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email copy",
+      "reason": "A narrow segment lets the copy be far more compelling.",
+      "quote": "Abraham: a narrow segment lets the copy be far more compelling, and is the biggest edge now. [27:24, 27:53]",
+      "where": "Segment and strategy, line 77"
      }
     ],
     "positioning and differentiation": [
@@ -7448,7 +8038,8 @@
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
     "rAnJtbvq6xo",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "ai assistants in outbound": {
@@ -10037,6 +10628,50 @@
      "quote": "Everett: use the most advanced model you can for planning. [27:01]",
      "where": "Side topics, line 197",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Leadbird keeps data in its own warehouse and uses Claude on it to find where results break down. [21:40]",
+     "quote": "Abraham: Leadbird keeps data in its own warehouse and uses Claude on it to find where results break down. [21:40]",
+     "where": "Domains and blacklists, line 116",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "AI-written copy all comes out the same and does not sound like real speech. [46:50]",
+     "quote": "Zartarian: AI-written copy all comes out the same and does not sound like real speech. [46:50]",
+     "where": "Writing with AI, line 202",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "AI is very good at first drafts, and given the segment and its big problem it can write very good copy. [46:50, 47:42]",
+     "quote": "Abraham: AI is very good at first drafts. [46:50]",
+     "where": "Writing with AI, line 203",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Give AI a rough idea, get 4 to 5 versions and combine the best sentences. Ask it to make robotic drafts more casual, then fix the remaining stiff phrases yourself. Abraham dictates voice notes through Wispr Flow into Claude to produce 5 or 6 variations. [47:18, 47:42, 48:38, 49:00]",
+     "quote": "Abraham: give it a rough idea, get 4 to 5 versions and combine the best sentences. [47:18, 49:00]",
+     "where": "Writing with AI, line 204",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "AI overuses the company name variable. Say \"you\" as a person would. [48:10]",
+     "quote": "Abraham: AI overuses the company name variable; say \"you\" as a person would. [48:10]",
+     "where": "Writing with AI, line 207",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -10480,7 +11115,8 @@
     "rAnJtbvq6xo",
     "i_c2163FBtU",
     "KBOk_ePE9Fk",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "WJhUygkLl_0"
    ]
   },
   "pain research": {
@@ -11483,6 +12119,130 @@
      "quote": "| 5 | Call to action | A simple, easy ask | [02:27] |",
      "where": "Email copy, line 45",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A cold email also has to sound human. [02:20]",
+     "quote": "Abraham: the email also has to sound human. [02:20]",
+     "where": "Position, line 13",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Simple setups scale and elaborate ones fail. Start simple, favour volume and sound human. [59:47]",
+     "quote": "Abraham: simple setups scale and elaborate ones fail; start simple, favour volume and sound human. [59:47]",
+     "where": "Position, line 20",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Early on, blunt direct-response copy with a proposed meeting time booked calls with little friction and high reply rates. [04:09]",
+     "quote": "Abraham: early on, blunt direct-response copy with a proposed meeting time booked calls with little friction and high reply rates. [04:09]",
+     "where": "What has got harder, line 31",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Some clients make Abraham's copy more general, which he says is the opposite of what works. [32:52]",
+     "quote": "Abraham: some clients make his copy more general, which he says is the opposite of what works. [32:52]",
+     "where": "Segment and strategy, line 85",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Shorter, simpler, more conversational copy performs better almost without exception. [44:21]",
+     "quote": "Abraham: shorter, simpler, more conversational copy performs better almost without exception. [44:21]",
+     "where": "Copy, line 190",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Write only what you would say to the person face to face. State your intent and why you are reaching out in casual language, and avoid complex words and vagueness about what you do. [44:41, 45:09]",
+     "quote": "Abraham: write only what you would say to the person face to face. [44:41]",
+     "where": "Copy, line 191",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Make the next step clear. Three questions in one email confuse the reader. [44:41]",
+     "quote": "Abraham: make the next step clear; three questions in one email confuse the reader. [44:41]",
+     "where": "Copy, line 192",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The email must not look like the others in the inbox. For example, an agency's promise of 10 to 20 calls a month looked like a hundred other emails and needed a new mechanism or angle. [45:09, 45:36]",
+     "quote": "Abraham: the email must not look like the others in the inbox. [45:09]",
+     "where": "Copy, line 195",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Email structure depends on what the client sells and whether a good signal exists, not on one fixed framework. [46:03]",
+     "quote": "Abraham: structure depends on what the client sells and whether a good signal exists, not on one fixed framework. [46:03]",
+     "where": "Copy, line 197",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "One email framework is a poke-the-bear question or observation, then the offer, social proof and a question-based call to action. [46:03]",
+     "quote": "Zartarian example: one framework is a poke-the-bear question or observation, then the offer, social proof and a question-based call to action. [46:03]",
+     "where": "Copy, line 198",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Scrape Luma invites for a conference, say you saw they are attending and invite them to your booth. [46:25]",
+     "quote": "Abraham example: scrape Luma invites for a conference, say you saw they are attending and invite them to your booth. [46:25]",
+     "where": "Copy, line 199",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Treat cold email as marketing that has to stand apart from others using the same scripts. For example, holiday intros, such as a Thanksgiving turkey-stuffing joke about their inbox, help the email stand out. [50:50, 51:16]",
+     "quote": "Abraham example: holiday intros, such as a Thanksgiving turkey-stuffing joke about their inbox, help the email stand out. [50:50, 51:16]",
+     "where": "Relevance and personalisation, line 217",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A free giveaway is usually the best thing to put in the email, if the client has one. An agency can do little for a client selling something nobody wants. [52:03, 52:32]",
+     "quote": "Abraham: a free giveaway is usually the best thing to put in the email, if the client has one. [52:03, 52:32]",
+     "where": "Calls to action, line 221",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The best calls to action are frictionless and easy to say yes to. Abraham likes saying what you do, how and for whom, then asking only whether they are interested; the yoga client can simply ask when would be a good time to stop by. [52:32, 53:01]",
+     "quote": "Abraham example: the yoga client can simply ask when would be a good time to stop by. [52:32]",
+     "where": "Calls to action, line 223",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -11638,6 +12398,15 @@
       "reason": "Each segment of the market gets its own copy.",
       "quote": "Rule: split the market into lists with different copy; SaaS copy will not work on staffing firms. [00:15:49, 00:16:19]",
       "where": "Part 2: list building (manual, Apollo to Clay), line 122"
+     },
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email copy",
+      "reason": "A narrow segment lets the copy be far more compelling.",
+      "quote": "Abraham: a narrow segment lets the copy be far more compelling, and is the biggest edge now. [27:24, 27:53]",
+      "where": "Segment and strategy, line 77"
      }
     ],
     "personalization": [
@@ -11823,6 +12592,17 @@
       "quote": "Chain: the email gets the video watched, and the video gets the call booked. [03:27, 03:39]",
       "where": "Example flow, line 58"
      }
+    ],
+    "list building": [
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "list building",
+      "to": "cold email copy",
+      "reason": "The list strongly shapes the copy and how the offer is presented.",
+      "quote": "Abraham: the offer is where the work starts, but the list strongly shapes the copy and how the offer is presented. [29:42]",
+      "where": "Offer, line 56"
+     }
     ]
    },
    "sources": [
@@ -11844,7 +12624,8 @@
     "3jIhI-joTMc",
     "BUG4J-NFA9A",
     "rAnJtbvq6xo",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "offer creation": {
@@ -12483,6 +13264,120 @@
      "quote": "Example: Aidan, pitching LinkedIn management, made Illingworth two weeks of free LinkedIn content. (name not checked) [05:17]",
      "where": "Give before you ask, line 95",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The test for a campaign is whether saying yes is an obvious, easy choice for the reader. [02:20]",
+     "quote": "Abraham: the test for a campaign is whether saying yes is an obvious, easy choice for the reader. [02:20]",
+     "where": "Position, line 12",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Inboxes are fuller, especially for offers sold by many companies, such as many SEO agencies all wanting SaaS customers. Sending undifferentiated offers to heavily emailed segments makes replies much harder to get. [02:44, 05:05, 05:31, 06:25]",
+     "quote": "Abraham: inboxes are fuller, especially for offers sold by many companies. [02:44, 05:05]",
+     "where": "What has got harder, line 30",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The old limit was how fast you could build lists and send volume, with sequencers such as Mailshake. The limit now is who can make the best offer, more than list building or sending mechanics. [04:09, 04:35]",
+     "quote": "Abraham: the old limit was how fast you could build lists and send volume, with sequencers such as Mailshake. [04:09, 04:35]",
+     "where": "What has got harder, line 32",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In a crowded market, help the client find what sets them apart. Clients often do not realise they already own the mechanism that would attract buyers most. For example, many AEO agencies pitch LLM ranking, and an agency that does Reddit work (a large part of it) to lift LLM ranking has a unique mechanism to lead with. [07:55, 08:25]",
+     "quote": "Abraham: in a crowded market, help the client find what sets them apart. [07:55]",
+     "where": "Offer, line 49",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Find an easy front-end offer, free or paid, that the client can lead with. [08:48, 10:56]",
+     "quote": "Abraham: find an easy front-end offer, free or paid, that the client can lead with. [08:48, 10:56]",
+     "where": "Offer, line 53",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "3 to 4 years ago a client, one of the largest SEO agencies, offered an analysis of the revenue-driving search terms where competitors outranked the prospect, and it did very well. The same audit offer would not work today because everyone uses it. [08:48, 09:17, 10:26, 10:56]",
+     "quote": "Abraham example: 3 to 4 years ago, a client, one of the largest SEO agencies, offered an analysis of the revenue-driving search terms where competitors outranked the prospect, and it did very well. [08:48, 09:17]",
+     "where": "Offer, line 54",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The offer is where the work starts, but the list strongly shapes the copy and how the offer is presented. [29:42]",
+     "quote": "Abraham: the offer is where the work starts, but the list strongly shapes the copy and how the offer is presented. [29:42]",
+     "where": "Offer, line 56",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Some clients already have their offer and value proposition built. [33:46]",
+     "quote": "Abraham: some clients already have their offer and value proposition built. [33:46]",
+     "where": "Offer, line 57",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Whether to give something away depends on the market, its saturation and its sophistication. With no lead flow at all, a free offer is worth testing. Abraham cites Hormozi: a gym with a free trial got more leads and more new revenue than one without. [11:51, 12:20]",
+     "quote": "Abraham: whether to give something away depends on the market, its saturation and its sophistication. [11:51]",
+     "where": "Free offers, line 60",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not launch with a free offer pushed by an agency if you have never run that process through to a sale. [12:20, 12:46]",
+     "quote": "Abraham: do not launch with a free offer pushed by an agency if you have never run that process through to a sale. [12:20, 12:46]",
+     "where": "Free offers, line 63",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Leadbird's free trial attracted the wrong customers, and it was hard to agree on the activation point that turns a free user into a paying one. Without a reliable activation point, free work builds pipeline and labour but no extra revenue. [12:46, 13:15]",
+     "quote": "Abraham example: Leadbird's free trial attracted the wrong customers. [12:46]",
+     "where": "Free offers, line 64",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The yoga client needs no free classes because her email-to-lead ratio is already strong. If local studios copy her, the market grows more sophisticated and free classes or a sharper angle may be needed. [13:45, 14:09]",
+     "quote": "Abraham: the yoga client needs no free classes because her email-to-lead ratio is already strong. [13:45, 14:09]",
+     "where": "Free offers, line 68",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "New businesses should do free work first to get attention, credibility and social proof. For example, a friend starting a staffing firm was told to serve the first couple of doctor clients free, then test paid. [14:35, 15:04]",
+     "quote": "Abraham: new businesses should do free work first to get attention, credibility and social proof. [14:35, 15:04]",
+     "where": "Free offers, line 72",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -12714,7 +13609,8 @@
     "HTAf1pWvUcY",
     "i_c2163FBtU",
     "KBOk_ePE9Fk",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "choosing an ai model for writing": {
@@ -13658,6 +14554,24 @@
      "quote": "Illingworth ran cold email in 2018 for himself and clients while in a corporate job. [07:43]",
      "where": "Deliverability and infrastructure, line 133",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Leadbird",
+     "text": "Abraham invites viewers to book a call with his team. He is on LinkedIn and Twitter. [01:00:15, 01:00:44]",
+     "quote": "Abraham invites viewers to book a call with his team; he is on LinkedIn and Twitter. [01:00:15, 01:00:44]",
+     "where": "Side topics, line 265",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Premium Inboxes",
+     "text": "Premium Inboxes sponsored the episode, and Zartarian calls it the safest infrastructure he has tried. His code Zartarian20 gives 20% off, and the description link looks like an affiliate link. [09:40, 10:26]",
+     "quote": "Sponsor: Premium Inboxes paid for the episode, and Zartarian calls it the safest infrastructure he has tried. [09:40]",
+     "where": "Side topics, line 266",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {},
@@ -13695,7 +14609,8 @@
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
     "i_c2163FBtU",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "personalization": {
@@ -14219,6 +15134,41 @@
      "quote": "Illingworth does not know if Aidan used a system with a GPT or one-to-one research, but it felt very personal. [05:17]",
      "where": "Give before you ask, line 98",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The reason the list was built supplies the relevance, so put it in the copy. For example, a PS saying you saw they follow a named company on LinkedIn always does very well. [49:04, 49:28]",
+     "quote": "Abraham: the reason the list was built supplies the relevance, so put it in the copy. [49:04]",
+     "where": "Relevance and personalisation, line 211",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Abraham would pick relevance over personalisation every time. [50:20]",
+     "quote": "Abraham: he would pick relevance over personalisation every time. [50:20]",
+     "where": "Relevance and personalisation, line 213",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "With a weak offer and nothing else, light goofy personalisation slightly raises positive replies. For example, a client with an undifferentiated web design offer and no notable case study needed that kind of personalisation. [49:28, 49:52, 50:20]",
+     "quote": "Abraham: with a weak offer and nothing else, light goofy personalisation slightly raises positive replies. [49:52, 50:20]",
+     "where": "Relevance and personalisation, line 214",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A PS naming who recommended the prospect on LinkedIn creates a sense of connection. [50:20, 50:50]",
+     "quote": "Abraham example: a PS naming who recommended the prospect on LinkedIn creates a sense of connection. [50:20, 50:50]",
+     "where": "Relevance and personalisation, line 216",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -14251,6 +15201,15 @@
       "reason": "Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach.",
       "quote": "Use: enough to qualify the lead and personalise outreach. [00:07:32]",
       "where": "Use case 2: B2B leads from LinkedIn, line 110"
+     },
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "The reason the list was built supplies the relevance to put in the copy.",
+      "quote": "Abraham: the reason the list was built supplies the relevance, so put it in the copy. [49:04]",
+      "where": "Relevance and personalisation, line 211"
      }
     ],
     "cold email copy": [
@@ -14422,7 +15381,8 @@
     "53XfM3wM7HI",
     "BUG4J-NFA9A",
     "rAnJtbvq6xo",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "automated experimentation": {
@@ -16022,6 +16982,24 @@
      "quote": "Alex's channel description says he was one of Clay's first GTM engineers and promotes his own GTM Engineering newsletter. [35:17]",
      "where": "Side topics, line 182",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Leadbird",
+     "text": "Abraham sells these services: he runs Leadbird, a cold email, LinkedIn and cold call agency with about 300 to 400 active clients. [00:57]",
+     "quote": "Abraham sells these services: he runs Leadbird, a cold email, LinkedIn and cold call agency with about 300 to 400 active clients. [00:57]",
+     "where": "Side topics, line 263",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Cleverly",
+     "text": "Abraham is a partner in Cleverly, which he calls the largest LinkedIn lead gen agency. Cleverly and Leadbird together have over 1,000 clients. [01:25]",
+     "quote": "Abraham is a partner in Cleverly, which he calls the largest LinkedIn lead gen agency; both together have over 1,000 clients. [01:25]",
+     "where": "Side topics, line 264",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {},
@@ -16056,7 +17034,8 @@
     "rAnJtbvq6xo",
     "KBOk_ePE9Fk",
     "JNs9AKrjT28",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "WJhUygkLl_0"
    ]
   },
   "data enrichment": {
@@ -16760,6 +17739,22 @@
      "quote": "Everett: completed runs are not enough; for example, 10 complete runs with only 2 LinkedIn profiles signals a needed change. [31:49]",
      "where": "Step 7: debug and check data quality, line 133",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Step 2: Get Leads (name not checked) does the first enrichment of the whole list. It wins on its unlimited plan, while Apollo charges credits on export: Leadbird paid Apollo about $96,000 last year for about 1 million credits a month (12 million in total), and Abraham says he could pull 12 million from Get Leads in a single month. Its enrichment rate can be lower in some segments, but he rates it an easy first step for the price. [27:53, 28:21, 28:47]",
+     "quote": "| 2 | Get Leads | First enrichment of the whole list (name not checked) | [27:53] |",
+     "where": "List building stack, line 133",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Step 3: LeadMagic, among others, sits at the top of a waterfall to find more emails, only if needed. [28:47]",
+     "quote": "| 3 | LeadMagic, among others | Top of a waterfall to find more emails, only if needed | [28:47] |",
+     "where": "List building stack, line 134",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -17021,7 +18016,8 @@
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
     "KBOk_ePE9Fk",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "WJhUygkLl_0"
    ]
   },
   "account research": {
@@ -17143,6 +18139,14 @@
      "quote": "Alex: Clay also researches where they appear online, such as podcasts and blogs. [04:53]",
      "where": "Step 2: pick the idea, line 56",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Step 6: Parallel search does AI research and checks fit with the ideal customer. [29:17]",
+     "quote": "| 6 | Parallel search | AI research and checking fit with the ideal customer | [29:17] |",
+     "where": "List building stack, line 137",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -17259,7 +18263,8 @@
     "JV1rc3lbUZ4",
     "-dwof7n7ELE",
     "rAnJtbvq6xo",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "WJhUygkLl_0"
    ]
   },
   "stakeholder mapping": {
@@ -17772,6 +18777,14 @@
      "quote": "Every address is validated with BounceBan or a catch-all verification tool. [11:49]",
      "where": "Step 6: find and verify emails, line 103",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Steps 4 and 5: MillionVerifier does standard SMTP validation and Scrubby handles catch-all addresses. [28:47]",
+     "quote": "| 4 | MillionVerifier | Standard SMTP validation | [28:47] |",
+     "where": "List building stack, line 135",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -17885,7 +18898,8 @@
     "CdHBkAhQHNc",
     "qw0xdTtzK1w",
     "3jIhI-joTMc",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "WJhUygkLl_0"
    ]
   },
   "gtm engineering": {
@@ -20794,6 +21808,23 @@
      "quote": "| 3 | Fully automated cold email campaign | 06:46 |",
      "where": "Step 7: work each tier differently, line 100",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A campaign to all of Leadbird's past positive repliers, pitching B2B lead gen with a free trial, got about 8% replies and close to 40% positive. Abraham posted that campaign on Twitter about 3 to 4 months before the interview. [00:00, 25:31]",
+     "quote": "Abraham example: a campaign to all their past positive repliers, pitching B2B lead gen with a free trial, got about 8% replies and close to 40% positive. [00:00, 25:31]",
+     "where": "Lead scoring from past replies, line 145",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "People who have shown interest in cold email before are likelier to reply again, so score them to the top of the list. Leadbird stores every positive response from email, LinkedIn and cold calls in one database for scoring. [25:59, 26:28]",
+     "quote": "Abraham: people who have shown interest in cold email before are likelier to reply again, so score them to the top of the list. [25:59]",
+     "where": "Lead scoring from past replies, line 147",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -20992,7 +22023,8 @@
     "b5cY2WkqlXs",
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "WJhUygkLl_0"
    ]
   },
   "buying signals": {
@@ -21676,6 +22708,87 @@
      "quote": "Hormozi also looks for behaviour signals, called pain triggers, that show the timing is right. [01:09]",
      "where": "Lead list and targeting, line 25",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Signal play (launch as many as possible in month one): email fitting businesses near the client and offer to meet in person, if the client agrees to that. [34:40, 35:08]",
+     "quote": "| Email fitting businesses near the client and offer to meet in person, if the client agrees to that | [34:40, 35:08] |",
+     "where": "Signal-based plays (launch as many as possible in month one), line 157",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Signal play: scrape companies hiring for a role relevant to the client's product. [35:08]",
+     "quote": "| Scrape companies hiring for a role relevant to the client's product | [35:08] |",
+     "where": "Signal-based plays (launch as many as possible in month one), line 158",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Signal play: put a pixel on the client's site, filter visitors for fit and send automated outreach. [35:08, 35:38]",
+     "quote": "| Put a pixel on the client's site, filter visitors for fit and send automated outreach | [35:08, 35:38] |",
+     "where": "Signal-based plays (launch as many as possible in month one), line 159",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Month-one play: build a lookalike of the client's top segment and send at volume. [35:38]",
+     "quote": "| Build a lookalike of the client's top segment and send at volume | [35:38] |",
+     "where": "Signal-based plays (launch as many as possible in month one), line 160",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Signal play: scrape followers of the biggest competitors' LinkedIn company pages. [35:38]",
+     "quote": "| Scrape followers of the biggest competitors' LinkedIn company pages | [35:38] |",
+     "where": "Signal-based plays (launch as many as possible in month one), line 161",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Signal play: scrape people engaging with influencers in the space, filtered for fit. [35:38]",
+     "quote": "| Scrape people engaging with influencers in the space, filtered for fit | [35:38] |",
+     "where": "Signal-based plays (launch as many as possible in month one), line 162",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Signal play: monitor relevant LinkedIn keywords and add fitting people who engage. [36:04]",
+     "quote": "| Monitor relevant LinkedIn keywords and add fitting people who engage | [36:04] |",
+     "where": "Signal-based plays (launch as many as possible in month one), line 163",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Signal campaigns get a far better email-to-lead ratio because of higher intent. [36:34]",
+     "quote": "Abraham: signal campaigns get a far better email-to-lead ratio because of higher intent. [36:34]",
+     "where": "Signal-based plays (launch as many as possible in month one), line 165",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Signals never supply enough volume, so layer volume campaigns on well-chosen segments on top. [36:04, 36:34]",
+     "quote": "Abraham: signals never supply enough volume, so layer volume campaigns on well-chosen segments on top. [36:04, 36:34]",
+     "where": "Signal-based plays (launch as many as possible in month one), line 166",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -21825,6 +22938,17 @@
       "quote": "| Apify | Scrapes data, used here for LinkedIn | 01:56, 02:26 |",
       "where": "Step 3: tools, line 44"
      }
+    ],
+    "cold email results": [
+     {
+      "source": "WJhUygkLl_0",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "cold email results",
+      "reason": "Signal campaigns get a far better email-to-lead ratio because of higher intent.",
+      "quote": "Abraham: signal campaigns get a far better email-to-lead ratio because of higher intent. [36:34]",
+      "where": "Signal-based plays (launch as many as possible in month one), line 165"
+     }
     ]
    },
    "sources": [
@@ -21844,7 +22968,8 @@
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
     "KBOk_ePE9Fk",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "sales intelligence platforms": {
@@ -22068,6 +23193,41 @@
      "quote": "Power dialer and parallel dialer were released recently; he did not show them, as his demo account would need upgrading.",
      "where": "Part 6: cold calling, line 158",
      "source": "9ZgJyU9OCx0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Calling people known to have picked up cold calls before sharply raises connect rate. [26:28]",
+     "quote": "Abraham: calling people known to have picked up cold calls before sharply raises connect rate. [26:28]",
+     "where": "Lead scoring from past replies, line 149",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "An SDR voicemail announces a new email with a calendar link under the subject \"purple monkey\". Unusual voicemail scripts make SDRs sound more enthusiastic than the usual monotone. [56:50, 57:18, 57:29]",
+     "quote": "Abraham example: an SDR voicemail announces a new email with a calendar link under the subject \"purple monkey\". [56:50]",
+     "where": "Follow-up and show rate, line 240",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Show rates are often very low for meetings booked purely by cold call, and SDRs chasing dial targets may book people with little interest or no intent to attend. [57:58, 58:25]",
+     "quote": "Abraham: show rates are often very low for meetings booked purely by cold call. [57:58]",
+     "where": "Follow-up and show rate, line 242",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Start a group chat with the prospect and the account executive, with a meme. Abraham says it gave a good lift in what he calls appointment set rate on pure cold-call bookings. [58:25]",
+     "quote": "Abraham: start a group chat with the prospect and the account executive, with a meme; he says it gave a good lift in what he calls appointment set rate on pure cold-call bookings. [58:25]",
+     "where": "Follow-up and show rate, line 244",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -22097,7 +23257,8 @@
    "sources": [
     "9ZgJyU9OCx0",
     "dWLu_pxswo8",
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "WJhUygkLl_0"
    ]
   },
   "crm and pipeline management": {
@@ -27016,6 +28177,15 @@
      "quote": "Each follow-up must add something new. [03:12]",
      "where": "Follow-ups, line 61",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Leadbird uses 2-email sequences because its data showed all the positive replies coming on email one, leaving little reason for steps three and four. A fourth email in a thread annoys an uninterested reader, and shorter sequences free sending capacity for new contacts. [00:27, 55:24, 55:52]",
+     "quote": "Abraham: they use 2-email sequences because their data showed all the positive replies coming on email one, leaving little reason for steps three and four. [00:27, 55:24, 55:52]",
+     "where": "Sequence length, line 185",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -27035,7 +28205,8 @@
     "h8u840Wm-BI",
     "J4snZzT7HzY",
     "rAnJtbvq6xo",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "WJhUygkLl_0"
    ]
   },
   "career development": {
@@ -28434,6 +29605,15 @@
      "quote": "Demo estimate: following the plan adds about 100 thousand (captions unclear on the measure). [25:46]",
      "where": "Worked example: an ICP analyst agent, line 130",
      "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Many founders do not know their ideal customer or what keeps that customer up at night. Weak lead gen usually comes from no product-market fit, or from not knowing the customer well enough to write compelling messages. [32:23, 32:52, 33:21]",
+     "quote": "Abraham: many founders do not know their ideal customer or what keeps that customer up at night. [32:23, 32:52]",
+     "where": "Segment and strategy, line 84",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -28543,7 +29723,8 @@
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
     "BUG4J-NFA9A",
-    "-dwof7n7ELE"
+    "-dwof7n7ELE",
+    "WJhUygkLl_0"
    ]
   },
   "build versus buy": {
@@ -30716,6 +31897,68 @@
      "quote": "His agency, Strongest Group, serves 14 clients with a team of three people. [00:00]",
      "where": "Position, line 11",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Many lead gen agency clients do not analyse their own data. [14:35]",
+     "quote": "Abraham: many lead gen agency clients do not analyse their own data. [14:35]",
+     "where": "Free offers, line 70",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "If getting any pipeline is the constraint, solve it first, then the next one, usually sales and cash collection. [14:35]",
+     "quote": "Abraham: if getting any pipeline is the constraint, solve it first, then the next one, usually sales and cash collection. [14:35]",
+     "where": "Free offers, line 71",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "With no proof or testimonials, an agency should own more of the workflow, because clients will question lead quality. [40:43, 41:12]",
+     "quote": "Abraham: with no proof or testimonials, own more of the workflow, because clients will question lead quality. [40:43, 41:12]",
+     "where": "Advice for agencies, line 250",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Leadbird",
+     "text": "Leadbird answers doubts about lead quality with 40 to 50 client video testimonials. Many of its earliest testimonials were about appointment setting, which it sold then. [41:12, 41:38]",
+     "quote": "Abraham: Leadbird answers that doubt with 40 to 50 client video testimonials. [41:12, 41:38]",
+     "where": "Advice for agencies, line 251",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Leadbird",
+     "text": "Appointment setting and reply handling raise client success rates, and Leadbird will probably push all clients toward them, not just leads. [39:48, 40:14]",
+     "quote": "Abraham: appointment setting and reply handling raise client success rates. [39:48]",
+     "where": "Advice for agencies, line 253",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Niching down an agency is not worth it. A beginner will likely have to pivot niches and then rebuild niche-specific VSLs and pages. Serving many niches changes little in fulfilment beyond copy and lists, which differ per client anyway and are easy to do, and AI can teach you a new niche and its language for the copy. [42:04, 42:33, 42:51, 43:44]",
+     "quote": "Abraham: he does not think niching down is worth it. [42:04]",
+     "where": "Advice for agencies, line 255",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Large lead gen firms doing $15 to $20 million a year, such as Callbox, Martal Group and CIENCE, do not niche their marketing. Some niched lead gen agencies do very well, but Abraham says most of the top performers are not niched. [42:51, 43:15]",
+     "quote": "Abraham: large lead gen firms doing $15 to $20 million a year, such as Callbox, Martal Group and CIENCE, do not niche their marketing. [42:51, 43:15]",
+     "where": "Advice for agencies, line 257",
+     "source": "WJhUygkLl_0"
     }
    ],
    "related": {
@@ -30748,7 +31991,8 @@
     "CdHBkAhQHNc",
     "qw0xdTtzK1w",
     "BUG4J-NFA9A",
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "WJhUygkLl_0"
    ]
   },
   "winning first clients": {
@@ -34245,6 +35489,45 @@
    "sources": [
     "i_c2163FBtU",
     "jZR8ctZu8RI"
+   ]
+  },
+  "outbound channel fit": {
+   "name": "Outbound channel fit",
+   "aliases": [
+    "who cold email fits"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The first criterion for cold email is a customer lifetime value above about $2,000 to $4,000. Below that, an outsourced agency rarely pays off. [06:50, 07:10]",
+     "quote": "Abraham: the first criterion is a customer lifetime value above about $2,000 to $4,000; below that, an outsourced agency rarely pays off. [06:50, 07:10]",
+     "where": "Who cold email fits, line 41",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The company should be used to running an outbound sales process, because outbound leads are much harder to work than referrals. Founders who have never seen outbound sales tend to do worse with the service, unless they are outliers. [07:10, 07:31]",
+     "quote": "Abraham: the company should be used to running an outbound sales process. [07:10]",
+     "where": "Who cold email fits, line 42",
+     "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Match expectations to the client's goals to check the agency is the right partner. Some clients only want a set volume of outbound activity and accept low conversion. [10:56, 11:22]",
+     "quote": "Abraham: some clients only want a set volume of outbound activity and accept low conversion. [10:56]",
+     "where": "Who cold email fits, line 45",
+     "source": "WJhUygkLl_0"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "WJhUygkLl_0"
    ]
   }
  }
