@@ -1128,6 +1128,19 @@
      "where": "Side topics, line 208"
     }
    }
+  },
+  "pGqypiAg7vE": {
+   "title": "Run Marketing Like an Engineer: Rob Sobers on Leading Varonis to a $6.3B Exit",
+   "speaker": "Rob Sobers, interviewed by Dave",
+   "file": "Work/condensed/run-marketing-like-an-engineer-rob-sobers-on.md",
+   "link": "https://www.youtube.com/watch?v=pGqypiAg7vE",
+   "interests": {
+    "Exit Five": {
+     "kind": "own-offer",
+     "seen_in": "pGqypiAg7vE",
+     "where": "Side topics, line 214"
+    }
+   }
   }
  },
  "topics": {
@@ -11987,6 +12000,15 @@
      "quote": "Tool: Claude Code, run in VS Code, is the engine of the system. [01:44]",
      "where": "The system, line 30",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Sobers's agent has its own email address and password, but he has not used a fake name to troll competitors. [31:52]",
+     "quote": "Sobers: his agent has its own email address and password, but he has not used a fake name to troll competitors. [31:52]",
+     "where": "AI and marketing roles, line 140",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -12456,7 +12478,8 @@
     "26YGlf4IxQE",
     "BGGD08Hponc",
     "v3DIZLYgGrE",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "pGqypiAg7vE"
    ]
   },
   "pain research": {
@@ -16694,6 +16717,15 @@
      "quote": "Competition: comment your biggest business obstacle; one in every 100 wins a coaching call with a senior team member. [03:01, 03:22]",
      "where": "Side topics, line 210",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Exit Five",
+     "text": "Dave founded Exit Five and gains from its community, events (including Drive) and podcast, all mentioned in the interview. [00:29, 30:02]",
+     "quote": "Dave founded Exit Five and gains from its community, events (including Drive) and podcast, all mentioned here. [00:29, 30:02]",
+     "where": "Side topics, line 214",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {},
@@ -16740,7 +16772,8 @@
     "BGGD08Hponc",
     "v3DIZLYgGrE",
     "orVVn-APQMI",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "pGqypiAg7vE"
    ]
   },
   "personalization": {
@@ -17449,6 +17482,15 @@
      "quote": "Lead data: company LinkedIn page. [16:10]",
      "where": "Three inputs, line 147",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "ABM-style personalization mostly does not work on Sobers or Varonis: showing a prospect personal details or their own logo feels fake to him, and personalizing around the use case matters far more. If your metrics show personalization works for you, lean into it. [23:30, 23:59]",
+     "quote": "Sobers: prioritizing accounts matters; ABM-style personalization mostly does not work on him or Varonis. [23:30, 23:59]",
+     "where": "Position, line 15",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -17729,7 +17771,8 @@
     "BGGD08Hponc",
     "orVVn-APQMI",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "pGqypiAg7vE"
    ]
   },
   "automated experimentation": {
@@ -19499,6 +19542,23 @@
      "quote": "He does not show his exact waterfall or email, so competitors cannot copy a live system. [16:39, 17:05]",
      "where": "Three inputs, line 154",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "When Sobers interviewed at Varonis, the CEO welcomed that he was an engineer with no MBA or marketing background. [33:40, 33:52]",
+     "quote": "Sobers: when he interviewed at Varonis, the CEO welcomed that he was an engineer with no MBA or marketing background. [33:40, 33:52]",
+     "where": "Team design and leadership, line 147",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Sobers is Varonis's CMO (15 years there), so his Varonis examples describe his own company and work. [01:57]",
+     "quote": "Sobers is Varonis's CMO (15 years there), so his Varonis examples describe his own company and work. [01:57]",
+     "where": "Side topics, line 215",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {},
@@ -19542,7 +19602,8 @@
     "v3DIZLYgGrE",
     "orVVn-APQMI",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "pGqypiAg7vE"
    ]
   },
   "data enrichment": {
@@ -23900,7 +23961,10 @@
    "name": "Marketing analytics",
    "aliases": [
     "dashboards",
-    "Search Console tracking"
+    "Search Console tracking",
+    "attribution",
+    "marketing measurement",
+    "marketing metrics"
    ],
    "items": [
     {
@@ -24024,6 +24088,148 @@
      "quote": "Set up attribution: clients stream in signups, booked meetings and paying customers. [14:30]",
      "where": "Step 7: tracking, line 137",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A shared goal such as brand perception justifies hard-to-attribute work like roadshows, podcasts, video and social. [09:16]",
+     "quote": "Dave: a shared goal such as brand perception justifies hard-to-attribute work like roadshows, podcasts, video and social. [09:16]",
+     "where": "Goals, line 40",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The executive team meets weekly on metrics that move weekly and show whether something works, and quarterly business reviews cover all the metrics used to run the business. [11:08]",
+     "quote": "Sobers: the executive team meets weekly on metrics that move weekly and show whether something works. [11:08]",
+     "where": "Routines and metrics, line 49",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Citing Claire Carivo (name not checked), separate run-the-business metrics, which are the leading indicators of pipeline, from grow-the-business metrics, and set OKRs that show whether a new experiment or channel is working. [11:28]",
+     "quote": "Sobers: citing Claire Carivo (name not checked), separate run-the-business metrics from grow-the-business metrics. [11:28]",
+     "where": "Routines and metrics, line 51",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Carivo's company (name not checked), which sells to auto body shops, counts \"rooftops\" (shops sold) added each week; one visceral metric lets the whole team question activity that does not move it. [12:49, 13:19]",
+     "quote": "Dave: Carivo's company, which sells to auto body shops, counts \"rooftops\" (shops sold) added each week. [12:49, 13:19]",
+     "where": "Routines and metrics, line 54",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Carivo's company (name not checked) has a Facebook group of 6,000 auto repair shop owners and does not try to measure its pipeline effect. [13:39]",
+     "quote": "Dave: the same company has a Facebook group of 6,000 auto repair shop owners and does not try to measure its pipeline effect. [13:39]",
+     "where": "Routines and metrics, line 56",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Back some work on judgment, not meetings or opportunities, which Sobers calls the reasonableness test. Judging the wrong work, such as the Varonis podcast, by meetings and opportunities is the easiest way to kill marketing morale. [14:05]",
+     "quote": "Sobers: some work should be backed on judgment, not meetings or opportunities, which he calls the reasonableness test. [14:05]",
+     "where": "Position, line 13",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Opportunities are the aim, generated as cheaply as possible without demanding form fills or attribution detail; it is a win if a quarter's spend divided by its opportunities gives a figure that works. [36:10, 36:41]",
+     "quote": "Sobers: it is a win if a quarter's spend divided by its opportunities gives a figure that works. [36:10]",
+     "where": "Measurement and the reasonableness test, line 67",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Tying performance fully to attribution pushes teams to provable tactics like gated ebooks and leaves money on the table; provable tactics that do not work yield leads but not opportunities. [36:41, 46:57]",
+     "quote": "Sobers: tying performance fully to attribution pushes teams to provable tactics like gated ebooks and leaves money on the table. [36:41]",
+     "where": "Measurement and the reasonableness test, line 69",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A CFO's Substack likens cutting all brand spend to the Dallas Mavericks trading Luka Doncic (cap room now, future sacrificed), and too many CFOs make that mistake. [37:41, 38:10, 38:31]",
+     "quote": "Sobers: a CFO's Substack likens cutting all brand spend to the Dallas Mavericks trading Luka Doncic: cap room now, future sacrificed. [37:41, 38:10]",
+     "where": "Measurement and the reasonableness test, line 70",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Many marketers choose attributable work to keep their jobs and get promoted, instead of taking chances. [38:31]",
+     "quote": "Dave: many marketers choose attributable work to keep their jobs and get promoted, instead of taking chances. [38:31]",
+     "where": "Measurement and the reasonableness test, line 72",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "The current pressure is toward lead generation and pipeline dollars over background tactics that are hard to tie to money. [37:10]",
+     "quote": "An audience member: the current pressure is toward lead generation and pipeline dollars over background tactics that are hard to tie to money. [37:10]",
+     "where": "Audience Q&A: planning cadence, line 155",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The right mix of pipeline targets and hard-to-tie work such as podcasts depends on how the leadership team wants to measure pipeline. [36:10]",
+     "quote": "Sobers: the right mix depends on how the leadership team wants to measure pipeline. [36:10]",
+     "where": "Audience Q&A: planning cadence, line 156",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Watch the marketing CAC ratio, which likely suffers if you chase feel-good lead metrics like ebooks. [45:45]",
+     "quote": "Sobers: watch the marketing CAC ratio, which likely suffers if you chase feel-good lead metrics like ebooks. [45:45]",
+     "where": "Audience Q&A: influencer marketing and conversion-minded leaders, line 185",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Sobers would pick an unprovable plan that yields more total pipeline over a provable one that yields less; that choice needs the CMO's conviction and support from the CRO and CFO. [45:45, 46:12]",
+     "quote": "Sobers: he would pick an unprovable plan that yields more total pipeline over a provable one that yields less. [45:45, 46:12]",
+     "where": "Audience Q&A: influencer marketing and conversion-minded leaders, line 186",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Lag the measurement, for example comparing Q1 spend with pipeline generated in Q2. [46:29]",
+     "quote": "Sobers: lag the measurement, for example comparing Q1 spend with pipeline generated in Q2. [46:29]",
+     "where": "Audience Q&A: influencer marketing and conversion-minded leaders, line 188",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Given enough time, \"how did you hear about us\" answers can show that a campaign worked. [46:29]",
+     "quote": "A speaker: given enough time, \"how did you hear about us\" answers can show that a campaign worked. [46:29]",
+     "where": "Audience Q&A: influencer marketing and conversion-minded leaders, line 189",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -24057,12 +24263,24 @@
       "quote": "Campaign data can be queried in conversation with an AI agent such as Claude Code. [03:31]",
       "where": "Step 2: infrastructure, line 48"
      }
+    ],
+    "marketing planning and goals": [
+     {
+      "source": "pGqypiAg7vE",
+      "type": "shapes",
+      "from": "marketing analytics",
+      "to": "marketing planning and goals",
+      "reason": "Tying performance fully to attribution pushes teams toward provable tactics.",
+      "quote": "Sobers: tying performance fully to attribution pushes teams to provable tactics like gated ebooks and leaves money on the table. [36:41]",
+      "where": "Measurement and the reasonableness test, line 69"
+     }
     ]
    },
    "sources": [
     "paF4J941uqg",
     "i_c2163FBtU",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "pGqypiAg7vE"
    ]
   },
   "outbound system architecture": {
@@ -24946,7 +25164,8 @@
     "account triage",
     "account qualification",
     "MQLs",
-    "lead scoring"
+    "lead scoring",
+    "account prioritization"
    ],
    "items": [
     {
@@ -25465,6 +25684,15 @@
      "quote": "Score every lead from 0 to 100 and store the score in the database. [10:06]",
      "where": "The waterfall (total list down to verified list), line 79",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Prioritize accounts, putting money and attention on those most likely to buy. The ABM label wrongly bundles several things, and Sobers strongly backs account prioritization and segmentation. [23:01, 23:30, 23:59, 24:26]",
+     "quote": "Sobers: prioritizing accounts matters; ABM-style personalization mostly does not work on him or Varonis. [23:30, 23:59]",
+     "where": "Position, line 15",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -25542,6 +25770,15 @@
       "reason": "Charlie says to rethink outbound with AI and signals instead of refining scoring and MQLs.",
       "quote": "Charlie: rethink outbound with AI instead of refining scoring and MQLs. [33:33]",
       "where": "Three audience groups (Charlie), line 194"
+     },
+     {
+      "source": "pGqypiAg7vE",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "account scoring",
+      "reason": "Signals such as a company hiring for a role can guide account priority.",
+      "quote": "Sobers: signals outside ABM vendors' data, such as a company hiring for a role, can guide priority, using tools like Claygent (name not checked). [24:26]",
+      "where": "ABM and account prioritization, line 110"
      }
     ],
     "data enrichment": [
@@ -25714,7 +25951,8 @@
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
     "orVVn-APQMI",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "pGqypiAg7vE"
    ]
   },
   "buying signals": {
@@ -26566,6 +26804,24 @@
      "quote": "| D. Signals and research | Contact and account | Events and changes at the person or company | [04:56, 05:27] |",
      "where": "Enrichment design: four layers, line 62",
      "source": "orVVn-APQMI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Signals outside ABM vendors' data, such as a company hiring for a role, can guide account priority, using tools like Claygent (name not checked); many buying signals are now caught up in AI tools, beyond what traditional ABM vendors sell. [24:26, 24:55]",
+     "quote": "Sobers: signals outside ABM vendors' data, such as a company hiring for a role, can guide priority, using tools like Claygent (name not checked). [24:26]",
+     "where": "ABM and account prioritization, line 110",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Vendor intent signals, such as whether an account reads cybersecurity articles on Bloomberg, are very weak to Sobers. [24:55]",
+     "quote": "Sobers: vendor intent signals, such as whether an account reads cybersecurity articles on Bloomberg, are very weak to him. [24:55]",
+     "where": "ABM and account prioritization, line 111",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -26623,6 +26879,15 @@
       "reason": "Charlie says to rethink outbound with AI and signals instead of refining scoring and MQLs.",
       "quote": "Charlie: rethink outbound with AI instead of refining scoring and MQLs. [33:33]",
       "where": "Three audience groups (Charlie), line 194"
+     },
+     {
+      "source": "pGqypiAg7vE",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "account scoring",
+      "reason": "Signals such as a company hiring for a role can guide account priority.",
+      "quote": "Sobers: signals outside ABM vendors' data, such as a company hiring for a role, can guide priority, using tools like Claygent (name not checked). [24:26]",
+      "where": "ABM and account prioritization, line 110"
      }
     ],
     "ideal customer profile": [
@@ -26771,7 +27036,8 @@
     "WJhUygkLl_0",
     "xJBMTwArrWg",
     "jEkDgA8hPmo",
-    "orVVn-APQMI"
+    "orVVn-APQMI",
+    "pGqypiAg7vE"
    ]
   },
   "sales intelligence platforms": {
@@ -28913,6 +29179,15 @@
      "quote": "Bussing: Databricks reps can win a first workload alongside Snowflake and expand from there. [29:06]",
      "where": "Objections, line 145",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In big enterprises the CSM may not know the team you need to expand into, so marketing has to reach it. For example, Sobers would refuse a HubSpot meeting request for his chief customer officer, so marketing has to create that officer's interest. [10:15]",
+     "quote": "Sobers: in big enterprises the CSM may not know the team you need to expand into, so marketing has to reach it. [10:15]",
+     "where": "Goals, line 43",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -28931,7 +29206,8 @@
    "sources": [
     "DtiKujg-gfc",
     "SIXvzGXWwPk",
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "pGqypiAg7vE"
    ]
   },
   "market and competitor monitoring": {
@@ -28939,7 +29215,8 @@
    "aliases": [
     "trend tracking",
     "competitor launches",
-    "news monitoring"
+    "news monitoring",
+    "competitive intelligence"
    ],
    "items": [
     {
@@ -29002,6 +29279,31 @@
      "quote": "Claim: competitor research stops taking hours. [00:00:08, 00:00:37]",
      "where": "Position, line 17",
      "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Firecrawl scrapes your own site and competitors' sites into a full copy, and Sobers finds its real-time alerts better than Google Alerts. [22:10, 22:37]",
+     "quote": "Sobers: Firecrawl scrapes your own site and competitors' sites into a full copy. [22:10, 22:37]",
+     "where": "AI search and buying agents, line 101",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Sobers's agents track competitors, watch their webinars, screenshot slides and file summaries in the sales training repository. [31:26]",
+     "quote": "Sobers: his agents track competitors, watch their webinars, screenshot slides and file summaries in the sales training repository. [31:26]",
+     "where": "AI and marketing roles, line 137",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Keeping competitive intel content current is solved, so Sobers will not hire for that part; a competitive intel hire should now help win deals and coach people to use the content, since an agent cannot join sales calls well. [31:26, 31:52]",
+     "quote": "Sobers: keeping competitive intel content current is solved, so he will not hire for that part. [31:26]",
+     "where": "AI and marketing roles, line 138",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -29030,7 +29332,8 @@
    },
    "sources": [
     "DtiKujg-gfc",
-    "Ouq5ayjDmmI"
+    "Ouq5ayjDmmI",
+    "pGqypiAg7vE"
    ]
   },
   "campaign monitoring": {
@@ -30013,6 +30316,15 @@
      "quote": "Narrator: the role will more likely change than disappear. [23:06]",
      "where": "Where it is heading, line 234",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Marketers will survive AI because taste, brand and reputation will be a large moat. [28:46, 29:11]",
+     "quote": "Sobers: marketers will survive AI because taste, brand and reputation will be a large moat. [28:46, 29:11]",
+     "where": "Position, line 16",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -30036,7 +30348,8 @@
     "-dwof7n7ELE",
     "eIO90LOus90",
     "vguSh8vN00Y",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "pGqypiAg7vE"
    ]
   },
   "product marketing role": {
@@ -31009,11 +31322,29 @@
      "quote": "Marc Benioff and Salesforce repeat the same three or four messages",
      "where": "Launches and marketable moments, line 121",
      "source": "Wnwr4UOdpjQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "For Varonis's big November product launch, about five people brainstorm wild ideas and names in a room; launch ideas have included direct mail and the robot arm signing autographs. [43:28, 44:22]",
+     "quote": "Sobers: for Varonis's big November product launch, about five people brainstorm wild ideas and names in a room. [43:28]",
+     "where": "Audience Q&A: keeping original thinking, line 175",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Fast shipping teams make it hard to get customers to care about each update, and nobody cares when an announcement opens with how hard the team worked. Sobers wants 17 features packaged into one cohesive launch moment. [43:28, 43:57]",
+     "quote": "Sobers: fast shipping teams make it hard to get customers to care about each update. [43:28, 43:57]",
+     "where": "Audience Q&A: keeping original thinking, line 176",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {},
    "sources": [
-    "Wnwr4UOdpjQ"
+    "Wnwr4UOdpjQ",
+    "pGqypiAg7vE"
    ]
   },
   "product marketing measurement": {
@@ -35527,7 +35858,9 @@
    "aliases": [
     "AI power users",
     "how people use AI",
-    "what is an agent"
+    "what is an agent",
+    "AI transformation",
+    "AI-native teams"
    ],
    "items": [
     {
@@ -35797,6 +36130,87 @@
      "quote": "A speaker: if you cannot tell a computer what to do, you miss the value being created. [01:52]",
      "where": "Clay's history, line 52",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Gabby of Customer.io (name not checked) says the more work goes to AI, the harder original expression seems to keep. [42:38, 42:59]",
+     "quote": "Gabby (Customer.io): the more work goes to AI, the harder original expression seems to keep. (name not checked) [42:38, 42:59]",
+     "where": "Audience Q&A: keeping original thinking, line 173",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not bring a meeting what Claude said; bring what you think. [42:59]",
+     "quote": "Dave: do not bring a meeting what Claude said; bring what you think. [42:59]",
+     "where": "Audience Q&A: keeping original thinking, line 174",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Claude is a good thinking partner, but the human mind still matters a lot. [44:22]",
+     "quote": "Sobers: Claude is a good thinking partner, but the human mind still matters a lot. [44:22]",
+     "where": "Audience Q&A: keeping original thinking, line 180",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Claude gives middle-of-the-road ideas, so build a culture that makes room for weird ones. [44:49]",
+     "quote": "Dave: Claude gives middle-of-the-road ideas, so build a culture that makes room for weird ones. [44:49]",
+     "where": "Audience Q&A: keeping original thinking, line 182",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "CMOs and marketing leaders most often ask how to do AI transformation when the team has no time to train. [50:22]",
+     "quote": "Dave: CMOs and marketing leaders most often ask how to do AI transformation when the team has no time to train. [50:22]",
+     "where": "Audience Q&A: making a team AI-native, line 201",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Leaders have to make time for people to learn AI; Sobers agrees with an article warning that \"too busy to learn AI\" is a fast route to getting a team fired. [50:48, 51:13]",
+     "quote": "Sobers: agrees with an article warning that \"too busy to learn AI\" is a fast route to getting a team fired. [50:48]",
+     "where": "Audience Q&A: making a team AI-native, line 202",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start bottom-up with access so everyone can tinker, and give people very good tools before asking for efficiency gains. [50:48, 51:13]",
+     "quote": "Sobers: start bottom-up, with access so everyone can tinker. [50:48]",
+     "where": "Audience Q&A: making a team AI-native, line 204",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Get people talking to each other about what they build: a Friday AI show-and-share lets people demo skills and apps, post them and reuse each other's. [51:13, 51:43]",
+     "quote": "Sobers: get people talking to each other about what they build. [51:13]",
+     "where": "Audience Q&A: making a team AI-native, line 206",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The unsolved step is moving from personal tools to company-wide standard workflows. Sobers's answer is an applied AI team of software engineers inside marketing that scales the best ideas, so domain experts build version one without spending much extra time on GitHub, deployment or training others; he does not know if it will work, but so far it is going well. [51:43, 52:11]",
+     "quote": "Sobers: the unsolved step is moving from personal tools to company-wide standard workflows. [51:43]",
+     "where": "Audience Q&A: making a team AI-native, line 208",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {},
@@ -35806,7 +36220,8 @@
     "-dwof7n7ELE",
     "eIO90LOus90",
     "vguSh8vN00Y",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "pGqypiAg7vE"
    ]
   },
   "managing ai agents": {
@@ -36978,7 +37393,8 @@
     "consulting",
     "pilot pricing",
     "productised service",
-    "retainers"
+    "retainers",
+    "video agency"
    ],
    "items": [
     {
@@ -37159,6 +37575,51 @@
      "quote": "Claim: an unpredictable pipeline makes you needy. [01:28]",
      "where": "Why the usual channels are getting harder, line 29",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A video agency built today should solve speed and taste for in-house marketers. [47:22, 47:51]",
+     "quote": "Sobers: solve speed and taste for in-house marketers. [47:22, 47:51]",
+     "where": "Audience Q&A: building a video agency today, line 194",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Buyers now weigh a Claude video made in 17 minutes against a better agency one delivered in two weeks. [47:51, 48:18]",
+     "quote": "Sobers: buyers now weigh a Claude video in 17 minutes against a better agency one in two weeks. [47:51, 48:18]",
+     "where": "Audience Q&A: building a video agency today, line 195",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "An AI-using agency needs deep brand context and repeated prompt iteration; a palette and logo in Claude Design are not enough. [48:18, 48:33]",
+     "quote": "Sobers: an AI-using agency needs deep brand context and repeated prompt iteration; a palette and logo in Claude Design are not enough. [48:18, 48:33]",
+     "where": "Audience Q&A: building a video agency today, line 196",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use AI to challenge the old belief that work can be fast or good but not both. [48:33]",
+     "quote": "Dave: use AI to challenge the old belief that work can be fast or good but not both. [48:33]",
+     "where": "Audience Q&A: building a video agency today, line 197",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Campaigns often drop video because it takes too long, so demand is there, including from firms that manage one or two a year. [49:02]",
+     "quote": "Sobers: campaigns often drop video because it takes too long, so demand is there, including firms that manage one or two a year. [49:02]",
+     "where": "Audience Q&A: building a video agency today, line 198",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -37193,7 +37654,8 @@
     "BUG4J-NFA9A",
     "i_c2163FBtU",
     "WJhUygkLl_0",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "pGqypiAg7vE"
    ]
   },
   "winning first clients": {
@@ -37772,7 +38234,8 @@
    },
    "sources": [
     "J4snZzT7HzY",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "pGqypiAg7vE"
    ]
   },
   "sales and marketing alignment": {
@@ -37949,7 +38412,9 @@
     "air cover",
     "display ads",
     "surround sound",
-    "video ads"
+    "video ads",
+    "Google search ads",
+    "paid search"
    ],
    "items": [
     {
@@ -38023,6 +38488,33 @@
      "quote": "| Paid ads | Cost per booked meeting keeps rising | [00:43] |",
      "where": "Why the usual channels are getting harder, line 20",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Google search ads have never been a great channel for Sobers, but if your data shows ad clicks and form fills, do not tear paid search down. [15:31, 16:24, 16:52]",
+     "quote": "Sobers: Google search ads have never been a great channel for him. [15:31, 16:52]",
+     "where": "Channels, line 75",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Look at search as a consumer and notice how much sits above the first real result. [16:24]",
+     "quote": "Sobers: look at search as a consumer and notice how much sits above the first real result. [16:24]",
+     "where": "Channels, line 77",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "In the Exit Five community some question why they bid on their own brand keywords. [16:52]",
+     "quote": "Dave: in the Exit Five community some question why they bid on their own brand keywords. [16:52]",
+     "where": "Channels, line 78",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -38051,7 +38543,8 @@
    },
    "sources": [
     "J4snZzT7HzY",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "pGqypiAg7vE"
    ]
   },
   "gifting": {
@@ -38211,6 +38704,66 @@
      "quote": "Online services can send the handwritten letters. [20:28]",
      "where": "Step 4: surround sound (channels by score), line 178",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Sobers really likes direct mail; a team member on his own built a robotic arm to sign mail. [25:23, 26:08]",
+     "quote": "Sobers: he really likes direct mail. [25:23]",
+     "where": "Direct mail and physical touches, line 115",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Dave handwrites notes to renewing members of the Exit Five exec community and dislikes fake handwriting services. He admits bad handwriting in the note and adds date, time and Vermont as the place, which people love. [25:23, 25:46]",
+     "quote": "Dave: he handwrites notes to renewing members of the Exit Five exec community and dislikes fake handwriting services. [25:23]",
+     "where": "Direct mail and physical touches, line 116",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Clay sent Sobers a Masters hat, in a package with Clay-branded tape, with a note saying he loves golf, though he has never played or watched it. An SDR guessed the error was deliberate, since Sobers now retells the Clay story. [26:35, 26:57]",
+     "quote": "Sobers: Clay sent him a Masters hat, in a package with Clay-branded tape, with a note saying he loves golf, though he has never played or watched it. [26:35, 26:57]",
+     "where": "Direct mail and physical touches, line 119",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Deliberately wrong or disliked mail may work like an extreme version of a typo in a subject line. [27:24, 27:48]",
+     "quote": "A speaker: deliberately wrong or disliked mail may work like an extreme version of a typo in a subject line. [27:24, 27:48]",
+     "where": "Direct mail and physical touches, line 121",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Send enterprise mail to the office, not a home address. [27:48, 28:18]",
+     "quote": "Sobers: send enterprise mail to the office, not a home address. [27:48, 28:18]",
+     "where": "Direct mail and physical touches, line 122",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "SDRs hand-deliver cupcakes or bagels to the front desk for target accounts. [28:18]",
+     "quote": "Sobers: SDRs hand-deliver cupcakes or bagels to the front desk for target accounts. [28:18]",
+     "where": "Direct mail and physical touches, line 123",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Customer.io gives non-branded gifts at Exit Five events, such as Airbnb gift cards or $300 cowboy boots in Austin. [44:22, 44:49]",
+     "quote": "Dave: Customer.io gives non-branded gifts at Exit Five events, such as Airbnb gift cards or $300 cowboy boots in Austin. [44:22, 44:49]",
+     "where": "Audience Q&A: keeping original thinking, line 181",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -38250,7 +38803,8 @@
    },
    "sources": [
     "J4snZzT7HzY",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "pGqypiAg7vE"
    ]
   },
   "closed lost reactivation": {
@@ -40115,6 +40669,15 @@
      "quote": "Asad: in M&A some companies had heavy demand while others tried desperately to sell. [36:26]",
      "where": "Chart: concentration in venture capital (Asad), line 175",
      "source": "eIO90LOus90"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Dave says news that day had Varonis acquired for about $6.2 billion; Sobers declines to comment (the title says $6.3B). [01:32]",
+     "quote": "Dave says news that day had Varonis acquired for about $6.2 billion; Sobers declines to comment (the title says $6.3B). [01:32]",
+     "where": "Side topics, line 216",
+     "source": "pGqypiAg7vE"
     }
    ],
    "related": {
@@ -40142,7 +40705,8 @@
     ]
    },
    "sources": [
-    "eIO90LOus90"
+    "eIO90LOus90",
+    "pGqypiAg7vE"
    ]
   },
   "venture capital and investors": {
@@ -42064,6 +42628,549 @@
    "related": {},
    "sources": [
     "v3DIZLYgGrE"
+   ]
+  },
+  "marketing planning and goals": {
+   "name": "Marketing planning and goals",
+   "aliases": [
+    "annual planning",
+    "marketing goals",
+    "planning memo"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Assess the market in writing before setting goals or numbers: Varonis, now doing 2027 planning, starts with a written memo in the Jeff Bezos style. Each leadership team member owes him two pages by Monday on the state of their area (such as field, influencer or ABM), what has and has not worked, and outside moves such as experiments other cyber companies run that are worth copying. [04:46, 05:11, 05:35, 06:04, 06:31, 06:59]",
+     "quote": "Sobers: assess the market in writing before setting goals or numbers. [05:35, 06:04]",
+     "where": "Position, line 11",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Sobers writes his own memo first on the state of marketing in 2027, passing on business context from CEO and CFO talks that other marketing leaders may not get and setting budget guardrails and company goals. The team comments and is expected to say where he is wrong or a goal is bad. [06:59, 07:29]",
+     "quote": "Sobers: he writes his own memo first, on the state of marketing in 2027 as he sees it. [06:59]",
+     "where": "Annual planning, line 25",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The common trait of strong marketers Dave interviews is explaining why and getting others in the company excited. [06:04]",
+     "quote": "Dave: the common trait of strong marketers he interviews is explaining why and getting others in the company excited. [06:04]",
+     "where": "Annual planning, line 29",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Being strategic requires working out a good philosophy first; going straight from a revenue target to a spreadsheet model (four events last year, so six now) skips new thinking. [06:04, 06:31]",
+     "quote": "Dave: being strategic requires working out a good philosophy first. [06:04]",
+     "where": "Annual planning, line 30",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The CMO tenure problem is that marketing gets blamed and the CMO is cut when pipeline dries up and the number is missed. [02:25]",
+     "quote": "Sobers: the CMO tenure problem is that marketing gets blamed and the CMO cut when pipeline dries up and the number is missed. [02:25]",
+     "where": "Annual planning, line 20",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Cap marketing at five big business goals and make every marketing activity ladder up to one of them; more could be overkill, though every business differs. [07:29, 07:58]",
+     "quote": "Sobers: cap marketing at five big business goals; more could be overkill, though every business differs. [07:29]",
+     "where": "Goals, line 35",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The obvious marketing goals are leads, pipeline dollars and new customers, but there are often softer ones too. [07:58]",
+     "quote": "Dave: the obvious goals are leads, pipeline dollars and new customers, but there are often softer ones too. [07:58]",
+     "where": "Goals, line 37",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A past Varonis goal was to repair its image as a first-generation security company, with PR, content and social each using their own leading indicators toward that shared brand goal. [07:58, 08:24]",
+     "quote": "Sobers: past goal example: repair Varonis's image as a first-generation security company. [07:58, 08:24]",
+     "where": "Goals, line 38",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A goal such as cross-selling forces a split of time between new-logo targets and getting the existing base to know all products, renew and expand. Expansion belongs to product marketing, content and social too, not only customer marketing. [09:16, 09:45]",
+     "quote": "Sobers: another goal example is cross-selling, which forces a split of time between new-logo targets and getting the existing base to know all products, renew and expand. [09:16, 09:45]",
+     "where": "Goals, line 41",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Much of the elaborate framework thinking from big-company veterans is not needed. [12:27, 12:49]",
+     "quote": "Dave: much of the elaborate framework thinking from big-company veterans is not needed. [12:27, 12:49]",
+     "where": "Routines and metrics, line 57",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Varonis tweaks the plan when a quarterly review warrants it and also does second-half planning. It rarely starts a new function or channel or changes overall strategy mid-quarter, but campaign budgets within a function such as advertising shift a lot mid-quarter. [39:27, 39:56]",
+     "quote": "Sobers: Varonis tweaks the plan when a quarterly review warrants it and also does second-half planning. [39:27]",
+     "where": "Audience Q&A: planning cadence, line 157",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The choice of tactics comes back to strategy: what you believe will make people buy. [47:22]",
+     "quote": "Sobers: it comes back to strategy: what you believe will make people buy. [47:22]",
+     "where": "Audience Q&A: influencer marketing and conversion-minded leaders, line 191",
+     "source": "pGqypiAg7vE"
+    }
+   ],
+   "related": {
+    "ai search visibility": [
+     {
+      "source": "pGqypiAg7vE",
+      "type": "part-of",
+      "from": "ai search visibility",
+      "to": "marketing planning and goals",
+      "reason": "Sobers says winning AI search belongs in every company's top five goals for 2027.",
+      "quote": "Sobers: winning AI search belongs in every company's top five goals for 2027, since losing it is an existential threat with buyer research happening there. [08:24, 08:51]",
+      "where": "Position, line 14"
+     }
+    ],
+    "marketing analytics": [
+     {
+      "source": "pGqypiAg7vE",
+      "type": "shapes",
+      "from": "marketing analytics",
+      "to": "marketing planning and goals",
+      "reason": "Tying performance fully to attribution pushes teams toward provable tactics.",
+      "quote": "Sobers: tying performance fully to attribution pushes teams to provable tactics like gated ebooks and leaves money on the table. [36:41]",
+      "where": "Measurement and the reasonableness test, line 69"
+     }
+    ]
+   },
+   "sources": [
+    "pGqypiAg7vE"
+   ]
+  },
+  "ai search visibility": {
+   "name": "AI search visibility",
+   "aliases": [
+    "AEO",
+    "AI search",
+    "answer engine optimization",
+    "buying agents"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Winning AI search belongs in every company's top five goals for 2027, since buyer research happens there and losing it is an existential threat. [08:24, 08:51]",
+     "quote": "Sobers: winning AI search belongs in every company's top five goals for 2027, since losing it is an existential threat with buyer research happening there. [08:24, 08:51]",
+     "where": "Position, line 14",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "AI search growth may just be the same Google searches happening in a different place. [17:14]",
+     "quote": "Dave: AI search growth may just be the same Google searches happening in a different place. [17:14]",
+     "where": "AI search and buying agents, line 81",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "AI search is not just Google moved elsewhere, because agents now research products on their own, using personal agents such as GrokBot or Instinct (names not checked). His agent checked about 10 sites and reviews, then bought contact lenses with his card without him vetting the research; a buyer can have Claude find the top three tools with pricing and G2 ratings (his examples: ABM software, Profound or AirOps). [17:14, 17:41, 18:38]",
+     "quote": "Sobers: AI search is not just Google moved elsewhere, because agents now research products on their own. [17:14]",
+     "where": "AI search and buying agents, line 82",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Google's AI Mode distills the research, so Sobers no longer has to click through ten links. [18:11]",
+     "quote": "Sobers: Google's AI Mode distills the research, so he no longer has to click through ten links. [18:11]",
+     "where": "AI search and buying agents, line 85",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In B2B, agent research makes buyers ask why they should fill in a form and wait for a sales demo, which changes marketing. [18:11]",
+     "quote": "Dave: in B2B this makes buyers ask why they should fill in a form and wait for a sales demo, which changes marketing. [18:11]",
+     "where": "AI search and buying agents, line 86",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "An agent has no personal stake, while a team member pitching a $150,000 purchase does. [19:06]",
+     "quote": "Dave: an agent has no personal stake, while a team member pitching a $150,000 purchase does. [19:06]",
+     "where": "AI search and buying agents, line 89",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Websites have to serve both the human and the agent; sites that AI agents cannot read are a real problem, and Sobers does not claim Varonis does this well. [18:38, 19:06, 19:33]",
+     "quote": "Sobers: sites that AI agents cannot read are a real problem, and he does not claim Varonis does this well. [18:38, 19:06]",
+     "where": "AI search and buying agents, line 88",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Stripe and other fast-growing companies were making a Markdown version of each page, but Sobers's AEO person said Markdown pages are not really making a difference. [19:33]",
+     "quote": "Sobers: Stripe and other fast-growing companies were making a Markdown version of each page. [19:33]",
+     "where": "AI search and buying agents, line 91",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The AI search field moves fast, so learn it yourself by reading widely and looking at data. [19:58]",
+     "quote": "Sobers: the field moves fast, so learn it yourself by reading widely and looking at data. [19:58]",
+     "where": "AI search and buying agents, line 93",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Perplexity was a big thing and then suddenly dropped off. [19:58]",
+     "quote": "A speaker: Perplexity was a big thing and then suddenly dropped off. [19:58]",
+     "where": "AI search and buying agents, line 94",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Look at AI search through two lenses: mention rate (how often you appear for category queries) and sentiment (such as whether answers call you good, fast or easy to use against rivals). [20:21, 20:50]",
+     "quote": "Sobers: one lens on AI search is mention rate, meaning how often you appear for category queries. [20:21]",
+     "where": "AI search and buying agents, line 95",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "A big part of Varonis's AI search strategy is correcting negative sentiment and doubling down on positive, with large gains on some points. [20:50]",
+     "quote": "Sobers: a big part of Varonis's strategy is correcting negative sentiment and doubling down on positive, with large gains on some points. [20:50]",
+     "where": "AI search and buying agents, line 97",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "AI answers change between runs and accounts, unlike a Google rank, so CEO screenshots become a cat and mouse game. [21:42]",
+     "quote": "Sobers: AI answers change between runs and accounts, unlike a Google rank, so CEO screenshots become a cat and mouse game. [21:42]",
+     "where": "AI search and buying agents, line 98",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Deleting outdated content has probably helped more than publishing new content, because old public help docs get crawled and produce answers that were true in 2017 but not now. [21:42, 22:10]",
+     "quote": "Sobers: deleting outdated content has probably helped more than publishing new content. [21:42]",
+     "where": "AI search and buying agents, line 99",
+     "source": "pGqypiAg7vE"
+    }
+   ],
+   "related": {
+    "marketing planning and goals": [
+     {
+      "source": "pGqypiAg7vE",
+      "type": "part-of",
+      "from": "ai search visibility",
+      "to": "marketing planning and goals",
+      "reason": "Sobers says winning AI search belongs in every company's top five goals for 2027.",
+      "quote": "Sobers: winning AI search belongs in every company's top five goals for 2027, since losing it is an existential threat with buyer research happening there. [08:24, 08:51]",
+      "where": "Position, line 14"
+     }
+    ]
+   },
+   "sources": [
+    "pGqypiAg7vE"
+   ]
+  },
+  "influencer marketing": {
+   "name": "Influencer marketing",
+   "aliases": [
+    "creator brand deals"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Varonis has bet big on influencer marketing and Sobers does not care whether Salesforce multi-touch attribution ever credits it; he judges influencers on content quality, respect, audience reach and how they promote Varonis. [14:05, 14:34]",
+     "quote": "Sobers: Varonis has bet big on influencer marketing and he does not care whether Salesforce multi-touch attribution ever credits it. [14:05, 14:34]",
+     "where": "Measurement and the reasonableness test, line 63",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Influencer work needs good marketing in the creator's voice and faith that repetition builds trust. As an influencer, Dave ran brand deals with fixed copy and a UTM link that produced about one MQL. [15:02]",
+     "quote": "Dave: as an influencer he ran brand deals with fixed copy and a UTM link that produced about one MQL. [15:02]",
+     "where": "Measurement and the reasonableness test, line 65",
+     "source": "pGqypiAg7vE"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "pGqypiAg7vE"
+   ]
+  },
+  "event marketing": {
+   "name": "Event marketing",
+   "aliases": [
+    "booths",
+    "in-person events",
+    "mascots",
+    "trade shows"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "If AI agents research and shortlist, buyers still have to decide, possibly by meeting vendors at a trade show. [29:33]",
+     "quote": "Dave: if AI agents research and shortlist, buyers still have to decide, possibly by meeting vendors at a trade show. [29:33]",
+     "where": "AI and marketing roles, line 135",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Varonis is heavily in-person, with roundtable dinners and trade shows, and Sobers sees trade shows as the best targeted advertising available while people still attend. [29:11, 29:33]",
+     "quote": "Sobers: Varonis is heavily in-person, with roundtable dinners and trade shows. [29:11]",
+     "where": "Events and booths, line 126",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Treat the trade show booth as an ad unit, viewed separately from AI research: outrageous booths that get talked about beat safe identical ones. [29:33, 30:02]",
+     "quote": "Sobers: treat the booth as an ad unit; outrageous booths that get talked about beat safe identical ones. [30:02]",
+     "where": "Events and booths, line 128",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "At Exit Five's Drive event, Holly's company Markup AI gave out friendship bracelets with AI jokes, worn by hundreds who did not know the company (name not checked); a booth monitor showing a product demo would not have had the same effect. [30:02, 30:31]",
+     "quote": "Dave: at Exit Five's Drive event, Holly's company Markup AI gave out friendship bracelets with AI jokes, worn by hundreds who did not know the company. (name not checked) [30:02, 30:31]",
+     "where": "Events and booths, line 129",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Sobers loves mascots and memorable brands: Varonis put a giant robotic cat, tied to its cat mascot, in the Las Vegas airport for trade show arrivals. [30:31, 31:00]",
+     "quote": "Sobers: Varonis put a giant robotic cat, tied to its cat mascot, in the Las Vegas airport for trade show arrivals. [30:31, 31:00]",
+     "where": "Events and booths, line 131",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Varonis built an executive briefing center in Miami for meetings, counted as a marketing expense. [23:01]",
+     "quote": "Dave: Varonis built an executive briefing center in Miami for meetings, counted as a marketing expense. [23:01]",
+     "where": "Side topics, line 217",
+     "source": "pGqypiAg7vE"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "pGqypiAg7vE"
+   ]
+  },
+  "marketing team design and leadership": {
+   "name": "Marketing team design and leadership",
+   "aliases": [
+    "marketing management",
+    "player-coach managers"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Marketing leaders have to force simplicity on their teams, more so as they rise, a line Sobers credits to Dave Kellogg. [12:27]",
+     "quote": "Sobers: marketing leaders have to force simplicity on their teams, more so as they rise, a line he credits to Dave Kellogg. [12:27]",
+     "where": "Position, line 12",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "CMOs can over-engineer weekly, bi-weekly and monthly reviews until the team is fatigued, so keep checking whether the process is too heavy or too light. Sobers has been guilty of adding cadences and meetings to prep other meetings. [04:46, 35:19]",
+     "quote": "Sobers: CMOs can over-engineer weekly, bi-weekly and monthly reviews until the team is fatigued. [04:46]",
+     "where": "Routines and metrics, line 47",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Smaller teams with deep expertise and no layer of managers who only manage are the way to go: every manager is expected to be expert in the function they manage (a creative director with a team of three or four can still design in Figma and has opinions on the work), and leaders, Sobers included, do hands-on work now and then (the head of corporate events can run an event alone). [32:13, 32:43, 33:10]",
+     "quote": "Sobers: smaller teams with deep expertise, and no layer of managers who only manage, is the way to go. [32:13, 32:43]",
+     "where": "Position, line 17",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A former CEO, from Sobers's engineering days, advised working only for a boss who had programmed. [33:10, 33:40]",
+     "quote": "Sobers: a former CEO, from his engineering days, advised working only for a boss who had programmed. [33:10, 33:40]",
+     "where": "Team design and leadership, line 146",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A leader who can do the work, such as write an email, earns credibility and trust. [33:52, 34:14]",
+     "quote": "Dave: a leader who can do the work, such as write an email, earns credibility and trust. [33:52, 34:14]",
+     "where": "Team design and leadership, line 148",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Sobers expects the hands-on expert manager model may break at very large scale, having never worked somewhere Amazon's size. [34:14]",
+     "quote": "Sobers: he expects this model may break at very large scale, having never worked somewhere Amazon's size. [34:14]",
+     "where": "Team design and leadership, line 149",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Airbnb also works with hands-on leaders, and its CEO talks about a communication tax: more managers who want to talk instead of writing copy or building campaigns. [34:39, 34:55]",
+     "quote": "Sobers: Airbnb also works this way, and its CEO talks about a communication tax: more managers who want to talk instead of writing copy or building campaigns. [34:39, 34:55]",
+     "where": "Team design and leadership, line 150",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Protect focus time; Sobers hung up after interrupting his VP of product marketing in deep work. [34:55, 35:19]",
+     "quote": "Sobers: protect focus time; he hung up after interrupting his VP of product marketing in deep work. [34:55, 35:19]",
+     "where": "Team design and leadership, line 151",
+     "source": "pGqypiAg7vE"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "pGqypiAg7vE"
+   ]
+  },
+  "managing up": {
+   "name": "Managing up",
+   "aliases": [
+    "executive reporting",
+    "visibility at work"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Follow Wes Kao, who runs leadership training, and read her free Substack article of 10 principles for managing up. [40:25]",
+     "quote": "Sobers: follow Wes Kao, who runs leadership training, and her free Substack article of 10 principles for managing up. [40:25]",
+     "where": "Audience Q&A: managing up, line 162",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use Dave Kellogg's \"ATFQ\" (answer the fucking question): tell it directly and quickly, without emotion. Asked how many webinars are planned, say the number (15) first, then elaborate. [40:25, 40:51, 41:20]",
+     "quote": "Sobers: use Dave Kellogg's \"ATFQ\" (answer the fucking question): tell it directly and quickly, without emotion. [40:25, 40:51]",
+     "where": "Audience Q&A: managing up, line 163",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Understand what drives the CFO, CRO, CEO and CMO and pick metrics to suit each audience: keep operational metrics inside marketing and give executives business metrics (pipeline dollars, opportunities generated and cost per opportunity). [41:20, 41:46]",
+     "quote": "Sobers: understand what drives the CFO, CRO, CEO and CMO, and pick the metrics to suit each audience. [41:20]",
+     "where": "Audience Q&A: managing up, line 165",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Show your work; Sobers values team members sending him things they are proud of. [41:46, 42:09]",
+     "quote": "Sobers: show your work; he values team members sending him things they are proud of. [41:46, 42:09]",
+     "where": "Audience Q&A: managing up, line 168",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Zapier tries to post as much as possible in public Slack channels instead of private messages. [42:09]",
+     "quote": "Dave: Zapier tries to post as much as possible in public Slack channels instead of private messages. [42:09]",
+     "where": "Audience Q&A: managing up, line 169",
+     "source": "pGqypiAg7vE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "On long projects, send a progress snapshot, such as a video editor's screenshot from Premiere. [42:38]",
+     "quote": "Dave: on long projects, send a progress snapshot, such as a video editor's screenshot from Premiere. [42:38]",
+     "where": "Audience Q&A: managing up, line 170",
+     "source": "pGqypiAg7vE"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "pGqypiAg7vE"
    ]
   }
  }
