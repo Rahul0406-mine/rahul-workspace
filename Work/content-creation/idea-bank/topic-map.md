@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 38
+Sources: 39
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -116,6 +116,9 @@ Also called: selling through videos
 - claim (product): Jay Feldman says: A deal shown on vault.leadgenjay.com gives 15% off Lovable's annual business plan (number not checked). [19:28] Sells: Lovable (partner). [26YGlf4IxQE; Side topics, line 176]
 - claim (product): Jay Feldman says: A deal shown on vault.leadgenjay.com gives 50% off an "AI paid programmer" tool (name not checked). [19:44] Sells: AI paid programmer (partner). [26YGlf4IxQE; Side topics, line 177]
 - claim (method): Jay Feldman says: The video description carries Jay's Instantly referral link and discount code. [06:03] Sells: Instantly (partner). [26YGlf4IxQE; Side topics, line 178]
+- claim (product): Christian Plascencia says: He sells done-for-you outbound, his own company's service, through a booked call. [18:37] Sells: Pipeline.tech done-for-you outbound (own-offer). [XKXKCbAcsnA; Side topics, line 179]
+- claim (product): Christian Plascencia says: He sells access to his community, GTM Elites, which includes over 17 hours of course content, copyable Claude Code, Clay and n8n workflows, and three weekly Q&A calls with him and two senior Pipeline.tech executives, and has over 100 GTM professionals. [19:03, 19:32] Sells: GTM Elites (own-offer). [XKXKCbAcsnA; Side topics, line 180]
+- claim (product): Christian Plascencia says: The exact cold email templates are offered at a link below his video. [15:17] [XKXKCbAcsnA; Side topics, line 185]
 
 ## Speaker background
 
@@ -1010,7 +1013,7 @@ Items:
 
 ## Cold email copy
 
-Sources: 22
+Sources: 23
 Also called: copywriting
 
 Links:
@@ -1025,6 +1028,7 @@ Links:
 - is shaped by: Choosing an AI model for writing. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
 - shapes: Cold email deliverability. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
 - shapes: Cold email deliverability. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
+- is shaped by: Cold email deliverability. Good copy gets nothing if the email lands in spam. [XKXKCbAcsnA; Position, line 17]
 - link not explained: Cold email results. [26YGlf4IxQE]
 - is shaped by: Demand generation. Demand capture copy is short and direct; demand generation copy is longer and educates first. [hpp8e7NZsDY; Demand capture and demand generation, line 242]
 - comes after: Email verification. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
@@ -1040,6 +1044,7 @@ Links:
 - is shaped by: Offer creation. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
 - is shaped by: Offer creation. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
 - link not explained: Offer creation. [hpp8e7NZsDY]
+- is shaped by: Offer creation. A strong offer must back the templates and the principle check. [XKXKCbAcsnA; Position, line 16]
 - is shaped by: Offer testing. Only market tests show which script is good. [xmaYkKmE0aM; Step 4: copy, line 79]
 - link not explained: Offer testing. [xLgUmmygR2I]
 - is shaped by: Offer testing. Several versions are written because nobody knows which will work. [t2G1N1pS_dY; Step 4: write the copy, line 41]
@@ -1153,10 +1158,31 @@ Items:
 - claim (advice): Nick Abraham says: The best calls to action are frictionless and easy to say yes to. Abraham likes saying what you do, how and for whom, then asking only whether they are interested; the yoga client can simply ask when would be a good time to stop by. [52:32, 53:01] [WJhUygkLl_0; Calls to action, line 223]
 - example: Example opener: mention the recent CMO promotion and that the company sells B2B, then pitch lead generation. [19:43] [jEkDgA8hPmo; Step 2: qualify with AI, line 129]
 - claim (advice): Jay Feldman says: The app is only half; how you present it is everything. In email 1, make the subject the lead's name followed by "should I build this for you?", open by mentioning a tool they run such as GoHighLevel, say you built a tool that makes automations specific to their tech stack, and ask if you may put together a few one-click imports; a yes gets you started. Unlike last year, you really do build something custom. [22:47, 23:09, 23:33] [26YGlf4IxQE; Email sequence, line 143]
+- claim (result): Christian Plascencia says: The five script frameworks he gives are the ones he says performed best across those cold emails. [00:00, 14:48] [XKXKCbAcsnA; Position, line 19]
+- claim (advice): Christian Plascencia says: Write the script from one of the five frameworks, then audit it against the ten principles and adjust. Copying a template is not enough because you need to understand why it works, and his best scripts meet at least 8 of the 10 principles. [00:21, 00:43, 14:48] [XKXKCbAcsnA; Position, line 14]
+- claim (advice): Christian Plascencia says: Keep cold emails under 65 words, and under 45 or even 35 is better, because busy prospects read short emails and read emails get more replies. Long emails that still get positive replies are outliers, usually full of fluff, while a short one forces the point, relevance and value. [00:43, 01:12, 01:38] [XKXKCbAcsnA; 1. Under 65 words, line 30]
+- claim (advice): Christian Plascencia says: Write casually, like one human texting a friend or co-worker, because formal or marketing language shows the email is automated and not genuine. Use a 5th to 6th grade reading level with no complex words such as "orthogonal", understandable within five seconds, since a confused prospect says no. [05:27, 05:56, 06:23] [XKXKCbAcsnA; 4. Casual, easy to read, line 57]
+- claim (advice): Christian Plascencia says: Use a short, direct, curious subject line relevant to the email topic, such as "outbound", "outbound question", "[company] outbound" or "outbound [first name]?" for outbound services, or the topic plus a question mark, such as "marketing?", for another service or SaaS; lowercase looks like a co-worker or friend and captures attention better in his experience. It is probably the least important part, so just do not butcher it with 5 to 10 words, emojis, many numbers or spam words such as "free", and do not overthink it. [06:23, 06:52, 07:21] [XKXKCbAcsnA; 5. Subject line of 1 to 3 lowercase words, line 65]
+- claim (advice): Christian Plascencia says: Put a pattern disrupt in the preview text, such as a relevant pain point or trigger, because the subject line gets attention but the preview gets the open. The intended path is subject, preview, open, body builds trust, then the CTA gets the reply. [07:51, 08:19, 08:47] [XKXKCbAcsnA; 6. Pattern disrupt in the preview text, line 77]
+- claim (method): Christian Plascencia says: He often puts the free offer in the first line ("I create X for free" or "want X for free?"), can follow with a case study of a similar company's result from the free trial, and ends with a quick CTA asking if they want the same result. [08:19, 08:47] [XKXKCbAcsnA; 6. Pattern disrupt in the preview text, line 79]
+- claim (advice): Christian Plascencia says: Keep testing new copy over time: at client volumes of sometimes 100,000 to 500,000 emails a month, a sudden reply drop that looks like an inbox fault is typically copy fatigue. AI filters can detect similar email frameworks even with spintax. [09:39, 10:08] [XKXKCbAcsnA; Actions and next steps, line 24]
+- claim (advice): Christian Plascencia says: Use social proof only if it is hyper-specific to the recipient's industry, such as a car manufacturing case study for car manufacturers, not a software one; it is far weaker than before because many senders cite doubtful case studies. Irrelevant proof can hurt by adding words and showing no research, and in some of his sends emails without social proof beat emails with strong proof. [10:08, 10:34, 11:02, 11:29] [XKXKCbAcsnA; 8. Social proof from a matching industry, line 94]
+- claim (advice): Christian Plascencia says: Lead magnet plus case study framework: "[first name], made a [lead magnet] for [company] on how we got [client] [result] in [time frame]; may I send it?", used when you have a strong, recognizable case study or a lead magnet tied to one. Lead with proof and a free asset (the "playbook" is really the case study), not a pitch, and pitch the meeting only after the asset is shared and trust exists. [15:17, 15:47, 16:45] [XKXKCbAcsnA; Framework 1: lead magnet plus case study, line 121]
+- example: A script that was working very well offered a TikTok Shop playbook made for the prospect's company, showing a client going from zero to 200k a month on TikTok Shop in 90 days, amplified by influencers featuring the products fully on commission. The variables can be swapped, and TikTok Shop sellers can use this script. [15:47, 16:15, 16:45] [XKXKCbAcsnA; Framework 1: lead magnet plus case study, line 125]
+- claim (result): Christian Plascencia says: One-line free offer framework: "[first name], interested in a free [work or offer] for [company]?" with an optional P.S. of social proof is one of the best performing emails he has sent, extremely short and carried by a no-brainer offer. It works if you can make such a front-end offer, has worked for three years across many clients, and he expects it to keep working. [16:45, 17:14, 18:11, 18:37] [XKXKCbAcsnA; Framework 2: one-line free offer, line 133]
+- example: One-line free offer examples: a free cold email campaign targeting the company's entire market, with proof that a named company was helped to book 100 meetings in 90 days, or a free cold email campaign to 10,000 "RIC" prospects (name not checked) for Acme Corp. [17:14, 17:41, 18:11] [XKXKCbAcsnA; Framework 2: one-line free offer, line 136]
+- claim (advice): Christian Plascencia says: Direct offer plus guarantee framework: "[first name], want [dream result] for [company] in [time frame]?" then asking since our [mechanism] comes with a promise of [result or risk reversal], open to it? Use it when offer and guarantee are strong enough to need no front-end offer or free trial; a good time frame and attractive guarantee make it work, and the risk reversal gives the prospect far more upside than downside. [19:32, 20:01, 20:31] [XKXKCbAcsnA; Framework 3: direct offer plus guarantee, line 145]
+- example: Guarantee example: 1 million views in 30 days, guaranteed by influencer campaigns, with a fallback if the guarantee is missed (garbled in captions), then asking if it is worth a conversation. This offer has worked really well for TikTok Shop, TikTok or Instagram. [20:01] [XKXKCbAcsnA; Framework 3: direct offer plus guarantee, line 148]
+- claim (advice): Christian Plascencia says: Pain point plus solution framework: "[first name], [question on a real pain]?" then with our [solution], [problems] get fixed and you reach [end result]; worth a look?, with an optional P.S. of social proof. Use it with a strong, unique pain point that resonates with the market, and avoid overplayed generic pains such as "struggling with pipeline?", which almost anyone would say yes to. [20:58, 21:26] [XKXKCbAcsnA; Framework 4: pain point plus solution, line 155]
+- example: An email offering Meta smart glasses for roofers, synced to a CRM sold on the back end, opened by asking Tyler how crews handle roofing with a phone in one hand and a clipboard in the other (captions say "roofing expenses"), pitched hands-free photos, checklists and damage records while staying on the roof, and used an offer to share how the glasses work as its CTA. It did very well because it named a pain the prospect may not have seen as one, with a unique solution. [21:26, 21:54, 22:23] [XKXKCbAcsnA; Framework 4: pain point plus solution, line 160]
+- claim (advice): Christian Plascencia says: Relevant touch point plus observed issue framework: "[first name], [relevant touch point]; noticed [specific issue]; interested in a quick fix?" needs more research and good data to scrape unusual signals of a weakness. It is best with a predictable, scrapable signal you can solve, ideally with a front-end offer, and is very strong when executed properly. [22:51, 23:19, 23:48, 24:17] [XKXKCbAcsnA; Framework 5: relevant touch point plus observed issue, line 167]
+- example: Observed issue signal: a site that took seven seconds to load, fixed with a quick audit. [22:51, 23:19] [XKXKCbAcsnA; Framework 5: relevant touch point plus observed issue, line 169]
+- example: Observed issue signal: no demo video on the website, with the email claiming a demo video lifts signup conversion by 50% and using as its CTA a question on whether they want to see how their own demo video could look. [23:19, 23:48] [XKXKCbAcsnA; Framework 5: relevant touch point plus observed issue, line 170]
+- example: Touch point example: signed up to their list last week, got no welcome email, and offer a free welcome flow build, adding proof that you raised another brand's email revenue. [23:48] [XKXKCbAcsnA; Framework 5: relevant touch point plus observed issue, line 173]
 
 ## Personalization
 
-Sources: 22
+Sources: 23
 Also called: custom fields
 
 Links:
@@ -1178,6 +1204,7 @@ Links:
 - is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
 - is shaped by: List building. Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach. [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 110]
 - is shaped by: List building. The reason the list was built supplies the relevance to put in the copy. [WJhUygkLl_0; Relevance and personalisation, line 211]
+- is shaped by: Market segmentation. With one persona and segment per list, the script written for it is enough without AI personalization. [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 112]
 - is shaped by: Reply handling. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
 - is set against: Video in outreach. He tells viewers to scale authority with one video, not personalization. [hpp8e7NZsDY; His example script, line 345]
 
@@ -1247,6 +1274,8 @@ Items:
 - example: A PS naming who recommended the prospect on LinkedIn creates a sense of connection. [50:20, 50:50] [WJhUygkLl_0; Relevance and personalisation, line 216]
 - claim (method): Jay Feldman says: Micro SaaS lead magnets have replaced all of Jay's earlier AI personalisation and AI pre-research. [24:46] [26YGlf4IxQE; Position, line 16]
 - claim (explanation): Jay Feldman says: The perceived value magnet weakened as the market learned to spot AI-written personalisation and sequences, and delete them. [03:15, 03:24] [26YGlf4IxQE; Last year's method: perceived value magnet, line 29]
+- claim (opinion): Christian Plascencia says: AI personalization is hugely overhyped and mostly useless: about 90% of his campaigns have none, his best campaign ever had zero, and with one persona and segment per list the list becomes the message. Mentioning a recent LinkedIn post or praising who they sell to is useless, and in 2026 prospects know such lines are AI, not handwritten. [12:55, 13:23, 13:52, 14:20] [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 109]
+- claim (advice): Christian Plascencia says: When AI personalization is used, it should amplify the offer, for example AI writing campaign ideas for the prospect's company so they can picture what they would get. [13:23, 13:52] [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 113]
 
 ## Buying signals
 
@@ -1440,7 +1469,7 @@ Items:
 
 ## Cold email results
 
-Sources: 18
+Sources: 19
 Also called: cold email benchmarks, meeting booked rate, Outbound results
 
 Links:
@@ -1511,10 +1540,11 @@ Items:
 - claim (result): Jay Feldman says: Micro SaaS lead magnets average about a 4% reply rate across the board, and work even in niches once thought impossible, such as AI automation agencies and cybersecurity firms. [00:28, 23:33] [26YGlf4IxQE; Position, line 12]
 - example: With a make.com perceived value magnet, Jay's campaign selling cold email services by cold email went from a 0.5% to almost 3% reply rate, in what he calls arguably the hardest niche there is. [02:46] [26YGlf4IxQE; Last year's method: perceived value magnet, line 27]
 - claim (result): Jay Feldman says: If done right, conversion from app click to booked call beats anything Jay has seen in cold email. [23:33, 24:00] [26YGlf4IxQE; Email sequence, line 151]
+- claim (result): Christian Plascencia says: His agency, Pipeline.tech, claims more than 10 million cold emails sent, over 30,000 positive responses from them, and over $70 million in pipeline value for B2B clients (captions give no currency). [00:00, 18:37] Sells: Pipeline.tech done-for-you outbound (own-offer). [XKXKCbAcsnA; Position, line 11]
 
 ## Offer creation
 
-Sources: 17
+Sources: 18
 
 Links:
 - is shaped by: Buying signals. Disruption in energy and manufacturing is the trigger for the offer. [CdHBkAhQHNc; Step 2: campaign plan, line 60]
@@ -1525,6 +1555,7 @@ Links:
 - shapes: Cold email copy. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
 - shapes: Cold email copy. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
 - link not explained: Cold email copy. [hpp8e7NZsDY]
+- shapes: Cold email copy. A strong offer must back the templates and the principle check. [XKXKCbAcsnA; Position, line 16]
 - shapes: Cold email deliverability. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
 - shapes: Cold email results. A good email and video still fail if the offer is not unique, because there is no reason to reply. [BUG4J-NFA9A; The problem, line 64]
 - shapes: Cold email results. Hormozi says the lead magnet makes or breaks a cold email. [JNs9AKrjT28; Give before you ask, line 79]
@@ -1625,16 +1656,22 @@ Items:
 - example: Leadbird's free trial attracted the wrong customers, and it was hard to agree on the activation point that turns a free user into a paying one. Without a reliable activation point, free work builds pipeline and labour but no extra revenue. [12:46, 13:15] [WJhUygkLl_0; Free offers, line 64]
 - example: The yoga client needs no free classes because her email-to-lead ratio is already strong. If local studios copy her, the market grows more sophisticated and free classes or a sharper angle may be needed. [13:45, 14:09] [WJhUygkLl_0; Free offers, line 68]
 - claim (advice): Nick Abraham says: New businesses should do free work first to get attention, credibility and social proof. For example, a friend starting a staffing firm was told to serve the first couple of doctor clients free, then test paid. [14:35, 15:04] [WJhUygkLl_0; Free offers, line 72]
+- claim (advice): Christian Plascencia says: A strong offer must back the script templates and the check against the principles. [24:17] [XKXKCbAcsnA; Position, line 16]
+- claim (advice): Christian Plascencia says: Where possible, lead cold traffic with a front-end offer, an entry offer that is not the main service, free or low-ticket, to get in the door, build expertise and trust, and sell the main service on the back end. An ad agency can offer a free ad creative, design or campaign; it is not always possible, for example when a private equity firm wants to acquire a company, but he strongly recommends it for more positive replies and interest. [02:06, 02:36, 03:05, 03:33] [XKXKCbAcsnA; 2. Strong front-end offer for cold traffic, line 37]
+- claim (result): Christian Plascencia says: A free front-end offer catches qualified, interested people who need an extra push to talk: prospects check your website, see you are legitimate and raise a hand. Many arrive for the free work but on the call only want the main service and do not care about the free work. [03:33, 17:41, 18:11] [XKXKCbAcsnA; 2. Strong front-end offer for cold traffic, line 45]
+- example: ListKit sells about 100 inboxes, a few hundred emails a day, for about $500 a month as a low-ticket entry offer, then upsells management services at a few thousand dollars a month (service name unclear in captions). [02:36, 03:05] [XKXKCbAcsnA; 2. Strong front-end offer for cold traffic, line 41]
+- claim (advice): Christian Plascencia says: Make the offer solve the recipient's own pain or desire and lead with their situation, not a generic "do you want a cold email campaign?"; the more relevant to the person, the better. For a VP of sales who just hired SDRs and faces a 3 to 6 month ramp, offer a cold email system that gives the team leads at once, with a free trial. [11:29, 11:55, 12:25] [XKXKCbAcsnA; 9. Offer solves a personal pain or desire, line 102]
 
 ## Cold email deliverability
 
-Sources: 15
+Sources: 16
 Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
 
 Links:
 - is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
 - is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
 - is shaped by: Cold email copy. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
+- shapes: Cold email copy. Good copy gets nothing if the email lands in spam. [XKXKCbAcsnA; Position, line 17]
 - shapes: Cold email results. The same offer, copy and targets can get completely different results based only on inbox setup. [JNs9AKrjT28; Deliverability and infrastructure, line 137]
 - is set against: Cold SMS outreach. Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked. [HTAf1pWvUcY; Phone number data, line 72]
 - is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
@@ -1712,6 +1749,67 @@ Items:
 - claim (advice): Nick Abraham says: Apply cheap, scalable micro-optimisations, because stacked together they make a significant difference over time. [24:11, 24:36] [WJhUygkLl_0; Domains and blacklists, line 124]
 - claim (opinion): Nick Abraham says: Small deliverability optimisations matter for agencies with hundreds of clients, and may matter less for one company sending for itself. [25:01] [WJhUygkLl_0; Domains and blacklists, line 125]
 - claim (opinion): Nick Abraham says: The difficulty comes from more competitive inboxes more than worse deliverability, and very high reply rates are still possible. [25:01] [WJhUygkLl_0; Domains and blacklists, line 126]
+- claim (advice): Christian Plascencia says: Check deliverability so emails do not land in spam, because the script is only one factor and good copy gets nothing from spam. Many B2B companies are in spam without knowing it. [24:42] [XKXKCbAcsnA; Position, line 17]
+- claim (advice): Christian Plascencia says: Add spintax to every sentence, because AI spam filters fingerprint the same email sent thousands of times from one IP, which leads to blacklisting, damaged delivery and inboxes, and possible IP reputation harm. Without spintax, genuine replies can stop within a few days. [08:47, 09:14, 09:39, 10:08] [XKXKCbAcsnA; 7. Spintax in every sentence, line 85]
+
+## Market segmentation
+
+Sources: 15
+Also called: niching a campaign
+
+Links:
+- shapes: Cold email copy. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
+- shapes: Cold email copy. Each segment of the market gets its own copy. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 122]
+- shapes: Cold email copy. A narrow segment lets the copy be far more compelling. [WJhUygkLl_0; Segment and strategy, line 77]
+- shapes: Cold email deliverability. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
+- shapes: Cold email deliverability. Being specific about the problem gets more replies, which he links to better deliverability. [JNs9AKrjT28; Lead list and targeting, line 29]
+- shapes: Cold email results. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
+- shapes: Cold email results. He says an email that is not specific gets no replies, so campaigns should run on segments. [J04_XStLzP0; Strategy before scraping, line 41]
+- shapes: Data enrichment. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
+- comes after: Data enrichment. After enrichment, a second AI layer segments the companies further. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 84]
+- includes: Ideal customer profile. The ideal customer profile is one of the segments. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 126]
+- shapes: List building. The segments set how the lead search is split into campaigns. [xmaYkKmE0aM; Step 2: lead list, line 50]
+- shapes: List building. The target of coaches and consultants at $30,000 a month cannot be filtered directly, so the list filters only get as close as they can. [N_HAfuyMlpM; Step 2: lead list, line 56]
+- comes after: List building. Everyone who could be emailed is listed, then segmented. [JV1rc3lbUZ4; Day to day, line 62]
+- comes before: List building. A strategy should justify the list before it is built. [WJhUygkLl_0; Segment and strategy, line 83]
+- link not explained: Pain research. [xmaYkKmE0aM]
+- shapes: Personalization. With one persona and segment per list, the script written for it is enough without AI personalization. [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 112]
+- shapes: Positioning and differentiation. Narrowing who you sell to makes differentiation easier, as said in the chat and agreed by Jason. [Wnwr4UOdpjQ; Differentiation, line 62]
+
+Items:
+- claim (advice): Jayden Leilua says: Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44] [xmaYkKmE0aM; Step 2: lead list, line 44]
+- claim (advice): Jayden Leilua says: Rule: split a market into segments, for example 50,000 leads as 10 segments of 5,000 or 5 of 10,000. [06:08] [xmaYkKmE0aM; Step 2: lead list, line 45]
+- example: Example: manufacturing split into industrial and automotive manufacturing. [06:18] [xmaYkKmE0aM; Step 2: lead list, line 46]
+- claim (result): Christian Bonnier, Daniel says: Daniel says coaches, consultants and agency owners buy, but agency owners hold back on spending on their personal brand [02:40, 02:42, 02:44] [N_HAfuyMlpM; Step 2: lead list, line 54]
+- claim (method): Christian Bonnier, Daniel says: Daniel's main target is coaches and consultants making at least $30,000 a month, but revenue cannot be filtered, so the list gets as close to the target as it can [02:47, 02:48, 02:50, 02:52, 02:53] [N_HAfuyMlpM; Step 2: lead list, line 55]
+- claim (explanation): Christian Bonnier, Daniel says: Daniel says fitness and life coaches mostly do not want his service [03:53, 04:00, 04:02] [N_HAfuyMlpM; Step 2: lead list, line 73]
+- claim (result): Christian Bonnier, Daniel says: Daniel says his most successful clients do business consulting, because they understand YouTube [05:04, 05:06, 05:08] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 79]
+- claim (opinion): Christian Bonnier, Daniel says: Daniel says people in the UK are less eager for his service [05:45, 05:47] [N_HAfuyMlpM; Step 2: lead list, line 85]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: First narrow who you sell to: company type, department within it, and people with a specific problem, because going broad makes differentiation harder and differentiation gets easier once the target is specific. [13:24, 13:28, 13:35, 13:37, 13:42, 14:25] [Wnwr4UOdpjQ; Differentiation, line 59]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Many companies will not narrow their target. [13:51] [Wnwr4UOdpjQ; Differentiation, line 61]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer in the chat says segmentation leads to differentiation, and Jason Oakley agrees. [13:55, 13:59] [Wnwr4UOdpjQ; Differentiation, line 62]
+- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He sees product marketing voices on LinkedIn and startups focusing more on narrowing their target. [14:08, 14:15] [Wnwr4UOdpjQ; Differentiation, line 63]
+- claim (advice): Alan D'Souza and Abhishek says: Start from what is relevant to the outcome you need instead of spray and pray. [00:13:42, 00:13:45, 00:13:49] [EWSGECVxbCc; AI agents sending email, line 113]
+- claim (prediction): Alan D'Souza and Abhishek says: Audience relevance and the right offer will matter far more than mass sending and hoping for replies. [00:15:10, 00:15:16, 00:15:22] [EWSGECVxbCc; What comes next, line 120]
+- claim (prediction): Alan D'Souza and Abhishek says: Spray and pray is over; relevance and offer will be key. [00:15:24, 00:15:26] [EWSGECVxbCc; What comes next, line 121]
+- claim (opinion): Austin Schneider says: He says many people still get campaign targeting wrong. [05:31] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 77]
+- claim (result): Austin Schneider says: Campaigns under 50 recipients get 5.8 percent replies, against 2.1 percent for campaigns over 1,000, a gap he calls almost threefold and credits to relevance, not personalization. [05:31, 05:51] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
+- claim (explanation): Austin Schneider says: He is not saying cold email lists should be only 50 people, but smaller lists usually allow more relevant, more personalized emails. Instead of one email to 10,000 agency CEOs, find narrower angles for specific lists. [05:51, 06:15] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 81]
+- claim (explanation): Austin Schneider says: More specific campaigns lead to more replies, which lifts deliverability and booked calls. [06:15, 06:36] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
+- claim (method): Taylor Haren says: A second AI layer segments scraped companies further, for example multi-location medical practice or 20 years in business, with a confidence score for each finding. Its purpose is to narrow to the ideal customer before any outreach [07:48, 08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 84]
+- claim (advice): Jayden Leilua says: The total addressable market is everyone in the market you could email. Split it into lists with different copy, since SaaS copy will not work on staffing firms: the market is an ocean, and each fish needs its own bait. One email to everyone gets ignored and burns the infrastructure. [00:15:49, 00:16:19, 00:16:48] [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 121]
+- claim (advice): Jayden Leilua says: Before sending, decide who receives the email, what they want and what they gain. [00:16:48] [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 125]
+- claim (explanation): Matt Lucero says: A segment is a specific sub-type within the ICP, such as injection mold plastics makers or furniture makers within manufacturers. Dentists and cardiologists are both medical people, but neither identifies with the other's label. [03:21, 03:46] [J04_XStLzP0; Terms, line 26]
+- claim (advice): Matt Lucero says: The more specific the wording and the types of people within the ICP, the better, so ideally build lists at segment level and probably run campaigns on segments, where language and targeting can be most specific. His agency never scrapes everyone and sends one blanket email, since an email that is not specific gets no replies. [04:12, 04:51, 07:37] [J04_XStLzP0; Terms, line 35]
+- claim (method): Tim Yakubson says: List everyone in the client's market who could be emailed, then segment them. [00:10:33] [JV1rc3lbUZ4; Day to day, line 62]
+- example: The example campaign targets executives at oil and gas energy companies, with leads grouped by region. The key hubs are the US, Canada, Norway, UK, Brazil and Australia, and the Middle East is excluded because of current events. [01:06, 02:24] [CdHBkAhQHNc; Step 2: campaign plan, line 39]
+- example: The demo targets UK custom cloud and software engineering consultancies, with a size sweet spot of 20 to 500 staff. The reasons are heavy reliance on referrals, nobody owning outbound or the pipeline number, founder-led selling and attention going to client delivery over sales. [04:23, 04:37] [rAnJtbvq6xo; The demo brief, line 44]
+- claim (method): Richard Illingworth says: Hormozi targets one very narrow avatar at a time instead of "business owners" or "marketing managers". Examples: only hedge fund managers who manage over $1 billion, or only "Golfer Power" (name not checked) retail store owners with over $3 million in sales. [00:29, 00:58] [JNs9AKrjT28; Lead list and targeting, line 21]
+- claim (result): Nick Abraham says: Niche offers to rarely targeted industries and roles still get excellent reply rates, even with direct copy. For example, a client selling yoga to local businesses as an HR benefit faces no competing cold email, and basic unpersonalised copy for it far outperforms an SEO agency offering a free quarter. [05:05, 05:31, 05:58, 06:25] [WJhUygkLl_0; What has got harder, line 34]
+- claim (advice): Nick Abraham says: A list pulled with Apollo's native filters for a broad group is no longer enough. Pick a micro segment such as SEO agencies: a narrow segment lets the copy be far more compelling and is the biggest edge now. [27:24, 27:53] [WJhUygkLl_0; Segment and strategy, line 76]
+- claim (advice): Nick Abraham says: Ask the client why they want a segment: a favourite, or something unique they do for it. A segment can rest on things such as a case study, depending on what the client has. One chosen for no reason gets average results, about a 1% reply rate with 5% to 6% of replies interested. [30:10, 30:40] [WJhUygkLl_0; Segment and strategy, line 78]
+- claim (advice): Nick Abraham says: The best segment is where the problem you solve is most relevant and painful. For lead gen, for example, narrow from all businesses to small ones with no acquisition channel, then to services with higher lifetime value. [31:11, 31:41, 32:04] [WJhUygkLl_0; Segment and strategy, line 81]
+- claim (advice): Christian Plascencia says: Write as if one-to-one and do not mix industries or personas in a lead list; tailor to industry segment and job title so the prospect feels understood, unless the offer has the same message for every industry or persona. Apart from the offer, relevance is the key and without it the email reads as spam, as when pitching marketing to CFOs, who have some say but do not directly decide. [04:03, 04:30, 04:59] [XKXKCbAcsnA; 3. Tailor to industry segment and job title, line 49]
 
 ## Sending infrastructure
 
@@ -1943,63 +2041,6 @@ Items:
 - claim (method): Matt Lucero says: To set up AI qualification in Clay, open tools, choose "use AI" and describe the task in plain words, such as true if the company is B2B and false if not. The meta prompter expands a lazy prompt into a detailed one with role, true or false output, instructions and evidence, and sets up the output fields. A configure button allows more detail, and typing a slash inserts data from another column (the company domain was already inserted). [13:14, 13:43, 14:05, 15:33, 16:02, 16:31, 17:00] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 103]
 - example: The AI output adds a B2B checkbox, with reasoning in the response field. One lead qualified because its homepage copy was clearly aimed at businesses; a consumer sunscreen online shop was rejected, which he checked on its website. [18:15, 18:44] [jEkDgA8hPmo; Step 2: qualify with AI, line 123]
 - claim (opinion): Matt Lucero says: The web agent is pretty good with the right model, good prompts and best practices, but not perfect. [18:44, 19:14] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 126]
-
-## Market segmentation
-
-Sources: 14
-Also called: niching a campaign
-
-Links:
-- shapes: Cold email copy. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
-- shapes: Cold email copy. Each segment of the market gets its own copy. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 122]
-- shapes: Cold email copy. A narrow segment lets the copy be far more compelling. [WJhUygkLl_0; Segment and strategy, line 77]
-- shapes: Cold email deliverability. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
-- shapes: Cold email deliverability. Being specific about the problem gets more replies, which he links to better deliverability. [JNs9AKrjT28; Lead list and targeting, line 29]
-- shapes: Cold email results. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
-- shapes: Cold email results. He says an email that is not specific gets no replies, so campaigns should run on segments. [J04_XStLzP0; Strategy before scraping, line 41]
-- shapes: Data enrichment. Provider fill rates differ by region or industry segment. [F1U-YNM3zoA; Contacting: coverage, line 111]
-- comes after: Data enrichment. After enrichment, a second AI layer segments the companies further. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 84]
-- includes: Ideal customer profile. The ideal customer profile is one of the segments. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 126]
-- shapes: List building. The segments set how the lead search is split into campaigns. [xmaYkKmE0aM; Step 2: lead list, line 50]
-- shapes: List building. The target of coaches and consultants at $30,000 a month cannot be filtered directly, so the list filters only get as close as they can. [N_HAfuyMlpM; Step 2: lead list, line 56]
-- comes after: List building. Everyone who could be emailed is listed, then segmented. [JV1rc3lbUZ4; Day to day, line 62]
-- comes before: List building. A strategy should justify the list before it is built. [WJhUygkLl_0; Segment and strategy, line 83]
-- link not explained: Pain research. [xmaYkKmE0aM]
-- shapes: Positioning and differentiation. Narrowing who you sell to makes differentiation easier, as said in the chat and agreed by Jason. [Wnwr4UOdpjQ; Differentiation, line 62]
-
-Items:
-- claim (advice): Jayden Leilua says: Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44] [xmaYkKmE0aM; Step 2: lead list, line 44]
-- claim (advice): Jayden Leilua says: Rule: split a market into segments, for example 50,000 leads as 10 segments of 5,000 or 5 of 10,000. [06:08] [xmaYkKmE0aM; Step 2: lead list, line 45]
-- example: Example: manufacturing split into industrial and automotive manufacturing. [06:18] [xmaYkKmE0aM; Step 2: lead list, line 46]
-- claim (result): Christian Bonnier, Daniel says: Daniel says coaches, consultants and agency owners buy, but agency owners hold back on spending on their personal brand [02:40, 02:42, 02:44] [N_HAfuyMlpM; Step 2: lead list, line 54]
-- claim (method): Christian Bonnier, Daniel says: Daniel's main target is coaches and consultants making at least $30,000 a month, but revenue cannot be filtered, so the list gets as close to the target as it can [02:47, 02:48, 02:50, 02:52, 02:53] [N_HAfuyMlpM; Step 2: lead list, line 55]
-- claim (explanation): Christian Bonnier, Daniel says: Daniel says fitness and life coaches mostly do not want his service [03:53, 04:00, 04:02] [N_HAfuyMlpM; Step 2: lead list, line 73]
-- claim (result): Christian Bonnier, Daniel says: Daniel says his most successful clients do business consulting, because they understand YouTube [05:04, 05:06, 05:08] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 79]
-- claim (opinion): Christian Bonnier, Daniel says: Daniel says people in the UK are less eager for his service [05:45, 05:47] [N_HAfuyMlpM; Step 2: lead list, line 85]
-- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: First narrow who you sell to: company type, department within it, and people with a specific problem, because going broad makes differentiation harder and differentiation gets easier once the target is specific. [13:24, 13:28, 13:35, 13:37, 13:42, 14:25] [Wnwr4UOdpjQ; Differentiation, line 59]
-- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Many companies will not narrow their target. [13:51] [Wnwr4UOdpjQ; Differentiation, line 61]
-- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: A viewer in the chat says segmentation leads to differentiation, and Jason Oakley agrees. [13:55, 13:59] [Wnwr4UOdpjQ; Differentiation, line 62]
-- claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He sees product marketing voices on LinkedIn and startups focusing more on narrowing their target. [14:08, 14:15] [Wnwr4UOdpjQ; Differentiation, line 63]
-- claim (advice): Alan D'Souza and Abhishek says: Start from what is relevant to the outcome you need instead of spray and pray. [00:13:42, 00:13:45, 00:13:49] [EWSGECVxbCc; AI agents sending email, line 113]
-- claim (prediction): Alan D'Souza and Abhishek says: Audience relevance and the right offer will matter far more than mass sending and hoping for replies. [00:15:10, 00:15:16, 00:15:22] [EWSGECVxbCc; What comes next, line 120]
-- claim (prediction): Alan D'Souza and Abhishek says: Spray and pray is over; relevance and offer will be key. [00:15:24, 00:15:26] [EWSGECVxbCc; What comes next, line 121]
-- claim (opinion): Austin Schneider says: He says many people still get campaign targeting wrong. [05:31] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 77]
-- claim (result): Austin Schneider says: Campaigns under 50 recipients get 5.8 percent replies, against 2.1 percent for campaigns over 1,000, a gap he calls almost threefold and credits to relevance, not personalization. [05:31, 05:51] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
-- claim (explanation): Austin Schneider says: He is not saying cold email lists should be only 50 people, but smaller lists usually allow more relevant, more personalized emails. Instead of one email to 10,000 agency CEOs, find narrower angles for specific lists. [05:51, 06:15] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 81]
-- claim (explanation): Austin Schneider says: More specific campaigns lead to more replies, which lifts deliverability and booked calls. [06:15, 06:36] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
-- claim (method): Taylor Haren says: A second AI layer segments scraped companies further, for example multi-location medical practice or 20 years in business, with a confidence score for each finding. Its purpose is to narrow to the ideal customer before any outreach [07:48, 08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 84]
-- claim (advice): Jayden Leilua says: The total addressable market is everyone in the market you could email. Split it into lists with different copy, since SaaS copy will not work on staffing firms: the market is an ocean, and each fish needs its own bait. One email to everyone gets ignored and burns the infrastructure. [00:15:49, 00:16:19, 00:16:48] [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 121]
-- claim (advice): Jayden Leilua says: Before sending, decide who receives the email, what they want and what they gain. [00:16:48] [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 125]
-- claim (explanation): Matt Lucero says: A segment is a specific sub-type within the ICP, such as injection mold plastics makers or furniture makers within manufacturers. Dentists and cardiologists are both medical people, but neither identifies with the other's label. [03:21, 03:46] [J04_XStLzP0; Terms, line 26]
-- claim (advice): Matt Lucero says: The more specific the wording and the types of people within the ICP, the better, so ideally build lists at segment level and probably run campaigns on segments, where language and targeting can be most specific. His agency never scrapes everyone and sends one blanket email, since an email that is not specific gets no replies. [04:12, 04:51, 07:37] [J04_XStLzP0; Terms, line 35]
-- claim (method): Tim Yakubson says: List everyone in the client's market who could be emailed, then segment them. [00:10:33] [JV1rc3lbUZ4; Day to day, line 62]
-- example: The example campaign targets executives at oil and gas energy companies, with leads grouped by region. The key hubs are the US, Canada, Norway, UK, Brazil and Australia, and the Middle East is excluded because of current events. [01:06, 02:24] [CdHBkAhQHNc; Step 2: campaign plan, line 39]
-- example: The demo targets UK custom cloud and software engineering consultancies, with a size sweet spot of 20 to 500 staff. The reasons are heavy reliance on referrals, nobody owning outbound or the pipeline number, founder-led selling and attention going to client delivery over sales. [04:23, 04:37] [rAnJtbvq6xo; The demo brief, line 44]
-- claim (method): Richard Illingworth says: Hormozi targets one very narrow avatar at a time instead of "business owners" or "marketing managers". Examples: only hedge fund managers who manage over $1 billion, or only "Golfer Power" (name not checked) retail store owners with over $3 million in sales. [00:29, 00:58] [JNs9AKrjT28; Lead list and targeting, line 21]
-- claim (result): Nick Abraham says: Niche offers to rarely targeted industries and roles still get excellent reply rates, even with direct copy. For example, a client selling yoga to local businesses as an HR benefit faces no competing cold email, and basic unpersonalised copy for it far outperforms an SEO agency offering a free quarter. [05:05, 05:31, 05:58, 06:25] [WJhUygkLl_0; What has got harder, line 34]
-- claim (advice): Nick Abraham says: A list pulled with Apollo's native filters for a broad group is no longer enough. Pick a micro segment such as SEO agencies: a narrow segment lets the copy be far more compelling and is the biggest edge now. [27:24, 27:53] [WJhUygkLl_0; Segment and strategy, line 76]
-- claim (advice): Nick Abraham says: Ask the client why they want a segment: a favourite, or something unique they do for it. A segment can rest on things such as a case study, depending on what the client has. One chosen for no reason gets average results, about a 1% reply rate with 5% to 6% of replies interested. [30:10, 30:40] [WJhUygkLl_0; Segment and strategy, line 78]
-- claim (advice): Nick Abraham says: The best segment is where the problem you solve is most relevant and painful. For lead gen, for example, narrow from all businesses to small ones with no acquisition channel, then to services with higher lifetime value. [31:11, 31:41, 32:04] [WJhUygkLl_0; Segment and strategy, line 81]
 
 ## Workflow automation
 
@@ -4772,6 +4813,7 @@ Items:
 - Vo9VUnzYqpw: How I Get Unlimited Leads Using Claude Code (For Cold Email), Taylor Haren. https://www.youtube.com/watch?v=Vo9VUnzYqpw
 - WJhUygkLl_0: After Working With 1,000+ Clients, This Is How to Run Cold Email in 2027 / W/ Nick Abraham, Nick Abraham. https://www.youtube.com/watch?v=WJhUygkLl_0
 - Wnwr4UOdpjQ: What Great B2B Product Marketing Looks Like: Positioning, Launches & Metrics, Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland. https://www.youtube.com/watch?v=Wnwr4UOdpjQ
+- XKXKCbAcsnA: I Sent 10,000,000 Cold Emails. These Scripts Got The Best Results, Christian Plascencia. https://www.youtube.com/watch?v=XKXKCbAcsnA
 - b5cY2WkqlXs: Build Your Self-Driving GTM Engine, Auré and an unnamed Cargo host. https://www.youtube.com/watch?v=b5cY2WkqlXs
 - dWLu_pxswo8: How to Become a GTM Engineer in 2026 (Even With No Experience), Hlib Storchak. https://www.youtube.com/watch?v=dWLu_pxswo8
 - dvSdi86fa9A: GTM Engineering Is About to Change Forever (and nobody even realizes), Jai Toor. https://www.youtube.com/watch?v=dvSdi86fa9A

@@ -1035,6 +1035,24 @@
      "where": "Side topics, line 178"
     }
    }
+  },
+  "XKXKCbAcsnA": {
+   "title": "I Sent 10,000,000 Cold Emails. These Scripts Got The Best Results",
+   "speaker": "Christian Plascencia",
+   "file": "Work/condensed/i-sent-10-000-000-cold-emails-these.md",
+   "link": "https://www.youtube.com/watch?v=XKXKCbAcsnA",
+   "interests": {
+    "Pipeline.tech done-for-you outbound": {
+     "kind": "own-offer",
+     "seen_in": "XKXKCbAcsnA",
+     "where": "Side topics, line 179"
+    },
+    "GTM Elites": {
+     "kind": "own-offer",
+     "seen_in": "XKXKCbAcsnA",
+     "where": "Side topics, line 180"
+    }
+   }
   }
  },
  "topics": {
@@ -1606,6 +1624,15 @@
      "quote": "Claim: conversion from app click to booked call beats anything he has seen in cold email, if done right. [23:33, 24:00]",
      "where": "Email sequence, line 151",
      "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Pipeline.tech done-for-you outbound",
+     "text": "His agency, Pipeline.tech, claims more than 10 million cold emails sent, over 30,000 positive responses from them, and over $70 million in pipeline value for B2B clients (captions give no currency). [00:00, 18:37]",
+     "quote": "Record claimed: more than 10 million cold emails sent at his agency, Pipeline.tech. [00:00]",
+     "where": "Position, line 11",
+     "source": "XKXKCbAcsnA"
     }
    ],
    "related": {
@@ -1834,7 +1861,8 @@
     "KBOk_ePE9Fk",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "26YGlf4IxQE"
+    "26YGlf4IxQE",
+    "XKXKCbAcsnA"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -4431,6 +4459,24 @@
      "quote": "Abraham: he puts the difficulty down to more competitive inboxes more than worse deliverability, and says very high reply rates are still possible. [25:01]",
      "where": "Domains and blacklists, line 126",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Check deliverability so emails do not land in spam, because the script is only one factor and good copy gets nothing from spam. Many B2B companies are in spam without knowing it. [24:42]",
+     "quote": "Script is only one factor; an email that lands in spam gets nothing from good copy. [24:42]",
+     "where": "Position, line 17",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Add spintax to every sentence, because AI spam filters fingerprint the same email sent thousands of times from one IP, which leads to blacklisting, damaged delivery and inboxes, and possible IP reputation harm. Without spintax, genuine replies can stop within a few days. [08:47, 09:14, 09:39, 10:08]",
+     "quote": "Add spintax to every sentence for deliverability. [08:47]",
+     "where": "7. Spintax in every sentence, line 85",
+     "source": "XKXKCbAcsnA"
     }
    ],
    "related": {
@@ -4584,6 +4630,15 @@
       "reason": "He claims the short format helps keep emails out of spam.",
       "quote": "Claim: the short format helps keep emails out of spam. [01:39]",
       "where": "What the email should do, line 33"
+     },
+     {
+      "source": "XKXKCbAcsnA",
+      "type": "shapes",
+      "from": "cold email deliverability",
+      "to": "cold email copy",
+      "reason": "Good copy gets nothing if the email lands in spam.",
+      "quote": "Script is only one factor; an email that lands in spam gets nothing from good copy. [24:42]",
+      "where": "Position, line 17"
      }
     ],
     "market segmentation": [
@@ -4717,7 +4772,8 @@
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "XKXKCbAcsnA"
    ]
   },
   "email warm up": {
@@ -8104,6 +8160,15 @@
      "quote": "Abraham: the best segment is where the problem you solve is most relevant and painful. [31:11, 32:04]",
      "where": "Segment and strategy, line 81",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Write as if one-to-one and do not mix industries or personas in a lead list; tailor to industry segment and job title so the prospect feels understood, unless the offer has the same message for every industry or persona. Apart from the offer, relevance is the key and without it the email reads as spam, as when pitching marketing to CFOs, who have some say but do not directly decide. [04:03, 04:30, 04:59]",
+     "quote": "Write as if the email were one-to-one. [04:03]",
+     "where": "3. Tailor to industry segment and job title, line 49",
+     "source": "XKXKCbAcsnA"
     }
    ],
    "related": {
@@ -8266,6 +8331,17 @@
       "quote": "The ideal customer profile is one of these segments. [00:16:48, 00:17:12]",
       "where": "Part 2: list building (manual, Apollo to Clay), line 126"
      }
+    ],
+    "personalization": [
+     {
+      "source": "XKXKCbAcsnA",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "personalization",
+      "reason": "With one persona and segment per list, the script written for it is enough without AI personalization.",
+      "quote": "With one persona and one segment per list, the script written for it is enough: the list becomes the message. [13:23]",
+      "where": "10. AI personalization only where it makes sense, line 112"
+     }
     ]
    },
    "sources": [
@@ -8282,7 +8358,8 @@
     "CdHBkAhQHNc",
     "rAnJtbvq6xo",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "XKXKCbAcsnA"
    ]
   },
   "ai assistants in outbound": {
@@ -12656,6 +12733,188 @@
      "quote": "Rule: the app is only half; how you present it is everything. [22:47]",
      "where": "Email sequence, line 143",
      "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The five script frameworks he gives are the ones he says performed best across those cold emails. [00:00, 14:48]",
+     "quote": "The five frameworks are the ones he says performed best across those emails. [00:00, 14:48]",
+     "where": "Position, line 19",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Write the script from one of the five frameworks, then audit it against the ten principles and adjust. Copying a template is not enough because you need to understand why it works, and his best scripts meet at least 8 of the 10 principles. [00:21, 00:43, 14:48]",
+     "quote": "Copying a template is not enough; you need to understand why it works. [00:21]",
+     "where": "Position, line 14",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep cold emails under 65 words, and under 45 or even 35 is better, because busy prospects read short emails and read emails get more replies. Long emails that still get positive replies are outliers, usually full of fluff, while a short one forces the point, relevance and value. [00:43, 01:12, 01:38]",
+     "quote": "Keep the email under 65 words. [00:43, 01:12]",
+     "where": "1. Under 65 words, line 30",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Write casually, like one human texting a friend or co-worker, because formal or marketing language shows the email is automated and not genuine. Use a 5th to 6th grade reading level with no complex words such as \"orthogonal\", understandable within five seconds, since a confused prospect says no. [05:27, 05:56, 06:23]",
+     "quote": "Write like a text to a friend or co-worker. [05:27]",
+     "where": "4. Casual, easy to read, line 57",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use a short, direct, curious subject line relevant to the email topic, such as \"outbound\", \"outbound question\", \"[company] outbound\" or \"outbound [first name]?\" for outbound services, or the topic plus a question mark, such as \"marketing?\", for another service or SaaS; lowercase looks like a co-worker or friend and captures attention better in his experience. It is probably the least important part, so just do not butcher it with 5 to 10 words, emojis, many numbers or spam words such as \"free\", and do not overthink it. [06:23, 06:52, 07:21]",
+     "quote": "Make it relevant to the email topic. [06:23]",
+     "where": "5. Subject line of 1 to 3 lowercase words, line 65",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Put a pattern disrupt in the preview text, such as a relevant pain point or trigger, because the subject line gets attention but the preview gets the open. The intended path is subject, preview, open, body builds trust, then the CTA gets the reply. [07:51, 08:19, 08:47]",
+     "quote": "The subject line gets attention, but the preview text gets the open. [07:51]",
+     "where": "6. Pattern disrupt in the preview text, line 77",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He often puts the free offer in the first line (\"I create X for free\" or \"want X for free?\"), can follow with a case study of a similar company's result from the free trial, and ends with a quick CTA asking if they want the same result. [08:19, 08:47]",
+     "quote": "He often puts the free offer in the first line: \"I create X for free\" or \"want X for free?\". [08:19]",
+     "where": "6. Pattern disrupt in the preview text, line 79",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep testing new copy over time: at client volumes of sometimes 100,000 to 500,000 emails a month, a sudden reply drop that looks like an inbox fault is typically copy fatigue. AI filters can detect similar email frameworks even with spintax. [09:39, 10:08]",
+     "quote": "Keep testing new copy over time. [09:39]",
+     "where": "Actions and next steps, line 24",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use social proof only if it is hyper-specific to the recipient's industry, such as a car manufacturing case study for car manufacturers, not a software one; it is far weaker than before because many senders cite doubtful case studies. Irrelevant proof can hurt by adding words and showing no research, and in some of his sends emails without social proof beat emails with strong proof. [10:08, 10:34, 11:02, 11:29]",
+     "quote": "Social proof is far weaker than before because many senders cite doubtful case studies. [10:08, 10:34]",
+     "where": "8. Social proof from a matching industry, line 94",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Lead magnet plus case study framework: \"[first name], made a [lead magnet] for [company] on how we got [client] [result] in [time frame]; may I send it?\", used when you have a strong, recognizable case study or a lead magnet tied to one. Lead with proof and a free asset (the \"playbook\" is really the case study), not a pitch, and pitch the meeting only after the asset is shared and trust exists. [15:17, 15:47, 16:45]",
+     "quote": "Template: [first name], made a [lead magnet] for [company] on how we got [client] [result] in [time frame]; may I send it? [15:17]",
+     "where": "Framework 1: lead magnet plus case study, line 121",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A script that was working very well offered a TikTok Shop playbook made for the prospect's company, showing a client going from zero to 200k a month on TikTok Shop in 90 days, amplified by influencers featuring the products fully on commission. The variables can be swapped, and TikTok Shop sellers can use this script. [15:47, 16:15, 16:45]",
+     "quote": "Example offer: a TikTok Shop playbook made for the prospect's company. [15:47, 16:15]",
+     "where": "Framework 1: lead magnet plus case study, line 125",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "One-line free offer framework: \"[first name], interested in a free [work or offer] for [company]?\" with an optional P.S. of social proof is one of the best performing emails he has sent, extremely short and carried by a no-brainer offer. It works if you can make such a front-end offer, has worked for three years across many clients, and he expects it to keep working. [16:45, 17:14, 18:11, 18:37]",
+     "quote": "Template: [first name], interested in a free [work or offer] for [company]? [16:45, 17:14]",
+     "where": "Framework 2: one-line free offer, line 133",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "One-line free offer examples: a free cold email campaign targeting the company's entire market, with proof that a named company was helped to book 100 meetings in 90 days, or a free cold email campaign to 10,000 \"RIC\" prospects (name not checked) for Acme Corp. [17:14, 17:41, 18:11]",
+     "quote": "Example: a free cold email campaign targeting the company's entire market. [17:14]",
+     "where": "Framework 2: one-line free offer, line 136",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Direct offer plus guarantee framework: \"[first name], want [dream result] for [company] in [time frame]?\" then asking since our [mechanism] comes with a promise of [result or risk reversal], open to it? Use it when offer and guarantee are strong enough to need no front-end offer or free trial; a good time frame and attractive guarantee make it work, and the risk reversal gives the prospect far more upside than downside. [19:32, 20:01, 20:31]",
+     "quote": "Template: [first name], want [dream result] for [company] in [time frame]? [19:32]",
+     "where": "Framework 3: direct offer plus guarantee, line 145",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Guarantee example: 1 million views in 30 days, guaranteed by influencer campaigns, with a fallback if the guarantee is missed (garbled in captions), then asking if it is worth a conversation. This offer has worked really well for TikTok Shop, TikTok or Instagram. [20:01]",
+     "quote": "Example: 1 million views in 30 days, guaranteed by influencer campaigns. [20:01]",
+     "where": "Framework 3: direct offer plus guarantee, line 148",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Pain point plus solution framework: \"[first name], [question on a real pain]?\" then with our [solution], [problems] get fixed and you reach [end result]; worth a look?, with an optional P.S. of social proof. Use it with a strong, unique pain point that resonates with the market, and avoid overplayed generic pains such as \"struggling with pipeline?\", which almost anyone would say yes to. [20:58, 21:26]",
+     "quote": "Template: [first name], [question on a real pain]? [20:58]",
+     "where": "Framework 4: pain point plus solution, line 155",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "An email offering Meta smart glasses for roofers, synced to a CRM sold on the back end, opened by asking Tyler how crews handle roofing with a phone in one hand and a clipboard in the other (captions say \"roofing expenses\"), pitched hands-free photos, checklists and damage records while staying on the roof, and used an offer to share how the glasses work as its CTA. It did very well because it named a pain the prospect may not have seen as one, with a unique solution. [21:26, 21:54, 22:23]",
+     "quote": "Example offer: Meta smart glasses for roofers, synced to a CRM sold on the back end. [21:26, 21:54]",
+     "where": "Framework 4: pain point plus solution, line 160",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Relevant touch point plus observed issue framework: \"[first name], [relevant touch point]; noticed [specific issue]; interested in a quick fix?\" needs more research and good data to scrape unusual signals of a weakness. It is best with a predictable, scrapable signal you can solve, ideally with a front-end offer, and is very strong when executed properly. [22:51, 23:19, 23:48, 24:17]",
+     "quote": "Template: [first name], [relevant touch point]; noticed [specific issue]; interested in a quick fix? [22:51]",
+     "where": "Framework 5: relevant touch point plus observed issue, line 167",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Observed issue signal: a site that took seven seconds to load, fixed with a quick audit. [22:51, 23:19]",
+     "quote": "Example signal: a site that took seven seconds to load, fixed with a quick audit. [22:51, 23:19]",
+     "where": "Framework 5: relevant touch point plus observed issue, line 169",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Observed issue signal: no demo video on the website, with the email claiming a demo video lifts signup conversion by 50% and using as its CTA a question on whether they want to see how their own demo video could look. [23:19, 23:48]",
+     "quote": "Example signal: no demo video on the website. [23:19]",
+     "where": "Framework 5: relevant touch point plus observed issue, line 170",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Touch point example: signed up to their list last week, got no welcome email, and offer a free welcome flow build, adding proof that you raised another brand's email revenue. [23:48]",
+     "quote": "Example: signed up to their list last week, got no welcome email, offers a free welcome flow build. [23:48]",
+     "where": "Framework 5: relevant touch point plus observed issue, line 173",
+     "source": "XKXKCbAcsnA"
     }
    ],
    "related": {
@@ -12742,6 +13001,15 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "XKXKCbAcsnA",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "A strong offer must back the templates and the principle check.",
+      "quote": "A strong offer must back the templates and the principle check. [24:17]",
+      "where": "Position, line 16"
      }
     ],
     "offer testing": [
@@ -12938,6 +13206,15 @@
       "reason": "He claims the short format helps keep emails out of spam.",
       "quote": "Claim: the short format helps keep emails out of spam. [01:39]",
       "where": "What the email should do, line 33"
+     },
+     {
+      "source": "XKXKCbAcsnA",
+      "type": "shapes",
+      "from": "cold email deliverability",
+      "to": "cold email copy",
+      "reason": "Good copy gets nothing if the email lands in spam.",
+      "quote": "Script is only one factor; an email that lands in spam gets nothing from good copy. [24:42]",
+      "where": "Position, line 17"
      }
     ],
     "ideal customer profile": [
@@ -13062,7 +13339,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
-    "26YGlf4IxQE"
+    "26YGlf4IxQE",
+    "XKXKCbAcsnA"
    ]
   },
   "offer creation": {
@@ -13815,6 +14093,50 @@
      "quote": "Abraham: new businesses should do free work first to get attention, credibility and social proof. [14:35, 15:04]",
      "where": "Free offers, line 72",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A strong offer must back the script templates and the check against the principles. [24:17]",
+     "quote": "A strong offer must back the templates and the principle check. [24:17]",
+     "where": "Position, line 16",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Where possible, lead cold traffic with a front-end offer, an entry offer that is not the main service, free or low-ticket, to get in the door, build expertise and trust, and sell the main service on the back end. An ad agency can offer a free ad creative, design or campaign; it is not always possible, for example when a private equity firm wants to acquire a company, but he strongly recommends it for more positive replies and interest. [02:06, 02:36, 03:05, 03:33]",
+     "quote": "A front-end offer is an entry offer, not the main service, that gets you in the door. [02:06]",
+     "where": "2. Strong front-end offer for cold traffic, line 37",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "A free front-end offer catches qualified, interested people who need an extra push to talk: prospects check your website, see you are legitimate and raise a hand. Many arrive for the free work but on the call only want the main service and do not care about the free work. [03:33, 17:41, 18:11]",
+     "quote": "Some prospects arrive for the front-end offer, then on the call only want the main service. [03:33]",
+     "where": "2. Strong front-end offer for cold traffic, line 45",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "ListKit sells about 100 inboxes, a few hundred emails a day, for about $500 a month as a low-ticket entry offer, then upsells management services at a few thousand dollars a month (service name unclear in captions). [02:36, 03:05]",
+     "quote": "Example: ListKit sells about 100 inboxes, a few hundred emails a day, for about $500 a month. [02:36]",
+     "where": "2. Strong front-end offer for cold traffic, line 41",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Make the offer solve the recipient's own pain or desire and lead with their situation, not a generic \"do you want a cold email campaign?\"; the more relevant to the person, the better. For a VP of sales who just hired SDRs and faces a 3 to 6 month ramp, offer a cold email system that gives the team leads at once, with a free trial. [11:29, 11:55, 12:25]",
+     "quote": "Offer something that addresses the recipient's own role and situation. [11:29]",
+     "where": "9. Offer solves a personal pain or desire, line 102",
+     "source": "XKXKCbAcsnA"
     }
    ],
    "related": {
@@ -13921,6 +14243,15 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "XKXKCbAcsnA",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "A strong offer must back the templates and the principle check.",
+      "quote": "A strong offer must back the templates and the principle check. [24:17]",
+      "where": "Position, line 16"
      }
     ],
     "cold email deliverability": [
@@ -14047,7 +14378,8 @@
     "i_c2163FBtU",
     "KBOk_ePE9Fk",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "XKXKCbAcsnA"
    ]
   },
   "choosing an ai model for writing": {
@@ -15117,6 +15449,33 @@
      "quote": "The video description carries his Instantly referral link and discount code. [06:03]",
      "where": "Side topics, line 178",
      "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Pipeline.tech done-for-you outbound",
+     "text": "He sells done-for-you outbound, his own company's service, through a booked call. [18:37]",
+     "quote": "Sells done-for-you outbound through a booked call (his own company's service). [18:37]",
+     "where": "Side topics, line 179",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "GTM Elites",
+     "text": "He sells access to his community, GTM Elites, which includes over 17 hours of course content, copyable Claude Code, Clay and n8n workflows, and three weekly Q&A calls with him and two senior Pipeline.tech executives, and has over 100 GTM professionals. [19:03, 19:32]",
+     "quote": "Sells access to his community, GTM Elites (his own product). [19:03]",
+     "where": "Side topics, line 180",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "The exact cold email templates are offered at a link below his video. [15:17]",
+     "quote": "The exact templates are offered at a link below the video. [15:17]",
+     "where": "Side topics, line 185",
+     "source": "XKXKCbAcsnA"
     }
    ],
    "related": {},
@@ -15158,7 +15517,8 @@
     "WJhUygkLl_0",
     "CFchTAjnMSQ",
     "jEkDgA8hPmo",
-    "26YGlf4IxQE"
+    "26YGlf4IxQE",
+    "XKXKCbAcsnA"
    ]
   },
   "personalization": {
@@ -15735,6 +16095,24 @@
      "quote": "It weakened as the market learned to spot AI-written personalisation and sequences, and delete them. [03:15, 03:24]",
      "where": "Last year's method: perceived value magnet, line 29",
      "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "AI personalization is hugely overhyped and mostly useless: about 90% of his campaigns have none, his best campaign ever had zero, and with one persona and segment per list the list becomes the message. Mentioning a recent LinkedIn post or praising who they sell to is useless, and in 2026 prospects know such lines are AI, not handwritten. [12:55, 13:23, 13:52, 14:20]",
+     "quote": "AI personalization is hugely overhyped and mostly useless. [12:55]",
+     "where": "10. AI personalization only where it makes sense, line 109",
+     "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "When AI personalization is used, it should amplify the offer, for example AI writing campaign ideas for the prospect's company so they can picture what they would get. [13:23, 13:52]",
+     "quote": "When used, it should amplify the offer. [13:23]",
+     "where": "10. AI personalization only where it makes sense, line 113",
+     "source": "XKXKCbAcsnA"
     }
    ],
    "related": {
@@ -15937,6 +16315,17 @@
       "quote": "A signal can trigger outreach or serve as personalisation. [32:21, 32:50]",
       "where": "Step 5: signals, line 186"
      }
+    ],
+    "market segmentation": [
+     {
+      "source": "XKXKCbAcsnA",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "personalization",
+      "reason": "With one persona and segment per list, the script written for it is enough without AI personalization.",
+      "quote": "With one persona and one segment per list, the script written for it is enough: the list becomes the message. [13:23]",
+      "where": "10. AI personalization only where it makes sense, line 112"
+     }
     ]
    },
    "sources": [
@@ -15961,7 +16350,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
-    "26YGlf4IxQE"
+    "26YGlf4IxQE",
+    "XKXKCbAcsnA"
    ]
   },
   "automated experimentation": {
