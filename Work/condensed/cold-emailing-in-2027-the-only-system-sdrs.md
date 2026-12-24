@@ -36,7 +36,7 @@ None yet.
 | Expected meetings per week | 1.2 | 2.75 | [03:59, 04:28] |
 
 - He calls the extra volume 20 more emails a day. [03:59]
-- He puts the gain at something like 150 to 250 percent (wording unclear). [04:56]
+- He puts the gain at something like 150 to 250 percent (wording unclear). (number not checked) [04:56]
 - The gains are too small to notice day to day or week to week. [04:28]
 - Replies are the key input to booking meetings by email, as answer rate is for calls. [05:24]
 - Write the language and tone to trigger a reply, especially to the meeting request. [05:46]
@@ -242,7 +242,7 @@ None yet.
 - Reply outcomes are yes, hard no, or most often an objection, hesitation or question. [38:35]
 - Method: acknowledge the concern, then ask for the meeting anyway. [38:58]
 - Do not argue the objection or pitch a comparison by email. [39:08]
-- Example of what not to send a vendor user: asking how it is going, or citing a customer whose close process got 35% shorter. [39:08]
+- Example of what not to send a vendor user: asking how it is going, or citing a customer whose close process got 35% shorter. (number not checked) [39:08]
 - Selling a 15-minute meeting is far easier than selling a vendor switch by email. [39:34, 40:02]
 
 | Objection | Reply | Time |
@@ -318,7 +318,7 @@ None yet.
 - He sells Cold Email Engine, where he leads weekly live calls and helps with personas and messaging. [00:54, 48:41]
 - Cold Email Engine includes a spreadsheet for testing input variables. [03:14]
 - Cold Email Engine includes an objection bank for common objections. [41:17]
-- He mentions AI Sales Accelerator, described as "we" having invite-writing GPTs there. [46:39]
+- He mentions AI Sales Accelerator, described as "we" having invite-writing GPTs there. (name not checked) [46:39]
 
 ## Left out
 - Intro, outro, topic preview, comment prompt and meme remark: no information.
