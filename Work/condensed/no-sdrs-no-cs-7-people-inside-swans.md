@@ -137,7 +137,7 @@ None yet.
 - Amos: a human at that point cuts the cost of error to almost zero and lets the operation scale. [00:41:14]
 
 ## After a sales call
-1. Amos: Jeremy, the VP, holds a demo or scoping call. [00:40:07]
+1. Amos: Jeremy, the VP, holds a demo or scoping call. (name not checked) [00:40:07]
 2. Amos: Swan reads the transcript and evaluates it against BANT. [00:40:07]
 3. Amos: it proposes a CRM update with a note. [00:40:36]
 4. Amos: it proposes a deal stage move. [00:40:36]
@@ -158,7 +158,7 @@ None yet.
 - Amos example: the prospect had wanted to be told when SOC 2 was ready. [00:43:57]
 - Amos example: the account is tiered gold, below diamond, and worth Jeremy's attention. [00:43:32]
 - Amos example: a one-line prompt asks for outreach based on the closed-lost re-engagement part of the outreach skill. [00:43:57, 00:44:17]
-- Amos example: the prompt asks for two sequences, one from Ido and one from Amos. [00:44:17, 00:44:35]
+- Amos example: the prompt asks for two sequences, one from Ido and one from Amos. (name not checked) [00:44:17, 00:44:35]
 - Amos: a short prompt works only because the process was defined and iterated in the context layer beforehand. [00:44:17, 00:44:35]
 - Amos example: the email says the SOC 2 blocker that paused legal review is cleared, so it is worth revisiting. [00:45:03]
 - Amos example: the sequence includes a connection request. [00:45:03]
@@ -233,10 +233,10 @@ None yet.
 - Jared: the course stack is built on Claude, with access to Clay, Octave, Swan and Sumble. [00:15:45]
 - Jared: the course ends in a capstone project supported by practitioners. [00:15:45]
 - Jared: students get Swan access for a few months. [01:01:09, 01:01:39]
-- Jared: a webinar with Anthony Goldbloom of Sumble on prioritising and scoring was set for the next day. [00:14:09, 00:14:39]
-- Jared: a context engineering session with Zach of Octave and Sam was set for Thursday. [00:14:39, 00:15:00]
+- Jared: a webinar with Anthony Goldbloom of Sumble on prioritising and scoring was set for the next day. (name not checked) [00:14:09, 00:14:39]
+- Jared: a context engineering session with Zach of Octave and Sam was set for Thursday. (name not checked) [00:14:39, 00:15:00]
 - Jared: he recalls Guillaume Cabane (name not checked) as far ahead of others. [00:07:00]
-- Jared: he names Yash of Clay as another standout guest. [00:07:30]
+- Jared: he names Yash of Clay as another standout guest. (name not checked) [00:07:30]
 - Jared: he names Josh Woodfield (name not checked) as a practitioner who knows the pitfalls, the failed projects and where to start for quick value. [00:07:30, 00:08:00]
 
 ## Left out
