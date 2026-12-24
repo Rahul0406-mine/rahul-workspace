@@ -1322,3 +1322,59 @@ NjNHNa1R_OM,Michael Gardiner - B2B Strategies,120,company,Agency growth service 
 53XfM3wM7HI,Tim Yakubson Unfiltered,82,number,He points to another of his videos about,confirmed,,50,transcript
 53XfM3wM7HI,Tim Yakubson Unfiltered,82,number,He points to another of his videos about,confirmed,,eight,transcript
 53XfM3wM7HI,Tim Yakubson Unfiltered,83,tool,"Loom, screen recording tool",confirmed,,Loom,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,3,company,"Cargo, the company and channel",confirmed,,Cargo,title or description
+b5cY2WkqlXs,Cargo - GTM Engineering,3,company,"YouTube, the source platform",not settled,,YouTube,none
+b5cY2WkqlXs,Cargo - GTM Engineering,4,person,"Auré, the presenter",not settled,,Auré,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,5,tool,"Claude, named as the condenser",confirmed,,Claude,none
+b5cY2WkqlXs,Cargo - GTM Engineering,7,person,"Rahul, in the FIXED section heading",not settled,,Rahul,none
+b5cY2WkqlXs,Cargo - GTM Engineering,13,number,Host: GTM is splitting into two tracks.,confirmed,,two,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,17,number,Host: the two tracks will converge because the,confirmed,,two,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,21,tool,"MCP, used for agent tool calls",confirmed,,MCP,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,22,number,"Level 2, where most audience is",confirmed,,2,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,22,number,"Level 3, the next jump",confirmed,,3,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,23,number,"Level 4, where Cargo runs today",confirmed,,4,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,26,number,"Level 3, reached via repo foundation",confirmed,,3,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,26,number,"Level 4, the step after level 3",confirmed,,4,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,27,number,"Level 4, proactive, with Cargo's help",confirmed,,4,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,30,company,"LinkedIn, contact channel",confirmed,,LinkedIn,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,30,tool,"""Microsoft"", second contact channel",not settled,,Microsoft,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,55,tool,"GitHub, where the repo lives",confirmed,,GitHub,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,57,tool,"git, version control",confirmed,,git,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,62,number,"Level 1, you do all the driving",confirmed,,1,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,62,number,"Auré (analogy): like self-driving cars, from level 1",confirmed,,5,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,66,number,Auré 1 You click through UIs to build,confirmed,,1,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,66,number,Auré 1 You click through UIs to build,confirmed,,20,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,67,number,"Table: level 2, agent builds workflows",confirmed,,2,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,68,number,"Table: level 3, runtime and declarative files",confirmed,,3,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,69,number,"Table: level 4, agent suggests improvements",confirmed,,4,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,70,number,"Table: level 5, fully autonomous engine",confirmed,,5,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,72,number,Level 5 goal with no human review,confirmed,,5,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,89,tool,"npm, used to install the CLI",confirmed,,npm,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,89,tool,CLI package name as heard,not settled,,cargo.ai/CLI,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,90,tool,Setup command as heard,not settled,,cargo.ai,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,92,number,Auré: create a new project; his is named,confirmed,,09032026,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,102,number,Auré: Cargo has five cookbooks today and plans,confirmed,,five,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,103,tool,"Claude Code, the coding agent",confirmed,,Claude Code,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,129,person,"David, audience member asking about outbound",not settled,,David,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,131,other,Example sending domain,not settled,,cargogtm.com,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,136,tool,"Engager, agent name in Cargo UI",not settled,,Engager,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,142,company,"YC, source of target accounts",confirmed,,YC,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,142,company,"Speedrun, source of target accounts",confirmed,,Speedrun,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,142,number,Auré (example): the agent wrote a plan to,confirmed,,100,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,148,number,Host: Cargo has been doing this for only,confirmed,,six,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,148,number,Host: Cargo has been doing this for only,confirmed,,seven,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,155,tool,"Slack, channels to record",confirmed,,Slack,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,156,number,Level 5 target within six months,confirmed,,5,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,156,number,Auré: Cargo aims to reach level 5 within,confirmed,,six,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,161,person,"Yorgos, attendee asking about larger teams",not settled,,Yorgos,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,161,number,"Host (question from an attendee, heard as Yorgos):",confirmed,,10,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,170,number,"Auré: in an organization of 100 or more,",confirmed,,100,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,192,tool,"Codex, coding agent",confirmed,,Codex,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,192,tool,"Cursor, coding tool",confirmed,,Cursor,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,192,tool,"Zed, editor",confirmed,,Zed,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,192,tool,"Qwen, model",confirmed,,Qwen,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,192,tool,"MiniMax, model",confirmed,,MiniMax,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,193,person,"Jonathan, heavy Cargo user",not settled,,Jonathan,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,194,number,"Host: event audiences are now spread widely, including",confirmed,,two,transcript
+b5cY2WkqlXs,Cargo - GTM Engineering,202,tool,"Manifest, open-source template",confirmed,,Manifest,title or description
+b5cY2WkqlXs,Cargo - GTM Engineering,204,person,"Yogi, caption name read as Auré",not settled,,Yogi,transcript

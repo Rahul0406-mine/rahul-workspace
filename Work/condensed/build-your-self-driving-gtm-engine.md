@@ -126,14 +126,14 @@ None yet.
 - Auré: the agent's goal is to book a demo meeting. [31:44]
 
 ## Outbound setup
-- Host (audience question from David): how do you set up outbound with this? [34:25]
+- Host (audience question from David): how do you set up outbound with this? (name not checked) [34:25]
 
-1. Auré: define and buy a sending domain inside Cargo; his example is cargogtm.com. [34:25, 35:00]
+1. Auré: define and buy a sending domain inside Cargo; his example is cargogtm.com. (name not checked) [34:25, 35:00]
 2. Auré: create a mailbox on that domain, under his name in the example. [35:00]
 3. Auré: create an agent that sends from that mailbox. [35:00, 35:28]
 
 - Auré: the agentic engagement cookbook sets up the domain, mailbox and agents automatically. [35:28]
-- Auré: in the Cargo UI, the "Engager" agent uses a send-email action on that mailbox to book meetings. [35:56, 36:26]
+- Auré: in the Cargo UI, the "Engager" agent uses a send-email action on that mailbox to book meetings. (name not checked) [35:56, 36:26]
 
 ## How Cargo runs it in-house
 - Auré: Cargo's own repo opens many pull requests about things to build. [32:52]
@@ -158,7 +158,7 @@ None yet.
 - Host (example): told only to raise revenue, the agent may take the fastest route, such as asking customers to spend more, which may not be sensible. [39:24]
 
 ## Bigger organizations
-- Host (question from an attendee, heard as Yorgos): this looks like a 10-person startup setup, so how would it work in larger commercial teams? [39:24, 39:59]
+- Host (question from an attendee, heard as Yorgos): this looks like a 10-person startup setup, so how would it work in larger commercial teams? (name not checked) [39:24, 39:59]
 - Auré: companies will have to rethink how sales is structured, as engineering has. [39:59]
 - Auré: engineering teams now do the same work with fewer engineers. [40:31]
 - Auré: sales teams have not made that shift and still value headcount, which he says he may be wrong about. [40:31]
@@ -190,7 +190,7 @@ None yet.
 - Host: the same cross-review works for code. [02:59]
 - Host: this cross-review can be built into how you set up your repo. [02:59]
 - Host: audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59]
-- Host: a user named Jonathan is one of the heaviest Cargo users. [02:59]
+- Host: a user named Jonathan is one of the heaviest Cargo users. (name not checked) [02:59]
 - Host: event audiences are now spread widely, including many sign-ups from Latin America, where talks two years ago drew mostly Europeans and some Americans. [01:37]
 - Host: this session was deliberately small, mostly people who have used Cargo or spoken with the team. [44:28]
 
