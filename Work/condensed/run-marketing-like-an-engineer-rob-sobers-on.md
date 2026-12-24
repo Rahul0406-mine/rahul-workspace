@@ -126,7 +126,7 @@ None yet.
 - Sobers: Varonis is heavily in-person, with roundtable dinners and trade shows. [29:11]
 - Sobers: he sees trade shows as the best targeted advertising available while people still attend. [29:11, 29:33]
 - Sobers: treat the booth as an ad unit; outrageous booths that get talked about beat safe identical ones. [30:02]
-- Dave: at Exit Five's Drive event, Holly's company Markup AI gave out friendship bracelets with AI jokes, worn by hundreds who did not know the company. [30:02, 30:31]
+- Dave: at Exit Five's Drive event, Holly's company Markup AI gave out friendship bracelets with AI jokes, worn by hundreds who did not know the company. (name not checked) [30:02, 30:31]
 - Dave: a booth monitor showing a product demo would not have had the same effect. [30:31]
 - Sobers: Varonis put a giant robotic cat, tied to its cat mascot, in the Las Vegas airport for trade show arrivals. [30:31, 31:00]
 - Sobers: he loves mascots and memorable brands. [31:00]
@@ -170,7 +170,7 @@ None yet.
 - Dave: on long projects, send a progress snapshot, such as a video editor's screenshot from Premiere. [42:38]
 
 ## Audience Q&A: keeping original thinking
-- Gabby (Customer.io): the more work goes to AI, the harder original expression seems to keep. [42:38, 42:59]
+- Gabby (Customer.io): the more work goes to AI, the harder original expression seems to keep. (name not checked) [42:38, 42:59]
 - Dave: do not bring a meeting what Claude said; bring what you think. [42:59]
 - Sobers: for Varonis's big November product launch, about five people brainstorm wild ideas and names in a room. [43:28]
 - Sobers: fast shipping teams make it hard to get customers to care about each update. [43:28, 43:57]
@@ -218,7 +218,7 @@ None yet.
 
 ## Left out
 - Opening highlight clips: repeated later in the talk. [00:00]
-- Welcome, off-site chat, Matt's introduction and thank-yous: no go-to-market information. [00:29, 01:02]
+- Welcome, off-site chat, Matt's introduction and thank-yous: no go-to-market information. (name not checked) [00:29, 01:02]
 - Banana and Hostess cake jokes about CMO shelf life: banter around the point kept above. [01:57, 02:25]
 - Sobers's 12-year-old son playing Willie Lincoln in a Met Opera production: personal. [03:24, 03:52]
 - Asides on voice chats about police sirens, salmon timing and the cost of many AI app subscriptions: anecdotes. [15:57, 16:24, 20:21]
