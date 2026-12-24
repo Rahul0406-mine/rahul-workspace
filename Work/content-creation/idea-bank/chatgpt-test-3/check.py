@@ -10,7 +10,7 @@ SCRIPT is VIDEOID.txt (header, then number, tab, time, tab, words), RESULT is VI
 import argparse, json, pathlib, re, sys
 
 HEAD = {"Reading": ["Field", "Value"], "Interests": ["Name", "Kind", "Lines"], "Unused lines": ["Lines", "Why"], "Unsure": ["Lines", "What"],
-        "Points": ["No", "Type", "Kind", "Speaker", "Topic", "Interest", "Point", "Times", "Lines", "Backing", "Backing note", "Applies when"]}
+        "Points": ["No", "Type", "Kind", "Speaker", "Topic", "Interest", "Point", "Times", "Lines", "Backing", "Backing note"]}
 FLOW = [["Field", "Value"], ["Step", "What happens", "Tool", "Lines"], ["Part", "What the speaker says", "Lines"]]
 FIELDS = ["Speaker", "Status", "Trigger", "Inputs", "Output", "Measured by", "Lines"]
 KIND = "result advice method explanation product prediction opinion unknown".split(); BACKING = "measured shown case cited reason none unknown".split()
@@ -115,7 +115,7 @@ def main():
             if h == "Points":
                 p = dict(zip(HEAD[h], r)); points.append(p); w = f"point {p['No']}"; n = lines(p["Lines"], w); check_text(p["Point"], n, w)
                 for x, ok in ((("Type"), p["Type"] in ("claim", "example", "tool")), ("Kind", p["Kind"] in KIND if p["Type"] == "claim" else p["Kind"] == "-"), ("Backing", p["Backing"] in BACKING),
-                              ("Topic", p["Topic"] in topics or p["Topic"].startswith("NEW: ")), ("Interest", p["Interest"] in sellers | {"none shown"}), ("Point", bool(p["Point"])), ("Applies when", bool(p["Applies when"]))):
+                              ("Topic", p["Topic"] in topics or p["Topic"].startswith("NEW: ")), ("Interest", p["Interest"] in sellers | {"none shown"}), ("Point", bool(p["Point"]))):
                     if not ok: bad.append(f"{w}: {x} is '{p[x][:40]}'")
                 t = [x.strip() for x in p["Times"].split(",")]
                 if not all(re.fullmatch(r"(?:\d+:)?\d?\d:\d\d", x) for x in t): bad.append(f"{w}: times not readable"); continue
