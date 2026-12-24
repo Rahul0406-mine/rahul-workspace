@@ -1207,6 +1207,19 @@
      "where": "Side topics, line 231"
     }
    }
+  },
+  "_uvWsGqWxr0": {
+   "title": "Cold Emailing in 2027: The Only System SDRs and AEs Need",
+   "speaker": "Connor Murray",
+   "file": "Work/condensed/cold-emailing-in-2027-the-only-system-sdrs.md",
+   "link": "https://www.youtube.com/watch?v=_uvWsGqWxr0",
+   "interests": {
+    "Cold Email Engine": {
+     "kind": "own-offer",
+     "seen_in": "_uvWsGqWxr0",
+     "where": "Side topics, line 318"
+    }
+   }
   }
  },
  "topics": {
@@ -1351,6 +1364,15 @@
      "quote": "Claim: cold email is not dead and still returns ROI at large volume with a good offer. [14:52]",
      "where": "Position, line 17",
      "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Cold email still books meetings consistently if it is kept simple. He rejects the view that AI and automated blasting have killed it. [00:00, 01:24]",
+     "quote": "Main claim: cold email still books meetings consistently if it is kept simple. [00:00]",
+     "where": "Position, line 11",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -1393,7 +1415,8 @@
     "hpp8e7NZsDY",
     "WJhUygkLl_0",
     "v3DIZLYgGrE",
-    "fp5oFzSQUQQ"
+    "fp5oFzSQUQQ",
+    "_uvWsGqWxr0"
    ]
   },
   "cold email results": {
@@ -1939,6 +1962,67 @@
      "quote": "Once the offer works, pipeline is mostly a matter of feeding enough volume into the top of the funnel. [12:08]",
      "where": "Copy, line 96",
      "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The email environment has recently become much harder. [00:00]",
+     "quote": "He says the email environment has recently become much harder. [00:00]",
+     "where": "Position, line 12",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Relevant messages sent often to relevant people get replies and meetings, even from a beginner. [01:59]",
+     "quote": "Claim: relevant messages sent often to relevant people get replies and meetings, even from a beginner. [01:59]",
+     "where": "Why cold email, line 22",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Email scales, so small gains have outsized effects. As an SDR manager with 13 reps at a time, he tracked what moving reply rate from 5% to 6% did to meetings and pipeline. [01:59, 02:29]",
+     "quote": "Email scales, so small gains have outsized effects. [01:59, 02:29]",
+     "where": "Why cold email, line 23",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Scenario 1: 150 emails sent (he says \"in a week\", later \"per day\"), 4% reply rate (1 in 25), 1 in 5 replies (20%) booking a meeting, 1.2 expected meetings per week. Improved: 250 emails, which he calls 20 more emails a day, 5% reply rate (1 in 20), 2.75 meetings per week, with the new booking figure unclear (captions say \"20 to 20\"). He puts the gain at something like 150 to 250 percent (wording unclear, number not checked), and says the gains are too small to notice day to day or week to week. [03:37, 03:59, 04:28, 04:56]",
+     "quote": "| Emails sent (he says \"in a week\", later \"per day\") | 150 | 250 | [03:37, 03:59] |",
+     "where": "The inputs, line 33",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Sending 150 emails a day for a week with no replies is very demoralising. [05:46]",
+     "quote": "Sending 150 emails a day for a week with no replies is very demoralising. [05:46]",
+     "where": "The inputs, line 44",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Doubling reply rate from 2% to 4%, all else equal, doubles meetings. [06:25]",
+     "quote": "Example: doubling reply rate from 2% to 4%, all else equal, doubles meetings. [06:25]",
+     "where": "The inputs, line 46",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Timing matters: the same email may land two months later after an internal issue. For example, financial close software lands better in February, just after year-end close, than in June, August or September. [17:18, 34:28]",
+     "quote": "Timing matters: the same email may land two months later after an internal issue. [17:18]",
+     "where": "General outbound (VP of IT), line 119",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -2191,6 +2275,15 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "_uvWsGqWxr0",
+      "type": "shapes",
+      "from": "cold email copy",
+      "to": "cold email results",
+      "reason": "He says removing passive phrases can lift average reply rate from 2% to 3%.",
+      "quote": "Claim: removing such phrases can lift average reply rate from 2% to 3%. [08:23]",
+      "where": "Failure 2: passive, optional or low-value language, line 71"
      }
     ],
     "personalization": [
@@ -2202,6 +2295,17 @@
       "reason": "He says personalisation, a matched case study and multi-channel follow-up raise the meeting book rate.",
       "quote": "Claim: good personalisation, a matched case study and multi-channel follow-up raise it significantly. [08:00]",
       "where": "His figures, line 70"
+     }
+    ],
+    "follow up strategy": [
+     {
+      "source": "_uvWsGqWxr0",
+      "type": "shapes",
+      "from": "follow up strategy",
+      "to": "cold email results",
+      "reason": "He says 70 to 80 percent of email meetings come from follow-ups.",
+      "quote": "He says 70 to 80 percent of email meetings come from follow-ups. [35:52]",
+      "where": "Cadence, line 228"
      }
     ]
    },
@@ -2229,7 +2333,8 @@
     "v3DIZLYgGrE",
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
-    "fp5oFzSQUQQ"
+    "fp5oFzSQUQQ",
+    "_uvWsGqWxr0"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -2325,6 +2430,33 @@
      "quote": "Claim: the cost per message is a fraction of the ads equivalent. [02:34]",
      "where": "Why AI-personalised outbound works now, line 40",
      "source": "iZn-AXStCB0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Email is the quickest channel for starting to get meetings and steady results, if done right. [01:59]",
+     "quote": "Claim: email is the quickest channel for starting to get meetings and steady results, if done right. [01:59]",
+     "where": "Why cold email, line 19",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Cold calling is still the most valuable prospecting method, but it takes longer to learn and get comfortable with. [01:59]",
+     "quote": "He still rates cold calling as the most valuable prospecting method. [01:59]",
+     "where": "Why cold email, line 20",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "On a call you must answer objections live, while email gives time to craft tone and wording. [02:47, 03:14]",
+     "quote": "On a call you must answer objections live; email gives time to craft tone and wording. [02:47, 03:14]",
+     "where": "Why cold email, line 27",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -2366,7 +2498,8 @@
     "EWSGECVxbCc",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "iZn-AXStCB0"
+    "iZn-AXStCB0",
+    "_uvWsGqWxr0"
    ]
   },
   "offer testing": {
@@ -3238,6 +3371,33 @@
      "quote": "Speed to lead is the biggest driver of lead-to-booking conversion. [07:18]",
      "where": "After the lead: booking and closing, line 125",
      "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "You will never convert most replies, and that is normal. [06:25]",
+     "quote": "You will never convert most replies, and that is normal. [06:25]",
+     "where": "The inputs, line 45",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The best reply is one where the prospect gives a day and asks for the invite. [15:05]",
+     "quote": "Best reply: they give a day and ask for the invite. [15:05]",
+     "where": "The blueprint, line 100",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For a hard no or a removal request, note it and move on. [15:28]",
+     "quote": "For a hard no or a removal request, note it and move on. [15:28]",
+     "where": "The blueprint, line 101",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -3336,7 +3496,8 @@
     "WJhUygkLl_0",
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
-    "fp5oFzSQUQQ"
+    "fp5oFzSQUQQ",
+    "_uvWsGqWxr0"
    ]
   },
   "sending infrastructure": {
@@ -8368,6 +8529,24 @@
      "quote": "Classify companies after pulling to confirm they are the right type. [13:24]",
      "where": "Lead list, line 113",
      "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Aim for high quality at high volume with a repeatable structure, using lists of hundreds that share title, industry, department or location, for example one message written for retail CFOs in Utah. He rejects LinkedIn sales gurus' claim that volume does not matter. [13:18, 13:43]",
+     "quote": "Goal: high quality at high volume, with a repeatable structure. [13:18]",
+     "where": "Position, line 14",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Build organised lists by job title, industry, revenue band and buying triggers, part of what he calls coiling the spring. [11:18]",
+     "quote": "Build organised lists by job title, industry, revenue band and buying triggers (part of what he calls coiling the spring). [11:18]",
+     "where": "Failure 2: passive, optional or low-value language, line 83",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -8906,13 +9085,16 @@
     "orVVn-APQMI",
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
-    "fp5oFzSQUQQ"
+    "fp5oFzSQUQQ",
+    "_uvWsGqWxr0"
    ]
   },
   "market segmentation": {
    "name": "Market segmentation",
    "aliases": [
-    "niching a campaign"
+    "niching a campaign",
+    "buyer personas",
+    "persona levels"
    ],
    "items": [
     {
@@ -9235,6 +9417,50 @@
      "quote": "Once copy wins, layer in segmentation. [10:42]",
      "where": "Step 5: segment, line 109",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Target the persona first and adapt wording to the role's and industry's priorities. Poor persona fit loses replies, and an opened email gets few replies if the message is not relevant to the reader. [11:18, 11:47, 12:58]",
+     "quote": "Poor persona fit loses replies. [11:18]",
+     "where": "Failure 2: passive, optional or low-value language, line 82",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start with 3 to 5 core titles, departments and industries before narrower niches. Do not begin with very narrow filters on revenue, growth rate and headcount. [27:50, 28:16]",
+     "quote": "Start with 3 to 5 core titles, departments and industries before narrower niches. [27:50, 28:16]",
+     "where": "Personas, line 187",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Persona levels care about different things, so separate them. Level 1, daily end users (SDRs, AEs, fleet dispatchers, recruiters), care about saving time, fewer manual tasks and less friction. Level 2, middle managers who own team KPIs (sales managers or directors, fleet ops managers, IT directors), care about team efficiency, process and performance. Level 3, executives and budget holders at VP and above (VPs, C-suite, department heads), care about ROI, risk reduction and fit with business goals. [28:42, 29:08, 29:23, 29:40]",
+     "quote": "| 1 | End users who use the system daily | Saving time, fewer manual tasks, less friction | SDRs, AEs, fleet dispatchers, recruiters | [28:42, 29:08] |",
+     "where": "Personas, line 192",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Fleet template emphasis by level. Level 1, dispatcher: automated activity logging, less back and forth with drivers, seeing who is where and when. Level 2, fleet ops manager: less driver admin time and more team visibility through automated fleet and driver reporting. Level 3, COO: fleet visibility and driver performance, more field-team accountability, scalable oversight across regions. [30:29, 30:55]",
+     "quote": "| Level 1, dispatcher | Automated activity logging, less back and forth with drivers, seeing who is where and when | [30:29] |",
+     "where": "Personas, line 199",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Two levels, above and below the line, are enough to start. Manager, director and VP of IT can share one template, but an IT analyst and a CIO need different ones. [31:19, 31:44]",
+     "quote": "Two levels, above and below the line, are enough to start. [31:19]",
+     "where": "Personas, line 203",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -9323,6 +9549,15 @@
       "reason": "Segmentation is layered in once copy wins.",
       "quote": "Once copy wins, layer in segmentation. [10:42]",
       "where": "Step 5: segment, line 109"
+     },
+     {
+      "source": "_uvWsGqWxr0",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email copy",
+      "reason": "Wording should be adapted to the priorities of the target role and industry.",
+      "quote": "Target persona first: adapt wording to the role's and industry's priorities. [12:58]",
+      "where": "The blueprint, line 90"
      }
     ],
     "positioning and differentiation": [
@@ -9446,7 +9681,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "XKXKCbAcsnA",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "_uvWsGqWxr0"
    ]
   },
   "ai assistants in outbound": {
@@ -13081,7 +13317,9 @@
   "cold email copy": {
    "name": "Cold email copy",
    "aliases": [
-    "copywriting"
+    "copywriting",
+    "email templates",
+    "subject lines"
    ],
    "items": [
     {
@@ -14216,6 +14454,217 @@
      "quote": "Copy and personalisation matter far less than the offer. [13:54]",
      "where": "Copy, line 97",
      "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Every email should state who you are, why you are writing and what you want. This who, why, what structure is close to his cold call value statement, and is where to start if you have no repeatable email system. [11:47, 12:11]",
+     "quote": "Core structure: every email states who you are, why you are writing to them and what you want. [12:11]",
+     "where": "Position, line 13",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Replies are the key input to booking meetings by email, as answer rate is for calls, and more replies give more chances to book. Write the language and tone to trigger a reply, especially to the meeting request. [05:24, 05:46, 06:09]",
+     "quote": "Replies are the key input to booking meetings by email, as answer rate is for calls. [05:24]",
+     "where": "The inputs, line 41",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Cut passive, optional or low-value phrases and replace them with assumptive wording that expects the meeting and its value: \"I hope this message finds you well\", \"hopefully set up a time\", \"potentially act as a resource\", \"how we can be of assistance\" and \"warmest regards\" are passive; \"I would love to\" sounds like asking a favour you do not expect to get; and nobody is keen to tutor you to \"get a better understanding\", so arrive already knowing the basics. Removing them can lift average reply rate from 2% to 3%, though he says some flagged phrases are debatable. [08:23, 08:53, 10:49]",
+     "quote": "| \"I hope this message finds you well\" | Passive | [08:23] |",
+     "where": "Failure 2: passive, optional or low-value language, line 63",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Write as a peer, not like a support agent angling for a slot on the prospect's schedule. [10:29]",
+     "quote": "Write as a peer, not like a support agent angling for a slot on their schedule. [10:29]",
+     "where": "Failure 2: passive, optional or low-value language, line 77",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep emails short: five sentences beat six for the same message. Use fewer and shorter words and cut fluff. [10:29, 10:49]",
+     "quote": "Keep it short: five sentences beat six for the same message. [10:29, 10:49]",
+     "where": "Failure 2: passive, optional or low-value language, line 78",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not ask whether the prospect is interested, open to it or thinks it worth their time. Weak or unclear calls to action such as \"worth a chat\" lose replies, and he generally dislikes interest-based ones. [10:49, 11:18, 12:38]",
+     "quote": "Do not ask whether they are interested, open to it or think it worth their time. [10:49, 12:38]",
+     "where": "Failure 2: passive, optional or low-value language, line 80",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Frame the email assumptively: write as though the meeting makes sense, while accepting the reader can refuse. [12:11, 12:38]",
+     "quote": "Frame it assumptively: write as though the meeting makes sense, accepting they can refuse. [12:11, 12:38]",
+     "where": "The blueprint, line 88",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Sell the meeting and yourself as a resource, not the product. [12:38]",
+     "quote": "Sell the meeting and yourself as a resource, not the product. [12:38]",
+     "where": "The blueprint, line 89",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use simple templates and an ABAB cadence (name not checked) with no research between emails. [14:22]",
+     "quote": "Use simple templates and an ABAB cadence (name not checked) with no research between emails. [14:22]",
+     "where": "The blueprint, line 95",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The templates can be tweaked if the exact structure does not suit you. [15:52]",
+     "quote": "The templates can be tweaked if the exact structure does not suit you. [15:52]",
+     "where": "Templates, line 106",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "General outbound template to a VP of IT. Who: name, and the IT infrastructure team at XYZ. Who they help: IT departments modernising data environments and lowering operational risk (be more specific in real use). Priorities: infrastructure consolidation, storage reliability, business continuity. Outcomes: less unplanned downtime, better backup and recovery SLAs, simpler multi-state data management. Means: high-availability storage and automation-ready hardware. What: time for an introduction to learn priorities and check fit, week of September 29. [16:14, 16:27, 16:54]",
+     "quote": "| Who | Name, and the IT infrastructure team at XYZ | [16:14] |",
+     "where": "General outbound (VP of IT), line 111",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Name enough priorities, challenges and outcomes that the reader stops to consider a meeting. Two priorities or outcomes are enough, and three is more than likely needed. [16:54, 17:18, 23:38]",
+     "quote": "Name enough priorities, challenges and outcomes that the reader stops to consider a meeting. [16:54, 17:18]",
+     "where": "General outbound (VP of IT), line 118",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Formal account management template for above-the-line marketing. Who: name, ABC marketing team covering digital engagement and customer lifecycle strategy. Why: introduce the team and align with this year's marketing priorities, given their role. Priorities: cleaner, connected use of customer data for stronger campaigns without extra team workload. Outcomes: consistency across owned channels, turned more easily into predictable revenue. What: introductory call, with times and dates for next week in bullets. [18:43, 19:08]",
+     "quote": "| Who | Name, ABC marketing team covering digital engagement and customer lifecycle strategy | [18:43] |",
+     "where": "Formal account management (marketing, above-the-line), line 125",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use the formal account management template for executives at existing customers, though it also works for non-customers. A territory rep can say they are responsible for supporting the company, customer or not. An SDR could send it to a list of 100 marketing VPs, or add retail language if all are in retail. [18:05, 18:30, 19:08, 19:31, 19:55]",
+     "quote": "Use it for executives at existing customers; it also works for non-customers. [18:05, 18:30]",
+     "where": "Formal account management (marketing, above-the-line), line 131",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Hybrid template to a retail VP of FP&A for EPM (enterprise performance management: planning, reporting, financial close) software. Who, not yet introduced: name, retail solutions team at XYZ, supporting EPM applications. Priorities: inventory forecasting and cost containment. Outcomes: shorter planning cycles, fewer manual processes, better forecast collaboration through central models and data. What: an introduction, as his team would be their main contact in these areas, asking for next week. An SDR paired with a retail-only account executive could send it to 100 retail FP&A VPs. [20:29, 20:58, 21:26]",
+     "quote": "| Who | Not yet introduced; name, retail solutions team at XYZ, supporting EPM applications | [20:29] |",
+     "where": "Hybrid (VP of FP&A, retail, EPM software), line 139",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Take phrasing from what prospects repeat on calls and discovery, such as current struggles or FY26 focus. He says this can add 1 to 2 percent to reply rate. [21:41]",
+     "quote": "Take phrasing from what prospects repeat on calls and discovery, such as current struggles or FY26 focus. [21:41]",
+     "where": "Hybrid (VP of FP&A, retail, EPM software), line 146",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Match terms to the industry: a bank has no inventory, so inventory forecasting would not fit. A retail alternative is same-store sales forecasting, and a life sciences one is clinical trial planning or forecasting. [22:09, 22:36]",
+     "quote": "Match terms to industry: a bank has no inventory, so inventory forecasting would not fit. [22:09]",
+     "where": "Hybrid (VP of FP&A, retail, EPM software), line 148",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Fleet management template for construction. Who: name, construction team at Fleet Core Solutions (name not checked). Who they help: construction fleet operations teams, improving visibility and cutting manual admin. Priorities: vehicle tracking, fleet visibility, driver performance management. Outcomes: less driver admin time, better routes, automated driver and vehicle reporting. Means: a simple tracking system and current fleet information. What: asks their availability. [23:11, 23:38]",
+     "quote": "| Who | Name, construction team at Fleet Core Solutions (name not checked) | [23:11] |",
+     "where": "Fleet management (construction), line 156",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "HR template. Who: workforce applications team (company name heard as \"capital site\", name not checked). Problems: manual onboarding, disconnected HR systems, little view of engagement metrics. Focus: automate onboarding and benefits admin, centralise employee records, show retention risk. Outcomes: lower turnover and faster hiring. What: availability Thursday or Friday this week. [23:59, 24:11]",
+     "quote": "| Who | Workforce applications team (company name heard as \"capital site\", name not checked) | [23:59, 24:11] |",
+     "where": "HR, line 169",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not let the subject line lose a good email: many reps write good emails but use subject lines that read as fake, salesy or marketing-like. [42:25]",
+     "quote": "Goal: do not let the subject line lose a good email. [42:25]",
+     "where": "Subject lines, line 262",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Salesy or odd subject lines can get you flagged as spam, so avoid ones such as \"Let's 10X your fleet efficiency\", the personal-sounding \"Connor saw this and thought of you\", and the rivalry hook \"Your competition's already doing this\". Also avoid percentage outcomes such as improving ops efficiency by 32%, and \"Can you help me?\". [42:25, 42:53]",
+     "quote": "| \"Let's 10X your fleet efficiency\" | [42:25] |",
+     "where": "Subject lines, line 267",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep subject lines to 3 or 4 words at most: their name, your name plus \"intro\" or \"introduction\"; their company, your company plus \"intro\"; a likely priority for the list, such as fleet tracking for XYZ; both names plus the topic, such as \"John/Connor fleet tracking\"; or \"Intro\" with XYZ's fleet team. [42:53, 43:18]",
+     "quote": "| Their name, your name, plus \"intro\" or \"introduction\" | [42:53] |",
+     "where": "Subject lines, line 275",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Match the subject line to the email's content, or you do more harm than good. [43:47]",
+     "quote": "Match the subject to the email's content, or you do more harm than good. [43:47]",
+     "where": "Subject lines, line 283",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Win with the email, not the subject line: clarity beats cleverness, and people open and read emails they understand. Trying to win with the subject sounds salesy and manipulative. [44:17]",
+     "quote": "Win with the email, not the subject; clarity beats cleverness. [44:17]",
+     "where": "Subject lines, line 285",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -14407,6 +14856,15 @@
       "reason": "Segmentation is layered in once copy wins.",
       "quote": "Once copy wins, layer in segmentation. [10:42]",
       "where": "Step 5: segment, line 109"
+     },
+     {
+      "source": "_uvWsGqWxr0",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email copy",
+      "reason": "Wording should be adapted to the priorities of the target role and industry.",
+      "quote": "Target persona first: adapt wording to the role's and industry's priorities. [12:58]",
+      "where": "The blueprint, line 90"
      }
     ],
     "personalization": [
@@ -14622,6 +15080,15 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "_uvWsGqWxr0",
+      "type": "shapes",
+      "from": "cold email copy",
+      "to": "cold email results",
+      "reason": "He says removing passive phrases can lift average reply rate from 2% to 3%.",
+      "quote": "Claim: removing such phrases can lift average reply rate from 2% to 3%. [08:23]",
+      "where": "Failure 2: passive, optional or low-value language, line 71"
      }
     ],
     "lead magnets": [
@@ -14665,7 +15132,8 @@
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
     "qlQKWvuLSU0",
-    "fp5oFzSQUQQ"
+    "fp5oFzSQUQQ",
+    "_uvWsGqWxr0"
    ]
   },
   "offer creation": {
@@ -17168,6 +17636,14 @@
      "quote": "The description also promotes a Gumroad guide, paid 1-on-1 coaching and free Clay templates through a newsletter. [description]",
      "where": "Side topics, line 138",
      "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "tool",
+     "interest": "Cold Email Engine",
+     "text": "He sells Cold Email Engine, where he leads weekly live calls and helps with personas and messaging. It includes a spreadsheet for testing input variables and an objection bank for common objections. [00:54, 03:14, 41:17, 48:41]",
+     "quote": "He sells Cold Email Engine, where he leads weekly live calls and helps with personas and messaging. [00:54, 48:41]",
+     "where": "Side topics, line 318",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {},
@@ -17216,7 +17692,8 @@
     "orVVn-APQMI",
     "RcTjoLcUtgw",
     "pGqypiAg7vE",
-    "fp5oFzSQUQQ"
+    "fp5oFzSQUQQ",
+    "_uvWsGqWxr0"
    ]
   },
   "personalization": {
@@ -17943,6 +18420,51 @@
      "quote": "Adjust the offer and copy to each classification to make emails more relevant. [13:24, 13:54]",
      "where": "Lead list, line 119",
      "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Avoid the fake-personalised framework of personalisation, observation, problem insight, social proof and soft call to action, such as noting delivery growth, asking about manual routing, citing similar customers cutting dispatcher work and suggesting a quick look. It does not imply a meeting or even that a reply is needed, reads as fake spray and pray, cannot be done at scale and at high volume is spotted every time, with the opposite of the intended effect. It can work for 3 to 5 very specific people when the observation is accurate. [06:54, 07:19, 07:43, 07:50, 08:18]",
+     "quote": "The pattern: personalisation, observation, problem insight, social proof, soft call to action. [06:54]",
+     "where": "Failure 1: the fake-personalised framework, line 51",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "New reps tend to drift from a plain who-and-why email into elaborate personalisation learned from LinkedIn influencers or enablement training. Deep personalisation sometimes has its place, but an SDR after 10 to 15 or more meetings a month cannot send enough with those frameworks. [09:22, 09:42, 10:02]",
+     "quote": "New reps tend to drift from a plain who-and-why email into elaborate personalisation learned from LinkedIn influencers or enablement training. [09:22, 09:42]",
+     "where": "Failure 2: passive, optional or low-value language, line 74",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The base templates are for 80 to 100 or more contacts sharing title, department or trigger, changing only name and company. [24:38, 25:07]",
+     "quote": "The base templates are for 80 to 100 or more contacts sharing title, department or trigger, changing only name and company. [24:38, 25:07]",
+     "where": "Adding personalisation, line 176",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Observation variant: open with news such as the prospect's data centre expansion, then keep the who, why, what body. A real observation, such as a top account's expansion seen on LinkedIn, gets attention and shows you are a real person. [25:27, 25:51, 26:13]",
+     "quote": "Observation variant: open with news such as their data centre expansion, then keep the who, why, what body. [25:27, 25:51]",
+     "where": "Adding personalisation, line 177",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Context-led variant, which he thinks is the best form of email when possible: open with what a colleague of theirs told you, such as storage reliability and downtime priorities, using a priority you actually heard for that quarter or year in the first sentence. It usually needs an earlier call or discovery meeting with someone at the company. Name the colleague if comfortable, or refer to people on their team, and keep the three-paragraph body under the added context. [26:26, 26:55, 27:25]",
+     "quote": "Context-led variant: open with what a colleague of theirs told you, such as storage reliability and downtime priorities. [26:26, 26:55]",
+     "where": "Adding personalisation, line 179",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -18234,7 +18756,8 @@
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
     "pGqypiAg7vE",
-    "fp5oFzSQUQQ"
+    "fp5oFzSQUQQ",
+    "_uvWsGqWxr0"
    ]
   },
   "automated experimentation": {
@@ -22244,6 +22767,24 @@
      "quote": "Manual baseline: one person handled 30 to 50 new leads a day, so teams hired several people. [06:52]",
      "where": "How to set daily volume, line 44",
      "source": "RcTjoLcUtgw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Systematising email is hard to learn but then needs little time. A systematised rep can send 100 emails manually in under an hour. [02:47]",
+     "quote": "Systematising is hard to learn but then needs little time. [02:47]",
+     "where": "Why cold email, line 25",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not spend a minute per email on subject lines; copy a repeatable one. Overthinking them costs replies and slows you down. [43:47, 44:17]",
+     "quote": "Do not spend a minute per email on subject lines; copy a repeatable one. [43:47]",
+     "where": "Subject lines, line 284",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -22263,7 +22804,8 @@
     "N_HAfuyMlpM",
     "h8u840Wm-BI",
     "iZn-AXStCB0",
-    "RcTjoLcUtgw"
+    "RcTjoLcUtgw",
+    "_uvWsGqWxr0"
    ]
   },
   "email verification": {
@@ -34674,6 +35216,69 @@
      "quote": "Send three or four follow-ups to interested leads who have not booked. [07:46]",
      "where": "After the lead: booking and closing, line 127",
      "source": "fp5oFzSQUQQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Follow-ups are mandatory: they send the reader back to the first email, reinforce the value, set the expectation of a meeting and show a real person with a purpose. He says 70 to 80 percent of email meetings, most of them, come from follow-ups. [13:43, 14:05, 32:26, 35:52]",
+     "quote": "Follow-ups are mandatory, and he says most email meetings come from them. [13:43, 14:05, 35:52]",
+     "where": "Position, line 15",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep sequences short and decisive: one main email and 3 to 4 short follow-ups over 7 to 10 days, then move on. Avoid 30 to 45 day, 15-touch cadences, which look automated. After 5 emails in total, spend the effort on a fresh list, as reply rates drop sharply and more can lower your standing. [14:22, 34:56, 35:22]",
+     "quote": "Keep sequences short and decisive, then move on. [14:22]",
+     "where": "The blueprint, line 96",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Follow up as you would with a colleague on something important, within about 24 to 48 hours. Avoid once-a-week automated cadences, which are obviously sequences. [14:45, 15:05]",
+     "quote": "Follow up as you would with a colleague on something important, within about 24 to 48 hours. [14:45]",
+     "where": "The blueprint, line 98",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Point follow-ups back to the first email and its meeting request and push for a reply to it. Do not let them read as automated, oversell or write fresh pitches with new examples, which devalue the first email. [32:47, 37:36, 38:06]",
+     "quote": "Do not let them read as automated, and do not oversell; push for a reply to the first message. [32:47]",
+     "where": "Why, line 211",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Prospects do not reply at once because they are busy or distracted and forget, are waiting on internal alignment (such as a manager whose VP has not answered), are not yet convinced you are a real or relevant person in a saturated inbox, or the timing was wrong, which he calls the most common reason. [33:14, 33:43, 34:02]",
+     "quote": "They are busy or distracted and forget, though a follow-up would have caught them. [33:14]",
+     "where": "Why prospects do not reply at once, line 214",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Return to non-responding lists by resending much the same email and follow-ups after 6 to 8 weeks, or 4 at the earliest. [34:02, 34:28, 35:22]",
+     "quote": "Resend much the same email and follow-ups after 6 to 8 weeks, or 4 at the earliest. [34:02, 34:28]",
+     "where": "Why prospects do not reply at once, line 219",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Follow-up 1, within 24 to 48 hours (two business days at most): a simple nudge giving the benefit of the doubt, checking the note arrived and offering Thursday or Friday morning. 2: slight professional dissatisfaction without rudeness, asking whether the dates work and for their thoughts. 3: an assumptive breakup with mild guilt, asking to revisit in a month 1 to 2 out (February if it is late December or early January, April if late February) and to close the loop either way. 4: a last resort, by name, assuming it is not a priority and can wait a quarter. [36:13, 36:41, 37:08, 37:36]",
+     "quote": "| 1 | Simple nudge, benefit of the doubt, within 24 to 48 hours (two business days at most) | Check the note arrived; offer Thursday or Friday morning | [36:13] |",
+     "where": "Cadence, line 232",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {
@@ -34698,6 +35303,17 @@
       "quote": "Bussing: a bare bump works only if the first email had real value; after fluff it is useless. [47:11, 47:39]",
       "where": "Follow-up, line 210"
      }
+    ],
+    "cold email results": [
+     {
+      "source": "_uvWsGqWxr0",
+      "type": "shapes",
+      "from": "follow up strategy",
+      "to": "cold email results",
+      "reason": "He says 70 to 80 percent of email meetings come from follow-ups.",
+      "quote": "He says 70 to 80 percent of email meetings come from follow-ups. [35:52]",
+      "where": "Cadence, line 228"
+     }
     ]
    },
    "sources": [
@@ -34710,7 +35326,8 @@
     "BGGD08Hponc",
     "iZn-AXStCB0",
     "RcTjoLcUtgw",
-    "fp5oFzSQUQQ"
+    "fp5oFzSQUQQ",
+    "_uvWsGqWxr0"
    ]
   },
   "career development": {
@@ -43656,11 +44273,72 @@
      "quote": "Bussing: ask questions that find a gap the current provider misses, and offer some education. [28:40]",
      "where": "Objections, line 144",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep a bank of proven replies, for example in OneNote, to common objections such as already using a solution or not being the right person. Group differently worded objections into one category, such as no budget, tweak the stored reply for the prospect, industry or company, and keep refining the bank. It saves about 15 minutes of drafting each time. [15:28, 40:02, 40:29, 40:52, 41:24]",
+     "quote": "Prepare an objection bank for replies such as already using a solution or not being the right person. [15:28]",
+     "where": "The blueprint, line 102",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A reply is a yes, a hard no, or most often an objection, hesitation or question. Acknowledge the concern, then ask for the meeting anyway. [38:35, 38:58]",
+     "quote": "Reply outcomes are yes, hard no, or most often an objection, hesitation or question. [38:35]",
+     "where": "Objection replies, line 242",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not argue the objection or pitch a comparison by email, for example by asking a vendor user how it is going or citing a customer whose close process got 35% shorter (number not checked). Selling a 15-minute meeting is far easier than selling a vendor switch by email. [39:08, 39:34, 40:02]",
+     "quote": "Do not argue the objection or pitch a comparison by email. [39:08]",
+     "where": "Objection replies, line 244",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Reply to \"already use another vendor\": thank them, say the aim is an introduction and a contact point, mention working with many similar customers for a possible future fit, and ask for 15 minutes on the dates. [39:08, 39:34]",
+     "quote": "| Already use another vendor | Thank them; aim is an introduction and a contact point; mention working with many similar customers, for a possible future fit; ask for 15 minutes on the dates | [39:08, 39:34] |",
+     "where": "Objection replies, line 250",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Reply to \"no budget\": agree, say it is not about budget or buying now, just a contact for when timing is right, and ask for 15 minutes. [41:24]",
+     "quote": "| No budget | Agree; not about budget or buying now, just a contact for when timing is right; ask for 15 minutes | [41:24] |",
+     "where": "Objection replies, line 251",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Reply to \"handled in-house\": say understood, you are not replacing internal work, just offering a contact for new priorities or extra support, and ask for 15 minutes this week. [41:24, 41:53]",
+     "quote": "| Handled in-house | Understood; not replacing internal work, just a contact for new priorities or extra support; ask for 15 minutes this week | [41:24, 41:53] |",
+     "where": "Objection replies, line 252",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "If they reply again they are engaged, so then share proof of moving customers off in-house handling, with business outcomes. [42:00]",
+     "quote": "If they reply again, they are engaged: then share proof of moving customers off in-house handling, with business outcomes. [42:00]",
+     "where": "Objection replies, line 259",
+     "source": "_uvWsGqWxr0"
     }
    ],
    "related": {},
    "sources": [
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "_uvWsGqWxr0"
    ]
   },
   "multichannel outreach": {
@@ -45476,6 +46154,79 @@
    "related": {},
    "sources": [
     "KGLfaDQWqKk"
+   ]
+  },
+  "meeting show rates": {
+   "name": "Meeting show rates",
+   "aliases": [
+    "calendar invites",
+    "meeting invites"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Meetings are often days or a week out, so prospects forget why they accepted, and a blank invite with only names and \"intro\" gives no reason to attend. Invites matter however the meeting was booked, including by cold call. [44:37, 45:04, 45:13]",
+     "quote": "Meetings are often days or a week out, so prospects forget why they accepted. [45:04, 45:13]",
+     "where": "Calendar invites, line 291",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Weak invites lower show rates: do not over-thank them, say you look forward to learning about their role (you should know it), ask if they want to add anything or say you are really excited. Introductions is a fine agenda item, but role, what we do and synergies are too fluffy, and a generic agenda of goals, overview, priorities and alignment could come from a rep at Salesforce, Databricks or Snowflake. [45:13, 45:43, 46:03, 46:19, 46:39]",
+     "quote": "Do not over-thank them. [45:13, 46:03]",
+     "where": "Calendar invites, line 294",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "ChatGPT can help draft the calendar invite. [46:39]",
+     "quote": "ChatGPT can help draft the invite. [46:39]",
+     "where": "Calendar invites, line 300",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Invite with a simple attendee list, which looks more professional even with one person on their side. Theirs: organisation (ABC University), name and title (John Smith, VP of Infrastructure). Yours: name and title (Connor Murray, Enterprise AE), plus an SC if joining (name not checked). Agenda 1: introductions. Agenda 2: their current infrastructure monitoring and observability approach. Agenda 3: your company overview and approach for higher education. Agenda 4: next steps \"if any\", signalling no pressure. [46:55, 47:20]",
+     "quote": "A simple attendee list looks more professional, even with one person on their side. [46:55]",
+     "where": "Calendar invites, line 302",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For a fuller invite, add detail under the bullets, such as monitoring challenges, tool set and operational priorities, and how you work with similar institutions, with outcomes such as better visibility and lower MTTR (mean time to resolution). [47:47, 48:08]",
+     "quote": "Fuller version: add detail under bullets, such as monitoring challenges, tool set and operational priorities. [47:47]",
+     "where": "Calendar invites, line 312",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "With a template an invite takes under 30 seconds and greatly raises the odds the prospect shows up. [48:23]",
+     "quote": "With a template an invite takes under 30 seconds. [48:23]",
+     "where": "Calendar invites, line 314",
+     "source": "_uvWsGqWxr0"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "He mentions AI Sales Accelerator, described as \"we\" having invite-writing GPTs there (name not checked). [46:39]",
+     "quote": "He mentions AI Sales Accelerator, described as \"we\" having invite-writing GPTs there. (name not checked) [46:39]",
+     "where": "Side topics, line 321",
+     "source": "_uvWsGqWxr0"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "_uvWsGqWxr0"
    ]
   }
  }

@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 45
+Sources: 46
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -133,6 +133,7 @@ Also called: selling through videos
 - claim (product): Oliver Marshall says: He sells done-for-you cold email campaigns and offer work through his agency and invites viewers to book a call. The description says the agency works with B2B firms for 30+ qualified calls a month on a performance basis. [04:22, 15:18] Sells: Oliver Marshall's agency (own-offer). [fp5oFzSQUQQ; Side topics, line 135]
 - claim (unknown): Oliver Marshall says: The video description has referral links for Clay, Instantly and Smartlead, so he gains from sign-ups. Sells: Clay, Instantly and Smartlead referral links (partner). [fp5oFzSQUQQ; Side topics, line 137]
 - claim (product): Oliver Marshall says: The video description promotes a Gumroad guide, paid 1-on-1 coaching and free Clay templates through a newsletter. Sells: Gumroad guide, coaching and newsletter (own-offer). [fp5oFzSQUQQ; Side topics, line 138]
+- tool: He sells Cold Email Engine, where he leads weekly live calls and helps with personas and messaging. It includes a spreadsheet for testing input variables and an objection bank for common objections. [00:54, 03:14, 41:17, 48:41] Sells: Cold Email Engine (own-offer). [_uvWsGqWxr0; Side topics, line 318]
 
 ## Speaker background
 
@@ -676,7 +677,7 @@ Items:
 
 ## List building
 
-Sources: 33
+Sources: 34
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -941,11 +942,13 @@ Items:
 - claim (advice): Oliver Marshall says: Targeting matters hugely: keep the list as clean as possible and the bounce rate low. [12:55] [fp5oFzSQUQQ; Lead list, line 110]
 - tool: His team uses Blitz API (name not checked) to pull lead lists at much larger scale. [13:24] [fp5oFzSQUQQ; Lead list, line 112]
 - claim (advice): Oliver Marshall says: After pulling a list, classify companies to confirm they are the right type, for example whether they are B2B, have a given keyword on the website, use product-led or sales-led growth, have SOC 2 compliance or have a pricing page. [13:24] [fp5oFzSQUQQ; Lead list, line 113]
+- claim (advice): Connor Murray says: Aim for high quality at high volume with a repeatable structure, using lists of hundreds that share title, industry, department or location, for example one message written for retail CFOs in Utah. He rejects LinkedIn sales gurus' claim that volume does not matter. [13:18, 13:43] [_uvWsGqWxr0; Position, line 14]
+- claim (advice): Connor Murray says: Build organised lists by job title, industry, revenue band and buying triggers, part of what he calls coiling the spring. [11:18] [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 83]
 
 ## Cold email copy
 
-Sources: 29
-Also called: copywriting
+Sources: 30
+Also called: copywriting, email templates, subject lines
 
 Links:
 - comes after: Account research. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
@@ -961,6 +964,7 @@ Links:
 - shapes: Cold email deliverability. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
 - is shaped by: Cold email deliverability. Good copy gets nothing if the email lands in spam. [XKXKCbAcsnA; Position, line 17]
 - link not explained: Cold email results. [26YGlf4IxQE]
+- shapes: Cold email results. He says removing passive phrases can lift average reply rate from 2% to 3%. [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 71]
 - is shaped by: Demand generation. Demand capture copy is short and direct; demand generation copy is longer and educates first. [hpp8e7NZsDY; Demand capture and demand generation, line 242]
 - comes after: Email verification. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
 - is part of: GTM engineering. The engineer writes the copy too. [JV1rc3lbUZ4; Scope beyond outbound, line 85]
@@ -971,6 +975,7 @@ Links:
 - is shaped by: Market segmentation. Each segment of the market gets its own copy. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 122]
 - is shaped by: Market segmentation. A narrow segment lets the copy be far more compelling. [WJhUygkLl_0; Segment and strategy, line 77]
 - comes before: Market segmentation. Segmentation is layered in once copy wins. [BGGD08Hponc; Step 5: segment, line 109]
+- is shaped by: Market segmentation. Wording should be adapted to the priorities of the target role and industry. [_uvWsGqWxr0; The blueprint, line 90]
 - is shaped by: Offer creation. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
 - is shaped by: Offer creation. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
 - is shaped by: Offer creation. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
@@ -1122,6 +1127,152 @@ Items:
 - claim (method): Amos Bar Joseph says: The messages are all lowercase, Jeremy's style, meant to signal that the sender is not beneath the reader. [00:45:32, 00:45:46] [qlQKWvuLSU0; Screen share: the morning routine, line 167]
 - claim (result): Oliver Marshall says: What has worked for his team is a short, direct email with a good offer. Fancy or long copy does not work on cold traffic that does not know you. [11:44] [fp5oFzSQUQQ; Copy, line 94]
 - claim (advice): Oliver Marshall says: Copy and personalisation matter far less than the offer, so spend 80% of the time on what to offer rather than on the wording. [13:54] [fp5oFzSQUQQ; Copy, line 97]
+- claim (advice): Connor Murray says: Every email should state who you are, why you are writing and what you want. This who, why, what structure is close to his cold call value statement, and is where to start if you have no repeatable email system. [11:47, 12:11] [_uvWsGqWxr0; Position, line 13]
+- claim (advice): Connor Murray says: Replies are the key input to booking meetings by email, as answer rate is for calls, and more replies give more chances to book. Write the language and tone to trigger a reply, especially to the meeting request. [05:24, 05:46, 06:09] [_uvWsGqWxr0; The inputs, line 41]
+- claim (advice): Connor Murray says: Cut passive, optional or low-value phrases and replace them with assumptive wording that expects the meeting and its value: "I hope this message finds you well", "hopefully set up a time", "potentially act as a resource", "how we can be of assistance" and "warmest regards" are passive; "I would love to" sounds like asking a favour you do not expect to get; and nobody is keen to tutor you to "get a better understanding", so arrive already knowing the basics. Removing them can lift average reply rate from 2% to 3%, though he says some flagged phrases are debatable. [08:23, 08:53, 10:49] [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 63]
+- claim (advice): Connor Murray says: Write as a peer, not like a support agent angling for a slot on the prospect's schedule. [10:29] [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 77]
+- claim (advice): Connor Murray says: Keep emails short: five sentences beat six for the same message. Use fewer and shorter words and cut fluff. [10:29, 10:49] [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 78]
+- claim (advice): Connor Murray says: Do not ask whether the prospect is interested, open to it or thinks it worth their time. Weak or unclear calls to action such as "worth a chat" lose replies, and he generally dislikes interest-based ones. [10:49, 11:18, 12:38] [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 80]
+- claim (advice): Connor Murray says: Frame the email assumptively: write as though the meeting makes sense, while accepting the reader can refuse. [12:11, 12:38] [_uvWsGqWxr0; The blueprint, line 88]
+- claim (advice): Connor Murray says: Sell the meeting and yourself as a resource, not the product. [12:38] [_uvWsGqWxr0; The blueprint, line 89]
+- claim (advice): Connor Murray says: Use simple templates and an ABAB cadence (name not checked) with no research between emails. [14:22] [_uvWsGqWxr0; The blueprint, line 95]
+- claim (advice): Connor Murray says: The templates can be tweaked if the exact structure does not suit you. [15:52] [_uvWsGqWxr0; Templates, line 106]
+- example: General outbound template to a VP of IT. Who: name, and the IT infrastructure team at XYZ. Who they help: IT departments modernising data environments and lowering operational risk (be more specific in real use). Priorities: infrastructure consolidation, storage reliability, business continuity. Outcomes: less unplanned downtime, better backup and recovery SLAs, simpler multi-state data management. Means: high-availability storage and automation-ready hardware. What: time for an introduction to learn priorities and check fit, week of September 29. [16:14, 16:27, 16:54] [_uvWsGqWxr0; General outbound (VP of IT), line 111]
+- claim (advice): Connor Murray says: Name enough priorities, challenges and outcomes that the reader stops to consider a meeting. Two priorities or outcomes are enough, and three is more than likely needed. [16:54, 17:18, 23:38] [_uvWsGqWxr0; General outbound (VP of IT), line 118]
+- example: Formal account management template for above-the-line marketing. Who: name, ABC marketing team covering digital engagement and customer lifecycle strategy. Why: introduce the team and align with this year's marketing priorities, given their role. Priorities: cleaner, connected use of customer data for stronger campaigns without extra team workload. Outcomes: consistency across owned channels, turned more easily into predictable revenue. What: introductory call, with times and dates for next week in bullets. [18:43, 19:08] [_uvWsGqWxr0; Formal account management (marketing, above-the-line), line 125]
+- claim (advice): Connor Murray says: Use the formal account management template for executives at existing customers, though it also works for non-customers. A territory rep can say they are responsible for supporting the company, customer or not. An SDR could send it to a list of 100 marketing VPs, or add retail language if all are in retail. [18:05, 18:30, 19:08, 19:31, 19:55] [_uvWsGqWxr0; Formal account management (marketing, above-the-line), line 131]
+- example: Hybrid template to a retail VP of FP&A for EPM (enterprise performance management: planning, reporting, financial close) software. Who, not yet introduced: name, retail solutions team at XYZ, supporting EPM applications. Priorities: inventory forecasting and cost containment. Outcomes: shorter planning cycles, fewer manual processes, better forecast collaboration through central models and data. What: an introduction, as his team would be their main contact in these areas, asking for next week. An SDR paired with a retail-only account executive could send it to 100 retail FP&A VPs. [20:29, 20:58, 21:26] [_uvWsGqWxr0; Hybrid (VP of FP&A, retail, EPM software), line 139]
+- claim (advice): Connor Murray says: Take phrasing from what prospects repeat on calls and discovery, such as current struggles or FY26 focus. He says this can add 1 to 2 percent to reply rate. [21:41] [_uvWsGqWxr0; Hybrid (VP of FP&A, retail, EPM software), line 146]
+- claim (advice): Connor Murray says: Match terms to the industry: a bank has no inventory, so inventory forecasting would not fit. A retail alternative is same-store sales forecasting, and a life sciences one is clinical trial planning or forecasting. [22:09, 22:36] [_uvWsGqWxr0; Hybrid (VP of FP&A, retail, EPM software), line 148]
+- example: Fleet management template for construction. Who: name, construction team at Fleet Core Solutions (name not checked). Who they help: construction fleet operations teams, improving visibility and cutting manual admin. Priorities: vehicle tracking, fleet visibility, driver performance management. Outcomes: less driver admin time, better routes, automated driver and vehicle reporting. Means: a simple tracking system and current fleet information. What: asks their availability. [23:11, 23:38] [_uvWsGqWxr0; Fleet management (construction), line 156]
+- example: HR template. Who: workforce applications team (company name heard as "capital site", name not checked). Problems: manual onboarding, disconnected HR systems, little view of engagement metrics. Focus: automate onboarding and benefits admin, centralise employee records, show retention risk. Outcomes: lower turnover and faster hiring. What: availability Thursday or Friday this week. [23:59, 24:11] [_uvWsGqWxr0; HR, line 169]
+- claim (advice): Connor Murray says: Do not let the subject line lose a good email: many reps write good emails but use subject lines that read as fake, salesy or marketing-like. [42:25] [_uvWsGqWxr0; Subject lines, line 262]
+- claim (advice): Connor Murray says: Salesy or odd subject lines can get you flagged as spam, so avoid ones such as "Let's 10X your fleet efficiency", the personal-sounding "Connor saw this and thought of you", and the rivalry hook "Your competition's already doing this". Also avoid percentage outcomes such as improving ops efficiency by 32%, and "Can you help me?". [42:25, 42:53] [_uvWsGqWxr0; Subject lines, line 267]
+- claim (advice): Connor Murray says: Keep subject lines to 3 or 4 words at most: their name, your name plus "intro" or "introduction"; their company, your company plus "intro"; a likely priority for the list, such as fleet tracking for XYZ; both names plus the topic, such as "John/Connor fleet tracking"; or "Intro" with XYZ's fleet team. [42:53, 43:18] [_uvWsGqWxr0; Subject lines, line 275]
+- claim (advice): Connor Murray says: Match the subject line to the email's content, or you do more harm than good. [43:47] [_uvWsGqWxr0; Subject lines, line 283]
+- claim (advice): Connor Murray says: Win with the email, not the subject line: clarity beats cleverness, and people open and read emails they understand. Trying to win with the subject sounds salesy and manipulative. [44:17] [_uvWsGqWxr0; Subject lines, line 285]
+
+## Personalization
+
+Sources: 30
+Also called: custom fields
+
+Links:
+- is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes after: Account research. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- is done with: Account research. Researched facts are used so that no copy is generic. [rAnJtbvq6xo; Step 7: research and signals, line 118]
+- is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
+- is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
+- is done with: AI assistants in outbound. Claude researched each account and wrote the brief behind each personalized podcast. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 201]
+- is shaped by: Buying signals. A signal can serve as personalisation in outreach. [jEkDgA8hPmo; Step 5: signals, line 186]
+- is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
+- shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
+- link not explained: Cold email copy. [DoPx2vGYkoA]
+- is part of: Cold email copy. A personal opening line is one of the parts of the email. [JNs9AKrjT28; Email copy, line 42]
+- shapes: Cold email deliverability. Personal lines on off-fit leads cut spam reports. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 195]
+- comes before: Cold email deliverability. The outreach is written first and then sent so that it reaches the inbox. [iZn-AXStCB0; Position, line 13]
+- shapes: Cold email results. He says personalisation, a matched case study and multi-channel follow-up raise the meeting book rate. [RcTjoLcUtgw; His figures, line 70]
+- is shaped by: Data enrichment. A formula column turns the enriched top client or service into a line for the email. [hpp8e7NZsDY; Clay enrichment, line 166]
+- is shaped by: Data enrichment. Extra company details are gathered to personalise the emails with. [NjNHNa1R_OM; Campaign 1: active job posts, line 33]
+- is shaped by: Data enrichment. Enriched profile data is called essential for AI personalisation. [iZn-AXStCB0; Step 1: build the lead list, line 61]
+- is done with: Email sequencers. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
+- is shaped by: List building. Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach. [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 110]
+- is shaped by: List building. The reason the list was built supplies the relevance to put in the copy. [WJhUygkLl_0; Relevance and personalisation, line 211]
+- comes after: List building. The order given is to find the right people, then write human-sounding outreach. [iZn-AXStCB0; Position, line 13]
+- is shaped by: List building. Company classifications decide how offer and copy are adjusted. [fp5oFzSQUQQ; Lead list, line 119]
+- is shaped by: Market segmentation. With one persona and segment per list, the script written for it is enough without AI personalization. [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 112]
+- is shaped by: Reply handling. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
+- is set against: Video in outreach. He tells viewers to scale authority with one video, not personalization. [hpp8e7NZsDY; His example script, line 345]
+
+Items:
+- example: Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07] [xLgUmmygR2I; Step 3: lead list, line 45]
+- claim (opinion): Jayden Leilua says: These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37] [xLgUmmygR2I; Step 3: lead list, line 46]
+- example: Demo prompt: write the decision maker a personalised email referencing the recent hiring in sales and growth, asking how he plans to ramp up and train new people, and offering a free trial of a cold calling training tool [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52] [ko1iHUuk3vA; Demo: from research to email, line 56]
+- claim (opinion): Hlib Storchak says: He calls the AI-written email excellent because it references a specific trigger, heavy sales hiring [06:41, 06:44, 06:47, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 74]
+- claim (opinion): Tim Yakubson says: The step that matters most is turning leads into personalised outreach at scale, which the video touched on only briefly. [35:09, 35:16] [9ZgJyU9OCx0; Position, line 20]
+- example: His icebreaker prompt first asks the AI to summarise anything personal about the prospect or company usable as an icebreaker, then asks for one sentence under 12 words with a non-obvious observation from the company, LinkedIn or recent news, and finally ties the line to automating and saving time on market research reports. [22:44, 22:46, 22:50, 22:57, 23:01, 23:04, 23:08] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 124]
+- example: A sample AI icebreaker, drawn from the prospect's LinkedIn headline and job description, said the prospect, Sura, automates military health surveys to reclaim research time. [23:35, 23:39, 23:40, 23:47] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 129]
+- claim (advice): Tim Yakubson says: He calls the AI icebreaker dry and suggests allowing more than 12 words for a better one. [23:54, 23:59, 24:05] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 131]
+- claim (product): Tim Yakubson says: In Apollo sequences, variables such as first name or company name come from the curly bracket bottom right; the preview showed a first name variable filled in as "Christian". [26:04, 26:11, 26:17, 26:25] [9ZgJyU9OCx0; Part 5: sequences, line 141]
+- claim (opinion): Tim Yakubson says: A strong Apollo list usually hits the same bottleneck: personalisation. [20:30, 20:36] [9ZgJyU9OCx0; Side topics, line 185]
+- claim (opinion): Tim Yakubson says: He claims the top 0.01% of teams personalise at scale in Clay. [20:46, 20:57] Sells: Unlock Clay course (own-offer). [9ZgJyU9OCx0; Side topics, line 186]
+- claim (opinion): Tim Yakubson says: He claims his free training beats Apollo's own AI personalisation. [21:20] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 188]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: In prospecting, personal hooks work better than general company news or growth figures [00:11:50, 00:12:01] [DtiKujg-gfc; Krista: GTM use cases, line 76]
+- example: To reach Brendan, Krista would have the bot scan his X feed and watch his YouTube videos, then personalise from that [00:12:06, 00:12:10, 00:12:14] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each sentence of each email is personalised from company age, description and recent coverage in major outlets [00:28:51, 00:28:54, 00:29:02] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 135]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Her reps want material that feels custom-made for the prospect, which risks off-brand messaging. [50:08, 50:16] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 224]
+- example: A startup had people such as product marketers personalise a one-pager template per company on a rep's request, with plans to move it to AI. [50:24, 50:37, 50:45, 50:47] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 225]
+- claim (prediction): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He expects a template that reads the Salesforce deal and the prospect's website and tailors itself. [50:57, 51:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 226]
+- claim (opinion): Austin Schneider says: He rejects the objection that narrow lists bring fewer replies and personal lines take forever. [06:36, 06:55] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 85]
+- tool: To write emails with AI in Instantly, click add a column, then use AI. He outputs the AI email to a new column and picks Claude as the model, generates test output to get a personalized email, and clicks generate to build the whole AI-written campaign. [07:37, 08:06, 08:41] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 103]
+- claim (advice): Austin Schneider says: Write an AI prompt that draws on the lead's headline, summary and company website, and give the AI-written email a template and clear direction. Data the AI prompt can use: company, industry, website, LinkedIn headline, email, employer and location. [07:37, 11:50, 12:13] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 104]
+- claim (advice): Austin Schneider says: Relevance in AI-written cold emails comes from the prompt; test and rewrite the AI prompt several times to raise relevance. [08:18, 11:50] [h8u840Wm-BI; Writing at scale with AI, line 109]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI pulls data on each prospect from LinkedIn and from the company website. The captions say "Microsoft Intellect" (name not checked). [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 81]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI looks for the prospect problem that your product solves. [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 84]
+- example: In an example email shown on screen, the AI read the prospect's platform and what they do, named their problem as doing cold outreach without landing in spam, and used the prospect's name, their company and product details. [00:05:25, 00:06:52] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 82]
+- tool: Snowflake is adding the vendor Capsule so account teams can record their own intros over the CMO's base demo, because the CMO cannot record 50 to 70 intros. [00:14:11] [J4snZzT7HzY; Next steps named, line 23]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Each account owner wrote a custom intro script for their account, covering the partnership, use case and what the account already does, and the CMO recorded them in the studio. [00:10:33] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 40]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Snowflake built custom landing pages per account carrying the account executive's account-specific content. [00:11:26] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 42]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: In outbound owned by sales, the AE opened with a personal email carrying a prospect-specific estimate from the Claude skill of revenue recoverable from failed subscriber payments. [00:32:35, 00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 138]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Each podcast covers why the company fits, its current focus from external signals and research, its customers' needs, and Lendio's place in that story, compressing a 60-minute business case into five minutes. [00:39:08] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 179]
+- claim (method): Jayden Leilua says: Top client or service column in Clay: the prompt finds the top case study's client name, or falls back to the main service, as plain text in one of two formats. A formula column converts that into text you can drop into an email, such as a line saying the prospects want help with cyber security and data protection. [00:26:52, 00:27:21] [hpp8e7NZsDY; Clay enrichment, line 165]
+- example: Follow-up prompt to his skill: clean company names, add a top case study column, fall back to top service. Reading 50 websites and writing that copy took about two minutes. [00:34:26, 00:34:56] Sells: Velocityflow free lead magnets (own-offer). [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 189]
+- claim (explanation): Jayden Leilua says: Each row gets its own line, such as 'prospects looking for executive search', because no database filters perfectly, and personal lines on off-fit leads cut spam reports. [00:36:02, 00:36:32] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 194]
+- claim (method): Tim Yakubson says: Use Clay for AI enrichment and public data to make outreach relevant. [00:12:55] [JV1rc3lbUZ4; Day to day, line 73]
+- claim (explanation): Tim Yakubson says: Buying a list and blasting it no longer works; buyers expect visible research, which needs these tools. [00:21:38] [JV1rc3lbUZ4; Misconceptions, line 106]
+- example: Screenshot a prospect's Facebook ad with ScrapingBee, email it and ask a relevant question (name not checked). [00:44:34] [JV1rc3lbUZ4; Outreach ideas seen in others' workflows, line 221]
+- example: With DynaPictures, layer a prospect's LinkedIn logo and picture into a custom image for account-based marketing (name not checked). Visible effort, automated at scale, is used to get into an account. [00:44:59] [JV1rc3lbUZ4; Outreach ideas seen in others' workflows, line 222]
+- claim (method): Remo Duzkale says: The copy used no AI writing, only a placeholder filled by region, which he was happy with. [11:13, 11:43] [CdHBkAhQHNc; Step 5: fixes during the build, line 132]
+- claim (advice): Remo Duzkale says: Add the personalisation fields before sending; his first preview lacked them. The fix adds the recipient's first name, a sign-off with his name and a company name, and a "sent from my phone" line under the sign-off. [11:43, 12:07, 12:37] [CdHBkAhQHNc; Step 6: copy, line 142]
+- claim (method): Michael Gardiner says: Add a spreadsheet column, taken from each company's website, explaining that company's ideal customer. The website details help show who each company works with. [02:18, 03:34] [NjNHNa1R_OM; Campaign 1: active job posts, line 37]
+- claim (advice): Michael Gardiner says: Find prospects who share a personal interest with the sender, such as having a dog, a tactic his team has long used. The common ground earns a bit more attention, especially if it touches their work, and gives a way to start a conversation. [04:52, 05:21, 05:50] [NjNHNa1R_OM; Campaign 2: shared interests, line 54]
+- claim (advice): Michael Gardiner says: As a quality check, review the proof of skateboarding for each person. The context can be found by searching for the word "skateboard". [07:52] [NjNHNa1R_OM; Campaign 2: shared interests, line 72]
+- example: Example proofs are a New York University piece saying the person writes daily and skates hard, and a ProRider profile of a professional skateboarder since 1995 who owns Woodchuck (names not checked). He says the ProRider example is not ideal for personalisation, only very basic. [08:14] [NjNHNa1R_OM; Campaign 2: shared interests, line 74]
+- claim (method): Michael Gardiner says: Find ideal customers who share an experience with you, such as volunteering for the Special Olympics as he did. The email tells the prospect you both volunteered there, then leads from that into your pitch (captions unclear). [08:49] [NjNHNa1R_OM; Campaign 3: shared experience, line 80]
+- claim (method): Michael Gardiner says: Email people who have the same name as you, for example greeting Michael and saying you are Michael Gardiner too. He admits it is odd, not very sophisticated and perhaps one of the most outlandish campaigns you will hear of, but says it works. [09:36, 10:03] [NjNHNa1R_OM; Campaign 4: same name, line 91]
+- claim (result): Michael Gardiner says: He has emailed all the same-name prospects found and calls it a fairly successful campaign for him. His team has also run it for a few clients. [10:53] Sells: dfymeetings.com (own-offer). [NjNHNa1R_OM; Campaign 4: same name, line 100]
+- claim (method): Michael Gardiner says: Target people who have appeared on podcasts and thank them in the email for the advice they gave on the podcast. [10:53, 11:53] [NjNHNa1R_OM; Campaign 5: podcast guests, line 105]
+- claim (method): Michael Gardiner says: Add two columns for the next email: the compliment or advice, and the podcast name. The results hold the episode number, episode link, the usual contact details and a personalised line about the advice or a compliment for each guest. [12:22, 12:41] [NjNHNa1R_OM; Campaign 5: podcast guests, line 112]
+- example: For a site-speed client a year or two ago, they pulled each store's product price, estimated monthly sales and site speed; the email argued that 500 ms of added speed could lift conversion 7%, with revenue gain calculated per store. The offer cost about $5,000, which made it an easy decision. [39:38, 40:05] [3jIhI-joTMc; Ecommerce stores, line 232]
+- claim (method): Patrick Spychalski says: Agents fill variable sentences or part sentences in the template, Mad Libs style; for example about half is static, such as the value proposition, with a dynamic opening on why you are reaching out. [44:25, 44:47] [3jIhI-joTMc; Copywriting, line 263]
+- claim (result): Patrick Spychalski says: The human touch makes a major difference in results for some companies: a person can call or follow up informally, and his casual hand-written messages do much better than formulaic AI outbound. [48:15, 48:38] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 290]
+- claim (advice): Tim Yakubson says: PredictLeads crawls company websites for the main customers named there; in cold email, name the prospect's key customers in the opening line or subject line. His reasoning is that a founder or executive who sees big customers named will likely think the email is legitimate. [01:29, 01:57] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 40]
+- claim (explanation): Aaron Shepherd says: A few years ago, hand-researched prospects, relevant first lines and tailored pitches were hard to do at scale, so the few who did it well stood out. AI tools have made mass personalisation available to nearly everyone, so it is now the baseline and no longer an edge, yet most senders have not noticed and keep reusing templates that do not work. [00:26, 00:43, 01:12] [BUG4J-NFA9A; Why personalisation stopped working, line 21]
+- claim (opinion): Aaron Shepherd says: The harder an email tries to look human and personal, the more it reads as an outbound campaign. People who get dozens of these a week ignore them faster than ever. [00:43] [BUG4J-NFA9A; Why personalisation stopped working, line 24]
+- claim (method): Michael Kyriakides says: The aim of the research is no generic copy, with every message hyper-personalised. [12:55] [rAnJtbvq6xo; Step 7: research and signals, line 118]
+- claim (method): Michael Kyriakides says: For each company or persona, signals are ranked by relevance and the engine works down until it finds a publicly observable one worth using. Fallback 1 is a role pain point for the persona from job adverts or industry knowledge and fallback 2 is a predicted industry pain point, so there is always something to lead with. [13:18, 13:40, 14:10] [rAnJtbvq6xo; Step 8: observation waterfall, line 121]
+- tool: Spintax in Instantly makes each message slightly different. [20:20] [rAnJtbvq6xo; The finished demo campaign, line 182]
+- claim (advice): Richard Illingworth says: Know something real about the person you contact. Part 2 of the email, the opening line, should be personal and show you looked into them. [01:58] [JNs9AKrjT28; Email copy, line 36]
+- claim (opinion): Richard Illingworth says: Illingworth does not know if Aidan used a system with a GPT or one-to-one research, but the outreach felt very personal, and he calls it some of the best he has seen in a very long time. [05:17, 05:46] [JNs9AKrjT28; Give before you ask, line 98]
+- claim (advice): Nick Abraham says: The reason the list was built supplies the relevance, so put it in the copy. For example, a PS saying you saw they follow a named company on LinkedIn always does very well. [49:04, 49:28] [WJhUygkLl_0; Relevance and personalisation, line 211]
+- claim (opinion): Nick Abraham says: Abraham would pick relevance over personalisation every time. [50:20] [WJhUygkLl_0; Relevance and personalisation, line 213]
+- claim (result): Nick Abraham says: With a weak offer and nothing else, light goofy personalisation slightly raises positive replies. For example, a client with an undifferentiated web design offer and no notable case study needed that kind of personalisation. [49:28, 49:52, 50:20] [WJhUygkLl_0; Relevance and personalisation, line 214]
+- example: A PS naming who recommended the prospect on LinkedIn creates a sense of connection. [50:20, 50:50] [WJhUygkLl_0; Relevance and personalisation, line 216]
+- claim (method): Jay Feldman says: Micro SaaS lead magnets have replaced all of Jay's earlier AI personalisation and AI pre-research. [24:46] [26YGlf4IxQE; Position, line 16]
+- claim (explanation): Jay Feldman says: The perceived value magnet weakened as the market learned to spot AI-written personalisation and sequences, and delete them. [03:15, 03:24] [26YGlf4IxQE; Last year's method: perceived value magnet, line 29]
+- claim (opinion): Christian Plascencia says: AI personalization is hugely overhyped and mostly useless: about 90% of his campaigns have none, his best campaign ever had zero, and with one persona and segment per list the list becomes the message. Mentioning a recent LinkedIn post or praising who they sell to is useless, and in 2026 prospects know such lines are AI, not handwritten. [12:55, 13:23, 13:52, 14:20] [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 109]
+- claim (advice): Christian Plascencia says: When AI personalization is used, it should amplify the offer, for example AI writing campaign ideas for the prospect's company so they can picture what they would get. [13:23, 13:52] [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 113]
+- claim (advice): Taylor Haren says: Do not over-personalise cold emails with AI. [10:20] [BGGD08Hponc; Copy and deliverability rules, line 104]
+- claim (advice): David Walker-Dobson says: Personalisation can also be done at the contact layer of enrichment. [04:56] [orVVn-APQMI; Enrichment design: four layers, line 68]
+- claim (explanation): Austin Schneider says: The old trade-off was deep personalisation for a few people, slowly, or generic volume that got no replies, and it capped the whole cold email channel. AI removes it, so each message can be researched and written for one person; the mechanics of cold email are unchanged, but the scale of personalisation is completely different. [02:05, 02:34] [iZn-AXStCB0; Why AI-personalised outbound works now, line 34]
+- claim (method): Austin Schneider says: The old method was to export the list and write lines by hand, and last year's was to generate them with a separate LLM. Now you add a column in Instantly and choose use AI. [05:00] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 2: write the personalised lines, line 66]
+- tool: The AI column in Instantly can write a whole email, an opening line from the mapped columns, a subject line or a LinkedIn message, research or summarise a company, find competitors, clean or reformat data and identify pain points. You can use ChatGPT or another LLM of your choice, and the AI options include light speed agent (name not checked). [05:00, 05:25, 05:34] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 2: write the personalised lines, line 69]
+- claim (advice): Austin Schneider says: For AI lines, Option 1 is verified templates, where you check the result to confirm it works. Option 2 is a custom prompt built around your own business, which he prefers for really precise lines. [06:03] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 2: write the personalised lines, line 81]
+- example: Example prompt: the context states that you help marketing agencies win clients through outbound email and LinkedIn; the task is three short outbound growth ideas tailored to the company; the format is to open with something specific seen about them, then offer ideas for reaching a wanted outcome. The prompt is given the data tags it can draw on. [06:28, 06:53] [iZn-AXStCB0; Step 2: write the personalised lines, line 83]
+- claim (method): Austin Schneider says: Paste the prompt into the instructions, choose the LLM, preview the result and keep refining if the output is not convincing; he compared a second LLM and picked Anthropic. He tweaks the prompt to bring in more of what the business does, tied to outbound, then generates the AI column for the enriched leads; the column can be edited and renamed, here to "three ideas". [06:53, 07:22, 07:40, 08:02, 08:15] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 2: write the personalised lines, line 87]
+- example: Example generated ideas: send personalised video audits of prospects' wasted Google Ads spend to book qualified meetings, and target companies running their own Facebook campaigns with specific fixes to win retainer clients. [07:22] [iZn-AXStCB0; Step 2: write the personalised lines, line 90]
+- claim (advice): Austin Schneider says: The line should add value specific to that person: relevance wins now, not generic "saw your latest post" AI slop. [07:40, 08:02] [iZn-AXStCB0; Step 2: write the personalised lines, line 94]
+- claim (explanation): Jordan Platten says: AI now writes whole emails per lead within the framework, not only the first line, where before only name and company fields were merged in. He says results could beat his estimates because of this. [07:45, 16:39] [RcTjoLcUtgw; His figures, line 67]
+- claim (method): Jordan Platten says: AI matches each lead to the most relevant proof using the lead's niche, score and data, and he says matched proof sharply raises reply and meeting book rates. [15:40, 16:10] [RcTjoLcUtgw; Three inputs, line 145]
+- claim (method): Jordan Platten says: The lead data used is the company LinkedIn page, revenue level if public, tech stack, and recent social media or news activity. [16:10] [RcTjoLcUtgw; Three inputs, line 147]
+- claim (opinion): Rob Sobers, interviewed by Dave says: ABM-style personalization mostly does not work on Sobers or Varonis: showing a prospect personal details or their own logo feels fake to him, and personalizing around the use case matters far more. If your metrics show personalization works for you, lean into it. [23:30, 23:59] [pGqypiAg7vE; Position, line 15]
+- claim (advice): Oliver Marshall says: Adjust the offer and copy to each company classification to make emails more relevant. [13:24, 13:54] [fp5oFzSQUQQ; Lead list, line 119]
+- claim (advice): Connor Murray says: Avoid the fake-personalised framework of personalisation, observation, problem insight, social proof and soft call to action, such as noting delivery growth, asking about manual routing, citing similar customers cutting dispatcher work and suggesting a quick look. It does not imply a meeting or even that a reply is needed, reads as fake spray and pray, cannot be done at scale and at high volume is spotted every time, with the opposite of the intended effect. It can work for 3 to 5 very specific people when the observation is accurate. [06:54, 07:19, 07:43, 07:50, 08:18] [_uvWsGqWxr0; Failure 1: the fake-personalised framework, line 51]
+- claim (opinion): Connor Murray says: New reps tend to drift from a plain who-and-why email into elaborate personalisation learned from LinkedIn influencers or enablement training. Deep personalisation sometimes has its place, but an SDR after 10 to 15 or more meetings a month cannot send enough with those frameworks. [09:22, 09:42, 10:02] [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 74]
+- claim (advice): Connor Murray says: The base templates are for 80 to 100 or more contacts sharing title, department or trigger, changing only name and company. [24:38, 25:07] [_uvWsGqWxr0; Adding personalisation, line 176]
+- claim (method): Connor Murray says: Observation variant: open with news such as the prospect's data centre expansion, then keep the who, why, what body. A real observation, such as a top account's expansion seen on LinkedIn, gets attention and shows you are a real person. [25:27, 25:51, 26:13] [_uvWsGqWxr0; Adding personalisation, line 177]
+- claim (advice): Connor Murray says: Context-led variant, which he thinks is the best form of email when possible: open with what a colleague of theirs told you, such as storage reliability and downtime priorities, using a priority you actually heard for that quarter or year in the first sentence. It usually needs an earlier call or discovery meeting with someone at the company. Name the colleague if comfortable, or refer to people on their team, and keep the three-paragraph body under the added context. [26:26, 26:55, 27:25] [_uvWsGqWxr0; Adding personalisation, line 179]
 
 ## Data enrichment
 
@@ -1276,126 +1427,9 @@ Items:
 - claim (prediction): Amos Bar Joseph says: A new Swan pricing change due in the month after the recording date will make data extremely cheap. Swan aims for near-zero margin on data because it is an AI company and data is its wedge. [01:01:09] Sells: Swan (own-offer). [qlQKWvuLSU0; Actions and next steps, line 25]
 - claim (product): Amos Bar Joseph says: Swan's data comes from dozens of enrichment providers through a marketplace and is paid for with pay-as-you-go credits. [01:00:41] Sells: Swan (own-offer). [qlQKWvuLSU0; CRM and data, line 181]
 
-## Personalization
-
-Sources: 29
-Also called: custom fields
-
-Links:
-- is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
-- comes after: Account research. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- is done with: Account research. Researched facts are used so that no copy is generic. [rAnJtbvq6xo; Step 7: research and signals, line 118]
-- is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
-- is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
-- is done with: AI assistants in outbound. Claude researched each account and wrote the brief behind each personalized podcast. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 201]
-- is shaped by: Buying signals. A signal can serve as personalisation in outreach. [jEkDgA8hPmo; Step 5: signals, line 186]
-- is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
-- shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
-- link not explained: Cold email copy. [DoPx2vGYkoA]
-- is part of: Cold email copy. A personal opening line is one of the parts of the email. [JNs9AKrjT28; Email copy, line 42]
-- shapes: Cold email deliverability. Personal lines on off-fit leads cut spam reports. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 195]
-- comes before: Cold email deliverability. The outreach is written first and then sent so that it reaches the inbox. [iZn-AXStCB0; Position, line 13]
-- shapes: Cold email results. He says personalisation, a matched case study and multi-channel follow-up raise the meeting book rate. [RcTjoLcUtgw; His figures, line 70]
-- is shaped by: Data enrichment. A formula column turns the enriched top client or service into a line for the email. [hpp8e7NZsDY; Clay enrichment, line 166]
-- is shaped by: Data enrichment. Extra company details are gathered to personalise the emails with. [NjNHNa1R_OM; Campaign 1: active job posts, line 33]
-- is shaped by: Data enrichment. Enriched profile data is called essential for AI personalisation. [iZn-AXStCB0; Step 1: build the lead list, line 61]
-- is done with: Email sequencers. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
-- is shaped by: List building. Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach. [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 110]
-- is shaped by: List building. The reason the list was built supplies the relevance to put in the copy. [WJhUygkLl_0; Relevance and personalisation, line 211]
-- comes after: List building. The order given is to find the right people, then write human-sounding outreach. [iZn-AXStCB0; Position, line 13]
-- is shaped by: List building. Company classifications decide how offer and copy are adjusted. [fp5oFzSQUQQ; Lead list, line 119]
-- is shaped by: Market segmentation. With one persona and segment per list, the script written for it is enough without AI personalization. [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 112]
-- is shaped by: Reply handling. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
-- is set against: Video in outreach. He tells viewers to scale authority with one video, not personalization. [hpp8e7NZsDY; His example script, line 345]
-
-Items:
-- example: Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07] [xLgUmmygR2I; Step 3: lead list, line 45]
-- claim (opinion): Jayden Leilua says: These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37] [xLgUmmygR2I; Step 3: lead list, line 46]
-- example: Demo prompt: write the decision maker a personalised email referencing the recent hiring in sales and growth, asking how he plans to ramp up and train new people, and offering a free trial of a cold calling training tool [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52] [ko1iHUuk3vA; Demo: from research to email, line 56]
-- claim (opinion): Hlib Storchak says: He calls the AI-written email excellent because it references a specific trigger, heavy sales hiring [06:41, 06:44, 06:47, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 74]
-- claim (opinion): Tim Yakubson says: The step that matters most is turning leads into personalised outreach at scale, which the video touched on only briefly. [35:09, 35:16] [9ZgJyU9OCx0; Position, line 20]
-- example: His icebreaker prompt first asks the AI to summarise anything personal about the prospect or company usable as an icebreaker, then asks for one sentence under 12 words with a non-obvious observation from the company, LinkedIn or recent news, and finally ties the line to automating and saving time on market research reports. [22:44, 22:46, 22:50, 22:57, 23:01, 23:04, 23:08] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 124]
-- example: A sample AI icebreaker, drawn from the prospect's LinkedIn headline and job description, said the prospect, Sura, automates military health surveys to reclaim research time. [23:35, 23:39, 23:40, 23:47] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 129]
-- claim (advice): Tim Yakubson says: He calls the AI icebreaker dry and suggests allowing more than 12 words for a better one. [23:54, 23:59, 24:05] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 131]
-- claim (product): Tim Yakubson says: In Apollo sequences, variables such as first name or company name come from the curly bracket bottom right; the preview showed a first name variable filled in as "Christian". [26:04, 26:11, 26:17, 26:25] [9ZgJyU9OCx0; Part 5: sequences, line 141]
-- claim (opinion): Tim Yakubson says: A strong Apollo list usually hits the same bottleneck: personalisation. [20:30, 20:36] [9ZgJyU9OCx0; Side topics, line 185]
-- claim (opinion): Tim Yakubson says: He claims the top 0.01% of teams personalise at scale in Clay. [20:46, 20:57] Sells: Unlock Clay course (own-offer). [9ZgJyU9OCx0; Side topics, line 186]
-- claim (opinion): Tim Yakubson says: He claims his free training beats Apollo's own AI personalisation. [21:20] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 188]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: In prospecting, personal hooks work better than general company news or growth figures [00:11:50, 00:12:01] [DtiKujg-gfc; Krista: GTM use cases, line 76]
-- example: To reach Brendan, Krista would have the bot scan his X feed and watch his YouTube videos, then personalise from that [00:12:06, 00:12:10, 00:12:14] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each sentence of each email is personalised from company age, description and recent coverage in major outlets [00:28:51, 00:28:54, 00:29:02] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 135]
-- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Her reps want material that feels custom-made for the prospect, which risks off-brand messaging. [50:08, 50:16] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 224]
-- example: A startup had people such as product marketers personalise a one-pager template per company on a rep's request, with plans to move it to AI. [50:24, 50:37, 50:45, 50:47] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 225]
-- claim (prediction): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He expects a template that reads the Salesforce deal and the prospect's website and tailors itself. [50:57, 51:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 226]
-- claim (opinion): Austin Schneider says: He rejects the objection that narrow lists bring fewer replies and personal lines take forever. [06:36, 06:55] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 85]
-- tool: To write emails with AI in Instantly, click add a column, then use AI. He outputs the AI email to a new column and picks Claude as the model, generates test output to get a personalized email, and clicks generate to build the whole AI-written campaign. [07:37, 08:06, 08:41] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 103]
-- claim (advice): Austin Schneider says: Write an AI prompt that draws on the lead's headline, summary and company website, and give the AI-written email a template and clear direction. Data the AI prompt can use: company, industry, website, LinkedIn headline, email, employer and location. [07:37, 11:50, 12:13] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 104]
-- claim (advice): Austin Schneider says: Relevance in AI-written cold emails comes from the prompt; test and rewrite the AI prompt several times to raise relevance. [08:18, 11:50] [h8u840Wm-BI; Writing at scale with AI, line 109]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI pulls data on each prospect from LinkedIn and from the company website. The captions say "Microsoft Intellect" (name not checked). [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 81]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI looks for the prospect problem that your product solves. [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 84]
-- example: In an example email shown on screen, the AI read the prospect's platform and what they do, named their problem as doing cold outreach without landing in spam, and used the prospect's name, their company and product details. [00:05:25, 00:06:52] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 82]
-- tool: Snowflake is adding the vendor Capsule so account teams can record their own intros over the CMO's base demo, because the CMO cannot record 50 to 70 intros. [00:14:11] [J4snZzT7HzY; Next steps named, line 23]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Each account owner wrote a custom intro script for their account, covering the partnership, use case and what the account already does, and the CMO recorded them in the studio. [00:10:33] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 40]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Snowflake built custom landing pages per account carrying the account executive's account-specific content. [00:11:26] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 42]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: In outbound owned by sales, the AE opened with a personal email carrying a prospect-specific estimate from the Claude skill of revenue recoverable from failed subscriber payments. [00:32:35, 00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 138]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Each podcast covers why the company fits, its current focus from external signals and research, its customers' needs, and Lendio's place in that story, compressing a 60-minute business case into five minutes. [00:39:08] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 179]
-- claim (method): Jayden Leilua says: Top client or service column in Clay: the prompt finds the top case study's client name, or falls back to the main service, as plain text in one of two formats. A formula column converts that into text you can drop into an email, such as a line saying the prospects want help with cyber security and data protection. [00:26:52, 00:27:21] [hpp8e7NZsDY; Clay enrichment, line 165]
-- example: Follow-up prompt to his skill: clean company names, add a top case study column, fall back to top service. Reading 50 websites and writing that copy took about two minutes. [00:34:26, 00:34:56] Sells: Velocityflow free lead magnets (own-offer). [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 189]
-- claim (explanation): Jayden Leilua says: Each row gets its own line, such as 'prospects looking for executive search', because no database filters perfectly, and personal lines on off-fit leads cut spam reports. [00:36:02, 00:36:32] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 194]
-- claim (method): Tim Yakubson says: Use Clay for AI enrichment and public data to make outreach relevant. [00:12:55] [JV1rc3lbUZ4; Day to day, line 73]
-- claim (explanation): Tim Yakubson says: Buying a list and blasting it no longer works; buyers expect visible research, which needs these tools. [00:21:38] [JV1rc3lbUZ4; Misconceptions, line 106]
-- example: Screenshot a prospect's Facebook ad with ScrapingBee, email it and ask a relevant question (name not checked). [00:44:34] [JV1rc3lbUZ4; Outreach ideas seen in others' workflows, line 221]
-- example: With DynaPictures, layer a prospect's LinkedIn logo and picture into a custom image for account-based marketing (name not checked). Visible effort, automated at scale, is used to get into an account. [00:44:59] [JV1rc3lbUZ4; Outreach ideas seen in others' workflows, line 222]
-- claim (method): Remo Duzkale says: The copy used no AI writing, only a placeholder filled by region, which he was happy with. [11:13, 11:43] [CdHBkAhQHNc; Step 5: fixes during the build, line 132]
-- claim (advice): Remo Duzkale says: Add the personalisation fields before sending; his first preview lacked them. The fix adds the recipient's first name, a sign-off with his name and a company name, and a "sent from my phone" line under the sign-off. [11:43, 12:07, 12:37] [CdHBkAhQHNc; Step 6: copy, line 142]
-- claim (method): Michael Gardiner says: Add a spreadsheet column, taken from each company's website, explaining that company's ideal customer. The website details help show who each company works with. [02:18, 03:34] [NjNHNa1R_OM; Campaign 1: active job posts, line 37]
-- claim (advice): Michael Gardiner says: Find prospects who share a personal interest with the sender, such as having a dog, a tactic his team has long used. The common ground earns a bit more attention, especially if it touches their work, and gives a way to start a conversation. [04:52, 05:21, 05:50] [NjNHNa1R_OM; Campaign 2: shared interests, line 54]
-- claim (advice): Michael Gardiner says: As a quality check, review the proof of skateboarding for each person. The context can be found by searching for the word "skateboard". [07:52] [NjNHNa1R_OM; Campaign 2: shared interests, line 72]
-- example: Example proofs are a New York University piece saying the person writes daily and skates hard, and a ProRider profile of a professional skateboarder since 1995 who owns Woodchuck (names not checked). He says the ProRider example is not ideal for personalisation, only very basic. [08:14] [NjNHNa1R_OM; Campaign 2: shared interests, line 74]
-- claim (method): Michael Gardiner says: Find ideal customers who share an experience with you, such as volunteering for the Special Olympics as he did. The email tells the prospect you both volunteered there, then leads from that into your pitch (captions unclear). [08:49] [NjNHNa1R_OM; Campaign 3: shared experience, line 80]
-- claim (method): Michael Gardiner says: Email people who have the same name as you, for example greeting Michael and saying you are Michael Gardiner too. He admits it is odd, not very sophisticated and perhaps one of the most outlandish campaigns you will hear of, but says it works. [09:36, 10:03] [NjNHNa1R_OM; Campaign 4: same name, line 91]
-- claim (result): Michael Gardiner says: He has emailed all the same-name prospects found and calls it a fairly successful campaign for him. His team has also run it for a few clients. [10:53] Sells: dfymeetings.com (own-offer). [NjNHNa1R_OM; Campaign 4: same name, line 100]
-- claim (method): Michael Gardiner says: Target people who have appeared on podcasts and thank them in the email for the advice they gave on the podcast. [10:53, 11:53] [NjNHNa1R_OM; Campaign 5: podcast guests, line 105]
-- claim (method): Michael Gardiner says: Add two columns for the next email: the compliment or advice, and the podcast name. The results hold the episode number, episode link, the usual contact details and a personalised line about the advice or a compliment for each guest. [12:22, 12:41] [NjNHNa1R_OM; Campaign 5: podcast guests, line 112]
-- example: For a site-speed client a year or two ago, they pulled each store's product price, estimated monthly sales and site speed; the email argued that 500 ms of added speed could lift conversion 7%, with revenue gain calculated per store. The offer cost about $5,000, which made it an easy decision. [39:38, 40:05] [3jIhI-joTMc; Ecommerce stores, line 232]
-- claim (method): Patrick Spychalski says: Agents fill variable sentences or part sentences in the template, Mad Libs style; for example about half is static, such as the value proposition, with a dynamic opening on why you are reaching out. [44:25, 44:47] [3jIhI-joTMc; Copywriting, line 263]
-- claim (result): Patrick Spychalski says: The human touch makes a major difference in results for some companies: a person can call or follow up informally, and his casual hand-written messages do much better than formulaic AI outbound. [48:15, 48:38] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 290]
-- claim (advice): Tim Yakubson says: PredictLeads crawls company websites for the main customers named there; in cold email, name the prospect's key customers in the opening line or subject line. His reasoning is that a founder or executive who sees big customers named will likely think the email is legitimate. [01:29, 01:57] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 40]
-- claim (explanation): Aaron Shepherd says: A few years ago, hand-researched prospects, relevant first lines and tailored pitches were hard to do at scale, so the few who did it well stood out. AI tools have made mass personalisation available to nearly everyone, so it is now the baseline and no longer an edge, yet most senders have not noticed and keep reusing templates that do not work. [00:26, 00:43, 01:12] [BUG4J-NFA9A; Why personalisation stopped working, line 21]
-- claim (opinion): Aaron Shepherd says: The harder an email tries to look human and personal, the more it reads as an outbound campaign. People who get dozens of these a week ignore them faster than ever. [00:43] [BUG4J-NFA9A; Why personalisation stopped working, line 24]
-- claim (method): Michael Kyriakides says: The aim of the research is no generic copy, with every message hyper-personalised. [12:55] [rAnJtbvq6xo; Step 7: research and signals, line 118]
-- claim (method): Michael Kyriakides says: For each company or persona, signals are ranked by relevance and the engine works down until it finds a publicly observable one worth using. Fallback 1 is a role pain point for the persona from job adverts or industry knowledge and fallback 2 is a predicted industry pain point, so there is always something to lead with. [13:18, 13:40, 14:10] [rAnJtbvq6xo; Step 8: observation waterfall, line 121]
-- tool: Spintax in Instantly makes each message slightly different. [20:20] [rAnJtbvq6xo; The finished demo campaign, line 182]
-- claim (advice): Richard Illingworth says: Know something real about the person you contact. Part 2 of the email, the opening line, should be personal and show you looked into them. [01:58] [JNs9AKrjT28; Email copy, line 36]
-- claim (opinion): Richard Illingworth says: Illingworth does not know if Aidan used a system with a GPT or one-to-one research, but the outreach felt very personal, and he calls it some of the best he has seen in a very long time. [05:17, 05:46] [JNs9AKrjT28; Give before you ask, line 98]
-- claim (advice): Nick Abraham says: The reason the list was built supplies the relevance, so put it in the copy. For example, a PS saying you saw they follow a named company on LinkedIn always does very well. [49:04, 49:28] [WJhUygkLl_0; Relevance and personalisation, line 211]
-- claim (opinion): Nick Abraham says: Abraham would pick relevance over personalisation every time. [50:20] [WJhUygkLl_0; Relevance and personalisation, line 213]
-- claim (result): Nick Abraham says: With a weak offer and nothing else, light goofy personalisation slightly raises positive replies. For example, a client with an undifferentiated web design offer and no notable case study needed that kind of personalisation. [49:28, 49:52, 50:20] [WJhUygkLl_0; Relevance and personalisation, line 214]
-- example: A PS naming who recommended the prospect on LinkedIn creates a sense of connection. [50:20, 50:50] [WJhUygkLl_0; Relevance and personalisation, line 216]
-- claim (method): Jay Feldman says: Micro SaaS lead magnets have replaced all of Jay's earlier AI personalisation and AI pre-research. [24:46] [26YGlf4IxQE; Position, line 16]
-- claim (explanation): Jay Feldman says: The perceived value magnet weakened as the market learned to spot AI-written personalisation and sequences, and delete them. [03:15, 03:24] [26YGlf4IxQE; Last year's method: perceived value magnet, line 29]
-- claim (opinion): Christian Plascencia says: AI personalization is hugely overhyped and mostly useless: about 90% of his campaigns have none, his best campaign ever had zero, and with one persona and segment per list the list becomes the message. Mentioning a recent LinkedIn post or praising who they sell to is useless, and in 2026 prospects know such lines are AI, not handwritten. [12:55, 13:23, 13:52, 14:20] [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 109]
-- claim (advice): Christian Plascencia says: When AI personalization is used, it should amplify the offer, for example AI writing campaign ideas for the prospect's company so they can picture what they would get. [13:23, 13:52] [XKXKCbAcsnA; 10. AI personalization only where it makes sense, line 113]
-- claim (advice): Taylor Haren says: Do not over-personalise cold emails with AI. [10:20] [BGGD08Hponc; Copy and deliverability rules, line 104]
-- claim (advice): David Walker-Dobson says: Personalisation can also be done at the contact layer of enrichment. [04:56] [orVVn-APQMI; Enrichment design: four layers, line 68]
-- claim (explanation): Austin Schneider says: The old trade-off was deep personalisation for a few people, slowly, or generic volume that got no replies, and it capped the whole cold email channel. AI removes it, so each message can be researched and written for one person; the mechanics of cold email are unchanged, but the scale of personalisation is completely different. [02:05, 02:34] [iZn-AXStCB0; Why AI-personalised outbound works now, line 34]
-- claim (method): Austin Schneider says: The old method was to export the list and write lines by hand, and last year's was to generate them with a separate LLM. Now you add a column in Instantly and choose use AI. [05:00] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 2: write the personalised lines, line 66]
-- tool: The AI column in Instantly can write a whole email, an opening line from the mapped columns, a subject line or a LinkedIn message, research or summarise a company, find competitors, clean or reformat data and identify pain points. You can use ChatGPT or another LLM of your choice, and the AI options include light speed agent (name not checked). [05:00, 05:25, 05:34] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 2: write the personalised lines, line 69]
-- claim (advice): Austin Schneider says: For AI lines, Option 1 is verified templates, where you check the result to confirm it works. Option 2 is a custom prompt built around your own business, which he prefers for really precise lines. [06:03] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 2: write the personalised lines, line 81]
-- example: Example prompt: the context states that you help marketing agencies win clients through outbound email and LinkedIn; the task is three short outbound growth ideas tailored to the company; the format is to open with something specific seen about them, then offer ideas for reaching a wanted outcome. The prompt is given the data tags it can draw on. [06:28, 06:53] [iZn-AXStCB0; Step 2: write the personalised lines, line 83]
-- claim (method): Austin Schneider says: Paste the prompt into the instructions, choose the LLM, preview the result and keep refining if the output is not convincing; he compared a second LLM and picked Anthropic. He tweaks the prompt to bring in more of what the business does, tied to outbound, then generates the AI column for the enriched leads; the column can be edited and renamed, here to "three ideas". [06:53, 07:22, 07:40, 08:02, 08:15] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 2: write the personalised lines, line 87]
-- example: Example generated ideas: send personalised video audits of prospects' wasted Google Ads spend to book qualified meetings, and target companies running their own Facebook campaigns with specific fixes to win retainer clients. [07:22] [iZn-AXStCB0; Step 2: write the personalised lines, line 90]
-- claim (advice): Austin Schneider says: The line should add value specific to that person: relevance wins now, not generic "saw your latest post" AI slop. [07:40, 08:02] [iZn-AXStCB0; Step 2: write the personalised lines, line 94]
-- claim (explanation): Jordan Platten says: AI now writes whole emails per lead within the framework, not only the first line, where before only name and company fields were merged in. He says results could beat his estimates because of this. [07:45, 16:39] [RcTjoLcUtgw; His figures, line 67]
-- claim (method): Jordan Platten says: AI matches each lead to the most relevant proof using the lead's niche, score and data, and he says matched proof sharply raises reply and meeting book rates. [15:40, 16:10] [RcTjoLcUtgw; Three inputs, line 145]
-- claim (method): Jordan Platten says: The lead data used is the company LinkedIn page, revenue level if public, tech stack, and recent social media or news activity. [16:10] [RcTjoLcUtgw; Three inputs, line 147]
-- claim (opinion): Rob Sobers, interviewed by Dave says: ABM-style personalization mostly does not work on Sobers or Varonis: showing a prospect personal details or their own logo feels fake to him, and personalizing around the use case matters far more. If your metrics show personalization works for you, lean into it. [23:30, 23:59] [pGqypiAg7vE; Position, line 15]
-- claim (advice): Oliver Marshall says: Adjust the offer and copy to each company classification to make emails more relevant. [13:24, 13:54] [fp5oFzSQUQQ; Lead list, line 119]
-
 ## Cold email results
 
-Sources: 24
+Sources: 25
 Also called: cold email benchmarks, meeting booked rate, Outbound results
 
 Links:
@@ -1403,10 +1437,12 @@ Links:
 - is shaped by: Account scoring. Lead quality is one driver of where the book rate lands. [RcTjoLcUtgw; His figures, line 64]
 - is shaped by: Buying signals. Signal campaigns get a far better email-to-lead ratio because of higher intent. [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 165]
 - link not explained: Cold email copy. [26YGlf4IxQE]
+- is shaped by: Cold email copy. He says removing passive phrases can lift average reply rate from 2% to 3%. [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 71]
 - is shaped by: Cold email deliverability. The same offer, copy and targets can get completely different results based only on inbox setup. [JNs9AKrjT28; Deliverability and infrastructure, line 137]
 - is shaped by: Cold email deliverability. Deliverability is called the second lever on results. [fp5oFzSQUQQ; Position, line 12]
 - link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
 - link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
+- is shaped by: Follow-up strategy. He says 70 to 80 percent of email meetings come from follow-ups. [_uvWsGqWxr0; Cadence, line 228]
 - link not explained: GTM engineering. [DoPx2vGYkoA]
 - is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
 - link not explained: Is cold email dead. [hpp8e7NZsDY]
@@ -1488,6 +1524,13 @@ Items:
 - claim (advice): Oliver Marshall says: Track meetings booked and target 20% to 40% of leads becoming booked meetings. He thinks this client sits at about 20% to 30%. [05:11, 06:03] [fp5oFzSQUQQ; Lead-to-meeting and show rate, line 56]
 - claim (advice): Oliver Marshall says: Every generated lead has to turn into revenue and ROI, so focus on revenue generated and pipeline value over other metrics. Lead count is only the first step; check meetings, revenue and ROI. [06:50, 14:24, 14:52, 15:45] [fp5oFzSQUQQ; Revenue, line 65]
 - claim (opinion): Oliver Marshall says: Once the offer works, pipeline is mostly a matter of feeding enough volume into the top of the funnel. [12:08] [fp5oFzSQUQQ; Copy, line 96]
+- claim (opinion): Connor Murray says: The email environment has recently become much harder. [00:00] [_uvWsGqWxr0; Position, line 12]
+- claim (result): Connor Murray says: Relevant messages sent often to relevant people get replies and meetings, even from a beginner. [01:59] [_uvWsGqWxr0; Why cold email, line 22]
+- claim (explanation): Connor Murray says: Email scales, so small gains have outsized effects. As an SDR manager with 13 reps at a time, he tracked what moving reply rate from 5% to 6% did to meetings and pipeline. [01:59, 02:29] [_uvWsGqWxr0; Why cold email, line 23]
+- example: Scenario 1: 150 emails sent (he says "in a week", later "per day"), 4% reply rate (1 in 25), 1 in 5 replies (20%) booking a meeting, 1.2 expected meetings per week. Improved: 250 emails, which he calls 20 more emails a day, 5% reply rate (1 in 20), 2.75 meetings per week, with the new booking figure unclear (captions say "20 to 20"). He puts the gain at something like 150 to 250 percent (wording unclear, number not checked), and says the gains are too small to notice day to day or week to week. [03:37, 03:59, 04:28, 04:56] [_uvWsGqWxr0; The inputs, line 33]
+- claim (opinion): Connor Murray says: Sending 150 emails a day for a week with no replies is very demoralising. [05:46] [_uvWsGqWxr0; The inputs, line 44]
+- example: Doubling reply rate from 2% to 4%, all else equal, doubles meetings. [06:25] [_uvWsGqWxr0; The inputs, line 46]
+- claim (explanation): Connor Murray says: Timing matters: the same email may land two months later after an internal issue. For example, financial close software lands better in February, just after year-end close, than in June, August or September. [17:18, 34:28] [_uvWsGqWxr0; General outbound (VP of IT), line 119]
 
 ## Buying signals
 
@@ -2196,14 +2239,15 @@ Items:
 
 ## Market segmentation
 
-Sources: 16
-Also called: niching a campaign
+Sources: 17
+Also called: niching a campaign, buyer personas, persona levels
 
 Links:
 - shapes: Cold email copy. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
 - shapes: Cold email copy. Each segment of the market gets its own copy. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 122]
 - shapes: Cold email copy. A narrow segment lets the copy be far more compelling. [WJhUygkLl_0; Segment and strategy, line 77]
 - comes after: Cold email copy. Segmentation is layered in once copy wins. [BGGD08Hponc; Step 5: segment, line 109]
+- shapes: Cold email copy. Wording should be adapted to the priorities of the target role and industry. [_uvWsGqWxr0; The blueprint, line 90]
 - shapes: Cold email deliverability. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
 - shapes: Cold email deliverability. Being specific about the problem gets more replies, which he links to better deliverability. [JNs9AKrjT28; Lead list and targeting, line 29]
 - shapes: Cold email results. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
@@ -2257,6 +2301,11 @@ Items:
 - claim (advice): Taylor Haren says: Before sending anything, know who could buy and which group to target first: count the total addressable market, list the subsets and verticals likely to behave very differently, and check how each segment relates to the product. [01:13, 02:27] [BGGD08Hponc; Step 1: map the total addressable market, line 26]
 - claim (advice): Taylor Haren says: A huge market cannot get one identical blast, and the hard part is choosing where to spend first. For example, Fyxer, an AI inbox assistant for Gmail and Outlook, had 132 million potential US contacts. [01:13, 01:41] [BGGD08Hponc; Step 1: map the total addressable market, line 27]
 - claim (advice): Taylor Haren says: Once copy wins, layer in segment tests on inbox type, seniority, industry, company size and their sub-combinations. Targeting the right combination has produced 7x differences between segments, and real winners come from combining segment tests with the earlier message tests. [10:42] [BGGD08Hponc; Step 5: segment, line 109]
+- claim (advice): Connor Murray says: Target the persona first and adapt wording to the role's and industry's priorities. Poor persona fit loses replies, and an opened email gets few replies if the message is not relevant to the reader. [11:18, 11:47, 12:58] [_uvWsGqWxr0; Failure 2: passive, optional or low-value language, line 82]
+- claim (advice): Connor Murray says: Start with 3 to 5 core titles, departments and industries before narrower niches. Do not begin with very narrow filters on revenue, growth rate and headcount. [27:50, 28:16] [_uvWsGqWxr0; Personas, line 187]
+- claim (explanation): Connor Murray says: Persona levels care about different things, so separate them. Level 1, daily end users (SDRs, AEs, fleet dispatchers, recruiters), care about saving time, fewer manual tasks and less friction. Level 2, middle managers who own team KPIs (sales managers or directors, fleet ops managers, IT directors), care about team efficiency, process and performance. Level 3, executives and budget holders at VP and above (VPs, C-suite, department heads), care about ROI, risk reduction and fit with business goals. [28:42, 29:08, 29:23, 29:40] [_uvWsGqWxr0; Personas, line 192]
+- example: Fleet template emphasis by level. Level 1, dispatcher: automated activity logging, less back and forth with drivers, seeing who is where and when. Level 2, fleet ops manager: less driver admin time and more team visibility through automated fleet and driver reporting. Level 3, COO: fleet visibility and driver performance, more field-team accountability, scalable oversight across regions. [30:29, 30:55] [_uvWsGqWxr0; Personas, line 199]
+- claim (advice): Connor Murray says: Two levels, above and below the line, are enough to start. Manager, director and VP of IT can share one template, but an IT analyst and a CIO need different ones. [31:19, 31:44] [_uvWsGqWxr0; Personas, line 203]
 
 ## Workflow automation
 
@@ -2983,6 +3032,55 @@ Items:
 - claim (advice): Austin Schneider says: Warm up the domains with Instantly's warm-up feature. [08:15, 08:43] Sells: Instantly (own-offer). [iZn-AXStCB0; Step 3: sending setup, line 102]
 - claim (advice): Jordan Platten says: Never skip warm-up: 2 weeks minimum, up to 4, with the sending tool simulating healthy activity by sending and replying to emails. One example domain shows 55 warm-up emails in seven days, none in spam, 100% reaching the inbox. [12:59, 13:25] [RcTjoLcUtgw; Step 2: sending infrastructure, line 117]
 
+## Follow-up strategy
+
+Sources: 11
+Also called: follow-up count, number of follow-ups, sequence length, two touch rule
+
+Links:
+- is shaped by: Business case selling. A bare bump works only if the first email had real value [CFchTAjnMSQ; Follow-up, line 210]
+- shapes: Cold email deliverability. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
+- shapes: Cold email results. He says 70 to 80 percent of email meetings come from follow-ups. [_uvWsGqWxr0; Cadence, line 228]
+
+Items:
+- claim (advice): Austin Schneider says: Two touch rule: send one first email, one follow-up, then move on. [09:10] [h8u840Wm-BI; Pillar 3: the two touch rule, line 129]
+- claim (result): Austin Schneider says: He calls himself data driven in answering the usual many-follow-ups advice: the first follow-up matters most and lifts replies by 49 (unit not stated, likely percent), a third email now gets 20 fewer responses (unit not stated) against a 9 percent lift in 2023, and response rates fall 55 percent by the fourth follow-up. [09:10, 09:35] [h8u840Wm-BI; Pillar 3: the two touch rule, line 130]
+- claim (explanation): Austin Schneider says: The old seven-step sequence now hurts senders: more follow-up emails teach spam filters you are a bulk sender, hurting deliverability and setup, and long sequences leave you with a poor view of your email service and providers. [09:35, 09:55] [h8u840Wm-BI; Pillar 3: the two touch rule, line 134]
+- claim (explanation): Austin Schneider says: No reply after email two or three means the prospect is not interested. [09:55, 10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 137]
+- claim (explanation): Austin Schneider says: The first email creates interest; the follow-up only bumps it. [10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 138]
+- claim (advice): Austin Schneider says: Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32] [h8u840Wm-BI; Pillar 3: the two touch rule, line 139]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 139]
+- claim (advice): Michael Kyriakides says: Do not send "following up" or "checking in" emails, which waste words. Emails 2 and 3 each bring a new angle or observation and still offer value. [17:14, 17:44] [rAnJtbvq6xo; Step 9: write the copy, line 153]
+- claim (advice): Michael Kyriakides says: Do not ask for a call in email 1, and he also tries to keep the ask out of email 2. A direct 20-minute call ask belongs in email 3 or 4. [17:44, 17:56] [rAnJtbvq6xo; Step 9: write the copy, line 155]
+- claim (advice): Richard Illingworth says: Follow up without annoying people. Hormozi's book says to contact each lead several times in several ways, which raises the chance of reaching them. [03:12] [JNs9AKrjT28; Follow-ups, line 59]
+- claim (advice): Richard Illingworth says: Each follow-up must add something new, such as a case study, a resource or new social proof. A bare "bumping this up" is the fastest way to be ignored. [03:12] [JNs9AKrjT28; Follow-ups, line 61]
+- claim (method): Nick Abraham says: Leadbird uses 2-email sequences because its data showed all the positive replies coming on email one, leaving little reason for steps three and four. A fourth email in a thread annoys an uninterested reader, and shorter sequences free sending capacity for new contacts. [00:27, 55:24, 55:52] [WJhUygkLl_0; Sequence length, line 185]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Keep bumping the same message until they see it: once the business case has been sent, a short bump asking for their thoughts is enough, restating the company you helped and the business case. [45:45, 46:12] [CFchTAjnMSQ; Follow-up, line 202]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Never tell a prospect you saw them open your email. [46:12] [CFchTAjnMSQ; Follow-up, line 205]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Opens with no reply over the last seven touches are an answer: silence from a prospect is like being ignored after approaching someone at a bar. [46:12] [CFchTAjnMSQ; Follow-up, line 206]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Read the signals when a prospect is clearly ignoring you. [46:41] [CFchTAjnMSQ; Follow-up, line 207]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Read the room, with enough emotional intelligence to notice what is off. [46:41, 47:11] [CFchTAjnMSQ; Follow-up, line 209]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A bare bump works only if the first email had real value; after fluff it is useless. [47:11, 47:39] [CFchTAjnMSQ; Follow-up, line 210]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Follow-ups pay: Bussing quotes "fat stacks in the circle backs" and "follow-ups fuel the finances", and credits people such as Ryan Reisert with good sayings on follow-up (name not checked). [45:45] [CFchTAjnMSQ; Follow-up, line 211]
+- example: After 24 hours of silence Goklani cold called the director of projects instead of bumping the email; the director, who had not been on the last email, said he had been waiting for the call. [44:48] [CFchTAjnMSQ; Follow-up, line 216]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Moving from email to a phone call is what made that deal happen. [45:17] [CFchTAjnMSQ; Follow-up, line 218]
+- claim (unknown): Abhinav Goklani, Chris Bussing says: Bussing thinks Justin Michael quotes a follow-up saying in his book, Seven Figure Formula (name not checked). [45:45] [CFchTAjnMSQ; Side topics, line 258]
+- claim (result): Taylor Haren says: For 99% of clients, sending follow-ups by email achieves nothing at all. The exception is one current client whose fifth email performs while emails one to four do not. [09:19, 09:33] [BGGD08Hponc; Copy and deliverability rules, line 99]
+- claim (advice): Taylor Haren says: For evergreen campaigns, send the whole market one email every 60 days with no follow-up sequence, to avoid annoying the market into oblivion. Only about 3% of a market is ready to buy at any time, so write for the other 97% with one clear, consistent message and plan the brand and channel 12 to 24 months out; reaching people every one to two months means they think of you when they become ready to buy. [11:11, 11:26] [BGGD08Hponc; Step 6: evergreen campaigns, line 115]
+- claim (advice): Austin Schneider says: Add two follow-ups, two days apart. [10:03] [iZn-AXStCB0; Step 4: campaign and launch, line 109]
+- claim (method): Jordan Platten says: The email sequence is a cold opener, a short bump and a breakup email. He also tests a second bump, usually for three follow-ups, depending on volume and how the earlier ones perform. [19:07, 19:33] [RcTjoLcUtgw; Step 4: surround sound (channels by score), line 174]
+- claim (advice): Jordan Platten says: Breakup email tactic: say you will give them one last chance before approaching their competitors. [19:07] [RcTjoLcUtgw; Step 4: surround sound (channels by score), line 175]
+- claim (method): Jordan Platten says: Leads that did not convert or engage re-enter the sequence every 90 days, with a different message, angle and case study each round. The AI tracks which cycle a lead is on, which was too much effort by hand. [22:47, 23:15] [RcTjoLcUtgw; Step 6: recycle leads, line 196]
+- claim (advice): Oliver Marshall says: Send three or four follow-ups to interested leads who have not booked, and run background nurture sequences to get them booked. [07:46] [fp5oFzSQUQQ; After the lead: booking and closing, line 127]
+- claim (advice): Connor Murray says: Follow-ups are mandatory: they send the reader back to the first email, reinforce the value, set the expectation of a meeting and show a real person with a purpose. He says 70 to 80 percent of email meetings, most of them, come from follow-ups. [13:43, 14:05, 32:26, 35:52] [_uvWsGqWxr0; Position, line 15]
+- claim (advice): Connor Murray says: Keep sequences short and decisive: one main email and 3 to 4 short follow-ups over 7 to 10 days, then move on. Avoid 30 to 45 day, 15-touch cadences, which look automated. After 5 emails in total, spend the effort on a fresh list, as reply rates drop sharply and more can lower your standing. [14:22, 34:56, 35:22] [_uvWsGqWxr0; The blueprint, line 96]
+- claim (advice): Connor Murray says: Follow up as you would with a colleague on something important, within about 24 to 48 hours. Avoid once-a-week automated cadences, which are obviously sequences. [14:45, 15:05] [_uvWsGqWxr0; The blueprint, line 98]
+- claim (advice): Connor Murray says: Point follow-ups back to the first email and its meeting request and push for a reply to it. Do not let them read as automated, oversell or write fresh pitches with new examples, which devalue the first email. [32:47, 37:36, 38:06] [_uvWsGqWxr0; Why, line 211]
+- claim (explanation): Connor Murray says: Prospects do not reply at once because they are busy or distracted and forget, are waiting on internal alignment (such as a manager whose VP has not answered), are not yet convinced you are a real or relevant person in a saturated inbox, or the timing was wrong, which he calls the most common reason. [33:14, 33:43, 34:02] [_uvWsGqWxr0; Why prospects do not reply at once, line 214]
+- claim (advice): Connor Murray says: Return to non-responding lists by resending much the same email and follow-ups after 6 to 8 weeks, or 4 at the earliest. [34:02, 34:28, 35:22] [_uvWsGqWxr0; Why prospects do not reply at once, line 219]
+- claim (method): Connor Murray says: Follow-up 1, within 24 to 48 hours (two business days at most): a simple nudge giving the benefit of the doubt, checking the note arrived and offering Thursday or Friday morning. 2: slight professional dissatisfaction without rudeness, asking whether the dates work and for their thoughts. 3: an assumptive breakup with mild guilt, asking to revisit in a month 1 to 2 out (February if it is late December or early January, April if late February) and to close the loop either way. 4: a last resort, by name, assuming it is not a priority and can wait a quarter. [36:13, 36:41, 37:08, 37:36] [_uvWsGqWxr0; Cadence, line 232]
+
 ## Ideal customer profile
 
 Sources: 11
@@ -3032,106 +3130,9 @@ Items:
 - claim (method): Jordan Platten says: Start the lead list by defining the ideal customer: industry, revenue, employees, geography and tech signals. [08:40, 09:09] [RcTjoLcUtgw; The waterfall (total list down to verified list), line 75]
 - claim (product): Amos Bar Joseph says: Swan's opinions suit small AI-native startups pushing to do more with agents, and Series A to C companies with an unfinished AI go-to-market shift that were not built on AI-native foundations. Amos says Swan does not understand large complex enterprises well enough and doubts it would fit an Uber or a Deloitte. [00:03:45, 00:04:30, 00:16:13, 00:16:45, 00:58:45, 00:59:06] Sells: Swan (own-offer). [qlQKWvuLSU0; Customers and fit, line 58]
 
-## AI adoption
-
-Sources: 10
-Also called: AI power users, how people use AI, what is an agent, AI transformation, AI-native teams
-
-Links:
-- link not explained: Lean AI-native company design. [qlQKWvuLSU0]
-
-Items:
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
-- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
-- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
-- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
-- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
-- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
-- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
-- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
-- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
-- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
-- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
-- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
-- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
-- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
-- claim (prediction): Crissy and Charlie says: AI is an incredible tool that will greatly improve what go-to-market teams can do and will open up things that were never possible before. [03:11, 04:09] [vguSh8vN00Y; Headcount, line 31]
-- claim (advice): Crissy and Charlie says: Some AI use cases do save much time, unlock value and cut people hours, so start with those with the most value and time saved and the least babysitting. Be careful with high-value, time-saving ones needing heavy babysitting, such as a home-built CRM; a value against babysitting matrix could probably be built. [09:40, 10:10, 10:38] [vguSh8vN00Y; Expectations and choosing use cases, line 73]
-- claim (explanation): Crissy and Charlie says: Level two of his maturity framework is a human working through a process with AI help, here Claude Code. [14:54] Sells: CS2 (own-offer). [vguSh8vN00Y; Which to use, line 101]
-- claim (advice): Crissy and Charlie says: Marketers should start from a clear goal for what they are building. [18:07] [vguSh8vN00Y; Which to use, line 111]
-- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: If you cannot tell a computer what to do, you miss the value being created. [01:52] [xJBMTwArrWg; Clay's history, line 52]
-- claim (opinion): Rob Sobers, interviewed by Dave says: Gabby of Customer.io (name not checked) says the more work goes to AI, the harder original expression seems to keep. [42:38, 42:59] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 173]
-- claim (advice): Rob Sobers, interviewed by Dave says: Do not bring a meeting what Claude said; bring what you think. [42:59] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 174]
-- claim (opinion): Rob Sobers, interviewed by Dave says: Claude is a good thinking partner, but the human mind still matters a lot. [44:22] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 180]
-- claim (advice): Rob Sobers, interviewed by Dave says: Claude gives middle-of-the-road ideas, so build a culture that makes room for weird ones. [44:49] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 182]
-- claim (unknown): Rob Sobers, interviewed by Dave says: CMOs and marketing leaders most often ask how to do AI transformation when the team has no time to train. [50:22] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 201]
-- claim (advice): Rob Sobers, interviewed by Dave says: Leaders have to make time for people to learn AI; Sobers agrees with an article warning that "too busy to learn AI" is a fast route to getting a team fired. [50:48, 51:13] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 202]
-- claim (advice): Rob Sobers, interviewed by Dave says: Start bottom-up with access so everyone can tinker, and give people very good tools before asking for efficiency gains. [50:48, 51:13] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 204]
-- claim (advice): Rob Sobers, interviewed by Dave says: Get people talking to each other about what they build: a Friday AI show-and-share lets people demo skills and apps, post them and reuse each other's. [51:13, 51:43] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 206]
-- claim (method): Rob Sobers, interviewed by Dave says: The unsolved step is moving from personal tools to company-wide standard workflows. Sobers's answer is an applied AI team of software engineers inside marketing that scales the best ideas, so domain experts build version one without spending much extra time on GitHub, deployment or training others; he does not know if it will work, but so far it is going well. [51:43, 52:11] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 208]
-- claim (method): Sam Gong says: The aim at WorkSpan has been to speed up AI use across the whole team, with an unlock that moves the whole go-to-market org together, beyond prospecting or any single use case. [00:00, 00:28, 00:43] [oLlOx0lanhk; Position, line 12]
-- example: Gong spent two years experimenting with many tools: he built flows in n8n and tools in Clay, did a lot with Claude projects, and also went down the route of OpenAI agents. [00:00, 00:28] [oLlOx0lanhk; What was tried first, line 27]
-- claim (explanation): Amos Bar Joseph says: For more mature companies the hardest complexity is human process, more than systems or data: a 200-person company has more stakeholders, cross-department processes and differing governance. Shifting from processes built for humans doing most work to humans doing only the strategic work involves a lot of friction. [00:16:45, 00:17:13, 00:17:42] [qlQKWvuLSU0; Customers and fit, line 61]
-- claim (advice): Amos Bar Joseph says: Successful companies redesign the process instead of bolting on an LLM call for research, and starting from the redesign gets better results much faster. [00:18:07] [qlQKWvuLSU0; Customers and fit, line 65]
-- claim (opinion): Amos Bar Joseph says: Go-to-market users have become much more sophisticated in the last couple of years. [00:26:48, 00:27:18] [qlQKWvuLSU0; AI product onboarding, line 99]
-- claim (opinion): Chris Lee says: Using AI to give accounts a richer experience runs against the trend of using AI to cut human contact from sales. [45:10, 45:32] [KGLfaDQWqKk; Five-star sales experience, line 163]
-- claim (method): Chris Lee says: Lee feels he wasted countless hours fiddling with AI tools and building weak internal products, and went back to reading on first principles and systems thinking. [55:59, 57:24] [KGLfaDQWqKk; Systems thinking for sales, line 172]
-
-## Follow-up strategy
-
-Sources: 10
-Also called: follow-up count, number of follow-ups, sequence length, two touch rule
-
-Links:
-- is shaped by: Business case selling. A bare bump works only if the first email had real value [CFchTAjnMSQ; Follow-up, line 210]
-- shapes: Cold email deliverability. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
-
-Items:
-- claim (advice): Austin Schneider says: Two touch rule: send one first email, one follow-up, then move on. [09:10] [h8u840Wm-BI; Pillar 3: the two touch rule, line 129]
-- claim (result): Austin Schneider says: He calls himself data driven in answering the usual many-follow-ups advice: the first follow-up matters most and lifts replies by 49 (unit not stated, likely percent), a third email now gets 20 fewer responses (unit not stated) against a 9 percent lift in 2023, and response rates fall 55 percent by the fourth follow-up. [09:10, 09:35] [h8u840Wm-BI; Pillar 3: the two touch rule, line 130]
-- claim (explanation): Austin Schneider says: The old seven-step sequence now hurts senders: more follow-up emails teach spam filters you are a bulk sender, hurting deliverability and setup, and long sequences leave you with a poor view of your email service and providers. [09:35, 09:55] [h8u840Wm-BI; Pillar 3: the two touch rule, line 134]
-- claim (explanation): Austin Schneider says: No reply after email two or three means the prospect is not interested. [09:55, 10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 137]
-- claim (explanation): Austin Schneider says: The first email creates interest; the follow-up only bumps it. [10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 138]
-- claim (advice): Austin Schneider says: Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32] [h8u840Wm-BI; Pillar 3: the two touch rule, line 139]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 139]
-- claim (advice): Michael Kyriakides says: Do not send "following up" or "checking in" emails, which waste words. Emails 2 and 3 each bring a new angle or observation and still offer value. [17:14, 17:44] [rAnJtbvq6xo; Step 9: write the copy, line 153]
-- claim (advice): Michael Kyriakides says: Do not ask for a call in email 1, and he also tries to keep the ask out of email 2. A direct 20-minute call ask belongs in email 3 or 4. [17:44, 17:56] [rAnJtbvq6xo; Step 9: write the copy, line 155]
-- claim (advice): Richard Illingworth says: Follow up without annoying people. Hormozi's book says to contact each lead several times in several ways, which raises the chance of reaching them. [03:12] [JNs9AKrjT28; Follow-ups, line 59]
-- claim (advice): Richard Illingworth says: Each follow-up must add something new, such as a case study, a resource or new social proof. A bare "bumping this up" is the fastest way to be ignored. [03:12] [JNs9AKrjT28; Follow-ups, line 61]
-- claim (method): Nick Abraham says: Leadbird uses 2-email sequences because its data showed all the positive replies coming on email one, leaving little reason for steps three and four. A fourth email in a thread annoys an uninterested reader, and shorter sequences free sending capacity for new contacts. [00:27, 55:24, 55:52] [WJhUygkLl_0; Sequence length, line 185]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Keep bumping the same message until they see it: once the business case has been sent, a short bump asking for their thoughts is enough, restating the company you helped and the business case. [45:45, 46:12] [CFchTAjnMSQ; Follow-up, line 202]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Never tell a prospect you saw them open your email. [46:12] [CFchTAjnMSQ; Follow-up, line 205]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Opens with no reply over the last seven touches are an answer: silence from a prospect is like being ignored after approaching someone at a bar. [46:12] [CFchTAjnMSQ; Follow-up, line 206]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Read the signals when a prospect is clearly ignoring you. [46:41] [CFchTAjnMSQ; Follow-up, line 207]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Read the room, with enough emotional intelligence to notice what is off. [46:41, 47:11] [CFchTAjnMSQ; Follow-up, line 209]
-- claim (explanation): Abhinav Goklani, Chris Bussing says: A bare bump works only if the first email had real value; after fluff it is useless. [47:11, 47:39] [CFchTAjnMSQ; Follow-up, line 210]
-- claim (opinion): Abhinav Goklani, Chris Bussing says: Follow-ups pay: Bussing quotes "fat stacks in the circle backs" and "follow-ups fuel the finances", and credits people such as Ryan Reisert with good sayings on follow-up (name not checked). [45:45] [CFchTAjnMSQ; Follow-up, line 211]
-- example: After 24 hours of silence Goklani cold called the director of projects instead of bumping the email; the director, who had not been on the last email, said he had been waiting for the call. [44:48] [CFchTAjnMSQ; Follow-up, line 216]
-- claim (explanation): Abhinav Goklani, Chris Bussing says: Moving from email to a phone call is what made that deal happen. [45:17] [CFchTAjnMSQ; Follow-up, line 218]
-- claim (unknown): Abhinav Goklani, Chris Bussing says: Bussing thinks Justin Michael quotes a follow-up saying in his book, Seven Figure Formula (name not checked). [45:45] [CFchTAjnMSQ; Side topics, line 258]
-- claim (result): Taylor Haren says: For 99% of clients, sending follow-ups by email achieves nothing at all. The exception is one current client whose fifth email performs while emails one to four do not. [09:19, 09:33] [BGGD08Hponc; Copy and deliverability rules, line 99]
-- claim (advice): Taylor Haren says: For evergreen campaigns, send the whole market one email every 60 days with no follow-up sequence, to avoid annoying the market into oblivion. Only about 3% of a market is ready to buy at any time, so write for the other 97% with one clear, consistent message and plan the brand and channel 12 to 24 months out; reaching people every one to two months means they think of you when they become ready to buy. [11:11, 11:26] [BGGD08Hponc; Step 6: evergreen campaigns, line 115]
-- claim (advice): Austin Schneider says: Add two follow-ups, two days apart. [10:03] [iZn-AXStCB0; Step 4: campaign and launch, line 109]
-- claim (method): Jordan Platten says: The email sequence is a cold opener, a short bump and a breakup email. He also tests a second bump, usually for three follow-ups, depending on volume and how the earlier ones perform. [19:07, 19:33] [RcTjoLcUtgw; Step 4: surround sound (channels by score), line 174]
-- claim (advice): Jordan Platten says: Breakup email tactic: say you will give them one last chance before approaching their competitors. [19:07] [RcTjoLcUtgw; Step 4: surround sound (channels by score), line 175]
-- claim (method): Jordan Platten says: Leads that did not convert or engage re-enter the sequence every 90 days, with a different message, angle and case study each round. The AI tracks which cycle a lead is on, which was too much effort by hand. [22:47, 23:15] [RcTjoLcUtgw; Step 6: recycle leads, line 196]
-- claim (advice): Oliver Marshall says: Send three or four follow-ups to interested leads who have not booked, and run background nurture sequences to get them booked. [07:46] [fp5oFzSQUQQ; After the lead: booking and closing, line 127]
-
 ## Reply handling
 
-Sources: 10
+Sources: 11
 Also called: booking calls from replies
 
 Links:
@@ -3191,6 +3192,65 @@ Items:
 - claim (advice): Oliver Marshall says: Set up pre-call flows so booked leads show up: send materials before the call and call the prospect on the day of the meeting. [06:22, 14:24] [fp5oFzSQUQQ; Lead-to-meeting and show rate, line 61]
 - claim (method): Oliver Marshall says: An SDR team calls each lead as soon as they reply, aiming for an initial response and then a call with qualifying questions to filter. Without an SDR team, use an autoresponder that drafts a reply so the lead hears back fast. [05:34, 06:03] [fp5oFzSQUQQ; After the lead: booking and closing, line 122]
 - claim (advice): Oliver Marshall says: Speed to lead is the biggest driver of lead-to-booking conversion. Usually have someone dedicated to calling leads and following up. [07:18] [fp5oFzSQUQQ; After the lead: booking and closing, line 125]
+- claim (explanation): Connor Murray says: You will never convert most replies, and that is normal. [06:25] [_uvWsGqWxr0; The inputs, line 45]
+- claim (opinion): Connor Murray says: The best reply is one where the prospect gives a day and asks for the invite. [15:05] [_uvWsGqWxr0; The blueprint, line 100]
+- claim (advice): Connor Murray says: For a hard no or a removal request, note it and move on. [15:28] [_uvWsGqWxr0; The blueprint, line 101]
+
+## AI adoption
+
+Sources: 10
+Also called: AI power users, how people use AI, what is an agent, AI transformation, AI-native teams
+
+Links:
+- link not explained: Lean AI-native company design. [qlQKWvuLSU0]
+
+Items:
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
+- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
+- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
+- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
+- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
+- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
+- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
+- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
+- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
+- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
+- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
+- claim (prediction): Crissy and Charlie says: AI is an incredible tool that will greatly improve what go-to-market teams can do and will open up things that were never possible before. [03:11, 04:09] [vguSh8vN00Y; Headcount, line 31]
+- claim (advice): Crissy and Charlie says: Some AI use cases do save much time, unlock value and cut people hours, so start with those with the most value and time saved and the least babysitting. Be careful with high-value, time-saving ones needing heavy babysitting, such as a home-built CRM; a value against babysitting matrix could probably be built. [09:40, 10:10, 10:38] [vguSh8vN00Y; Expectations and choosing use cases, line 73]
+- claim (explanation): Crissy and Charlie says: Level two of his maturity framework is a human working through a process with AI help, here Claude Code. [14:54] Sells: CS2 (own-offer). [vguSh8vN00Y; Which to use, line 101]
+- claim (advice): Crissy and Charlie says: Marketers should start from a clear goal for what they are building. [18:07] [vguSh8vN00Y; Which to use, line 111]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: If you cannot tell a computer what to do, you miss the value being created. [01:52] [xJBMTwArrWg; Clay's history, line 52]
+- claim (opinion): Rob Sobers, interviewed by Dave says: Gabby of Customer.io (name not checked) says the more work goes to AI, the harder original expression seems to keep. [42:38, 42:59] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 173]
+- claim (advice): Rob Sobers, interviewed by Dave says: Do not bring a meeting what Claude said; bring what you think. [42:59] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 174]
+- claim (opinion): Rob Sobers, interviewed by Dave says: Claude is a good thinking partner, but the human mind still matters a lot. [44:22] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 180]
+- claim (advice): Rob Sobers, interviewed by Dave says: Claude gives middle-of-the-road ideas, so build a culture that makes room for weird ones. [44:49] [pGqypiAg7vE; Audience Q&A: keeping original thinking, line 182]
+- claim (unknown): Rob Sobers, interviewed by Dave says: CMOs and marketing leaders most often ask how to do AI transformation when the team has no time to train. [50:22] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 201]
+- claim (advice): Rob Sobers, interviewed by Dave says: Leaders have to make time for people to learn AI; Sobers agrees with an article warning that "too busy to learn AI" is a fast route to getting a team fired. [50:48, 51:13] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 202]
+- claim (advice): Rob Sobers, interviewed by Dave says: Start bottom-up with access so everyone can tinker, and give people very good tools before asking for efficiency gains. [50:48, 51:13] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 204]
+- claim (advice): Rob Sobers, interviewed by Dave says: Get people talking to each other about what they build: a Friday AI show-and-share lets people demo skills and apps, post them and reuse each other's. [51:13, 51:43] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 206]
+- claim (method): Rob Sobers, interviewed by Dave says: The unsolved step is moving from personal tools to company-wide standard workflows. Sobers's answer is an applied AI team of software engineers inside marketing that scales the best ideas, so domain experts build version one without spending much extra time on GitHub, deployment or training others; he does not know if it will work, but so far it is going well. [51:43, 52:11] [pGqypiAg7vE; Audience Q&A: making a team AI-native, line 208]
+- claim (method): Sam Gong says: The aim at WorkSpan has been to speed up AI use across the whole team, with an unlock that moves the whole go-to-market org together, beyond prospecting or any single use case. [00:00, 00:28, 00:43] [oLlOx0lanhk; Position, line 12]
+- example: Gong spent two years experimenting with many tools: he built flows in n8n and tools in Clay, did a lot with Claude projects, and also went down the route of OpenAI agents. [00:00, 00:28] [oLlOx0lanhk; What was tried first, line 27]
+- claim (explanation): Amos Bar Joseph says: For more mature companies the hardest complexity is human process, more than systems or data: a 200-person company has more stakeholders, cross-department processes and differing governance. Shifting from processes built for humans doing most work to humans doing only the strategic work involves a lot of friction. [00:16:45, 00:17:13, 00:17:42] [qlQKWvuLSU0; Customers and fit, line 61]
+- claim (advice): Amos Bar Joseph says: Successful companies redesign the process instead of bolting on an LLM call for research, and starting from the redesign gets better results much faster. [00:18:07] [qlQKWvuLSU0; Customers and fit, line 65]
+- claim (opinion): Amos Bar Joseph says: Go-to-market users have become much more sophisticated in the last couple of years. [00:26:48, 00:27:18] [qlQKWvuLSU0; AI product onboarding, line 99]
+- claim (opinion): Chris Lee says: Using AI to give accounts a richer experience runs against the trend of using AI to cut human contact from sales. [45:10, 45:32] [KGLfaDQWqKk; Five-star sales experience, line 163]
+- claim (method): Chris Lee says: Lee feels he wasted countless hours fiddling with AI tools and building weak internal products, and went back to reading on first principles and systems thinking. [55:59, 57:24] [KGLfaDQWqKk; Systems thinking for sales, line 172]
 
 ## Service business models
 
@@ -3398,6 +3458,34 @@ Items:
 - claim (opinion): Chris Lee says: Lee rejects "tell me about a time" behavioural interview questions, which he thinks are STAR-style, because they reward whoever best invents a story on the spot, though he grants storytelling may be a skill. Most leaders use them, but he would be offended to be asked one and would probably hang up. [35:08, 35:34, 36:03] [KGLfaDQWqKk; Interview method, line 134]
 - claim (advice): Chris Lee says: In interviews, give a scenario every rep or leader has faced, ask how they would handle the sticking point, then push back and change the outcome to see how they think, since sales is unpredictable. [36:32, 36:58] [KGLfaDQWqKk; Interview method, line 138]
 
+## Is cold email dead
+
+Sources: 8
+Also called: cold email still works, is outbound dead
+
+Links:
+- is backed by: Cold email results. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
+- link not explained: Cold email results. [hpp8e7NZsDY]
+- is backed by: Cold email versus cold calling and ads. Lower cost per customer than ads is one of his reasons that it still works. [xmaYkKmE0aM; Position and results, line 18]
+
+Items:
+- claim (opinion): Jayden Leilua says: Main claim: cold email is not dead; he calls it one of the best client sources in 2026. [16:03, 16:28] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 11]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: LinkedIn declares everything dead, but the session does not claim that outbound is dead. [00:00:17, 00:00:20] [F1U-YNM3zoA; Position, line 11]
+- claim (result): Austin Schneider says: The old cold email method stopped working in 2026, and a new method is needed to book calls. [00:00] [h8u840Wm-BI; Position, line 11]
+- claim (method): Austin Schneider says: He names the new approach "engagement first outreach" and calls it a basic change in how providers judge emails and in what works for cold emailers. It has three pillars: deliverability infrastructure, micro-targeted value campaigns, and the two touch rule. [01:18, 01:30, 02:19, 05:31, 09:10] [h8u840Wm-BI; Position, line 14]
+- claim (explanation): Austin Schneider says: He dates the old high-volume cold email method to 2022 and 2023. It sent 10,000 emails a month, used light personalization such as job title, ran a seven-step sequence with many follow-ups, and scaled sending as fast as possible. [00:29] [h8u840Wm-BI; Why the old way stopped working, line 23]
+- claim (explanation): Austin Schneider says: Recipients of cold email are growing more aware, and CEOs get hundreds of emails a day. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 33]
+- claim (advice): Austin Schneider says: Cold email senders must adapt to both the technical changes and the market. [02:06, 02:19] [h8u840Wm-BI; Why the old way stopped working, line 37]
+- claim (opinion): Jayden Leilua says: Cold outreach is not magic; it runs on a proven system. [00:00:00] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 12]
+- claim (opinion): Jayden Leilua says: Cold outreach is simple once the parts fit, but not easy. [00:00:00] [hpp8e7NZsDY; Position, line 13]
+- claim (opinion): Nick Abraham says: Cold email is more competitive, but a strong offer still stands out. [01:50] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 11]
+- claim (opinion): Nick Abraham says: With good deliverability cold email still scales, though a lead may take more emails than a year earlier. [02:20] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 14]
+- claim (opinion): Nick Abraham says: Getting campaigns working takes more effort than when Abraham started. [03:41] [WJhUygkLl_0; Position, line 17]
+- claim (prediction): Nick Abraham says: Cold email is still a healthy channel, with much more to come and a good future. [03:13] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 18]
+- claim (opinion): Jason Bay says: Average skill no longer scales in outbound: reps need top 25% skill to make it in 2026, with no lazy calling, mass blasts or unworked AI copy. [00:15:43, 00:16:10, 00:16:41] [v3DIZLYgGrE; Position, line 11]
+- claim (opinion): Oliver Marshall says: Cold email is not dead and still returns ROI at large volume with a good offer. [14:52] [fp5oFzSQUQQ; Position, line 17]
+- claim (opinion): Connor Murray says: Cold email still books meetings consistently if it is kept simple. He rejects the view that AI and automated blasting have killed it. [00:00, 01:24] [_uvWsGqWxr0; Position, line 11]
+
 ## Stakeholder mapping
 
 Sources: 8
@@ -3442,6 +3530,30 @@ Items:
 - claim (advice): Abhinav Goklani, Chris Bussing says: "I'm not in charge" does not mean the person is not worth talking to: many are frustrated that leadership will not decide. Ask whether they took part in earlier evaluations; if so, they can tell you why it failed. [32:10, 32:39] [CFchTAjnMSQ; People who are not in charge, line 156]
 - claim (advice): Abhinav Goklani, Chris Bussing says: Solve user adoption too, because a project manager team that rejects the software will block the purchase. [51:01] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 231]
 
+## Cold email versus cold calling and ads
+
+Sources: 7
+
+Links:
+- link not explained: Cold email results. [xmaYkKmE0aM]
+- link not explained: Cold email results. [xLgUmmygR2I]
+- is used as proof for: Is cold email dead. Lower cost per customer than ads is one of his reasons that it still works. [xmaYkKmE0aM; Position and results, line 18]
+
+Items:
+- claim (opinion): Jayden Leilua says: Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 18]
+- claim (opinion): Jayden Leilua says: Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 11]
+- claim (opinion): Alan D'Souza and Abhishek says: Email has delivered the best outcomes for the longest time, and he has never seen a channel beat it at scale. [00:14:43, 00:14:55, 00:15:01] [EWSGECVxbCc; What comes next, line 118]
+- claim (opinion): Richard Illingworth says: Hormozi's book $100M Leads says cold outreach can be targeted more precisely than any other advertising. [00:29, 00:58] [JNs9AKrjT28; Lead list and targeting, line 22]
+- claim (opinion): Nick Abraham says: For high-ticket B2B, no other channel beats the acquisition cost of outbound, cold email especially. [02:44] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 15]
+- claim (opinion): Nick Abraham says: A mature business ends up using all channels, through an agency or internal teams. [03:41] [WJhUygkLl_0; Position, line 16]
+- claim (opinion): Nick Abraham says: Other growth channels are getting harder too, so judge cold email against them, not in isolation. [03:13] [WJhUygkLl_0; Position, line 19]
+- claim (opinion): Austin Schneider says: AI-personalised outbound at scale is the highest-impact way to get booked meetings now, and beats paid ads, content and referrals on the things that matter. [00:13, 02:34] [iZn-AXStCB0; Position, line 11]
+- claim (explanation): Austin Schneider says: With AI-personalised outbound you control the volume and the timing, and can turn it up or down with capacity. [02:34] [iZn-AXStCB0; Why AI-personalised outbound works now, line 38]
+- claim (opinion): Austin Schneider says: The cost per message of AI-personalised outbound is a fraction of the ads equivalent. [02:34] [iZn-AXStCB0; Why AI-personalised outbound works now, line 40]
+- claim (opinion): Connor Murray says: Email is the quickest channel for starting to get meetings and steady results, if done right. [01:59] [_uvWsGqWxr0; Why cold email, line 19]
+- claim (opinion): Connor Murray says: Cold calling is still the most valuable prospecting method, but it takes longer to learn and get comfortable with. [01:59] [_uvWsGqWxr0; Why cold email, line 20]
+- claim (explanation): Connor Murray says: On a call you must answer objections live, while email gives time to craft tone and wording. [02:47, 03:14] [_uvWsGqWxr0; Why cold email, line 27]
+
 ## CRM and pipeline management
 
 Sources: 7
@@ -3480,33 +3592,6 @@ Items:
 - claim (method): Amos Bar Joseph says: Swan runs HubSpot as its CRM, but has needed it less and less as it has grown, and Amos had not opened the HubSpot interface in about six months. [00:57:01] Sells: Swan (own-offer). [qlQKWvuLSU0; CRM and data, line 175]
 - claim (advice): Oliver Marshall says: Predictable pipeline needs all the system's elements in place and always running, not just lead generation. [06:50] [fp5oFzSQUQQ; Revenue, line 68]
 - claim (explanation): Oliver Marshall says: Close cycle depends on deal size, sales cycle and what is offered, so pipeline generated in month one may not show until month three. The system is meant to compound as each month builds pipeline for later months. [08:03] [fp5oFzSQUQQ; After the lead: booking and closing, line 130]
-
-## Is cold email dead
-
-Sources: 7
-Also called: cold email still works, is outbound dead
-
-Links:
-- is backed by: Cold email results. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
-- link not explained: Cold email results. [hpp8e7NZsDY]
-- is backed by: Cold email versus cold calling and ads. Lower cost per customer than ads is one of his reasons that it still works. [xmaYkKmE0aM; Position and results, line 18]
-
-Items:
-- claim (opinion): Jayden Leilua says: Main claim: cold email is not dead; he calls it one of the best client sources in 2026. [16:03, 16:28] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 11]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: LinkedIn declares everything dead, but the session does not claim that outbound is dead. [00:00:17, 00:00:20] [F1U-YNM3zoA; Position, line 11]
-- claim (result): Austin Schneider says: The old cold email method stopped working in 2026, and a new method is needed to book calls. [00:00] [h8u840Wm-BI; Position, line 11]
-- claim (method): Austin Schneider says: He names the new approach "engagement first outreach" and calls it a basic change in how providers judge emails and in what works for cold emailers. It has three pillars: deliverability infrastructure, micro-targeted value campaigns, and the two touch rule. [01:18, 01:30, 02:19, 05:31, 09:10] [h8u840Wm-BI; Position, line 14]
-- claim (explanation): Austin Schneider says: He dates the old high-volume cold email method to 2022 and 2023. It sent 10,000 emails a month, used light personalization such as job title, ran a seven-step sequence with many follow-ups, and scaled sending as fast as possible. [00:29] [h8u840Wm-BI; Why the old way stopped working, line 23]
-- claim (explanation): Austin Schneider says: Recipients of cold email are growing more aware, and CEOs get hundreds of emails a day. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 33]
-- claim (advice): Austin Schneider says: Cold email senders must adapt to both the technical changes and the market. [02:06, 02:19] [h8u840Wm-BI; Why the old way stopped working, line 37]
-- claim (opinion): Jayden Leilua says: Cold outreach is not magic; it runs on a proven system. [00:00:00] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 12]
-- claim (opinion): Jayden Leilua says: Cold outreach is simple once the parts fit, but not easy. [00:00:00] [hpp8e7NZsDY; Position, line 13]
-- claim (opinion): Nick Abraham says: Cold email is more competitive, but a strong offer still stands out. [01:50] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 11]
-- claim (opinion): Nick Abraham says: With good deliverability cold email still scales, though a lead may take more emails than a year earlier. [02:20] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 14]
-- claim (opinion): Nick Abraham says: Getting campaigns working takes more effort than when Abraham started. [03:41] [WJhUygkLl_0; Position, line 17]
-- claim (prediction): Nick Abraham says: Cold email is still a healthy channel, with much more to come and a good future. [03:13] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 18]
-- claim (opinion): Jason Bay says: Average skill no longer scales in outbound: reps need top 25% skill to make it in 2026, with no lazy calling, mass blasts or unworked AI copy. [00:15:43, 00:16:10, 00:16:41] [v3DIZLYgGrE; Position, line 11]
-- claim (opinion): Oliver Marshall says: Cold email is not dead and still returns ROI at large volume with a good offer. [14:52] [fp5oFzSQUQQ; Position, line 17]
 
 ## Managing AI agents
 
@@ -3783,27 +3868,6 @@ Items:
 - claim (advice): Jason Bay says: Check pickup rate reports and time calls for when answers peak. [00:55:59] [v3DIZLYgGrE; Q&A on calling, line 270]
 - claim (advice): Jason Bay says: When a prospect accepts a LinkedIn request or opens an email, call right away. [00:55:59, 00:56:32] [v3DIZLYgGrE; Q&A on calling, line 271]
 
-## Cold email versus cold calling and ads
-
-Sources: 6
-
-Links:
-- link not explained: Cold email results. [xmaYkKmE0aM]
-- link not explained: Cold email results. [xLgUmmygR2I]
-- is used as proof for: Is cold email dead. Lower cost per customer than ads is one of his reasons that it still works. [xmaYkKmE0aM; Position and results, line 18]
-
-Items:
-- claim (opinion): Jayden Leilua says: Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 18]
-- claim (opinion): Jayden Leilua says: Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 11]
-- claim (opinion): Alan D'Souza and Abhishek says: Email has delivered the best outcomes for the longest time, and he has never seen a channel beat it at scale. [00:14:43, 00:14:55, 00:15:01] [EWSGECVxbCc; What comes next, line 118]
-- claim (opinion): Richard Illingworth says: Hormozi's book $100M Leads says cold outreach can be targeted more precisely than any other advertising. [00:29, 00:58] [JNs9AKrjT28; Lead list and targeting, line 22]
-- claim (opinion): Nick Abraham says: For high-ticket B2B, no other channel beats the acquisition cost of outbound, cold email especially. [02:44] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 15]
-- claim (opinion): Nick Abraham says: A mature business ends up using all channels, through an agency or internal teams. [03:41] [WJhUygkLl_0; Position, line 16]
-- claim (opinion): Nick Abraham says: Other growth channels are getting harder too, so judge cold email against them, not in isolation. [03:13] [WJhUygkLl_0; Position, line 19]
-- claim (opinion): Austin Schneider says: AI-personalised outbound at scale is the highest-impact way to get booked meetings now, and beats paid ads, content and referrals on the things that matter. [00:13, 02:34] [iZn-AXStCB0; Position, line 11]
-- claim (explanation): Austin Schneider says: With AI-personalised outbound you control the volume and the timing, and can turn it up or down with capacity. [02:34] [iZn-AXStCB0; Why AI-personalised outbound works now, line 38]
-- claim (opinion): Austin Schneider says: The cost per message of AI-personalised outbound is a fraction of the ads equivalent. [02:34] [iZn-AXStCB0; Why AI-personalised outbound works now, line 40]
-
 ## Contact data quality
 
 Sources: 6
@@ -4028,6 +4092,30 @@ Items:
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 58]
 
+## Cold email workload
+
+Sources: 5
+Also called: time to run cold email, cold email setup time
+
+Links:
+- link not explained: Email sequencers. [N_HAfuyMlpM]
+
+Items:
+- claim (product): Christian Bonnier, Daniel says: Christian aims to build a full campaign from scratch in 15 to 20 minutes, covering inboxes, leads, verification, copy, settings and launch [00:07, 00:13, 00:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 12]
+- claim (result): Christian Bonnier, Daniel says: Christian says they went from complete beginner to a set-up campaign in 16 minutes, though domains and inboxes were set up first [09:49, 09:52, 09:55] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 17]
+- claim (product): Christian Bonnier, Daniel says: Christian says ListKit removes the work of setting everything up yourself and makes launching very simple, so any beginner agency owner or B2B company can launch a campaign this way [10:22, 10:26, 10:29, 10:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 18]
+- claim (opinion): Christian Bonnier, Daniel says: Christian says the learning curve around cold email is gone [12:13, 12:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 20]
+- claim (unknown): Christian Bonnier, Daniel says: Christian says the time needed is 10 to 15 minutes of setup, then 10 minutes a day answering replies [12:20, 12:22, 12:24] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 21]
+- claim (advice): Christian Bonnier, Daniel says: Christian advises launching a new campaign once a week or once every two weeks [12:27, 12:29] [N_HAfuyMlpM; Position, line 22]
+- claim (opinion): Austin Schneider says: He found the email infrastructure setup process daunting at first and once hired a team to do it because it took so long. [03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 56]
+- claim (product): Austin Schneider says: He says Instantly's done-for-you setup saves him a lot of time and hassle. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 71]
+- claim (product): Austin Schneider says: He frames AI writing as avoiding writing 25 personal emails by hand. [07:37, 08:18] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 112]
+- claim (result): Austin Schneider says: Hundreds or thousands of personalised messages now take the time that 10 manual emails did. [02:05, 02:34] [iZn-AXStCB0; Why AI-personalised outbound works now, line 37]
+- claim (explanation): Jordan Platten says: Outreach is finding people who need the offer, messaging them and following up, and the hard part is doing it consistently. Manual outreach stops when client work or a bad day gets in the way and the pipeline is dry weeks later, a pattern he says he has seen across thousands of agency owners, so he took the human out of it. [03:45, 04:14, 04:39] [RcTjoLcUtgw; Position, line 19]
+- claim (explanation): Jordan Platten says: By hand, one person handled 30 to 50 new leads a day, so teams hired several people. His system runs around the clock and, he says, avoids human error while keeping quality checked. [06:52, 07:21] [RcTjoLcUtgw; How to set daily volume, line 44]
+- claim (result): Connor Murray says: Systematising email is hard to learn but then needs little time. A systematised rep can send 100 emails manually in under an hour. [02:47] [_uvWsGqWxr0; Why cold email, line 25]
+- claim (advice): Connor Murray says: Do not spend a minute per email on subject lines; copy a repeatable one. Overthinking them costs replies and slows you down. [43:47, 44:17] [_uvWsGqWxr0; Subject lines, line 284]
+
 ## Growing a software company
 
 Sources: 5
@@ -4204,28 +4292,6 @@ Items:
 - tool: Higgsfield AI covers basic design up to long videos to send prospects; he thinks it reached about $700 million ARR in about eight months. [01:00:05] [3jIhI-joTMc; 10. ABM asset generation, line 348]
 - claim (advice): Patrick Spychalski says: Make a separate skill for each asset type (images, slide decks, GIFs) and roll them out as a plugin, alone or inside a wider sales plugin, which is the recommended option. The agency also uses it to make client tutorials with GIFs and images. [01:00:32, 01:00:59] [3jIhI-joTMc; 10. ABM asset generation, line 350]
 - claim (explanation): Chris Lee says: Account-based marketing means content personalised to a company, such as with its logo and for its persona. Its marketing workload limited it to enterprise, but AI now allows enterprise-grade, personalised buying experiences for smaller or any inbound accounts; an Amazon-sized inbound lead might get the founders contacting its decision maker. [41:10, 43:49, 44:17, 44:42, 45:10] [KGLfaDQWqKk; Position, line 15]
-
-## Cold email workload
-
-Sources: 4
-Also called: time to run cold email, cold email setup time
-
-Links:
-- link not explained: Email sequencers. [N_HAfuyMlpM]
-
-Items:
-- claim (product): Christian Bonnier, Daniel says: Christian aims to build a full campaign from scratch in 15 to 20 minutes, covering inboxes, leads, verification, copy, settings and launch [00:07, 00:13, 00:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 12]
-- claim (result): Christian Bonnier, Daniel says: Christian says they went from complete beginner to a set-up campaign in 16 minutes, though domains and inboxes were set up first [09:49, 09:52, 09:55] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 17]
-- claim (product): Christian Bonnier, Daniel says: Christian says ListKit removes the work of setting everything up yourself and makes launching very simple, so any beginner agency owner or B2B company can launch a campaign this way [10:22, 10:26, 10:29, 10:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 18]
-- claim (opinion): Christian Bonnier, Daniel says: Christian says the learning curve around cold email is gone [12:13, 12:15] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 20]
-- claim (unknown): Christian Bonnier, Daniel says: Christian says the time needed is 10 to 15 minutes of setup, then 10 minutes a day answering replies [12:20, 12:22, 12:24] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 21]
-- claim (advice): Christian Bonnier, Daniel says: Christian advises launching a new campaign once a week or once every two weeks [12:27, 12:29] [N_HAfuyMlpM; Position, line 22]
-- claim (opinion): Austin Schneider says: He found the email infrastructure setup process daunting at first and once hired a team to do it because it took so long. [03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 56]
-- claim (product): Austin Schneider says: He says Instantly's done-for-you setup saves him a lot of time and hassle. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 71]
-- claim (product): Austin Schneider says: He frames AI writing as avoiding writing 25 personal emails by hand. [07:37, 08:18] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 112]
-- claim (result): Austin Schneider says: Hundreds or thousands of personalised messages now take the time that 10 manual emails did. [02:05, 02:34] [iZn-AXStCB0; Why AI-personalised outbound works now, line 37]
-- claim (explanation): Jordan Platten says: Outreach is finding people who need the offer, messaging them and following up, and the hard part is doing it consistently. Manual outreach stops when client work or a bad day gets in the way and the pipeline is dry weeks later, a pattern he says he has seen across thousands of agency owners, so he took the human out of it. [03:45, 04:14, 04:39] [RcTjoLcUtgw; Position, line 19]
-- claim (explanation): Jordan Platten says: By hand, one person handled 30 to 50 new leads a day, so teams hired several people. His system runs around the clock and, he says, avoids human error while keeping quality checked. [06:52, 07:21] [RcTjoLcUtgw; How to set daily volume, line 44]
 
 ## Company context for agents
 
@@ -4955,6 +5021,30 @@ Items:
 - claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: In M&A some companies had heavy demand while others tried desperately to sell. [36:26] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 175]
 - claim (unknown): Rob Sobers, interviewed by Dave says: Dave says news that day had Varonis acquired for about $6.2 billion; Sobers declines to comment (the title says $6.3B). [01:32] [pGqypiAg7vE; Side topics, line 216]
 
+## Objections and price questions
+
+Sources: 2
+Also called: competitor objection, objection handling
+
+- claim (advice): Abhinav Goklani, Chris Bussing says: Stay quiet after stating a price in a proposal, for example $500,000. [24:33] [CFchTAjnMSQ; Cold call opener, line 53]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Do not dump claims such as G2 rankings at the first objection; that call goes nowhere unless the buyer is desperate. [18:56] [CFchTAjnMSQ; Value and emotion, line 114]
+- claim (advice): Abhinav Goklani, Chris Bussing says: If asked for price, give a rough figure and say not to hold you to it, then book a meeting to find which modules fit, which matters for multi-module products such as Oracle or Procore. [24:33, 25:02] [CFchTAjnMSQ; Price questions, line 126]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Call a price a budgetary estimate to be refined with the prospect on scope, say you will push your leadership for the best discount, and manage expectations, since initial budgetary quotes could differ a lot from final ones. [25:22, 25:44] [CFchTAjnMSQ; Price questions, line 128]
+- claim (advice): Abhinav Goklani, Chris Bussing says: A prospect who objects strongly to price may simply lack budget, so do not take it personally: one edtech reacted so badly to a high proposal that it would not talk further, which showed it was not a fit. [25:44, 26:10, 26:40] [CFchTAjnMSQ; Price questions, line 131]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Common objections include not interested, rushing to a meeting and already using a competitor. [26:40] [CFchTAjnMSQ; Objections, line 135]
+- claim (advice): Abhinav Goklani, Chris Bussing says: On "we use a competitor" (example: Autodesk), first ask how long they are signed for; a contract running to 2028 is only a slight disqualification. Then ask what share of projects runs on each tool (example: 65% Procore, 35% Autodesk) and use it to argue for exploring now, despite two years left, because current processes could be more efficient. [27:08, 27:38] [CFchTAjnMSQ; Objections, line 136]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A new tool can be stacked alongside the old one, as companies use several data providers. [27:38] [CFchTAjnMSQ; Objections, line 140]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: An industry leader's product is hard for prospects not to run into, which leaves openings. [28:08] [CFchTAjnMSQ; Objections, line 141]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Against an incumbent contract, five years is a reason to shift elsewhere, one year is good and two or three is fairly far; knowing the contract end lets you time a low-key exploratory talk. [28:08, 28:40] [CFchTAjnMSQ; Objections, line 142]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask questions that find a gap the current provider misses, and offer some education. [28:40] [CFchTAjnMSQ; Objections, line 144]
+- claim (advice): Connor Murray says: Keep a bank of proven replies, for example in OneNote, to common objections such as already using a solution or not being the right person. Group differently worded objections into one category, such as no budget, tweak the stored reply for the prospect, industry or company, and keep refining the bank. It saves about 15 minutes of drafting each time. [15:28, 40:02, 40:29, 40:52, 41:24] [_uvWsGqWxr0; The blueprint, line 102]
+- claim (advice): Connor Murray says: A reply is a yes, a hard no, or most often an objection, hesitation or question. Acknowledge the concern, then ask for the meeting anyway. [38:35, 38:58] [_uvWsGqWxr0; Objection replies, line 242]
+- claim (advice): Connor Murray says: Do not argue the objection or pitch a comparison by email, for example by asking a vendor user how it is going or citing a customer whose close process got 35% shorter (number not checked). Selling a 15-minute meeting is far easier than selling a vendor switch by email. [39:08, 39:34, 40:02] [_uvWsGqWxr0; Objection replies, line 244]
+- example: Reply to "already use another vendor": thank them, say the aim is an introduction and a contact point, mention working with many similar customers for a possible future fit, and ask for 15 minutes on the dates. [39:08, 39:34] [_uvWsGqWxr0; Objection replies, line 250]
+- example: Reply to "no budget": agree, say it is not about budget or buying now, just a contact for when timing is right, and ask for 15 minutes. [41:24] [_uvWsGqWxr0; Objection replies, line 251]
+- example: Reply to "handled in-house": say understood, you are not replacing internal work, just offering a contact for new priorities or extra support, and ask for 15 minutes this week. [41:24, 41:53] [_uvWsGqWxr0; Objection replies, line 252]
+- claim (advice): Connor Murray says: If they reply again they are engaged, so then share proof of moving customers off in-house handling, with business outcomes. [42:00] [_uvWsGqWxr0; Objection replies, line 259]
+
 ## Outbound programme design
 
 Sources: 2
@@ -5327,6 +5417,19 @@ Also called: marketing management, player-coach managers
 - example: Airbnb also works with hands-on leaders, and its CEO talks about a communication tax: more managers who want to talk instead of writing copy or building campaigns. [34:39, 34:55] [pGqypiAg7vE; Team design and leadership, line 150]
 - claim (advice): Rob Sobers, interviewed by Dave says: Protect focus time; Sobers hung up after interrupting his VP of product marketing in deep work. [34:55, 35:19] [pGqypiAg7vE; Team design and leadership, line 151]
 
+## Meeting show rates
+
+Sources: 1
+Also called: calendar invites, meeting invites
+
+- claim (explanation): Connor Murray says: Meetings are often days or a week out, so prospects forget why they accepted, and a blank invite with only names and "intro" gives no reason to attend. Invites matter however the meeting was booked, including by cold call. [44:37, 45:04, 45:13] [_uvWsGqWxr0; Calendar invites, line 291]
+- claim (advice): Connor Murray says: Weak invites lower show rates: do not over-thank them, say you look forward to learning about their role (you should know it), ask if they want to add anything or say you are really excited. Introductions is a fine agenda item, but role, what we do and synergies are too fluffy, and a generic agenda of goals, overview, priorities and alignment could come from a rep at Salesforce, Databricks or Snowflake. [45:13, 45:43, 46:03, 46:19, 46:39] [_uvWsGqWxr0; Calendar invites, line 294]
+- tool: ChatGPT can help draft the calendar invite. [46:39] [_uvWsGqWxr0; Calendar invites, line 300]
+- example: Invite with a simple attendee list, which looks more professional even with one person on their side. Theirs: organisation (ABC University), name and title (John Smith, VP of Infrastructure). Yours: name and title (Connor Murray, Enterprise AE), plus an SC if joining (name not checked). Agenda 1: introductions. Agenda 2: their current infrastructure monitoring and observability approach. Agenda 3: your company overview and approach for higher education. Agenda 4: next steps "if any", signalling no pressure. [46:55, 47:20] [_uvWsGqWxr0; Calendar invites, line 302]
+- claim (advice): Connor Murray says: For a fuller invite, add detail under the bullets, such as monitoring challenges, tool set and operational priorities, and how you work with similar institutions, with outcomes such as better visibility and lower MTTR (mean time to resolution). [47:47, 48:08] [_uvWsGqWxr0; Calendar invites, line 312]
+- claim (result): Connor Murray says: With a template an invite takes under 30 seconds and greatly raises the odds the prospect shows up. [48:23] [_uvWsGqWxr0; Calendar invites, line 314]
+- tool: He mentions AI Sales Accelerator, described as "we" having invite-writing GPTs there (name not checked). [46:39] [_uvWsGqWxr0; Side topics, line 321]
+
 ## Moving upmarket to enterprise
 
 Sources: 1
@@ -5339,23 +5442,6 @@ Also called: enterprise sales motion, multi-product sales
 - claim (explanation): Chris Lee says: Deel's products are too complex for a simple product-led motion, though Lee would like to see one. [20:19, 20:46] Sells: Deel (own-offer). [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 95]
 - claim (explanation): Chris Lee says: Replacing an HR system is hard because it is the source of truth, like a CRM is for sales. [21:16] [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 98]
 - claim (advice): Chris Lee says: Moving to mid-market and enterprise needed a different talent profile, plus enablement and training. [21:56, 22:25] [KGLfaDQWqKk; From one product to a multi-product enterprise sale, line 100]
-
-## Objections and price questions
-
-Sources: 1
-Also called: competitor objection, objection handling
-
-- claim (advice): Abhinav Goklani, Chris Bussing says: Stay quiet after stating a price in a proposal, for example $500,000. [24:33] [CFchTAjnMSQ; Cold call opener, line 53]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Do not dump claims such as G2 rankings at the first objection; that call goes nowhere unless the buyer is desperate. [18:56] [CFchTAjnMSQ; Value and emotion, line 114]
-- claim (advice): Abhinav Goklani, Chris Bussing says: If asked for price, give a rough figure and say not to hold you to it, then book a meeting to find which modules fit, which matters for multi-module products such as Oracle or Procore. [24:33, 25:02] [CFchTAjnMSQ; Price questions, line 126]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Call a price a budgetary estimate to be refined with the prospect on scope, say you will push your leadership for the best discount, and manage expectations, since initial budgetary quotes could differ a lot from final ones. [25:22, 25:44] [CFchTAjnMSQ; Price questions, line 128]
-- claim (advice): Abhinav Goklani, Chris Bussing says: A prospect who objects strongly to price may simply lack budget, so do not take it personally: one edtech reacted so badly to a high proposal that it would not talk further, which showed it was not a fit. [25:44, 26:10, 26:40] [CFchTAjnMSQ; Price questions, line 131]
-- claim (explanation): Abhinav Goklani, Chris Bussing says: Common objections include not interested, rushing to a meeting and already using a competitor. [26:40] [CFchTAjnMSQ; Objections, line 135]
-- claim (advice): Abhinav Goklani, Chris Bussing says: On "we use a competitor" (example: Autodesk), first ask how long they are signed for; a contract running to 2028 is only a slight disqualification. Then ask what share of projects runs on each tool (example: 65% Procore, 35% Autodesk) and use it to argue for exploring now, despite two years left, because current processes could be more efficient. [27:08, 27:38] [CFchTAjnMSQ; Objections, line 136]
-- claim (explanation): Abhinav Goklani, Chris Bussing says: A new tool can be stacked alongside the old one, as companies use several data providers. [27:38] [CFchTAjnMSQ; Objections, line 140]
-- claim (opinion): Abhinav Goklani, Chris Bussing says: An industry leader's product is hard for prospects not to run into, which leaves openings. [28:08] [CFchTAjnMSQ; Objections, line 141]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Against an incumbent contract, five years is a reason to shift elsewhere, one year is good and two or three is fairly far; knowing the contract end lets you time a low-key exploratory talk. [28:08, 28:40] [CFchTAjnMSQ; Objections, line 142]
-- claim (advice): Abhinav Goklani, Chris Bussing says: Ask questions that find a gap the current provider misses, and offer some education. [28:40] [CFchTAjnMSQ; Objections, line 144]
 
 ## Outreach legal rules
 
@@ -5567,6 +5653,7 @@ Items:
 - WJhUygkLl_0: After Working With 1,000+ Clients, This Is How to Run Cold Email in 2027 / W/ Nick Abraham, Nick Abraham. https://www.youtube.com/watch?v=WJhUygkLl_0
 - Wnwr4UOdpjQ: What Great B2B Product Marketing Looks Like: Positioning, Launches & Metrics, Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland. https://www.youtube.com/watch?v=Wnwr4UOdpjQ
 - XKXKCbAcsnA: I Sent 10,000,000 Cold Emails. These Scripts Got The Best Results, Christian Plascencia. https://www.youtube.com/watch?v=XKXKCbAcsnA
+- _uvWsGqWxr0: Cold Emailing in 2027: The Only System SDRs and AEs Need, Connor Murray. https://www.youtube.com/watch?v=_uvWsGqWxr0
 - b5cY2WkqlXs: Build Your Self-Driving GTM Engine, Auré and an unnamed Cargo host. https://www.youtube.com/watch?v=b5cY2WkqlXs
 - dWLu_pxswo8: How to Become a GTM Engineer in 2026 (Even With No Experience), Hlib Storchak. https://www.youtube.com/watch?v=dWLu_pxswo8
 - dvSdi86fa9A: GTM Engineering Is About to Change Forever (and nobody even realizes), Jai Toor. https://www.youtube.com/watch?v=dvSdi86fa9A
