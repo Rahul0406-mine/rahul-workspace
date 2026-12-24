@@ -118,7 +118,7 @@ None yet.
 - Sample idea: add AI lead scoring to LinkedIn outreach. [09:07]
 - Sample idea: send personalised video audits. [09:07]
 - Sample idea: send ROI calculators specific to case studies. [09:07]
-- Proof line in the sample: says they helped John's SEO company add three clients last week. [09:07]
+- Proof line in the sample: says they helped John's SEO company add three clients last week. (name not checked) [09:07]
 - Offer in the sample: a list of 100 leads with ready-to-paste messages. [09:07]
 - Rule: the offer must be something tangible, not only a personalised message. [09:07]
 - Claim: the offer should solve the problem already raised by the message and ideas. [09:36]
