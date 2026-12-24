@@ -1702,3 +1702,81 @@ vguSh8vN00Y,CS2 - GTM Ops,158,number,"Charlie: one client's scoring was broken, 
 vguSh8vN00Y,CS2 - GTM Ops,174,number,Charlie: meaningful outbound should probably convert far better,confirmed,,0.1,transcript
 vguSh8vN00Y,CS2 - GTM Ops,216,company,"Winning by Design, event host",confirmed,,Winning by Design,transcript
 vguSh8vN00Y,CS2 - GTM Ops,217,other,"Demand and Expand, event",not settled,,Demand and Expand,none
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),1,tool,"Claude Code, the tool",confirmed,,Claude Code,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),3,person,Speaker's name,confirmed,,Michael Kyriakides,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),3,company,Speaker's agency,confirmed,,Prospectology,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),3,company,"YouTube, video platform",not settled,,YouTube,none
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),4,tool,"LinkedIn, network and channel",confirmed,,LinkedIn,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),5,tool,"Claude, the AI model",confirmed,,Claude,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),7,person,"Rahul, named in the FIXED heading",not settled,,Rahul,none
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),12,tool,"Clay, tool they stopped using",confirmed,,Clay,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),12,number,They stopped paying for Clay about six or,confirmed,,six,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),12,number,They stopped paying for Clay about six or,confirmed,,seven,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),32,tool,"Superwhisper, dictation tool",confirmed,,Superwhisper,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),32,tool,"Wispr Flow, dictation tool",confirmed,,Wispr Flow,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),35,number,Cap personas at two to three per company.,confirmed,,two,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),35,number,Cap personas at two to three per company.,confirmed,,three,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),42,company,Case study company 'one id',not settled,,one id,none
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),42,number,Lead proof: the one id (name not checked),confirmed,,85,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),42,number,Lead proof: the one id (name not checked),confirmed,,four,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),43,company,"OpenAI, booked call",confirmed,,OpenAI,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),43,company,"Bending Spoons, booked call",confirmed,,Bending Spoons,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),43,company,"MoonPay, booked call",confirmed,,MoonPay,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),43,company,"Betfred, booked call",confirmed,,Betfred,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),45,number,Size sweet spot: 20 to 500 staff.,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),45,number,Size sweet spot: 20 to 500 staff.,confirmed,,500,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),51,number,Three emails per persona,confirmed,,three,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),52,number,Email 1 call to action: offer the case,confirmed,,1,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),53,number,Email 2 call to action label,confirmed,,2,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),53,number,Email 2 call to action: offer free enrichment,confirmed,,200,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),53,number,Email 2 call to action: offer free enrichment,confirmed,,500,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),54,number,Email 3 call to action label,confirmed,,3,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),54,number,Email 3 call to action: ask for a,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),66,number,"Sometimes all three, or all five, personas need",confirmed,,three,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),66,number,"Sometimes all three, or all five, personas need",confirmed,,five,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),74,number,Demo persona 1 label,confirmed,,1,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),75,number,Demo persona 2 label,confirmed,,2,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),76,number,Demo persona 3: marketing leaders such as a,confirmed,,3,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),79,tool,"AI Ark, data source",confirmed,,AI Ark,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),81,tool,"Prospeo, data source",confirmed,,Prospeo,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),83,tool,"Supabase, lead storage",confirmed,,Supabase,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),92,number,Most campaigns target two to three decision makers.,confirmed,,two,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),92,number,Most campaigns target two to three decision makers.,confirmed,,three,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),100,tool,"BounceBan, email verification",confirmed,,BounceBan,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),102,tool,"BetterContact, email finder",confirmed,,BetterContact,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),106,tool,"Exa, research tool",confirmed,,Exa,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),114,tool,"Parallel, research tool",confirmed,,Parallel,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),115,tool,"PredictLeads, signals tool",confirmed,,PredictLeads,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),115,number,"PredictLeads, used for the last three to four",confirmed,,three,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),115,number,"PredictLeads, used for the last three to four",confirmed,,four,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),123,number,Fallback 1 label,confirmed,,1,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),124,number,Fallback 2 label,confirmed,,2,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),146,number,The same mistake continues into product features and,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),149,number,"Example offers: a white paper, or a seven-step",confirmed,,seven,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),149,number,"Example offers: a white paper, or a seven-step",confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),151,number,Keep every email to 80 words or fewer.,confirmed,,80,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),152,number,Shorter email length: 70 words,confirmed,,70,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),152,number,Shorter email length: 60 words,confirmed,,60,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),152,number,"Shorter is better for attention, at 70, 60",confirmed,,50,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),154,number,Emails 2 and 3 each bring a new,confirmed,,2,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),154,number,Emails 2 and 3 each bring a new,confirmed,,3,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),155,number,Do not ask for a call in email,confirmed,,1,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),156,number,He also tries to keep the call ask,confirmed,,2,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),157,number,A direct 20-minute call ask belongs in email,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),157,number,A direct 20-minute call ask belongs in email,confirmed,,3,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),157,number,A direct 20-minute call ask belongs in email,confirmed,,4,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),160,number,The AI copywriter must follow all of the,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),161,number,The 20 rules are shown on screen.,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),172,number,Manual check lower bound: 20 percent,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),172,number,Manual check upper bound: 30 percent,confirmed,,30,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),172,number,"On a campaign of 5,000, they try to",confirmed,,"5,000",transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),179,number,The run produced about 18 personas.,confirmed,,18,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),180,number,A contact with a good signal and an,confirmed,,three,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),181,number,The same kind of contact also gets a,confirmed,,two,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),182,tool,"Instantly, sending tool",confirmed,,Instantly,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),183,number,Example observation: 12 open roles including a senior,confirmed,,12,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),187,number,Its length is about 64 words.,confirmed,,64,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),189,number,The last step offers a 20-minute call.,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),195,number,He mentions a recent post on the 20,confirmed,,20,transcript
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),202,tool,"HeyReach, listed tool",confirmed,,HeyReach,title or description
+rAnJtbvq6xo,Michael Kyriakides (Prospectology),224,tool,Calendly booking link,confirmed,,Calendly,title or description
