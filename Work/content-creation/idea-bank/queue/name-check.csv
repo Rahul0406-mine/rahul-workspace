@@ -2288,3 +2288,75 @@ CFchTAjnMSQ,Chris Bussing,259,number,"Goklani: he met his wife through Facebook,
 CFchTAjnMSQ,Chris Bussing,266,person,"Trent Dressel, bar anecdote witness",not settled,,Trent Dressel,none
 CFchTAjnMSQ,Chris Bussing,272,company,"Acme Inc, placeholder company",confirmed,,Acme Inc,transcript
 CFchTAjnMSQ,Chris Bussing,281,company,"green up, past employer",not settled,,green up,none
+jEkDgA8hPmo,Matt Lucero,1,tool,"Clay, the platform",confirmed,,Clay,title or description
+jEkDgA8hPmo,Matt Lucero,3,person,Video creator and speaker,confirmed,,Matt Lucero,title or description
+jEkDgA8hPmo,Matt Lucero,3,company,Video platform,confirmed,,YouTube,none
+jEkDgA8hPmo,Matt Lucero,7,person,Person named in FIXED section heading,not settled,,Rahul,none
+jEkDgA8hPmo,Matt Lucero,13,number,Credential: Clay is one platform behind over a,confirmed,,a million,transcript
+jEkDgA8hPmo,Matt Lucero,14,number,"Credential: just under 5,000 sales meetings booked for",confirmed,,"5,000",transcript
+jEkDgA8hPmo,Matt Lucero,19,tool,Email sequencer,confirmed,,Smartlead,transcript
+jEkDgA8hPmo,Matt Lucero,21,tool,Email sequencer,confirmed,,Instantly,transcript
+jEkDgA8hPmo,Matt Lucero,21,number,"For 1,000, 5,000 or 10,000 cold emails a",confirmed,,"1,000",transcript
+jEkDgA8hPmo,Matt Lucero,21,number,"For 1,000, 5,000 or 10,000 cold emails a",confirmed,,"5,000",transcript
+jEkDgA8hPmo,Matt Lucero,21,number,"For 1,000, 5,000 or 10,000 cold emails a",confirmed,,"10,000",transcript
+jEkDgA8hPmo,Matt Lucero,31,tool,Messaging app for alerts,confirmed,,Slack,transcript
+jEkDgA8hPmo,Matt Lucero,43,number,A change in roughly the last 12 months,confirmed,,12,transcript
+jEkDgA8hPmo,Matt Lucero,46,number,Launch plan data credits,confirmed,,two and a half thousand,transcript
+jEkDgA8hPmo,Matt Lucero,59,tool,Clay's AI agents,confirmed,,Claygents,transcript
+jEkDgA8hPmo,Matt Lucero,61,tool,Plugin protocol,confirmed,,MCP,transcript
+jEkDgA8hPmo,Matt Lucero,61,tool,Anthropic's AI assistant,confirmed,,Claude,transcript
+jEkDgA8hPmo,Matt Lucero,61,tool,OpenAI's AI assistant,confirmed,,ChatGPT,transcript
+jEkDgA8hPmo,Matt Lucero,62,tool,Clay's built-in AI assistant,confirmed,,Sculptor,title or description
+jEkDgA8hPmo,Matt Lucero,69,tool,Lookalike list tool,confirmed,,Ocean,transcript
+jEkDgA8hPmo,Matt Lucero,70,tool,Local business lead source,confirmed,,Google Maps,transcript
+jEkDgA8hPmo,Matt Lucero,71,tool,Small business lead source,confirmed,,Openmart,transcript
+jEkDgA8hPmo,Matt Lucero,72,company,Enterprise technology data provider,confirmed,,HG Insights,transcript
+jEkDgA8hPmo,Matt Lucero,80,tool,Email sequence tool,confirmed,,Lemlist,transcript
+jEkDgA8hPmo,Matt Lucero,81,tool,Data provider,confirmed,,ZoomInfo,transcript
+jEkDgA8hPmo,Matt Lucero,82,tool,Contact data provider,confirmed,,Prospeo,transcript
+jEkDgA8hPmo,Matt Lucero,83,tool,Website data tool,confirmed,,RB2B,transcript
+jEkDgA8hPmo,Matt Lucero,86,number,Example target: people who became CMO in the,confirmed,,three,transcript
+jEkDgA8hPmo,Matt Lucero,88,number,Added filter: company size of 11 to 200,confirmed,,11,transcript
+jEkDgA8hPmo,Matt Lucero,88,number,Added filter: company size of 11 to 200,confirmed,,200,transcript
+jEkDgA8hPmo,Matt Lucero,89,number,Sculptor built a people search with at most,confirmed,,three,transcript
+jEkDgA8hPmo,Matt Lucero,93,number,He capped the demo at 50 people to,confirmed,,50,transcript
+jEkDgA8hPmo,Matt Lucero,95,company,AI summary source network,confirmed,,LinkedIn,transcript
+jEkDgA8hPmo,Matt Lucero,96,number,He skipped extra enrichment and created the table,confirmed,,50,transcript
+jEkDgA8hPmo,Matt Lucero,108,tool,Anthropic model offered in Clay,confirmed,,Claude Haiku 4.5,transcript
+jEkDgA8hPmo,Matt Lucero,108,tool,OpenAI model offered in Clay,confirmed,,GPT 4.1,transcript
+jEkDgA8hPmo,Matt Lucero,108,number,"Models offered include Clay's own, Claude Haiku 4.5",confirmed,,4.5,transcript
+jEkDgA8hPmo,Matt Lucero,108,number,"Models offered include Clay's own, Claude Haiku 4.5",confirmed,,4.1,transcript
+jEkDgA8hPmo,Matt Lucero,110,number,The run shown would cost 1.1 Clay credits.,confirmed,,1.1,transcript
+jEkDgA8hPmo,Matt Lucero,111,company,API key provider,confirmed,,OpenAI,transcript
+jEkDgA8hPmo,Matt Lucero,113,number,GPT model version picked,confirmed,,5.1,transcript
+jEkDgA8hPmo,Matt Lucero,119,number,Conditional logic limits which rows run; Clay's sample,confirmed,,4.2,transcript
+jEkDgA8hPmo,Matt Lucero,122,number,Sample rows run first,confirmed,,10,transcript
+jEkDgA8hPmo,Matt Lucero,127,number,The run shown cost about two cents.,confirmed,,two,transcript
+jEkDgA8hPmo,Matt Lucero,128,number,Then run the remaining 40 rows.,confirmed,,40,transcript
+jEkDgA8hPmo,Matt Lucero,131,number,B2B rows after filter,confirmed,,33,transcript
+jEkDgA8hPmo,Matt Lucero,131,number,Total rows filtered,confirmed,,50,transcript
+jEkDgA8hPmo,Matt Lucero,134,number,Leads reachable on LinkedIn,confirmed,,33,transcript
+jEkDgA8hPmo,Matt Lucero,137,tool,Data provider example,confirmed,,Apollo,transcript
+jEkDgA8hPmo,Matt Lucero,139,number,"Single-provider coverage, percent unit",not settled,,50,none
+jEkDgA8hPmo,Matt Lucero,140,number,"Providers run at once, lower figure",confirmed,,five,transcript
+jEkDgA8hPmo,Matt Lucero,140,number,"Providers run at once, upper figure",confirmed,,10,transcript
+jEkDgA8hPmo,Matt Lucero,141,number,The work email enrichment shown uses 11 providers.,confirmed,,11,transcript
+jEkDgA8hPmo,Matt Lucero,143,tool,Email finding provider,confirmed,,Findymail,transcript
+jEkDgA8hPmo,Matt Lucero,143,tool,Email finding provider,confirmed,,Hunter,transcript
+jEkDgA8hPmo,Matt Lucero,143,tool,Provider heard as Kit,not settled,,Kit,none
+jEkDgA8hPmo,Matt Lucero,143,tool,Email finding provider,confirmed,,Datagma,transcript
+jEkDgA8hPmo,Matt Lucero,146,tool,Email validation provider,confirmed,,ListMint,transcript
+jEkDgA8hPmo,Matt Lucero,149,tool,Provider with his API key,confirmed,,LeadMagic,transcript
+jEkDgA8hPmo,Matt Lucero,150,number,Run 10 first to check nothing breaks.,confirmed,,10,transcript
+jEkDgA8hPmo,Matt Lucero,151,number,"Phone numbers work the same way, with 14",confirmed,,14,transcript
+jEkDgA8hPmo,Matt Lucero,153,number,An active table filter limits the run to,confirmed,,33,transcript
+jEkDgA8hPmo,Matt Lucero,155,number,Sample result: valid emails for 9 of 10.,confirmed,,9,transcript
+jEkDgA8hPmo,Matt Lucero,155,number,Sample result: valid emails for 9 of 10.,confirmed,,10,transcript
+jEkDgA8hPmo,Matt Lucero,164,tool,Email sequencer,confirmed,,Email Bison,transcript
+jEkDgA8hPmo,Matt Lucero,165,tool,LinkedIn outreach tool,confirmed,,HeyReach,transcript
+jEkDgA8hPmo,Matt Lucero,183,number,"Preview showed six companies with recent funding, with",confirmed,,six,transcript
+jEkDgA8hPmo,Matt Lucero,184,number,One previewed company had raised a Series B,confirmed,,110 million,transcript
+jEkDgA8hPmo,Matt Lucero,185,tool,CRM for alerts,confirmed,,Salesforce,transcript
+jEkDgA8hPmo,Matt Lucero,185,tool,CRM for alerts,confirmed,,HubSpot,transcript
+jEkDgA8hPmo,Matt Lucero,193,number,Free credits via sign-up link,confirmed,,"3,000",title or description
+jEkDgA8hPmo,Matt Lucero,216,company,Speaker's agency website,confirmed,,anevomarketing.com,title or description

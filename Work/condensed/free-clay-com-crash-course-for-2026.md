@@ -136,7 +136,7 @@ The scraped rows include names, locations and company information, but do not sh
 - A waterfall tries several providers for each email, not just one, for maximum coverage. [21:10, 21:40]
 Single-provider example: Apollo. [21:10]
 Single-provider example: ZoomInfo. [21:40]
-- One provider might cover only about 50 percent of a list (his illustrative figure). [21:40]
+- One provider might cover only about 50 percent of a list (his illustrative figure). (number not checked) [21:40]
 - Clay runs five or ten providers in one click, with no separate exports. [21:40, 22:09]
 - The work email enrichment shown uses 11 providers. [22:09]
 - Inputs include full name, company website, company name and social profiles; optional fields improve results. [22:38]
