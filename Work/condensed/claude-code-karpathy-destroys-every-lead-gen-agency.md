@@ -129,7 +129,7 @@ None yet.
 | RapidAPI | Most of the data, together with the next three | [06:14] |
 | Apify | Most of the data, together with the other three | [06:14] |
 | Prospeo | Most of the data, together with the other three | [06:14] |
-| BlitzAPI | Most of the data, together with the other three | [06:14] |
+| BlitzAPI | Most of the data, together with the other three (name not checked) | [06:14] |
 | html2text (open source library) | Website crawling to find keywords such as meeting booking wording | [06:14] |
 | Batch API with GPT-5 Nano | Some of the AI processing | [06:14] |
 | Apify MCP | Ads data and similar | [06:14] |

@@ -1031,3 +1031,47 @@ CdHBkAhQHNc,Remo Duzkale,202,other,"""connector link"" wording",not settled,,con
 CdHBkAhQHNc,Remo Duzkale,206,tool,claude.ai website,confirmed,,cloud.ai,transcript
 CdHBkAhQHNc,Remo Duzkale,215,tool,"""original"" before the waterfall tools",not settled,,original,none
 CdHBkAhQHNc,Remo Duzkale,221,company,Sign-off company name,not settled,,new view gen,none
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),1,tool,"Claude Code, coding tool",confirmed,,Claude Code,title or description
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),1,person,"Karpathy, in the title line",confirmed,,Karpathy,title or description
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),3,person,"Eric Nowoslawski, speaker",confirmed,,Eric Nowoslawski,title or description
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),3,company,"Growth Engine X, channel company",confirmed,,Growth Engine X,title or description
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),3,company,"YouTube, video platform",not settled,,YouTube,none
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),5,tool,"Claude, AI model",confirmed,,Claude,title or description
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),7,person,"Rahul, owner of the FIXED section",not settled,,Rahul,none
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),11,number,Main claim: Claude Code plus Karpathy's idea will,confirmed,,12,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),24,tool,"GitHub, host of the public repository",confirmed,,GitHub,title or description
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),28,tool,"Codex, coding tool",confirmed,,Codex,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),31,number,His team has over 50 customers.,confirmed,,50,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),32,number,He gives 200 to 300 positive responses a,confirmed,,200,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),32,number,He gives 200 to 300 positive responses a,confirmed,,300,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),36,tool,"Smartlead, email sending platform",confirmed,,Smartlead,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),40,number,Automatic 20.71,confirmed,,20.71,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),41,number,"About 1% reply rate, other campaigns",confirmed,,1%,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),41,number,Other 10.71 (about 1%),confirmed,,10.71,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),46,person,"Andrej Karpathy, software engineer",confirmed,,Andrej Karpathy,title or description
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),46,company,"OpenAI, Karpathy's former employer",confirmed,,OpenAI,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),48,number,"It ran an experiment every five minutes, learned",confirmed,,five,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),49,tool,"MacBook, Apple laptop",confirmed,,MacBook,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),87,tool,"Clay, data tool",confirmed,,Clay,title or description
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),113,company,"Meta, ads platform",confirmed,,Meta,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),114,company,"Google, ads and search",confirmed,,Google,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),120,number,Zero sales individual contributors,confirmed,,no,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),129,tool,"RapidAPI, data tool",confirmed,,RapidAPI,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),129,number,Next three tools after RapidAPI,confirmed,,three,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),130,tool,"Apify, data tool",confirmed,,Apify,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),130,number,Other three tools beside Apify,confirmed,,three,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),131,tool,"Prospeo, data tool",confirmed,,Prospeo,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),131,number,Other three tools beside Prospeo,confirmed,,three,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),132,tool,"BlitzAPI, data tool",not settled,,BlitzAPI,none
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),132,number,Other three tools beside BlitzAPI,confirmed,,three,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),133,tool,"html2text, open source library",confirmed,,html2text,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),134,tool,Batch API for AI processing,confirmed,,Batch API,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),134,tool,"GPT-5 Nano, AI model",confirmed,,GPT-5 Nano,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),134,number,Batch API with GPT-5 Nano Some of the,confirmed,,5,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),135,tool,"Apify MCP, for ads data",confirmed,,Apify MCP,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),149,number,It shows three to five contacts with contact,confirmed,,three,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),149,number,It shows three to five contacts with contact,confirmed,,five,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),156,tool,"Instantly, email sending platform",confirmed,,Instantly,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),172,tool,"MillionVerifier, email verification tool",confirmed,,MillionVerifier,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),174,tool,"Supabase, database",confirmed,,Supabase,transcript
+qw0xdTtzK1w,Eric Nowoslawski (Growth Engine X),179,number,That offer is aimed at B2B owners over,confirmed,,$3 million,transcript
