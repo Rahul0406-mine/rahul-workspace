@@ -43,7 +43,7 @@ text of one paragraph
 Everything under `## Notes` stays out of the clean text.
 
 ## `final.md`
-The approved draft with this header. Source notes stay, `## Notes` goes.
+The approved draft with this header. Source notes stay, `## Notes` goes. What he records from or publishes is `check_piece.py --clean final.md`, which also drops the working headings "Opening" and "Ending".
 ```
 ---
 step: 4 write-long
