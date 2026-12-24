@@ -290,3 +290,5 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-25 00:13,xJBMTwArrWg,1-check,all,17103,12962,4134,29,24.0,60.0,17099,claude-sonnet-5-6
 2026-12-25 00:13,xJBMTwArrWg,1-check-rows1,all,1685,0,397,5,25.0,60.0,1683,claude-sonnet-5-6
 2026-12-25 00:14,WJhUygkLl_0,5-tag-fix1,p2,22810,3016,6089,31,25.0,60.0,22808,claude-sonnet-5-6
+2026-12-25 00:14,xJBMTwArrWg,2-names-only-low,all,18051,0,2929,24,25.0,60.0,18049,claude-sonnet-5-6
+2026-12-25 00:14,xJBMTwArrWg,2-names-only-low-rows1,all,1994,0,252,4,25.0,60.0,1992,claude-sonnet-5-6

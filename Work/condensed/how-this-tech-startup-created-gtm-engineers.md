@@ -50,7 +50,7 @@ None yet.
 - Narrator: Clay began in Brooklyn in 2017 with an idea unrelated to sales. [01:25]
 - Narrator: Kareem Amin wanted people to have programmers' power without becoming software engineers. [01:25, 23:48]
 - A speaker: if you cannot tell a computer what to do, you miss the value being created. [01:52]
-- Narrator, citing Forbes: Amin and Nicolae Rusan were working on what became Clay in 2017. [01:52]
+- Narrator, citing Forbes: Amin and Nicolae Rusan were working on what became Clay in 2017. (name not checked) [01:52]
 - Narrator, citing Forbes: Varun Anand joined in 2021 and later got the co-founder title for building the go-to-market engine. [01:52]
 - Narrator: the first aim was to make APIs and software tools easier for ordinary people, through a spreadsheet. [02:15]
 - Narrator: a spreadsheet is in effect programming, with inputs, formulas, rules and dependencies. [02:15]
@@ -137,7 +137,7 @@ None yet.
 
 ## How the title started
 - Narrator: Clay's enterprise sales push created work that crossed several old job descriptions. [12:07]
-- Narrator, citing Yash Tekriwal: he handled enterprise sales calls. [12:36]
+- Narrator, citing Yash Tekriwal: he handled enterprise sales calls. (name not checked) [12:36]
 - Narrator, citing Tekriwal: he cleaned Clay's CRM. [12:36]
 - Narrator, citing Tekriwal: he helped create sales processes. [12:36]
 - Narrator, citing Tekriwal: he used automation to make a small team act far bigger. [12:36]
@@ -152,7 +152,7 @@ None yet.
 - Narrator: it helped companies learn how to hire for the role. [14:54]
 - Narrator: it positioned itself as a main platform for GTM engineers. [14:54]
 - Narrator: Clay now openly says it helped create the career. [14:54]
-- Narrator: its ecosystem investment includes Clay Clubs, education, certifications, agency partnerships, communities and scholarships. [18:48]
+- Narrator: its ecosystem investment includes Clay Clubs, education, certifications, agency partnerships, communities and scholarships. (name not checked) [18:48]
 - A speaker: a category is one of the levers used to teach the world how to see a problem and its solution. [00:27]
 - Narrator: a profession built around your product is a very strong distribution strategy. [18:14]
 - Narrator: as only an enrichment tool, Clay would be compared feature by feature with others. [18:14]
