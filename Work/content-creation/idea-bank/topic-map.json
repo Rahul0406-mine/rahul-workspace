@@ -617,6 +617,24 @@
      "where": "Side topics, line 334"
     }
    }
+  },
+  "CdHBkAhQHNc": {
+   "title": "Claude Code just built me an clay alternative (COPY ME)",
+   "speaker": "Remo Duzkale",
+   "file": "Work/condensed/claude-code-just-built-me-an-clay-alternative.md",
+   "link": "https://www.youtube.com/watch?v=CdHBkAhQHNc",
+   "interests": {
+    "Seqnced services": {
+     "kind": "own-offer",
+     "seen_in": "CdHBkAhQHNc",
+     "where": "Side topics, line 190"
+    },
+    "Remo Duzkale's outbound and deal flow business": {
+     "kind": "own-offer",
+     "seen_in": "CdHBkAhQHNc",
+     "where": "Side topics, line 193"
+    }
+   }
   }
  },
  "topics": {
@@ -1306,6 +1324,15 @@
      "quote": "A speaker: starts about five campaigns, then doubles down on what works or builds new ideas. [00:10:33]",
      "where": "Day to day, line 63",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use reply rate as the winning metric. [13:37]",
+     "quote": "Use reply rate as the winning metric. [13:37]",
+     "where": "Step 7: Instantly campaigns, line 159",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -1426,7 +1453,8 @@
     "N_HAfuyMlpM",
     "DoPx2vGYkoA",
     "J4snZzT7HzY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "reply handling": {
@@ -2583,6 +2611,14 @@
      "quote": "Claim: costs a bit more, but infrastructure never becomes the limit. [00:14:14, 00:14:59]",
      "where": "Batch rotation and health checks, line 108",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The first campaign's sender accounts are ScaledMail Google, ScaledMail Microsoft, Zapmail and \"Meet Mill\" (name not checked). The second campaign's are ScaledMail, \"Puzzle\" (name not checked) and \"mail in one\" (name not checked). [13:08, 14:36]",
+     "quote": "First campaign sender accounts: ScaledMail Google. [13:08]",
+     "where": "Step 7: Instantly campaigns, line 152",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -2771,7 +2807,8 @@
     "EWSGECVxbCc",
     "h8u840Wm-BI",
     "Vo9VUnzYqpw",
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "CdHBkAhQHNc"
    ]
   },
   "cold email deliverability": {
@@ -3035,6 +3072,24 @@
      "quote": "Taylor: a recent test of video in email one gave better results for only about six days, so he says it is not worth it. [09:56]",
      "where": "First email or second email, line 103",
      "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Send as plain text and turn off open tracking. [13:37, 15:05]",
+     "quote": "Send as plain text. [13:37]",
+     "where": "Step 7: Instantly campaigns, line 157",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Add custom sender-to-recipient provider rules, which he finds help keep his domains intact. The first campaign routes Google to Google and Google to Microsoft. The second routes Google to Google, Google to Microsoft, Microsoft to Microsoft, Microsoft to Google and Google to All. [13:37, 15:05]",
+     "quote": "Add custom sender-to-recipient provider rules, which he finds help keep his domains intact. [13:37]",
+     "where": "Step 7: Instantly campaigns, line 160",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -3238,7 +3293,8 @@
     "EWSGECVxbCc",
     "h8u840Wm-BI",
     "hpp8e7NZsDY",
-    "I8hLGFE2YNY"
+    "I8hLGFE2YNY",
+    "CdHBkAhQHNc"
    ]
   },
   "email warm up": {
@@ -3835,6 +3891,24 @@
      "quote": "| A speaker | An email sequencer, personally Instantly | Learn every feature and setting | [01:06:58] |",
      "where": "Top tools besides Clay, line 291",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "In Instantly the schedule is 9 a.m. to 6:30 p.m., and each campaign is saved, launched and published. [12:37, 13:37, 14:05, 14:36, 15:05]",
+     "quote": "Schedule: 9 a.m. to 6:30 p.m. [12:37, 14:36]",
+     "where": "Step 7: Instantly campaigns, line 151",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "On a setting shown on screen, he enters 1,500 for now for one campaign (number not checked) and 500 for the second campaign. [13:37, 15:05]",
+     "quote": "He enters a value of 1,500 for now, on a setting shown on screen. (number not checked) [13:37]",
+     "where": "Step 7: Instantly campaigns, line 156",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -3980,7 +4054,8 @@
     "Ouq5ayjDmmI",
     "pudUuhy5BgQ",
     "hpp8e7NZsDY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "list building": {
@@ -5215,6 +5290,31 @@
      "quote": "| A speaker | Google Sheets with LLM plugins | Build lists and copy; Clay's functions exist elsewhere | [01:01:43] |",
      "where": "Top tools besides Clay, line 280",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The data wanted for each lead is the LinkedIn profile, the company domain and the CEO. [01:06, 01:34]",
+     "quote": "Data wanted: LinkedIn profile. [01:06]",
+     "where": "Step 2: campaign plan, line 41",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The plan looks for lead sources that need no API and that produce a CSV: OpenCorporates, SEC EDGAR and Google search (no API needed), Wikipedia (he does not know why it is listed) and LinkedIn Sales Navigator, which is available to him. [02:47, 02:55]",
+     "quote": "The plan looks for lead sources that need no API. [02:47]",
+     "where": "Step 2: campaign plan, line 48",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The energy supply campaign has 55 qualified leads. A second campaign, with the demand copy, shows 67 (the unit is not said). [11:43, 14:05]",
+     "quote": "The energy supply campaign has 55 qualified leads. [11:43]",
+     "where": "Step 7: Instantly campaigns, line 149",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -5562,7 +5662,8 @@
     "Ouq5ayjDmmI",
     "hpp8e7NZsDY",
     "J04_XStLzP0",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "market segmentation": {
@@ -5794,6 +5895,14 @@
      "quote": "A speaker: lists everyone in the client's market who could be emailed, then segments them. [00:10:33]",
      "where": "Day to day, line 62",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The example campaign targets executives at oil and gas energy companies, with leads grouped by region. The key hubs are the US, Canada, Norway, UK, Brazil and Australia, and the Middle East is excluded because of current events. [01:06, 02:24]",
+     "quote": "Example target: oil and gas energy leads, grouped by region. [01:06]",
+     "where": "Step 2: campaign plan, line 39",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -5941,7 +6050,8 @@
     "Vo9VUnzYqpw",
     "hpp8e7NZsDY",
     "J04_XStLzP0",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "ai assistants in outbound": {
@@ -7836,6 +7946,59 @@
      "quote": "| A speaker | Cursor plus Claude Code | Can build nearly anything | [01:07:19, 01:07:45] |",
      "where": "Top tools besides Clay, line 295",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Open a terminal and start Claude there. An IDE is an easier alternative because you can watch changes as they happen. [00:53, 01:06, 01:55]",
+     "quote": "Open a terminal and start Claude there. [00:53, 01:06]",
+     "where": "Step 1: setup, line 26",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "His root folder holds project management and a \"marketing OS\". The workspace has its own rules, skills and commands, context on who he is and what his team looks like, and his brand assets. He also uses it for content ideas. [01:55]",
+     "quote": "His root folder holds project management and a \"marketing OS\". [01:55]",
+     "where": "Step 1: setup, line 28",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start in plan mode with a plain-language description of the campaign. [01:06, 01:34]",
+     "quote": "Start in plan mode with a plain-language description of the campaign. [01:06, 01:34]",
+     "where": "Step 2: campaign plan, line 38",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Paste your plan changes back to Claude and have it rebuild the plan. [03:48, 04:16]",
+     "quote": "Paste your plan changes back to Claude and have it rebuild the plan. [03:48, 04:16]",
+     "where": "Step 2: campaign plan, line 66",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Clear the context, then start the build of the whole pipeline. [04:44]",
+     "quote": "Clear the context, then start the build of the whole pipeline. [04:44]",
+     "where": "Step 2: campaign plan, line 69",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Always check the work Claude and other AI tools produce. Run the pipeline and review the copy before letting it send to Instantly. [11:13]",
+     "quote": "Always check the work Claude and other AI tools produce. [11:13]",
+     "where": "Step 5: fixes during the build, line 130",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -8179,7 +8342,8 @@
     "pudUuhy5BgQ",
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "pain research": {
@@ -8329,6 +8493,15 @@
      "quote": "He uses the same research for new clients in fields he does not know. [11:47]",
      "where": "Step 4: write the copy, line 50",
      "source": "t2G1N1pS_dY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The automation researches the pain points each company is dealing with, so campaigns are well informed. [05:54]",
+     "quote": "It also researches the pain points each company is dealing with, so campaigns are well informed. [05:54]",
+     "where": "Step 4: daily automated flow, line 106",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -8388,6 +8561,15 @@
       "reason": "Copy that misses the prospect's pain does not convert.",
       "quote": "Main claim: good infrastructure and a good list do not convert if the copy misses the prospect's pain. [00:06, 00:09]",
       "where": "Position, line 11"
+     },
+     {
+      "source": "CdHBkAhQHNc",
+      "type": "shapes",
+      "from": "pain research",
+      "to": "cold email copy",
+      "reason": "The automation researches each company's pain points so campaigns are well informed.",
+      "quote": "It also researches the pain points each company is dealing with, so campaigns are well informed. [05:54]",
+      "where": "Step 4: daily automated flow, line 106"
      }
     ],
     "ai assistants in outbound": [
@@ -8434,7 +8616,8 @@
    "sources": [
     "xmaYkKmE0aM",
     "xLgUmmygR2I",
-    "t2G1N1pS_dY"
+    "t2G1N1pS_dY",
+    "CdHBkAhQHNc"
    ]
   },
   "cold email copy": {
@@ -8900,6 +9083,40 @@
      "quote": "| A speaker | Copywriting (a skill) and knowing how SDRs work | Rated as essential | [01:00:45] |",
      "where": "Top tools besides Clay, line 277",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He told Claude to use the copy he had pasted earlier and asked to see both emails of the two-touch sequence. [06:57, 07:26]",
+     "quote": "He told Claude to use the copy he had pasted earlier. [06:57, 07:26]",
+     "where": "Step 5: fixes during the build, line 115",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The supply-side copy came out as one crowded block and needed line spacing. Manual correction of the formatting may be needed for now. [10:48, 11:13]",
+     "quote": "The supply-side copy came out as one crowded block and needed line spacing. [10:48, 11:13]",
+     "where": "Step 5: fixes during the build, line 128",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demand email opens by saying route disruptions have made energy costs hard for manufacturers, then says he links mid-market manufacturers with vetted providers in stable regions seeking long-term clients. It closes by asking for a short call if they are reassessing energy sourcing. [08:15, 09:54, 14:05]",
+     "quote": "Demand email opens by saying route disruptions have made energy costs hard for manufacturers. [08:15, 09:54, 14:05]",
+     "where": "Step 6: copy, line 135",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The supply email opens by saying he works with EU and US manufacturers who lost their main energy supplier and want new partners, several of them mid-market with budget and urgency. It offers a direct introduction if the supplier has capacity and is open to new clients, and ends by asking if a conversation is worthwhile. [10:24, 12:37]",
+     "quote": "Supply email opens by saying he works with EU and US manufacturers who lost their main energy supplier and want new partners. [10:24, 12:37]",
+     "where": "Step 6: copy, line 138",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -8930,6 +9147,15 @@
       "reason": "Copy that misses the prospect's pain does not convert.",
       "quote": "Main claim: good infrastructure and a good list do not convert if the copy misses the prospect's pain. [00:06, 00:09]",
       "where": "Position, line 11"
+     },
+     {
+      "source": "CdHBkAhQHNc",
+      "type": "shapes",
+      "from": "pain research",
+      "to": "cold email copy",
+      "reason": "The automation researches each company's pain points so campaigns are well informed.",
+      "quote": "It also researches the pain points each company is dealing with, so campaigns are well informed. [05:54]",
+      "where": "Step 4: daily automated flow, line 106"
      }
     ],
     "offer creation": [
@@ -9191,6 +9417,17 @@
       "quote": "A speaker: the engineer writes the copy too, so must write good sales copy. [00:15:12]",
       "where": "Scope beyond outbound, line 85"
      }
+    ],
+    "email verification": [
+     {
+      "source": "CdHBkAhQHNc",
+      "type": "step-before",
+      "from": "email verification",
+      "to": "cold email copy",
+      "reason": "Only verified contacts get copy written.",
+      "quote": "Rule in the pipeline: only verified contacts get copy. [09:54, 10:24]",
+      "where": "Step 5: fixes during the build, line 127"
+     }
     ]
    },
    "sources": [
@@ -9205,7 +9442,8 @@
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
     "hpp8e7NZsDY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "offer creation": {
@@ -9583,6 +9821,31 @@
      "quote": "Taylor: it worked partly because the offer fitted the market. [02:41]",
      "where": "Where they started: hand-recorded Looms, line 41",
      "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Campaign ideas should come from what is moving the market. He finds them through creative and emotional thinking. [05:08]",
+     "quote": "Campaign ideas should come from what is moving the market. [05:08]",
+     "where": "Position, line 19",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "Remo Duzkale's outbound and deal flow business",
+     "text": "He will run outbound to these leads through \"deal flow demand\" and tells Claude the angle is that of a commodity buyer. [01:34]",
+     "quote": "He will run outbound to these leads through \"deal flow demand\". [01:34]",
+     "where": "Step 2: campaign plan, line 44",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The trigger for the offer is disruption in energy and manufacturing. [03:23]",
+     "quote": "Trigger for the offer: disruption in energy and manufacturing. [03:23]",
+     "where": "Step 2: campaign plan, line 60",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -9743,6 +10006,17 @@
       "quote": null,
       "where": null
      }
+    ],
+    "buying signals": [
+     {
+      "source": "CdHBkAhQHNc",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "offer creation",
+      "reason": "Disruption in energy and manufacturing is the trigger for the offer.",
+      "quote": "Trigger for the offer: disruption in energy and manufacturing. [03:23]",
+      "where": "Step 2: campaign plan, line 60"
+     }
     ]
    },
    "sources": [
@@ -9753,7 +10027,8 @@
     "h8u840Wm-BI",
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
-    "I8hLGFE2YNY"
+    "I8hLGFE2YNY",
+    "CdHBkAhQHNc"
    ]
   },
   "choosing an ai model for writing": {
@@ -10850,6 +11125,24 @@
      "quote": "A speaker: with DynaPictures, layer a prospect's LinkedIn logo and picture into a custom image for account-based marketing. (name not checked) [00:44:59]",
      "where": "Outreach ideas seen in others' workflows, line 222",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The copy used no AI writing, only a placeholder filled by region, which he was happy with. [11:13, 11:43]",
+     "quote": "The copy used no AI writing, only a placeholder filled by region, which he was happy with. [11:13, 11:43]",
+     "where": "Step 5: fixes during the build, line 132",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Add the personalisation fields before sending; his first preview lacked them. The fix adds the recipient's first name, a sign-off with his name and a company name, and a \"sent from my phone\" line under the sign-off. [11:43, 12:07, 12:37]",
+     "quote": "Add the personalisation fields before sending; his first preview lacked them. [11:43, 12:07]",
+     "where": "Step 6: copy, line 142",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -11019,7 +11312,8 @@
     "Ouq5ayjDmmI",
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "automated experimentation": {
@@ -12631,6 +12925,41 @@
      "quote": "| A speaker | Data APIs: Prospeo, Snov.io (name not checked) | Know what data each returns | [01:07:19] |",
      "where": "Top tools besides Clay, line 293",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "He reused his existing enrichment waterfall: Clearbit, Exa, RapidAPI, LinkUp, his own email finders and verifiers, and another \"hidden\" API that he does not name. [05:33]",
+     "quote": "He reused his existing enrichment waterfall. [05:33]",
+     "where": "Step 3: what was built, line 77",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Leads were scraped for both demand and supply, but a run through the pipeline showed emails and statuses as false or missing. The main problem was that it could not pinpoint the decision maker, no verified emails were coming through and there were too few supply leads. [07:55, 08:15, 08:44]",
+     "quote": "Leads were scraped for both demand and supply. [07:55]",
+     "where": "Step 5: fixes during the build, line 117",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The fix for missing contacts is to keep adding enrichment fallbacks; he added more fallback points to get more leads. [08:15, 08:44, 09:41]",
+     "quote": "Fix: keep adding enrichment fallbacks. [08:15, 08:44]",
+     "where": "Step 5: fixes during the build, line 119",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "A later check showed contacts found 10 out of 10, with emails found and verified. Enrichment was still low, put down to the Instantly API on EU industrial companies, and Exa is mentioned right after, apparently as part of the remedy. [09:11]",
+     "quote": "A later check showed contacts found 10 out of 10, with emails found and verified. [09:11]",
+     "where": "Step 5: fixes during the build, line 123",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -12831,7 +13160,8 @@
     "pudUuhy5BgQ",
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "account research": {
@@ -13413,6 +13743,24 @@
      "quote": "Get Leads appears to do validation itself. [21:18]",
      "where": "ListMint: validate, line 138",
      "source": "J04_XStLzP0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "An email that is already found and verified does not need a second verification pass. [06:57]",
+     "quote": "An email that is already found and verified does not need a second verification pass. [06:57]",
+     "where": "Step 5: fixes during the build, line 109",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Rule in the pipeline: only verified contacts get copy. [09:54, 10:24]",
+     "quote": "Rule in the pipeline: only verified contacts get copy. [09:54, 10:24]",
+     "where": "Step 5: fixes during the build, line 127",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -13475,6 +13823,17 @@
       "quote": "Reason: a high bounce rate wrecks the infrastructure. [00:23:18]",
       "where": "Scraping and verifying, line 153"
      }
+    ],
+    "cold email copy": [
+     {
+      "source": "CdHBkAhQHNc",
+      "type": "step-before",
+      "from": "email verification",
+      "to": "cold email copy",
+      "reason": "Only verified contacts get copy written.",
+      "quote": "Rule in the pipeline: only verified contacts get copy. [09:54, 10:24]",
+      "where": "Step 5: fixes during the build, line 127"
+     }
     ]
    },
    "sources": [
@@ -13482,7 +13841,8 @@
     "9ZgJyU9OCx0",
     "h8u840Wm-BI",
     "hpp8e7NZsDY",
-    "J04_XStLzP0"
+    "J04_XStLzP0",
+    "CdHBkAhQHNc"
    ]
   },
   "gtm engineering": {
@@ -15396,6 +15756,56 @@
      "quote": "| A speaker | Miro, for mapping and planning | Plan the whole system first to avoid rebuilding, and find the easiest ROI | [01:02:45, 01:03:15, 01:03:38] |",
      "where": "Top tools besides Clay, line 282",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Open a Supabase account for data storage. Supabase lets you store any number of tables and rows. [00:53]",
+     "quote": "Open a Supabase account for data storage. [00:53]",
+     "where": "Step 1: setup, line 24",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The plan lists the files to be created, including skills and Python scripts, and covers the intro, lead sourcing and copy. It has two sides, a selling side and a buying side, including energy providers with spare capacity, and names where to find each side, with sources and usable skills. [02:55, 03:23, 04:16, 04:44]",
+     "quote": "The plan lists the files to be created, including skills and Python scripts. [02:55]",
+     "where": "Step 2: campaign plan, line 59",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The build has Python scripts to scrape energy demand and energy supply, and scripts to run the demand campaign and the supply campaign. [05:08]",
+     "quote": "Python script to scrape energy demand. [05:08]",
+     "where": "Step 3: what was built, line 72",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Supabase tables were created for both demand and supply, with fields for company domain, contact enrichment, email copy, pain points, competitors and supply. [06:18, 06:28]",
+     "quote": "Supabase tables were created for both demand and supply. [06:18, 06:28]",
+     "where": "Step 3: what was built, line 85",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Seqnced services",
+     "text": "The end-to-end build took about four hours. [16:20]",
+     "quote": "He says the end-to-end build took about four hours. [16:20]",
+     "where": "Result, line 185",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Seqnced services",
+     "text": "The system is now good to run for the rest of the year. [16:20]",
+     "quote": "He says the system is now good to run for the rest of the year. [16:20]",
+     "where": "Result, line 186",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -15459,7 +15869,8 @@
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "account scoring": {
@@ -15998,6 +16409,14 @@
      "quote": "A speaker: monitor non-responders' companies for new signals to time re-engagement. [00:14:29]",
      "where": "Scope beyond outbound, line 81",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "He questioned why LinkedIn Jobs was in the source list. Claude answered that a company posting energy procurement roles is likely dealing with supply chain pain, granted the question was fair (the rest of its reply is unclear) and cautioned that LinkedIn Jobs may be a lower-intent signal. He said to keep it if it has a use. [06:57, 07:26, 07:55]",
+     "quote": "He questioned why LinkedIn Jobs was in the source list. [06:57]",
+     "where": "Step 5: fixes during the build, line 110",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -16078,6 +16497,17 @@
       "quote": "For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35]",
       "where": "Apollo filtering, line 144"
      }
+    ],
+    "offer creation": [
+     {
+      "source": "CdHBkAhQHNc",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "offer creation",
+      "reason": "Disruption in energy and manufacturing is the trigger for the offer.",
+      "quote": "Trigger for the offer: disruption in energy and manufacturing. [03:23]",
+      "where": "Step 2: campaign plan, line 60"
+     }
     ]
    },
    "sources": [
@@ -16089,7 +16519,8 @@
     "DoPx2vGYkoA",
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "sales intelligence platforms": {
@@ -16661,6 +17092,22 @@
      "quote": "| A speaker | n8n or Make | Very important for automation | [01:06:44, 01:06:58] |",
      "where": "Top tools besides Clay, line 290",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Trigger.dev schedules and runs the automation. [05:33, 05:54]",
+     "quote": "Trigger.dev schedules and runs the automation. [05:33, 05:54]",
+     "where": "Step 3: what was built, line 84",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The automated flow runs every day at 7 a.m.: check energy demand by scraping four sources, deduplicate, find each company's domain, enrich the company, find a contact, verify the contact, write the copy, store the record in Supabase and route it automatically to Instantly. The automation also checks that supply and demand fit. [05:54, 06:28, 06:57]",
+     "quote": "Run every day at 7 a.m. [06:28]",
+     "where": "Step 4: daily automated flow, line 94",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -16756,7 +17203,8 @@
     "Ouq5ayjDmmI",
     "pudUuhy5BgQ",
     "hpp8e7NZsDY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "work logging and handoff": {
@@ -17243,6 +17691,15 @@
      "quote": "The same view shows results, so you can iterate and add more contacts. [00:10:12]",
      "where": "Step 7: replies, line 115",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The back end can be watched under production runs, shown on screen. The runs were not showing at recording time, which he puts down to probable deployment. [15:33, 16:02]",
+     "quote": "The back end can be watched under production runs, shown on screen. [15:33]",
+     "where": "Result, line 180",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -17316,7 +17773,8 @@
    "sources": [
     "DtiKujg-gfc",
     "Vo9VUnzYqpw",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "CdHBkAhQHNc"
    ]
   },
   "evaluating ai tools": {
@@ -17558,6 +18016,24 @@
      "quote": "Plans: $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59]",
      "where": "Part 3: Claude Code instead of Clay, line 176",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Clay raised its prices the week before recording and users are angry. Using your own HTTP APIs in Clay now costs about $500 a month. [00:00, 00:28]",
+     "quote": "Clay raised its prices the week before recording and users are angry. [00:00]",
+     "where": "Position, line 11",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Clay raised its prices on purpose, to push out people who use third-party APIs. [00:00]",
+     "quote": "He says Clay did this on purpose, to push out people who use third-party APIs. [00:00]",
+     "where": "Position, line 13",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -17588,7 +18064,8 @@
     "DtiKujg-gfc",
     "Vo9VUnzYqpw",
     "Ouq5ayjDmmI",
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "CdHBkAhQHNc"
    ]
   },
   "ai and jobs": {
@@ -21185,6 +21662,14 @@
      "quote": "| Ideal client profile (ICP) | The part of the TAM that is the best fit or most wanted | [02:04] |",
      "where": "Terms, line 25",
      "source": "J04_XStLzP0"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The build includes ideal customer profile and scoring files for finding contacts. [05:33]",
+     "quote": "Ideal customer profile and scoring files for finding contacts. [05:33]",
+     "where": "Step 3: what was built, line 76",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -21248,7 +21733,8 @@
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
     "hpp8e7NZsDY",
-    "J04_XStLzP0"
+    "J04_XStLzP0",
+    "CdHBkAhQHNc"
    ]
   },
   "build versus buy": {
@@ -21446,6 +21932,33 @@
      "quote": "Claim: manual Clay work takes hours; this run took 10 to 15 minutes. [00:37:30]",
      "where": "Part 3: Claude Code instead of Clay, line 204",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Seqnced services",
+     "text": "Claude at about $100 a month is an alternative to Clay, and the $100 Max plan gives enough Claude Code use. Setup starts by upgrading to Claude Pro or Max. [00:28, 00:53]",
+     "quote": "His alternative is Claude at about $100 a month. [00:28]",
+     "where": "Position, line 14",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "People who are neither engineers nor go-to-market agencies need a cost-efficient option. [00:00]",
+     "quote": "Audience problem: people who are neither engineers nor go-to-market agencies need a cost-efficient option. [00:00]",
+     "where": "Position, line 16",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Seqnced services",
+     "text": "The campaign was built and run with Claude in place of Clay. The system covers choosing which sources to use and creating the APIs and endpoints, and automates his whole outbound. [15:33, 16:02, 16:20]",
+     "quote": "The campaign was built and run with Claude in place of Clay. [15:33]",
+     "where": "Result, line 179",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -21483,7 +21996,8 @@
    },
    "sources": [
     "Vo9VUnzYqpw",
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "CdHBkAhQHNc"
    ]
   },
   "coding agents versus business agents": {
@@ -22291,7 +22805,8 @@
    },
    "sources": [
     "Ouq5ayjDmmI",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "CdHBkAhQHNc"
    ]
   },
   "creator and content research": {
@@ -22464,6 +22979,51 @@
      "quote": "Taylor: invites B2B companies wanting to scale outbound to book a call with his team. [12:05]",
      "where": "Side topics, line 130",
      "source": "I8hLGFE2YNY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Remo Duzkale's outbound and deal flow business",
+     "text": "Place yourself in the middle of a market disruption as the deal flow operator. [03:23, 04:44]",
+     "quote": "Positioning: place yourself in the middle of a market disruption as the deal flow operator. [03:23, 04:44]",
+     "where": "Position, line 17",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Selling SEO to random companies is beginner work. [04:44]",
+     "quote": "He dismisses selling SEO to random companies as beginner work. [04:44]",
+     "where": "Position, line 18",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He leaves the fee structure out of the build to work on it separately. [03:23, 03:48]",
+     "quote": "The fee structure is left out of the build for him to work on separately. [03:23, 03:48]",
+     "where": "Step 2: campaign plan, line 65",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Remo Duzkale's outbound and deal flow business",
+     "text": "He sells a partnership call for B2B companies, linked below the video. He gains from the method shown, since outbound and deal flow are his own business. [02:24, 16:20]",
+     "quote": "He sells: a partnership call for B2B companies, linked below the video. [16:20]",
+     "where": "Side topics, line 189",
+     "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Seqnced services",
+     "text": "He sells the system without building it yourself, by application at seqnced.com, offers the \"AI team\" that runs his outbound at archive.seqnced.com, and offers a review of your systems at seqnced.com.",
+     "quote": "He sells: the system without building it yourself, by application at seqnced.com (description, no timestamp).",
+     "where": "Side topics, line 190",
+     "source": "CdHBkAhQHNc"
     }
    ],
    "related": {
@@ -22492,7 +23052,8 @@
    },
    "sources": [
     "pudUuhy5BgQ",
-    "I8hLGFE2YNY"
+    "I8hLGFE2YNY",
+    "CdHBkAhQHNc"
    ]
   },
   "winning first clients": {
