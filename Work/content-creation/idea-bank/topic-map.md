@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 37
+Sources: 38
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -111,6 +111,11 @@ Also called: selling through videos
 - claim (product): Abhinav Goklani, Chris Bussing says: Bussing promotes his own Tech Sales Accelerator coaching, which he sells. [13:25] Sells: Tech Sales Accelerator (own-offer). [CFchTAjnMSQ; Side topics, line 256]
 - claim (explanation): Matt Lucero says: He gets a kickback from his Clay sign-up link. The link's free credits require a paid plan; the description puts them at 3,000. [00:58, 34:35] Sells: Clay (partner). [jEkDgA8hPmo; Side topics, line 192]
 - claim (product): Matt Lucero says: He sells outbound agency services (cold calls and cold email) and invites applications. [11:09, 34:35] Sells: His outbound agency (own-offer). [jEkDgA8hPmo; Side topics, line 194]
+- claim (product): Jay Feldman says: Jay sells the AI Automation Insiders community (name not checked, leadgenjay.com/aia) with a Claude Code module and app building lessons. Members can copy his apps, such as a thumbnail generator and sales director, and his skills repository, and learn how he uses OpenClaw. He says it offers done-for-you templates for common verticals, has over 3,000 members and takes a complete beginner to deploying custom apps within days. [16:31, 17:01, 25:11, 25:34] Sells: AI Automation Insiders (own-offer). [26YGlf4IxQE; Side topics, line 168]
+- claim (method): Jay Feldman says: Jay promotes deals on his own site, vault.leadgenjay.com; he says he got a free year of Bolt through it and does not use that plan. [19:09] [26YGlf4IxQE; Side topics, line 174]
+- claim (product): Jay Feldman says: A deal shown on vault.leadgenjay.com gives 15% off Lovable's annual business plan (number not checked). [19:28] Sells: Lovable (partner). [26YGlf4IxQE; Side topics, line 176]
+- claim (product): Jay Feldman says: A deal shown on vault.leadgenjay.com gives 50% off an "AI paid programmer" tool (name not checked). [19:44] Sells: AI paid programmer (partner). [26YGlf4IxQE; Side topics, line 177]
+- claim (method): Jay Feldman says: The video description carries Jay's Instantly referral link and discount code. [06:03] Sells: Instantly (partner). [26YGlf4IxQE; Side topics, line 178]
 
 ## Speaker background
 
@@ -262,7 +267,7 @@ Also called: guest background, who is speaking
 
 ## AI assistants in outbound
 
-Sources: 30
+Sources: 31
 Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams, Codex app building, vibe coding
 
 Links:
@@ -283,6 +288,7 @@ Links:
 - is a tool for: Data enrichment. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
 - comes after: Data enrichment. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is a tool for: Data enrichment. Claude Code, with company tools connected, is used to run enrichment logic. [dWLu_pxswo8; Tool stack, line 134]
+- is a tool for: Lead magnets. Claude Code is used to build the reverse lead magnet app in about an hour. [26YGlf4IxQE; Old and new playbook, line 162]
 - is a tool for: List building. Claude Code runs the lead search through Get Leads. [xmaYkKmE0aM; Step 2: lead list, line 48]
 - is a tool for: List building. Get Leads is run through Claude or another assistant. [xLgUmmygR2I; Step 3: lead list, line 41]
 - is a tool for: List building. He uses Claude Code plugged into databases to build and enrich lists. [RLHzU2_Xl5g; Position, line 14]
@@ -609,6 +615,18 @@ Items:
 - tool: Clay's MCP is a plugin connection to Claude or ChatGPT. [05:50] Sells: Clay (partner). [jEkDgA8hPmo; Features, line 61]
 - claim (product): Matt Lucero says: Sculptor, Clay's built-in AI assistant, takes plain English instructions and stays in a side panel as a co-pilot. Search filters can be set by hand under new workbook, then find people, but Sculptor makes it easier, especially for beginners. [06:19, 08:24, 08:44, 10:39] Sells: Clay (partner). [jEkDgA8hPmo; Features, line 62]
 - claim (product): Matt Lucero says: Clay offers AI types for web research, content modification and image creation, with models including Clay's own, Claude Haiku 4.5 and GPT 4.1. [14:34] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 107]
+- claim (advice): Jay Feldman says: Have an AI that already knows your business and offers customise the idea prompt for you. Jay keeps ChatGPT for this stored context (its first pass left placeholders and needed a nudge) and has trained it to return everything in a code box for easy copying. Claude or ChatGPT can both run the brainstorm; he prefers Claude Code. [11:31, 12:00, 12:27] [26YGlf4IxQE; Step 1: get the app idea, line 77]
+- claim (advice): Jay Feldman says: Run the app idea prompt on several models, such as Gemini and Claude, and pick the best idea. [13:20] [26YGlf4IxQE; Step 1: get the app idea, line 88]
+- claim (method): Jay Feldman says: The idea prompt output also included a one-hour MVP build plan for Claude Code and estimated reply rates, which Jay says he does not know are true. [14:16, 14:43] [26YGlf4IxQE; Step 1: get the app idea, line 99]
+- claim (advice): Jay Feldman says: Paste the build prompt with your chosen idea from step 1 into Claude Code. Define the app's purpose, inputs, processing and output, require a single-page web app with a clean professional interface in your brand colours, and include a clear call-to-action button and your pixel codes (Claude Code helps if you do not know how). [15:06, 15:30] [26YGlf4IxQE; Step 2: build with Claude Code, line 103]
+- claim (advice): Jay Feldman says: In Claude Code switch to plan mode, not auto-accept edits, brainstorm by answering its questions and clearing up blind spots, then tell it to build. Use Opus 4.6, which he calls the best reasoning model, for the brainstorm; he claims that after a long brainstorm it builds in one shot, with a working app in under an hour. [15:44, 16:10, 16:31] [26YGlf4IxQE; Step 2: build with Claude Code, line 108]
+- tool: Claude Code builds front end, back-end logic, database and deployment, and can be used in the terminal or in the browser. [10:03, 12:00, 16:31] [26YGlf4IxQE; Step 2: build with Claude Code, line 114]
+- tool: Jay uses Vercel and Supabase for hosting and data; he says both are free and Claude Code helps connect them. [16:31, 22:27] [26YGlf4IxQE; Step 2: build with Claude Code, line 116]
+- claim (advice): Jay Feldman says: Build in a fresh session and project, which should be much faster: running the build in an existing project with Opus 4.5 made it read the whole codebase. [19:44, 20:12] [26YGlf4IxQE; Step 2: build with Claude Code, line 118]
+- claim (advice): Jay Feldman says: For Bolt.new or Lovable, ask an AI to tailor the build prompt to your chosen idea and offer, returning only the full prompt (in the demo he paused Claude Code and got it quickly from ChatGPT). Read and adapt it, for example by removing Vercel deployment instructions, paste it into the builder, and plan and brainstorm there before it builds the preview. He picked Sonnet 4.6 in the builder to save credits. [17:56, 18:22, 20:12, 20:32, 20:53, 21:18] [26YGlf4IxQE; Step 2: build with Claude Code, line 120]
+- tool: Bolt.new and Lovable build simple apps in the browser from a description, with no terminal, code editor or local setup; you watch the app take shape live in the tab and get a shareable URL. [17:29, 17:56, 18:22, 21:18] [26YGlf4IxQE; Step 2 alternative: Bolt.new or Lovable, line 128]
+- claim (opinion): Jay Feldman says: Bolt.new or Lovable need no setup and often no deployment or back end to handle, take about 30 minutes from idea to app (usually first try), give less control, hit a wall on complex logic or API integrations, and cost $20 to $50 a month for hosting and back end. Claude Code may involve terminal, hosting and database, takes under an hour, has more control and power for complex back ends, and is likely cheaper with free Supabase and Vercel. [16:31, 17:29, 18:47, 21:43, 22:07, 22:27] [26YGlf4IxQE; Step 2 alternative: Bolt.new or Lovable, line 135]
+- claim (advice): Jay Feldman says: First-time builders should start with Bolt.new or Lovable, ship one lead magnet this week, then move to Claude Code. [22:27, 22:47] [26YGlf4IxQE; Step 2 alternative: Bolt.new or Lovable, line 140]
 
 ## List building
 
@@ -992,7 +1010,7 @@ Items:
 
 ## Cold email copy
 
-Sources: 21
+Sources: 22
 Also called: copywriting
 
 Links:
@@ -1007,10 +1025,12 @@ Links:
 - is shaped by: Choosing an AI model for writing. He says Sonnet writes better copy than other models. [t2G1N1pS_dY; Step 4: write the copy, line 39]
 - shapes: Cold email deliverability. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
 - shapes: Cold email deliverability. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
+- link not explained: Cold email results. [26YGlf4IxQE]
 - is shaped by: Demand generation. Demand capture copy is short and direct; demand generation copy is longer and educates first. [hpp8e7NZsDY; Demand capture and demand generation, line 242]
 - comes after: Email verification. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
 - is part of: GTM engineering. The engineer writes the copy too. [JV1rc3lbUZ4; Scope beyond outbound, line 85]
 - is shaped by: Ideal customer profile. The goal is to know which copy elements to use for a given role and industry. [Vo9VUnzYqpw; Plans in progress (his), line 28]
+- shapes: Lead magnets. The app is only half; how it is presented in the email is everything. [26YGlf4IxQE; Email sequence, line 143]
 - is shaped by: List building. The list strongly shapes the copy and how the offer is presented. [WJhUygkLl_0; Offer, line 56]
 - is shaped by: Market segmentation. One message to everyone cannot name a specific pain; segments fix that. [xmaYkKmE0aM; Step 2: lead list, line 44]
 - is shaped by: Market segmentation. Each segment of the market gets its own copy. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 122]
@@ -1132,10 +1152,11 @@ Items:
 - claim (advice): Nick Abraham says: A free giveaway is usually the best thing to put in the email, if the client has one. An agency can do little for a client selling something nobody wants. [52:03, 52:32] [WJhUygkLl_0; Calls to action, line 221]
 - claim (advice): Nick Abraham says: The best calls to action are frictionless and easy to say yes to. Abraham likes saying what you do, how and for whom, then asking only whether they are interested; the yoga client can simply ask when would be a good time to stop by. [52:32, 53:01] [WJhUygkLl_0; Calls to action, line 223]
 - example: Example opener: mention the recent CMO promotion and that the company sells B2B, then pitch lead generation. [19:43] [jEkDgA8hPmo; Step 2: qualify with AI, line 129]
+- claim (advice): Jay Feldman says: The app is only half; how you present it is everything. In email 1, make the subject the lead's name followed by "should I build this for you?", open by mentioning a tool they run such as GoHighLevel, say you built a tool that makes automations specific to their tech stack, and ask if you may put together a few one-click imports; a yes gets you started. Unlike last year, you really do build something custom. [22:47, 23:09, 23:33] [26YGlf4IxQE; Email sequence, line 143]
 
 ## Personalization
 
-Sources: 21
+Sources: 22
 Also called: custom fields
 
 Links:
@@ -1224,6 +1245,8 @@ Items:
 - claim (opinion): Nick Abraham says: Abraham would pick relevance over personalisation every time. [50:20] [WJhUygkLl_0; Relevance and personalisation, line 213]
 - claim (result): Nick Abraham says: With a weak offer and nothing else, light goofy personalisation slightly raises positive replies. For example, a client with an undifferentiated web design offer and no notable case study needed that kind of personalisation. [49:28, 49:52, 50:20] [WJhUygkLl_0; Relevance and personalisation, line 214]
 - example: A PS naming who recommended the prospect on LinkedIn creates a sense of connection. [50:20, 50:50] [WJhUygkLl_0; Relevance and personalisation, line 216]
+- claim (method): Jay Feldman says: Micro SaaS lead magnets have replaced all of Jay's earlier AI personalisation and AI pre-research. [24:46] [26YGlf4IxQE; Position, line 16]
+- claim (explanation): Jay Feldman says: The perceived value magnet weakened as the market learned to spot AI-written personalisation and sequences, and delete them. [03:15, 03:24] [26YGlf4IxQE; Last year's method: perceived value magnet, line 29]
 
 ## Buying signals
 
@@ -1417,18 +1440,20 @@ Items:
 
 ## Cold email results
 
-Sources: 17
+Sources: 18
 Also called: cold email benchmarks, meeting booked rate, Outbound results
 
 Links:
 - is shaped by: Account scoring. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
 - is shaped by: Buying signals. Signal campaigns get a far better email-to-lead ratio because of higher intent. [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 165]
+- link not explained: Cold email copy. [26YGlf4IxQE]
 - is shaped by: Cold email deliverability. The same offer, copy and targets can get completely different results based only on inbox setup. [JNs9AKrjT28; Deliverability and infrastructure, line 137]
 - link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
 - link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
 - link not explained: GTM engineering. [DoPx2vGYkoA]
 - is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
 - link not explained: Is cold email dead. [hpp8e7NZsDY]
+- is shaped by: Lead magnets. A better lead magnet generates more leads over the long term. [26YGlf4IxQE; Old and new playbook, line 165]
 - is shaped by: List building. He claims a lookalike list is far more relevant than a filtered one, and relevance is what gets replies. [BUG4J-NFA9A; Method, line 107]
 - is shaped by: Market segmentation. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
 - is shaped by: Market segmentation. He says an email that is not specific gets no replies, so campaigns should run on segments. [J04_XStLzP0; Strategy before scraping, line 41]
@@ -1483,6 +1508,9 @@ Items:
 - claim (method): Nick Abraham says: Turn the email-to-lead ratio and the retainer into a cost per lead for the client. The client then applies appointment set, show and close rates to find the volume needed to profit, and that volume and its price show whether the channel is viable. [37:56, 38:20] [WJhUygkLl_0; Testing and judging, line 176]
 - claim (result): Nick Abraham says: Leadbird sends 2 emails per contact, so halve emails per lead to get contacts per lead. 400 to 500 contacts per lead is really good, roughly one lead per 1,000 emails. The best offers reach about a lead per 90 contacts and scale to 100,000 to 150,000 emails a month; Abraham puts that best case at a positive response every 200 to 250 emails (90 contacts at 2 emails each would be 180). [38:50, 39:18] [WJhUygkLl_0; Testing and judging, line 179]
 - claim (advice): Nick Abraham says: Outbound is not set-and-forget, and treating it so misses the hoped-for success. [59:23] [WJhUygkLl_0; Follow-up and show rate, line 247]
+- claim (result): Jay Feldman says: Micro SaaS lead magnets average about a 4% reply rate across the board, and work even in niches once thought impossible, such as AI automation agencies and cybersecurity firms. [00:28, 23:33] [26YGlf4IxQE; Position, line 12]
+- example: With a make.com perceived value magnet, Jay's campaign selling cold email services by cold email went from a 0.5% to almost 3% reply rate, in what he calls arguably the hardest niche there is. [02:46] [26YGlf4IxQE; Last year's method: perceived value magnet, line 27]
+- claim (result): Jay Feldman says: If done right, conversion from app click to booked call beats anything Jay has seen in cold email. [23:33, 24:00] [26YGlf4IxQE; Email sequence, line 151]
 
 ## Offer creation
 
@@ -4409,6 +4437,41 @@ Also called: product launches, launch marketing, marketable moments, use case co
 - example: Product marketing can drive momentum for the company: Drift held one launch every month, always on the first Tuesday, fixed on the calendar for a year, chosen early in the month to stack momentum based on its sales cycle. Its marketers sat with the product team and reviewed product plans for January to June; product gave three items, February, April and a large June launch, and Drift filled the remaining three monthly slots with marketing-driven moments, so the product-marketing-run calendar gave the company a constant narrative without always needing new product. [25:08, 25:12, 25:16, 25:20, 25:22, 25:27, 25:29, 25:34, 25:39, 25:44, 25:48, 25:53, 25:57, 26:00] [Wnwr4UOdpjQ; Launches and marketable moments, line 111]
 - claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Repetition and frequency matter, so repeat core messages in new formats instead of always needing something new, as Marc Benioff and Salesforce repeat the same three or four messages at dinners, road shows, events and on the website. [26:04, 26:16, 26:21, 26:25, 26:29, 26:32] [Wnwr4UOdpjQ; Launches and marketable moments, line 121]
 
+## Lead magnets
+
+Sources: 1
+Also called: micro SaaS lead magnets, perceived value magnet, reverse lead magnet
+
+Links:
+- is done with: AI assistants in outbound. Claude Code is used to build the reverse lead magnet app in about an hour. [26YGlf4IxQE; Old and new playbook, line 162]
+- is shaped by: Cold email copy. The app is only half; how it is presented in the email is everything. [26YGlf4IxQE; Email sequence, line 143]
+- shapes: Cold email results. A better lead magnet generates more leads over the long term. [26YGlf4IxQE; Old and new playbook, line 165]
+
+Items:
+- claim (method): Jay Feldman says: Jay has moved past last year's "perceived value magnet" to building custom micro SaaS apps as lead magnets for clients: a tiny web app built for one problem of the lead's business. [00:00, 00:28, 04:24] [26YGlf4IxQE; Position, line 11]
+- claim (opinion): Jay Feldman says: No developer skill is needed to build these apps: you need to know the lead, their problem and AI-based ways to solve it. His whole team, including customer success managers, can build them in minutes. [00:56, 04:53] [26YGlf4IxQE; Position, line 14]
+- claim (prediction): Jay Feldman says: For the coming two to three years, cold email will be led by the micro SaaS lead magnet strategy more than any other. [03:24] [26YGlf4IxQE; Position, line 15]
+- claim (explanation): Jay Feldman says: Traditional lead magnets (a reply-for-PDF guide, free mini course, long ebook) no longer work well. Reason 1: they are generic (a dental practice CEO and an e-commerce CEO get the same file); reason 2: perceived effort is zero because the lead knows it was made once and sent to thousands; reason 3, the biggest: recipients do not implement free material. [01:25, 01:42, 01:58] [26YGlf4IxQE; Why old lead magnets fail, line 19]
+- claim (advice): Jay Feldman says: Use a reverse lead magnet: instead of something the lead still has to read, watch or implement, give something already done and working that solves a current problem with no effort from them. It should be usable at once and ideally not available elsewhere. [03:24, 03:52] [26YGlf4IxQE; Reverse lead magnet, line 32]
+- claim (method): Jay Feldman says: Last year's perceived value magnet offered to spend time writing the lead something custom, such as a cold email sequence, while AI did the heavy work. It worked because the lead believed you would personally invest time in helping them. [00:00, 02:28, 02:46] [26YGlf4IxQE; Last year's method: perceived value magnet, line 25]
+- claim (explanation): Jay Feldman says: A micro SaaS lead magnet costs about one hour of building per client per vertical, not per lead, and one app serves unlimited leads in its vertical. [04:53, 10:25] [26YGlf4IxQE; Reverse lead magnet, line 36]
+- claim (opinion): Jay Feldman says: An app built for an SEO offer can be reused across lead industries such as dentists, medical offices and chiropractors, and could also be sold to other agencies as an offer. SEO itself is also going through a big change. [05:23, 05:43] [26YGlf4IxQE; Reverse lead magnet, line 38]
+- claim (explanation): Jay Feldman says: A year ago this would have taken a dev team weeks and thousands of dollars: AI-assisted coding was not available to him, and last year's make.com setup had limits and too many complex nodes for him or others to copy easily. Claude Code now does in three minutes what took a team three weeks. [09:07, 09:35, 23:33] [26YGlf4IxQE; Reverse lead magnet, line 42]
+- claim (method): Jay Feldman says: The app is the automation, so no new make.com or n8n workflow is needed per magnet, though Jay still uses n8n for many things to see and visualise the steps. [10:03, 10:25] [26YGlf4IxQE; Reverse lead magnet, line 45]
+- example: For his own cold email outreach Jay uses Consultee AI (name not checked), his own SaaS with many free tools: an inbox placement test and a free cold email copywriter he says is better than most paid services. For his leads there is also a copy service offer that writes copy, A/B variants and spin tax and adds them to their Instantly, and a deliverability audit run on the app's back end. [05:43, 06:03] Sells: Consultee AI (own-offer). [26YGlf4IxQE; Examples of apps, line 52]
+- example: AI search backlink builder for SEO agency clients whose leads want to rank in ChatGPT, Perplexity and Claude: it takes a URL, scans the site, finds backlink opportunities and starts outreach. The pitch says you analysed their backlink profile and built one to lift AI search results, then asks to send it. [06:32, 06:59] [26YGlf4IxQE; Examples of apps, line 57]
+- example: Tech stack automation builder for AI automation sellers whose leads use GoHighLevel, Shopify, HubSpot and the like: a micro SaaS that scans a site's tech stack, detects the tools, builds custom n8n automations and suggests AI workflows to replace or integrate them. The pitch offers a couple of one-click-import automations for the tools they use; he claims such custom work would normally cost hundreds of thousands of dollars. [07:23, 07:49, 09:35] [26YGlf4IxQE; Reverse lead magnet, line 47]
+- claim (advice): Jay Feldman says: After the lead says yes, send email 2 with a link to your branded app with their website or results already filled in, name the deliverable, ask for their view and offer a quick call. The app does the back-end work. [08:13, 23:33] [26YGlf4IxQE; After the lead says yes, line 65]
+- claim (explanation): Jay Feldman says: Effect 1 of the app lead magnet is reciprocity: you did something meaningful for the lead, so booking a call feels natural. [08:13] [26YGlf4IxQE; After the lead says yes, line 68]
+- claim (explanation): Jay Feldman says: Effect 2 of the app lead magnet is proof of competence: it works as your portfolio and shows rather than tells. Effect 3: the app acts as your website, with a call to action. [08:13, 08:41] [26YGlf4IxQE; After the lead says yes, line 69]
+- claim (advice): Jay Feldman says: Put your Google Ads and Meta pixels on the lead magnet app so you can retarget leads who do not book. [08:41, 15:30] [26YGlf4IxQE; After the lead says yes, line 71]
+- claim (advice): Jay Feldman says: Optionally add a form to the app asking for the lead's email to access the information, which opts them into your list. [08:41, 09:07] [26YGlf4IxQE; After the lead says yes, line 72]
+- claim (opinion): Jay Feldman says: Choosing what app to build is probably the hardest part; Jay offers a free cheat sheet with the prompts and lessons. [10:54] [26YGlf4IxQE; Step 1: get the app idea, line 75]
+- claim (advice): Jay Feldman says: In the idea prompt, name your agency type and target clients and ask for five micro SaaS lead magnet ideas. For each ask for an app name, a one-sentence description, what the app outputs, why a decision maker would say yes and the wow factor that gets attention. Set the lead's input to just a URL or company name and require value delivered in under 60 seconds. [12:27, 12:56] [26YGlf4IxQE; Step 1: get the app idea, line 81]
+- example: App ideas the prompt returned, any of which he says would probably do very well: a cold email teardown engine (reads a company's site and public signals to show why its outbound is not booking calls), an ICP opportunity map (named only), a lead sample generator (10 verified prospects from their ideal buyer profile, each with LinkedIn URL and a personalisation hook), a domain deliverability report (scored audit of a sending domain: why mail hits spam and what to fix) and a competitor customer prospector (finds a competitor's customers most likely to switch, with messaging angles). [13:20, 13:50, 14:16] [26YGlf4IxQE; Step 1: get the app idea, line 92]
+- claim (opinion): Jay Feldman says: The method works for decision makers at businesses with 10 to 200 employees who have a real, tangible problem you can solve or, he says equally effective, who love new tools and tech. Agencies selling to agencies and AI firms selling AI services are now among his best verticals. [24:00, 24:23] [26YGlf4IxQE; Who it works for, line 154]
+- claim (method): Jay Feldman says: The old playbook was to scrape leads, write AI first lines, send a generic magnet and hope for 1% to 2% replies. New step 1: pick the client vertical; step 2: build the reverse lead magnet app with Claude Code in about an hour; step 3: cold email an offer to build something custom; step 4: deliver it on the app, then book them onto a call automatically. A better lead magnet generates more leads over the long term. [24:46, 25:11, 25:34] [26YGlf4IxQE; Old and new playbook, line 160]
+
 ## Mergers and acquisitions
 
 Sources: 1
@@ -4683,6 +4746,7 @@ Items:
 ## Sources
 
 - -dwof7n7ELE: RevOpsAF Podcast Episode 92: Why AI Agents Need RevOps, Guillaume Jacquet and Matthew Volm. https://www.youtube.com/watch?v=-dwof7n7ELE
+- 26YGlf4IxQE: How Claude Code Replaced My Entire Cold Email Strategy, Jay Feldman. https://www.youtube.com/watch?v=26YGlf4IxQE
 - 3jIhI-joTMc: GTM Engineering in 2026 - A Complete Walkthrough, Patrick Spychalski. https://www.youtube.com/watch?v=3jIhI-joTMc
 - 53XfM3wM7HI: How to Use PredictLeads in 2026: Sales Signals and Triggers in Claude (Full Tutorial), Tim Yakubson. https://www.youtube.com/watch?v=53XfM3wM7HI
 - 9ZgJyU9OCx0: How To Use Apollo.io 2026 - Full Tutorial, Tim Yakubson. https://www.youtube.com/watch?v=9ZgJyU9OCx0

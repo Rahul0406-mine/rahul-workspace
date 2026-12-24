@@ -1002,6 +1002,39 @@
      "where": "Side topics, line 194"
     }
    }
+  },
+  "26YGlf4IxQE": {
+   "title": "How Claude Code Replaced My Entire Cold Email Strategy",
+   "speaker": "Jay Feldman",
+   "file": "Work/condensed/how-claude-code-replaced-my-entire-cold-email.md",
+   "link": "https://www.youtube.com/watch?v=26YGlf4IxQE",
+   "interests": {
+    "AI Automation Insiders": {
+     "kind": "own-offer",
+     "seen_in": "26YGlf4IxQE",
+     "where": "Side topics, line 168"
+    },
+    "Consultee AI": {
+     "kind": "own-offer",
+     "seen_in": "26YGlf4IxQE",
+     "where": "Side topics, line 173"
+    },
+    "Lovable": {
+     "kind": "partner",
+     "seen_in": "26YGlf4IxQE",
+     "where": "Side topics, line 176"
+    },
+    "AI paid programmer": {
+     "kind": "partner",
+     "seen_in": "26YGlf4IxQE",
+     "where": "Side topics, line 177"
+    },
+    "Instantly": {
+     "kind": "partner",
+     "seen_in": "26YGlf4IxQE",
+     "where": "Side topics, line 178"
+    }
+   }
   }
  },
  "topics": {
@@ -1547,6 +1580,32 @@
      "quote": "Abraham: outbound is not set-and-forget, and treating it so misses the hoped-for success. [59:23]",
      "where": "Follow-up and show rate, line 247",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Micro SaaS lead magnets average about a 4% reply rate across the board, and work even in niches once thought impossible, such as AI automation agencies and cybersecurity firms. [00:28, 23:33]",
+     "quote": "Claim: this averages about a 4% reply rate across the board. [00:28, 23:33]",
+     "where": "Position, line 12",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "With a make.com perceived value magnet, Jay's campaign selling cold email services by cold email went from a 0.5% to almost 3% reply rate, in what he calls arguably the hardest niche there is. [02:46]",
+     "quote": "Example: with make.com, his campaign selling cold email services by cold email went from 0.5% to almost 3% reply rate. [02:46]",
+     "where": "Last year's method: perceived value magnet, line 27",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "If done right, conversion from app click to booked call beats anything Jay has seen in cold email. [23:33, 24:00]",
+     "quote": "Claim: conversion from app click to booked call beats anything he has seen in cold email, if done right. [23:33, 24:00]",
+     "where": "Email sequence, line 151",
+     "source": "26YGlf4IxQE"
     }
    ],
    "related": {
@@ -1733,6 +1792,28 @@
       "quote": "Abraham: signal campaigns get a far better email-to-lead ratio because of higher intent. [36:34]",
       "where": "Signal-based plays (launch as many as possible in month one), line 165"
      }
+    ],
+    "lead magnets": [
+     {
+      "source": "26YGlf4IxQE",
+      "type": "shapes",
+      "from": "lead magnets",
+      "to": "cold email results",
+      "reason": "A better lead magnet generates more leads over the long term.",
+      "quote": "A better lead magnet generates more leads over the long term. [25:34]",
+      "where": "Old and new playbook, line 165"
+     }
+    ],
+    "cold email copy": [
+     {
+      "source": "26YGlf4IxQE",
+      "type": "unknown",
+      "from": "cold email copy",
+      "to": "cold email results",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
@@ -1752,7 +1833,8 @@
     "BUG4J-NFA9A",
     "KBOk_ePE9Fk",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "26YGlf4IxQE"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -10868,6 +10950,111 @@
      "quote": "AI types offered: web research, content modification and image creation. [14:34]",
      "where": "Step 2: qualify with AI, line 107",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Have an AI that already knows your business and offers customise the idea prompt for you. Jay keeps ChatGPT for this stored context (its first pass left placeholders and needed a nudge) and has trained it to return everything in a code box for easy copying. Claude or ChatGPT can both run the brainstorm; he prefers Claude Code. [11:31, 12:00, 12:27]",
+     "quote": "Tip: have an AI that already knows your business and offers customise the prompt for you. [11:31]",
+     "where": "Step 1: get the app idea, line 77",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Run the app idea prompt on several models, such as Gemini and Claude, and pick the best idea. [13:20]",
+     "quote": "Run the prompt on several models, such as Gemini and Claude, and pick the best idea. [13:20]",
+     "where": "Step 1: get the app idea, line 88",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The idea prompt output also included a one-hour MVP build plan for Claude Code and estimated reply rates, which Jay says he does not know are true. [14:16, 14:43]",
+     "quote": "The output also included a one-hour MVP build plan for Claude Code. [14:16, 14:43]",
+     "where": "Step 1: get the app idea, line 99",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Paste the build prompt with your chosen idea from step 1 into Claude Code. Define the app's purpose, inputs, processing and output, require a single-page web app with a clean professional interface in your brand colours, and include a clear call-to-action button and your pixel codes (Claude Code helps if you do not know how). [15:06, 15:30]",
+     "quote": "Paste the build prompt with your chosen idea from step 1. [15:06, 15:30]",
+     "where": "Step 2: build with Claude Code, line 103",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In Claude Code switch to plan mode, not auto-accept edits, brainstorm by answering its questions and clearing up blind spots, then tell it to build. Use Opus 4.6, which he calls the best reasoning model, for the brainstorm; he claims that after a long brainstorm it builds in one shot, with a working app in under an hour. [15:44, 16:10, 16:31]",
+     "quote": "Switch to plan mode, not auto-accept edits. [15:44, 16:10]",
+     "where": "Step 2: build with Claude Code, line 108",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Claude Code builds front end, back-end logic, database and deployment, and can be used in the terminal or in the browser. [10:03, 12:00, 16:31]",
+     "quote": "It builds front end, back-end logic, database and deployment. [10:03]",
+     "where": "Step 2: build with Claude Code, line 114",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Jay uses Vercel and Supabase for hosting and data; he says both are free and Claude Code helps connect them. [16:31, 22:27]",
+     "quote": "Hosting and data: he uses Vercel and Supabase. [16:31]",
+     "where": "Step 2: build with Claude Code, line 116",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Build in a fresh session and project, which should be much faster: running the build in an existing project with Opus 4.5 made it read the whole codebase. [19:44, 20:12]",
+     "quote": "Mistake shown: running this in an existing project with Opus 4.5 made it read the whole codebase. [19:44]",
+     "where": "Step 2: build with Claude Code, line 118",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For Bolt.new or Lovable, ask an AI to tailor the build prompt to your chosen idea and offer, returning only the full prompt (in the demo he paused Claude Code and got it quickly from ChatGPT). Read and adapt it, for example by removing Vercel deployment instructions, paste it into the builder, and plan and brainstorm there before it builds the preview. He picked Sonnet 4.6 in the builder to save credits. [17:56, 18:22, 20:12, 20:32, 20:53, 21:18]",
+     "quote": "In the demo he paused Claude Code and got the full prompt quickly from ChatGPT instead. [20:12, 20:32]",
+     "where": "Step 2: build with Claude Code, line 120",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Bolt.new and Lovable build simple apps in the browser from a description, with no terminal, code editor or local setup; you watch the app take shape live in the tab and get a shareable URL. [17:29, 17:56, 18:22, 21:18]",
+     "quote": "Both build simple apps in the browser from a description, with no terminal, code editor or local setup. [17:29, 17:56]",
+     "where": "Step 2 alternative: Bolt.new or Lovable, line 128",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Bolt.new or Lovable need no setup and often no deployment or back end to handle, take about 30 minutes from idea to app (usually first try), give less control, hit a wall on complex logic or API integrations, and cost $20 to $50 a month for hosting and back end. Claude Code may involve terminal, hosting and database, takes under an hour, has more control and power for complex back ends, and is likely cheaper with free Supabase and Vercel. [16:31, 17:29, 18:47, 21:43, 22:07, 22:27]",
+     "quote": "| Start | No setup; often no deployment or back end to handle | Terminal, hosting and database may be involved | [16:31, 17:29, 21:43] |",
+     "where": "Step 2 alternative: Bolt.new or Lovable, line 135",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "First-time builders should start with Bolt.new or Lovable, ship one lead magnet this week, then move to Claude Code. [22:27, 22:47]",
+     "quote": "His advice: first-time builders start with Bolt.new or Lovable, ship one magnet this week, then move to Claude Code. [22:27, 22:47]",
+     "where": "Step 2 alternative: Bolt.new or Lovable, line 140",
+     "source": "26YGlf4IxQE"
     }
    ],
    "related": {
@@ -11281,6 +11468,17 @@
       "quote": "Personal brand use: he says Claude Code is pretty good at writing LinkedIn posts. [12:05]",
       "where": "Side topics, line 105"
      }
+    ],
+    "lead magnets": [
+     {
+      "source": "26YGlf4IxQE",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "lead magnets",
+      "reason": "Claude Code is used to build the reverse lead magnet app in about an hour.",
+      "quote": "New step 2: build the reverse lead magnet app with Claude Code in about an hour. [24:46]",
+      "where": "Old and new playbook, line 162"
+     }
     ]
    },
    "sources": [
@@ -11313,7 +11511,8 @@
     "KBOk_ePE9Fk",
     "jZR8ctZu8RI",
     "WJhUygkLl_0",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "26YGlf4IxQE"
    ]
   },
   "pain research": {
@@ -12448,6 +12647,15 @@
      "quote": "Example opener: mention the recent CMO promotion and that the company sells B2B, then pitch lead generation. [19:43]",
      "where": "Step 2: qualify with AI, line 129",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The app is only half; how you present it is everything. In email 1, make the subject the lead's name followed by \"should I build this for you?\", open by mentioning a tool they run such as GoHighLevel, say you built a tool that makes automations specific to their tech stack, and ask if you may put together a few one-click imports; a yes gets you started. Unlike last year, you really do build something custom. [22:47, 23:09, 23:33]",
+     "quote": "Rule: the app is only half; how you present it is everything. [22:47]",
+     "where": "Email sequence, line 143",
+     "source": "26YGlf4IxQE"
     }
    ],
    "related": {
@@ -12808,6 +13016,28 @@
       "quote": "Abraham: the offer is where the work starts, but the list strongly shapes the copy and how the offer is presented. [29:42]",
       "where": "Offer, line 56"
      }
+    ],
+    "cold email results": [
+     {
+      "source": "26YGlf4IxQE",
+      "type": "unknown",
+      "from": "cold email copy",
+      "to": "cold email results",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "lead magnets": [
+     {
+      "source": "26YGlf4IxQE",
+      "type": "shapes",
+      "from": "cold email copy",
+      "to": "lead magnets",
+      "reason": "The app is only half; how it is presented in the email is everything.",
+      "quote": "Rule: the app is only half; how you present it is everything. [22:47]",
+      "where": "Email sequence, line 143"
+     }
     ]
    },
    "sources": [
@@ -12831,7 +13061,8 @@
     "rAnJtbvq6xo",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "26YGlf4IxQE"
    ]
   },
   "offer creation": {
@@ -14841,6 +15072,51 @@
      "quote": "He sells outbound agency services (cold calls and cold email) and invites applications. [11:09, 34:35]",
      "where": "Side topics, line 194",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "AI Automation Insiders",
+     "text": "Jay sells the AI Automation Insiders community (name not checked, leadgenjay.com/aia) with a Claude Code module and app building lessons. Members can copy his apps, such as a thumbnail generator and sales director, and his skills repository, and learn how he uses OpenClaw. He says it offers done-for-you templates for common verticals, has over 3,000 members and takes a complete beginner to deploying custom apps within days. [16:31, 17:01, 25:11, 25:34]",
+     "quote": "He sells the AI Automation Insiders community, with a Claude Code module and app building lessons (leadgenjay.com/aia). (name not checked) [16:31, 17:01, 25:11]",
+     "where": "Side topics, line 168",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Jay promotes deals on his own site, vault.leadgenjay.com; he says he got a free year of Bolt through it and does not use that plan. [19:09]",
+     "quote": "He promotes deals on his own site, vault.leadgenjay.com. [19:09]",
+     "where": "Side topics, line 174",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Lovable",
+     "text": "A deal shown on vault.leadgenjay.com gives 15% off Lovable's annual business plan (number not checked). [19:28]",
+     "quote": "Deal shown there: 15% off Lovable's annual business plan. (number not checked) [19:28]",
+     "where": "Side topics, line 176",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "AI paid programmer",
+     "text": "A deal shown on vault.leadgenjay.com gives 50% off an \"AI paid programmer\" tool (name not checked). [19:44]",
+     "quote": "Deal shown there: 50% off an \"AI paid programmer\" tool (name not checked). [19:44]",
+     "where": "Side topics, line 177",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Instantly",
+     "text": "The video description carries Jay's Instantly referral link and discount code. [06:03]",
+     "quote": "The video description carries his Instantly referral link and discount code. [06:03]",
+     "where": "Side topics, line 178",
+     "source": "26YGlf4IxQE"
     }
    ],
    "related": {},
@@ -14881,7 +15157,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "CFchTAjnMSQ",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "26YGlf4IxQE"
    ]
   },
   "personalization": {
@@ -15440,6 +15717,24 @@
      "quote": "Abraham example: a PS naming who recommended the prospect on LinkedIn creates a sense of connection. [50:20, 50:50]",
      "where": "Relevance and personalisation, line 216",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Micro SaaS lead magnets have replaced all of Jay's earlier AI personalisation and AI pre-research. [24:46]",
+     "quote": "He says it has replaced all his earlier AI personalisation and AI pre-research. [24:46]",
+     "where": "Position, line 16",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The perceived value magnet weakened as the market learned to spot AI-written personalisation and sequences, and delete them. [03:15, 03:24]",
+     "quote": "It weakened as the market learned to spot AI-written personalisation and sequences, and delete them. [03:15, 03:24]",
+     "where": "Last year's method: perceived value magnet, line 29",
+     "source": "26YGlf4IxQE"
     }
    ],
    "related": {
@@ -15665,7 +15960,8 @@
     "rAnJtbvq6xo",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "26YGlf4IxQE"
    ]
   },
   "automated experimentation": {
@@ -38311,6 +38607,257 @@
    "related": {},
    "sources": [
     "CFchTAjnMSQ"
+   ]
+  },
+  "lead magnets": {
+   "name": "Lead magnets",
+   "aliases": [
+    "micro SaaS lead magnets",
+    "perceived value magnet",
+    "reverse lead magnet"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Jay has moved past last year's \"perceived value magnet\" to building custom micro SaaS apps as lead magnets for clients: a tiny web app built for one problem of the lead's business. [00:00, 00:28, 04:24]",
+     "quote": "Main claim: he has moved past last year's \"perceived value magnet\" to building custom micro SaaS apps as lead magnets for clients. [00:00, 00:28]",
+     "where": "Position, line 11",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "No developer skill is needed to build these apps: you need to know the lead, their problem and AI-based ways to solve it. His whole team, including customer success managers, can build them in minutes. [00:56, 04:53]",
+     "quote": "Claim: his whole team, including customer success managers, can build these in minutes. [00:56]",
+     "where": "Position, line 14",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "For the coming two to three years, cold email will be led by the micro SaaS lead magnet strategy more than any other. [03:24]",
+     "quote": "Prediction: for the coming two to three years, cold email will be led by this strategy more than any other. [03:24]",
+     "where": "Position, line 15",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Traditional lead magnets (a reply-for-PDF guide, free mini course, long ebook) no longer work well. Reason 1: they are generic (a dental practice CEO and an e-commerce CEO get the same file); reason 2: perceived effort is zero because the lead knows it was made once and sent to thousands; reason 3, the biggest: recipients do not implement free material. [01:25, 01:42, 01:58]",
+     "quote": "Traditional magnets (a reply-for-PDF guide, free mini course, long ebook) no longer work well. [01:25]",
+     "where": "Why old lead magnets fail, line 19",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use a reverse lead magnet: instead of something the lead still has to read, watch or implement, give something already done and working that solves a current problem with no effort from them. It should be usable at once and ideally not available elsewhere. [03:24, 03:52]",
+     "quote": "A traditional magnet gives something the lead still has to read, watch or implement. [03:52]",
+     "where": "Reverse lead magnet, line 32",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Last year's perceived value magnet offered to spend time writing the lead something custom, such as a cold email sequence, while AI did the heavy work. It worked because the lead believed you would personally invest time in helping them. [00:00, 02:28, 02:46]",
+     "quote": "Offer to spend time writing the lead something custom, such as a cold email sequence, while AI does the heavy work. [00:00, 02:28]",
+     "where": "Last year's method: perceived value magnet, line 25",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A micro SaaS lead magnet costs about one hour of building per client per vertical, not per lead, and one app serves unlimited leads in its vertical. [04:53, 10:25]",
+     "quote": "Build cost: about one hour per client per vertical, not per lead. [04:53]",
+     "where": "Reverse lead magnet, line 36",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An app built for an SEO offer can be reused across lead industries such as dentists, medical offices and chiropractors, and could also be sold to other agencies as an offer. SEO itself is also going through a big change. [05:23, 05:43]",
+     "quote": "An app built for an SEO offer can be reused across lead industries such as dentists, medical offices and chiropractors. [05:23, 05:43]",
+     "where": "Reverse lead magnet, line 38",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A year ago this would have taken a dev team weeks and thousands of dollars: AI-assisted coding was not available to him, and last year's make.com setup had limits and too many complex nodes for him or others to copy easily. Claude Code now does in three minutes what took a team three weeks. [09:07, 09:35, 23:33]",
+     "quote": "He says a year ago this would have taken a dev team weeks and thousands of dollars. [09:35]",
+     "where": "Reverse lead magnet, line 42",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The app is the automation, so no new make.com or n8n workflow is needed per magnet, though Jay still uses n8n for many things to see and visualise the steps. [10:03, 10:25]",
+     "quote": "The app is the automation, so no new make.com or n8n workflow is needed per magnet. [10:03, 10:25]",
+     "where": "Reverse lead magnet, line 45",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "example",
+     "interest": "Consultee AI",
+     "text": "For his own cold email outreach Jay uses Consultee AI (name not checked), his own SaaS with many free tools: an inbox placement test and a free cold email copywriter he says is better than most paid services. For his leads there is also a copy service offer that writes copy, A/B variants and spin tax and adds them to their Instantly, and a deliverability audit run on the app's back end. [05:43, 06:03]",
+     "quote": "| Consultee AI (name not checked) | His own cold email outreach | His SaaS, with many free tools | [05:43] |",
+     "where": "Examples of apps, line 52",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "AI search backlink builder for SEO agency clients whose leads want to rank in ChatGPT, Perplexity and Claude: it takes a URL, scans the site, finds backlink opportunities and starts outreach. The pitch says you analysed their backlink profile and built one to lift AI search results, then asks to send it. [06:32, 06:59]",
+     "quote": "| AI search backlink builder | SEO agency clients, whose leads want to rank in ChatGPT, Perplexity and Claude | Takes a URL, scans the site, finds backlink opportunities and starts outreach | [06:32, 06:59] |",
+     "where": "Examples of apps, line 57",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Tech stack automation builder for AI automation sellers whose leads use GoHighLevel, Shopify, HubSpot and the like: a micro SaaS that scans a site's tech stack, detects the tools, builds custom n8n automations and suggests AI workflows to replace or integrate them. The pitch offers a couple of one-click-import automations for the tools they use; he claims such custom work would normally cost hundreds of thousands of dollars. [07:23, 07:49, 09:35]",
+     "quote": "Example build request: a micro SaaS that scans a site's tech stack and generates n8n automations for those tools. [09:35]",
+     "where": "Reverse lead magnet, line 47",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "After the lead says yes, send email 2 with a link to your branded app with their website or results already filled in, name the deliverable, ask for their view and offer a quick call. The app does the back-end work. [08:13, 23:33]",
+     "quote": "Send a link to the app with their website or results already filled in. [08:13, 23:33]",
+     "where": "After the lead says yes, line 65",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Effect 1 of the app lead magnet is reciprocity: you did something meaningful for the lead, so booking a call feels natural. [08:13]",
+     "quote": "Effect 1, reciprocity: you did something meaningful, so booking a call feels natural. [08:13]",
+     "where": "After the lead says yes, line 68",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Effect 2 of the app lead magnet is proof of competence: it works as your portfolio and shows rather than tells. Effect 3: the app acts as your website, with a call to action. [08:13, 08:41]",
+     "quote": "Effect 2, proof of competence: the magnet works as your portfolio and shows rather than tells. [08:13, 08:41]",
+     "where": "After the lead says yes, line 69",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Put your Google Ads and Meta pixels on the lead magnet app so you can retarget leads who do not book. [08:41, 15:30]",
+     "quote": "Put your Google Ads and Meta pixels on it, so you can retarget leads who do not book. [08:41, 15:30]",
+     "where": "After the lead says yes, line 71",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Optionally add a form to the app asking for the lead's email to access the information, which opts them into your list. [08:41, 09:07]",
+     "quote": "Optional: add a form asking for their email to access the information, which opts them into your list. [08:41, 09:07]",
+     "where": "After the lead says yes, line 72",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Choosing what app to build is probably the hardest part; Jay offers a free cheat sheet with the prompts and lessons. [10:54]",
+     "quote": "He calls choosing what to build probably the hardest part. [10:54]",
+     "where": "Step 1: get the app idea, line 75",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In the idea prompt, name your agency type and target clients and ask for five micro SaaS lead magnet ideas. For each ask for an app name, a one-sentence description, what the app outputs, why a decision maker would say yes and the wow factor that gets attention. Set the lead's input to just a URL or company name and require value delivered in under 60 seconds. [12:27, 12:56]",
+     "quote": "Prompt opening: name your agency type and target clients, and ask for five micro SaaS lead magnet ideas. [12:27]",
+     "where": "Step 1: get the app idea, line 81",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "App ideas the prompt returned, any of which he says would probably do very well: a cold email teardown engine (reads a company's site and public signals to show why its outbound is not booking calls), an ICP opportunity map (named only), a lead sample generator (10 verified prospects from their ideal buyer profile, each with LinkedIn URL and a personalisation hook), a domain deliverability report (scored audit of a sending domain: why mail hits spam and what to fix) and a competitor customer prospector (finds a competitor's customers most likely to switch, with messaging angles). [13:20, 13:50, 14:16]",
+     "quote": "| Cold email teardown engine | Reads a company's site and public signals to show why its outbound is not booking calls | [13:50] |",
+     "where": "Step 1: get the app idea, line 92",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The method works for decision makers at businesses with 10 to 200 employees who have a real, tangible problem you can solve or, he says equally effective, who love new tools and tech. Agencies selling to agencies and AI firms selling AI services are now among his best verticals. [24:00, 24:23]",
+     "quote": "Decision makers at businesses with 10 to 200 employees. [24:00]",
+     "where": "Who it works for, line 154",
+     "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The old playbook was to scrape leads, write AI first lines, send a generic magnet and hope for 1% to 2% replies. New step 1: pick the client vertical; step 2: build the reverse lead magnet app with Claude Code in about an hour; step 3: cold email an offer to build something custom; step 4: deliver it on the app, then book them onto a call automatically. A better lead magnet generates more leads over the long term. [24:46, 25:11, 25:34]",
+     "quote": "Old: scrape leads, write AI first lines, send a generic magnet, hope for 1% to 2% replies. [24:46]",
+     "where": "Old and new playbook, line 160",
+     "source": "26YGlf4IxQE"
+    }
+   ],
+   "related": {
+    "cold email results": [
+     {
+      "source": "26YGlf4IxQE",
+      "type": "shapes",
+      "from": "lead magnets",
+      "to": "cold email results",
+      "reason": "A better lead magnet generates more leads over the long term.",
+      "quote": "A better lead magnet generates more leads over the long term. [25:34]",
+      "where": "Old and new playbook, line 165"
+     }
+    ],
+    "ai assistants in outbound": [
+     {
+      "source": "26YGlf4IxQE",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "lead magnets",
+      "reason": "Claude Code is used to build the reverse lead magnet app in about an hour.",
+      "quote": "New step 2: build the reverse lead magnet app with Claude Code in about an hour. [24:46]",
+      "where": "Old and new playbook, line 162"
+     }
+    ],
+    "cold email copy": [
+     {
+      "source": "26YGlf4IxQE",
+      "type": "shapes",
+      "from": "cold email copy",
+      "to": "lead magnets",
+      "reason": "The app is only half; how it is presented in the email is everything.",
+      "quote": "Rule: the app is only half; how you present it is everything. [22:47]",
+      "where": "Email sequence, line 143"
+     }
+    ]
+   },
+   "sources": [
+    "26YGlf4IxQE"
    ]
   }
  }
