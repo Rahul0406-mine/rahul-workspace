@@ -907,6 +907,24 @@
      "where": "Side topics, line 141"
     }
    }
+  },
+  "jZR8ctZu8RI": {
+   "title": "Clay + Codex = Build Anything",
+   "speaker": "Alex Lindahl and Everett (Clay)",
+   "file": "Work/condensed/clay-codex-build-anything.md",
+   "link": "https://www.youtube.com/watch?v=jZR8ctZu8RI",
+   "interests": {
+    "Clay": {
+     "kind": "own-offer",
+     "seen_in": "jZR8ctZu8RI",
+     "where": "Side topics, line 181"
+    },
+    "GTM Engineering newsletter": {
+     "kind": "own-offer",
+     "seen_in": "jZR8ctZu8RI",
+     "where": "Side topics, line 182"
+    }
+   }
   }
  },
  "topics": {
@@ -7445,7 +7463,9 @@
     "multi-agent setup",
     "bot orchestration",
     "bot templates",
-    "AI agent teams"
+    "AI agent teams",
+    "Codex app building",
+    "vibe coding"
    ],
    "items": [
     {
@@ -9705,6 +9725,318 @@
      "quote": "Start with a fresh Claude Code session. [03:24]",
      "where": "Step 4: setup, line 57",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "tool",
+     "interest": "Clay",
+     "text": "Clay has just launched the Clay CLI, a command line tool that lets its users do agent-driven work with Clay. [00:00]",
+     "quote": "Everett: Clay has just launched a command line tool, the Clay CLI. [00:00]",
+     "where": "Position, line 11",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The trend is moving from clicking through software to working through coding tools and agents. [00:00]",
+     "quote": "Everett: the trend is moving from clicking through software to working through coding tools and agents. [00:00]",
+     "where": "Position, line 12",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Anyone can use the Clay CLI: non-technical users just ask Codex or Claude Code, and the agent operates the API or CLI itself. He cites Varun (name not checked) using Clay's CLI and API. [00:24]",
+     "quote": "Everett: non-technical users can just ask Codex or Claude Code, and the agent operates the API or CLI itself. [00:24]",
+     "where": "Position, line 14",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Clay",
+     "text": "Clay is building a skills library it had not yet announced, and the skill for this meeting prep build will be shared there once it launches. [26:02, 26:32]",
+     "quote": "Everett: Clay is building a skills library that it had not yet announced. [26:02]",
+     "where": "Actions and next steps, line 19",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Clay",
+     "text": "The CLI and coding tools run locally on your computer, and the app lives there in folders Codex controls. The Clay workflows are deployed to Clay's own cloud. [01:41]",
+     "quote": "Everett: the CLI and coding tools run locally on your computer. [01:41]",
+     "where": "Basics: what runs where, line 24",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Clay's CLI code is fully public, so anyone can fork and modify it and you need no GitHub repository of your own. The only special access needed is to Clay. [02:11]",
+     "quote": "Everett: Clay's CLI code is fully public, so no GitHub repository of your own is needed. [02:11]",
+     "where": "Basics: what runs where, line 27",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Clay",
+     "text": "Building the meeting prep app takes a Clay login and Codex with an OpenAI sign-up. [23:33]",
+     "quote": "Alex: a Clay login. [23:33]",
+     "where": "What you need, line 34",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Clay",
+     "text": "The build also needs a calendar or email account, which most people already have, and the Clay plugin inside the coding tool. Claude Code or Cursor also work in place of Codex. [23:33]",
+     "quote": "Everett: a calendar or email account, which most people already have. [23:33]",
+     "where": "What you need, line 36",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He mainly uses Claude Code and built some LinkedIn demos in Codex to try it. Claude Code feels more technical and engineer-oriented, while Codex is also very good. [23:33, 24:02]",
+     "quote": "Everett: he mainly uses Claude Code, and built some LinkedIn demos in Codex to try it. [23:33]",
+     "where": "What you need, line 39",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "To set up Clay in Codex, copy the installation instructions from developers.clay.com, paste them into Codex and let it install everything, then quit and reopen Codex when told. Confirm the connection by asking which Clay user you are; a name and workspace confirm it. [00:52, 01:13, 02:31, 02:59]",
+     "quote": "Everett: go to developers.clay.com and copy the installation instructions. [00:52]",
+     "where": "Step 1: install and check, line 43",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Agentic coding tools remove most of the setup wrangling that technical tools usually need. [01:13]",
+     "quote": "Everett: agentic coding tools remove most of the setup wrangling that technical tools usually need. [01:13]",
+     "where": "Step 1: install and check, line 48",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start by imagining your ideal rep tool. His own example took a list of accounts, got contacts, wrote them a message and sequenced them. [02:59]",
+     "quote": "Everett: start by imagining your ideal rep tool. [02:59]",
+     "where": "Step 2: pick the idea, line 51",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Describe the interface you want, such as event tiles or a dashboard you can click through to people, and talk to Codex as you would to a web designer. [03:27, 03:56]",
+     "quote": "Everett: describe the interface you want, such as event tiles or a dashboard you can click through to people. [03:27]",
+     "where": "Step 3: plan and prompt, line 60",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Clay",
+     "text": "Build the app's interface first and the Clay enrichment backend afterwards. [03:56]",
+     "quote": "Everett: build the interface first and the Clay enrichment backend afterwards. [03:56]",
+     "where": "Step 3: plan and prompt, line 63",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Following software engineers' advice, inspect the plan (spec) before building and spend a few turns in dialogue until you get what you want. Make your edits mainly in the spec, since Codex writes all the code and you will likely never read it. [04:24, 04:53, 05:22]",
+     "quote": "Everett: following software engineers' advice, inspect the plan (spec) before building. [04:24]",
+     "where": "Step 3: plan and prompt, line 64",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Have the agent make a plan and mock-up, then ask it to hunt for errors and gaps in them. Telling it to think deeply often surfaces ideas or gaps you missed. [05:50, 06:07]",
+     "quote": "Everett: have the agent make a plan and mock-up, then ask it to hunt for errors and gaps in them. [05:50]",
+     "where": "Step 3: plan and prompt, line 67",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask the AI to interview you, with follow-ups, until it has all the context it needs. [06:07, 06:29]",
+     "quote": "Alex: ask the AI to interview you, with follow-ups, until it has all the context it needs. [06:07, 06:29]",
+     "where": "Step 3: plan and prompt, line 69",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "These tools work well with plenty of context, and a long conversation with the model is almost the best starting point, though it is also possible to have too much context in the tool. [06:29, 06:55]",
+     "quote": "Everett: these tools work well with plenty of context. [06:29]",
+     "where": "Step 3: plan and prompt, line 70",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask for a mock-up of an app you like (he likes Clay's and Linear's interfaces), then give changes. [06:55]",
+     "quote": "Alex: ask for a mock-up of an app you like (he likes Clay's and Linear's interfaces), then give changes. [06:55]",
+     "where": "Step 3: plan and prompt, line 73",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Rambling prompts are fine and sometimes work better, and voice tools such as Wispr Flow help with that. [13:37]",
+     "quote": "Everett: rambling prompts are fine and sometimes work better. [13:37]",
+     "where": "Step 3: plan and prompt, line 74",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Putting several instructions in one message, such as adding a show/hide toggle and hiding people and titles by default, is fine according to Everett. [13:07, 13:37]",
+     "quote": "Alex: one message held several instructions (add a show/hide toggle, hide people and titles by default), and Everett said that is fine. [13:07, 13:37]",
+     "where": "Step 3: plan and prompt, line 76",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Codex writes the front end, such as React components, and manages the repository. [07:19]",
+     "quote": "Everett: Codex writes the front end, such as React components, and manages the repository. [07:19]",
+     "where": "Step 4: build and review the interface, line 79",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The build appears to use Codex Sites, a new OpenAI feature. [07:38]",
+     "quote": "Alex: the build appears to use Codex Sites, a new OpenAI feature. [07:38]",
+     "where": "Step 4: build and review the interface, line 80",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Codex Sites shows the website in a side panel inside Codex. [07:38]",
+     "quote": "Everett: Sites shows the website in a side panel inside Codex. [07:38]",
+     "where": "Step 4: build and review the interface, line 81",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "He believes OpenAI plans to let people deploy Codex Sites to Vercel, Render, Replit and others. [07:38]",
+     "quote": "Everett: he believes OpenAI plans to let people deploy these sites to Vercel, Render, Replit and others. [07:38]",
+     "where": "Step 4: build and review the interface, line 82",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Inspect the first design, which holds filler data, and ask Codex for changes such as adding or removing a search box. [10:22]",
+     "quote": "Everett: inspect the first design, which holds filler data, and ask Codex for changes such as adding or removing a search box. [10:22]",
+     "where": "Step 4: build and review the interface, line 84",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Codex explains each step as it goes, so you can make changes midway. Missing links between workflow steps midway were intermediate, and Codex later wired them itself. [15:02, 16:19]",
+     "quote": "Everett: missing links between steps midway were intermediate, and Codex later wired them itself. [15:02, 16:19]",
+     "where": "Step 5: build the Clay workflow, line 100",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "To connect the calendar, ask Codex to verify it is connected and pulling your events, and authorize the Google Calendar application when asked. Codex handles the Google Calendar API authentication for the app, as it did the Clay setup, and may need further access to log into Google Calendar. [03:56, 20:43, 21:12, 24:29]",
+     "quote": "Everett: Codex handles the Google Calendar API authentication for the app, as it did the Clay setup. [03:56]",
+     "where": "Step 3: plan and prompt, line 62",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Check that the calendar events returned are right, then ask to see them in the app. [21:12]",
+     "quote": "Alex: check the events returned are right, then ask to see them in the app. [21:12]",
+     "where": "Step 6: connect real data, line 110",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "Ask Codex to pull the real data and populate the app. It calls the Google Calendar API, feeds the app backend and sends a payload to Clay for enrichment. [24:02, 24:29]",
+     "quote": "Everett: ask Codex to pull the real data and populate the app. [24:02]",
+     "where": "Step 6: connect real data, line 111",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Several Clay workflows can power one app. [19:00]",
+     "quote": "Alex: several Clay workflows can power one app. [19:00]",
+     "where": "Ideas to extend the app, line 168",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Clay tables can be connected to the app too. [19:00]",
+     "quote": "Everett: Clay tables can be connected to the app too. [19:00]",
+     "where": "Ideas to extend the app, line 169",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A working workflow may not be the one you want, so expect to steer and tune it. [11:51, 12:16]",
+     "quote": "Everett: a working workflow may not be the one you want, so expect to steer and tune it. [11:51, 12:16]",
+     "where": "Side topics, line 191",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Turn a finished build into a skill to repeat it or hand it to others, who download it, load it into their AI and run it to get the same result. [26:02, 26:32]",
+     "quote": "Everett: turn a finished build into a skill to repeat it or hand it to others. [26:02]",
+     "where": "Side topics, line 194",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use the most advanced model you can for planning; execution can use faster, cheaper or lower-token models. You can also choose an older model whose behaviour you know, or a different effort level. [27:01]",
+     "quote": "Everett: use the most advanced model you can for planning. [27:01]",
+     "where": "Side topics, line 197",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -10044,6 +10376,15 @@
       "reason": "He says automation tools are now useless because Claude can put the described need live.",
       "quote": "Claim: Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20]",
       "where": "Tech stack, line 48"
+     },
+     {
+      "source": "jZR8ctZu8RI",
+      "type": "unknown",
+      "from": "ai assistants in outbound",
+      "to": "workflow automation",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "sales call support": [
@@ -10055,6 +10396,15 @@
       "reason": "A Claude skill builds the pre-meeting prep.",
       "quote": "Build it as a Claude skill connected by MCP to Slack, email, the call recorder and a data API such as Deepline. [53:32, 54:01]",
       "where": "8. Meeting automation, line 316"
+     },
+     {
+      "source": "jZR8ctZu8RI",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "sales call support",
+      "reason": "The meeting prep app for reps was built with a coding agent.",
+      "quote": "Alex: the finished app was built quickly with no technical expertise and saves him and other reps a lot of work. [35:17]",
+      "where": "Position, line 16"
      }
     ],
     "company context for agents": [
@@ -10129,7 +10479,8 @@
     "b5cY2WkqlXs",
     "rAnJtbvq6xo",
     "i_c2163FBtU",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "jZR8ctZu8RI"
    ]
   },
   "pain research": {
@@ -15653,6 +16004,24 @@
      "quote": "Illingworth says he has gone through all that Hormozi has shared on cold email. [00:00]",
      "where": "Position, line 12",
      "source": "JNs9AKrjT28"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Clay",
+     "text": "Everett is from Clay, so he gains from the Clay products promoted here (CLI, API, MCP, workflows, plugin, skills library). [00:00, 26:02]",
+     "quote": "Everett is from Clay, so he gains from the Clay products promoted here (CLI, API, MCP, workflows, plugin, skills library). [00:00, 26:02]",
+     "where": "Side topics, line 181",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "GTM Engineering newsletter",
+     "text": "Alex Lindahl's channel description says he was one of Clay's first GTM engineers and promotes his own GTM Engineering newsletter. [35:17]",
+     "quote": "Alex's channel description says he was one of Clay's first GTM engineers and promotes his own GTM Engineering newsletter. [35:17]",
+     "where": "Side topics, line 182",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {},
@@ -15686,7 +16055,8 @@
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
     "KBOk_ePE9Fk",
-    "JNs9AKrjT28"
+    "JNs9AKrjT28",
+    "jZR8ctZu8RI"
    ]
   },
   "data enrichment": {
@@ -16381,6 +16751,15 @@
      "quote": "Origami's own AI agent finds each lead's company, role and verified email. [02:26]",
      "where": "Step 3: tools, line 51",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Completed runs are not enough to judge quality: for example, 10 complete runs with only 2 LinkedIn profiles signals a needed change. [31:49]",
+     "quote": "Everett: completed runs are not enough; for example, 10 complete runs with only 2 LinkedIn profiles signals a needed change. [31:49]",
+     "where": "Step 7: debug and check data quality, line 133",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -16607,6 +16986,17 @@
       "quote": "Fields can only be removed with near 100% enrichment coverage, or leads are lost. [51:27]",
       "where": "7. Inbound forms and routing, line 304"
      }
+    ],
+    "workflow automation": [
+     {
+      "source": "jZR8ctZu8RI",
+      "type": "tool-for",
+      "from": "workflow automation",
+      "to": "data enrichment",
+      "reason": "The Clay workflow takes the domain and runs enrichment.",
+      "quote": "Everett: it then gets the domain and runs enrichment. [14:36]",
+      "where": "Step 5: build the Clay workflow, line 98"
+     }
     ]
    },
    "sources": [
@@ -16630,7 +17020,8 @@
     "3jIhI-joTMc",
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "jZR8ctZu8RI"
    ]
   },
   "account research": {
@@ -16743,6 +17134,15 @@
      "quote": "Exa reads each company website for offer and positioning. [12:16, 12:25]",
      "where": "Step 7: research and signals, line 109",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "Clay researches where each meeting attendee appears online, such as podcasts and blogs, which are good sources for hooks and conversation starters. [04:53, 05:22]",
+     "quote": "Alex: Clay also researches where they appear online, such as podcasts and blogs. [04:53]",
+     "where": "Step 2: pick the idea, line 56",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -16838,6 +17238,17 @@
       "quote": "Jacquet: every team can have an agent that prepares research and surfaces signals. [31:24]",
       "where": "Results to show, line 154"
      }
+    ],
+    "sales call support": [
+     {
+      "source": "jZR8ctZu8RI",
+      "type": "part-of",
+      "from": "account research",
+      "to": "sales call support",
+      "reason": "Researching attendees' online appearances supplies hooks for meetings.",
+      "quote": "Alex: those appearances are good sources for hooks and conversation starters. [04:53, 05:22]",
+      "where": "Step 2: pick the idea, line 57"
+     }
     ]
    },
    "sources": [
@@ -16847,7 +17258,8 @@
     "DoPx2vGYkoA",
     "JV1rc3lbUZ4",
     "-dwof7n7ELE",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "jZR8ctZu8RI"
    ]
   },
   "stakeholder mapping": {
@@ -18586,6 +18998,42 @@
      "quote": "Origami resembles Clay, with a table holding the data. [04:22]",
      "where": "Step 5: scrape and tier (live build), line 74",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Clay",
+     "text": "Clay is thinking about go-to-market apps and may have something to share. [08:05]",
+     "quote": "Everett: Clay is thinking about go-to-market apps and may have something to share. [08:05]",
+     "where": "Step 4: build and review the interface, line 83",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Clay",
+     "text": "The AI uses the tools and works out how they fit, so you no longer wire them yourself or handle the Google Calendar API, Clay API, website build or deployment. This is a large unlock for go-to-market engineers. [21:42, 22:06]",
+     "quote": "A speaker: the AI uses the tools and works out how they fit, so you no longer wire them yourself. [21:42]",
+     "where": "Step 6: connect real data, line 117",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "The Clay API is for GTM engineers, RevOps, marketing ops and sales ops, works in Codex and Claude Code, and is more technical, though still not very. The Clay MCP is for reps and other users, works in ChatGPT, Claude, Slack and other MCP interfaces, and is much less technical. [33:00, 33:30, 33:59]",
+     "quote": "| Everett: users | GTM engineers, RevOps, marketing ops, sales ops | Reps and other users | [33:00] |",
+     "where": "Clay API vs Clay MCP, line 156",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Taste matters more than ever for go-to-market engineers, more than technical knowledge. [11:51]",
+     "quote": "Everett: taste matters more than ever for go-to-market engineers, more than technical knowledge. [11:51]",
+     "where": "Side topics, line 190",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -18791,7 +19239,8 @@
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
     "i_c2163FBtU",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "jZR8ctZu8RI"
    ]
   },
   "seo content": {
@@ -21865,7 +22314,8 @@
    "aliases": [
     "workflows",
     "tool integrations",
-    "Zapier"
+    "Zapier",
+    "Clay workflows"
    ],
    "items": [
     {
@@ -22194,6 +22644,165 @@
      "quote": "Fed with each tool's capabilities, the AI picks the most suitable tool for a given client. [07:34]",
      "where": "Workflows, line 84",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "A short plain-language request to create a Clay workflow, starting with emails as input, is enough. Codex builds it like code using the Clay agent plugin. [08:34, 10:52]",
+     "quote": "Everett: describe the workflow in plain language and Codex builds it like code, starting with emails as input. [08:34]",
+     "where": "Step 5: build the Clay workflow, line 87",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Clay",
+     "text": "Tools do not always use attached skills well, so for best results name the actions, enrichments or waterfalls in the workflow and their order. [09:01]",
+     "quote": "Everett: tools do not always use attached skills well, so for best results name the actions, enrichments or waterfalls and their order. [09:01]",
+     "where": "Step 5: build the Clay workflow, line 89",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Clay",
+     "text": "Check the workflow in Clay's interface to confirm it works as intended, and edit it by hand there if Codex does not get it right. The interface remains useful for double-checking, observability and test runs. [10:52, 11:21, 14:36]",
+     "quote": "Everett: check the workflow in Clay's interface to confirm it works as intended. [10:52, 14:36]",
+     "where": "Step 5: build the Clay workflow, line 91",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "example",
+     "interest": "Clay",
+     "text": "Before creating the draft, Codex showed a visual map of the webhook-based workflow, recommended providers and asked for approval, which internal email domain to exclude and whether to return the five best web appearances per person. He approved, excluded clay.com emails, said yes to the appearances and asked to connect Google Calendar. [12:16, 12:45]",
+     "quote": "Alex: Codex showed a visual map of the planned workflow. [12:16]",
+     "where": "Step 5: build the Clay workflow, line 92",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "example",
+     "interest": "Clay",
+     "text": "The workflow takes a calendar event as a webhook, extracts the email, gets the domain and runs enrichment. A conditional block skips clay.com attendees so no enrichment credits are spent on them. [14:36, 16:37]",
+     "quote": "Everett: the workflow takes a calendar event as a webhook and extracts the email. [14:36]",
+     "where": "Step 5: build the Clay workflow, line 97",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Clay",
+     "text": "Codex ran the CLI command Clay workflows create, which uses the Clay API underneath, with no separate API setup needed. [15:32, 16:01]",
+     "quote": "Everett: Codex ran a CLI command, Clay workflows create, which uses the Clay API underneath. [15:32]",
+     "where": "Step 5: build the Clay workflow, line 102",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "You can tell Codex to change a Clay workflow to use fewer credits, and it edits the nodes and republishes. This works like changing code or a website layout. [25:08, 25:34]",
+     "quote": "Everett: you can tell Codex to change the workflow to use fewer credits, and it edits the nodes and republishes. [25:34]",
+     "where": "Step 7: debug and check data quality, line 121",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "example",
+     "interest": "Clay",
+     "text": "Codex hit a payload problem, noticed it was sending failed payloads and went back to fix the wiring on its own. The failed run then completed, and Codex sent more test payloads. [25:08, 27:57, 28:21, 30:52, 31:21]",
+     "quote": "Everett: Codex hit a payload problem and edited the workflow on its own. [25:08]",
+     "where": "Step 7: debug and check data quality, line 123",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Clay",
+     "text": "Use recent runs in Clay to see the data Codex sends through the workflow. Click into an error to find a wiring issue or an enrichment that is not running, then fix it yourself or, better, let Codex fix it. [27:57, 28:50, 29:20]",
+     "quote": "Everett: recent runs in Clay show the data Codex sends through the workflow. [27:57]",
+     "where": "Step 7: debug and check data quality, line 124",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "You can see which workflow runs fail or succeed and each record's path through the workflow. [28:50]",
+     "quote": "Alex: you can see which runs fail or succeed and each record's path through the workflow. [28:50]",
+     "where": "Step 7: debug and check data quality, line 127",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Pairing Codex with Clay adds input inspection, run history, version control and observability that calling data providers directly from Codex lacks. [28:21]",
+     "quote": "Everett: pairing with Clay adds input inspection, run history, version control and observability that calling data providers directly from Codex lacks. [28:21]",
+     "where": "Step 7: debug and check data quality, line 126",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "The Clay plugin's skill tells Codex how to edit and interact with Clay workflows, and returns errors and suggested fixes to Codex. [30:26, 30:52]",
+     "quote": "Everett: the Clay plugin's skill tells Codex how to edit and interact with Clay workflows. [30:26, 30:52]",
+     "where": "Step 7: debug and check data quality, line 130",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Clay tables are a spreadsheet with column-by-column enrichment, good for debugging and scrolling data. Clay workflows are a step-based flow, described as tables 2.0. [17:06, 17:39]",
+     "quote": "| Everett: interface | Spreadsheet, column-by-column enrichment, good for debugging and scrolling data | Step-based flow, described as tables 2.0 | [17:06, 17:39] |",
+     "where": "Clay workflows vs Clay tables, line 141",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Clay tables are capped at 50,000 rows and cannot observe hundreds of thousands of record runs at once. Workflows remove the row limit and can observe runs at that scale. [17:18, 17:39]",
+     "quote": "| Everett: row limit | Capped at 50,000 rows | Removes this limit | [17:18, 17:39] |",
+     "where": "Clay workflows vs Clay tables, line 142",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Clay workflows handle advanced logic, can loop back and accept vibe-coded nodes. Tables get very messy with many conditional statements, cannot loop back and cannot take vibe-coded nodes. [17:18, 17:39]",
+     "quote": "| Everett: conditional logic | Many conditional statements get very messy | Handles advanced logic | [17:18, 17:39] |",
+     "where": "Clay workflows vs Clay tables, line 143",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "The agent plugin can read Clay table data but cannot build tables, while workflows are connected to it and can be built from it. Tables need a person at the computer to correct errors, whereas workflow tooling can observe and correct them. [17:39, 29:41]",
+     "quote": "| Everett: agent plugin | Can read data, cannot build tables | Connected to the plugin and buildable from it | [17:39] |",
+     "where": "Clay workflows vs Clay tables, line 147",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Clay",
+     "text": "Clay tables and workflows can often do the same things, but over time workflows will be the main way people use Clay through coding tools. [16:37, 30:07]",
+     "quote": "Everett: the two can often do the same things. [16:37]",
+     "where": "Clay workflows vs Clay tables, line 150",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Clay lets you pick a stronger model for tasks such as web research. [27:29]",
+     "quote": "Everett: Clay likewise lets you pick a stronger model for tasks such as web research. [27:29]",
+     "where": "Side topics, line 200",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -22257,6 +22866,15 @@
       "reason": "He says automation tools are now useless because Claude can put the described need live.",
       "quote": "Claim: Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20]",
       "where": "Tech stack, line 48"
+     },
+     {
+      "source": "jZR8ctZu8RI",
+      "type": "unknown",
+      "from": "ai assistants in outbound",
+      "to": "workflow automation",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "linkedin outreach": [
@@ -22280,6 +22898,17 @@
       "quote": "They send replies to Slack and answer from there. [01:14:13]",
       "where": "Schedule and launch, line 400"
      }
+    ],
+    "data enrichment": [
+     {
+      "source": "jZR8ctZu8RI",
+      "type": "tool-for",
+      "from": "workflow automation",
+      "to": "data enrichment",
+      "reason": "The Clay workflow takes the domain and runs enrichment.",
+      "quote": "Everett: it then gets the domain and runs enrichment. [14:36]",
+      "where": "Step 5: build the Clay workflow, line 98"
+     }
     ]
    },
    "sources": [
@@ -22293,7 +22922,8 @@
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
     "vguSh8vN00Y",
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "jZR8ctZu8RI"
    ]
   },
   "work logging and handoff": {
@@ -22391,7 +23021,8 @@
     "live call answers",
     "sales decks",
     "meeting follow-up",
-    "proposal drafting"
+    "proposal drafting",
+    "meeting prep"
    ],
    "items": [
     {
@@ -22531,6 +23162,58 @@
      "quote": "| Fathom | Note taker that is visible in calls | [01:14:33] |",
      "where": "Other tools, line 428",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Clay",
+     "text": "The finished meeting prep app was built quickly with no technical expertise and saves him and other reps a lot of work. [35:17]",
+     "quote": "Alex: the finished app was built quickly with no technical expertise and saves him and other reps a lot of work. [35:17]",
+     "where": "Position, line 16",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "example",
+     "interest": "Clay",
+     "text": "Looking up each meeting attendee one by one on LinkedIn is tedious. The app reads Google Calendar, extracts the external people (customers), and Clay enriches each with title and who they are. [03:27, 04:53]",
+     "quote": "Alex: the problem is looking up each meeting attendee one by one on LinkedIn, which is tedious. [03:27]",
+     "where": "Step 2: pick the idea, line 53",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "example",
+     "interest": "Clay",
+     "text": "Most attendees ended up enriched to acceptable quality, and Codex then edited the app code to receive the data. The finished app showed meetings by day with Clay data, for example Monica Perez, global head of customer success at Lovable, with research on her (name not checked). [32:31, 34:48]",
+     "quote": "Everett: most attendees ended up enriched to acceptable quality. [32:31]",
+     "where": "Step 7: debug and check data quality, line 134",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Clay",
+     "text": "Add a deep research button to the app for a meeting you have no context on, running a separate Clay workflow. [18:07, 18:34]",
+     "quote": "Everett: add a deep research button for a meeting you have no context on, running a separate Clay workflow. [18:07, 18:34]",
+     "where": "Ideas to extend the app, line 167",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Schedule a daily calendar refresh with a Slack message about who you are meeting. [22:06, 22:36]",
+     "quote": "Everett: schedule a daily calendar refresh with a Slack message about who you are meeting. [22:06, 22:36]",
+     "where": "Ideas to extend the app, line 170",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Email the people you are meeting a custom app relevant to the meeting. [22:36]",
+     "quote": "Everett: email the people you are meeting a custom app relevant to the meeting. [22:36]",
+     "where": "Ideas to extend the app, line 171",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -22554,13 +23237,34 @@
       "reason": "A Claude skill builds the pre-meeting prep.",
       "quote": "Build it as a Claude skill connected by MCP to Slack, email, the call recorder and a data API such as Deepline. [53:32, 54:01]",
       "where": "8. Meeting automation, line 316"
+     },
+     {
+      "source": "jZR8ctZu8RI",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "sales call support",
+      "reason": "The meeting prep app for reps was built with a coding agent.",
+      "quote": "Alex: the finished app was built quickly with no technical expertise and saves him and other reps a lot of work. [35:17]",
+      "where": "Position, line 16"
+     }
+    ],
+    "account research": [
+     {
+      "source": "jZR8ctZu8RI",
+      "type": "part-of",
+      "from": "account research",
+      "to": "sales call support",
+      "reason": "Researching attendees' online appearances supplies hooks for meetings.",
+      "quote": "Alex: those appearances are good sources for hooks and conversation starters. [04:53, 05:22]",
+      "where": "Step 2: pick the idea, line 57"
      }
     ]
    },
    "sources": [
     "DtiKujg-gfc",
     "SIXvzGXWwPk",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "jZR8ctZu8RI"
    ]
   },
   "account management": {
@@ -22863,6 +23567,14 @@
      "quote": "The back end can be watched under production runs, shown on screen. [15:33]",
      "where": "Result, line 180",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "Clay",
+     "text": "In his API series on LinkedIn he posted an app that used no Clay data and only monitored an inbound workflow's metadata, which can show row errors, lead counts and how many leads are processing. Technical operations GTM engineers will want monitoring like this for many of their systems. [19:00, 19:22]",
+     "quote": "Everett: in his API series on LinkedIn he posted an app that used no Clay data and only monitored an inbound workflow's metadata. [19:00]",
+     "where": "Ideas to extend the app, line 172",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -22937,7 +23649,8 @@
     "DtiKujg-gfc",
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "jZR8ctZu8RI"
    ]
   },
   "evaluating ai tools": {
@@ -23261,6 +23974,33 @@
      "quote": "Charlie: some CS2 clients get a lot of value from Clay while barely touching their yearly credits. [25:42]",
      "where": "Risk and cost, line 143",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Running the workflows spends real Clay credits and actions, and building with Codex spends real OpenAI tokens. [02:31]",
+     "quote": "Everett: running the workflows spends real Clay credits and actions. [02:31]",
+     "where": "Basics: what runs where, line 30",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "Codex states the Clay credit cost and you approve it. The demo ran on Clay's own workspace, shown with a 50 million credit balance. [24:45]",
+     "quote": "Everett: Codex states the Clay credit cost, and you approve it. [24:45]",
+     "where": "Step 6: connect real data, line 114",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Check the selected model, since the coding tool opens with the last one used and may waste tokens. [27:29, 27:57]",
+     "quote": "A speaker: check the selected model, since the tool opens with the last one used and may waste tokens. [27:29, 27:57]",
+     "where": "Side topics, line 201",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -23293,7 +24033,8 @@
     "Ouq5ayjDmmI",
     "hpp8e7NZsDY",
     "CdHBkAhQHNc",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "jZR8ctZu8RI"
    ]
   },
   "ai and jobs": {
@@ -24364,6 +25105,33 @@
      "quote": "| Gamma | Slide decks, now mainly through its API inside workflows | [01:14:55] |",
      "where": "Other tools, line 430",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "The Clay MCP runs managed functions for tasks such as account research and enriching people, and ops teams can build golden functions for reps and deploy them to it. Examples are looking up an account hierarchy specific to your company and finding your executives who have relationships with a target company's executives. [33:30, 33:59]",
+     "quote": "Everett: the MCP runs managed functions for tasks such as account research and enriching people. [33:30]",
+     "where": "Clay API vs Clay MCP, line 160",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Clay",
+     "text": "GTM engineers can codify how the best reps work and deploy it to everyone, raising the whole team's floor. [34:26]",
+     "quote": "Alex: GTM engineers can codify how the best reps work and deploy it to everyone, raising the whole team's floor. [34:26]",
+     "where": "Clay API vs Clay MCP, line 164",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Clay",
+     "text": "Skills that call Clay and other tools suit distribution to a sales team through Codex, ChatGPT or Claude. [26:32]",
+     "quote": "A speaker: skills that call Clay and other tools suit distribution to a sales team through Codex, ChatGPT or Claude. [26:32]",
+     "where": "Side topics, line 196",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -24404,7 +25172,8 @@
    "sources": [
     "Wnwr4UOdpjQ",
     "J4snZzT7HzY",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "jZR8ctZu8RI"
    ]
   },
   "launches and product messaging": {
@@ -29027,6 +29796,33 @@
      "quote": "Crissy: data and enrichment run by automation, while the agent reasons and serves results to the rep. [23:22]",
      "where": "Enrichment and agents, line 134",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "While Codex runs, plan the next prompt in the same session or give agents other work, including overnight or during meals. Codex notifies you when a task finishes, so you can work elsewhere. [09:53, 11:21, 23:04]",
+     "quote": "Everett: while Codex runs, you can start planning the next prompt in the same session. [11:21]",
+     "where": "Step 5: build the Clay workflow, line 105",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Advanced users can run multiple agents on different parts of an app. [09:25]",
+     "quote": "Everett: advanced users can run multiple agents on different parts of an app. [09:25]",
+     "where": "Side topics, line 184",
+     "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "The industry has not yet worked out how to be most productive with agents, but people working with them will soon get far more done than one person alone. Many go-to-market engineers may soon have builds running even away from the computer, and better models and tooling should let you give an instruction, walk away and return to a finished build. [09:53, 23:04, 29:20, 29:41]",
+     "quote": "Everett: many go-to-market engineers may soon have builds running even away from the computer, with very large productivity gains. [09:53]",
+     "where": "Side topics, line 185",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -29080,7 +29876,8 @@
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
     "-dwof7n7ELE",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "jZR8ctZu8RI"
    ]
   },
   "linkedin outreach": {
@@ -31827,6 +32624,15 @@
      "quote": "PLG companies should audit product signup fields the same way, since more fields mean fewer signups. [52:45]",
      "where": "7. Inbound forms and routing, line 310",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Clay",
+     "text": "Use the Clay API to simulate inbound router changes before making them live; Clay often adjusts its own router and used to do so live and then watch the result. For example, route companies over 500 people to mid-market instead of enterprise and see the meetings mid-market reps would get. [19:46, 20:14]",
+     "quote": "Everett: use the Clay API to simulate inbound router changes before making them live. [19:46, 20:14]",
+     "where": "Ideas to extend the app, line 176",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -31843,7 +32649,8 @@
     ]
    },
    "sources": [
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "jZR8ctZu8RI"
    ]
   },
   "event based outreach": {
@@ -32442,6 +33249,15 @@
      "quote": "Volm: sticking with the status quo is how you end up on the chopping block. [37:22]",
      "where": "The trap and the cost of waiting, line 183",
      "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Clay",
+     "text": "RevOps could build observability apps across Clay tables and workflows. [19:22, 19:46]",
+     "quote": "Alex: RevOps could build observability apps across tables and workflows. [19:22, 19:46]",
+     "where": "Ideas to extend the app, line 175",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -32458,7 +33274,8 @@
     ]
    },
    "sources": [
-    "-dwof7n7ELE"
+    "-dwof7n7ELE",
+    "jZR8ctZu8RI"
    ]
   },
   "mergers and acquisitions": {
@@ -33401,6 +34218,15 @@
      "quote": "Personal brand use: he says Claude Code is pretty good at writing LinkedIn posts. [12:05]",
      "where": "Side topics, line 105",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For live demos, hide attendee emails and company names. [12:45, 13:07]",
+     "quote": "Everett: for live demos, hide attendee emails and company names. [12:45, 13:07]",
+     "where": "Side topics, line 193",
+     "source": "jZR8ctZu8RI"
     }
    ],
    "related": {
@@ -33417,7 +34243,8 @@
     ]
    },
    "sources": [
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "jZR8ctZu8RI"
    ]
   }
  }
