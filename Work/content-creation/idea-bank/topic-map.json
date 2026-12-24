@@ -825,6 +825,34 @@
      "where": "Side topics, line 192"
     }
    }
+  },
+  "HTAf1pWvUcY": {
+   "title": "How To Do Cold SMS Outreach In 2026 (Full Breakdown)",
+   "speaker": "Hoani Taylor",
+   "file": "Work/condensed/how-to-do-cold-sms-outreach-in-2026.md",
+   "link": "https://www.youtube.com/watch?v=HTAf1pWvUcY",
+   "interests": {
+    "Sendivo": {
+     "kind": "partner",
+     "seen_in": "HTAf1pWvUcY",
+     "where": "Side topics, line 126"
+    },
+    "GetLeads": {
+     "kind": "partner",
+     "seen_in": "HTAf1pWvUcY",
+     "where": "Side topics, line 130"
+    },
+    "Hoani Taylor's free lead lists": {
+     "kind": "own-offer",
+     "seen_in": "HTAf1pWvUcY",
+     "where": "Side topics, line 132"
+    },
+    "Hoani Taylor's 100 B2B offers list": {
+     "kind": "own-offer",
+     "seen_in": "HTAf1pWvUcY",
+     "where": "Side topics, line 133"
+    }
+   }
   }
  },
  "topics": {
@@ -1933,6 +1961,67 @@
      "quote": "He says he rarely gets objections. [01:18:57]",
      "where": "Part 7: replies, booking and objections, line 423",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "When a lead replies you can call, reply from the inbox or let AI automation handle it. Calling is best, because selling needs rapport and trust, which are built on a phone call. [09:03, 09:54, 10:22]",
+     "quote": "There are three options: call, reply from the inbox or let AI automation handle it. [09:03, 09:54, 10:22]",
+     "where": "When someone replies, line 100",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "On the call, sound like the lead and use jargon that makes sense to them. Chat, laugh and find common ground, such as both being business owners. [09:27]",
+     "quote": "On the call, sound like them. [09:27]",
+     "where": "When someone replies, line 103",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Persuade the lead that you have something of value on a discovery call, asking questions and building rapport instead of pitching at once. [09:27, 09:54]",
+     "quote": "Then persuade them that you have something of value. [09:27]",
+     "where": "When someone replies, line 106",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For a high-ticket product, follow the call with a video call. [09:54]",
+     "quote": "For a high-ticket product, follow with a video call. [09:54]",
+     "where": "When someone replies, line 110",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "tool",
+     "interest": "Sendivo",
+     "text": "The second option for replies is to handle them by text in Sendivo's master inbox. [09:54]",
+     "quote": "Second option: handle replies by text in Sendivo's master inbox. [09:54]",
+     "where": "When someone replies, line 111",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "tool",
+     "interest": "Sendivo",
+     "text": "Sendivo's new AI automation replies to leads, can qualify them and books meetings into your calendar while you run the outbound. He has not used the AI feature. [09:54, 10:22]",
+     "quote": "Third option: Sendivo's new AI automation replies and books meetings. [09:54, 10:22]",
+     "where": "When someone replies, line 112",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Sendivo",
+     "text": "They tried what was apparently manual reply handling and found it very hard because of the reply volume. If it gets too messy, try Sendivo's built-in AI with the goal of booking meetings. [10:22]",
+     "quote": "They tried this (apparently handling replies by hand) and found it very hard because of the reply volume. [10:22]",
+     "where": "When someone replies, line 114",
+     "source": "HTAf1pWvUcY"
     }
    ],
    "related": {
@@ -2017,7 +2106,8 @@
     "N_HAfuyMlpM",
     "h8u840Wm-BI",
     "DoPx2vGYkoA",
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "HTAf1pWvUcY"
    ]
   },
   "sending infrastructure": {
@@ -3654,6 +3744,17 @@
       "quote": "Taylor: a video in email one causes deliverability problems. [09:07]",
       "where": "First email or second email, line 100"
      }
+    ],
+    "cold sms outreach": [
+     {
+      "source": "HTAf1pWvUcY",
+      "type": "contrasts-with",
+      "from": "cold sms outreach",
+      "to": "cold email deliverability",
+      "reason": "Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked.",
+      "quote": "Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. [05:10, 05:39]",
+      "where": "Phone number data, line 72"
+     }
     ]
    },
    "sources": [
@@ -3668,7 +3769,8 @@
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
     "BUG4J-NFA9A",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "HTAf1pWvUcY"
    ]
   },
   "email warm up": {
@@ -6063,6 +6165,58 @@
      "quote": "Supabase stores all leads. [09:35]",
      "where": "Step 3: build the list, line 83",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "For B2C phone data he is unsure; he has heard people use voter or registration data with phone numbers by postcode, and abuse it. [04:41]",
+     "quote": "B2C: he is unsure; he has heard people use voter or registration data with phone numbers by postcode, and abuse it. [04:41]",
+     "where": "Phone number data, line 64",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "tool",
+     "interest": "Hoani Taylor's free lead lists",
+     "text": "One of several ways to get B2B numbers is the free lead lists on his own website, taken from Google Maps, with phone numbers on almost all plus emails that SMS does not need. He says there is no need to pay for these lists unless you are doing cold email. [04:41, 05:10, 12:15]",
+     "quote": "B2B: there are several ways to get numbers. [04:41]",
+     "where": "Phone number data, line 65",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "tool",
+     "interest": "GetLeads",
+     "text": "He recommends GetLeads for better targeting: unlimited data from a set of about 300 million for $500 a month. His link gives a discount (description code XOWBV, 5% off), and the trial gives free credits before moving to paid, heard as \"five thousand dollar credits\" (amount not checked). [05:39, 06:08, 11:19]",
+     "quote": "| GetLeads | More targeted data, unlimited, from a set of about 300 million | $500 a month | [05:39] |",
+     "where": "Phone number data, line 70",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "GetLeads",
+     "text": "Connect GetLeads to Claude and request lists such as 50,000 plumbing companies or 50,000 HR managers at software companies. If a list is too small, ask how to broaden it and refine it in conversation. [06:08, 11:48]",
+     "quote": "Step: connect GetLeads to Claude. [06:08]",
+     "where": "Phone number data, line 75",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "He expects pulling lead lists through Claude Cowork to be the way forward. [11:48]",
+     "quote": "He expects pulling lead lists through Claude Cowork to be the way forward. [11:48]",
+     "where": "Phone number data, line 78",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Save the free lead lists to Google Drive for later use. [12:15]",
+     "quote": "Save the free lists to Google Drive for later use. [12:15]",
+     "where": "Phone number data, line 80",
+     "source": "HTAf1pWvUcY"
     }
    ],
    "related": {
@@ -6461,6 +6615,17 @@
       "quote": "The multi-persona hypothesis decides which people are picked. [10:37]",
       "where": "Step 5: pick people and clean data, line 90"
      }
+    ],
+    "cold sms outreach": [
+     {
+      "source": "HTAf1pWvUcY",
+      "type": "shapes",
+      "from": "list building",
+      "to": "cold sms outreach",
+      "reason": "Reply rate depends mostly on list quality and the offer.",
+      "quote": "Reply rate depends mostly on list quality and the offer. [01:22]",
+      "where": "Results to expect, line 38"
+     }
     ]
    },
    "sources": [
@@ -6487,7 +6652,8 @@
     "53XfM3wM7HI",
     "b5cY2WkqlXs",
     "BUG4J-NFA9A",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "HTAf1pWvUcY"
    ]
   },
   "market segmentation": {
@@ -11217,6 +11383,32 @@
      "quote": "Hand-raising method: offer something of value and ask if they want to see it. [16:40]",
      "where": "Step 9: write the copy, line 148",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Make the SMS offer one short, simple ask, then ask for a call. For example, greet by first name, say someone wants to buy a plumbing company and ask if they are open to a call. [02:43, 04:11]",
+     "quote": "Rule: make one simple ask, then ask for a call. [02:43]",
+     "where": "Offers, line 52",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "tool",
+     "interest": "Hoani Taylor's 100 B2B offers list",
+     "text": "His own list of 100 B2B offers is downloadable below the video. Paste it into Claude or another AI, say what you can deliver and ask for offers in the same style. [04:11, 12:15]",
+     "quote": "Tool: his list of 100 B2B offers, downloadable below the video. [04:11]",
+     "where": "Offers, line 60",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "You will probably have some risk reversal in your offer, or an offer that carries little risk by nature. [09:27]",
+     "quote": "You will probably have some risk reversal, or an offer that carries little risk by nature. [09:27]",
+     "where": "When someone replies, line 107",
+     "source": "HTAf1pWvUcY"
     }
    ],
    "related": {
@@ -11399,6 +11591,17 @@
       "quote": "A good email and VSL still fail if the offer is not unique, because there is no reason to reply. [04:08]",
       "where": "The problem, line 64"
      }
+    ],
+    "cold sms outreach": [
+     {
+      "source": "HTAf1pWvUcY",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold sms outreach",
+      "reason": "Reply rate depends mostly on list quality and the offer.",
+      "quote": "Reply rate depends mostly on list quality and the offer. [01:22]",
+      "where": "Results to expect, line 38"
+     }
     ]
    },
    "sources": [
@@ -11413,7 +11616,8 @@
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
     "BUG4J-NFA9A",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "HTAf1pWvUcY"
    ]
   },
   "choosing an ai model for writing": {
@@ -12322,6 +12526,15 @@
      "quote": "He is the founder of Prospectology, which sets up outbound engines like this for clients, so he gains from the method shown. [00:12, 00:41]",
      "where": "Side topics, line 192",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Sendivo",
+     "text": "He has an affiliate link for Sendivo and gets a kickback from it, and asks viewers who book a Sendivo call to say he referred them. [08:33, 11:19]",
+     "quote": "Interest: he has an affiliate link for Sendivo and gets a kickback from it. [08:33, 11:19]",
+     "where": "Side topics, line 126",
+     "source": "HTAf1pWvUcY"
     }
    ],
    "related": {},
@@ -12356,7 +12569,8 @@
     "BUG4J-NFA9A",
     "eIO90LOus90",
     "vguSh8vN00Y",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "HTAf1pWvUcY"
    ]
   },
   "personalization": {
@@ -24354,7 +24568,9 @@
     "bad data",
     "data decay",
     "data refresh",
-    "just-in-time enrichment"
+    "just-in-time enrichment",
+    "landline removal",
+    "phone number verification"
    ],
    "items": [
     {
@@ -24606,6 +24822,32 @@
      "quote": "Exa gives a quick check through LinkedIn that the person still works at the company. [11:49]",
      "where": "Step 6: find and verify emails, line 106",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "A tool heard as \"landline remover\" (name not checked) can be used to clean landlines out of a list. [06:36]",
+     "quote": "Tool: \"landline remover\" (name not checked) can be used to clean landlines out of a list. [06:36]",
+     "where": "Cleaning the data, line 84",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For now, send to the whole list, including Google Maps lists as they are, and accept that some texts hit landlines: Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. With unlimited or free data, adding numbers to double volume is cheaper than paying to verify and halving the list; at his goal of around 10,000 texts a day, and some days 30,000, validation would cost about $70 a day. [05:10, 05:39, 06:36, 07:07, 07:37]",
+     "quote": "Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. [05:10, 05:39]",
+     "where": "Phone number data, line 72",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "He has not seen texting unverified lists cause problems, but if many failures start causing issues, verification may be worth adding. [07:07, 07:37]",
+     "quote": "He has not seen texting unverified lists cause problems. [07:07]",
+     "where": "Cleaning the data, line 89",
+     "source": "HTAf1pWvUcY"
     }
    ],
    "related": {
@@ -24635,7 +24877,8 @@
    "sources": [
     "F1U-YNM3zoA",
     "3jIhI-joTMc",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "HTAf1pWvUcY"
    ]
   },
   "growing a software company": {
@@ -31616,6 +31859,253 @@
    },
    "sources": [
     "rAnJtbvq6xo"
+   ]
+  },
+  "cold sms outreach": {
+   "name": "Cold SMS outreach",
+   "aliases": [
+    "SMS outbound",
+    "cold texting",
+    "text message outreach"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Cold SMS is among the most underused B2B outreach channels. [00:00]",
+     "quote": "Main claim: cold SMS is among the most underused B2B outreach channels. [00:00]",
+     "where": "Position, line 11",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Common failures with cold SMS are not using the channel at all, using it the wrong way, running into technical trouble, getting accounts blocked or banned, and getting too few replies. [00:00]",
+     "quote": "Common failure: most people are not using the channel at all. [00:00]",
+     "where": "Position, line 12",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The aim of his cold SMS method is the simplest way to get hundreds or thousands of leads. [00:00]",
+     "quote": "Aim of his method: the simplest way to get hundreds or thousands of leads. [00:00]",
+     "where": "Position, line 17",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Over three weeks through Sendivo he sent almost 200,000 messages with about 48.7% delivered, an \"update rate\" (likely opt-out rate, not checked) of about 0.13% that he calls healthy, and a 2.12% response rate that he says seems low. Delivery is low because the numbers come from Google Maps and many are landlines, which fail. [00:52, 05:10]",
+     "quote": "His own figures over a three-week period, sent through Sendivo:",
+     "where": "Results to expect, line 28",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "A typical cold SMS reply rate is 4 to 10% of delivered messages, based on his experience and talks with others in the field. [01:22]",
+     "quote": "Typical reply rate is 4 to 10% of delivered messages, based on his experience and talks with others in the field. [01:22]",
+     "where": "Results to expect, line 37",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Cold SMS reply rate depends mostly on list quality and the offer. A good list means numbers whose owners actually use text messages, and a list full of people who text should keep you near the 10% end. [01:22, 01:53]",
+     "quote": "Reply rate depends mostly on list quality and the offer. [01:22]",
+     "where": "Results to expect, line 38",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "For B2B, he has texted business owners when he believes there is something valuable for them. [01:53]",
+     "quote": "B2B: texting business owners when you believe you have something valuable for them; this is what he has done. [01:53]",
+     "where": "Who it is for, line 44",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "B2C pattern: get data, text people about services such as roofing, pool cleaning or tree trimming, then sell the leads to companies. For example, text every number in an area code offering a free tree-trimming quote and sell the leads to tree companies. [02:22, 02:43]",
+     "quote": "B2C pattern: get data and text people about services such as roofing, pool cleaning or tree trimming, then sell the leads to companies. [02:22]",
+     "where": "Who it is for, line 47",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Sendivo",
+     "text": "He has never done B2C outreach but knows others who do it through Sendivo, and suggests asking Sendivo to connect you with someone who does. [01:53, 02:22, 02:43]",
+     "quote": "B2C: he has never done it. [01:53]",
+     "where": "Who it is for, line 45",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not try to sell in the text; aim to start a conversation. Cold SMS is probably the lowest-trust form of cold outbound, and prospects are very unlikely to buy from a cold sender without a call. [03:13, 09:03]",
+     "quote": "Do not try to sell in the text; the goal is to start a conversation. [03:13]",
+     "where": "Offers, line 54",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An advantage of SMS is that moving from a text to a phone call is very easy, by asking whether you may ring them. [03:13, 03:42]",
+     "quote": "Advantage: moving from a text to a phone call is very easy, by asking whether you may ring them. [03:13, 03:42]",
+     "where": "Offers, line 57",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Notifications make a text far more likely than an email to be read on arrival. [03:42]",
+     "quote": "Advantage: notifications make a text far more likely to be read on arrival than an email. [03:42]",
+     "where": "Offers, line 58",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Sendivo",
+     "text": "He paid Sendivo to set up the phone numbers, the companies they sit under, the carriers and the campaigns, and did no setup work himself. Standard setup took about a week and cost about $7; fast-tracked setup, which he thinks is overnight, costs a couple of hundred dollars. [07:37, 08:04]",
+     "quote": "Sendivo set up the phone numbers, the companies they sit under, the carriers and the campaigns. [07:37, 08:04]",
+     "where": "Account setup, line 94",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Cold SMS is far easier to set up and run than cold email, which he calls the massive upside. It is also much cheaper and gets far more leads, more easily. [10:52]",
+     "quote": "Cold SMS is far easier to set up and run than cold email, which he calls the massive upside. [10:52]",
+     "where": "Key learnings, line 119",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Sendivo",
+     "text": "Talk to Sendivo, judge whether it suits you and weigh your own risk tolerance. [11:19]",
+     "quote": "Talk to Sendivo, judge whether it suits you and weigh your own risk tolerance. [11:19]",
+     "where": "Key learnings, line 123",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "He suggests asking Jimmy or TJ (names not checked) your technical and legal questions about cold SMS, and calls them very knowledgeable on the subject. [08:33]",
+     "quote": "He suggests asking Jimmy or TJ (names not checked) your technical and legal questions. [08:33]",
+     "where": "Side topics, line 128",
+     "source": "HTAf1pWvUcY"
+    }
+   ],
+   "related": {
+    "list building": [
+     {
+      "source": "HTAf1pWvUcY",
+      "type": "shapes",
+      "from": "list building",
+      "to": "cold sms outreach",
+      "reason": "Reply rate depends mostly on list quality and the offer.",
+      "quote": "Reply rate depends mostly on list quality and the offer. [01:22]",
+      "where": "Results to expect, line 38"
+     }
+    ],
+    "offer creation": [
+     {
+      "source": "HTAf1pWvUcY",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold sms outreach",
+      "reason": "Reply rate depends mostly on list quality and the offer.",
+      "quote": "Reply rate depends mostly on list quality and the offer. [01:22]",
+      "where": "Results to expect, line 38"
+     }
+    ],
+    "cold email deliverability": [
+     {
+      "source": "HTAf1pWvUcY",
+      "type": "contrasts-with",
+      "from": "cold sms outreach",
+      "to": "cold email deliverability",
+      "reason": "Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked.",
+      "quote": "Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. [05:10, 05:39]",
+      "where": "Phone number data, line 72"
+     }
+    ],
+    "outreach legal rules": [
+     {
+      "source": "HTAf1pWvUcY",
+      "type": "shapes",
+      "from": "outreach legal rules",
+      "to": "cold sms outreach",
+      "reason": "Possible legal risk must be investigated before starting cold SMS.",
+      "quote": "Downside: possible legal risk, which you must investigate before starting. [10:52]",
+      "where": "Key learnings, line 122"
+     }
+    ]
+   },
+   "sources": [
+    "HTAf1pWvUcY"
+   ]
+  },
+  "outreach legal rules": {
+   "name": "Outreach legal rules",
+   "aliases": [
+    "10DLC",
+    "TCPA",
+    "carrier rules",
+    "texting consent"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Cold SMS carries possible legal risk, so investigate it before starting: know the rules where you operate, get consent where the law requires it and ask a lawyer when in doubt. The video is for education and is not legal advice. [00:24, 10:52]",
+     "quote": "The video is for education and is not legal advice. [00:24]",
+     "where": "Legal caution, line 20",
+     "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In the US, cold texting is regulated by the TCPA, 10DLC and carrier rules, and what you may do varies with your circumstances and state. [00:24]",
+     "quote": "In the US, cold texting is regulated by the TCPA, 10DLC and carrier rules. [00:24]",
+     "where": "Legal caution, line 21",
+     "source": "HTAf1pWvUcY"
+    }
+   ],
+   "related": {
+    "cold sms outreach": [
+     {
+      "source": "HTAf1pWvUcY",
+      "type": "shapes",
+      "from": "outreach legal rules",
+      "to": "cold sms outreach",
+      "reason": "Possible legal risk must be investigated before starting cold SMS.",
+      "quote": "Downside: possible legal risk, which you must investigate before starting. [10:52]",
+      "where": "Key learnings, line 122"
+     }
+    ]
+   },
+   "sources": [
+    "HTAf1pWvUcY"
    ]
   }
  }

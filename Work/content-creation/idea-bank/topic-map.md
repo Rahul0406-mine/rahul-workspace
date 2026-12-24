@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 31
+Sources: 32
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -98,6 +98,7 @@ Also called: selling through videos
 - example: CS2 has an earlier podcast video on its AI pipeline analysis. [36:02] Sells: CS2 (own-offer). [vguSh8vN00Y; Side topics, line 220]
 - claim (unknown): Crissy and Charlie says: Seller interest: the channel is CS2's own, and the hosts cite CS2's client work, maturity framework and videos. [14:54, 36:02] Sells: CS2 (own-offer). [vguSh8vN00Y; Side topics, line 221]
 - claim (product): Michael Kyriakides says: He is the founder of Prospectology, which sets up outbound engines like this for clients, so he gains from the method shown. He asks viewers to book a call if they want one built for them, with the link in the description. [00:12, 00:41, 21:34] Sells: Prospectology (own-offer). [rAnJtbvq6xo; Side topics, line 192]
+- claim (method): Hoani Taylor says: He has an affiliate link for Sendivo and gets a kickback from it, and asks viewers who book a Sendivo call to say he referred them. [08:33, 11:19] Sells: Sendivo (partner). [HTAf1pWvUcY; Side topics, line 126]
 
 ## Speaker background
 
@@ -518,7 +519,7 @@ Items:
 
 ## List building
 
-Sources: 24
+Sources: 25
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -536,6 +537,7 @@ Links:
 - is shaped by: Buying signals. The search filters the company list by technology and open roles alongside employee count. [53XfM3wM7HI; Step 5: run a search, line 68]
 - is part of: Campaign monitoring. The daily check runs a Clay workflow to refill leads when the campaign falls below the floor. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 134]
 - shapes: Cold email results. He claims a lookalike list is far more relevant than a filtered one, and relevance is what gets replies. [BUG4J-NFA9A; Method, line 107]
+- shapes: Cold SMS outreach. Reply rate depends mostly on list quality and the offer. [HTAf1pWvUcY; Results to expect, line 38]
 - comes after: Company context for agents. TAM building is run after context is updated and uses it to suggest a first TAM. [b5cY2WkqlXs; 2. TAM building, line 116]
 - comes before: Data enrichment. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is shaped by: Data enrichment. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
@@ -746,6 +748,12 @@ Items:
 - claim (product): Aaron Shepherd says: Ocean.io gives a full view of the total addressable market and catches companies outside the overlaps of standard databases, which Apollo, Sales Navigator and similar do not. For each new client, his team wants to know how many companies exist in their universe and how many are relevant to contact. [10:55, 11:24] [BUG4J-NFA9A; What it gives you, line 146]
 - tool: AI Ark is the first data source, and he says it has the strongest LinkedIn data. Prospeo is added to widen coverage and fill gaps, and lookalike search filters are used too. [08:55, 09:17, 09:35] [rAnJtbvq6xo; Step 3: build the list, line 79]
 - tool: Supabase stores all leads and every fact found about them, so the same lead is never paid for twice. [09:35, 09:54, 12:55] [rAnJtbvq6xo; Step 3: build the list, line 83]
+- claim (unknown): Hoani Taylor says: For B2C phone data he is unsure; he has heard people use voter or registration data with phone numbers by postcode, and abuse it. [04:41] [HTAf1pWvUcY; Phone number data, line 64]
+- tool: One of several ways to get B2B numbers is the free lead lists on his own website, taken from Google Maps, with phone numbers on almost all plus emails that SMS does not need. He says there is no need to pay for these lists unless you are doing cold email. [04:41, 05:10, 12:15] Sells: Hoani Taylor's free lead lists (own-offer). [HTAf1pWvUcY; Phone number data, line 65]
+- tool: He recommends GetLeads for better targeting: unlimited data from a set of about 300 million for $500 a month. His link gives a discount (description code XOWBV, 5% off), and the trial gives free credits before moving to paid, heard as "five thousand dollar credits" (amount not checked). [05:39, 06:08, 11:19] Sells: GetLeads (partner). [HTAf1pWvUcY; Phone number data, line 70]
+- claim (advice): Hoani Taylor says: Connect GetLeads to Claude and request lists such as 50,000 plumbing companies or 50,000 HR managers at software companies. If a list is too small, ask how to broaden it and refine it in conversation. [06:08, 11:48] Sells: GetLeads (partner). [HTAf1pWvUcY; Phone number data, line 75]
+- claim (prediction): Hoani Taylor says: He expects pulling lead lists through Claude Cowork to be the way forward. [11:48] [HTAf1pWvUcY; Phone number data, line 78]
+- claim (advice): Hoani Taylor says: Save the free lead lists to Google Drive for later use. [12:15] [HTAf1pWvUcY; Phone number data, line 80]
 
 ## Data enrichment
 
@@ -1265,6 +1273,159 @@ Items:
 - claim (result): Eric Nowoslawski says: From April 6 to 17, with figures pulled through the Smartlead API, automatic campaigns got 20.71 replies per 1,000 against 10.71 (about 1%) for other campaigns. The automatic ones held their pace into the second week, so he does not see it as a fluke. [00:29, 00:58] [qw0xdTtzK1w; Results he reports, line 36]
 - claim (result): Aaron Shepherd says: He claims over 3,000 calls booked for clients in the past year and over 45 million in pipeline revenue for clients (currency not stated). [00:00, 03:39] Sells: GrowthFlare done-for-you cold email (own-offer). [BUG4J-NFA9A; Position, line 13]
 
+## Cold email deliverability
+
+Sources: 13
+Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
+
+Links:
+- is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
+- is shaped by: Cold email copy. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
+- is set against: Cold SMS outreach. Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked. [HTAf1pWvUcY; Phone number data, line 72]
+- is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
+- is shaped by: Email verification. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
+- is shaped by: Email verification. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
+- is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
+- is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- is shaped by: Email warm-up. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
+- is shaped by: Email warm-up. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
+- is shaped by: Follow-up strategy. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
+- is shaped by: Market segmentation. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
+- is shaped by: Offer creation. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
+- is shaped by: Personalization. Personal lines on off-fit leads cut spam reports. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 195]
+- is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
+- is shaped by: Sending infrastructure. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
+- is shaped by: Sending infrastructure. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
+- is shaped by: Sending infrastructure. He says his emails reached the inbox once he put infrastructure first. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 48]
+- is shaped by: Sending infrastructure. He says infrastructure is the other 99% of deliverability. [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
+- is shaped by: Video in outreach. A video in the first cold email causes deliverability problems. [I8hLGFE2YNY; First email or second email, line 100]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
+- claim (advice): Jayden Leilua says: Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- claim (explanation): Jayden Leilua says: Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18] [xLgUmmygR2I; Position, line 12]
+- claim (explanation): Jayden Leilua says: Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41] [xLgUmmygR2I; Step 1: sending infrastructure, line 31]
+- claim (advice): Tim Yakubson says: Apollo's deliverability suite is reached via the settings icon bottom left, All settings, then searching "deliverability suite"; its Overview tab tracks deliverability across the account. [03:10, 03:14, 03:16, 03:22, 03:26] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 31]
+- claim (advice): Tim Yakubson says: Do not send cold email from your main domain: at 20 to 30 emails per inbox per day, a domain eventually gets flagged or blacklisted and mail lands in junk, promotions and spam, and if the main domain is flagged, mail to investors, friends, colleagues and existing customers lands in junk too. [04:07, 04:12, 04:22, 04:29, 04:32, 04:39, 04:48] [9ZgJyU9OCx0; Part 1: email deliverability, line 35]
+- claim (advice): Tim Yakubson says: Cold email signatures must have no links, attachments or images, or mail goes to spam. [09:06, 09:12, 09:16] [9ZgJyU9OCx0; Part 1: email deliverability, line 58]
+- claim (advice): Tim Yakubson says: To bulk edit signatures in Apollo, select all mailboxes, click Apply signature, then Add manually; the same bulk mailbox screen also sets sending limits and adds opt-out links. [09:26, 09:29, 09:30, 09:32, 09:34] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 59]
+- claim (advice): Tim Yakubson says: Disable open tracking on cold email, because it adds a pixel, which acts like a link or attachment and pushes mail toward promotions. [09:34, 09:38, 09:45, 09:50, 09:54] [9ZgJyU9OCx0; Part 1: email deliverability, line 61]
+- claim (advice): Tim Yakubson says: Send no more than 20 emails per day per mailbox. [10:12] [9ZgJyU9OCx0; Part 1: email deliverability, line 64]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Deliverability rule: a daily check for sharp drop-off on inboxes [00:27:50, 00:27:53] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- claim (advice): Alan D'Souza and Abhishek says: Only worry about major blacklists such as Spamhaus, not minor ones: a new email blacklist appears almost every other day, and email providers take very few blacklists into account. You know you are on a major blacklist because your bounce rate jumps to 90 percent. [00:17:13, 00:17:16, 00:17:20, 00:17:21, 00:17:25, 00:17:27, 00:17:33, 00:17:37, 00:17:38, 00:17:41] [EWSGECVxbCc; Position, line 15]
+- claim (explanation): Alan D'Souza and Abhishek says: Receiving-side inbox filters are AI too and learn which copy is irrelevant or overly personalised. [00:13:16, 00:13:17, 00:13:22] [EWSGECVxbCc; AI agents sending email, line 110]
+- claim (prediction): Alan D'Souza and Abhishek says: Over the next year inbox filters will get stronger. [00:15:05, 00:15:09] [EWSGECVxbCc; What comes next, line 119]
+- claim (explanation): Alan D'Souza and Abhishek says: SURBL is a minor blacklist that hits delivery to secure gateways such as Mimecast and Proofpoint; it targets patterns like main domain abc.com with sending domains such as try abc, get abc and abc hq. Its 4 signals are signal 1, similar domain names; signal 2, domains forwarding to the same location; signal 3, domains registered at the same or similar timestamps; and signal 4, domains registered at the same registrar, and when all 4 match they try to blacklist the domains and go after the practice. [00:15:37, 00:15:47, 00:15:51, 00:16:04, 00:16:08, 00:16:34, 00:16:35, 00:16:37, 00:16:39, 00:16:41, 00:16:43, 00:16:45, 00:16:48] [EWSGECVxbCc; Blacklists, line 124]
+- claim (explanation): Alan D'Souza and Abhishek says: Heatwave is a very recent blacklist that began in early September and aims at outbound practices by listing them. [00:16:56, 00:16:59, 00:17:01, 00:17:06, 00:17:08] [EWSGECVxbCc; Blacklists, line 135]
+- claim (opinion): Alan D'Souza and Abhishek says: With good practice, the right infrastructure and the right sequencer, there is nothing to worry about from blacklists. [00:17:45, 00:17:47, 00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Blacklists, line 140]
+- claim (explanation): Austin Schneider says: In 2024 Gmail and Yahoo brought in AI spam filters that spot mass campaign patterns, not only keywords, by looking at sender behaviour, engagement rates and campaign structure. Microsoft brought in the same kind of AI spam filtering in 2025. [00:29, 00:58] [h8u840Wm-BI; Why the old way stopped working, line 24]
+- claim (result): Austin Schneider says: Inbox placement for bulk senders fell 10 to 27 percent in Q1 2025 against Q1 2024. [00:58, 01:18] [h8u840Wm-BI; Why the old way stopped working, line 29]
+- claim (explanation): Austin Schneider says: Gmail and other providers now weigh engagement quality, not only sender reputation, and the engagement signals they measure are positive replies and clicks. [01:30] [h8u840Wm-BI; Why the old way stopped working, line 30]
+- claim (explanation): Austin Schneider says: Low engagement on cold emails hurts future deliverability. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 32]
+- claim (explanation): Austin Schneider says: Spray and pray cold email with only a personalized first line gets marked as spam and deleted, which costs reputation and deliverability and brings no replies. [01:49, 02:06] [h8u840Wm-BI; Why the old way stopped working, line 35]
+- claim (explanation): Jayden Leilua says: Landing in spam wipes out the value of the copy, list, targeting and offer. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 22]
+- claim (explanation): Jayden Leilua says: Subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
+- claim (advice): Jayden Leilua says: Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). Under about 80% inbox placement means the domain is probably burned; switch to batch B or buy new infrastructure. [00:14:30, 00:14:59] [hpp8e7NZsDY; Batch rotation and health checks, line 109]
+- claim (advice): Hoani Taylor says: Do not put the video in the first cold email, because it causes deliverability problems. [09:07, 09:34] [I8hLGFE2YNY; Position, line 20]
+- claim (explanation): Hoani Taylor says: Google and Microsoft dislike links sent to people never emailed before, because scams work by getting people to click links. [09:34] [I8hLGFE2YNY; First email or second email, line 101]
+- claim (result): Hoani Taylor says: A recent test of video in email one gave better results for only about six days, so Taylor says it is not worth it. [09:56] [I8hLGFE2YNY; First email or second email, line 103]
+- claim (advice): Remo Duzkale says: Send as plain text and turn off open tracking. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 157]
+- claim (method): Remo Duzkale says: Add custom sender-to-recipient provider rules, which he finds help keep his domains intact. The first campaign routes Google to Google and Google to Microsoft. The second routes Google to Google, Google to Microsoft, Microsoft to Microsoft, Microsoft to Google and Google to All. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 160]
+- claim (advice): Patrick Spychalski says: About 60% to 70% of companies the agency talks to have deliverability problems; fix deliverability before anything fancier. [44:47, 45:18] [3jIhI-joTMc; Deliverability, line 267]
+- claim (advice): Patrick Spychalski says: Split inboxes 50/50 between Google and Microsoft to use provider matching. [46:32] [3jIhI-joTMc; Deliverability, line 277]
+- claim (explanation): Aaron Shepherd says: The short email format helps keep emails out of spam. [01:39] [BUG4J-NFA9A; What the email should do, line 33]
+
+## Offer creation
+
+Sources: 13
+
+Links:
+- is shaped by: Buying signals. Disruption in energy and manufacturing is the trigger for the offer. [CdHBkAhQHNc; Step 2: campaign plan, line 60]
+- link not explained: Closed-lost reactivation. [J4snZzT7HzY]
+- shapes: Cold email copy. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
+- shapes: Cold email copy. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
+- shapes: Cold email copy. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
+- shapes: Cold email copy. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
+- link not explained: Cold email copy. [hpp8e7NZsDY]
+- shapes: Cold email deliverability. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
+- shapes: Cold email results. A good email and video still fail if the offer is not unique, because there is no reason to reply. [BUG4J-NFA9A; The problem, line 64]
+- shapes: Cold SMS outreach. Reply rate depends mostly on list quality and the offer. [HTAf1pWvUcY; Results to expect, line 38]
+- link not explained: Demand generation. [hpp8e7NZsDY]
+- comes before: Offer testing. The first offer rarely wins, so several are written and then tested. [xmaYkKmE0aM; Step 3: offer, line 64]
+- comes before: Offer testing. At least two offers are made, then run side by side. [xLgUmmygR2I; Step 4: offer, line 59]
+- link not explained: Offer testing. [t2G1N1pS_dY]
+- comes after: Pain research. The problems found are the input for the offer. [xmaYkKmE0aM; Step 3: offer, line 62]
+- comes after: Pain research. The problems found are the input for the offer. [xLgUmmygR2I; Step 4: offer, line 55]
+- comes after: Pain research. The pains are grouped first, then turned into an offer angle. [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
+- includes: Video in outreach. His front-end offer is a Loom showing the mechanism behind a client result. [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 317]
+- shapes: Video in outreach. The hand-recorded videos worked partly because the offer fitted the market. [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 41]
+
+Items:
+- claim (method): Jayden Leilua says: He uses four mechanisms in every offer but does not name them here. [08:12] [xmaYkKmE0aM; Step 3: offer, line 55]
+- example: Step 3: give the problems; get back an offer, ranked by cluster [09:07] [xmaYkKmE0aM; Step 3: offer, line 62]
+- claim (opinion): Jayden Leilua says: Claim: cold email copy is 80 percent offer. [10:34] [xmaYkKmE0aM; Step 4: copy, line 69]
+- example: Step 3: give the problems; get back pains ranked in clusters by how many people raise them [10:08] [xLgUmmygR2I; Step 4: offer, line 55]
+- claim (opinion): Jayden Leilua says: Claim: the offer is 80 to 90 percent of a cold email. [10:38, 12:22] [xLgUmmygR2I; Step 4: offer, line 57]
+- claim (result): Jayden Leilua says: Claim: a strong offer put in the prospect's exact pain books the call nine times out of ten. [10:50] [xLgUmmygR2I; Step 4: offer, line 58]
+- claim (advice): Jayden Leilua says: You need a clear offer first; he points to another video for that. [01:01, 01:17] [t2G1N1pS_dY; Position, line 14]
+- claim (advice): Jayden Leilua says: Rule: pick the pain your offer fixes, not the most intense one; Claude advised the second pain for someone selling booked meetings. [06:23, 06:36] [t2G1N1pS_dY; Step 2: choose the problem, line 29]
+- claim (method): Jayden Leilua says: A third prompt groups the pains with evidence and the outcome people want. [06:59, 08:12] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
+- example: Example: not knowing if they charge enough; the wanted outcome is knowing their numbers so each job makes money. [08:10, 08:15] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 35]
+- example: Example: stuck in the field, so calls and cash slip away; this is the one he picks. [08:25, 08:30] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 36]
+- claim (method): Christian Bonnier, Daniel says: Daniel's front-end offer is a strategy document with four video ideas and scripts, which he says his agency makes well with AI [07:23, 07:27, 07:29, 07:44, 07:46] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 101]
+- claim (advice): Christian Bonnier, Daniel says: A speaker has heard from experienced cold emailers that a strong guarantee helps [08:20, 08:21, 08:22] [N_HAfuyMlpM; Step 3: email copy, line 109]
+- claim (product): Christian Bonnier, Daniel says: Daniel says his agency can guarantee at least five booked calls a month [08:30, 08:32, 08:34] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 110]
+- claim (advice): Christian Bonnier, Daniel says: Christian says to use the five booked calls guarantee in the emails [08:35] [N_HAfuyMlpM; Step 3: email copy, line 111]
+- claim (advice): Austin Schneider says: The cold email must solve a problem and get a yes, since engagement drives deliverability. The offer must be worth something to the recipient and solve the prospect's problem with a real action. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 115]
+- claim (advice): Austin Schneider says: Give away the first step of your service in the cold email, if it fits; he gives away free something he usually does for clients. Examples: an SEO agency offers to optimize the prospect's Google profile for free, a cold email company sends 100 leads and a sample email sequence, or email templates. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 117]
+- claim (opinion): Austin Schneider says: Finding a free offer takes some creativity. [08:41] [h8u840Wm-BI; The offer, line 122]
+- claim (opinion): Austin Schneider says: Asking for a call or sending a Loom video is not a valuable offer in 2026. [08:41] [h8u840Wm-BI; The offer, line 123]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The offer was a standalone product with no migration, a couple of API calls and pricing built as a win for both sides. [00:28:39] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 113]
+- claim (explanation): Jayden Leilua says: An offer has six parts, and one weak part makes the whole offer leak. [00:37:59] [hpp8e7NZsDY; Part 4: the offer, line 207]
+- claim (advice): Jayden Leilua says: A service description is not an offer; an offer is what the buyer gets. Weak: 'we run a lead gen agency'. Strong: 10 to 15 qualified discovery calls in your calendar each month. If you cannot state the buyer's result apart from your method, there is no offer yet. Sell the beach holiday, not the flight and airport security: sell the result, not the process such as sending thousands of emails. [00:38:28, 00:38:58, 00:39:27, 00:41:53] [hpp8e7NZsDY; Part 4: the offer, line 208]
+- claim (advice): Jayden Leilua says: Every offer must answer four questions: outcome, what the buyer ends up with, a change of state, not a deliverable; mechanism, why your approach works where others fail; risk reversal, what happens if it fails, which must sit inside the offer, above all for cold traffic; and payment shape: one-time, setup fee, retainer, performance or hybrid. Missing or vague answers make the offer leak. [00:39:27, 00:39:56, 00:40:25] [hpp8e7NZsDY; Four questions every offer must answer, line 215]
+- claim (explanation): Jayden Leilua says: A skeptical buyer checks three things: the claim, the guarantee and the evidence. [00:40:25] [hpp8e7NZsDY; Four questions every offer must answer, line 221]
+- claim (opinion): Jayden Leilua says: Evidence always beats a guarantee; a niche case study builds more trust than a money-back promise. Both together make the offer strong. [00:40:25, 00:40:55] [hpp8e7NZsDY; Four questions every offer must answer, line 222]
+- claim (explanation): Jayden Leilua says: Buyers judge the change an offer promises against their current pain. [00:41:24] [hpp8e7NZsDY; Four questions every offer must answer, line 225]
+- claim (method): Jayden Leilua says: Keep adding 'so that' to a deliverable until you reach the end value, and never stop at a step the buyer sees as a middle step. Example: standard onboarding, so clients reach value faster, so 90-day churn drops, so contract length changes (he says 'decreases'). Example he calls weak: thousands of emails a day, so more prospects, so booked calls, so more revenue. [00:41:53, 00:42:22, 00:42:51] [hpp8e7NZsDY; The "so that" ladder, line 229]
+- claim (method): Jayden Leilua says: Every offer he builds uses Alex Hormozi's value equation: value = (dream outcome × perceived likelihood) ÷ (time delay × effort and sacrifice). Lead gen example: dream outcome, more leads; perceived likelihood, lead gen agencies feel generic; time delay, about three months to see impact; effort and sacrifice, little to none, since the client only takes sales calls. [00:44:48, 00:45:17] [hpp8e7NZsDY; Value equation (Alex Hormozi), line 245]
+- claim (opinion): Jayden Leilua says: The dream outcome is rarely the problem with an offer; perceived likelihood is, nine times in ten. [00:45:47] [hpp8e7NZsDY; Value equation (Alex Hormozi), line 254]
+- claim (advice): Jayden Leilua says: Raise perceived likelihood with case studies and social proof; a money-back guarantee also raises it. [00:45:47, 00:46:16] [hpp8e7NZsDY; Value equation (Alex Hormozi), line 255]
+- claim (advice): Jayden Leilua says: Write a conditional guarantee by naming the measurable outcome, such as 10 to 15 qualified calls; the timeline, such as each month; the consequence precisely, such as money back or working free; and what the buyer must provide, where the less, the more they want it, because owners lack time but have money and will trade money for time. Example: 10 to 15 qualified calls a month or the work is redone free. [00:41:24, 00:46:16, 00:46:45, 00:47:14] [hpp8e7NZsDY; Four questions every offer must answer, line 224]
+- claim (advice): Jayden Leilua says: The front-end offer for cold traffic is a free fix for a small part of the big problem. Instead of a free guide on the topic, offer a free audit of their situation, such as website load speed; instead of a recorded webinar, a free live strategy session; instead of a checklist PDF, often AI-made now, a free work sample on their own asset, such as five booked calls; instead of a generic free consultation, a free diagnostic with written findings. Its value comes from it costing you real time or resources, because cold prospects lack trust, so giving real effort earns it. [00:47:14, 00:47:44, 00:48:13, 00:48:42] [hpp8e7NZsDY; Front-end offers for cold traffic, line 266]
+- example: Weak offer: 'we help companies grow their pipeline'. Strong offer: 50 meetings guaranteed in 30 days, or you do not pay. [00:48:42, 00:49:11] [hpp8e7NZsDY; Front-end offers for cold traffic, line 277]
+- claim (opinion): Jayden Leilua says: An offer that needs more than one sentence is not an offer. [00:49:40] [hpp8e7NZsDY; Outreach message structure, line 287]
+- claim (method): Jayden Leilua says: Seven-axis offer scorecard: (1) packaging: strong names a specific person, problem and mechanism, weak is generic; (2) economic margin: strong has a downstream advantage, weak is squeezed into commodity pricing; (3) scalability: strong gets cheaper to deliver as volume grows, weak costs the same each time; (4) market power: strong can raise price without interest falling; (5) mechanism strength: strong explains why others failed and why you differ; (6) proof volume: strong is a deep stack of case studies from similar buyers, weak is thin; (7) guarantee: strong is a conditional result strong enough to believe, weak is weak. [00:50:37, 00:51:06, 00:51:35] [hpp8e7NZsDY; Seven-axis scorecard, line 293]
+- claim (advice): Jayden Leilua says: Make one offer for one avatar, because proof stacks: five staffing case studies sell to staffing firms, while a staffing case study shown to an M&A advisory firm raises 'will this work in my industry'. [00:51:06, 00:51:35] [hpp8e7NZsDY; Seven-axis scorecard, line 301]
+- claim (advice): Jayden Leilua says: Your lowest scorecard score is what is costing sales now; fix it first. [00:51:35] [hpp8e7NZsDY; Seven-axis scorecard, line 303]
+- claim (opinion): Jayden Leilua says: An offer is half the machine; the other half puts it before the right people. [00:52:04] [hpp8e7NZsDY; Seven-axis scorecard, line 304]
+- claim (method): Jayden Leilua says: Velocityflow builds the front-end offer with a custom GPT based on Hormozi's value equation, called $100M Offers. Example prompt: a front-end offer for a done-for-you cold email agency; then answer its questions. [00:54:08, 00:54:32] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 315]
+- claim (advice): Jayden Leilua says: Offer a 'complimentary audit' call; he avoids 'free audit' because it adds sales friction. [00:59:16] [hpp8e7NZsDY; His example script, line 341]
+- example: Example venue offer: help venues win more weekday events, especially corporate bookings, with payment only if bookings are delivered. The proof was that venues typically see three to five extra bookings a month, and the close asked whether they were open to a short chat. [02:41] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 37]
+- claim (explanation): Hoani Taylor says: The hand-recorded video outreach to venues worked partly because the offer fitted the market. [02:41] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 41]
+- claim (advice): Remo Duzkale says: Campaign ideas should come from what is moving the market. He finds them through creative and emotional thinking. [05:08] [CdHBkAhQHNc; Position, line 19]
+- example: He will run outbound to these leads through "deal flow demand" and tells Claude the angle is that of a commodity buyer. [01:34] Sells: Remo Duzkale's outbound and deal flow business (own-offer). [CdHBkAhQHNc; Step 2: campaign plan, line 44]
+- example: The trigger for the offer is disruption in energy and manufacturing. [03:23] [CdHBkAhQHNc; Step 2: campaign plan, line 60]
+- claim (result): Patrick Spychalski says: The offer made in exchange for a call has driven the biggest response-rate changes. [47:24] [3jIhI-joTMc; Iteration and failure causes, line 284]
+- claim (explanation): Aaron Shepherd says: A good email and VSL still fail if the offer is not unique, because there is no reason to reply. The top silent campaign killer is the prospect thinking they already have it covered or have seen it many times. [04:08] [BUG4J-NFA9A; The problem, line 64]
+- claim (advice): Aaron Shepherd says: Do not fix a familiar offer with bigger claims, better guarantees and bigger promised results, which sound like everyone else. Offer something so specific and different that prospects stop to think before dismissing it. [04:35] [BUG4J-NFA9A; The problem, line 66]
+- example: E-commerce brands already run ads and email, so pitching them ads or email is nearly hopeless. A mechanism they have never seen gets past objections before they are raised. [04:54] [BUG4J-NFA9A; The problem, line 68]
+- example: For his own business, he offers a list of the prospect's ideal-fit customers with light personalisation, for example telling George (name not checked) he built a list of 70 e-commerce and consumer brands wanting influencer marketing and follower growth, and asking to share it. It works because it very briefly offers something they obviously value. [05:13, 05:42] [BUG4J-NFA9A; Offer 1: lead list (run for his own business), line 72]
+- claim (advice): Aaron Shepherd says: Get interest in the lead magnet first, then work toward the call. You can hand it over up front if very confident in it, but in most cases he would require a call, and use that call to customise the deliverable further so the call is worthwhile. [05:42, 06:11] [BUG4J-NFA9A; Offer 1: lead list (run for his own business), line 75]
+- claim (advice): Aaron Shepherd says: Instead of a lead magnet, you can deliver the opening piece of your service free, which works because people would pay a lot for it. For example, a client offered one free YouTube video, handling every part of it and launching it, for a few minutes of the prospect's time. [06:11, 06:36] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 81]
+- claim (explanation): Aaron Shepherd says: A free first part of the service shows authority and skill, eases the suspicion that you are a scammer, and gets the prospect into your ecosystem, where you can upsell. [06:36] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 85]
+- claim (result): Aaron Shepherd says: People who take a front-end offer usually move to the full offer far more often than people who jump straight in and kick tyres. [06:36] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 88]
+- claim (advice): Aaron Shepherd says: You can set many eligibility requirements for the free offer, sending the offer message to every prospect but giving the free thing only to top-tier fits. [06:36, 07:05] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 89]
+- example: The demo campaign sells Prospectology's done-for-you B2B outbound service, covering list building, enrichment, copy and automated multi-channel sending. [03:25, 03:54] Sells: Prospectology (own-offer). [rAnJtbvq6xo; The demo brief, line 41]
+- example: The demo's lead proof is the one id (name not checked) case study, with 85 qualified leads in four months and booked calls with OpenAI, Bending Spoons, MoonPay and Betfred. [03:54] Sells: Prospectology (own-offer). [rAnJtbvq6xo; The demo brief, line 42]
+- claim (method): Michael Kyriakides says: In the hand-raising method, offer something of value and ask if they want to see it, such as a white paper or a seven-step process behind booking 20 calls in a month. Pairing this with a cold or warm call raises conversions. [16:40, 17:09] [rAnJtbvq6xo; Step 9: write the copy, line 148]
+- claim (advice): Hoani Taylor says: Make the SMS offer one short, simple ask, then ask for a call. For example, greet by first name, say someone wants to buy a plumbing company and ask if they are open to a call. [02:43, 04:11] [HTAf1pWvUcY; Offers, line 52]
+- tool: His own list of 100 B2B offers is downloadable below the video. Paste it into Claude or another AI, say what you can deliver and ask for offers in the same style. [04:11, 12:15] Sells: Hoani Taylor's 100 B2B offers list (own-offer). [HTAf1pWvUcY; Offers, line 60]
+- claim (advice): Hoani Taylor says: You will probably have some risk reversal in your offer, or an offer that carries little risk by nature. [09:27] [HTAf1pWvUcY; When someone replies, line 107]
+
 ## Sending infrastructure
 
 Sources: 13
@@ -1395,70 +1556,6 @@ Items:
 - claim (advice): Patrick Spychalski says: Avoid private-server email providers (about $5 an inbox), which often fail; his early private servers crashed and lost him money, and one bad user can bring down a whole private server. [45:48, 46:17, 46:32, 47:01] [3jIhI-joTMc; Deliverability, line 273]
 - tool: Asked by David (name not checked) how to set up outbound: define and buy a sending domain inside Cargo (example cargogtm.com, name not checked), create a mailbox on it under your name, and create an agent that sends from that mailbox. The agentic engagement cookbook sets up the domain, mailbox and agents automatically. [34:25, 35:00, 35:28] Sells: Cargo (own-offer). [b5cY2WkqlXs; Outbound setup, line 129]
 
-## Cold email deliverability
-
-Sources: 12
-Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
-
-Links:
-- is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
-- is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
-- is shaped by: Cold email copy. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
-- is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
-- is shaped by: Email verification. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
-- is shaped by: Email verification. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
-- is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
-- is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- is shaped by: Email warm-up. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
-- is shaped by: Email warm-up. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
-- is shaped by: Follow-up strategy. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
-- is shaped by: Market segmentation. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
-- is shaped by: Offer creation. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
-- is shaped by: Personalization. Personal lines on off-fit leads cut spam reports. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 195]
-- is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
-- is shaped by: Sending infrastructure. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
-- is shaped by: Sending infrastructure. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
-- is shaped by: Sending infrastructure. He says his emails reached the inbox once he put infrastructure first. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 48]
-- is shaped by: Sending infrastructure. He says infrastructure is the other 99% of deliverability. [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
-- is shaped by: Video in outreach. A video in the first cold email causes deliverability problems. [I8hLGFE2YNY; First email or second email, line 100]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
-- claim (advice): Jayden Leilua says: Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- claim (explanation): Jayden Leilua says: Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18] [xLgUmmygR2I; Position, line 12]
-- claim (explanation): Jayden Leilua says: Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41] [xLgUmmygR2I; Step 1: sending infrastructure, line 31]
-- claim (advice): Tim Yakubson says: Apollo's deliverability suite is reached via the settings icon bottom left, All settings, then searching "deliverability suite"; its Overview tab tracks deliverability across the account. [03:10, 03:14, 03:16, 03:22, 03:26] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 31]
-- claim (advice): Tim Yakubson says: Do not send cold email from your main domain: at 20 to 30 emails per inbox per day, a domain eventually gets flagged or blacklisted and mail lands in junk, promotions and spam, and if the main domain is flagged, mail to investors, friends, colleagues and existing customers lands in junk too. [04:07, 04:12, 04:22, 04:29, 04:32, 04:39, 04:48] [9ZgJyU9OCx0; Part 1: email deliverability, line 35]
-- claim (advice): Tim Yakubson says: Cold email signatures must have no links, attachments or images, or mail goes to spam. [09:06, 09:12, 09:16] [9ZgJyU9OCx0; Part 1: email deliverability, line 58]
-- claim (advice): Tim Yakubson says: To bulk edit signatures in Apollo, select all mailboxes, click Apply signature, then Add manually; the same bulk mailbox screen also sets sending limits and adds opt-out links. [09:26, 09:29, 09:30, 09:32, 09:34] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 59]
-- claim (advice): Tim Yakubson says: Disable open tracking on cold email, because it adds a pixel, which acts like a link or attachment and pushes mail toward promotions. [09:34, 09:38, 09:45, 09:50, 09:54] [9ZgJyU9OCx0; Part 1: email deliverability, line 61]
-- claim (advice): Tim Yakubson says: Send no more than 20 emails per day per mailbox. [10:12] [9ZgJyU9OCx0; Part 1: email deliverability, line 64]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Deliverability rule: a daily check for sharp drop-off on inboxes [00:27:50, 00:27:53] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
-- claim (advice): Alan D'Souza and Abhishek says: Only worry about major blacklists such as Spamhaus, not minor ones: a new email blacklist appears almost every other day, and email providers take very few blacklists into account. You know you are on a major blacklist because your bounce rate jumps to 90 percent. [00:17:13, 00:17:16, 00:17:20, 00:17:21, 00:17:25, 00:17:27, 00:17:33, 00:17:37, 00:17:38, 00:17:41] [EWSGECVxbCc; Position, line 15]
-- claim (explanation): Alan D'Souza and Abhishek says: Receiving-side inbox filters are AI too and learn which copy is irrelevant or overly personalised. [00:13:16, 00:13:17, 00:13:22] [EWSGECVxbCc; AI agents sending email, line 110]
-- claim (prediction): Alan D'Souza and Abhishek says: Over the next year inbox filters will get stronger. [00:15:05, 00:15:09] [EWSGECVxbCc; What comes next, line 119]
-- claim (explanation): Alan D'Souza and Abhishek says: SURBL is a minor blacklist that hits delivery to secure gateways such as Mimecast and Proofpoint; it targets patterns like main domain abc.com with sending domains such as try abc, get abc and abc hq. Its 4 signals are signal 1, similar domain names; signal 2, domains forwarding to the same location; signal 3, domains registered at the same or similar timestamps; and signal 4, domains registered at the same registrar, and when all 4 match they try to blacklist the domains and go after the practice. [00:15:37, 00:15:47, 00:15:51, 00:16:04, 00:16:08, 00:16:34, 00:16:35, 00:16:37, 00:16:39, 00:16:41, 00:16:43, 00:16:45, 00:16:48] [EWSGECVxbCc; Blacklists, line 124]
-- claim (explanation): Alan D'Souza and Abhishek says: Heatwave is a very recent blacklist that began in early September and aims at outbound practices by listing them. [00:16:56, 00:16:59, 00:17:01, 00:17:06, 00:17:08] [EWSGECVxbCc; Blacklists, line 135]
-- claim (opinion): Alan D'Souza and Abhishek says: With good practice, the right infrastructure and the right sequencer, there is nothing to worry about from blacklists. [00:17:45, 00:17:47, 00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Blacklists, line 140]
-- claim (explanation): Austin Schneider says: In 2024 Gmail and Yahoo brought in AI spam filters that spot mass campaign patterns, not only keywords, by looking at sender behaviour, engagement rates and campaign structure. Microsoft brought in the same kind of AI spam filtering in 2025. [00:29, 00:58] [h8u840Wm-BI; Why the old way stopped working, line 24]
-- claim (result): Austin Schneider says: Inbox placement for bulk senders fell 10 to 27 percent in Q1 2025 against Q1 2024. [00:58, 01:18] [h8u840Wm-BI; Why the old way stopped working, line 29]
-- claim (explanation): Austin Schneider says: Gmail and other providers now weigh engagement quality, not only sender reputation, and the engagement signals they measure are positive replies and clicks. [01:30] [h8u840Wm-BI; Why the old way stopped working, line 30]
-- claim (explanation): Austin Schneider says: Low engagement on cold emails hurts future deliverability. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 32]
-- claim (explanation): Austin Schneider says: Spray and pray cold email with only a personalized first line gets marked as spam and deleted, which costs reputation and deliverability and brings no replies. [01:49, 02:06] [h8u840Wm-BI; Why the old way stopped working, line 35]
-- claim (explanation): Jayden Leilua says: Landing in spam wipes out the value of the copy, list, targeting and offer. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 22]
-- claim (explanation): Jayden Leilua says: Subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
-- claim (advice): Jayden Leilua says: Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). Under about 80% inbox placement means the domain is probably burned; switch to batch B or buy new infrastructure. [00:14:30, 00:14:59] [hpp8e7NZsDY; Batch rotation and health checks, line 109]
-- claim (advice): Hoani Taylor says: Do not put the video in the first cold email, because it causes deliverability problems. [09:07, 09:34] [I8hLGFE2YNY; Position, line 20]
-- claim (explanation): Hoani Taylor says: Google and Microsoft dislike links sent to people never emailed before, because scams work by getting people to click links. [09:34] [I8hLGFE2YNY; First email or second email, line 101]
-- claim (result): Hoani Taylor says: A recent test of video in email one gave better results for only about six days, so Taylor says it is not worth it. [09:56] [I8hLGFE2YNY; First email or second email, line 103]
-- claim (advice): Remo Duzkale says: Send as plain text and turn off open tracking. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 157]
-- claim (method): Remo Duzkale says: Add custom sender-to-recipient provider rules, which he finds help keep his domains intact. The first campaign routes Google to Google and Google to Microsoft. The second routes Google to Google, Google to Microsoft, Microsoft to Microsoft, Microsoft to Google and Google to All. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 160]
-- claim (advice): Patrick Spychalski says: About 60% to 70% of companies the agency talks to have deliverability problems; fix deliverability before anything fancier. [44:47, 45:18] [3jIhI-joTMc; Deliverability, line 267]
-- claim (advice): Patrick Spychalski says: Split inboxes 50/50 between Google and Microsoft to use provider matching. [46:32] [3jIhI-joTMc; Deliverability, line 277]
-- claim (explanation): Aaron Shepherd says: The short email format helps keep emails out of spam. [01:39] [BUG4J-NFA9A; What the email should do, line 33]
-
 ## Market segmentation
 
 Sources: 12
@@ -1507,90 +1604,6 @@ Items:
 - claim (method): Tim Yakubson says: List everyone in the client's market who could be emailed, then segment them. [00:10:33] [JV1rc3lbUZ4; Day to day, line 62]
 - example: The example campaign targets executives at oil and gas energy companies, with leads grouped by region. The key hubs are the US, Canada, Norway, UK, Brazil and Australia, and the Middle East is excluded because of current events. [01:06, 02:24] [CdHBkAhQHNc; Step 2: campaign plan, line 39]
 - example: The demo targets UK custom cloud and software engineering consultancies, with a size sweet spot of 20 to 500 staff. The reasons are heavy reliance on referrals, nobody owning outbound or the pipeline number, founder-led selling and attention going to client delivery over sales. [04:23, 04:37] [rAnJtbvq6xo; The demo brief, line 44]
-
-## Offer creation
-
-Sources: 12
-
-Links:
-- is shaped by: Buying signals. Disruption in energy and manufacturing is the trigger for the offer. [CdHBkAhQHNc; Step 2: campaign plan, line 60]
-- link not explained: Closed-lost reactivation. [J4snZzT7HzY]
-- shapes: Cold email copy. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
-- shapes: Cold email copy. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
-- shapes: Cold email copy. A clear offer is needed before writing. [t2G1N1pS_dY; Position, line 14]
-- shapes: Cold email copy. The offer is entered into the script writer and decides what the emails say. [N_HAfuyMlpM; Step 3: email copy, line 99]
-- link not explained: Cold email copy. [hpp8e7NZsDY]
-- shapes: Cold email deliverability. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
-- shapes: Cold email results. A good email and video still fail if the offer is not unique, because there is no reason to reply. [BUG4J-NFA9A; The problem, line 64]
-- link not explained: Demand generation. [hpp8e7NZsDY]
-- comes before: Offer testing. The first offer rarely wins, so several are written and then tested. [xmaYkKmE0aM; Step 3: offer, line 64]
-- comes before: Offer testing. At least two offers are made, then run side by side. [xLgUmmygR2I; Step 4: offer, line 59]
-- link not explained: Offer testing. [t2G1N1pS_dY]
-- comes after: Pain research. The problems found are the input for the offer. [xmaYkKmE0aM; Step 3: offer, line 62]
-- comes after: Pain research. The problems found are the input for the offer. [xLgUmmygR2I; Step 4: offer, line 55]
-- comes after: Pain research. The pains are grouped first, then turned into an offer angle. [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
-- includes: Video in outreach. His front-end offer is a Loom showing the mechanism behind a client result. [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 317]
-- shapes: Video in outreach. The hand-recorded videos worked partly because the offer fitted the market. [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 41]
-
-Items:
-- claim (method): Jayden Leilua says: He uses four mechanisms in every offer but does not name them here. [08:12] [xmaYkKmE0aM; Step 3: offer, line 55]
-- example: Step 3: give the problems; get back an offer, ranked by cluster [09:07] [xmaYkKmE0aM; Step 3: offer, line 62]
-- claim (opinion): Jayden Leilua says: Claim: cold email copy is 80 percent offer. [10:34] [xmaYkKmE0aM; Step 4: copy, line 69]
-- example: Step 3: give the problems; get back pains ranked in clusters by how many people raise them [10:08] [xLgUmmygR2I; Step 4: offer, line 55]
-- claim (opinion): Jayden Leilua says: Claim: the offer is 80 to 90 percent of a cold email. [10:38, 12:22] [xLgUmmygR2I; Step 4: offer, line 57]
-- claim (result): Jayden Leilua says: Claim: a strong offer put in the prospect's exact pain books the call nine times out of ten. [10:50] [xLgUmmygR2I; Step 4: offer, line 58]
-- claim (advice): Jayden Leilua says: You need a clear offer first; he points to another video for that. [01:01, 01:17] [t2G1N1pS_dY; Position, line 14]
-- claim (advice): Jayden Leilua says: Rule: pick the pain your offer fixes, not the most intense one; Claude advised the second pain for someone selling booked meetings. [06:23, 06:36] [t2G1N1pS_dY; Step 2: choose the problem, line 29]
-- claim (method): Jayden Leilua says: A third prompt groups the pains with evidence and the outcome people want. [06:59, 08:12] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 33]
-- example: Example: not knowing if they charge enough; the wanted outcome is knowing their numbers so each job makes money. [08:10, 08:15] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 35]
-- example: Example: stuck in the field, so calls and cash slip away; this is the one he picks. [08:25, 08:30] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 36]
-- claim (method): Christian Bonnier, Daniel says: Daniel's front-end offer is a strategy document with four video ideas and scripts, which he says his agency makes well with AI [07:23, 07:27, 07:29, 07:44, 07:46] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 101]
-- claim (advice): Christian Bonnier, Daniel says: A speaker has heard from experienced cold emailers that a strong guarantee helps [08:20, 08:21, 08:22] [N_HAfuyMlpM; Step 3: email copy, line 109]
-- claim (product): Christian Bonnier, Daniel says: Daniel says his agency can guarantee at least five booked calls a month [08:30, 08:32, 08:34] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Step 3: email copy, line 110]
-- claim (advice): Christian Bonnier, Daniel says: Christian says to use the five booked calls guarantee in the emails [08:35] [N_HAfuyMlpM; Step 3: email copy, line 111]
-- claim (advice): Austin Schneider says: The cold email must solve a problem and get a yes, since engagement drives deliverability. The offer must be worth something to the recipient and solve the prospect's problem with a real action. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 115]
-- claim (advice): Austin Schneider says: Give away the first step of your service in the cold email, if it fits; he gives away free something he usually does for clients. Examples: an SEO agency offers to optimize the prospect's Google profile for free, a cold email company sends 100 leads and a sample email sequence, or email templates. [08:18, 08:41, 12:13] [h8u840Wm-BI; The offer, line 117]
-- claim (opinion): Austin Schneider says: Finding a free offer takes some creativity. [08:41] [h8u840Wm-BI; The offer, line 122]
-- claim (opinion): Austin Schneider says: Asking for a call or sending a Loom video is not a valuable offer in 2026. [08:41] [h8u840Wm-BI; The offer, line 123]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The offer was a standalone product with no migration, a couple of API calls and pricing built as a win for both sides. [00:28:39] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 113]
-- claim (explanation): Jayden Leilua says: An offer has six parts, and one weak part makes the whole offer leak. [00:37:59] [hpp8e7NZsDY; Part 4: the offer, line 207]
-- claim (advice): Jayden Leilua says: A service description is not an offer; an offer is what the buyer gets. Weak: 'we run a lead gen agency'. Strong: 10 to 15 qualified discovery calls in your calendar each month. If you cannot state the buyer's result apart from your method, there is no offer yet. Sell the beach holiday, not the flight and airport security: sell the result, not the process such as sending thousands of emails. [00:38:28, 00:38:58, 00:39:27, 00:41:53] [hpp8e7NZsDY; Part 4: the offer, line 208]
-- claim (advice): Jayden Leilua says: Every offer must answer four questions: outcome, what the buyer ends up with, a change of state, not a deliverable; mechanism, why your approach works where others fail; risk reversal, what happens if it fails, which must sit inside the offer, above all for cold traffic; and payment shape: one-time, setup fee, retainer, performance or hybrid. Missing or vague answers make the offer leak. [00:39:27, 00:39:56, 00:40:25] [hpp8e7NZsDY; Four questions every offer must answer, line 215]
-- claim (explanation): Jayden Leilua says: A skeptical buyer checks three things: the claim, the guarantee and the evidence. [00:40:25] [hpp8e7NZsDY; Four questions every offer must answer, line 221]
-- claim (opinion): Jayden Leilua says: Evidence always beats a guarantee; a niche case study builds more trust than a money-back promise. Both together make the offer strong. [00:40:25, 00:40:55] [hpp8e7NZsDY; Four questions every offer must answer, line 222]
-- claim (explanation): Jayden Leilua says: Buyers judge the change an offer promises against their current pain. [00:41:24] [hpp8e7NZsDY; Four questions every offer must answer, line 225]
-- claim (method): Jayden Leilua says: Keep adding 'so that' to a deliverable until you reach the end value, and never stop at a step the buyer sees as a middle step. Example: standard onboarding, so clients reach value faster, so 90-day churn drops, so contract length changes (he says 'decreases'). Example he calls weak: thousands of emails a day, so more prospects, so booked calls, so more revenue. [00:41:53, 00:42:22, 00:42:51] [hpp8e7NZsDY; The "so that" ladder, line 229]
-- claim (method): Jayden Leilua says: Every offer he builds uses Alex Hormozi's value equation: value = (dream outcome × perceived likelihood) ÷ (time delay × effort and sacrifice). Lead gen example: dream outcome, more leads; perceived likelihood, lead gen agencies feel generic; time delay, about three months to see impact; effort and sacrifice, little to none, since the client only takes sales calls. [00:44:48, 00:45:17] [hpp8e7NZsDY; Value equation (Alex Hormozi), line 245]
-- claim (opinion): Jayden Leilua says: The dream outcome is rarely the problem with an offer; perceived likelihood is, nine times in ten. [00:45:47] [hpp8e7NZsDY; Value equation (Alex Hormozi), line 254]
-- claim (advice): Jayden Leilua says: Raise perceived likelihood with case studies and social proof; a money-back guarantee also raises it. [00:45:47, 00:46:16] [hpp8e7NZsDY; Value equation (Alex Hormozi), line 255]
-- claim (advice): Jayden Leilua says: Write a conditional guarantee by naming the measurable outcome, such as 10 to 15 qualified calls; the timeline, such as each month; the consequence precisely, such as money back or working free; and what the buyer must provide, where the less, the more they want it, because owners lack time but have money and will trade money for time. Example: 10 to 15 qualified calls a month or the work is redone free. [00:41:24, 00:46:16, 00:46:45, 00:47:14] [hpp8e7NZsDY; Four questions every offer must answer, line 224]
-- claim (advice): Jayden Leilua says: The front-end offer for cold traffic is a free fix for a small part of the big problem. Instead of a free guide on the topic, offer a free audit of their situation, such as website load speed; instead of a recorded webinar, a free live strategy session; instead of a checklist PDF, often AI-made now, a free work sample on their own asset, such as five booked calls; instead of a generic free consultation, a free diagnostic with written findings. Its value comes from it costing you real time or resources, because cold prospects lack trust, so giving real effort earns it. [00:47:14, 00:47:44, 00:48:13, 00:48:42] [hpp8e7NZsDY; Front-end offers for cold traffic, line 266]
-- example: Weak offer: 'we help companies grow their pipeline'. Strong offer: 50 meetings guaranteed in 30 days, or you do not pay. [00:48:42, 00:49:11] [hpp8e7NZsDY; Front-end offers for cold traffic, line 277]
-- claim (opinion): Jayden Leilua says: An offer that needs more than one sentence is not an offer. [00:49:40] [hpp8e7NZsDY; Outreach message structure, line 287]
-- claim (method): Jayden Leilua says: Seven-axis offer scorecard: (1) packaging: strong names a specific person, problem and mechanism, weak is generic; (2) economic margin: strong has a downstream advantage, weak is squeezed into commodity pricing; (3) scalability: strong gets cheaper to deliver as volume grows, weak costs the same each time; (4) market power: strong can raise price without interest falling; (5) mechanism strength: strong explains why others failed and why you differ; (6) proof volume: strong is a deep stack of case studies from similar buyers, weak is thin; (7) guarantee: strong is a conditional result strong enough to believe, weak is weak. [00:50:37, 00:51:06, 00:51:35] [hpp8e7NZsDY; Seven-axis scorecard, line 293]
-- claim (advice): Jayden Leilua says: Make one offer for one avatar, because proof stacks: five staffing case studies sell to staffing firms, while a staffing case study shown to an M&A advisory firm raises 'will this work in my industry'. [00:51:06, 00:51:35] [hpp8e7NZsDY; Seven-axis scorecard, line 301]
-- claim (advice): Jayden Leilua says: Your lowest scorecard score is what is costing sales now; fix it first. [00:51:35] [hpp8e7NZsDY; Seven-axis scorecard, line 303]
-- claim (opinion): Jayden Leilua says: An offer is half the machine; the other half puts it before the right people. [00:52:04] [hpp8e7NZsDY; Seven-axis scorecard, line 304]
-- claim (method): Jayden Leilua says: Velocityflow builds the front-end offer with a custom GPT based on Hormozi's value equation, called $100M Offers. Example prompt: a front-end offer for a done-for-you cold email agency; then answer its questions. [00:54:08, 00:54:32] [hpp8e7NZsDY; Part 5: one Loom video instead of personalized ones, line 315]
-- claim (advice): Jayden Leilua says: Offer a 'complimentary audit' call; he avoids 'free audit' because it adds sales friction. [00:59:16] [hpp8e7NZsDY; His example script, line 341]
-- example: Example venue offer: help venues win more weekday events, especially corporate bookings, with payment only if bookings are delivered. The proof was that venues typically see three to five extra bookings a month, and the close asked whether they were open to a short chat. [02:41] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 37]
-- claim (explanation): Hoani Taylor says: The hand-recorded video outreach to venues worked partly because the offer fitted the market. [02:41] [I8hLGFE2YNY; Where they started: hand-recorded Looms, line 41]
-- claim (advice): Remo Duzkale says: Campaign ideas should come from what is moving the market. He finds them through creative and emotional thinking. [05:08] [CdHBkAhQHNc; Position, line 19]
-- example: He will run outbound to these leads through "deal flow demand" and tells Claude the angle is that of a commodity buyer. [01:34] Sells: Remo Duzkale's outbound and deal flow business (own-offer). [CdHBkAhQHNc; Step 2: campaign plan, line 44]
-- example: The trigger for the offer is disruption in energy and manufacturing. [03:23] [CdHBkAhQHNc; Step 2: campaign plan, line 60]
-- claim (result): Patrick Spychalski says: The offer made in exchange for a call has driven the biggest response-rate changes. [47:24] [3jIhI-joTMc; Iteration and failure causes, line 284]
-- claim (explanation): Aaron Shepherd says: A good email and VSL still fail if the offer is not unique, because there is no reason to reply. The top silent campaign killer is the prospect thinking they already have it covered or have seen it many times. [04:08] [BUG4J-NFA9A; The problem, line 64]
-- claim (advice): Aaron Shepherd says: Do not fix a familiar offer with bigger claims, better guarantees and bigger promised results, which sound like everyone else. Offer something so specific and different that prospects stop to think before dismissing it. [04:35] [BUG4J-NFA9A; The problem, line 66]
-- example: E-commerce brands already run ads and email, so pitching them ads or email is nearly hopeless. A mechanism they have never seen gets past objections before they are raised. [04:54] [BUG4J-NFA9A; The problem, line 68]
-- example: For his own business, he offers a list of the prospect's ideal-fit customers with light personalisation, for example telling George (name not checked) he built a list of 70 e-commerce and consumer brands wanting influencer marketing and follower growth, and asking to share it. It works because it very briefly offers something they obviously value. [05:13, 05:42] [BUG4J-NFA9A; Offer 1: lead list (run for his own business), line 72]
-- claim (advice): Aaron Shepherd says: Get interest in the lead magnet first, then work toward the call. You can hand it over up front if very confident in it, but in most cases he would require a call, and use that call to customise the deliverable further so the call is worthwhile. [05:42, 06:11] [BUG4J-NFA9A; Offer 1: lead list (run for his own business), line 75]
-- claim (advice): Aaron Shepherd says: Instead of a lead magnet, you can deliver the opening piece of your service free, which works because people would pay a lot for it. For example, a client offered one free YouTube video, handling every part of it and launching it, for a few minutes of the prospect's time. [06:11, 06:36] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 81]
-- claim (explanation): Aaron Shepherd says: A free first part of the service shows authority and skill, eases the suspicion that you are a scammer, and gets the prospect into your ecosystem, where you can upsell. [06:36] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 85]
-- claim (result): Aaron Shepherd says: People who take a front-end offer usually move to the full offer far more often than people who jump straight in and kick tyres. [06:36] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 88]
-- claim (advice): Aaron Shepherd says: You can set many eligibility requirements for the free offer, sending the offer message to every prospect but giving the free thing only to top-tier fits. [06:36, 07:05] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 89]
-- example: The demo campaign sells Prospectology's done-for-you B2B outbound service, covering list building, enrichment, copy and automated multi-channel sending. [03:25, 03:54] Sells: Prospectology (own-offer). [rAnJtbvq6xo; The demo brief, line 41]
-- example: The demo's lead proof is the one id (name not checked) case study, with 85 qualified leads in four months and booked calls with OpenAI, Bending Spoons, MoonPay and Betfred. [03:54] Sells: Prospectology (own-offer). [rAnJtbvq6xo; The demo brief, line 42]
-- claim (method): Michael Kyriakides says: In the hand-raising method, offer something of value and ask if they want to see it, such as a white paper or a seven-step process behind booking 20 calls in a month. Pairing this with a cold or warm call raises conversions. [16:40, 17:09] [rAnJtbvq6xo; Step 9: write the copy, line 148]
 
 ## Account scoring
 
@@ -2510,6 +2523,51 @@ Items:
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Disagrees that early and growth stage companies will drive hiring, hearing that institutional investors push them to use AI and not hire. [41:46, 42:09] [eIO90LOus90; Chart: layoffs (Asad), line 203]
 - example: One top AI company at $150 million ARR has 30 salespeople, where it once would have had 60 to 90, and still has open sales roles it cannot fill fast enough. [42:09, 42:35] [eIO90LOus90; Chart: layoffs (Asad), line 205]
 
+## Reply handling
+
+Sources: 6
+Also called: booking calls from replies
+
+Links:
+- link not explained: Campaign monitoring. [DoPx2vGYkoA]
+- is done with: Cold calling. He calls repliers within five minutes using the number in their signature. [hpp8e7NZsDY; Part 7: replies, booking and objections, line 419]
+- shapes: Cold email results. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
+- shapes: Cold email results. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
+- shapes: Personalization. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
+- link not explained: Video in outreach. [hpp8e7NZsDY]
+- is done with: Workflow automation. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17] [xmaYkKmE0aM; Step 5: replies, line 82]
+- claim (method): Jayden Leilua says: Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53] [xmaYkKmE0aM; Step 5: replies, line 83]
+- example: Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41] [xmaYkKmE0aM; Step 5: replies, line 84]
+- claim (result): Jayden Leilua says: Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58] [xmaYkKmE0aM; Step 5: replies, line 85]
+- claim (explanation): Jayden Leilua says: Reason: a prospect who just replied is still in their inbox. [15:12] [xmaYkKmE0aM; Step 5: replies, line 86]
+- tool: Christian says replies arrive in the ListKit master inbox [11:00, 11:02] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 140]
+- tool: The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11] [N_HAfuyMlpM; Replies, line 141]
+- tool: Replies can be forwarded to the main inbox [11:12, 11:14] [N_HAfuyMlpM; Replies, line 143]
+- claim (advice): Christian Bonnier, Daniel says: Christian advises replying from inside the master inbox, as it is easier [11:14, 11:16, 11:17] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 144]
+- tool: Replies sent from the master inbox can include links, pictures and Loom videos [11:17, 11:19] [N_HAfuyMlpM; Replies, line 145]
+- claim (advice): Christian Bonnier, Daniel says: Christian strongly advises adding a thumbnail of the Loom video in replies [11:21] [N_HAfuyMlpM; Replies, line 146]
+- claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
+- tool: Replies land in Instantly's Unibox, where they can be answered and leads organized (name not checked). [14:06, 14:16] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 152]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Running dozens of inboxes and LinkedIn accounts makes conversations hard to track; the fix is that all conversations sit in one place (feature name not given), and from there you decide whether to reply. [00:09:49] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 111]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Marking positive replies tells the AI what works. [00:09:49] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 113]
+- claim (method): Jayden Leilua says: He uses the ACA framework, learned as an appointment setter from his mentor, on every interested reply, though he says it is optional: acknowledge, give context, ask a question. 'How much do you charge?': great question; it depends on how big and fast they want to scale; open to a quick chat this week? Wants a call now: awesome; offer times. 'Worked with my niche?': great question; worked with someone in their niche with a similar model; can I send it? [01:14:39, 01:15:09, 01:15:32, 01:15:49] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 403]
+- example: Objection 'I don't think this will work for me': that's fair; tie it to the front-end offer, such as paying only for booked meetings; ask if they are open to seeing if it works for them, with a PS carrying the risk reversal. [01:18:05, 01:18:28, 01:18:57] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 411]
+- claim (advice): Jayden Leilua says: To book, offer two times, such as Wednesday 2 p.m. or Thursday 3 p.m. EST, then the calendar link as a backup; if they pick a time, you book it and send the invite. People are lazy and sending only a link fails: about 50% never book from a bare calendar link, even after saying yes. [01:15:49, 01:16:18, 01:16:47, 01:17:16] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 414]
+- claim (advice): Jayden Leilua says: Handle every interested reply within 15 to 30 minutes. [01:18:05] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 418]
+- claim (advice): Jayden Leilua says: Call within five minutes using the number in their signature; it is a warm call since they replied. On the call, mention their reply, pitch and book, because owners check email briefly and walk away. [01:17:23, 01:17:52, 01:18:05] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 419]
+- claim (opinion): Jayden Leilua says: Objections are hard to handle over email; the phone is easier. [01:17:23, 01:18:57] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 422]
+- claim (result): Jayden Leilua says: He says he rarely gets objections. [01:18:57] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 423]
+- claim (advice): Hoani Taylor says: When a lead replies you can call, reply from the inbox or let AI automation handle it. Calling is best, because selling needs rapport and trust, which are built on a phone call. [09:03, 09:54, 10:22] [HTAf1pWvUcY; When someone replies, line 100]
+- claim (advice): Hoani Taylor says: On the call, sound like the lead and use jargon that makes sense to them. Chat, laugh and find common ground, such as both being business owners. [09:27] [HTAf1pWvUcY; When someone replies, line 103]
+- claim (advice): Hoani Taylor says: Persuade the lead that you have something of value on a discovery call, asking questions and building rapport instead of pitching at once. [09:27, 09:54] [HTAf1pWvUcY; When someone replies, line 106]
+- claim (advice): Hoani Taylor says: For a high-ticket product, follow the call with a video call. [09:54] [HTAf1pWvUcY; When someone replies, line 110]
+- tool: The second option for replies is to handle them by text in Sendivo's master inbox. [09:54] Sells: Sendivo (partner). [HTAf1pWvUcY; When someone replies, line 111]
+- tool: Sendivo's new AI automation replies to leads, can qualify them and books meetings into your calendar while you run the outbound. He has not used the AI feature. [09:54, 10:22] Sells: Sendivo (partner). [HTAf1pWvUcY; When someone replies, line 112]
+- claim (advice): Hoani Taylor says: They tried what was apparently manual reply handling and found it very hard because of the reply volume. If it gets too messy, try Sendivo's built-in AI with the goal of booking meetings. [10:22] Sells: Sendivo (partner). [HTAf1pWvUcY; When someone replies, line 114]
+
 ## Sales intelligence platforms
 
 Sources: 6
@@ -2690,44 +2748,6 @@ Items:
 - claim (advice): Crissy and Charlie says: The reasoning agent belongs on top of all the inputs to make sense of them. In a client example, Actively AI (name not checked) reasons over the inputs, picks which accounts go to sales and when, gives the rep context for prospecting the account and writes the rep's emails. [22:53] [vguSh8vN00Y; Enrichment and agents, line 130]
 - claim (advice): Crissy and Charlie says: Data and enrichment run by automation, while the agent reasons and serves results to the rep. It could act like an SDR who researches and strategises with the rep, as in weekly target account calls. [23:22, 23:48] [vguSh8vN00Y; Enrichment and agents, line 134]
 
-## Reply handling
-
-Sources: 5
-Also called: booking calls from replies
-
-Links:
-- link not explained: Campaign monitoring. [DoPx2vGYkoA]
-- is done with: Cold calling. He calls repliers within five minutes using the number in their signature. [hpp8e7NZsDY; Part 7: replies, booking and objections, line 419]
-- shapes: Cold email results. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
-- shapes: Cold email results. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
-- shapes: Personalization. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
-- link not explained: Video in outreach. [hpp8e7NZsDY]
-- is done with: Workflow automation. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17] [xmaYkKmE0aM; Step 5: replies, line 82]
-- claim (method): Jayden Leilua says: Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53] [xmaYkKmE0aM; Step 5: replies, line 83]
-- example: Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41] [xmaYkKmE0aM; Step 5: replies, line 84]
-- claim (result): Jayden Leilua says: Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58] [xmaYkKmE0aM; Step 5: replies, line 85]
-- claim (explanation): Jayden Leilua says: Reason: a prospect who just replied is still in their inbox. [15:12] [xmaYkKmE0aM; Step 5: replies, line 86]
-- tool: Christian says replies arrive in the ListKit master inbox [11:00, 11:02] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 140]
-- tool: The master inbox filters replies as interested, not interested and out of office, and choosing the interested filter shows all positive replies [11:04, 11:06, 11:08, 11:11] [N_HAfuyMlpM; Replies, line 141]
-- tool: Replies can be forwarded to the main inbox [11:12, 11:14] [N_HAfuyMlpM; Replies, line 143]
-- claim (advice): Christian Bonnier, Daniel says: Christian advises replying from inside the master inbox, as it is easier [11:14, 11:16, 11:17] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 144]
-- tool: Replies sent from the master inbox can include links, pictures and Loom videos [11:17, 11:19] [N_HAfuyMlpM; Replies, line 145]
-- claim (advice): Christian Bonnier, Daniel says: Christian strongly advises adding a thumbnail of the Loom video in replies [11:21] [N_HAfuyMlpM; Replies, line 146]
-- claim (product): Christian Bonnier, Daniel says: Christian says everything up to a booked call happens inside ListKit [11:23, 11:24, 11:25] Sells: ListKit (own-offer). [N_HAfuyMlpM; Replies, line 147]
-- tool: Replies land in Instantly's Unibox, where they can be answered and leads organized (name not checked). [14:06, 14:16] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 152]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Running dozens of inboxes and LinkedIn accounts makes conversations hard to track; the fix is that all conversations sit in one place (feature name not given), and from there you decide whether to reply. [00:09:49] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 111]
-- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Marking positive replies tells the AI what works. [00:09:49] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 113]
-- claim (method): Jayden Leilua says: He uses the ACA framework, learned as an appointment setter from his mentor, on every interested reply, though he says it is optional: acknowledge, give context, ask a question. 'How much do you charge?': great question; it depends on how big and fast they want to scale; open to a quick chat this week? Wants a call now: awesome; offer times. 'Worked with my niche?': great question; worked with someone in their niche with a similar model; can I send it? [01:14:39, 01:15:09, 01:15:32, 01:15:49] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 403]
-- example: Objection 'I don't think this will work for me': that's fair; tie it to the front-end offer, such as paying only for booked meetings; ask if they are open to seeing if it works for them, with a PS carrying the risk reversal. [01:18:05, 01:18:28, 01:18:57] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 411]
-- claim (advice): Jayden Leilua says: To book, offer two times, such as Wednesday 2 p.m. or Thursday 3 p.m. EST, then the calendar link as a backup; if they pick a time, you book it and send the invite. People are lazy and sending only a link fails: about 50% never book from a bare calendar link, even after saying yes. [01:15:49, 01:16:18, 01:16:47, 01:17:16] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 414]
-- claim (advice): Jayden Leilua says: Handle every interested reply within 15 to 30 minutes. [01:18:05] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 418]
-- claim (advice): Jayden Leilua says: Call within five minutes using the number in their signature; it is a warm call since they replied. On the call, mention their reply, pitch and book, because owners check email briefly and walk away. [01:17:23, 01:17:52, 01:18:05] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 419]
-- claim (opinion): Jayden Leilua says: Objections are hard to handle over email; the phone is easier. [01:17:23, 01:18:57] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 422]
-- claim (result): Jayden Leilua says: He says he rarely gets objections. [01:18:57] [hpp8e7NZsDY; Part 7: replies, booking and objections, line 423]
-
 ## Service business models
 
 Sources: 5
@@ -2810,6 +2830,48 @@ Items:
 - claim (method): Taylor Haren says: Friday Analytics tracks everything and sends a report every Friday, hence the name [12:37] [Vo9VUnzYqpw; Tool 5: Friday Analytics, line 125]
 - claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The same conversation view shows results, so you can iterate and add more contacts. [00:10:12] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 115]
 - claim (method): Remo Duzkale says: The back end can be watched under production runs, shown on screen. The runs were not showing at recording time, which he puts down to probable deployment. [15:33, 16:02] [CdHBkAhQHNc; Result, line 180]
+
+## Contact data quality
+
+Sources: 4
+Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment, landline removal, phone number verification
+
+Links:
+- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
+
+Items:
+- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
+- claim (opinion): Patrick Spychalski says: CRM hygiene and enrichment is arguably the most important use case. It is a major problem for mid-market and enterprise, and growing startups will hit it too, as years of old rules, hierarchy problems and stale data pile up. [01:03:38, 01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 367]
+- claim (advice): Patrick Spychalski says: A one-time CRM cleanup goes stale within a year, while a continuously updating system can solve this for good. [01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 370]
+- claim (explanation): Patrick Spychalski says: CRM data problems are stale (found years ago, e.g. 2015, probably wrong now), incorrect (entry errors or wrong provider data such as industry or revenue from ZoomInfo or Apollo), empty (missing email, headcount or location) and unstructured (mixed formats, such as headcount with and without a year, which hinders analysis). [01:04:00, 01:04:30, 01:04:59, 01:05:29] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 375]
+- claim (advice): Patrick Spychalski says: CRM enrichment is simple in theory but hard in CRMs with millions of records, such as at multi-billion-dollar firms, and fragile around hierarchy, deduplication, parent-child rules and workflow errors. Start by importing a low-stakes list into a tool like Clay. [01:05:29, 01:05:56, 01:06:24] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 380]
+- claim (advice): Patrick Spychalski says: Normalize data first so variants such as "fintech" and "financial technology" are not flagged as different. An agent comparison can treat them as the same; rigid matching causes false updates. [01:07:18, 01:07:46] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 383]
+- claim (product): Patrick Spychalski says: A well set up Clay flow keeps enriching new records from imported list views and only needs changes if the enrichment data changes in a major way. [01:08:09, 01:08:37] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 390]
+- claim (method): Michael Kyriakides says: Claude Code merges fields, fixes scraped personal names such as ones written fully in capitals, and cleans company names before they are used in copy. [10:44, 11:13] [rAnJtbvq6xo; Step 5: pick people and clean data, line 94]
+- tool: Exa gives a quick check through LinkedIn that the person still works at the company. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 106]
+- tool: A tool heard as "landline remover" (name not checked) can be used to clean landlines out of a list. [06:36] [HTAf1pWvUcY; Cleaning the data, line 84]
+- claim (advice): Hoani Taylor says: For now, send to the whole list, including Google Maps lists as they are, and accept that some texts hit landlines: Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. With unlimited or free data, adding numbers to double volume is cheaper than paying to verify and halving the list; at his goal of around 10,000 texts a day, and some days 30,000, validation would cost about $70 a day. [05:10, 05:39, 06:36, 07:07, 07:37] [HTAf1pWvUcY; Phone number data, line 72]
+- claim (advice): Hoani Taylor says: He has not seen texting unverified lists cause problems, but if many failures start causing issues, verification may be worth adding. [07:07, 07:37] [HTAf1pWvUcY; Cleaning the data, line 89]
 
 ## CRM and pipeline management
 
@@ -2963,45 +3025,6 @@ Items:
 - claim (opinion): Jayden Leilua says: Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 18]
 - claim (opinion): Jayden Leilua says: Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 11]
 - claim (opinion): Alan D'Souza and Abhishek says: Email has delivered the best outcomes for the longest time, and he has never seen a channel beat it at scale. [00:14:43, 00:14:55, 00:15:01] [EWSGECVxbCc; What comes next, line 118]
-
-## Contact data quality
-
-Sources: 3
-Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment
-
-Links:
-- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
-- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
-
-Items:
-- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
-- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
-- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
-- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
-- claim (opinion): Patrick Spychalski says: CRM hygiene and enrichment is arguably the most important use case. It is a major problem for mid-market and enterprise, and growing startups will hit it too, as years of old rules, hierarchy problems and stale data pile up. [01:03:38, 01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 367]
-- claim (advice): Patrick Spychalski says: A one-time CRM cleanup goes stale within a year, while a continuously updating system can solve this for good. [01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 370]
-- claim (explanation): Patrick Spychalski says: CRM data problems are stale (found years ago, e.g. 2015, probably wrong now), incorrect (entry errors or wrong provider data such as industry or revenue from ZoomInfo or Apollo), empty (missing email, headcount or location) and unstructured (mixed formats, such as headcount with and without a year, which hinders analysis). [01:04:00, 01:04:30, 01:04:59, 01:05:29] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 375]
-- claim (advice): Patrick Spychalski says: CRM enrichment is simple in theory but hard in CRMs with millions of records, such as at multi-billion-dollar firms, and fragile around hierarchy, deduplication, parent-child rules and workflow errors. Start by importing a low-stakes list into a tool like Clay. [01:05:29, 01:05:56, 01:06:24] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 380]
-- claim (advice): Patrick Spychalski says: Normalize data first so variants such as "fintech" and "financial technology" are not flagged as different. An agent comparison can treat them as the same; rigid matching causes false updates. [01:07:18, 01:07:46] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 383]
-- claim (product): Patrick Spychalski says: A well set up Clay flow keeps enriching new records from imported list views and only needs changes if the enrichment data changes in a major way. [01:08:09, 01:08:37] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 390]
-- claim (method): Michael Kyriakides says: Claude Code merges fields, fixes scraped personal names such as ones written fully in capitals, and cleans company names before they are used in copy. [10:44, 11:13] [rAnJtbvq6xo; Step 5: pick people and clean data, line 94]
-- tool: Exa gives a quick check through LinkedIn that the person still works at the company. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 106]
 
 ## Follow-up strategy
 
@@ -3516,6 +3539,35 @@ Also called: 10x marketer, 10x seller, AI for business work, coding harnesses
 - claim (explanation): Mike Molinet (guest), Sophie (host) says: Business work has an equivalent of software factories, with a different shape. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 86]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Meeting users in their channels could help close the 10x seller and marketer gap. [00:16:58, 00:17:25] [SIXvzGXWwPk; Meeting business users where they are, line 150]
 
+## Cold SMS outreach
+
+Sources: 1
+Also called: SMS outbound, cold texting, text message outreach
+
+Links:
+- is set against: Cold email deliverability. Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked. [HTAf1pWvUcY; Phone number data, line 72]
+- is shaped by: List building. Reply rate depends mostly on list quality and the offer. [HTAf1pWvUcY; Results to expect, line 38]
+- is shaped by: Offer creation. Reply rate depends mostly on list quality and the offer. [HTAf1pWvUcY; Results to expect, line 38]
+- is shaped by: Outreach legal rules. Possible legal risk must be investigated before starting cold SMS. [HTAf1pWvUcY; Key learnings, line 122]
+
+Items:
+- claim (opinion): Hoani Taylor says: Cold SMS is among the most underused B2B outreach channels. [00:00] [HTAf1pWvUcY; Position, line 11]
+- claim (opinion): Hoani Taylor says: Common failures with cold SMS are not using the channel at all, using it the wrong way, running into technical trouble, getting accounts blocked or banned, and getting too few replies. [00:00] [HTAf1pWvUcY; Position, line 12]
+- claim (method): Hoani Taylor says: The aim of his cold SMS method is the simplest way to get hundreds or thousands of leads. [00:00] [HTAf1pWvUcY; Position, line 17]
+- claim (result): Hoani Taylor says: Over three weeks through Sendivo he sent almost 200,000 messages with about 48.7% delivered, an "update rate" (likely opt-out rate, not checked) of about 0.13% that he calls healthy, and a 2.12% response rate that he says seems low. Delivery is low because the numbers come from Google Maps and many are landlines, which fail. [00:52, 05:10] [HTAf1pWvUcY; Results to expect, line 28]
+- claim (result): Hoani Taylor says: A typical cold SMS reply rate is 4 to 10% of delivered messages, based on his experience and talks with others in the field. [01:22] [HTAf1pWvUcY; Results to expect, line 37]
+- claim (explanation): Hoani Taylor says: Cold SMS reply rate depends mostly on list quality and the offer. A good list means numbers whose owners actually use text messages, and a list full of people who text should keep you near the 10% end. [01:22, 01:53] [HTAf1pWvUcY; Results to expect, line 38]
+- claim (method): Hoani Taylor says: For B2B, he has texted business owners when he believes there is something valuable for them. [01:53] [HTAf1pWvUcY; Who it is for, line 44]
+- example: B2C pattern: get data, text people about services such as roofing, pool cleaning or tree trimming, then sell the leads to companies. For example, text every number in an area code offering a free tree-trimming quote and sell the leads to tree companies. [02:22, 02:43] [HTAf1pWvUcY; Who it is for, line 47]
+- claim (advice): Hoani Taylor says: He has never done B2C outreach but knows others who do it through Sendivo, and suggests asking Sendivo to connect you with someone who does. [01:53, 02:22, 02:43] Sells: Sendivo (partner). [HTAf1pWvUcY; Who it is for, line 45]
+- claim (advice): Hoani Taylor says: Do not try to sell in the text; aim to start a conversation. Cold SMS is probably the lowest-trust form of cold outbound, and prospects are very unlikely to buy from a cold sender without a call. [03:13, 09:03] [HTAf1pWvUcY; Offers, line 54]
+- claim (opinion): Hoani Taylor says: An advantage of SMS is that moving from a text to a phone call is very easy, by asking whether you may ring them. [03:13, 03:42] [HTAf1pWvUcY; Offers, line 57]
+- claim (explanation): Hoani Taylor says: Notifications make a text far more likely than an email to be read on arrival. [03:42] [HTAf1pWvUcY; Offers, line 58]
+- claim (product): Hoani Taylor says: He paid Sendivo to set up the phone numbers, the companies they sit under, the carriers and the campaigns, and did no setup work himself. Standard setup took about a week and cost about $7; fast-tracked setup, which he thinks is overnight, costs a couple of hundred dollars. [07:37, 08:04] Sells: Sendivo (partner). [HTAf1pWvUcY; Account setup, line 94]
+- claim (opinion): Hoani Taylor says: Cold SMS is far easier to set up and run than cold email, which he calls the massive upside. It is also much cheaper and gets far more leads, more easily. [10:52] [HTAf1pWvUcY; Key learnings, line 119]
+- claim (advice): Hoani Taylor says: Talk to Sendivo, judge whether it suits you and weigh your own risk tolerance. [11:19] Sells: Sendivo (partner). [HTAf1pWvUcY; Key learnings, line 123]
+- claim (advice): Hoani Taylor says: He suggests asking Jimmy or TJ (names not checked) your technical and legal questions about cold SMS, and calls them very knowledgeable on the subject. [08:33] [HTAf1pWvUcY; Side topics, line 128]
+
 ## Creator and content research
 
 Sources: 1
@@ -3707,6 +3759,18 @@ Items:
 - claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Know what you are looking for in your metrics and why. [00:47:45] [F1U-YNM3zoA; Poll: correctness or freshness, line 178]
 - claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: You cannot manage what you do not measure. [00:53:12] [F1U-YNM3zoA; Converting: soft skills, line 192]
 - claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Teams without an automated record workflow are invited to contact Upcell. [00:16:24] Sells: Upcell (own-offer). [F1U-YNM3zoA; Side topics, line 199]
+
+## Outreach legal rules
+
+Sources: 1
+Also called: 10DLC, TCPA, carrier rules, texting consent
+
+Links:
+- shapes: Cold SMS outreach. Possible legal risk must be investigated before starting cold SMS. [HTAf1pWvUcY; Key learnings, line 122]
+
+Items:
+- claim (advice): Hoani Taylor says: Cold SMS carries possible legal risk, so investigate it before starting: know the rules where you operate, get consent where the law requires it and ask a lawyer when in doubt. The video is for education and is not legal advice. [00:24, 10:52] [HTAf1pWvUcY; Legal caution, line 20]
+- claim (explanation): Hoani Taylor says: In the US, cold texting is regulated by the TCPA, 10DLC and carrier rules, and what you may do varies with your circumstances and state. [00:24] [HTAf1pWvUcY; Legal caution, line 21]
 
 ## Paid advertising
 
@@ -3926,6 +3990,7 @@ Items:
 - DtiKujg-gfc: Grok Bot for GTM with Krista Letz (Ent GTM, SpaceXAI) and Eric Nowoslawski (Founder, GrowthEngineX), Brendan Short (host), Krista Letz, Eric Nowoslawski. https://www.youtube.com/watch?v=DtiKujg-gfc
 - EWSGECVxbCc: Building Email Infra That Actually Scales w/ Alan DSouza | S02 EP03, Alan D'Souza and Abhishek. https://www.youtube.com/watch?v=EWSGECVxbCc
 - F1U-YNM3zoA: Where Outbound Goes to Die: The Only SDR Metrics That Actually Matter, Mark Bedard, Matt O'Connell, Matt Volm. https://www.youtube.com/watch?v=F1U-YNM3zoA
+- HTAf1pWvUcY: How To Do Cold SMS Outreach In 2026 (Full Breakdown), Hoani Taylor. https://www.youtube.com/watch?v=HTAf1pWvUcY
 - I8hLGFE2YNY: How I Send 500K Loom Outreach A Month With One Recording, Hoani Taylor. https://www.youtube.com/watch?v=I8hLGFE2YNY
 - J04_XStLzP0: How to Scrape 10,000+ Ready-to-Buy Leads in 23 Minutes (using AI), Matt Lucero. https://www.youtube.com/watch?v=J04_XStLzP0
 - J4snZzT7HzY: ABM That Works: 4 Marketers Show Their Best Campaigns, Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session). https://www.youtube.com/watch?v=J4snZzT7HzY
