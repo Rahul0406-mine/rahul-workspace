@@ -29,7 +29,15 @@ def split(text):
 
 def clean(text, slot="[This part is still missing. Rahul gives it.]"):
     body = NOTE.sub("", SLOT.sub(slot, NOTES.split(split(text)[1])[0]))
+    body = re.sub(r"(?m)^## (Opening|Ending)[ \t]*$", "", body)
     return re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t]+\n", "\n", body)).strip() + "\n"
+
+
+def sentence_lengths(text):
+    """Words per sentence, without headings, table rows and list numbers."""
+    text = re.sub(r"(?m)^\s*(#.*|\|.*)$", "", text)
+    text = re.sub(r"(?m)^[ \t>]*(\d+\.|[-*])[ \t]+", "", text)
+    return [len(re.findall(r"[\w'’]+", s)) for s in re.split(r"(?<=[.?!])[\"”]?\s+", text) if re.search(r"\w", s)]
 
 
 def paragraphs(body):
@@ -69,6 +77,10 @@ def check(folder):
             elif (folder / source).stat().st_mtime > (folder / name).stat().st_mtime + 1:
                 problems.append(f"{name}: out of date, {source} changed after it")
 
+    unreviewed = drafts and "5-review.md" in texts and drafts[-1] not in split(texts["5-review.md"])[0].get("made-from", "")
+    if unreviewed and "final.md" in texts:
+        problems.append(f"5-review.md: {drafts[-1]} was never checked (made-from doesn't name it)")
+
     known = set(re.findall(r"(?m)^\|\s*([FR]\d+)\s*\|", texts.get("2b-sources.md", "")))
     for name in ["3-plan.md", "4a-openings.md", *drafts[-1:], "5-review.md", "final.md", "6-card.md"]:
         if name in texts:
@@ -78,7 +90,7 @@ def check(folder):
     for name in ["4a-openings.md", *drafts[-1:], "final.md"]:
         for p in paragraphs(split(texts.get(name, ""))[1]):
             note = NOTE.search(p)
-            if not note or not (ID.search(note[1]) or note[1].strip().startswith(("link", "slot"))):
+            if not note or not (ID.search(note[1]) or note[1].strip().startswith(("link", "slot", "missing"))):
                 problems.append(f"{name}: no source note on \"{NOTE.sub('', p).strip()[:60]}\"")
             elif note[1].strip().startswith("link") and re.search(r"\d", NOTE.sub("", p)):
                 problems.append(f"{name}: a link paragraph holds a number: \"{NOTE.sub('', p).strip()[:60]}\"")
@@ -89,6 +101,8 @@ def check(folder):
         nxt = "interview-me (2b-sources.md has no IDs yet)"
     elif len(done) < len(STEPS):
         nxt = next(f"{s} ({n})" for n, s in STEPS if n not in texts)
+    elif unreviewed:
+        nxt = f"review-long ({drafts[-1]} isn't checked yet)"
     elif "final.md" not in texts:
         nxt = "Rahul reads it aloud, then write-long (final.md)"
     else:
@@ -98,11 +112,11 @@ def check(folder):
     if drafts:
         spoken = re.sub(r"(?m)^#.*$", "", clean(texts[drafts[-1]], ""))
         words = len(re.findall(r"[\w'’]+", spoken))
-        lengths = [len(re.findall(r"[\w'’]+", s)) for s in re.split(r"(?<=[.?!])\s+", spoken) if re.search(r"\w", s)]
+        lengths = sentence_lengths(spoken)
         print(f"{drafts[-1]}: {words} words, about {words / 150:.1f} minutes spoken, middle sentence {median(lengths) if lengths else 0:.0f} words")
-        own = [len(re.findall(r"[\w'’]+", q)) for q in re.findall(r'(?m)^\|\s*R\d+\s*\|\s*(.*?)\s*\|', texts.get("2b-sources.md", ""))]
+        own = [n for q in re.findall(r'(?m)^\|\s*R\d+\s*\|\s*(.*?)\s*\|', texts.get("2b-sources.md", "")) for n in sentence_lengths(q.strip('"“”'))]
         if own:
-            print(f"his {len(own)} lines in 2b-sources.md: middle {median(own):.0f} words")
+            print(f"his {len(own)} sentences in 2b-sources.md: middle {median(own):.0f} words")
     for p in problems:
         print("PROBLEM", p)
     print("RESULT:", "FAIL" if problems else "pass (form only, facts not checked)")
