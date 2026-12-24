@@ -209,7 +209,7 @@ None yet.
 
 #### LinkedIn-based audiences
 - This fits customers who are at least semi-active on LinkedIn and easy to research there. [36:34]
-- Tools: Clay's company and people scrapers, Blitz API or Deepline, which he says share one data set at different depths. [36:34]
+- Tools: Clay's company and people scrapers, Blitz API or Deepline, which he says share one data set at different depths. (name not checked) [36:34]
 - For basic industry and size lists, use Blitz API, a couple hundred dollars a month for unlimited quality data. [37:04]
 - For tech stack, 10-K scraping and financials, use Clay or Deepline. [37:04, 37:28]
 - They combine: build the list in Blitz API, then enrich in Deepline or Clay. [37:28]
@@ -461,7 +461,7 @@ None yet.
 - Some providers remain a Clay moat, such as HG Insights for tech stack. [01:17:13]
 - Claygent's native models cannot be bought off the shelf, but Claude is probably enough for many cases. [01:17:41]
 - Engineering: Clay is probably still best for CRM cases; lists and campaigns are easy to build in Claude. [01:17:41]
-- Example: Eric Nowoslawski uses Claude Code to send millions of emails a day for clients. [01:17:41, 01:18:11]
+- Example: Eric Nowoslawski uses Claude Code to send millions of emails a day for clients. (name not checked) [01:17:41, 01:18:11]
 
 ## Where it is going
 - Agents will eventually run everything, with no pointing and clicking. [01:18:11]
@@ -480,7 +480,7 @@ None yet.
 - He sells what is discussed: his agency builds GTM systems for hire, and he invites enquiries. [01:24, 01:21:25]
 - He used to work at Clay, has friends there, and says he may be biased about it. [01:15:21]
 - He offers The Kiln's internal Clay credit calculator to viewers who ask. [01:11:37]
-- Centrion is run by his friend Rafael; he says he is not paid to mention it. [30:19]
+- Centrion is run by his friend Rafael; he says he is not paid to mention it. (name not checked) [30:19]
 - Eric Nowoslawski, whom he praises, is his friend. [01:17:41]
 - He planned to buy Salesforce stock while it was down on AI fears, but it rose after an Anthropic partnership first. [01:13:03, 01:13:24]
 - He may put the prompt that removes AI phrasing in the video description; the supplied description does not include it. [57:04]
