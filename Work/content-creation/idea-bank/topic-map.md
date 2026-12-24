@@ -107,7 +107,7 @@ Also called: selling through videos
 
 ## Speaker background
 
-Sources: 32
+Sources: 33
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -243,6 +243,7 @@ Also called: guest background, who is speaking
 - claim (explanation): Alex Lindahl and Everett (Clay) says: Alex Lindahl's channel description says he was one of Clay's first GTM engineers and promotes his own GTM Engineering newsletter. [35:17] Sells: GTM Engineering newsletter (own-offer). [jZR8ctZu8RI; Side topics, line 182]
 - claim (product): Nick Abraham says: Abraham sells these services: he runs Leadbird, a cold email, LinkedIn and cold call agency with about 300 to 400 active clients. [00:57] Sells: Leadbird (own-offer). [WJhUygkLl_0; Side topics, line 263]
 - claim (product): Nick Abraham says: Abraham is a partner in Cleverly, which he calls the largest LinkedIn lead gen agency. Cleverly and Leadbird together have over 1,000 clients. [01:25] Sells: Cleverly (own-offer). [WJhUygkLl_0; Side topics, line 264]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Amin, Anand and Tekriwal are tied to Clay, so they gain from Clay and the category. Some unnamed clips may also come from Clay people. [01:25, 06:44, 12:36] [xJBMTwArrWg; Side topics, line 239]
 
 ## AI assistants in outbound
 
@@ -839,8 +840,8 @@ Items:
 
 ## Data enrichment
 
-Sources: 23
-Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers
+Sources: 24
+Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers, waterfall enrichment
 
 Links:
 - shapes: Account scoring. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
@@ -853,6 +854,7 @@ Links:
 - is set against: Contact data quality. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
 - is a tool for: Gifting. Clay found the contacts and HQ addresses the gifts were sent to. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 207]
 - is part of: GTM engineering. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
+- is part of: GTM engineering. Clay's definition of the role includes data enrichment. [xJBMTwArrWg; The role, line 21]
 - is shaped by: Ideal customer profile. The lead database compares which vendor has the most valid data for each ideal customer. [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
 - shapes: Inbound lead capture and routing. Form fields can only be removed with near full enrichment coverage. [3jIhI-joTMc; 7. Inbound forms and routing, line 304]
 - comes after: List building. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
@@ -949,6 +951,9 @@ Items:
 - claim (advice): Alex Lindahl and Everett (Clay) says: Completed runs are not enough to judge quality: for example, 10 complete runs with only 2 LinkedIn profiles signals a needed change. [31:49] [jZR8ctZu8RI; Step 7: debug and check data quality, line 133]
 - tool: Step 2: Get Leads (name not checked) does the first enrichment of the whole list. It wins on its unlimited plan, while Apollo charges credits on export: Leadbird paid Apollo about $96,000 last year for about 1 million credits a month (12 million in total), and Abraham says he could pull 12 million from Get Leads in a single month. Its enrichment rate can be lower in some segments, but he rates it an easy first step for the price. [27:53, 28:21, 28:47] [WJhUygkLl_0; List building stack, line 133]
 - tool: Step 3: LeadMagic, among others, sits at the top of a waterfall to find more emails, only if needed. [28:47] [WJhUygkLl_0; List building stack, line 134]
+- tool: Clay linked a spreadsheet to the internet, so a row could pull outside data about a person or company without code, finding more from a company website or a person's name. Users combined APIs, databases and automation in one table, reaching workflows that once needed far more technical work. [02:45, 03:13] [xJBMTwArrWg; Clay's history, line 57]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's waterfall runs outside data providers in sequence in one workflow, moving on after a failure until there is a confident result or no options remain. For 10,000 work emails one provider might find 6,000 and others catch some of the rest; doing this by hand can mean paying for several tools and moving many CSV files. [07:29, 07:59] [xJBMTwArrWg; Waterfall enrichment, line 109]
+- claim (product): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's work email waterfall can query more than 100 providers. Elsewhere Clay promotes upwards of 150 or 200 data sources, varying by workflow. [08:20] Sells: Clay (own-offer). [xJBMTwArrWg; Waterfall enrichment, line 113]
 
 ## Cold email copy
 
@@ -1183,74 +1188,9 @@ Items:
 - claim (result): Nick Abraham says: With a weak offer and nothing else, light goofy personalisation slightly raises positive replies. For example, a client with an undifferentiated web design offer and no notable case study needed that kind of personalisation. [49:28, 49:52, 50:20] [WJhUygkLl_0; Relevance and personalisation, line 214]
 - example: A PS naming who recommended the prospect on LinkedIn creates a sense of connection. [50:20, 50:50] [WJhUygkLl_0; Relevance and personalisation, line 216]
 
-## Email sequencers
-
-Sources: 19
-Also called: sending tools, sales engagement platform, SEP
-
-Links:
-- is a tool for: Automated experimentation. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
-- is a tool for: Campaign monitoring. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
-- link not explained: Cold email workload. [N_HAfuyMlpM]
-- comes after: Email verification. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- link not explained: Email warm-up. [xmaYkKmE0aM]
-- is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is part of: GTM engineering. Sending providers are one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 36]
-- link not explained: LinkedIn outreach. [DoPx2vGYkoA]
-- comes after: List building. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
-- comes after: List building. His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly. [Ouq5ayjDmmI; Which actors fit which agency, line 74]
-- is a tool for: Personalization. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- comes after: Sending infrastructure. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
-- link not explained: Sending infrastructure. [hpp8e7NZsDY]
-
-Items:
-- tool: Email sequencers: Email Bison for advanced users, Plus 5 for beginners; Smartlead and Instantly also named. [05:29, 05:35] [xmaYkKmE0aM; Step 1: sending infrastructure, line 41]
-- claim (product): Jayden Leilua says: A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03] [xLgUmmygR2I; Step 2: warm-up, line 35]
-- tool: Email Bison is for very high volume; Plus 5, Smartlead or Instantly for starting out. [04:26, 04:30] [xLgUmmygR2I; Step 2: warm-up, line 36]
-- tool: He used Plus 5 before moving to Email Bison and recommends it. [04:33] [xLgUmmygR2I; Step 2: warm-up, line 37]
-- tool: Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11] [xLgUmmygR2I; Step 5: launch, line 67]
-- example: A campaign named Coaches was created in the campaigns tab [06:49, 06:52, 06:54] [N_HAfuyMlpM; Step 3: email copy, line 97]
-- example: Email 2 goes out 3 days later if there is no answer [09:20] [N_HAfuyMlpM; Step 3: email copy, line 122]
-- example: To launch, all inboxes are selected, then review and publish, then launch; the launch review covers campaign name, lead source, audience, scripts and inboxes, and clicking publish makes the campaign live [10:03, 10:07, 10:09, 12:44, 12:46, 12:57, 13:02] [N_HAfuyMlpM; Step 4: launch, line 128]
-- claim (product): Christian Bonnier, Daniel says: Christian says there are no extra steps beyond selecting inboxes and publishing [10:12, 10:14] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 129]
-- claim (product): Christian Bonnier, Daniel says: Christian says there is no need to download the CSV, as import from order history pulls the list into the campaign [11:40, 11:43, 11:46] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 132]
-- claim (method): Christian Bonnier, Daniel says: Christian's own campaign settings are preset: sending volume, gap between emails and time of day [12:48, 12:50, 12:52] [N_HAfuyMlpM; Step 4: launch, line 135]
-- claim (opinion): Christian Bonnier, Daniel says: Daniel says the campaign setup process was simple [13:05] [N_HAfuyMlpM; Step 4: launch, line 137]
-- claim (product): Tim Yakubson says: Apollo's engagement area covers sequences, templates and analytics. [01:49, 01:53] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 26]
-- claim (advice): Tim Yakubson says: Create an Apollo sequence via Engage, Sequences, Create sequence, and start it from scratch. [25:30, 25:33, 25:37] [9ZgJyU9OCx0; Part 5: sequences, line 138]
-- claim (method): Tim Yakubson says: Step 1 of a sequence is usually an automatic email with subject and body or a pasted template. [25:48, 25:52, 25:56] [9ZgJyU9OCx0; Part 5: sequences, line 140]
-- claim (product): Tim Yakubson says: Apollo sequence step types include automatic emails, phone calls, LinkedIn messages and connection requests; an example sequence mimicking manual work is automatic email, connection request, then manual email. [27:12, 27:16, 27:18, 27:26, 27:30, 27:33] [9ZgJyU9OCx0; Part 5: sequences, line 145]
-- claim (advice): Tim Yakubson says: Save the sequence, then add contacts from a CSV, a people or company search, or an existing list. [27:39, 27:43, 27:45, 27:51] [9ZgJyU9OCx0; Part 5: sequences, line 147]
-- claim (product): Mark Bedard, Matt O'Connell, Matt Volm says: Many SEPs use email as the only unique ID, so a record that already exists or has no email is not added and never reaches a sequence; some use a Salesforce or HubSpot ID, which Bedard prefers. [00:18:45, 00:18:50, 00:18:57, 00:19:07, 00:19:21] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 84]
-- claim (product): Alan D'Souza and Abhishek says: A reliable sequencer such as Smartlead is extremely important when scaling sends. [00:08:58, 00:09:00, 00:09:03] Sells: Smartlead (own-offer). [EWSGECVxbCc; Scaling sending, line 79]
-- claim (advice): Alan D'Souza and Abhishek says: Abhishek, the Smartlead host, stresses using the right sequencer. [00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 157]
-- claim (product): Austin Schneider says: To launch in Instantly, go to campaigns and create a campaign, then select leads from your list and move them to the campaign. [12:42] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 143]
-- claim (method): Austin Schneider says: In Instantly, write the sequence using variables, including the AI column, and preview each lead to check the email reads right. Then add a follow-up after a set number of days and save the two emails. [13:05, 13:34, 13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 145]
-- claim (advice): Austin Schneider says: In Instantly's campaign options, select the warmed accounts you trust, then click launch to start the campaign. [13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 148]
-- tool: He is considering moving all sending to Email Bison because of per-lead billing. He names Smartlead and Email Bison alongside Instantly and says he likes Email Bison [12:37] [Vo9VUnzYqpw; Plans in progress (his), line 23]
-- tool: Their Friday Analytics tool automatically cleans out Instantly workspaces because Instantly bills by leads loaded, deleting leads from campaigns and loading the correct lead list into campaigns [12:08, 12:37] [Vo9VUnzYqpw; Tool 5: Friday Analytics, line 121]
-- claim (method): Taylor Haren says: Auto refill deletes old leads from Instantly and uploads new ones when a client runs low, which avoids paying to store leads not being emailed and cuts the Instantly bill [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 136]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The speaker recommends Salesforge to run this system; his team uses it because it scales both email and LinkedIn volume. [00:03:02] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 71]
-- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: GTM engineers should have their own email sequence. The rest of the point falls in a caption gap. [00:03:02, 00:03:31] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 73]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The Salesforge sequence branches on whether something is accepted, likely a LinkedIn connection request (captions unclear), as shown on screen. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 74]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In Salesforge the sequence steps come prebuilt; you only add your copy. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 75]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The captions say Salesforge allows a "limited number" of users and of LinkedIn accounts; the meaning is unclear and may be the reverse. [00:04:30] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 76]
-- claim (advice): Michael Saruggia says: Layer 2 of the tech stack, sending providers, covers email, LinkedIn DM and cold calling, with Smartlead, HeyReach and Salesfinity. Learn these three senders, since any other need is a mix of them; sending tools have many variants, such as Instantly or EmailBison in place of Smartlead, with the same interface and features. [00:03:03, 00:03:30, 00:03:54] [pudUuhy5BgQ; Tech stack, line 36]
-- tool: He uses Plus Vibe as his sequencer, with Smartlead and Instantly as options. One of his Plus Vibe workspaces holds 1,293 accounts on 153 domains. [00:08:57, 00:09:26, 00:09:30, 00:12:14] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Buying inboxes, line 82]
-- tool: A sending tool is a top pick: Smartlead, Instantly or Email Bison; there are many options (name not checked). [01:00:45] [JV1rc3lbUZ4; Top tools besides Clay, line 276]
-- tool: Smartlead or Instantly for sending infrastructure; the speaker prefers Smartlead. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 279]
-- tool: Smartlead has a robust API that lets agencies build dashboards, and mastering it carries to other sequencers. [01:04:54, 01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 285]
-- tool: Use an email sequencer, for the speaker personally Instantly, and learn every feature and setting. [01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 291]
-- claim (method): Remo Duzkale says: In Instantly the schedule is 9 a.m. to 6:30 p.m., and each campaign is saved, launched and published. [12:37, 13:37, 14:05, 14:36, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 151]
-- claim (method): Remo Duzkale says: On a setting shown on screen, he enters 1,500 for now for one campaign (number not checked) and 500 for the second campaign. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 156]
-- tool: Smartlead and Instantly, which he calls the best email sequencers, handle automated outbound: email infrastructure, out-of-office, replies, warm-up and provider matching. [43:04, 46:32, 01:12:37] [3jIhI-joTMc; 5. Fully automated outbound, line 254]
-- tool: Large sales teams running GTM copilots often use Outreach, Salesloft or Apollo as the sequencer; his tool list names Outreach. [49:05, 01:12:37] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 294]
-- tool: lemlist is probably the favorite multichannel sequencer, though multichannel sequencing risks a LinkedIn ban since LinkedIn hates automation. [01:12:37] [3jIhI-joTMc; Other tools, line 423]
-- tool: Origami stores the lead data and runs enrichment and sending. The whole team can open its lists in an interface, and its built-in sequencer sends emails from where the data lives. [02:26] [KBOk_ePE9Fk; Step 3: tools, line 45]
-
 ## Buying signals
 
-Sources: 18
+Sources: 19
 Also called: intent signals
 
 Links:
@@ -1357,6 +1297,73 @@ Items:
 - claim (advice): Nick Abraham says: Signal play: monitor relevant LinkedIn keywords and add fitting people who engage. [36:04] [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 163]
 - claim (result): Nick Abraham says: Signal campaigns get a far better email-to-lead ratio because of higher intent. [36:34] [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 165]
 - claim (advice): Nick Abraham says: Signals never supply enough volume, so layer volume campaigns on well-chosen segments on top. [36:04, 36:34] [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 166]
+- claim (advice): Narrator (AVRAGE), with inserted clips of other speakers says: Response odds are much better when a recent event makes the product relevant, such as a new executive, a certain job posting, a funding round or another change showing the problem. Signals let a workflow react to events, so nobody has to watch thousands of accounts by hand. [08:33, 09:01] [xJBMTwArrWg; Signals, line 118]
+- example: A cybersecurity firm targets companies that just hired their first chief security officer. The workflow spots the hire, researches and qualifies the company, finds contacts, updates Salesforce and alerts sales. [09:01, 09:28] [xJBMTwArrWg; Signals, line 121]
+
+## Email sequencers
+
+Sources: 19
+Also called: sending tools, sales engagement platform, SEP
+
+Links:
+- is a tool for: Automated experimentation. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
+- is a tool for: Campaign monitoring. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
+- link not explained: Cold email workload. [N_HAfuyMlpM]
+- comes after: Email verification. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- link not explained: Email warm-up. [xmaYkKmE0aM]
+- is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is part of: GTM engineering. Sending providers are one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 36]
+- link not explained: LinkedIn outreach. [DoPx2vGYkoA]
+- comes after: List building. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
+- comes after: List building. His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly. [Ouq5ayjDmmI; Which actors fit which agency, line 74]
+- is a tool for: Personalization. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- comes after: Sending infrastructure. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
+- link not explained: Sending infrastructure. [hpp8e7NZsDY]
+
+Items:
+- tool: Email sequencers: Email Bison for advanced users, Plus 5 for beginners; Smartlead and Instantly also named. [05:29, 05:35] [xmaYkKmE0aM; Step 1: sending infrastructure, line 41]
+- claim (product): Jayden Leilua says: A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03] [xLgUmmygR2I; Step 2: warm-up, line 35]
+- tool: Email Bison is for very high volume; Plus 5, Smartlead or Instantly for starting out. [04:26, 04:30] [xLgUmmygR2I; Step 2: warm-up, line 36]
+- tool: He used Plus 5 before moving to Email Bison and recommends it. [04:33] [xLgUmmygR2I; Step 2: warm-up, line 37]
+- tool: Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11] [xLgUmmygR2I; Step 5: launch, line 67]
+- example: A campaign named Coaches was created in the campaigns tab [06:49, 06:52, 06:54] [N_HAfuyMlpM; Step 3: email copy, line 97]
+- example: Email 2 goes out 3 days later if there is no answer [09:20] [N_HAfuyMlpM; Step 3: email copy, line 122]
+- example: To launch, all inboxes are selected, then review and publish, then launch; the launch review covers campaign name, lead source, audience, scripts and inboxes, and clicking publish makes the campaign live [10:03, 10:07, 10:09, 12:44, 12:46, 12:57, 13:02] [N_HAfuyMlpM; Step 4: launch, line 128]
+- claim (product): Christian Bonnier, Daniel says: Christian says there are no extra steps beyond selecting inboxes and publishing [10:12, 10:14] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 129]
+- claim (product): Christian Bonnier, Daniel says: Christian says there is no need to download the CSV, as import from order history pulls the list into the campaign [11:40, 11:43, 11:46] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 132]
+- claim (method): Christian Bonnier, Daniel says: Christian's own campaign settings are preset: sending volume, gap between emails and time of day [12:48, 12:50, 12:52] [N_HAfuyMlpM; Step 4: launch, line 135]
+- claim (opinion): Christian Bonnier, Daniel says: Daniel says the campaign setup process was simple [13:05] [N_HAfuyMlpM; Step 4: launch, line 137]
+- claim (product): Tim Yakubson says: Apollo's engagement area covers sequences, templates and analytics. [01:49, 01:53] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 26]
+- claim (advice): Tim Yakubson says: Create an Apollo sequence via Engage, Sequences, Create sequence, and start it from scratch. [25:30, 25:33, 25:37] [9ZgJyU9OCx0; Part 5: sequences, line 138]
+- claim (method): Tim Yakubson says: Step 1 of a sequence is usually an automatic email with subject and body or a pasted template. [25:48, 25:52, 25:56] [9ZgJyU9OCx0; Part 5: sequences, line 140]
+- claim (product): Tim Yakubson says: Apollo sequence step types include automatic emails, phone calls, LinkedIn messages and connection requests; an example sequence mimicking manual work is automatic email, connection request, then manual email. [27:12, 27:16, 27:18, 27:26, 27:30, 27:33] [9ZgJyU9OCx0; Part 5: sequences, line 145]
+- claim (advice): Tim Yakubson says: Save the sequence, then add contacts from a CSV, a people or company search, or an existing list. [27:39, 27:43, 27:45, 27:51] [9ZgJyU9OCx0; Part 5: sequences, line 147]
+- claim (product): Mark Bedard, Matt O'Connell, Matt Volm says: Many SEPs use email as the only unique ID, so a record that already exists or has no email is not added and never reaches a sequence; some use a Salesforce or HubSpot ID, which Bedard prefers. [00:18:45, 00:18:50, 00:18:57, 00:19:07, 00:19:21] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 84]
+- claim (product): Alan D'Souza and Abhishek says: A reliable sequencer such as Smartlead is extremely important when scaling sends. [00:08:58, 00:09:00, 00:09:03] Sells: Smartlead (own-offer). [EWSGECVxbCc; Scaling sending, line 79]
+- claim (advice): Alan D'Souza and Abhishek says: Abhishek, the Smartlead host, stresses using the right sequencer. [00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 157]
+- claim (product): Austin Schneider says: To launch in Instantly, go to campaigns and create a campaign, then select leads from your list and move them to the campaign. [12:42] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 143]
+- claim (method): Austin Schneider says: In Instantly, write the sequence using variables, including the AI column, and preview each lead to check the email reads right. Then add a follow-up after a set number of days and save the two emails. [13:05, 13:34, 13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 145]
+- claim (advice): Austin Schneider says: In Instantly's campaign options, select the warmed accounts you trust, then click launch to start the campaign. [13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 148]
+- tool: He is considering moving all sending to Email Bison because of per-lead billing. He names Smartlead and Email Bison alongside Instantly and says he likes Email Bison [12:37] [Vo9VUnzYqpw; Plans in progress (his), line 23]
+- tool: Their Friday Analytics tool automatically cleans out Instantly workspaces because Instantly bills by leads loaded, deleting leads from campaigns and loading the correct lead list into campaigns [12:08, 12:37] [Vo9VUnzYqpw; Tool 5: Friday Analytics, line 121]
+- claim (method): Taylor Haren says: Auto refill deletes old leads from Instantly and uploads new ones when a client runs low, which avoids paying to store leads not being emailed and cuts the Instantly bill [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 136]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The speaker recommends Salesforge to run this system; his team uses it because it scales both email and LinkedIn volume. [00:03:02] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 71]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: GTM engineers should have their own email sequence. The rest of the point falls in a caption gap. [00:03:02, 00:03:31] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 73]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The Salesforge sequence branches on whether something is accepted, likely a LinkedIn connection request (captions unclear), as shown on screen. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 74]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In Salesforge the sequence steps come prebuilt; you only add your copy. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 75]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The captions say Salesforge allows a "limited number" of users and of LinkedIn accounts; the meaning is unclear and may be the reverse. [00:04:30] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 76]
+- claim (advice): Michael Saruggia says: Layer 2 of the tech stack, sending providers, covers email, LinkedIn DM and cold calling, with Smartlead, HeyReach and Salesfinity. Learn these three senders, since any other need is a mix of them; sending tools have many variants, such as Instantly or EmailBison in place of Smartlead, with the same interface and features. [00:03:03, 00:03:30, 00:03:54] [pudUuhy5BgQ; Tech stack, line 36]
+- tool: He uses Plus Vibe as his sequencer, with Smartlead and Instantly as options. One of his Plus Vibe workspaces holds 1,293 accounts on 153 domains. [00:08:57, 00:09:26, 00:09:30, 00:12:14] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Buying inboxes, line 82]
+- tool: A sending tool is a top pick: Smartlead, Instantly or Email Bison; there are many options (name not checked). [01:00:45] [JV1rc3lbUZ4; Top tools besides Clay, line 276]
+- tool: Smartlead or Instantly for sending infrastructure; the speaker prefers Smartlead. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 279]
+- tool: Smartlead has a robust API that lets agencies build dashboards, and mastering it carries to other sequencers. [01:04:54, 01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 285]
+- tool: Use an email sequencer, for the speaker personally Instantly, and learn every feature and setting. [01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 291]
+- claim (method): Remo Duzkale says: In Instantly the schedule is 9 a.m. to 6:30 p.m., and each campaign is saved, launched and published. [12:37, 13:37, 14:05, 14:36, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 151]
+- claim (method): Remo Duzkale says: On a setting shown on screen, he enters 1,500 for now for one campaign (number not checked) and 500 for the second campaign. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 156]
+- tool: Smartlead and Instantly, which he calls the best email sequencers, handle automated outbound: email infrastructure, out-of-office, replies, warm-up and provider matching. [43:04, 46:32, 01:12:37] [3jIhI-joTMc; 5. Fully automated outbound, line 254]
+- tool: Large sales teams running GTM copilots often use Outreach, Salesloft or Apollo as the sequencer; his tool list names Outreach. [49:05, 01:12:37] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 294]
+- tool: lemlist is probably the favorite multichannel sequencer, though multichannel sequencing risks a LinkedIn ban since LinkedIn hates automation. [01:12:37] [3jIhI-joTMc; Other tools, line 423]
+- tool: Origami stores the lead data and runs enrichment and sending. The whole team can open its lists in an interface, and its built-in sequencer sends emails from where the data lives. [02:26] [KBOk_ePE9Fk; Step 3: tools, line 45]
 
 ## Cold email results
 
@@ -1912,8 +1919,8 @@ Items:
 
 ## GTM engineering
 
-Sources: 12
-Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits
+Sources: 13
+Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits, building a profession around a product, creating a job category
 
 Links:
 - includes: Account scoring. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
@@ -1923,17 +1930,21 @@ Links:
 - link not explained: Cold email results. [DoPx2vGYkoA]
 - includes: CRM and pipeline management. CRM is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 38]
 - includes: Data enrichment. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
+- includes: Data enrichment. Clay's definition of the role includes data enrichment. [xJBMTwArrWg; The role, line 21]
 - includes: Email sequencers. Sending providers are one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 36]
+- shapes: Growing a software company. A profession built around a product is a very strong distribution strategy. [xJBMTwArrWg; How Clay built the category, line 157]
 - link not explained: Hiring and job search. [DoPx2vGYkoA]
 - link not explained: Hiring and job search. [pudUuhy5BgQ]
 - includes: Offer testing. Launching and reviewing tests of a new offer, persona or follow-up is given as part of the GTM engineer's work. [DoPx2vGYkoA; The role, line 33]
 - link not explained: Outbound system architecture. [DoPx2vGYkoA]
+- includes: RevOps role. Clay's contribution was joining RevOps and other older jobs around new tools. [xJBMTwArrWg; Where the role came from, line 38]
 - includes: SEO content. He lists SEO among the work the GTM engineering term now covers. [paF4J941uqg; Position, line 22]
 - link not explained: Service business models. [pudUuhy5BgQ]
 - link not explained: Winning first clients. [pudUuhy5BgQ]
 - includes: Workflow automation. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
 - includes: Workflow automation. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
 - is done with: Workflow automation. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
+- includes: Workflow automation. Clay's definition of the role centres on automated revenue systems built with workflow automation. [xJBMTwArrWg; The role, line 21]
 
 Items:
 - claim (product): Cody Schneider says: Cody Schneider says Claude Code can run marketing, sales, customer experience and product work tied to growth [00:00, 00:07] [paF4J941uqg; Position, line 11]
@@ -2063,10 +2074,48 @@ Items:
 - claim (opinion): Alex Lindahl and Everett (Clay) says: The AI uses the tools and works out how they fit, so you no longer wire them yourself or handle the Google Calendar API, Clay API, website build or deployment. This is a large unlock for go-to-market engineers. [21:42, 22:06] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 6: connect real data, line 117]
 - claim (product): Alex Lindahl and Everett (Clay) says: The Clay API is for GTM engineers, RevOps, marketing ops and sales ops, works in Codex and Claude Code, and is more technical, though still not very. The Clay MCP is for reps and other users, works in ChatGPT, Claude, Slack and other MCP interfaces, and is much less technical. [33:00, 33:30, 33:59] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay API vs Clay MCP, line 156]
 - claim (opinion): Alex Lindahl and Everett (Clay) says: Taste matters more than ever for go-to-market engineers, more than technical knowledge. [11:51] [jZR8ctZu8RI; Side topics, line 190]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: Clay may have made one of tech's smartest rebrands by building a profession out of existing work. It named the person doing the mixed work, then became one of that person's main tools. [00:00, 00:27] [xJBMTwArrWg; Position, line 11]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: The fair verdict is that Clay created and popularized the modern GTM engineering category, not every part of the job. Its real contribution was joining older jobs around new tools and making the technical builder visible. [15:47, 24:35, 25:00] [xJBMTwArrWg; Position, line 13]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: Calling GTM engineering a buzzword is fair, but the role is still useful. [16:16] [xJBMTwArrWg; Position, line 14]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: What has truly shifted is how much one person can create. A RevOps person 10 years ago might have needed engineers for custom integrations or data pipelines; now a lone operator with enough technical skill can stitch together Clay, a CRM, automation software, APIs and AI models to do work that took several specialists. [16:45, 16:58] [xJBMTwArrWg; Position, line 15]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: GTM engineers put selling on autopilot, link up data, tidy CRMs, use AI to research leads and set up systems for finding customers. [00:00] [xJBMTwArrWg; The role, line 18]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: GTM (go-to-market) is the broad label for finding customers and turning them into revenue. Depending on the company it can cover sales, marketing, customer success, partnerships and operations. [11:17] [xJBMTwArrWg; The role, line 19]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's definition of GTM engineering is a career using AI, data enrichment and workflow automation to build automated revenue systems and remove manual growth work. [00:57, 13:29] Sells: Clay (own-offer). [xJBMTwArrWg; The role, line 21]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: The core of GTM engineering is using technology to remove what has slowed GTM teams from shipping fast. [13:29] [xJBMTwArrWg; The role, line 22]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer job sits between business operations and technical building. It takes knowing why revenue is stuck and having the technical skill to build the fix. [17:23, 17:45] [xJBMTwArrWg; The role, line 23]
+- claim (advice): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer's method is to find a bottleneck, build a workflow, prove it small, then expand what works. [13:29] [xJBMTwArrWg; The role, line 25]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: A GTM engineer usually does not replace the salesperson but decides where their limited time goes. An SDR may spend hours finding contacts before writing one useful message, so the engineer turns research into infrastructure and people step in when judgment or conversation matters. [13:59, 14:27] [xJBMTwArrWg; The role, line 26]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: New titles appear when roles overlap and old titles stop describing the mix. Growing overlap in GTM systems meant somebody had to own them, and the useful step was naming a person who can understand a revenue problem and build a technical system for it. [11:17, 13:29, 16:16] [xJBMTwArrWg; The role, line 29]
+- example: As a parallel for a new title, a clip welcomes DJ Patil as the US federal government's first chief data scientist. [16:16] [xJBMTwArrWg; Where the role came from, line 47]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: RevOps, SalesOps, Growth, MarketingOps and automation teams had done versions of the work for years. RevOps had cleaned data and connected systems, Marketing Ops had automated campaigns, Sales Ops had managed CRMs, and Growth Engineers had built technical systems for acquisition and revenue. [00:00, 11:40, 15:47] [xJBMTwArrWg; Where the role came from, line 33]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Better tools made the old jobs collide. A technical RevOps person could build workflows resembling internal software, a growth operator could use APIs without an engineer's help, and a salesperson could automate research on hundreds of accounts overnight. [11:40, 12:07] [xJBMTwArrWg; Where the role came from, line 39]
+- example: Clay's enterprise sales push created work crossing several old job descriptions. Citing Yash Tekriwal (name not checked), he handled enterprise sales calls, cleaned Clay's CRM, helped create sales processes and used automation to make a small team act far bigger. [12:07, 12:36] Sells: Clay (own-offer). [xJBMTwArrWg; How the title started, line 139]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: The work formed inside Clay in 2023, which is when Clay dates the career. Citing Tekriwal, Varun Anand suggested the title GTM engineer around January 2024, and Clay then pushed it publicly. [12:36, 13:03] Sells: Clay (own-offer). [xJBMTwArrWg; How the title started, line 144]
+- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: Clay built the category by publishing guides, teaching the skill, building communities, helping companies hire for the role and positioning itself as a main platform for GTM engineers. Its investment includes Clay Clubs, education, certifications, agency partnerships, communities and scholarships (name not checked), and it now openly says it helped create the career. [14:27, 14:54, 18:48] [xJBMTwArrWg; How Clay built the category, line 149]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: A category is one of the levers used to teach the world how to see a problem and its solution. [00:27] [xJBMTwArrWg; How Clay built the category, line 156]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: A profession built around your product is a very strong distribution strategy. As only an enrichment tool Clay would be compared feature by feature, but with the category every company hiring the role is a possible customer and everyone learning the career may learn Clay. [18:14, 18:40] [xJBMTwArrWg; How Clay built the category, line 157]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing First Round, specialists began calling themselves Clay experts and implementing it for companies, and some Clay-focused agencies reach millions of dollars in annual run rate. [18:48] [xJBMTwArrWg; How Clay built the category, line 161]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Users carry Clay to their next employer and ask it to buy the tool. This is near-ideal software distribution, since customers become part of the growth engine. [19:12] [xJBMTwArrWg; How Clay built the category, line 163]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: A career identity follows a person even when tools change: people put the title on LinkedIn, join communities, take courses, apply for jobs and start agencies. [19:33] [xJBMTwArrWg; How Clay built the category, line 165]
+- example: After starting to learn Clay, the speaker wanted to use it for their own and client work. Because they mention client work, they may gain from selling Clay skills. [19:33] [xJBMTwArrWg; How Clay built the category, line 167]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: It is like Adobe inventing "designer", teaching the job, then selling designers Photoshop. Clay realized that giving these people a name might help organize the market. [20:03] [xJBMTwArrWg; How Clay built the category, line 168]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: A category turns real when a critical mass agrees to adopt it, shown in hiring, recruiting, job titles, courses and agencies. [25:00, 25:26] [xJBMTwArrWg; How Clay built the category, line 170]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Timing helped, as sales tech grew more technical while technical tools got easier for non-engineers. Companies wanting growth without 50 more SDRs found a system builder very attractive. [25:26, 25:47] [xJBMTwArrWg; How Clay built the category, line 171]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: Clay is best known for defining the go-to-market engineer, among the first AI-native roles. [24:35] [xJBMTwArrWg; How Clay built the category, line 173]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay runs GTM engineering much like software engineering, with two-week sprints, version control and release notes, and the team maintains systems for both self-serve and sales-led business. [14:54, 15:18] [xJBMTwArrWg; Inside Clay's GTM engineering team, line 184]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: At Clay, internal GTM engineers build infrastructure, while forward-deployed ones work closer with customers. [15:18] [xJBMTwArrWg; Inside Clay's GTM engineering team, line 189]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer role builds lasting systems rather than fixing one ticket at a time. [15:47] [xJBMTwArrWg; Inside Clay's GTM engineering team, line 190]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: The danger is companies caring more about the title than the skill, for example a founder who reads three posts, hires, buys Clay and expects qualified pipeline within days. [20:20] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 193]
+- claim (advice): Narrator (AVRAGE), with inserted clips of other speakers says: The strongest GTM engineers start from the business problem, then choose the system. Example bottlenecks: inbound leads reach sales too slowly, salespeople lose half the day to account research, the CRM is full of stale records, or sales cannot tell which of thousands of monthly signups are businesses worth contacting. [20:48, 21:13] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 197]
+- example: In the cybersecurity example, the design choices are which companies are good targets, where the data comes from, what event triggers the workflow, how the account is scored, when AI researches something, what is written to Salesforce and when a salesperson steps in. [13:59] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 208]
+- example: In a typical GTM stack Clay enriches, an AI agent researches, Salesforce stores and Slack notifies the salesperson. [21:13] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 216]
+- claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's vision is a self-learning revenue engine that uses company data, outside signals and past results to pick the next action. [21:47] Sells: Clay (own-offer). [xJBMTwArrWg; Where it is heading, line 228]
+- claim (product): Narrator (AVRAGE), with inserted clips of other speakers says: The speaker says they are building that self-learning revenue engine. [22:14] Sells: Clay (own-offer). [xJBMTwArrWg; Where it is heading, line 229]
+- claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer may wire fewer rules and spend more time on goals, data, limits and checking decisions. [22:39] [xJBMTwArrWg; Where it is heading, line 232]
 
 ## Workflow automation
 
-Sources: 12
+Sources: 13
 Also called: workflows, tool integrations, Zapier, Clay workflows
 
 Links:
@@ -2076,6 +2125,7 @@ Links:
 - is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
 - is part of: GTM engineering. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
 - is a tool for: GTM engineering. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
+- is part of: GTM engineering. Clay's definition of the role centres on automated revenue systems built with workflow automation. [xJBMTwArrWg; The role, line 21]
 - link not explained: LinkedIn outreach. [hpp8e7NZsDY]
 - is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
 - is a tool for: Reply handling. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
@@ -2138,6 +2188,10 @@ Items:
 - claim (product): Alex Lindahl and Everett (Clay) says: The agent plugin can read Clay table data but cannot build tables, while workflows are connected to it and can be built from it. Tables need a person at the computer to correct errors, whereas workflow tooling can observe and correct them. [17:39, 29:41] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 147]
 - claim (prediction): Alex Lindahl and Everett (Clay) says: Clay tables and workflows can often do the same things, but over time workflows will be the main way people use Clay through coding tools. [16:37, 30:07] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 150]
 - claim (product): Alex Lindahl and Everett (Clay) says: Clay lets you pick a stronger model for tasks such as web research. [27:29] Sells: Clay (own-offer). [jZR8ctZu8RI; Side topics, line 200]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Ordinary automation followed fixed rules, such as copying a value when a field changes or checking for more than 500 employees, and always struggled with messy information. LLMs made read-and-judge AI tasks much easier to automate, and modern AI can read sites, summarize calls, understand job posts, classify companies and judge account fit, for example whether a company is preparing for a security certification, its website suggests it sells to hospitals or a job posting hints at a new department. [09:55, 10:24, 16:58, 17:23] [xJBMTwArrWg; AI research, line 125]
+- example: An example workflow goes from company list to outside enrichment, Claygent for unclear questions, scoring, CRM write-back and next step. The table was becoming something like a programming environment for revenue teams without engineer titles. [10:50] [xJBMTwArrWg; AI research, line 133]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Automation speeds a good process and also makes a bad one fail at huge scale. [20:20] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 196]
+- tool: Clay seems aware of the risk and is moving beyond tables and enrichment: in 2026 it expanded tools for workflows, audiences, account agents, sequencing and agent-driven building. [21:47] [xJBMTwArrWg; Where it is heading, line 222]
 
 ## Offer testing
 
@@ -2183,6 +2237,42 @@ Items:
 - claim (explanation): Nick Abraham says: Changing the offer is possible with an SMB founder, but not with someone like an enterprise demand gen director. [37:02] [WJhUygkLl_0; Testing and judging, line 172]
 - claim (method): Nick Abraham says: Run at least 3 to 4 campaigns to find the client's average email-to-lead ratio, and aim for each new campaign to beat it. A segment underperforming the average by about 30% to 40% can be counted as a loser. [37:29] [WJhUygkLl_0; Testing and judging, line 173]
 
+## Account research
+
+Sources: 10
+Also called: target account research, trigger events
+
+Links:
+- is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
+- shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
+- comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
+- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
+- is done with: Managing AI agents. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
+- shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- is a tool for: Personalization. Researched facts are used so that no copy is generic. [rAnJtbvq6xo; Step 7: research and signals, line 118]
+- is part of: Sales call support. Researching attendees' online appearances supplies hooks for meetings. [jZR8ctZu8RI; Step 2: pick the idea, line 57]
+- comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
+- example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
+- claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
+- example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
+- claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
+- claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
+- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
+- claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
+- example: Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24] [-dwof7n7ELE; Results to show, line 151]
+- tool: Exa reads each company website for offer and positioning, and also picks up open roles, the company's sector and some of its case studies. He highly recommends Exa for doing this at scale, and Parallel fills gaps it leaves. [12:16, 12:25] [rAnJtbvq6xo; Step 7: research and signals, line 109]
+- claim (method): Alex Lindahl and Everett (Clay) says: Clay researches where each meeting attendee appears online, such as podcasts and blogs, which are good sources for hooks and conversation starters. [04:53, 05:22] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 2: pick the idea, line 56]
+- tool: Step 6: Parallel search does AI research and checks fit with the ideal customer. [29:17] [WJhUygkLl_0; List building stack, line 137]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Outbound needs the right company, the right person, correct contact details and a reason they would care; by hand that means LinkedIn, the company site, a data provider, an email search and a Salesforce update for every account. Clay put these steps in one table and automated much of the research, a painful job people already paid for. [05:26, 05:52] [xJBMTwArrWg; The focus on outbound, line 82]
+- tool: Clay launched Claygent in September 2023, an AI agent that searches the web and turns unstructured information into data. It had crossed 1 billion runs by June 2025 and later reached 5 billion. [09:55] [xJBMTwArrWg; AI research, line 126]
+- tool: Citing Clay, its account agents read CRM history, calls, email, product usage and other data to understand an account, decide inside a workflow, take permitted actions and remember results for later runs. [22:14] Sells: Clay (own-offer). [xJBMTwArrWg; Where it is heading, line 230]
+
 ## Email verification
 
 Sources: 10
@@ -2216,39 +2306,6 @@ Items:
 - claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
 - claim (method): Michael Kyriakides says: Every address is validated with BounceBan or a catch-all verification tool, because bounces damage sending domains and deliverability is getting harder, especially with enterprise targets. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 103]
 - tool: Steps 4 and 5: MillionVerifier does standard SMTP validation and Scrubby handles catch-all addresses. [28:47] [WJhUygkLl_0; List building stack, line 135]
-
-## Account research
-
-Sources: 9
-Also called: target account research, trigger events
-
-Links:
-- is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
-- shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
-- comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
-- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
-- is done with: Managing AI agents. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
-- shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
-- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- is a tool for: Personalization. Researched facts are used so that no copy is generic. [rAnJtbvq6xo; Step 7: research and signals, line 118]
-- is part of: Sales call support. Researching attendees' online appearances supplies hooks for meetings. [jZR8ctZu8RI; Step 2: pick the idea, line 57]
-- comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
-- example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
-- claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
-- example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
-- claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
-- claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
-- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
-- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
-- claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
-- example: Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24] [-dwof7n7ELE; Results to show, line 151]
-- tool: Exa reads each company website for offer and positioning, and also picks up open roles, the company's sector and some of its case studies. He highly recommends Exa for doing this at scale, and Parallel fills gaps it leaves. [12:16, 12:25] [rAnJtbvq6xo; Step 7: research and signals, line 109]
-- claim (method): Alex Lindahl and Everett (Clay) says: Clay researches where each meeting attendee appears online, such as podcasts and blogs, which are good sources for hooks and conversation starters. [04:53, 05:22] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 2: pick the idea, line 56]
-- tool: Step 6: Parallel search does AI research and checks fit with the ideal customer. [29:17] [WJhUygkLl_0; List building stack, line 137]
 
 ## Email warm-up
 
@@ -2433,7 +2490,7 @@ Items:
 
 ## AI and jobs
 
-Sources: 7
+Sources: 8
 Also called: job replacement, headcount, layoffs
 
 Links:
@@ -2474,10 +2531,13 @@ Items:
 - claim (prediction): Crissy and Charlie says: Jobs will shift, with more of some roles and fewer of others. On balance companies will need more ops people to own and maintain AI builds, and in-house teams may have to hire far more than expected. [05:07, 05:37] [vguSh8vN00Y; Headcount, line 36]
 - claim (advice): Crissy and Charlie says: Be careful about promising that a build will reduce headcount: for example, it might save three salespeople but need three more ops people. [09:14, 09:40] [vguSh8vN00Y; Expectations and choosing use cases, line 71]
 - claim (opinion): Crissy and Charlie says: The salesperson's role may be changing. [20:32] [vguSh8vN00Y; Enrichment and agents, line 123]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: One great engineer can easily replace 10 to 20 manual SDRs. [20:20] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 195]
+- claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: Clay is building agents that could automate larger parts of the career it popularized. [22:39] [xJBMTwArrWg; Where it is heading, line 233]
+- claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer role will more likely change than disappear. Software engineers still exist alongside coding agents because someone decides what to build, how it connects and whether it works, and GTM engineering may likewise move from wiring tools to deciding which revenue systems should exist. [23:06, 23:24, 23:48] [xJBMTwArrWg; Where it is heading, line 234]
 
 ## Career development
 
-Sources: 7
+Sources: 8
 Also called: career path, career switching, moving into a new role, skill building, GTM communities, GTM courses, creators to follow
 
 Links:
@@ -2608,6 +2668,8 @@ Items:
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Agrees the founder should shut down, as cold outreach to about eight possible buyers would likely get no interest. [26:27, 26:54] [eIO90LOus90; Founder soft landings, line 117]
 - example: A former founder-CEO wound down, joined a much bigger company and is now interviewing at QuotaPath. That person's sales, customer-facing and product skills fit QuotaPath's AI product launch. [25:34, 25:58] [eIO90LOus90; Founder soft landings, line 121]
 - claim (opinion): Crissy and Charlie says: Events are now worth attending for AI content and networking. [01:20] [vguSh8vN00Y; Side topics, line 219]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: A year earlier, becoming a go-to-market architect at Anthropic would have surprised them. [12:07] [xJBMTwArrWg; Where the role came from, line 43]
+- claim (advice): Narrator (AVRAGE), with inserted clips of other speakers says: Starting from business problems may decide whether the GTM engineer career lasts or the title fades within five years. Knowing only Clay leaves you exposed if it changes or a rival wins, while knowledge of revenue systems, data, experimentation, automation and customer behaviour transfers across tools. [21:13, 21:31] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 217]
 
 ## GTM tool spend
 
@@ -2644,6 +2706,76 @@ Items:
 - claim (explanation): Alex Lindahl and Everett (Clay) says: Running the workflows spends real Clay credits and actions, and building with Codex spends real OpenAI tokens. [02:31] [jZR8ctZu8RI; Basics: what runs where, line 30]
 - claim (method): Alex Lindahl and Everett (Clay) says: Codex states the Clay credit cost and you approve it. The demo ran on Clay's own workspace, shown with a 50 million credit balance. [24:45] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 6: connect real data, line 114]
 - claim (advice): Alex Lindahl and Everett (Clay) says: Check the selected model, since the coding tool opens with the last one used and may waste tokens. [27:29, 27:57] [jZR8ctZu8RI; Side topics, line 201]
+
+## Hiring and job search
+
+Sources: 7
+Also called: hiring, interviewing, getting hired, compensation, job demand, job posts, pay negotiation, performance bonuses, salaries
+
+Links:
+- link not explained: GTM engineering. [DoPx2vGYkoA]
+- link not explained: GTM engineering. [pudUuhy5BgQ]
+- link not explained: Service business models. [pudUuhy5BgQ]
+
+Items:
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland has never hired anyone. [51:36] [Wnwr4UOdpjQ; Hiring a product marketer, line 229]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: His last two full-time roles came through people who knew his work, not through applications. [51:44, 51:52] [Wnwr4UOdpjQ; Hiring a product marketer, line 230]
+- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring managers should ask people whose work they follow if they are open to a role. [51:59, 52:02, 52:14] [Wnwr4UOdpjQ; Hiring a product marketer, line 231]
+- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Being hired for known work made his first weeks easier, as he could state his skills and where to start. [52:25, 52:29] [Wnwr4UOdpjQ; Hiring a product marketer, line 232]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring assignments gave him little, so he switched to a call where the candidate brings and walks through past work, such as writing, a launch or a sales deck, which shows actual work and reveals the candidate's process and how much came from them versus others. [52:38, 52:43, 52:44, 52:48, 52:53, 52:58, 53:05, 53:12] [Wnwr4UOdpjQ; Hiring a product marketer, line 233]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As the first product marketer hiring the second, he wanted a generalist, not a pricing or competitive intelligence specialist. [53:26, 53:34, 53:42] [Wnwr4UOdpjQ; Hiring a product marketer, line 237]
+- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: She asks what candidates loved and liked less in their old job, where disliking order-taking suggests a strategic person, and why, a year in, they are glad they took the job, where strategic impact or a launch scores higher than having learned things; these questions are rarely asked this way, so candidates cannot give rehearsed answers. [53:52, 53:57, 54:05, 54:12, 54:19, 54:23, 54:29, 54:32] [Wnwr4UOdpjQ; Hiring a product marketer, line 240]
+- claim (opinion): Hlib Storchak says: No role in sales and go-to-market is growing faster or paying better than GTM engineer right now. [00:00, 00:30] [dWLu_pxswo8; Position, line 11]
+- claim (explanation): Hlib Storchak says: The GTM engineer role does not need a degree; in GTM engineering, employers look at what you can do, not at degrees. [00:30, 12:56] [dWLu_pxswo8; Position, line 12]
+- claim (advice): Hlib Storchak says: To land a GTM engineer role, build your first agents and systems while still in sales and put them in a portfolio. [12:30, 12:56] [dWLu_pxswo8; Actions: how to land the role, line 22]
+- claim (advice): Hlib Storchak says: Apply directly to GTM agencies and in-house GTM teams, which he says are hiring for the role now. [12:56] [dWLu_pxswo8; Actions: how to land the role, line 23]
+- claim (advice): Hlib Storchak says: Join Slack communities run by Clay and other tools to see job posts and changes in the field. [12:56, 13:26] [dWLu_pxswo8; Actions: how to land the role, line 24]
+- claim (advice): Hlib Storchak says: Connect with people across platforms so updates and news about the field keep reaching you. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 25]
+- claim (advice): Hlib Storchak says: Send a Loom of an agent you built plus your outbound results with each job application. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 26]
+- claim (advice): Hlib Storchak says: Show your proof of work even if it feels small, and present it as strongly as you can. [13:52] [dWLu_pxswo8; Actions: how to land the role, line 27]
+- claim (advice): Hlib Storchak says: Start before you feel ready; doing the work comes first and the GTM engineer title follows. [13:52] [dWLu_pxswo8; Actions: how to land the role, line 28]
+- claim (opinion): Hlib Storchak says: When applying for GTM engineer roles, proof of work wins over a resume every time. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 31]
+- claim (result): Hlib Storchak says: The GTM engineer role grew from 2024 onward, from around 1,400 job posts for GTM engineer or related roles in mid 2025 to over 3,000 active posts in January 2026, and he thinks it is higher now. He calls this 200 percent growth over a year, though 1,400 to 3,000 is about 114 percent, so his figures do not agree. [03:09, 03:37] [dWLu_pxswo8; Demand and market figures, line 51]
+- claim (result): Hlib Storchak says: GTM engineer job posts grow 13 times faster than the wider tech job market. [03:37] [dWLu_pxswo8; Demand and market figures, line 55]
+- claim (result): Hlib Storchak says: Average GTM engineer pay is 127,000 USD a year, and skilled, valuable GTM engineers can earn more than the average. [03:37] [dWLu_pxswo8; Demand and market figures, line 56]
+- claim (result): Hlib Storchak says: A GTM engineer starting out earns around 5,000 USD a month, a very good GTM engineer at an agency earns up to 10,000 USD or EUR a month in base plus performance bonuses, and one at a big company or funded startup earns up to 20,000 a month, possibly 30,000 for the best. [11:23, 11:47] [dWLu_pxswo8; Pay, line 143]
+- claim (advice): Hlib Storchak says: Always negotiate performance bonuses and keep improving your pay plan with bonuses tied to how many clients or projects you handle, to grow your earnings each year. [11:47, 12:07] [dWLu_pxswo8; Pay, line 147]
+- claim (explanation): Hlib Storchak says: Some companies hire a GTM engineer, then give them RevOps and other non-GTM work such as churn dashboards, churn analytics and inbound qualification. [12:07, 12:30] [dWLu_pxswo8; Scope, line 151]
+- claim (advice): Hlib Storchak says: Agree the scope of a GTM engineer role before signing the contract, so the company does not ask for work outside it. [12:30] [dWLu_pxswo8; Scope, line 153]
+- claim (prediction): Hlib Storchak says: He expects viewers who follow his roadmap to land a well-paid GTM engineer role, make an impact and build a personal brand. [14:18] [dWLu_pxswo8; Side topics, line 160]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer thinks seriously about the system (captions unclear). [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 40]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer sees the whole sales process, not only their own part, and understands what happens upstream and downstream of what they build. [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 41]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer owns a number, is not a support function, and owns pipeline and is accountable for results. [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 43]
+- claim (result): Michael Saruggia says: Good full-time GTM engineer openings are mainly in the US and Canada: Toronto in Canada, and New York, San Francisco and perhaps Miami in the US; outside the US and Canada there is basically nothing full-time. Pay is six figures, 150K to 200K, with extreme cases at 300K to 500K a year. [00:08:11, 00:08:40, 00:09:38] [pudUuhy5BgQ; Three ways to earn, line 74]
+- claim (advice): Michael Saruggia says: A full-time GTM engineer job suits people who already have mid-market or startup experience. [00:08:40] [pudUuhy5BgQ; Three ways to earn, line 80]
+- claim (result): Michael Saruggia says: To check GTM engineer pay, search LinkedIn Jobs for 'GTM engineer', sort by this week, and check the ranges. The ranges he reads out are 150K to 250K, 110K to 150K and 130K to 175K. [00:10:37] [pudUuhy5BgQ; Salary evidence, line 88]
+- claim (result): Michael Saruggia says: Very few people apply to GTM engineer roles; by comparison, he says an OpenAI role in that pay range could get 500 applications in two hours (OpenAI name not checked). [00:10:37, 00:11:07] [pudUuhy5BgQ; Salary evidence, line 90]
+- claim (advice): Michael Saruggia says: Some companies pay a lot, so position yourself for the best openings. Outside the US, companies offering a Clay or GTM expert about 600 a month are simply not your ideal customer, so do not get angry; he also saw VP sales roles in the US offered at 7,000 dollars a year, which he calls a joke. [00:11:07, 00:11:36] [pudUuhy5BgQ; Salary evidence, line 92]
+- claim (advice): Tim Yakubson says: Send people Loom videos of work you have done to land a role. [00:33:49] [JV1rc3lbUZ4; Courses and learning sources, line 151]
+- claim (result): Tim Yakubson says: Shah says GTM Cafe is where she started and how she got her Deal Lab role. [00:49:14] [JV1rc3lbUZ4; Communities, line 228]
+- claim (advice): Tim Yakubson says: Join Clay's official community, where roles are posted. [00:50:14] [JV1rc3lbUZ4; Communities, line 229]
+- claim (product): Tim Yakubson says: Clay's Slack has a channel for people seeking opportunities. [00:52:05] [JV1rc3lbUZ4; Communities, line 237]
+- claim (advice): Tim Yakubson says: The field is new and welcoming; say you need help and use WhatsApp groups that post openings. [00:52:05, 00:52:33] [JV1rc3lbUZ4; Communities, line 238]
+- example: Steady follow-up and comments on Yakubson's posts led to working with him. [01:09:58] [JV1rc3lbUZ4; Breaking in from zero, line 310]
+- claim (advice): Tim Yakubson says: Post what you learn each day, so LinkedIn works as your CV and proof. [01:11:48] [JV1rc3lbUZ4; Breaking in from zero, line 319]
+- claim (advice): Tim Yakubson says: Build a visible presence early, since competition grows daily and agency owners hire from what they see. [01:12:16] [JV1rc3lbUZ4; Breaking in from zero, line 320]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Hiring demand stays high while layoffs rise. 1.5 to 2 million people might find jobs in 2026, later put at 1.5 million, or staying around 1.1 million. [40:24, 45:11] [eIO90LOus90; Position, line 18]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Disputes that job switches can rise, given how negative the market mood is. [40:50] [eIO90LOus90; Position, line 19]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: After disputing the hiring demand, one speaker ends up agreeing with Asad Zaman. [45:11, 45:39] [eIO90LOus90; Position, line 20]
+- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: When a few conversations suggest the job market is tough, remember that experiences differ sharply across the market. [38:14, 38:44] [eIO90LOus90; Actions and next steps, line 27]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Junior hiring first fell while senior hiring rose. That trend is now reversing, and some companies now need university graduates because they are better with AI tools. [07:30] [eIO90LOus90; Opening quiz: 2025 US figures, line 46]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Asad Zaman has repeatedly said he would never hire a former CEO as CRO. [25:04] [eIO90LOus90; Founder soft landings, line 116]
+- example: Talent concentrated too: Cursor took much of the good talent in its space, having product-market fit and resources, and prioritized talent to keep its edge. [36:55, 37:21] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 176]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: There are two job markets, one for very good people, for whom "it's never been harder" per the captions (possible mishearing or slip), and one for everybody else. This concentration amounts to inequality, with very unequal experiences. [38:14, 38:44] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 180]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: He has never seen a harder job market. [40:24] [eIO90LOus90; Chart: layoffs (Asad), line 199]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Hiring will be across the board but driven heavily by early and growth stage companies. They still hire many people, only fewer than companies their size once did. [41:46, 42:09] [eIO90LOus90; Chart: layoffs (Asad), line 202]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Disagrees that early and growth stage companies will drive hiring, hearing that institutional investors push them to use AI and not hire. [41:46, 42:09] [eIO90LOus90; Chart: layoffs (Asad), line 203]
+- example: One top AI company at $150 million ARR has 30 salespeople, where it once would have had 60 to 90, and still has open sales roles it cannot fill fast enough. [42:09, 42:35] [eIO90LOus90; Chart: layoffs (Asad), line 205]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Bloomberg data via eMarketer, GTM engineering job postings grew 205% from 2024 to 2025. [00:57] [xJBMTwArrWg; Job market, line 176]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Clay, more than 100 job listings with the GTM engineer title now appear monthly. [00:57] Sells: Clay (own-offer). [xJBMTwArrWg; Job market, line 177]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Forms of the GTM engineer job now exist at Cursor, Notion, Rippling, Lovable and Webflow. [00:57] [xJBMTwArrWg; Job market, line 178]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Companies place the GTM engineer role in RevOps, growth or sales, so job descriptions differ widely under one title. [17:45] [xJBMTwArrWg; Job market, line 180]
+- example: One GTM engineer posting pays $190k to $230k, while another pays far less for basically a different job. [17:45, 18:14] [xJBMTwArrWg; Job market, line 181]
 
 ## Reply handling
 
@@ -2805,6 +2937,42 @@ Items:
 - tool: Apify scrapes data, used here for LinkedIn. It works like an app store of scrapers, which it calls actors, and also has actors for sources such as Instagram, YouTube and Google Maps. [01:56, 02:26] [KBOk_ePE9Fk; Step 3: tools, line 44]
 - claim (product): Alex Vacca says: The reason to use Apify over Apollo is that it is free to start (the captions also appear to say pay as you go). [02:26] [KBOk_ePE9Fk; Step 3: tools, line 50]
 
+## AI adoption
+
+Sources: 6
+Also called: AI power users, how people use AI, what is an agent
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
+- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
+- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
+- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
+- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
+- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
+- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
+- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
+- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
+- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
+- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
+- claim (prediction): Crissy and Charlie says: AI is an incredible tool that will greatly improve what go-to-market teams can do and will open up things that were never possible before. [03:11, 04:09] [vguSh8vN00Y; Headcount, line 31]
+- claim (advice): Crissy and Charlie says: Some AI use cases do save much time, unlock value and cut people hours, so start with those with the most value and time saved and the least babysitting. Be careful with high-value, time-saving ones needing heavy babysitting, such as a home-built CRM; a value against babysitting matrix could probably be built. [09:40, 10:10, 10:38] [vguSh8vN00Y; Expectations and choosing use cases, line 73]
+- claim (explanation): Crissy and Charlie says: Level two of his maturity framework is a human working through a process with AI help, here Claude Code. [14:54] Sells: CS2 (own-offer). [vguSh8vN00Y; Which to use, line 101]
+- claim (advice): Crissy and Charlie says: Marketers should start from a clear goal for what they are building. [18:07] [vguSh8vN00Y; Which to use, line 111]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: If you cannot tell a computer what to do, you miss the value being created. [01:52] [xJBMTwArrWg; Clay's history, line 52]
+
 ## Build versus buy
 
 Sources: 6
@@ -2868,71 +3036,6 @@ Items:
 - claim (method): Michael Kyriakides says: His agency stopped paying for Clay about six or seven months ago, because running campaigns inside Clay became very difficult around the 10th client. He grants that Clay has improved a lot, but says their own engine fits their approach better. [00:46, 01:16] Sells: Prospectology (own-offer). [rAnJtbvq6xo; Position, line 12]
 - claim (opinion): Michael Kyriakides says: Qualification, which could get technical and complicated in Clay, is very simple in Claude Code if the brief is clear. [09:54, 10:11] [rAnJtbvq6xo; Position, line 15]
 - claim (opinion): Michael Kyriakides says: Data cleanup is much more efficient in Claude Code than in a Clay table, and this is his agency's preference. [11:13] [rAnJtbvq6xo; Position, line 16]
-
-## Hiring and job search
-
-Sources: 6
-Also called: hiring, interviewing, getting hired, compensation, job demand, job posts, pay negotiation, performance bonuses, salaries
-
-Links:
-- link not explained: GTM engineering. [DoPx2vGYkoA]
-- link not explained: GTM engineering. [pudUuhy5BgQ]
-- link not explained: Service business models. [pudUuhy5BgQ]
-
-Items:
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland has never hired anyone. [51:36] [Wnwr4UOdpjQ; Hiring a product marketer, line 229]
-- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: His last two full-time roles came through people who knew his work, not through applications. [51:44, 51:52] [Wnwr4UOdpjQ; Hiring a product marketer, line 230]
-- claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring managers should ask people whose work they follow if they are open to a role. [51:59, 52:02, 52:14] [Wnwr4UOdpjQ; Hiring a product marketer, line 231]
-- claim (result): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Being hired for known work made his first weeks easier, as he could state his skills and where to start. [52:25, 52:29] [Wnwr4UOdpjQ; Hiring a product marketer, line 232]
-- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Hiring assignments gave him little, so he switched to a call where the candidate brings and walks through past work, such as writing, a launch or a sales deck, which shows actual work and reveals the candidate's process and how much came from them versus others. [52:38, 52:43, 52:44, 52:48, 52:53, 52:58, 53:05, 53:12] [Wnwr4UOdpjQ; Hiring a product marketer, line 233]
-- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As the first product marketer hiring the second, he wanted a generalist, not a pricing or competitive intelligence specialist. [53:26, 53:34, 53:42] [Wnwr4UOdpjQ; Hiring a product marketer, line 237]
-- claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: She asks what candidates loved and liked less in their old job, where disliking order-taking suggests a strategic person, and why, a year in, they are glad they took the job, where strategic impact or a launch scores higher than having learned things; these questions are rarely asked this way, so candidates cannot give rehearsed answers. [53:52, 53:57, 54:05, 54:12, 54:19, 54:23, 54:29, 54:32] [Wnwr4UOdpjQ; Hiring a product marketer, line 240]
-- claim (opinion): Hlib Storchak says: No role in sales and go-to-market is growing faster or paying better than GTM engineer right now. [00:00, 00:30] [dWLu_pxswo8; Position, line 11]
-- claim (explanation): Hlib Storchak says: The GTM engineer role does not need a degree; in GTM engineering, employers look at what you can do, not at degrees. [00:30, 12:56] [dWLu_pxswo8; Position, line 12]
-- claim (advice): Hlib Storchak says: To land a GTM engineer role, build your first agents and systems while still in sales and put them in a portfolio. [12:30, 12:56] [dWLu_pxswo8; Actions: how to land the role, line 22]
-- claim (advice): Hlib Storchak says: Apply directly to GTM agencies and in-house GTM teams, which he says are hiring for the role now. [12:56] [dWLu_pxswo8; Actions: how to land the role, line 23]
-- claim (advice): Hlib Storchak says: Join Slack communities run by Clay and other tools to see job posts and changes in the field. [12:56, 13:26] [dWLu_pxswo8; Actions: how to land the role, line 24]
-- claim (advice): Hlib Storchak says: Connect with people across platforms so updates and news about the field keep reaching you. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 25]
-- claim (advice): Hlib Storchak says: Send a Loom of an agent you built plus your outbound results with each job application. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 26]
-- claim (advice): Hlib Storchak says: Show your proof of work even if it feels small, and present it as strongly as you can. [13:52] [dWLu_pxswo8; Actions: how to land the role, line 27]
-- claim (advice): Hlib Storchak says: Start before you feel ready; doing the work comes first and the GTM engineer title follows. [13:52] [dWLu_pxswo8; Actions: how to land the role, line 28]
-- claim (opinion): Hlib Storchak says: When applying for GTM engineer roles, proof of work wins over a resume every time. [13:26] [dWLu_pxswo8; Actions: how to land the role, line 31]
-- claim (result): Hlib Storchak says: The GTM engineer role grew from 2024 onward, from around 1,400 job posts for GTM engineer or related roles in mid 2025 to over 3,000 active posts in January 2026, and he thinks it is higher now. He calls this 200 percent growth over a year, though 1,400 to 3,000 is about 114 percent, so his figures do not agree. [03:09, 03:37] [dWLu_pxswo8; Demand and market figures, line 51]
-- claim (result): Hlib Storchak says: GTM engineer job posts grow 13 times faster than the wider tech job market. [03:37] [dWLu_pxswo8; Demand and market figures, line 55]
-- claim (result): Hlib Storchak says: Average GTM engineer pay is 127,000 USD a year, and skilled, valuable GTM engineers can earn more than the average. [03:37] [dWLu_pxswo8; Demand and market figures, line 56]
-- claim (result): Hlib Storchak says: A GTM engineer starting out earns around 5,000 USD a month, a very good GTM engineer at an agency earns up to 10,000 USD or EUR a month in base plus performance bonuses, and one at a big company or funded startup earns up to 20,000 a month, possibly 30,000 for the best. [11:23, 11:47] [dWLu_pxswo8; Pay, line 143]
-- claim (advice): Hlib Storchak says: Always negotiate performance bonuses and keep improving your pay plan with bonuses tied to how many clients or projects you handle, to grow your earnings each year. [11:47, 12:07] [dWLu_pxswo8; Pay, line 147]
-- claim (explanation): Hlib Storchak says: Some companies hire a GTM engineer, then give them RevOps and other non-GTM work such as churn dashboards, churn analytics and inbound qualification. [12:07, 12:30] [dWLu_pxswo8; Scope, line 151]
-- claim (advice): Hlib Storchak says: Agree the scope of a GTM engineer role before signing the contract, so the company does not ask for work outside it. [12:30] [dWLu_pxswo8; Scope, line 153]
-- claim (prediction): Hlib Storchak says: He expects viewers who follow his roadmap to land a well-paid GTM engineer role, make an impact and build a personal brand. [14:18] [dWLu_pxswo8; Side topics, line 160]
-- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer thinks seriously about the system (captions unclear). [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 40]
-- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer sees the whole sales process, not only their own part, and understands what happens upstream and downstream of what they build. [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 41]
-- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A good GTM engineer owns a number, is not a support function, and owns pipeline and is accountable for results. [00:11:11] [DoPx2vGYkoA; What to look for in a GTM engineer, line 43]
-- claim (result): Michael Saruggia says: Good full-time GTM engineer openings are mainly in the US and Canada: Toronto in Canada, and New York, San Francisco and perhaps Miami in the US; outside the US and Canada there is basically nothing full-time. Pay is six figures, 150K to 200K, with extreme cases at 300K to 500K a year. [00:08:11, 00:08:40, 00:09:38] [pudUuhy5BgQ; Three ways to earn, line 74]
-- claim (advice): Michael Saruggia says: A full-time GTM engineer job suits people who already have mid-market or startup experience. [00:08:40] [pudUuhy5BgQ; Three ways to earn, line 80]
-- claim (result): Michael Saruggia says: To check GTM engineer pay, search LinkedIn Jobs for 'GTM engineer', sort by this week, and check the ranges. The ranges he reads out are 150K to 250K, 110K to 150K and 130K to 175K. [00:10:37] [pudUuhy5BgQ; Salary evidence, line 88]
-- claim (result): Michael Saruggia says: Very few people apply to GTM engineer roles; by comparison, he says an OpenAI role in that pay range could get 500 applications in two hours (OpenAI name not checked). [00:10:37, 00:11:07] [pudUuhy5BgQ; Salary evidence, line 90]
-- claim (advice): Michael Saruggia says: Some companies pay a lot, so position yourself for the best openings. Outside the US, companies offering a Clay or GTM expert about 600 a month are simply not your ideal customer, so do not get angry; he also saw VP sales roles in the US offered at 7,000 dollars a year, which he calls a joke. [00:11:07, 00:11:36] [pudUuhy5BgQ; Salary evidence, line 92]
-- claim (advice): Tim Yakubson says: Send people Loom videos of work you have done to land a role. [00:33:49] [JV1rc3lbUZ4; Courses and learning sources, line 151]
-- claim (result): Tim Yakubson says: Shah says GTM Cafe is where she started and how she got her Deal Lab role. [00:49:14] [JV1rc3lbUZ4; Communities, line 228]
-- claim (advice): Tim Yakubson says: Join Clay's official community, where roles are posted. [00:50:14] [JV1rc3lbUZ4; Communities, line 229]
-- claim (product): Tim Yakubson says: Clay's Slack has a channel for people seeking opportunities. [00:52:05] [JV1rc3lbUZ4; Communities, line 237]
-- claim (advice): Tim Yakubson says: The field is new and welcoming; say you need help and use WhatsApp groups that post openings. [00:52:05, 00:52:33] [JV1rc3lbUZ4; Communities, line 238]
-- example: Steady follow-up and comments on Yakubson's posts led to working with him. [01:09:58] [JV1rc3lbUZ4; Breaking in from zero, line 310]
-- claim (advice): Tim Yakubson says: Post what you learn each day, so LinkedIn works as your CV and proof. [01:11:48] [JV1rc3lbUZ4; Breaking in from zero, line 319]
-- claim (advice): Tim Yakubson says: Build a visible presence early, since competition grows daily and agency owners hire from what they see. [01:12:16] [JV1rc3lbUZ4; Breaking in from zero, line 320]
-- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Hiring demand stays high while layoffs rise. 1.5 to 2 million people might find jobs in 2026, later put at 1.5 million, or staying around 1.1 million. [40:24, 45:11] [eIO90LOus90; Position, line 18]
-- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Disputes that job switches can rise, given how negative the market mood is. [40:50] [eIO90LOus90; Position, line 19]
-- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: After disputing the hiring demand, one speaker ends up agreeing with Asad Zaman. [45:11, 45:39] [eIO90LOus90; Position, line 20]
-- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: When a few conversations suggest the job market is tough, remember that experiences differ sharply across the market. [38:14, 38:44] [eIO90LOus90; Actions and next steps, line 27]
-- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Junior hiring first fell while senior hiring rose. That trend is now reversing, and some companies now need university graduates because they are better with AI tools. [07:30] [eIO90LOus90; Opening quiz: 2025 US figures, line 46]
-- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Asad Zaman has repeatedly said he would never hire a former CEO as CRO. [25:04] [eIO90LOus90; Founder soft landings, line 116]
-- example: Talent concentrated too: Cursor took much of the good talent in its space, having product-market fit and resources, and prioritized talent to keep its edge. [36:55, 37:21] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 176]
-- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: There are two job markets, one for very good people, for whom "it's never been harder" per the captions (possible mishearing or slip), and one for everybody else. This concentration amounts to inequality, with very unequal experiences. [38:14, 38:44] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 180]
-- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: He has never seen a harder job market. [40:24] [eIO90LOus90; Chart: layoffs (Asad), line 199]
-- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Hiring will be across the board but driven heavily by early and growth stage companies. They still hire many people, only fewer than companies their size once did. [41:46, 42:09] [eIO90LOus90; Chart: layoffs (Asad), line 202]
-- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Disagrees that early and growth stage companies will drive hiring, hearing that institutional investors push them to use AI and not hire. [41:46, 42:09] [eIO90LOus90; Chart: layoffs (Asad), line 203]
-- example: One top AI company at $150 million ARR has 30 salespeople, where it once would have had 60 to 90, and still has open sales roles it cannot fill fast enough. [42:09, 42:35] [eIO90LOus90; Chart: layoffs (Asad), line 205]
 
 ## Managing AI agents
 
@@ -3009,41 +3112,6 @@ Items:
 - example: The demo found 426 people at 92 cold email tool companies, and he claims this takes only a few minutes if the tools are already set up. [20:21, 20:42] [J04_XStLzP0; Apollo: find contacts, line 133]
 - tool: Apollo is a top tool besides Clay, needed for list building, including through Apollo actors. [01:00:16] [JV1rc3lbUZ4; Top tools besides Clay, line 275]
 - tool: Apollo is the most common database; it has limits now, but its filters and keywords matter. [01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 286]
-
-## AI adoption
-
-Sources: 5
-Also called: AI power users, how people use AI, what is an agent
-
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
-- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
-- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
-- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
-- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
-- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
-- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
-- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
-- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
-- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
-- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
-- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
-- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
-- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
-- claim (prediction): Crissy and Charlie says: AI is an incredible tool that will greatly improve what go-to-market teams can do and will open up things that were never possible before. [03:11, 04:09] [vguSh8vN00Y; Headcount, line 31]
-- claim (advice): Crissy and Charlie says: Some AI use cases do save much time, unlock value and cut people hours, so start with those with the most value and time saved and the least babysitting. Be careful with high-value, time-saving ones needing heavy babysitting, such as a home-built CRM; a value against babysitting matrix could probably be built. [09:40, 10:10, 10:38] [vguSh8vN00Y; Expectations and choosing use cases, line 73]
-- claim (explanation): Crissy and Charlie says: Level two of his maturity framework is a human working through a process with AI help, here Claude Code. [14:54] Sells: CS2 (own-offer). [vguSh8vN00Y; Which to use, line 101]
-- claim (advice): Crissy and Charlie says: Marketers should start from a clear goal for what they are building. [18:07] [vguSh8vN00Y; Which to use, line 111]
 
 ## Automated experimentation
 
@@ -3162,6 +3230,49 @@ Items:
 - claim (opinion): Nick Abraham says: A mature business ends up using all channels, through an agency or internal teams. [03:41] [WJhUygkLl_0; Position, line 16]
 - claim (opinion): Nick Abraham says: Other growth channels are getting harder too, so judge cold email against them, not in isolation. [03:13] [WJhUygkLl_0; Position, line 19]
 
+## Contact data quality
+
+Sources: 5
+Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment, landline removal, phone number verification
+
+Links:
+- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
+
+Items:
+- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
+- claim (opinion): Patrick Spychalski says: CRM hygiene and enrichment is arguably the most important use case. It is a major problem for mid-market and enterprise, and growing startups will hit it too, as years of old rules, hierarchy problems and stale data pile up. [01:03:38, 01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 367]
+- claim (advice): Patrick Spychalski says: A one-time CRM cleanup goes stale within a year, while a continuously updating system can solve this for good. [01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 370]
+- claim (explanation): Patrick Spychalski says: CRM data problems are stale (found years ago, e.g. 2015, probably wrong now), incorrect (entry errors or wrong provider data such as industry or revenue from ZoomInfo or Apollo), empty (missing email, headcount or location) and unstructured (mixed formats, such as headcount with and without a year, which hinders analysis). [01:04:00, 01:04:30, 01:04:59, 01:05:29] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 375]
+- claim (advice): Patrick Spychalski says: CRM enrichment is simple in theory but hard in CRMs with millions of records, such as at multi-billion-dollar firms, and fragile around hierarchy, deduplication, parent-child rules and workflow errors. Start by importing a low-stakes list into a tool like Clay. [01:05:29, 01:05:56, 01:06:24] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 380]
+- claim (advice): Patrick Spychalski says: Normalize data first so variants such as "fintech" and "financial technology" are not flagged as different. An agent comparison can treat them as the same; rigid matching causes false updates. [01:07:18, 01:07:46] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 383]
+- claim (product): Patrick Spychalski says: A well set up Clay flow keeps enriching new records from imported list views and only needs changes if the enrichment data changes in a major way. [01:08:09, 01:08:37] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 390]
+- claim (method): Michael Kyriakides says: Claude Code merges fields, fixes scraped personal names such as ones written fully in capitals, and cleans company names before they are used in copy. [10:44, 11:13] [rAnJtbvq6xo; Step 5: pick people and clean data, line 94]
+- tool: Exa gives a quick check through LinkedIn that the person still works at the company. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 106]
+- tool: A tool heard as "landline remover" (name not checked) can be used to clean landlines out of a list. [06:36] [HTAf1pWvUcY; Cleaning the data, line 84]
+- claim (advice): Hoani Taylor says: For now, send to the whole list, including Google Maps lists as they are, and accept that some texts hit landlines: Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. With unlimited or free data, adding numbers to double volume is cheaper than paying to verify and halving the list; at his goal of around 10,000 texts a day, and some days 30,000, validation would cost about $70 a day. [05:10, 05:39, 06:36, 07:07, 07:37] [HTAf1pWvUcY; Phone number data, line 72]
+- claim (advice): Hoani Taylor says: He has not seen texting unverified lists cause problems, but if many failures start causing issues, verification may be worth adding. [07:07, 07:37] [HTAf1pWvUcY; Cleaning the data, line 89]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Sales data decays as people change jobs, companies rename, emails fail and databases disagree. [08:33] [xJBMTwArrWg; Waterfall enrichment, line 115]
+
 ## Follow-up strategy
 
 Sources: 5
@@ -3267,48 +3378,6 @@ Items:
 - example: An SDR voicemail announces a new email with a calendar link under the subject "purple monkey". Unusual voicemail scripts make SDRs sound more enthusiastic than the usual monotone. [56:50, 57:18, 57:29] [WJhUygkLl_0; Follow-up and show rate, line 240]
 - claim (explanation): Nick Abraham says: Show rates are often very low for meetings booked purely by cold call, and SDRs chasing dial targets may book people with little interest or no intent to attend. [57:58, 58:25] [WJhUygkLl_0; Follow-up and show rate, line 242]
 - claim (result): Nick Abraham says: Start a group chat with the prospect and the account executive, with a meme. Abraham says it gave a good lift in what he calls appointment set rate on pure cold-call bookings. [58:25] [WJhUygkLl_0; Follow-up and show rate, line 244]
-
-## Contact data quality
-
-Sources: 4
-Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment, landline removal, phone number verification
-
-Links:
-- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
-- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
-
-Items:
-- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
-- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
-- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
-- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
-- claim (opinion): Patrick Spychalski says: CRM hygiene and enrichment is arguably the most important use case. It is a major problem for mid-market and enterprise, and growing startups will hit it too, as years of old rules, hierarchy problems and stale data pile up. [01:03:38, 01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 367]
-- claim (advice): Patrick Spychalski says: A one-time CRM cleanup goes stale within a year, while a continuously updating system can solve this for good. [01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 370]
-- claim (explanation): Patrick Spychalski says: CRM data problems are stale (found years ago, e.g. 2015, probably wrong now), incorrect (entry errors or wrong provider data such as industry or revenue from ZoomInfo or Apollo), empty (missing email, headcount or location) and unstructured (mixed formats, such as headcount with and without a year, which hinders analysis). [01:04:00, 01:04:30, 01:04:59, 01:05:29] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 375]
-- claim (advice): Patrick Spychalski says: CRM enrichment is simple in theory but hard in CRMs with millions of records, such as at multi-billion-dollar firms, and fragile around hierarchy, deduplication, parent-child rules and workflow errors. Start by importing a low-stakes list into a tool like Clay. [01:05:29, 01:05:56, 01:06:24] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 380]
-- claim (advice): Patrick Spychalski says: Normalize data first so variants such as "fintech" and "financial technology" are not flagged as different. An agent comparison can treat them as the same; rigid matching causes false updates. [01:07:18, 01:07:46] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 383]
-- claim (product): Patrick Spychalski says: A well set up Clay flow keeps enriching new records from imported list views and only needs changes if the enrichment data changes in a major way. [01:08:09, 01:08:37] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 390]
-- claim (method): Michael Kyriakides says: Claude Code merges fields, fixes scraped personal names such as ones written fully in capitals, and cleans company names before they are used in copy. [10:44, 11:13] [rAnJtbvq6xo; Step 5: pick people and clean data, line 94]
-- tool: Exa gives a quick check through LinkedIn that the person still works at the company. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 106]
-- tool: A tool heard as "landline remover" (name not checked) can be used to clean landlines out of a list. [06:36] [HTAf1pWvUcY; Cleaning the data, line 84]
-- claim (advice): Hoani Taylor says: For now, send to the whole list, including Google Maps lists as they are, and accept that some texts hit landlines: Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. With unlimited or free data, adding numbers to double volume is cheaper than paying to verify and halving the list; at his goal of around 10,000 texts a day, and some days 30,000, validation would cost about $70 a day. [05:10, 05:39, 06:36, 07:07, 07:37] [HTAf1pWvUcY; Phone number data, line 72]
-- claim (advice): Hoani Taylor says: He has not seen texting unverified lists cause problems, but if many failures start causing issues, verification may be worth adding. [07:07, 07:37] [HTAf1pWvUcY; Cleaning the data, line 89]
 
 ## CRM and pipeline management
 
@@ -3446,6 +3515,46 @@ Items:
 - claim (advice): Alex Lindahl and Everett (Clay) says: GTM engineers can codify how the best reps work and deploy it to everyone, raising the whole team's floor. [34:26] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay API vs Clay MCP, line 164]
 - claim (opinion): Alex Lindahl and Everett (Clay) says: Skills that call Clay and other tools suit distribution to a sales team through Codex, ChatGPT or Claude. [26:32] Sells: Clay (own-offer). [jZR8ctZu8RI; Side topics, line 196]
 
+## Growing a software company
+
+Sources: 3
+Also called: startup growth, listening to users
+
+Links:
+- is shaped by: GTM engineering. A profession built around a product is a very strong distribution strategy. [xJBMTwArrWg; How Clay built the category, line 157]
+
+Items:
+- claim (result): Alan D'Souza and Abhishek says: Zapmail announced 50 million dollars ARR this year. [00:00:45, 00:00:48] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 18]
+- claim (result): Alan D'Souza and Abhishek says: The video description says Zapmail went from zero to over 50 million dollars ARR in under 30 months, with over 25,000 customers. [description] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 19]
+- claim (result): Alan D'Souza and Abhishek says: Zapmail started in June 2024 at zero ARR, about 27 to 28 months before the interview. [00:01:10, 00:01:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 20]
+- example: In Zapmail's early days, around 10K ARR, the first 5 to 10 users asked for many changes. [00:01:21, 00:01:23, 00:01:28] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 21]
+- claim (method): Alan D'Souza and Abhishek says: The founder still works the support queue alongside his team. [00:01:36, 00:01:38] [EWSGECVxbCc; Zapmail growth story, line 22]
+- claim (method): Alan D'Souza and Abhishek says: The most important thing for his company is understanding what makes sense to users, so his team listens to users every day, runs tools that show what is breaking for users, and interviews users very regularly. [00:01:43, 00:01:44, 00:01:47, 00:01:50, 00:01:52, 00:01:54, 00:01:57] [EWSGECVxbCc; Zapmail growth story, line 23]
+- claim (advice): Alan D'Souza and Abhishek says: Build what users ask for, not what you picture. [00:02:02] [EWSGECVxbCc; Zapmail growth story, line 27]
+- claim (explanation): Alan D'Souza and Abhishek says: He credits Zapmail's growth to strong support and user love. [00:02:10] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 28]
+- claim (explanation): Alan D'Souza and Abhishek says: Fast delivery of requested features gives users confidence in what they are buying; a user told him issues raised and features requested appear on the Zapmail dashboard within about 2 weeks. [00:02:19, 00:02:28, 00:02:32, 00:02:34] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 29]
+- claim (prediction): Alan D'Souza and Abhishek says: Zapmail will keep scaling and adding what matters to users. [00:14:13, 00:14:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; What comes next, line 116]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Companies have three paths: AI-native companies chasing 400 to 500% growth, such as Owner.com, EliseAI and Lovable (Owner will not chase 300% at $100 million); AI-first but not AI-native SaaS companies adding AI to lift growth, which must show in growth or efficiency; and non-AI companies that retrench around long-term compounding value, which Pavilion will do. [11:21, 11:47] [eIO90LOus90; Three paths for companies (Sam), line 63]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Lovable says it reached its ARR mark faster than any company; captions give "4 billion" (figure not checked). [11:21] [eIO90LOus90; Three paths for companies (Sam), line 67]
+- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Founders who have the energy now have a big chance to reinvent themselves, and those who quit now will regret it, given what is about to happen. [17:10, 17:38] [eIO90LOus90; Non-AI exits and tired founders, line 83]
+- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Uber reached profit by raising prices, starving out Lyft and firing CEO Travis. [30:03] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 146]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay began in Brooklyn in 2017 with an idea unrelated to sales. Citing Forbes, Kareem Amin and Nicolae Rusan were working on what became Clay that year (name not checked). [01:25, 01:52] [xJBMTwArrWg; Clay's history, line 50]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Kareem Amin wanted people to have programmers' power without becoming software engineers. Clay's first aim was to make APIs and software tools easier for ordinary people through a spreadsheet, which is in effect programming with inputs, formulas, rules and dependencies. [01:25, 02:15, 23:48] [xJBMTwArrWg; Clay's history, line 51]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Varun Anand joined Clay in 2021, helped turn its focus into a go-to-market engine and later got the co-founder title for building it (partly citing Forbes). [01:52, 06:44] [xJBMTwArrWg; Clay's history, line 54]
+- example: Early users tried Clay for finding candidates (recruiters), prospecting (salespeople), a lightweight backend (engineers) and moving data into accounting software (one customer). Being able to do almost anything left no agreement on what Clay was for. [03:13, 03:39] [xJBMTwArrWg; The search for a customer, line 64]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's early years were more of a spiral than one decision that held. [04:08] Sells: Clay (own-offer). [xJBMTwArrWg; The search for a customer, line 70]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay kept building toward one interesting use case, then moving to the next. The product was powerful, but users often did not know what to return to it for daily. [04:08] [xJBMTwArrWg; The search for a customer, line 71]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing First Round, Clay still had close to zero revenue in spring 2022. Clay jokes that zero to one took about seven years, before much faster growth. [04:31] [xJBMTwArrWg; The search for a customer, line 73]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: Clay is an overnight success that was six years in the making. [04:31] [xJBMTwArrWg; The search for a customer, line 75]
+- example: The speaker once joined a webinar where nobody else showed up. [06:44] [xJBMTwArrWg; The search for a customer, line 76]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's breakthrough was to stop trying to serve everyone. Salespeople, growth teams and small agencies kept using it to find targets and get enough data to contact them. [04:58] [xJBMTwArrWg; The focus on outbound, line 79]
+- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: Customer testing kept turning up the same things from people doing outbound. [04:58] [xJBMTwArrWg; The focus on outbound, line 81]
+- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: The company chose go-to-market teams, specifically sales, starting with outbound. [05:52] [xJBMTwArrWg; The focus on outbound, line 85]
+- claim (method): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Amin, to narrow its focus Clay removed features that did not fit the target customer, changed its marketing, updated internal documentation and forced itself to stop chasing random use cases. The narrower target felt smaller than the original dream but made the product far more valuable to its users. [06:22] Sells: Clay (own-offer). [xJBMTwArrWg; The focus on outbound, line 86]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing First Round, Clay's revenue grew about 10x in 2022, about 10x in 2023 and about 6x in 2024. [06:44] [xJBMTwArrWg; Growth and scale, line 96]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Citing Clay, revenue grew 4x in 2025, it has more than 17,000 customers and it was on track for about $200 million in annual recurring revenue that quarter. Named customers include Anthropic, OpenAI, Google, Stripe, Visa and Siemens. [07:02] Sells: Clay (own-offer). [xJBMTwArrWg; Growth and scale, line 99]
+- claim (result): Narrator (AVRAGE), with inserted clips of other speakers says: Clay had raised $115 million by September 2026, at a valuation of $7.1 billion. [07:02] [xJBMTwArrWg; Growth and scale, line 100]
+
 ## Positioning and differentiation
 
 Sources: 3
@@ -3480,6 +3589,32 @@ Items:
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: An AI story is needed only for a premium price, and non-AI companies can still sell. [15:46, 16:16] [eIO90LOus90; Position, line 14]
 - claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: If you plan for 2026 at a traditional SaaS company, put your energy into the company's narrative. If your CEO is not working on that story, ask the hard questions. [15:46] [eIO90LOus90; Actions and next steps, line 23]
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Buyers purchase to fill a need and do not want to be sold to. [15:46] [eIO90LOus90; Chart: venture money moved to AI (AJ), line 134]
+
+## RevOps role
+
+Sources: 3
+Also called: RevOps, revenue operations
+
+Links:
+- includes: Company context for agents. Owning how metrics are measured is named as RevOps work. [-dwof7n7ELE; Jobs and the future of RevOps, line 146]
+- is part of: GTM engineering. Clay's contribution was joining RevOps and other older jobs around new tools. [xJBMTwArrWg; Where the role came from, line 38]
+
+Items:
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Fixing the data behind wrong AI answers is RevOps' responsibility. [15:25] [-dwof7n7ELE; Position, line 15]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Pressure to adopt AI from VCs, boards, executives and the wider company creates the opening for RevOps. [29:24] [-dwof7n7ELE; Jobs and the future of RevOps, line 141]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: RevOps can take a strategic role and stop making weekly reports for people who ask without much thought. [29:39] [-dwof7n7ELE; Jobs and the future of RevOps, line 142]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: RevOps people suit this AI work because they are systems people. [30:09] [-dwof7n7ELE; Jobs and the future of RevOps, line 144]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: Self-serve answers through Claude can replace many ad hoc tickets to RevOps. [14:10, 14:34] [-dwof7n7ELE; Jobs and the future of RevOps, line 145]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: RevOps, not a data team lacking business detail, should own how metrics are measured. Owning this is a chance to get a strategic seat that should not be missed. [14:10, 14:54] [-dwof7n7ELE; Jobs and the future of RevOps, line 146]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: RevOps should prove ROI with data, with four metrics at the centre. [31:00, 31:53] [-dwof7n7ELE; Results to show, line 150]
+- claim (result): Guillaume Jacquet and Matthew Volm says: About 30% of RevOps time goes to system building and 70% to other, largely reactive work (garbled). Giving the team self-serve BI through agents returns time to RevOps for building systems. [33:56, 34:26] [-dwof7n7ELE; Results to show, line 161]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: A metric to show is speed of insight to the CRO (inferred): data arrives at the start of the month, not a month late. [34:26] [-dwof7n7ELE; Results to show, line 162]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: In his model, at 5 to 20 million ARR, moving these metrics is worth 1.2 to 3.4 million. He calls that almost 30% of revenue from basics alone, though 1.2 on 5 is 24% and 3.4 on 20 is 17%. [34:26, 34:48] [-dwof7n7ELE; Results to show, line 171]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Doing the groundwork for agents puts you far ahead of others, including your own team. [36:05, 36:20] [-dwof7n7ELE; The trap and the cost of waiting, line 177]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: A CRO's job lasts about 18 months, with about two quarters to prove themselves, and helping the CRO succeed can make you a hero with a seat at the table. [36:47, 36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 179]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: The alternative to leading the AI work is being handed urgent tasks with no agenda of your own. [36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 181]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Sticking with the status quo is how you end up on the chopping block, and there is plenty of unfinished strategic work to take on. [37:22, 37:48] [-dwof7n7ELE; The trap and the cost of waiting, line 183]
+- claim (advice): Alex Lindahl and Everett (Clay) says: RevOps could build observability apps across Clay tables and workflows. [19:22, 19:46] Sells: Clay (own-offer). [jZR8ctZu8RI; Ideas to extend the app, line 175]
 
 ## Video in outreach
 
@@ -3748,26 +3883,6 @@ Items:
 - claim (result): Patrick Spychalski says: A client got about 30 positive replies from 100 or 200 messages before Dreamforce, had more meetings than it could attend and got a lot of closed-won revenue from the play. [01:03:14] [3jIhI-joTMc; 11. Event plays, line 362]
 - claim (method): Hlib Storchak says: Conference outreach angle for Shoptalk: say you saw they are going to Shoptalk, you are going too, state what you do and ask to meet. [08:57] [i_c2163FBtU; Scraping a gated attendee list, line 93]
 
-## Growing a software company
-
-Sources: 2
-Also called: startup growth, listening to users
-
-- claim (result): Alan D'Souza and Abhishek says: Zapmail announced 50 million dollars ARR this year. [00:00:45, 00:00:48] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 18]
-- claim (result): Alan D'Souza and Abhishek says: The video description says Zapmail went from zero to over 50 million dollars ARR in under 30 months, with over 25,000 customers. [description] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 19]
-- claim (result): Alan D'Souza and Abhishek says: Zapmail started in June 2024 at zero ARR, about 27 to 28 months before the interview. [00:01:10, 00:01:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 20]
-- example: In Zapmail's early days, around 10K ARR, the first 5 to 10 users asked for many changes. [00:01:21, 00:01:23, 00:01:28] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 21]
-- claim (method): Alan D'Souza and Abhishek says: The founder still works the support queue alongside his team. [00:01:36, 00:01:38] [EWSGECVxbCc; Zapmail growth story, line 22]
-- claim (method): Alan D'Souza and Abhishek says: The most important thing for his company is understanding what makes sense to users, so his team listens to users every day, runs tools that show what is breaking for users, and interviews users very regularly. [00:01:43, 00:01:44, 00:01:47, 00:01:50, 00:01:52, 00:01:54, 00:01:57] [EWSGECVxbCc; Zapmail growth story, line 23]
-- claim (advice): Alan D'Souza and Abhishek says: Build what users ask for, not what you picture. [00:02:02] [EWSGECVxbCc; Zapmail growth story, line 27]
-- claim (explanation): Alan D'Souza and Abhishek says: He credits Zapmail's growth to strong support and user love. [00:02:10] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 28]
-- claim (explanation): Alan D'Souza and Abhishek says: Fast delivery of requested features gives users confidence in what they are buying; a user told him issues raised and features requested appear on the Zapmail dashboard within about 2 weeks. [00:02:19, 00:02:28, 00:02:32, 00:02:34] Sells: Zapmail (own-offer). [EWSGECVxbCc; Zapmail growth story, line 29]
-- claim (prediction): Alan D'Souza and Abhishek says: Zapmail will keep scaling and adding what matters to users. [00:14:13, 00:14:14] Sells: Zapmail (own-offer). [EWSGECVxbCc; What comes next, line 116]
-- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Companies have three paths: AI-native companies chasing 400 to 500% growth, such as Owner.com, EliseAI and Lovable (Owner will not chase 300% at $100 million); AI-first but not AI-native SaaS companies adding AI to lift growth, which must show in growth or efficiency; and non-AI companies that retrench around long-term compounding value, which Pavilion will do. [11:21, 11:47] [eIO90LOus90; Three paths for companies (Sam), line 63]
-- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Lovable says it reached its ARR mark faster than any company; captions give "4 billion" (figure not checked). [11:21] [eIO90LOus90; Three paths for companies (Sam), line 67]
-- claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: Founders who have the energy now have a big chance to reinvent themselves, and those who quit now will regret it, given what is about to happen. [17:10, 17:38] [eIO90LOus90; Non-AI exits and tired founders, line 83]
-- claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Uber reached profit by raising prices, starving out Lyft and firing CEO Travis. [30:03] [eIO90LOus90; Chart: losses before profit, and OpenAI, line 146]
-
 ## Inbound lead capture and routing
 
 Sources: 2
@@ -3823,31 +3938,6 @@ Items:
 - claim (product): Cody Schneider says: Cody Schneider says everything he showed in the video can be done in Graphed [12:34, 12:36] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 92]
 - claim (method): Hlib Storchak says: To set up the client reporting integrations, give Claude Code the API key, let it work out the rest (it reads API documentation in seconds and integrations are built by connecting API keys), then pick a dashboard format. [04:54, 05:21, 06:12] [i_c2163FBtU; Client reporting dashboard, line 55]
 - claim (method): Hlib Storchak says: Each client has a dashboard that pulls all campaigns and results from Salesforge, the sending tool, and gets a detailed report each Friday, for example at 2 pm CT, covering the past week's launched campaigns and results. He values this reporting layer because clients can easily see what is happening. [05:21, 05:46, 06:12] Sells: Salesforge (partner). [i_c2163FBtU; Client reporting dashboard, line 57]
-
-## RevOps role
-
-Sources: 2
-Also called: RevOps, revenue operations
-
-Links:
-- includes: Company context for agents. Owning how metrics are measured is named as RevOps work. [-dwof7n7ELE; Jobs and the future of RevOps, line 146]
-
-Items:
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: Fixing the data behind wrong AI answers is RevOps' responsibility. [15:25] [-dwof7n7ELE; Position, line 15]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: Pressure to adopt AI from VCs, boards, executives and the wider company creates the opening for RevOps. [29:24] [-dwof7n7ELE; Jobs and the future of RevOps, line 141]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: RevOps can take a strategic role and stop making weekly reports for people who ask without much thought. [29:39] [-dwof7n7ELE; Jobs and the future of RevOps, line 142]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: RevOps people suit this AI work because they are systems people. [30:09] [-dwof7n7ELE; Jobs and the future of RevOps, line 144]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: Self-serve answers through Claude can replace many ad hoc tickets to RevOps. [14:10, 14:34] [-dwof7n7ELE; Jobs and the future of RevOps, line 145]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: RevOps, not a data team lacking business detail, should own how metrics are measured. Owning this is a chance to get a strategic seat that should not be missed. [14:10, 14:54] [-dwof7n7ELE; Jobs and the future of RevOps, line 146]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: RevOps should prove ROI with data, with four metrics at the centre. [31:00, 31:53] [-dwof7n7ELE; Results to show, line 150]
-- claim (result): Guillaume Jacquet and Matthew Volm says: About 30% of RevOps time goes to system building and 70% to other, largely reactive work (garbled). Giving the team self-serve BI through agents returns time to RevOps for building systems. [33:56, 34:26] [-dwof7n7ELE; Results to show, line 161]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: A metric to show is speed of insight to the CRO (inferred): data arrives at the start of the month, not a month late. [34:26] [-dwof7n7ELE; Results to show, line 162]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: In his model, at 5 to 20 million ARR, moving these metrics is worth 1.2 to 3.4 million. He calls that almost 30% of revenue from basics alone, though 1.2 on 5 is 24% and 3.4 on 20 is 17%. [34:26, 34:48] [-dwof7n7ELE; Results to show, line 171]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: Doing the groundwork for agents puts you far ahead of others, including your own team. [36:05, 36:20] [-dwof7n7ELE; The trap and the cost of waiting, line 177]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: A CRO's job lasts about 18 months, with about two quarters to prove themselves, and helping the CRO succeed can make you a hero with a seat at the table. [36:47, 36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 179]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: The alternative to leading the AI work is being handed urgent tasks with no agenda of your own. [36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 181]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: Sticking with the status quo is how you end up on the chopping block, and there is plenty of unfinished strategic work to take on. [37:22, 37:48] [-dwof7n7ELE; The trap and the cost of waiting, line 183]
-- claim (advice): Alex Lindahl and Everett (Clay) says: RevOps could build observability apps across Clay tables and workflows. [19:22, 19:46] Sells: Clay (own-offer). [jZR8ctZu8RI; Ideas to extend the app, line 175]
 
 ## Sales and marketing alignment
 
@@ -4396,6 +4486,7 @@ Items:
 - rAnJtbvq6xo: Claude Code for Cold Email: Our Full Campaign Build, Michael Kyriakides. https://www.youtube.com/watch?v=rAnJtbvq6xo
 - t2G1N1pS_dY: How To Write Copy So Good it Feels Illegal (with claude code), Jayden Leilua. https://www.youtube.com/watch?v=t2G1N1pS_dY
 - vguSh8vN00Y: Can AI Really do More with Less Time?, Clay v. Claude Code, Replace Scoring with Signals?, Crissy and Charlie. https://www.youtube.com/watch?v=vguSh8vN00Y
+- xJBMTwArrWg: How this Tech Startup Created GTM Engineers, Narrator (AVRAGE), with inserted clips of other speakers. https://www.youtube.com/watch?v=xJBMTwArrWg
 - xLgUmmygR2I: How To Send 1,000 Cold Emails/day So You Never Have to Cold Call Again, Jayden Leilua. https://www.youtube.com/watch?v=xLgUmmygR2I
 - xcmKswWJSY0: How Air.inc Runs Outbound as a State Machine | Tom Bonagura, GTM Engineer, Tom Bonagura (audience members ask questions). https://www.youtube.com/watch?v=xcmKswWJSY0
 - xmaYkKmE0aM: I Tried sending 62,000 Cold Emails in a week (raw results), Jayden Leilua. https://www.youtube.com/watch?v=xmaYkKmE0aM
