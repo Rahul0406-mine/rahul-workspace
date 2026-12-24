@@ -346,3 +346,7 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-25 00:22,BGGD08Hponc,3-points,all,11007,0,8526,49,34.0,61.0,11005,claude-sonnet-5-6
 2026-12-25 00:22,v3DIZLYgGrE,3-points,all,15689,0,12638,66,34.0,61.0,15687,claude-sonnet-5-6
 2026-12-25 00:22,v3DIZLYgGrE,3-topic-names,all,4467,0,127,3,36.0,61.0,4465,claude-sonnet-5-6
+2026-12-25 00:23,26YGlf4IxQE,5-tag-fix1,p2,13174,3016,6428,36,35.0,61.0,13172,claude-sonnet-5-6
+2026-12-25 00:23,26YGlf4IxQE,5-tag,p1,9942,3016,11937,63,34.0,61.0,9940,claude-sonnet-5-6
+2026-12-25 00:23,XKXKCbAcsnA,5-tag,p1,13224,3016,6382,39,35.0,61.0,13222,claude-sonnet-5-6
+2026-12-25 00:23,XKXKCbAcsnA,5-tag-rows1,p1,1049,3016,181,4,37.0,62.0,1047,claude-sonnet-5-6
