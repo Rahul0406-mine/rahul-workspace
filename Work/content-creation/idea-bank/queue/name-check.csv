@@ -1780,3 +1780,46 @@ rAnJtbvq6xo,Michael Kyriakides (Prospectology),189,number,The last step offers a
 rAnJtbvq6xo,Michael Kyriakides (Prospectology),195,number,He mentions a recent post on the 20,confirmed,,20,transcript
 rAnJtbvq6xo,Michael Kyriakides (Prospectology),202,tool,"HeyReach, listed tool",confirmed,,HeyReach,title or description
 rAnJtbvq6xo,Michael Kyriakides (Prospectology),224,tool,Calendly booking link,confirmed,,Calendly,title or description
+HTAf1pWvUcY,Hoani Taylor,3,person,"Hoani Taylor, the channel and speaker",confirmed,,Hoani Taylor,title or description
+HTAf1pWvUcY,Hoani Taylor,3,tool,"YouTube, the source platform",not settled,,YouTube,none
+HTAf1pWvUcY,Hoani Taylor,5,tool,"Claude, the AI tool",confirmed,,Claude,transcript
+HTAf1pWvUcY,Hoani Taylor,21,other,"TCPA, US texting law",confirmed,,TCPA,transcript
+HTAf1pWvUcY,Hoani Taylor,21,other,"10DLC, carrier messaging rules",confirmed,,10DLC,transcript
+HTAf1pWvUcY,Hoani Taylor,28,tool,"Sendivo, SMS sending platform",confirmed,,Sendivo,title or description
+HTAf1pWvUcY,Hoani Taylor,32,number,"Messages sent Almost 200,000",confirmed,,"200,000",transcript
+HTAf1pWvUcY,Hoani Taylor,33,number,Delivered About 48.7%,confirmed,,48.7,transcript
+HTAf1pWvUcY,Hoani Taylor,34,number,"""Update rate"" (likely opt-out rate, not checked), which",confirmed,,0.13,transcript
+HTAf1pWvUcY,Hoani Taylor,35,number,"Response rate, which he says seems low 2.12%",confirmed,,2.12,transcript
+HTAf1pWvUcY,Hoani Taylor,37,number,Typical reply rate is 4 to 10% of,confirmed,,4,transcript
+HTAf1pWvUcY,Hoani Taylor,37,number,Typical reply rate is 4 to 10% of,confirmed,,10,transcript
+HTAf1pWvUcY,Hoani Taylor,40,number,10% end of reply rate range,confirmed,,10%,transcript
+HTAf1pWvUcY,Hoani Taylor,41,tool,"Google Maps, source of phone numbers",confirmed,,Google Maps,transcript
+HTAf1pWvUcY,Hoani Taylor,60,number,"Tool: his list of 100 B2B offers, downloadable",confirmed,,100,transcript
+HTAf1pWvUcY,Hoani Taylor,70,tool,"GetLeads, lead data tool (table row)",corrected,Get Leads,GetLeads,title or description
+HTAf1pWvUcY,Hoani Taylor,70,number,"300 million, size of GetLeads data set",confirmed,,300 million,transcript
+HTAf1pWvUcY,Hoani Taylor,70,number,"Get Leads More targeted data, unlimited, from a",confirmed,,$500,transcript
+HTAf1pWvUcY,Hoani Taylor,74,tool,"GetLeads, recommended for better targeting",corrected,Get Leads,GetLeads,title or description
+HTAf1pWvUcY,Hoani Taylor,75,tool,"GetLeads, connecting it to Claude",corrected,Get Leads,GetLeads,title or description
+HTAf1pWvUcY,Hoani Taylor,76,number,"Example request: 50,000 plumbing companies.",confirmed,,"50,000",transcript
+HTAf1pWvUcY,Hoani Taylor,77,number,"Example request: 50,000 HR managers at software companies.",confirmed,,"50,000",transcript
+HTAf1pWvUcY,Hoani Taylor,78,tool,"Claude Cowork, for pulling lead lists",confirmed,,Claude Cowork,transcript
+HTAf1pWvUcY,Hoani Taylor,80,tool,"Google Drive, for saving lists",confirmed,,Google Drive,transcript
+HTAf1pWvUcY,Hoani Taylor,84,tool,"Landline remover, list cleaning tool",not settled,,landline remover,none
+HTAf1pWvUcY,Hoani Taylor,87,number,"His volume goal is around 10,000 texts a",confirmed,,"10,000",transcript
+HTAf1pWvUcY,Hoani Taylor,87,number,"His volume goal is around 10,000 texts a",confirmed,,"30,000",transcript
+HTAf1pWvUcY,Hoani Taylor,88,number,"At that volume, validation would cost about $70",confirmed,,$70,transcript
+HTAf1pWvUcY,Hoani Taylor,96,number,Standard setup took about a week and cost,confirmed,,$7,transcript
+HTAf1pWvUcY,Hoani Taylor,97,number,"Fast-tracked setup, which he thinks is overnight, costs",confirmed,,hundred,transcript
+HTAf1pWvUcY,Hoani Taylor,100,number,"There are three options: call, reply from the",confirmed,,three,transcript
+HTAf1pWvUcY,Hoani Taylor,128,person,"Jimmy, contact at Sendivo calls",not settled,,Jimmy,none
+HTAf1pWvUcY,Hoani Taylor,128,person,"TJ, contact at Sendivo calls",not settled,,TJ,none
+HTAf1pWvUcY,Hoani Taylor,130,tool,"GetLeads, discount link",corrected,Get Leads,GetLeads,title or description
+HTAf1pWvUcY,Hoani Taylor,130,number,Interest: his Get Leads link gives a discount,confirmed,,5,transcript
+HTAf1pWvUcY,Hoani Taylor,131,tool,"GetLeads, trial credits",corrected,Get Leads,GetLeads,title or description
+HTAf1pWvUcY,Hoani Taylor,131,number,"Get Leads trial: free credits, heard as ""five",confirmed,,five thousand,transcript
+HTAf1pWvUcY,Hoani Taylor,133,number,Interest: the 100 offers list is his own,confirmed,,100,transcript
+HTAf1pWvUcY,Hoani Taylor,140,tool,"Sendr, description-only link",confirmed,,Sendr,title or description
+HTAf1pWvUcY,Hoani Taylor,140,tool,"Outengine, description-only link",confirmed,,Outengine,title or description
+HTAf1pWvUcY,Hoani Taylor,140,tool,"Smartlead, description-only link",confirmed,,Smartlead,title or description
+HTAf1pWvUcY,Hoani Taylor,140,tool,"Loom, in script prompt link",confirmed,,Loom,title or description
+HTAf1pWvUcY,Hoani Taylor,142,tool,"GetLeads, caption spelling note",corrected,Get Leads,GetLeads,title or description

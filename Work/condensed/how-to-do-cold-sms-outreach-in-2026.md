@@ -67,12 +67,12 @@ His own figures over a three-week period, sent through Sendivo:
 | Source | What you get | Cost | Time |
 |---|---|---|---|
 | Free lead lists on his website | Phone numbers on almost all, plus emails that SMS does not need; taken from Google Maps | Free | [04:41, 05:10] |
-| Get Leads | More targeted data, unlimited, from a set of about 300 million | $500 a month | [05:39] |
+| GetLeads | More targeted data, unlimited, from a set of about 300 million | $500 a month | [05:39] |
 
 - Sendivo told him carriers do not mind failed sends, unlike cold email where failures get you blocked. [05:10, 05:39]
 - He therefore says you can use the Google Maps lists as they are. [05:39]
-- For better targeting he recommends Get Leads. [05:39, 06:08]
-- Step: connect Get Leads to Claude. [06:08]
+- For better targeting he recommends GetLeads. [05:39, 06:08]
+- Step: connect GetLeads to Claude. [06:08]
 - Example request: 50,000 plumbing companies. [06:08]
 - Example request: 50,000 HR managers at software companies. [06:08]
 - He expects pulling lead lists through Claude Cowork to be the way forward. [11:48]
@@ -127,8 +127,8 @@ His own figures over a three-week period, sent through Sendivo:
 - He asks viewers who book a Sendivo call to say he referred them. [08:33]
 - He suggests asking Jimmy or TJ (names not checked) your technical and legal questions. [08:33]
 - He calls them very knowledgeable on the subject. [08:33]
-- Interest: his Get Leads link gives a discount (description code XOWBV, 5% off). [06:08, 11:19]
-- Get Leads trial: free credits, heard as "five thousand dollar credits" (amount not checked), before moving to paid. [11:19]
+- Interest: his GetLeads link gives a discount (description code XOWBV, 5% off). [06:08, 11:19]
+- GetLeads trial: free credits, heard as "five thousand dollar credits" (amount not checked), before moving to paid. [11:19]
 - Interest: the free lead lists are on his own website. [04:41, 12:15]
 - Interest: the 100 offers list is his own download. [04:11, 12:15]
 
@@ -139,7 +139,7 @@ His own figures over a three-week period, sent through Sendivo:
 - Repeated mentions of links below the video: merged into the lines above.
 - Description-only links (Sendr, Outengine, Smartlead, Loom script prompt, cold email list, revenue share offer): not discussed in the video; several look like referral links.
 - Captions say "sendivo", "Sandevo", "send Evo", "Sendiva", written Sendivo.
-- Captions say "get leads", written Get Leads.
+- Captions say "get leads", written GetLeads.
 - Captions say "10 dlc", written 10DLC.
 - Captions say "claude co-work", written Claude Cowork.
 - Captions say "update rate", kept as heard and marked as likely opt-out rate.
