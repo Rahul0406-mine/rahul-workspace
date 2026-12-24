@@ -101,7 +101,7 @@ None yet.
 - Asad: they endure a hard year, then sell those for a return. [22:00]
 - Asad: a 1.5x return on, say, a 2020 vintage could probably win a new fund. [22:00, 22:22]
 - AJ: fund managers want out of bottom-quartile companies quickly to redeploy the money. [22:41]
-- AJ: an investor he names as JR got him to see it from the fund manager's side. [22:41]
+- AJ: an investor he names as JR got him to see it from the fund manager's side. (name not checked) [22:41]
 - AJ: that led him to work on fixing retention in 2023. [23:09]
 - AJ: once a fund manager held that view of the company, there was no way out of it. [23:09]
 - AJ: without board alignment a CEO goes nowhere, even while making progress. [23:25]
@@ -220,7 +220,7 @@ AJ uses Crunchbase data on Silicon Valley scale-up investment.
 - AJ: drove the Pacific Coast Highway with his daughter in a red Mustang convertible. [47:05]
 - AJ: they visited the Mystery Spot, the Winchester House, tide pools and a Monterey museum. [47:05, 47:28]
 - AJ: the show is heading into year four. [47:57]
-- AJ: says Acquired and Founders took about nine years each to take off. [48:23]
+- AJ: says Acquired and Founders took about nine years each to take off. (name not checked) [48:23]
 
 ## Left out
 - Intro teaser lines: they repeat points made later.
