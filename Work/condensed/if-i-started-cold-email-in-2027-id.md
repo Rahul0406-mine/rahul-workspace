@@ -14,7 +14,7 @@ None yet.
 
 ## Proof cited
 - RB2B: cold email produced 42% of all revenue while it grew from zero to $4M annual recurring revenue in four months. [00:00]
-- Fyxer AI: sending peaked at over 8.8 million cold emails a month. [00:26]
+- Fyxer AI: sending peaked at over 8.8 million cold emails a month. (name not checked) [00:26]
 - Fyxer AI: over 4,200 user signups a month. [00:26]
 - Fyxer AI: $4.3M in annual pipeline revenue generated. [00:26]
 - Fyxer AI: went from product launch to a $10M Series A in 90 days. [00:26]
@@ -66,7 +66,7 @@ None yet.
 |---|---|---|
 | 100,000 | About 10 | [06:30] |
 | 1 million | About 25 | [06:30] |
-| 5 billion (as captioned, possibly 5 million) | At least 200 | [06:30] |
+| 5 billion (as captioned, possibly 5 million) | At least 200 (number not checked) | [06:30] |
 
 - Test fully different messages, angles and value propositions from the start, not subject line tweaks. [06:30]
 - Test whether AI personalisation helps. [06:30]
@@ -93,7 +93,7 @@ None yet.
 
 ## Copy and deliverability rules
 - What works differs sharply between clients. [08:49]
-- For RB2B (heard as "our b2b"), short punchy copy works very well. [08:49]
+- For RB2B (heard as "our b2b"), short punchy copy works very well. (name not checked) [08:49]
 - Some clients fail with short copy and need a more analytical style. [09:19]
 - Others need softer, happier, marketing and storytelling copy. [09:19]
 - For 99% of clients, sending follow-ups by email achieves nothing at all. [09:19]
