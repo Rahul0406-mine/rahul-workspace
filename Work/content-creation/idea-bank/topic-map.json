@@ -1053,6 +1053,24 @@
      "where": "Side topics, line 180"
     }
    }
+  },
+  "BGGD08Hponc": {
+   "title": "If I Started Cold Email in 2027, I'd Do This ($0-$5M/mo)",
+   "speaker": "Taylor Haren",
+   "file": "Work/condensed/if-i-started-cold-email-in-2027-id.md",
+   "link": "https://www.youtube.com/watch?v=BGGD08Hponc",
+   "interests": {
+    "Taylor Haren's cold email agency": {
+     "kind": "own-offer",
+     "seen_in": "BGGD08Hponc",
+     "where": "Side topics, line 143"
+    },
+    "Outfound.io": {
+     "kind": "own-offer",
+     "seen_in": "BGGD08Hponc",
+     "where": "Side topics, line 144"
+    }
+   }
   }
  },
  "topics": {
@@ -1633,6 +1651,22 @@
      "quote": "Record claimed: more than 10 million cold emails sent at his agency, Pipeline.tech. [00:00]",
      "where": "Position, line 11",
      "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "example",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "At RB2B, cold email produced 42% of all revenue while the company grew from zero to $4M annual recurring revenue in four months. [00:00]",
+     "quote": "RB2B: cold email produced 42% of all revenue while it grew from zero to $4M annual recurring revenue in four months. [00:00]",
+     "where": "Proof cited, line 16",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "example",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "At Fyxer AI (name not checked), sending peaked at over 8.8 million cold emails a month, with over 4,200 user signups a month and $4.3M in annual pipeline revenue generated. The company went from product launch to a $10M Series A in 90 days and later reached $17M annual recurring revenue before raising a $30M Series B. [00:26]",
+     "quote": "Fyxer AI: sending peaked at over 8.8 million cold emails a month. (name not checked) [00:26]",
+     "where": "Proof cited, line 17",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -1785,6 +1819,15 @@
       "reason": "Hormozi says the lead magnet makes or breaks a cold email.",
       "quote": "Hormozi: the lead magnet makes or breaks a cold email. [04:18]",
       "where": "Give before you ask, line 79"
+     },
+     {
+      "source": "BGGD08Hponc",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email results",
+      "reason": "A worthless offer gets no results even with the best copy and deliverability.",
+      "quote": "Example: even with the best copy and deliverability, a worthless free offer would not get results. [10:20]",
+      "where": "Copy and deliverability rules, line 106"
      }
     ],
     "list building": [
@@ -1862,7 +1905,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "26YGlf4IxQE",
-    "XKXKCbAcsnA"
+    "XKXKCbAcsnA",
+    "BGGD08Hponc"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -2185,6 +2229,76 @@
      "quote": "Abraham: run at least 3 to 4 campaigns to find the client's average email-to-lead ratio. [37:29]",
      "where": "Testing and judging, line 173",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start broad and treat email like ads: send as many strong message variants as budget and volume allow (25 campaigns across the whole market in his example) and let market response pick the winners. Guessing which 3% are ready to buy and which message will work is a common mistake, and testing one variant risks picking a loser and wrongly concluding cold email does not work, while broad testing shows what works, what does not and what to double down on. [01:41, 02:09, 02:27, 06:56, 07:19, 07:57]",
+     "quote": "Core approach: start broad, send many strong message variants, and let market response pick the winners instead of predicting them. [02:09, 02:27]",
+     "where": "Position, line 11",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "Every client starts with a three-month pilot to find the best-converting message before scaling. Building the channel probably takes six months, so the pilot aims to earn confidence in the process by day 90; he cites Alex Hormozi saying a new channel still takes him 12 months to build. [05:33, 06:01]",
+     "quote": "Every client starts with a three-month pilot to find the best-converting message before scaling. [05:33, 06:01]",
+     "where": "Step 3: test (90-day pilot), line 60",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A target for testing is a scalable campaign that signs up one user per 200 emails, which is then sent to the whole market. [06:01]",
+     "quote": "Target example: a scalable campaign that signs up one user per 200 emails, then sent to the whole market. [06:01]",
+     "where": "Step 3: test (90-day pilot), line 63",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Campaigns tested per month by email volume: about 10 at 100,000 emails, about 25 at 1 million, and at least 200 at 5 billion (as captioned, possibly 5 million; the number 200 is not checked). [06:30]",
+     "quote": "| 100,000 | About 10 | [06:30] |",
+     "where": "Step 3: test (90-day pilot), line 67",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "From the start, test fully different messages, angles, value propositions and offers, not subject line tweaks, and test whether AI personalisation helps. [06:30]",
+     "quote": "Test fully different messages, angles and value propositions from the start, not subject line tweaks. [06:30]",
+     "where": "Step 3: test (90-day pilot), line 71",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Each campaign should test one specific hypothesis about what the market responds to. [06:56]",
+     "quote": "Each campaign tests one specific hypothesis about what the market responds to. [06:56]",
+     "where": "Step 3: test (90-day pilot), line 74",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "example",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "Fyxer's worst campaign needed 25,000 emails per positive result, while its best signed up a user per 600 emails, which he calls a 50x spread. The product and offer were the same, and a special angle in the copy made the difference. [07:19, 07:49]",
+     "quote": "Fyxer's worst campaign needed 25,000 emails per positive result. [07:19]",
+     "where": "Step 3: test (90-day pilot), line 76",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "First expand wide to find targeting (he suggests calling this an accordion), then cut all losing campaigns and move to 70-20-10: 70% of volume to proven winners, 20% to improved or varied versions of them and 10% to completely new, very aggressive offers. The 10% is insurance because current winners will probably stop working within six months. [08:26, 08:49]",
+     "quote": "First expand wide to find targeting (he suggests calling this an accordion), then move to 70-20-10. [08:26]",
+     "where": "Step 4: scale with 70-20-10, line 83",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -2307,6 +2421,17 @@
       "quote": "With too few deals (common early on and with high contract values), test messaging on different ICPs. [16:48, 17:09]",
       "where": "1. ICP definition, line 97"
      }
+    ],
+    "sending infrastructure": [
+     {
+      "source": "BGGD08Hponc",
+      "type": "step-before",
+      "from": "sending infrastructure",
+      "to": "offer testing",
+      "reason": "The stated order builds infrastructure before testing widely.",
+      "quote": "Order: map the market, build infrastructure, test widely, scale winners with 70-20-10, set up evergreen campaigns, track the data. [01:13, 02:55, 05:33, 08:26, 12:13, 12:46]",
+      "where": "Position, line 12"
+     }
     ]
    },
    "sources": [
@@ -2320,7 +2445,8 @@
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "BGGD08Hponc"
    ]
   },
   "reply handling": {
@@ -3778,6 +3904,33 @@
      "quote": "Zartarian on Premium Inboxes: you buy domains, and it sets up Google and Microsoft inboxes and connects your sequencer within six hours of the order. [10:09]",
      "where": "Side topics, line 267",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "One sequencer, one domain provider and one inbox type means a single failure stops all cold email, so at high volume build full redundancy. Spread sending across Gmail, Outlook and SMTP inboxes and use the top three sequencers together (Instantly, Smartlead, Email Bison); this layered setup is how domains avoid burning over the long term. [02:55, 03:31, 04:00]",
+     "quote": "Risk: one sequencer, one domain provider and one inbox type means a single failure stops all cold email. [02:55]",
+     "where": "Step 2: infrastructure, line 36",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Each client has three sets: an odd set that runs in the first half of the month, an even set that runs in the second half, and a burner set kept as idle backup. [02:55, 03:24]",
+     "quote": "| Odd set | First half of the month | [02:55] |",
+     "where": "Step 2: infrastructure, line 41",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Set up inboxes in fingerprintless browsers with residential IPs, assign one IP to every 200 email accounts, and log a logged-out account back in from the same IP so it looks like one person on one device at home. This setup is very expensive and complex, but he says it is worth it for long-term infrastructure. [04:41, 05:10]",
+     "quote": "Set up inboxes in fingerprintless browsers with residential IPs. [04:41]",
+     "where": "Step 2: infrastructure, line 54",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -3853,6 +4006,15 @@
       "reason": "Good lists and scripts are useless if the infrastructure does not get mail delivered.",
       "quote": "Zartarian: infrastructure decides whether a campaign has any chance; good lists and scripts are useless if mail does not arrive. [09:17, 09:40]",
       "where": "Sending infrastructure, line 89"
+     },
+     {
+      "source": "BGGD08Hponc",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "The layered sending setup is how domains avoid burning over the long term.",
+      "quote": "This layered setup is how domains avoid burning over the long term. [04:00]",
+      "where": "Step 2: infrastructure, line 49"
      }
     ],
     "email warm up": [
@@ -3972,6 +4134,28 @@
       "quote": "Reason: a high bounce rate wrecks the infrastructure. [00:23:18]",
       "where": "Scraping and verifying, line 153"
      }
+    ],
+    "market segmentation": [
+     {
+      "source": "BGGD08Hponc",
+      "type": "step-before",
+      "from": "market segmentation",
+      "to": "sending infrastructure",
+      "reason": "The stated order maps the market before building infrastructure.",
+      "quote": "Order: map the market, build infrastructure, test widely, scale winners with 70-20-10, set up evergreen campaigns, track the data. [01:13, 02:55, 05:33, 08:26, 12:13, 12:46]",
+      "where": "Position, line 12"
+     }
+    ],
+    "offer testing": [
+     {
+      "source": "BGGD08Hponc",
+      "type": "step-before",
+      "from": "sending infrastructure",
+      "to": "offer testing",
+      "reason": "The stated order builds infrastructure before testing widely.",
+      "quote": "Order: map the market, build infrastructure, test widely, scale winners with 70-20-10, set up evergreen campaigns, track the data. [01:13, 02:55, 05:33, 08:26, 12:13, 12:46]",
+      "where": "Position, line 12"
+     }
     ]
    },
    "sources": [
@@ -3989,7 +4173,8 @@
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "BGGD08Hponc"
    ]
   },
   "cold email deliverability": {
@@ -4477,6 +4662,24 @@
      "quote": "Add spintax to every sentence for deliverability. [08:47]",
      "where": "7. Spintax in every sentence, line 85",
      "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Look up each recipient's inbox provider and send from the inbox type most likely to deliver to it, noting that the best pairing changes all the time. The right inbox and sequencer pairing, for example for Gmail recipients, usually delivers four times better than other combinations, and this matching alone has improved reply rates 3x to 16x. [04:00, 04:13]",
+     "quote": "Look up each recipient's inbox provider and send from the inbox type most likely to deliver to it. [04:00, 04:13]",
+     "where": "Step 2: infrastructure, line 50",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A best practice that holds roughly true across clients is to put no links in the first email, because spam filters read them as possible phishing. In the signature, spell the domain with \"(DOT)\" instead of linking it, as in salesautomation(DOT)systems. [09:51]",
+     "quote": "Some best practices hold roughly true across all clients. [09:51]",
+     "where": "Copy and deliverability rules, line 101",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -4552,6 +4755,15 @@
       "reason": "Good lists and scripts are useless if the infrastructure does not get mail delivered.",
       "quote": "Zartarian: infrastructure decides whether a campaign has any chance; good lists and scripts are useless if mail does not arrive. [09:17, 09:40]",
       "where": "Sending infrastructure, line 89"
+     },
+     {
+      "source": "BGGD08Hponc",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "The layered sending setup is how domains avoid burning over the long term.",
+      "quote": "This layered setup is how domains avoid burning over the long term. [04:00]",
+      "where": "Step 2: infrastructure, line 49"
      }
     ],
     "email warm up": [
@@ -4773,7 +4985,8 @@
     "HTAf1pWvUcY",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "XKXKCbAcsnA"
+    "XKXKCbAcsnA",
+    "BGGD08Hponc"
    ]
   },
   "email warm up": {
@@ -8169,6 +8382,33 @@
      "quote": "Write as if the email were one-to-one. [04:03]",
      "where": "3. Tailor to industry segment and job title, line 49",
      "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Before sending anything, know who could buy and which group to target first: count the total addressable market, list the subsets and verticals likely to behave very differently, and check how each segment relates to the product. [01:13, 02:27]",
+     "quote": "Before sending anything, know who could buy and which group to target first. [01:13]",
+     "where": "Step 1: map the total addressable market, line 26",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A huge market cannot get one identical blast, and the hard part is choosing where to spend first. For example, Fyxer, an AI inbox assistant for Gmail and Outlook, had 132 million potential US contacts. [01:13, 01:41]",
+     "quote": "Fyxer example: an AI inbox assistant for Gmail and Outlook had 132 million potential US contacts. [01:13, 01:41]",
+     "where": "Step 1: map the total addressable market, line 27",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Once copy wins, layer in segment tests on inbox type, seniority, industry, company size and their sub-combinations. Targeting the right combination has produced 7x differences between segments, and real winners come from combining segment tests with the earlier message tests. [10:42]",
+     "quote": "Once copy wins, layer in segmentation. [10:42]",
+     "where": "Step 5: segment, line 109",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -8248,6 +8488,15 @@
       "reason": "A narrow segment lets the copy be far more compelling.",
       "quote": "Abraham: a narrow segment lets the copy be far more compelling, and is the biggest edge now. [27:24, 27:53]",
       "where": "Segment and strategy, line 77"
+     },
+     {
+      "source": "BGGD08Hponc",
+      "type": "step-before",
+      "from": "cold email copy",
+      "to": "market segmentation",
+      "reason": "Segmentation is layered in once copy wins.",
+      "quote": "Once copy wins, layer in segmentation. [10:42]",
+      "where": "Step 5: segment, line 109"
      }
     ],
     "positioning and differentiation": [
@@ -8342,6 +8591,17 @@
       "quote": "With one persona and one segment per list, the script written for it is enough: the list becomes the message. [13:23]",
       "where": "10. AI personalization only where it makes sense, line 112"
      }
+    ],
+    "sending infrastructure": [
+     {
+      "source": "BGGD08Hponc",
+      "type": "step-before",
+      "from": "market segmentation",
+      "to": "sending infrastructure",
+      "reason": "The stated order maps the market before building infrastructure.",
+      "quote": "Order: map the market, build infrastructure, test widely, scale winners with 70-20-10, set up evergreen campaigns, track the data. [01:13, 02:55, 05:33, 08:26, 12:13, 12:46]",
+      "where": "Position, line 12"
+     }
     ]
    },
    "sources": [
@@ -8359,7 +8619,8 @@
     "rAnJtbvq6xo",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "XKXKCbAcsnA"
+    "XKXKCbAcsnA",
+    "BGGD08Hponc"
    ]
   },
   "ai assistants in outbound": {
@@ -11132,6 +11393,14 @@
      "quote": "His advice: first-time builders start with Bolt.new or Lovable, ship one magnet this week, then move to Claude Code. [22:27, 22:47]",
      "where": "Step 2 alternative: Bolt.new or Lovable, line 140",
      "source": "26YGlf4IxQE"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Campaign data can be queried in conversation with an AI agent such as Claude Code. [03:31]",
+     "quote": "Campaign data can be queried in conversation with an AI agent such as Claude Code. [03:31]",
+     "where": "Step 2: infrastructure, line 48",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -11533,6 +11802,15 @@
       "reason": "Claude Code is given the API key and builds the client reporting setup.",
       "quote": "Setup: give Claude Code the API key, let it work out the rest, then pick a dashboard format. [06:12]",
       "where": "Client reporting dashboard, line 61"
+     },
+     {
+      "source": "BGGD08Hponc",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "marketing analytics",
+      "reason": "An AI agent such as Claude Code can be used to query campaign data in conversation.",
+      "quote": "Campaign data can be queried in conversation with an AI agent such as Claude Code. [03:31]",
+      "where": "Step 2: infrastructure, line 48"
      }
     ],
     "content creation": [
@@ -11589,7 +11867,8 @@
     "jZR8ctZu8RI",
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
-    "26YGlf4IxQE"
+    "26YGlf4IxQE",
+    "BGGD08Hponc"
    ]
   },
   "pain research": {
@@ -12915,6 +13194,15 @@
      "quote": "Example: signed up to their list last week, got no welcome email, offers a free welcome flow build. [23:48]",
      "where": "Framework 5: relevant touch point plus observed issue, line 173",
      "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "What works differs sharply between clients: short punchy copy works very well for RB2B (name not checked), some clients fail with short copy and need a more analytical style, and others need softer, happier, marketing and storytelling copy. [08:49, 09:19]",
+     "quote": "What works differs sharply between clients. [08:49]",
+     "where": "Copy and deliverability rules, line 95",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -13088,6 +13376,15 @@
       "reason": "A narrow segment lets the copy be far more compelling.",
       "quote": "Abraham: a narrow segment lets the copy be far more compelling, and is the biggest edge now. [27:24, 27:53]",
       "where": "Segment and strategy, line 77"
+     },
+     {
+      "source": "BGGD08Hponc",
+      "type": "step-before",
+      "from": "cold email copy",
+      "to": "market segmentation",
+      "reason": "Segmentation is layered in once copy wins.",
+      "quote": "Once copy wins, layer in segmentation. [10:42]",
+      "where": "Step 5: segment, line 109"
      }
     ],
     "personalization": [
@@ -13340,7 +13637,8 @@
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
     "26YGlf4IxQE",
-    "XKXKCbAcsnA"
+    "XKXKCbAcsnA",
+    "BGGD08Hponc"
    ]
   },
   "offer creation": {
@@ -14137,6 +14435,15 @@
      "quote": "Offer something that addresses the recipient's own role and situation. [11:29]",
      "where": "9. Offer solves a personal pain or desire, line 102",
      "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A strong offer matters more than any copy technique: even with the best copy and deliverability, a worthless free offer would not get results. [10:20]",
+     "quote": "A strong offer matters more than any copy technique. [10:20]",
+     "where": "Copy and deliverability rules, line 105",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -14336,6 +14643,15 @@
       "reason": "Hormozi says the lead magnet makes or breaks a cold email.",
       "quote": "Hormozi: the lead magnet makes or breaks a cold email. [04:18]",
       "where": "Give before you ask, line 79"
+     },
+     {
+      "source": "BGGD08Hponc",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email results",
+      "reason": "A worthless offer gets no results even with the best copy and deliverability.",
+      "quote": "Example: even with the best copy and deliverability, a worthless free offer would not get results. [10:20]",
+      "where": "Copy and deliverability rules, line 106"
      }
     ],
     "cold sms outreach": [
@@ -14379,7 +14695,8 @@
     "KBOk_ePE9Fk",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "XKXKCbAcsnA"
+    "XKXKCbAcsnA",
+    "BGGD08Hponc"
    ]
   },
   "choosing an ai model for writing": {
@@ -15476,6 +15793,15 @@
      "quote": "The exact templates are offered at a link below the video. [15:17]",
      "where": "Side topics, line 185",
      "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "He sells a done-for-you build of this system to SaaS, AI and B2B services companies through a free intro call. The client results cited (Fyxer, RB2B and others, with Directive, Testimonial Hero and Abe, name not checked, also named) promote his agency, and he promotes his video on building a $32M cold email machine for Fyxer AI. [05:10, 15:03, 15:32]",
+     "quote": "Sells: a done-for-you build of this system for SaaS, AI and B2B services companies through a free intro call. [05:10, 15:03]",
+     "where": "Side topics, line 143",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {},
@@ -15518,7 +15844,8 @@
     "CFchTAjnMSQ",
     "jEkDgA8hPmo",
     "26YGlf4IxQE",
-    "XKXKCbAcsnA"
+    "XKXKCbAcsnA",
+    "BGGD08Hponc"
    ]
   },
   "personalization": {
@@ -16113,6 +16440,15 @@
      "quote": "When used, it should amplify the offer. [13:23]",
      "where": "10. AI personalization only where it makes sense, line 113",
      "source": "XKXKCbAcsnA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not over-personalise cold emails with AI. [10:20]",
+     "quote": "Do not over-personalise with AI. [10:20]",
+     "where": "Copy and deliverability rules, line 104",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -16351,7 +16687,8 @@
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
     "26YGlf4IxQE",
-    "XKXKCbAcsnA"
+    "XKXKCbAcsnA",
+    "BGGD08Hponc"
    ]
   },
   "automated experimentation": {
@@ -18049,6 +18386,15 @@
      "quote": "Credential: Clay is one platform behind over a million cold emails a month for his agency and its clients. [00:00]",
      "where": "Position, line 13",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "Taylor Haren says he has built cold email into a large revenue channel many times, that his agency sends over 12 million cold emails a month, and that it has sent over 50 million cold emails with this system. [00:00, 05:10, 15:32]",
+     "quote": "Track record claimed: he has built cold email into a large revenue channel many times. [00:00]",
+     "where": "Position, line 13",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {},
@@ -18087,7 +18433,8 @@
     "WJhUygkLl_0",
     "xJBMTwArrWg",
     "CFchTAjnMSQ",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "BGGD08Hponc"
    ]
   },
   "data enrichment": {
@@ -22201,6 +22548,23 @@
      "quote": "Each client has a dashboard that pulls all campaigns and results from Salesforge, the sending tool. [05:21, 05:46]",
      "where": "Client reporting dashboard, line 57",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "tool",
+     "interest": "Outfound.io",
+     "text": "Outfound.io is his own analytics product, in development for 18 months, that sits on top of the sequencers, analyses data from all of them, and is meant to unify outbound data and give users ownership of all their campaign data. It was not yet launched, was about to take its first beta users and had a waitlist open. [03:31, 13:37, 14:02]",
+     "quote": "Outfound.io sits on top, analysing data from all of them. [03:31]",
+     "where": "Step 2: infrastructure, line 47",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Set up attribution by having clients stream in signups, booked meetings and paying customers, then match those events against email send logs to see the days or weeks from email to signup, meeting or payment. [14:30]",
+     "quote": "Set up attribution: clients stream in signups, booked meetings and paying customers. [14:30]",
+     "where": "Step 7: tracking, line 137",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -22224,12 +22588,22 @@
       "reason": "Claude Code is given the API key and builds the client reporting setup.",
       "quote": "Setup: give Claude Code the API key, let it work out the rest, then pick a dashboard format. [06:12]",
       "where": "Client reporting dashboard, line 61"
+     },
+     {
+      "source": "BGGD08Hponc",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "marketing analytics",
+      "reason": "An AI agent such as Claude Code can be used to query campaign data in conversation.",
+      "quote": "Campaign data can be queried in conversation with an AI agent such as Claude Code. [03:31]",
+      "where": "Step 2: infrastructure, line 48"
      }
     ]
    },
    "sources": [
     "paF4J941uqg",
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "BGGD08Hponc"
    ]
   },
   "outbound system architecture": {
@@ -22972,6 +23346,24 @@
      "quote": "Scrape a lead list. [00:29, 34:18]",
      "where": "Workflow order, line 24",
      "source": "jEkDgA8hPmo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Build cold email in this order: map the market, build infrastructure, test widely, scale winners with 70-20-10, set up evergreen campaigns and track the data. [01:13, 02:55, 05:33, 08:26, 12:13, 12:46]",
+     "quote": "Order: map the market, build infrastructure, test widely, scale winners with 70-20-10, set up evergreen campaigns, track the data. [01:13, 02:55, 05:33, 08:26, 12:13, 12:46]",
+     "where": "Position, line 12",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Turn each winner into a \"pillar\": for example, Gmail-using SaaS founders, a specific sending inbox type, one conversion per 600 emails and a list of 300,000 go into the winning campaign, spread over 60 days and left running. Use the remaining volume to test other parts of the market for more pillars, while 70-20-10 keeps improving each pillar so it does not expire and the work is not lost. [11:55, 12:13, 12:35]",
+     "quote": "Example winner: Gmail-using SaaS founders, a specific sending inbox type, one conversion per 600 emails, a list of 300,000. [11:55]",
+     "where": "Step 6: evergreen campaigns, line 121",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -23039,7 +23431,8 @@
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
-    "jEkDgA8hPmo"
+    "jEkDgA8hPmo",
+    "BGGD08Hponc"
    ]
   },
   "account scoring": {
@@ -29842,6 +30235,50 @@
      "quote": "Bedard invites teams without an automated workflow to contact Upcell",
      "where": "Side topics, line 199",
      "source": "F1U-YNM3zoA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Base every decision on data, and do not trust what cannot be measured. [12:46]",
+     "quote": "Base every decision on data, and do not trust what cannot be measured. [12:46]",
+     "where": "Step 7: tracking, line 127",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Measure the human reply rate, meaning replies a person actually wrote, and calculate positive reply rate from human replies only, excluding out-of-office. Instantly, Smartlead and Email Bison calculate reply rates differently for the same campaign, with some counting out-of-office messages and autoresponders as replies and some not. [12:46, 13:14]",
+     "quote": "Sequencers (Instantly, Smartlead, Email Bison) calculate reply rates differently for the same campaign. [12:46, 13:14]",
+     "where": "Step 7: tracking, line 128",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Sequencers do not report the out-of-office rate, so watch it yourself: a jump from a 15% average to 40% means far more people are away, and other data should be adjusted for it. [13:37]",
+     "quote": "Sequencers do not report the out-of-office rate. [13:37]",
+     "where": "Step 7: tracking, line 132",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Track emails needed per lead, per positive reply and per signup. [14:02, 14:30]",
+     "quote": "Track emails needed per lead. [14:02]",
+     "where": "Step 7: tracking, line 134",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The campaign with the most positive replies was beaten by another on meetings booked, and that other campaign also had a higher show rate, visible only with proper analytics. [14:30, 14:59, 15:03]",
+     "quote": "Example: the campaign with the most positive replies was beaten by another on meetings booked. [14:30, 14:59]",
+     "where": "Step 7: tracking, line 139",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -29891,7 +30328,8 @@
     ]
    },
    "sources": [
-    "F1U-YNM3zoA"
+    "F1U-YNM3zoA",
+    "BGGD08Hponc"
    ]
   },
   "sales team management": {
@@ -30854,6 +31292,24 @@
      "quote": "Bussing: he thinks Justin Michael quotes a follow-up saying in his book, Seven Figure Formula (name not checked). [45:45]",
      "where": "Side topics, line 258",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "For 99% of clients, sending follow-ups by email achieves nothing at all. The exception is one current client whose fifth email performs while emails one to four do not. [09:19, 09:33]",
+     "quote": "For 99% of clients, sending follow-ups by email achieves nothing at all. [09:19]",
+     "where": "Copy and deliverability rules, line 99",
+     "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For evergreen campaigns, send the whole market one email every 60 days with no follow-up sequence, to avoid annoying the market into oblivion. Only about 3% of a market is ready to buy at any time, so write for the other 97% with one clear, consistent message and plan the brand and channel 12 to 24 months out; reaching people every one to two months means they think of you when they become ready to buy. [11:11, 11:26]",
+     "quote": "Send the whole market one email every 60 days with no follow-up sequence. [11:11]",
+     "where": "Step 6: evergreen campaigns, line 115",
+     "source": "BGGD08Hponc"
     }
    ],
    "related": {
@@ -30886,7 +31342,8 @@
     "rAnJtbvq6xo",
     "JNs9AKrjT28",
     "WJhUygkLl_0",
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "BGGD08Hponc"
    ]
   },
   "career development": {
