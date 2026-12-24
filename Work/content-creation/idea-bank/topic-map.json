@@ -635,6 +635,24 @@
      "where": "Side topics, line 193"
     }
    }
+  },
+  "qw0xdTtzK1w": {
+   "title": "Claude Code + Karpathy Destroys Every Lead Gen Agency",
+   "speaker": "Eric Nowoslawski",
+   "file": "Work/condensed/claude-code-karpathy-destroys-every-lead-gen-agency.md",
+   "link": "https://www.youtube.com/watch?v=qw0xdTtzK1w",
+   "interests": {
+    "Growth Engine X lead generation service": {
+     "kind": "own-offer",
+     "seen_in": "qw0xdTtzK1w",
+     "where": "Side topics, line 178"
+    },
+    "Clay": {
+     "kind": "partner",
+     "seen_in": "qw0xdTtzK1w",
+     "where": "Side topics, line 182"
+    }
+   }
   }
  },
  "topics": {
@@ -991,6 +1009,33 @@
      "quote": "Closing claim: this exact system runs daily and brings him hundreds of meetings. [01:19:22]",
      "where": "Position, line 19",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Eric Nowoslawski's team has over 50 customers, and he reports giving 200 to 300 positive responses a day across them. [00:00]",
+     "quote": "His team has over 50 customers. [00:00]",
+     "where": "Results he reports, line 31",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "An enterprise customer that was fully willing to try the idea, after being presented the strategy, saw reply rates double with the team writing no emails and uploading no leads by hand. [00:00, 01:27]",
+     "quote": "An enterprise customer's reply rates doubled after the strategy was presented to them. [00:00]",
+     "where": "Results he reports, line 33",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "From April 6 to 17, with figures pulled through the Smartlead API, automatic campaigns got 20.71 replies per 1,000 against 10.71 (about 1%) for other campaigns. The automatic ones held their pace into the second week, so he does not see it as a fluke. [00:29, 00:58]",
+     "quote": "Reply figures were pulled through the Smartlead API. [00:29]",
+     "where": "Results he reports, line 36",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {
@@ -1138,7 +1183,8 @@
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
     "hpp8e7NZsDY",
-    "J04_XStLzP0"
+    "J04_XStLzP0",
+    "qw0xdTtzK1w"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -4037,6 +4083,17 @@
       "quote": "| 2. Sending providers | Email, LinkedIn DM and cold calling | Smartlead, HeyReach, Salesfinity | 00:03:03, 00:03:30 |",
       "where": "Tech stack, line 36"
      }
+    ],
+    "email verification": [
+     {
+      "source": "qw0xdTtzK1w",
+      "type": "step-before",
+      "from": "email verification",
+      "to": "email sequencers",
+      "reason": "No email goes into Smartlead unless MillionVerifier has approved it.",
+      "quote": "No email goes into Smartlead unless MillionVerifier has approved it. [09:35]",
+      "where": "Guardrails he says to keep, line 172"
+     }
     ]
    },
    "sources": [
@@ -4055,7 +4112,8 @@
     "pudUuhy5BgQ",
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "qw0xdTtzK1w"
    ]
   },
   "list building": {
@@ -5315,6 +5373,33 @@
      "quote": "The energy supply campaign has 55 qualified leads. [11:43]",
      "where": "Step 7: Instantly campaigns, line 149",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Before experimenting, pull the entire TAM (total addressable market) and get every data point and qualitative signal you could reasonably want into Claude Code, so Claude Code or Codex makes no on-the-spot data decisions. Letting Claude pick segments on the fly, such as companies with a recent product launch, gave weak decisions, poor coverage, too small a sample and a failed test. [03:32, 03:56, 04:25, 05:44, 06:14]",
+     "quote": "Build the full TAM (total addressable market) data before running experiments. [03:32, 03:56]",
+     "where": "Actions and next steps, line 26",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Refresh the TAM data monthly, which is very easy with Claude Code and Codex. [04:25]",
+     "quote": "Refresh the data monthly, which he says is very easy with Claude Code and Codex. [04:25]",
+     "where": "Step 2: full TAM data up front, line 83",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The list is the message, a saying Eric Nowoslawski cites. [06:54]",
+     "quote": "A saying he cites: the list is the message. [06:54]",
+     "where": "Step 3: experiments, line 141",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {
@@ -5414,6 +5499,15 @@
       "reason": "Auto research changes the lead list as part of its experiments.",
       "quote": "It changes the copy and the lead list and runs the experiments for you.",
       "where": "Use 4: auto research, line 97"
+     },
+     {
+      "source": "qw0xdTtzK1w",
+      "type": "step-before",
+      "from": "list building",
+      "to": "automated experimentation",
+      "reason": "The full TAM data is built before experiments are run.",
+      "quote": "Build the full TAM (total addressable market) data before running experiments. [03:32, 03:56]",
+      "where": "Actions and next steps, line 26"
      }
     ],
     "email verification": [
@@ -5663,7 +5757,8 @@
     "hpp8e7NZsDY",
     "J04_XStLzP0",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "qw0xdTtzK1w"
    ]
   },
   "market segmentation": {
@@ -9117,6 +9212,15 @@
      "quote": "Supply email opens by saying he works with EU and US manufacturers who lost their main energy supplier and want new partners. [10:24, 12:37]",
      "where": "Step 6: copy, line 138",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "After approval the system suggests an email from the experiment and context and shows three to five contacts with contact and company details so you can write the message yourself, for example based on a VP of sales, a demo button and no sales team. He spent no time perfecting its email writing, since users have their own view of a good cold email, and you can add your own messaging skill to the repository. [07:14, 07:26, 07:55]",
+     "quote": "After approval it suggests an email based on the experiment and context. [07:14, 07:26]",
+     "where": "Step 4: copy, line 147",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {
@@ -9443,7 +9547,8 @@
     "DoPx2vGYkoA",
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "qw0xdTtzK1w"
    ]
   },
   "offer creation": {
@@ -10769,6 +10874,15 @@
      "quote": "Yakubson promotes his free two-hour Clay course, which he says took over a week to record. [01:13:41, 01:14:10]",
      "where": "Side topics, line 330",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Growth Engine X lead generation service",
+     "text": "His company sells lead generation and offers a free first campaign, with an application link in the description, aimed at B2B owners over $3 million revenue whose sales team lacks leads and who want it installed. For it they use their infrastructure, pull the list and write the copy, to prove leads before any contract. [10:46]",
+     "quote": "He sells lead generation: his company offers a free first campaign, with an application link in the description. [10:46]",
+     "where": "Side topics, line 178",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {},
@@ -10796,7 +10910,8 @@
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
     "J04_XStLzP0",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "qw0xdTtzK1w"
    ]
   },
   "personalization": {
@@ -11510,6 +11625,157 @@
      "quote": "create campaigns automatically from the report data",
      "where": "Plans in progress (his), line 25",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The self-improving cold outbound system optimizes for positive reply rate. [01:27]",
+     "quote": "The system optimizes for positive reply rate. [01:27]",
+     "where": "Decisions and current position, line 12",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Andrej Karpathy, a software engineer formerly at OpenAI, built an open source auto-research repository to train a small local model on a computation, running an experiment every five minutes and improving itself, described as machine learning run straight from a MacBook. Claude Code dropped the repository itself as unnecessary, so only its idea is used. [00:58, 01:27]",
+     "quote": "Karpathy's repository itself was dropped by Claude Code as unnecessary; only its idea is used. [01:27]",
+     "where": "Decisions and current position, line 13",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The public repository is largely about gathering company context, and without very good context none of the rest matters. [02:04, 02:33]",
+     "quote": "He says his repository is largely about gathering company context. [02:04]",
+     "where": "Decisions and current position, line 14",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "In the public version user approval is hard coded: you approve which experiments and campaigns run, including the next week's, and approve the copy before anything launches or is pushed to Smartlead with the contacts. [07:14, 08:16, 08:45, 09:35, 10:03, 10:09]",
+     "quote": "The public version waits for user approval before the next campaigns run. [08:45, 09:35]",
+     "where": "Decisions and current position, line 16",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "The previous era of outbound was getting as much data as possible and seeing what could be done with it. In the next era of marketing AI gets all the context and data and runs far more variations, faster than people could, with the same shift expected in outbound, paid media and organic; others are already doing it. [10:09, 10:38, 10:46]",
+     "quote": "He believes AI running experiments faster than people will start the next era of marketing. [10:09]",
+     "where": "Decisions and current position, line 17",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "tool",
+     "interest": "Growth Engine X lead generation service",
+     "text": "Install the public repository of Eric Nowoslawski's own company to run the system: https://github.com/growthenginenowoslawski/coldoutboundskills. [00:00]",
+     "quote": "Install the public repository (https://github.com/growthenginenowoslawski/coldoutboundskills). [00:00]",
+     "where": "Actions and next steps, line 24",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The system reads the copy of all past campaigns and the leads and companies they targeted, compares negative and positive replies, finds the campaigns with the highest positive response rate, and does more of what works and less of what does not, so no human has to come up with all the new ideas. [01:56, 02:04]",
+     "quote": "The system reads the copy of all past campaigns. [01:56]",
+     "where": "The idea behind it, line 51",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Give the system company context: enter your website so the skill learns what it can about the company and offer, run the automatic onboarding draft, then fill in the gaps. [02:33, 03:03]",
+     "quote": "Give it your company context. [02:33, 03:03]",
+     "where": "Actions and next steps, line 25",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Go for a walk and record a voice memo on your dream campaigns and target customer, then give its transcript to Codex, Claude Code or whatever runs the system. [02:33, 03:03]",
+     "quote": "He recommends going for a walk and recording a voice memo on your dream campaigns and target customer. [02:33, 03:03]",
+     "where": "Step 1: company context, line 63",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Onboarding builds Markdown files for the ideal customer profile (ICP), case study, value proposition and problem statement, plus what your customers care about and how you help them. [03:03, 03:32]",
+     "quote": "| ICP (ideal customer profile) Markdown file | [03:03] |",
+     "where": "Step 1: company context, line 68",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Headcount data has no current use and is kept for possible experiments: companies with sales leadership but zero sales individual contributors, many sales individual contributors but no sales leader, many marketing leaders but no individual contributors, and the ratios between these roles. [05:16]",
+     "quote": "Headcount data has no current use and is kept for possible later experiments. [05:16]",
+     "where": "Example: data collected for a company targeting B2B SaaS, line 119",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Once it has social proof, context, TAM companies and data points, Claude or Codex creates the first round of experiments: some campaigns come from data points that can uncover a pain, others are broad campaigns that share value propositions. [06:54, 07:14]",
+     "quote": "Claude or Codex creates the first round once it has social proof, context, TAM companies and data points. [06:54]",
+     "where": "Step 3: experiments, line 140",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Launch takes the company list, contact list, offer context, experiments and copy. The first batch of campaigns is loaded into Smartlead and Instantly, and the system tracks who has and has not been contacted so new experiments can keep running. [07:55, 08:16, 10:09]",
+     "quote": "Launch inputs are the company list, contact list, offer context, experiments and copy. [07:55]",
+     "where": "Step 5: launch and weekly loop, line 154",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Schedule a weekly review with a Claude Code routine or a Codex automation, for example every Friday, which reviews past performance, shows what was learned that week and helps propose the next campaigns. [08:16, 08:45, 09:35]",
+     "quote": "Schedule a weekly review with a Claude Code routine or a Codex automation. [08:16, 09:35]",
+     "where": "Actions and next steps, line 28",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Internally his team has the system create and send campaigns automatically. He will not release or promise that automatic sending, though he expects you could prompt for it. [08:45]",
+     "quote": "Internally, his team has it create and send campaigns automatically. [08:45]",
+     "where": "Step 5: launch and weekly loop, line 162",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep the call to action locked, which he calls the most important part: a meeting-booking goal stays on booking meetings and a lead magnet offer stays on that lead magnet, while the wording may vary. The reason is a fear that a generated campaign might give a customer's software away free. [08:45, 09:11]",
+     "quote": "Keep the call to action locked. [08:45]",
+     "where": "Guardrails he says to keep, line 166",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "He had shown customer company and TAM files stored in Supabase, but your copy runs locally from a CSV file, so no cloud setup is needed. [09:35]",
+     "quote": "He had shown customer company and TAM files stored in Supabase. [09:35]",
+     "where": "Guardrails he says to keep, line 174",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {
@@ -11533,6 +11799,15 @@
       "reason": "Auto research changes the lead list as part of its experiments.",
       "quote": "It changes the copy and the lead list and runs the experiments for you.",
       "where": "Use 4: auto research, line 97"
+     },
+     {
+      "source": "qw0xdTtzK1w",
+      "type": "step-before",
+      "from": "list building",
+      "to": "automated experimentation",
+      "reason": "The full TAM data is built before experiments are run.",
+      "quote": "Build the full TAM (total addressable market) data before running experiments. [03:32, 03:56]",
+      "where": "Actions and next steps, line 26"
      }
     ],
     "cold email copy": [
@@ -11556,13 +11831,25 @@
       "quote": "It connects to the sending tool, such as Smartlead or Instantly",
       "where": "Use 4: auto research, line 96"
      }
+    ],
+    "data enrichment": [
+     {
+      "source": "qw0xdTtzK1w",
+      "type": "step-before",
+      "from": "data enrichment",
+      "to": "automated experimentation",
+      "reason": "Every wanted data point and signal is collected before experimenting.",
+      "quote": "Fix: collect every data point and qualitative signal you would want on the companies before experimenting. [03:56, 04:25]",
+      "where": "Step 2: full TAM data up front, line 81"
+     }
     ]
    },
    "sources": [
     "RLHzU2_Xl5g",
     "DtiKujg-gfc",
     "dvSdi86fa9A",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "qw0xdTtzK1w"
    ]
   },
   "speaker background": {
@@ -12960,6 +13247,79 @@
      "quote": "A later check showed contacts found 10 out of 10, with emails found and verified. [09:11]",
      "where": "Step 5: fixes during the build, line 123",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "tool",
+     "interest": "Clay",
+     "text": "The standard company data shown in the B2B SaaS example can be had from Clay and its derived data points. The video description has his affiliate signup link for Clay. [04:25]",
+     "quote": "The standard company data shown can be had from Clay and its derived data points. [04:25]",
+     "where": "Example: data collected for a company targeting B2B SaaS, line 87",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "For a customer targeting B2B SaaS, custom data was collected on top of the standard data: the top need was knowing each company's sales motion and the second was each company's pricing. [04:25, 04:54]",
+     "quote": "Custom data was collected on top of it. [04:25, 04:54]",
+     "where": "Example: data collected for a company targeting B2B SaaS, line 88",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Sales motion data points: demo booking call to action, contact sales call to action, soft match and matched text, and \"Talk to sales\", \"Get a demo\" and \"Meet with somebody\" buttons. [04:54]",
+     "quote": "| Demo booking call to action | [04:54] |",
+     "where": "Example: data collected for a company targeting B2B SaaS, line 94",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Pricing data points: lowest and highest price listed on the website, enterprise plan and free trial. [05:16]",
+     "quote": "| Lowest price listed on the website | [05:16] |",
+     "where": "Example: data collected for a company targeting B2B SaaS, line 100",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Team data points: number of sales leaders, sales individual contributors and marketing leaders, and whether there is a CRO, VP of sales, director of sales, CMO, VP of marketing or go-to-market engineer. [05:44]",
+     "quote": "| Number of sales leaders | [05:44] |",
+     "where": "Example: data collected for a company targeting B2B SaaS, line 104",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Other data points: running Meta ads, running Google ads, having case studies on the website, which case studies are mentioned, and an offer summary. [05:44]",
+     "quote": "| Running Meta ads | [05:44] |",
+     "where": "Example: data collected for a company targeting B2B SaaS, line 113",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Most of the data comes from RapidAPI, Apify, Prospeo and BlitzAPI (the BlitzAPI name is not checked). [06:14]",
+     "quote": "| RapidAPI | Most of the data, together with the next three | [06:14] |",
+     "where": "Data tools, line 129",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The Batch API with GPT-5 Nano does some of the AI processing. [06:14]",
+     "quote": "| Batch API with GPT-5 Nano | Some of the AI processing | [06:14] |",
+     "where": "Data tools, line 134",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "To pick a data provider, tell Claude Code which data you want and ask who supplies it, or search Google. [06:43]",
+     "quote": "To pick a provider, tell Claude Code which data you want and ask who supplies it, or search Google. [06:43]",
+     "where": "Data tools, line 137",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {
@@ -13144,6 +13504,28 @@
       "quote": "A formula column converts that into text you can drop into an email, such as a line saying the prospects want help with cyber security and data protection. [00:27:21]",
       "where": "Clay enrichment, line 166"
      }
+    ],
+    "automated experimentation": [
+     {
+      "source": "qw0xdTtzK1w",
+      "type": "step-before",
+      "from": "data enrichment",
+      "to": "automated experimentation",
+      "reason": "Every wanted data point and signal is collected before experimenting.",
+      "quote": "Fix: collect every data point and qualitative signal you would want on the companies before experimenting. [03:56, 04:25]",
+      "where": "Step 2: full TAM data up front, line 81"
+     }
+    ],
+    "web scraping tools": [
+     {
+      "source": "qw0xdTtzK1w",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "data enrichment",
+      "reason": "A website crawling library is used to find keywords such as meeting booking wording.",
+      "quote": "| html2text (open source library) | Website crawling to find keywords such as meeting booking wording | [06:14] |",
+      "where": "Data tools, line 133"
+     }
     ]
    },
    "sources": [
@@ -13161,7 +13543,8 @@
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "qw0xdTtzK1w"
    ]
   },
   "account research": {
@@ -13761,6 +14144,15 @@
      "quote": "Rule in the pipeline: only verified contacts get copy. [09:54, 10:24]",
      "where": "Step 5: fixes during the build, line 127",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "No email goes into Smartlead unless MillionVerifier has approved it. [09:35]",
+     "quote": "No email goes into Smartlead unless MillionVerifier has approved it. [09:35]",
+     "where": "Guardrails he says to keep, line 172",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {
@@ -13834,6 +14226,17 @@
       "quote": "Rule in the pipeline: only verified contacts get copy. [09:54, 10:24]",
       "where": "Step 5: fixes during the build, line 127"
      }
+    ],
+    "email sequencers": [
+     {
+      "source": "qw0xdTtzK1w",
+      "type": "step-before",
+      "from": "email verification",
+      "to": "email sequencers",
+      "reason": "No email goes into Smartlead unless MillionVerifier has approved it.",
+      "quote": "No email goes into Smartlead unless MillionVerifier has approved it. [09:35]",
+      "where": "Guardrails he says to keep, line 172"
+     }
     ]
    },
    "sources": [
@@ -13842,7 +14245,8 @@
     "h8u840Wm-BI",
     "hpp8e7NZsDY",
     "J04_XStLzP0",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "qw0xdTtzK1w"
    ]
   },
   "gtm engineering": {
@@ -22735,6 +23139,22 @@
      "quote": "| A speaker | Serper (name not checked) | Local lead building; news, launches and fundraises | [01:05:51, 01:06:15] |",
      "where": "Top tools besides Clay, line 288",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "html2text, an open source library, is used for website crawling to find keywords such as meeting booking wording. [06:14]",
+     "quote": "| html2text (open source library) | Website crawling to find keywords such as meeting booking wording | [06:14] |",
+     "where": "Data tools, line 133",
+     "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Apify MCP is used for ads data and similar. [06:14]",
+     "quote": "| Apify MCP | Ads data and similar | [06:14] |",
+     "where": "Data tools, line 135",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {
@@ -22801,12 +23221,24 @@
       "quote": null,
       "where": null
      }
+    ],
+    "data enrichment": [
+     {
+      "source": "qw0xdTtzK1w",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "data enrichment",
+      "reason": "A website crawling library is used to find keywords such as meeting booking wording.",
+      "quote": "| html2text (open source library) | Website crawling to find keywords such as meeting booking wording | [06:14] |",
+      "where": "Data tools, line 133"
+     }
     ]
    },
    "sources": [
     "Ouq5ayjDmmI",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "qw0xdTtzK1w"
    ]
   },
   "creator and content research": {
@@ -23024,6 +23456,15 @@
      "quote": "He sells: the system without building it yourself, by application at seqnced.com (description, no timestamp).",
      "where": "Side topics, line 190",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Claude Code plus Andrej Karpathy's idea will wipe out every lead generation agency within 12 months, including Eric Nowoslawski's own. [00:00]",
+     "quote": "Main claim: Claude Code plus Karpathy's idea will wipe out every lead generation agency within 12 months, his own included. [00:00]",
+     "where": "Decisions and current position, line 11",
+     "source": "qw0xdTtzK1w"
     }
    ],
    "related": {
@@ -23053,7 +23494,8 @@
    "sources": [
     "pudUuhy5BgQ",
     "I8hLGFE2YNY",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "qw0xdTtzK1w"
    ]
   },
   "winning first clients": {
