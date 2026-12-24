@@ -91,7 +91,7 @@ Also called: selling through videos
 
 ## AI assistants in outbound
 
-Sources: 23
+Sources: 24
 Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams
 
 Links:
@@ -105,6 +105,7 @@ Links:
 - is a tool for: Cold email copy. Claude was used to build the copy grader by predicting campaign success from copy. [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
 - is a tool for: Cold email copy. The email scripts were written with the AI script writer. [N_HAfuyMlpM; Step 3: email copy, line 125]
 - is set against: Cold email copy. Alan sets strong copy that is not AI written against AI-written copy. [EWSGECVxbCc; AI agents sending email, line 111]
+- is shaped by: Company context for agents. An agent is useless without context, so context capture comes first. [b5cY2WkqlXs; Cookbooks, line 101]
 - is a tool for: Data enrichment. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
 - comes after: Data enrichment. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is a tool for: Data enrichment. Claude Code, with company tools connected, is used to run enrichment logic. [dWLu_pxswo8; Tool stack, line 134]
@@ -363,10 +364,13 @@ Items:
 - tool: PredictLeads can feed an existing stack through software such as Clay, or give an AI tool direct access through the PredictLeads MCP. The AI tools named are Claude, ChatGPT, Claude Code, Codex or another of your choice. [00:00, 00:28] Sells: PredictLeads (partner). [53XfM3wM7HI; Position, line 12]
 - claim (opinion): Tim Yakubson says: He favours PredictLeads because you work inside your own AI tool instead of clicking through a dashboard. [05:44, 07:29] Sells: PredictLeads (partner). [53XfM3wM7HI; Position, line 15]
 - claim (advice): Tim Yakubson says: To connect the MCP, open predictleads.com/dashboard, find the MCP connection option on the right and choose your AI tool. For Claude, open the PredictLeads listing (a community project in the Claude directory), click to connect, authorise access to your account (a screen he says provides the authentication keys and other details) and check it shows as connected. Then start a new chat, open the plus button and connectors, scroll down and check the PredictLeads toggle is on. Other tools, such as Visual Studio Code or ChatGPT, connect the same way: click the tool and authorise. [03:57, 04:26, 04:55, 05:15, 06:13] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 4: connect the MCP to Claude, line 53]
+- claim (explanation): Auré and an unnamed Cargo host says: A coding agent calls APIs, MCPs and CLIs, then loses it all when the session closes, including enrichment results and logic deployed into workflow or orchestration tools. The next session must pull the same data again, which makes a systematic, autonomous engine very hard to build. [05:58, 06:25, 06:54, 07:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; The problem, line 39]
+- tool: The agentic engagement cookbook engages people directly from the TAM, running a new agent on every person you want to contact. The agent sends emails, listens to email events and replies, aiming to book a demo meeting. In the Cargo UI, the "Engager" agent (name not checked) uses a send-email action on the mailbox to book meetings. [30:08, 30:36, 31:15, 31:44, 35:56, 36:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; 3. Agentic engagement, line 123]
+- claim (advice): Auré and an unnamed Cargo host says: Some people write a spec with one agent harness and review it with another, which works well, and the same cross-review works for code. It can be built into how you set up your repo. [02:36, 02:59] [b5cY2WkqlXs; Side topics, line 189]
 
 ## Speaker background
 
-Sources: 22
+Sources: 23
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -476,10 +480,14 @@ Also called: guest background, who is speaking
 - claim (unknown): Patrick Spychalski says: He was an early employee at Clay, has friends there and says he may be biased about it. [01:24, 01:15:21] [3jIhI-joTMc; Shelf life and credentials, line 17]
 - claim (unknown): Patrick Spychalski says: He planned to buy Salesforce stock while it was down on AI fears, but it rose after an Anthropic partnership first. [01:13:03, 01:13:24] [3jIhI-joTMc; Side topics, line 485]
 - claim (unknown): Patrick Spychalski says: This video is higher level than many of his others, which demo how to build systems. [01:20:56] [3jIhI-joTMc; Side topics, line 487]
+- claim (method): Auré and an unnamed Cargo host says: Every couple of months Cargo researches something new and shares it with its community, and it will be back in a few weeks with more. [02:06, 45:30] [b5cY2WkqlXs; Position, line 11]
+- claim (prediction): Auré and an unnamed Cargo host says: If it works, Cargo will release this more widely, with webinar attendees first to implement it. [44:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; Actions and next steps, line 29]
+- claim (product): Auré and an unnamed Cargo host says: Auré offers setup meetings: book one with him or message him on LinkedIn or "Microsoft" (name not checked). [44:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; Actions and next steps, line 30]
+- claim (unknown): Auré and an unnamed Cargo host says: Jonathan (name not checked) is one of the heaviest Cargo users. Event audiences are now spread widely, including many sign-ups from Latin America, whereas talks two years ago drew mostly Europeans and some Americans. This session was deliberately small, mostly people who have used Cargo or spoken with the team. [01:37, 02:59, 44:28] [b5cY2WkqlXs; Side topics, line 193]
 
 ## List building
 
-Sources: 21
+Sources: 22
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -496,6 +504,7 @@ Links:
 - is shaped by: Buying signals. Job postings are used as a trigger when filtering leads for a staffing client. [hpp8e7NZsDY; Apollo filtering, line 144]
 - is shaped by: Buying signals. The search filters the company list by technology and open roles alongside employee count. [53XfM3wM7HI; Step 5: run a search, line 68]
 - is part of: Campaign monitoring. The daily check runs a Clay workflow to refill leads when the campaign falls below the floor. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 134]
+- comes after: Company context for agents. TAM building is run after context is updated and uses it to suggest a first TAM. [b5cY2WkqlXs; 2. TAM building, line 116]
 - comes before: Data enrichment. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is shaped by: Data enrichment. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
 - comes before: Data enrichment. After the Maps scrape, AI enrichment searches for contacts at each company. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
@@ -690,6 +699,7 @@ Items:
 - example: Example search prompt: 20 UK SEO agencies with fewer than 50 employees that use HubSpot and have recent hiring in fulfilment roles such as project manager, campaign manager or client success manager. The search combines what he calls people search with employee count, technology and open role filters. [05:15, 05:44] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 5: run a search, line 65]
 - claim (result): Tim Yakubson says: The search sourced companies, checked HubSpot use and looked for open roles, showing seven examples as the taste of accounts he asked for. One company's SEO account manager opening was confirmed on its careers page. [06:32, 07:02] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 5: run a search, line 69]
 - example: He aimed to find lookalikes of his client Anika Digital (name not checked), which has given a testimonial, without using the word "lookalikes". He says the search did, and Anika Digital itself was one of the results. [06:32, 07:02] Sells: Tim Yakubson's client services (own-offer). [53XfM3wM7HI; Step 5: run a search, line 71]
+- tool: Run the TAM building cookbook after context is updated; it uses the context to suggest a good first TAM. It creates an infrastructure folder of code, including a data model that adapts to your context (the sample values shown are random). [28:02, 28:34, 29:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; 2. TAM building, line 116]
 
 ## Data enrichment
 
@@ -1159,7 +1169,7 @@ Items:
 
 ## Sending infrastructure
 
-Sources: 12
+Sources: 13
 Also called: inboxes and domains, infrastructure providers, daily sending limits, tenant limits, sending volume per mailbox, Sending limits, domain life, domain burnout, Domain lifespan
 
 Links:
@@ -1285,6 +1295,7 @@ Items:
 - claim (advice): Patrick Spychalski says: Do not send from the primary email, send no more than about 15 to 20 emails a day per inbox, and use multiple inboxes with no more than three per account. [45:18] [3jIhI-joTMc; Deliverability, line 269]
 - claim (advice): Patrick Spychalski says: Hire someone (Upwork or part-time) to set up Google and Microsoft inboxes by hand. [45:48] [3jIhI-joTMc; Deliverability, line 272]
 - claim (advice): Patrick Spychalski says: Avoid private-server email providers (about $5 an inbox), which often fail; his early private servers crashed and lost him money, and one bad user can bring down a whole private server. [45:48, 46:17, 46:32, 47:01] [3jIhI-joTMc; Deliverability, line 273]
+- tool: Asked by David (name not checked) how to set up outbound: define and buy a sending domain inside Cargo (example cargogtm.com, name not checked), create a mailbox on it under your name, and create an agent that sends from that mailbox. The agentic engagement cookbook sets up the domain, mailbox and agents automatically. [34:25, 35:00, 35:28] Sells: Cargo (own-offer). [b5cY2WkqlXs; Outbound setup, line 129]
 
 ## Market segmentation
 
@@ -1466,90 +1477,9 @@ Items:
 - example: The trigger for the offer is disruption in energy and manufacturing. [03:23] [CdHBkAhQHNc; Step 2: campaign plan, line 60]
 - claim (result): Patrick Spychalski says: The offer made in exchange for a call has driven the biggest response-rate changes. [47:24] [3jIhI-joTMc; Iteration and failure causes, line 284]
 
-## Offer testing
-
-Sources: 9
-Also called: split testing offers
-
-Links:
-- is done with: Account-based marketing. Recurly used ABM to test a sales hunch about a standalone offer in the market. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 109]
-- shapes: Cold email copy. Only market tests show which script is good. [xmaYkKmE0aM; Step 4: copy, line 79]
-- link not explained: Cold email copy. [xLgUmmygR2I]
-- shapes: Cold email copy. Several versions are written because nobody knows which will work. [t2G1N1pS_dY; Step 4: write the copy, line 41]
-- is shaped by: Cold email results. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
-- is shaped by: Cold email results. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
-- link not explained: Cold email results. [t2G1N1pS_dY]
-- is part of: GTM engineering. Launching and reviewing tests of a new offer, persona or follow-up is given as part of the GTM engineer's work. [DoPx2vGYkoA; The role, line 33]
-- is a tool for: Ideal customer profile. With too few deals, messaging is tested on different ICPs. [3jIhI-joTMc; 1. ICP definition, line 97]
-- comes after: Offer creation. The first offer rarely wins, so several are written and then tested. [xmaYkKmE0aM; Step 3: offer, line 64]
-- comes after: Offer creation. At least two offers are made, then run side by side. [xLgUmmygR2I; Step 4: offer, line 59]
-- link not explained: Offer creation. [t2G1N1pS_dY]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: the first offer is unlikely to win, so test several. [09:20] [xmaYkKmE0aM; Step 3: offer, line 64]
-- claim (method): Jayden Leilua says: Test: 1,000 emails a day per offer; the three or four with the highest reply rate go to the next phase, until one wins. [09:29, 09:38] [xmaYkKmE0aM; Step 3: offer, line 65]
-- claim (advice): Jayden Leilua says: Rule: only the market decides which script is good; test scripts, and test the pains too. [13:31, 13:40] [xmaYkKmE0aM; Step 4: copy, line 79]
-- claim (advice): Jayden Leilua says: Rule: let the market choose; run at least two offers side by side. [11:00, 11:12] [xLgUmmygR2I; Step 4: offer, line 59]
-- claim (method): Jayden Leilua says: Test: 500 emails a day per offer for two days, because an offer needs at least 1,000 sends to be judged. [11:12, 11:16] [xLgUmmygR2I; Step 4: offer, line 60]
-- claim (method): Jayden Leilua says: Keep the winner and test it against a new offer until one clearly wins. [11:33] [xLgUmmygR2I; Step 4: offer, line 61]
-- claim (advice): Jayden Leilua says: Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35] [t2G1N1pS_dY; Step 4: write the copy, line 41]
-- example: Email variant 2 has a separate Loom call to action, as they decided to test different calls to action across the variants [09:06, 09:09, 09:10, 09:12] [N_HAfuyMlpM; Step 3: email copy, line 120]
-- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as "a week, not a week". [00:00:58] [DoPx2vGYkoA; The role, line 33]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Recurly used ABM to test in the market first a sales hunch that large enterprise brands it never won could take one piece of a larger product as a standalone, lower-risk offer. [00:27:04, 00:27:34] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 108]
-- claim (method): Tim Yakubson says: For a new client, work out five possible message-market fits. [00:10:07] [JV1rc3lbUZ4; Day to day, line 61]
-- claim (method): Tim Yakubson says: Start about five campaigns, then double down on what works or build new ideas. [00:10:33] [JV1rc3lbUZ4; Day to day, line 63]
-- claim (advice): Remo Duzkale says: Use reply rate as the winning metric. [13:37] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 159]
-- claim (advice): Patrick Spychalski says: With too few deals (common early on and with high contract values), test messaging on different ICPs. A high response rate shows that group at least feels the problem the message addresses. [16:48, 17:09] [3jIhI-joTMc; 1. ICP definition, line 97]
-- claim (explanation): Patrick Spychalski says: Most remaining work in automated outbound is adjusting lists, keeping deliverability high and testing copy, personalization and offer. If enough testing gets nothing, the problem may be the product or offer; commoditized offers such as insurance or recruiting can struggle to get replies. [47:01, 47:24] [3jIhI-joTMc; Iteration and failure causes, line 281]
-
-## Workflow automation
-
-Sources: 9
-Also called: workflows, tool integrations, Zapier
-
-Links:
-- is set against: AI assistants in outbound. He says automation tools are now useless because Claude can put the described need live. [pudUuhy5BgQ; Tech stack, line 48]
-- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
-- is part of: GTM engineering. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
-- is a tool for: GTM engineering. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
-- link not explained: LinkedIn outreach. [hpp8e7NZsDY]
-- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
-- is a tool for: Reply handling. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
-- includes: Web scraping tools. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
-
-Items:
-- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
-- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
-- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
-- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
-- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
-- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
-- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
-- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
-- claim (advice): Alex Vacca says: Automation agencies can use any Apify actor as a step inside larger workflows. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 72]
-- claim (method): Alex Vacca says: His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 74]
-- claim (opinion): Michael Saruggia says: Layer 3 of the tech stack, automation, is workflow tools such as Make, n8n and Zapier. He claims Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20] [pudUuhy5BgQ; Tech stack, line 37]
-- example: Simple route without code: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16] [pudUuhy5BgQ; Coding, line 59]
-- claim (method): Jayden Leilua says: Aimfox integrates with Smartlead, Instantly, n8n workflows and Slack; they send replies to Slack and answer from there. [01:14:13] [hpp8e7NZsDY; Schedule and launch, line 399]
-- claim (method): Tim Yakubson says: Umar gets one or two daily requests for custom integrations where no native one exists. [00:11:30, 00:11:58] [JV1rc3lbUZ4; Day to day, line 69]
-- claim (method): Tim Yakubson says: Then automate collecting the data points the copy needs, on a schedule, with Clay or other tools. [00:15:41] [JV1rc3lbUZ4; Scope beyond outbound, line 86]
-- tool: Learn Postman to test APIs and webhooks without waiting for test or live data. n8n can also test a webhook with an HTTP POST call. [00:23:56, 00:24:26] [JV1rc3lbUZ4; Skills needed, line 114]
-- claim (advice): Tim Yakubson says: Learn HTTP APIs and webhooks, and connect email sequencers by API. [00:30:46] [JV1rc3lbUZ4; Programming, line 138]
-- claim (advice): Tim Yakubson says: Clay plus an automation tool (n8n, Make or Zapier) is a must today. [00:30:46] [JV1rc3lbUZ4; Programming, line 139]
-- tool: n8n (or Make, Zapier) is a top pick: n8n is more flexible but can be harder, and it always offers a way round a blocker. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 278]
-- tool: n8n or Make helps you think beyond Clay, which orchestrates the middle. [01:02:08, 01:02:16] [JV1rc3lbUZ4; Top tools besides Clay, line 281]
-- tool: n8n or Make is very important for automation. [01:06:44, 01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 290]
-- tool: Trigger.dev schedules and runs the automation. [05:33, 05:54] [CdHBkAhQHNc; Step 3: what was built, line 84]
-- example: The automated flow runs every day at 7 a.m.: check energy demand by scraping four sources, deduplicate, find each company's domain, enrich the company, find a contact, verify the contact, write the copy, store the record in Supabase and route it automatically to Instantly. The automation also checks that supply and demand fit. [05:54, 06:28, 06:57] [CdHBkAhQHNc; Step 4: daily automated flow, line 94]
-- tool: Clay is an orchestration layer with infrastructure you would otherwise build yourself: it runs hundreds of thousands of rows concurrently (hard to do with APIs), has built-in audiences and functions, has an MCP that lets Claude build Clay systems with each run visible in Clay, and offers hundreds of data providers in its marketplace. [01:10:41, 01:11:09] [3jIhI-joTMc; Clay, line 405]
-- claim (advice): Patrick Spychalski says: Clay pricing is complex (action and data credits), so size the build before buying, using a credit calculator such as the one on Clay's website. [01:11:37] [3jIhI-joTMc; Clay, line 410]
-- claim (product): Patrick Spychalski says: He offers The Kiln's internal Clay credit calculator to viewers who ask. [01:11:37] Sells: The Kiln agency services (own-offer). [3jIhI-joTMc; Side topics, line 482]
-- tool: n8n handles complex workflows beyond Clay's scope and has a good MCP. [01:14:04] [3jIhI-joTMc; Other tools, line 426]
-- tool: Clients use Snowflake, Segment, BigQuery and Databricks as data warehouses and lakes for product data. [01:14:55] [3jIhI-joTMc; Other tools, line 431]
-
 ## Account scoring
 
-Sources: 8
+Sources: 9
 Also called: account tiering, account triage, account qualification
 
 Links:
@@ -1598,78 +1528,11 @@ Items:
 - claim (advice): Patrick Spychalski says: A common mistake is to set an account score once and never revisit it. [23:52] [3jIhI-joTMc; 2. Account scoring, line 135]
 - claim (advice): Patrick Spychalski says: Calibrate scoring with 10 to 20 sure-fit accounts and 10 to 20 sure non-fits (for enterprise SaaS, Google is a sure fit and an underwater welding firm a zero). Sure fits should always score 10 and non-fits 0; close every gap, using the agent to find it. [23:52, 24:20, 24:49] [3jIhI-joTMc; 2. Account scoring, line 136]
 - claim (advice): Patrick Spychalski says: The hard cases are the middle ones, such as telling a 1 from a 2 out of 10, so test uncertain accounts against your own guess. The system is good when the agent's reasoned answers consistently match or improve on your guesses. [24:49, 25:19] [3jIhI-joTMc; 2. Account scoring, line 139]
-
-## Email verification
-
-Sources: 8
-Also called: list verification, email checks
-
-Links:
-- comes before: Cold email copy. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
-- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
-- shapes: Cold email deliverability. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
-- comes before: Email sequencers. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
-- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
-- link not explained: List building. [hpp8e7NZsDY]
-- comes after: List building. In the multi-tool order, companies and contacts are found first and then validated. [J04_XStLzP0; Method 2: several tools combined, line 98]
-- shapes: Sending infrastructure. A high bounce rate wrecks the infrastructure, so emails must be validated. [hpp8e7NZsDY; Scraping and verifying, line 153]
-
-Items:
-- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
-- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
-- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
-- claim (advice): Jayden Leilua says: Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 153]
-- tool: He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18] [hpp8e7NZsDY; Scraping and verifying, line 150]
-- example: Of his example list only about 5,000 emails were valid. [00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 155]
-- tool: Upload the Apollo export to ListMint, his validation tool of choice, then download the validated list. [21:18] [J04_XStLzP0; ListMint: validate, line 137]
-- claim (product): Matt Lucero says: Get Leads appears to do email validation itself. [21:18] Sells: Get Leads (partner). [J04_XStLzP0; ListMint: validate, line 138]
-- claim (advice): Remo Duzkale says: An email that is already found and verified does not need a second verification pass. [06:57] [CdHBkAhQHNc; Step 5: fixes during the build, line 109]
-- claim (method): Remo Duzkale says: Rule in the pipeline: only verified contacts get copy. [09:54, 10:24] [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
-- claim (advice): Eric Nowoslawski says: No email goes into Smartlead unless MillionVerifier has approved it. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- claim (advice): Patrick Spychalski says: Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 225]
-- claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
-
-## Email warm-up
-
-Sources: 8
-Also called: inbox warming
-
-Links:
-- shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
-- shapes: Cold email deliverability. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- shapes: Cold email deliverability. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
-- shapes: Cold email deliverability. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
-- link not explained: Email sequencers. [xmaYkKmE0aM]
-- is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- comes after: Sending infrastructure. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
-- is shaped by: Sending infrastructure. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
-- is part of: Sending infrastructure. Alan counts warm-up emails inside the daily safe sending volume. [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
-- is part of: Sending infrastructure. Warm-up length is listed as one of the things infrastructure covers. [hpp8e7NZsDY; Part 1: email infrastructure, line 24]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- claim (advice): Jayden Leilua says: Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47] [xLgUmmygR2I; Step 2: warm-up, line 34]
-- claim (product): Christian Bonnier, Daniel says: Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 47]
-- claim (advice): Tim Yakubson says: Switch on the Start warmup toggle on each mailbox in Apollo; for mailboxes never warmed before, choose Apollo's automated warm-up option, which he calls critical, then after clicking Continue fill in personal and inbox details to start warm-up. [07:22, 07:26, 07:35, 07:41, 08:10, 08:16, 08:20] [9ZgJyU9OCx0; Part 1: email deliverability, line 49]
-- claim (explanation): Tim Yakubson says: Warm-up trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox; its purpose is to build sender reputation before real outreach starts. [07:48, 07:56, 08:03, 08:08] [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- claim (advice): Tim Yakubson says: When the deliverability column reaches 100%, switch the mailbox toggle to inbox ramp up, the point where cold outreach can begin. [08:26, 08:28, 08:35, 08:39, 08:41] [9ZgJyU9OCx0; Part 1: email deliverability, line 55]
-- claim (advice): Tim Yakubson says: Start ramp up at 10 emails per day per inbox, up to 2 per hour. [08:52, 08:56, 08:59] [9ZgJyU9OCx0; Part 1: email deliverability, line 57]
-- claim (advice): Tim Yakubson says: Warm inboxes for at least 2 weeks before sending cold email. [10:04, 10:05] [9ZgJyU9OCx0; Part 1: email deliverability, line 63]
-- claim (advice): Austin Schneider says: Warm up new email accounts before sending; do not start the day after buying. Warm-up builds sender reputation so mail lands in the inbox. [03:46, 03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 54]
-- claim (product): Austin Schneider says: Instantly runs warm-up automatically to keep sender reputation high and does the rest of the technical email setup for you. [04:55, 05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 67]
-- claim (product): Austin Schneider says: You can connect existing email accounts to Instantly and it warms them up, or you can buy pre-warmed email accounts in Instantly. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 72]
-- claim (advice): Austin Schneider says: Allow two weeks of warm-up and wait for a 100 percent health score before sending. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 74]
-- claim (advice): Jayden Leilua says: Warm-up settings: a Google inbox has a daily warm-up limit of 25, starts at 5 a day and rises by 3 a day; an Outlook inbox has a daily limit of 6, starts at 6 and has no daily increase. [00:12:36, 00:12:58] [hpp8e7NZsDY; Warm-up, line 96]
-- claim (product): Jayden Leilua says: Plus Vibe can select all accounts and enable warm-up in bulk with tailored settings; he recommends it and links it. [00:12:58] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Warm-up, line 100]
-- claim (advice): Jayden Leilua says: Warm up for two weeks before sending a single email, to build domain reputation. [00:13:28, 00:15:28] [hpp8e7NZsDY; Warm-up, line 101]
-- claim (explanation): Patrick Spychalski says: A failed inbox cannot just be replaced, because new ones need two weeks of warm-up. [46:17] [3jIhI-joTMc; Deliverability, line 274]
+- tool: The TAM building cookbook runs agents for account tiering, and the workspace shows a table of tiers and what counts as a good account. [29:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 2. TAM building, line 119]
 
 ## GTM engineering
 
-Sources: 8
+Sources: 9
 Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits
 
 Links:
@@ -1806,10 +1669,54 @@ Items:
 - claim (opinion): Patrick Spychalski says: Smaller companies are already using agents this way in GTM, while enterprises lag. [01:19:04, 01:19:31] [3jIhI-joTMc; Where it is going, line 472]
 - claim (prediction): Patrick Spychalski says: GTM tools are becoming agentic platforms or plug-ins to them; many companies will become just an MCP, which can still make good money. [01:19:31] [3jIhI-joTMc; Where it is going, line 473]
 - claim (prediction): Patrick Spychalski says: The edge will come from discerning, data-based GTM people who prompt and build with craft. [01:20:25] [3jIhI-joTMc; Where it is going, line 477]
+- claim (result): Auré and an unnamed Cargo host says: Cargo has tried the repo-and-agents GTM approach in-house and seen very good results, though it has been doing it for only six or seven weeks. [02:06, 33:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 12]
+- claim (explanation): Auré and an unnamed Cargo host says: GTM is splitting into two tracks. In the traditional one you build your engine and run the motion yourself; in the new one you give AI the problem, contacts and data, and loops work out what to build and run. [03:30, 04:00] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 13]
+- claim (unknown): Auré and an unnamed Cargo host says: Top-tier AI companies and AI labs are already on the new GTM track, where AI loops work out what to build and run. [04:00] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 16]
+- claim (prediction): Auré and an unnamed Cargo host says: The traditional and AI-driven GTM tracks will converge because the new way is superior, a point the host calls arguable. [04:28] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 17]
+- claim (advice): Auré and an unnamed Cargo host says: Build the repo foundation to reach level 3, then level 4, then talk with Cargo one to one for help reaching proactive level 4. [44:28] Sells: Cargo (own-offer). [b5cY2WkqlXs; Actions and next steps, line 26]
+- claim (advice): Auré and an unnamed Cargo host says: Smaller organizations can take on bigger chunks of this build, and larger ones smaller chunks. [44:28] [b5cY2WkqlXs; Actions and next steps, line 28]
+- claim (explanation): Auré and an unnamed Cargo host says: GTM has five autonomy levels, like self-driving cars. 1: you click through UIs to build workflows, send emails and work in the CRM, as for about 20 years. 2: you describe the job and a coding agent builds workflows and sequences, which began a bit over a year ago. 3: a runtime plus declarative files let the agent know what was done before. 4: the agent iterates and suggests improvements and fixes based on initiatives. 5: a fully autonomous engine works toward company goals and initiatives, though here you still approve its suggestions. [08:48, 09:15, 09:43, 10:10, 10:40, 11:38, 13:01, 13:27, 13:55] Sells: Cargo (own-offer). [b5cY2WkqlXs; Five levels of autonomy, line 62]
+- claim (prediction): Auré and an unnamed Cargo host says: GTM suits autonomy and it is a matter of time, though current organization structures make it harder. Old-style GTM engineering needs to evolve to match. [43:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; Where this is going, line 183]
+
+## Offer testing
+
+Sources: 9
+Also called: split testing offers
+
+Links:
+- is done with: Account-based marketing. Recurly used ABM to test a sales hunch about a standalone offer in the market. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 109]
+- shapes: Cold email copy. Only market tests show which script is good. [xmaYkKmE0aM; Step 4: copy, line 79]
+- link not explained: Cold email copy. [xLgUmmygR2I]
+- shapes: Cold email copy. Several versions are written because nobody knows which will work. [t2G1N1pS_dY; Step 4: write the copy, line 41]
+- is shaped by: Cold email results. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
+- is shaped by: Cold email results. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
+- link not explained: Cold email results. [t2G1N1pS_dY]
+- is part of: GTM engineering. Launching and reviewing tests of a new offer, persona or follow-up is given as part of the GTM engineer's work. [DoPx2vGYkoA; The role, line 33]
+- is a tool for: Ideal customer profile. With too few deals, messaging is tested on different ICPs. [3jIhI-joTMc; 1. ICP definition, line 97]
+- comes after: Offer creation. The first offer rarely wins, so several are written and then tested. [xmaYkKmE0aM; Step 3: offer, line 64]
+- comes after: Offer creation. At least two offers are made, then run side by side. [xLgUmmygR2I; Step 4: offer, line 59]
+- link not explained: Offer creation. [t2G1N1pS_dY]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: the first offer is unlikely to win, so test several. [09:20] [xmaYkKmE0aM; Step 3: offer, line 64]
+- claim (method): Jayden Leilua says: Test: 1,000 emails a day per offer; the three or four with the highest reply rate go to the next phase, until one wins. [09:29, 09:38] [xmaYkKmE0aM; Step 3: offer, line 65]
+- claim (advice): Jayden Leilua says: Rule: only the market decides which script is good; test scripts, and test the pains too. [13:31, 13:40] [xmaYkKmE0aM; Step 4: copy, line 79]
+- claim (advice): Jayden Leilua says: Rule: let the market choose; run at least two offers side by side. [11:00, 11:12] [xLgUmmygR2I; Step 4: offer, line 59]
+- claim (method): Jayden Leilua says: Test: 500 emails a day per offer for two days, because an offer needs at least 1,000 sends to be judged. [11:12, 11:16] [xLgUmmygR2I; Step 4: offer, line 60]
+- claim (method): Jayden Leilua says: Keep the winner and test it against a new offer until one clearly wins. [11:33] [xLgUmmygR2I; Step 4: offer, line 61]
+- claim (advice): Jayden Leilua says: Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35] [t2G1N1pS_dY; Step 4: write the copy, line 41]
+- example: Email variant 2 has a separate Loom call to action, as they decided to test different calls to action across the variants [09:06, 09:09, 09:10, 09:12] [N_HAfuyMlpM; Step 3: email copy, line 120]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: A GTM engineer can launch and review a test of a new offer, persona or follow-up quickly. The captions garble the time comparison as "a week, not a week". [00:00:58] [DoPx2vGYkoA; The role, line 33]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Recurly used ABM to test in the market first a sales hunch that large enterprise brands it never won could take one piece of a larger product as a standalone, lower-risk offer. [00:27:04, 00:27:34] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 108]
+- claim (method): Tim Yakubson says: For a new client, work out five possible message-market fits. [00:10:07] [JV1rc3lbUZ4; Day to day, line 61]
+- claim (method): Tim Yakubson says: Start about five campaigns, then double down on what works or build new ideas. [00:10:33] [JV1rc3lbUZ4; Day to day, line 63]
+- claim (advice): Remo Duzkale says: Use reply rate as the winning metric. [13:37] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 159]
+- claim (advice): Patrick Spychalski says: With too few deals (common early on and with high contract values), test messaging on different ICPs. A high response rate shows that group at least feels the problem the message addresses. [16:48, 17:09] [3jIhI-joTMc; 1. ICP definition, line 97]
+- claim (explanation): Patrick Spychalski says: Most remaining work in automated outbound is adjusting lists, keeping deliverability high and testing copy, personalization and offer. If enough testing gets nothing, the problem may be the product or offer; commoditized offers such as insurance or recruiting can struggle to get replies. [47:01, 47:24] [3jIhI-joTMc; Iteration and failure causes, line 281]
 
 ## Outbound system architecture
 
-Sources: 8
+Sources: 9
 Also called: GTM as code, outbound state machine, modular GTM code, versioning and rollback, Outbound iteration and testing
 
 Links:
@@ -1890,6 +1797,131 @@ Items:
 - claim (method): Patrick Spychalski says: The fully automated outbound stack is list building, then Clay for enrichment and workflow, then a template. [43:04] [3jIhI-joTMc; 5. Fully automated outbound, line 253]
 - claim (method): Patrick Spychalski says: Human-in-the-loop outbound (GTM copilots) uses the same sourcing, enrichment and research as automated outbound, but a person audits or edits; usually an SDR or BDR edits the drafted message and sends it. [47:52, 48:15, 49:05] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 289]
 - claim (advice): Patrick Spychalski says: For cautious clients, AI can only prepare research while the rep writes from scratch, which also works well. [49:05, 49:31] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 296]
+- claim (product): Auré and an unnamed Cargo host says: Cargo built many infrastructure primitives for the AI-driven GTM track in the last few weeks. [04:28] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 18]
+- claim (opinion): Auré and an unnamed Cargo host says: Today's GTM stack works very unlike a real software engineering stack. [06:25] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 19]
+- claim (explanation): Auré and an unnamed Cargo host says: The gap in today's coding agents for GTM is a runtime. The fix is to move from imperative, stateless CLI or MCP calls to a declarative system written in files. [11:38, 12:08, 12:33, 13:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 20]
+- claim (advice): Auré and an unnamed Cargo host says: Borrow the long-standing software practice of a file system that agents can read. The agent then works from written files instead of re-pulling data from many systems, and can try to work out what to do next. [07:23, 07:53, 08:19, 08:48] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 47]
+- claim (advice): Auré and an unnamed Cargo host says: Put workflows (including outbound and inbound ones), the commands you want to run, and context (including ICP, personas and customers) into the agent-readable file system. [07:53, 08:19] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 48]
+- claim (explanation): Auré and an unnamed Cargo host says: Asked whether imperative means describing the engine in English and declarative means handing a machine a program to compile and send to Cargo, Auré likens imperative to a talk with no recording, forgotten by the next meeting. Declarative keeps everything clearly written in a GitHub repo, so the session no longer matters. [14:21, 14:54, 15:54] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 53]
+- claim (advice): Auré and an unnamed Cargo host says: GTM belongs in git: every change has a name, and you get diffs, history, what was merged and who deployed what. [16:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 57]
+- claim (method): Auré and an unnamed Cargo host says: The GTM repo has these folders: Plan (company-level initiatives); Context (company facts such as ICP and personas, filled automatically by agents); Cadences (audit trail of changes and the reasoning behind them over the weeks); Infrastructure (all workflows, outbound sequences and Cargo setup as code); Evals (checks that agents work properly); and Initiatives (shown, not explained). [16:57, 17:25, 17:52, 21:23, 21:53] Sells: Cargo (own-offer). [b5cY2WkqlXs; Repo structure, line 78]
+- claim (product): Auré and an unnamed Cargo host says: Asked whether this replaces or merges with an existing GTM repo: you can download the repo and start fresh, or pull in what is already in your Cargo workspace. [17:52, 18:18] Sells: Cargo (own-offer). [b5cY2WkqlXs; Repo structure, line 85]
+- tool: Cargo setup: install the CLI with npm (package heard as "cargo.ai/CLI", name not checked), run the setup command (heard as "cargo.ai", name not checked), sign in through the browser and go to your workspace. Create a project (demo name "demo 09032026"), pick a use case or blank (blank in the demo), install everything including Cargo's skills, enter your company domain so the agent researches the company and starts filling context (the demo surfaced GTM engineers in B2B companies), and connect the GitHub repo to Cargo. [18:53, 19:23, 20:12, 20:50, 22:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; Setup steps, line 89]
+- tool: Cargo has five cookbooks today and plans to add more. Install one into the repo, open Claude Code and tell it what was installed; it then uses the skills to adapt the cookbook to your workspace, which takes a while. [24:27, 24:53, 26:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Cookbooks, line 102]
+- claim (product): Auré and an unnamed Cargo host says: Installing the call capture cookbook defines the Cargo workspace as code, so the agent knows what exists and can change and deploy it. [24:53, 25:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 1. Call capture, line 109]
+
+## Workflow automation
+
+Sources: 9
+Also called: workflows, tool integrations, Zapier
+
+Links:
+- is set against: AI assistants in outbound. He says automation tools are now useless because Claude can put the described need live. [pudUuhy5BgQ; Tech stack, line 48]
+- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
+- is part of: GTM engineering. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
+- is a tool for: GTM engineering. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
+- link not explained: LinkedIn outreach. [hpp8e7NZsDY]
+- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
+- is a tool for: Reply handling. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
+- includes: Web scraping tools. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+
+Items:
+- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
+- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
+- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
+- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
+- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
+- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
+- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
+- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
+- claim (advice): Alex Vacca says: Automation agencies can use any Apify actor as a step inside larger workflows. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+- claim (method): Alex Vacca says: His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 74]
+- claim (opinion): Michael Saruggia says: Layer 3 of the tech stack, automation, is workflow tools such as Make, n8n and Zapier. He claims Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20] [pudUuhy5BgQ; Tech stack, line 37]
+- example: Simple route without code: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16] [pudUuhy5BgQ; Coding, line 59]
+- claim (method): Jayden Leilua says: Aimfox integrates with Smartlead, Instantly, n8n workflows and Slack; they send replies to Slack and answer from there. [01:14:13] [hpp8e7NZsDY; Schedule and launch, line 399]
+- claim (method): Tim Yakubson says: Umar gets one or two daily requests for custom integrations where no native one exists. [00:11:30, 00:11:58] [JV1rc3lbUZ4; Day to day, line 69]
+- claim (method): Tim Yakubson says: Then automate collecting the data points the copy needs, on a schedule, with Clay or other tools. [00:15:41] [JV1rc3lbUZ4; Scope beyond outbound, line 86]
+- tool: Learn Postman to test APIs and webhooks without waiting for test or live data. n8n can also test a webhook with an HTTP POST call. [00:23:56, 00:24:26] [JV1rc3lbUZ4; Skills needed, line 114]
+- claim (advice): Tim Yakubson says: Learn HTTP APIs and webhooks, and connect email sequencers by API. [00:30:46] [JV1rc3lbUZ4; Programming, line 138]
+- claim (advice): Tim Yakubson says: Clay plus an automation tool (n8n, Make or Zapier) is a must today. [00:30:46] [JV1rc3lbUZ4; Programming, line 139]
+- tool: n8n (or Make, Zapier) is a top pick: n8n is more flexible but can be harder, and it always offers a way round a blocker. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 278]
+- tool: n8n or Make helps you think beyond Clay, which orchestrates the middle. [01:02:08, 01:02:16] [JV1rc3lbUZ4; Top tools besides Clay, line 281]
+- tool: n8n or Make is very important for automation. [01:06:44, 01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 290]
+- tool: Trigger.dev schedules and runs the automation. [05:33, 05:54] [CdHBkAhQHNc; Step 3: what was built, line 84]
+- example: The automated flow runs every day at 7 a.m.: check energy demand by scraping four sources, deduplicate, find each company's domain, enrich the company, find a contact, verify the contact, write the copy, store the record in Supabase and route it automatically to Instantly. The automation also checks that supply and demand fit. [05:54, 06:28, 06:57] [CdHBkAhQHNc; Step 4: daily automated flow, line 94]
+- tool: Clay is an orchestration layer with infrastructure you would otherwise build yourself: it runs hundreds of thousands of rows concurrently (hard to do with APIs), has built-in audiences and functions, has an MCP that lets Claude build Clay systems with each run visible in Clay, and offers hundreds of data providers in its marketplace. [01:10:41, 01:11:09] [3jIhI-joTMc; Clay, line 405]
+- claim (advice): Patrick Spychalski says: Clay pricing is complex (action and data credits), so size the build before buying, using a credit calculator such as the one on Clay's website. [01:11:37] [3jIhI-joTMc; Clay, line 410]
+- claim (product): Patrick Spychalski says: He offers The Kiln's internal Clay credit calculator to viewers who ask. [01:11:37] Sells: The Kiln agency services (own-offer). [3jIhI-joTMc; Side topics, line 482]
+- tool: n8n handles complex workflows beyond Clay's scope and has a good MCP. [01:14:04] [3jIhI-joTMc; Other tools, line 426]
+- tool: Clients use Snowflake, Segment, BigQuery and Databricks as data warehouses and lakes for product data. [01:14:55] [3jIhI-joTMc; Other tools, line 431]
+
+## Email verification
+
+Sources: 8
+Also called: list verification, email checks
+
+Links:
+- comes before: Cold email copy. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
+- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
+- shapes: Cold email deliverability. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
+- comes before: Email sequencers. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
+- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- link not explained: List building. [hpp8e7NZsDY]
+- comes after: List building. In the multi-tool order, companies and contacts are found first and then validated. [J04_XStLzP0; Method 2: several tools combined, line 98]
+- shapes: Sending infrastructure. A high bounce rate wrecks the infrastructure, so emails must be validated. [hpp8e7NZsDY; Scraping and verifying, line 153]
+
+Items:
+- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
+- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
+- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- claim (advice): Jayden Leilua says: Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 153]
+- tool: He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18] [hpp8e7NZsDY; Scraping and verifying, line 150]
+- example: Of his example list only about 5,000 emails were valid. [00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 155]
+- tool: Upload the Apollo export to ListMint, his validation tool of choice, then download the validated list. [21:18] [J04_XStLzP0; ListMint: validate, line 137]
+- claim (product): Matt Lucero says: Get Leads appears to do email validation itself. [21:18] Sells: Get Leads (partner). [J04_XStLzP0; ListMint: validate, line 138]
+- claim (advice): Remo Duzkale says: An email that is already found and verified does not need a second verification pass. [06:57] [CdHBkAhQHNc; Step 5: fixes during the build, line 109]
+- claim (method): Remo Duzkale says: Rule in the pipeline: only verified contacts get copy. [09:54, 10:24] [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
+- claim (advice): Eric Nowoslawski says: No email goes into Smartlead unless MillionVerifier has approved it. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- claim (advice): Patrick Spychalski says: Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 225]
+- claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
+
+## Email warm-up
+
+Sources: 8
+Also called: inbox warming
+
+Links:
+- shapes: Cold email deliverability. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- shapes: Cold email deliverability. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
+- shapes: Cold email deliverability. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- shapes: Cold email deliverability. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
+- shapes: Cold email deliverability. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
+- link not explained: Email sequencers. [xmaYkKmE0aM]
+- is done with: Email sequencers. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is part of: Sending infrastructure. He calls warm-up the most important part of infrastructure. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- comes after: Sending infrastructure. Inboxes are bought first and warmed next. [xLgUmmygR2I; Position, line 14]
+- is shaped by: Sending infrastructure. Christian says pre-warmed domains skip the usual two-week warm-up. [N_HAfuyMlpM; Step 1: domains and inboxes, line 48]
+- is part of: Sending infrastructure. Alan counts warm-up emails inside the daily safe sending volume. [EWSGECVxbCc; Daily sending limits per mailbox, line 93]
+- is part of: Sending infrastructure. Warm-up length is listed as one of the things infrastructure covers. [hpp8e7NZsDY; Part 1: email infrastructure, line 24]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- claim (advice): Jayden Leilua says: Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47] [xLgUmmygR2I; Step 2: warm-up, line 34]
+- claim (product): Christian Bonnier, Daniel says: Christian says pre-warmed domains can send at low volume from day one and ramp to full speed, skipping the usual two-week warm-up, a hated but formerly needed step [01:55, 01:58, 02:00, 02:08, 02:10] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 1: domains and inboxes, line 47]
+- claim (advice): Tim Yakubson says: Switch on the Start warmup toggle on each mailbox in Apollo; for mailboxes never warmed before, choose Apollo's automated warm-up option, which he calls critical, then after clicking Continue fill in personal and inbox details to start warm-up. [07:22, 07:26, 07:35, 07:41, 08:10, 08:16, 08:20] [9ZgJyU9OCx0; Part 1: email deliverability, line 49]
+- claim (explanation): Tim Yakubson says: Warm-up trains Google, Outlook and other providers to accept your mail and move it out of spam into the inbox; its purpose is to build sender reputation before real outreach starts. [07:48, 07:56, 08:03, 08:08] [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- claim (advice): Tim Yakubson says: When the deliverability column reaches 100%, switch the mailbox toggle to inbox ramp up, the point where cold outreach can begin. [08:26, 08:28, 08:35, 08:39, 08:41] [9ZgJyU9OCx0; Part 1: email deliverability, line 55]
+- claim (advice): Tim Yakubson says: Start ramp up at 10 emails per day per inbox, up to 2 per hour. [08:52, 08:56, 08:59] [9ZgJyU9OCx0; Part 1: email deliverability, line 57]
+- claim (advice): Tim Yakubson says: Warm inboxes for at least 2 weeks before sending cold email. [10:04, 10:05] [9ZgJyU9OCx0; Part 1: email deliverability, line 63]
+- claim (advice): Austin Schneider says: Warm up new email accounts before sending; do not start the day after buying. Warm-up builds sender reputation so mail lands in the inbox. [03:46, 03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 54]
+- claim (product): Austin Schneider says: Instantly runs warm-up automatically to keep sender reputation high and does the rest of the technical email setup for you. [04:55, 05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 67]
+- claim (product): Austin Schneider says: You can connect existing email accounts to Instantly and it warms them up, or you can buy pre-warmed email accounts in Instantly. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 72]
+- claim (advice): Austin Schneider says: Allow two weeks of warm-up and wait for a 100 percent health score before sending. [11:01] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 74]
+- claim (advice): Jayden Leilua says: Warm-up settings: a Google inbox has a daily warm-up limit of 25, starts at 5 a day and rises by 3 a day; an Outlook inbox has a daily limit of 6, starts at 6 and has no daily increase. [00:12:36, 00:12:58] [hpp8e7NZsDY; Warm-up, line 96]
+- claim (product): Jayden Leilua says: Plus Vibe can select all accounts and enable warm-up in bulk with tailored settings; he recommends it and links it. [00:12:58] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Warm-up, line 100]
+- claim (advice): Jayden Leilua says: Warm up for two weeks before sending a single email, to build domain reputation. [00:13:28, 00:15:28] [hpp8e7NZsDY; Warm-up, line 101]
+- claim (explanation): Patrick Spychalski says: A failed inbox cannot just be replaced, because new ones need two weeks of warm-up. [46:17] [3jIhI-joTMc; Deliverability, line 274]
 
 ## Ideal customer profile
 
@@ -2363,6 +2395,30 @@ Items:
 - tool: Apify MCP is used for ads data and similar. [06:14] [qw0xdTtzK1w; Data tools, line 135]
 - claim (advice): Patrick Spychalski says: Government contractors and regulated, registered businesses appear in public databases that are legal to scrape: have Claude code a Python scraper, pull down the database or build one with Octoparse. Vendors sell the same data for more, so hire someone to scrape rather than pay about $50,000. [40:27, 40:49] [3jIhI-joTMc; Public-record industries, line 237]
 
+## AI and jobs
+
+Sources: 4
+Also called: job replacement, headcount
+
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
+- claim (opinion): Jai Toor says: Repeating manual work now looks absurdly costly. [10:39] [dvSdi86fa9A; Why it changes now, line 136]
+- claim (opinion): Jai Toor says: Most business work turns out to be small, messy tasks repeated for pay; repeated GTM tasks include researching an account, spotting a signal, cleaning a list or CSV, qualifying a lead and routing a record, then doing it all again next week. [10:39, 11:05] [dvSdi86fa9A; Why it changes now, line 137]
+- claim (method): Mike Molinet (guest), Sophie (host) says: Dock as a company is 2 people and 50 agents. [00:02:33] [SIXvzGXWwPk; What Dock is, line 34]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: His goal is to reach 500-employee, $100M ARR scale with two people. [00:02:33] [SIXvzGXWwPk; What Dock is, line 36]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Nobody can predict AI a year ahead when two or three months is uncertain. [00:11:47] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 106]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Working alone in individual tools is going away; agents will do much of the work. [00:12:05] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 107]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Humans stay important but move to more advanced work instead of clicking send or making every call. [00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 113]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Jobs will soon become mostly management of agents. [00:13:06, 00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 114]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Moving from doing the work to running agents leaves people asking what their job now is. [00:13:29, 00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 116]
+- claim (prediction): Auré and an unnamed Cargo host says: Asked by Yorgos (name not checked) how a setup that looks built for a 10-person startup would work in larger commercial teams: companies will have to rethink how sales is structured, as engineering has, where teams now do the same work with fewer engineers. [39:24, 39:59, 40:31] [b5cY2WkqlXs; Bigger organizations, line 161]
+- claim (opinion): Auré and an unnamed Cargo host says: Sales teams have not made that shift and still value headcount, though Auré says he may be wrong. People in sales do not yet think about cutting a team in half, so this can be a challenge. [40:31, 41:01] [b5cY2WkqlXs; Bigger organizations, line 164]
+- claim (explanation): Auré and an unnamed Cargo host says: Frontier labs have done very well at automating coding work, and knowledge work is AI's next target, with whole teams of AI engineers on it. [42:57, 43:26] [b5cY2WkqlXs; Where this is going, line 181]
+
 ## Build versus buy
 
 Sources: 4
@@ -2539,27 +2595,6 @@ Items:
 - claim (product): Remo Duzkale says: He sells the system without building it yourself, by application at seqnced.com, offers the "AI team" that runs his outbound at archive.seqnced.com, and offers a review of your systems at seqnced.com. Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Side topics, line 190]
 - claim (prediction): Eric Nowoslawski says: Claude Code plus Andrej Karpathy's idea will wipe out every lead generation agency within 12 months, including Eric Nowoslawski's own. [00:00] [qw0xdTtzK1w; Decisions and current position, line 11]
 
-## AI and jobs
-
-Sources: 3
-Also called: job replacement, headcount
-
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
-- claim (opinion): Jai Toor says: Repeating manual work now looks absurdly costly. [10:39] [dvSdi86fa9A; Why it changes now, line 136]
-- claim (opinion): Jai Toor says: Most business work turns out to be small, messy tasks repeated for pay; repeated GTM tasks include researching an account, spotting a signal, cleaning a list or CSV, qualifying a lead and routing a record, then doing it all again next week. [10:39, 11:05] [dvSdi86fa9A; Why it changes now, line 137]
-- claim (method): Mike Molinet (guest), Sophie (host) says: Dock as a company is 2 people and 50 agents. [00:02:33] [SIXvzGXWwPk; What Dock is, line 34]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: His goal is to reach 500-employee, $100M ARR scale with two people. [00:02:33] [SIXvzGXWwPk; What Dock is, line 36]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Nobody can predict AI a year ahead when two or three months is uncertain. [00:11:47] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 106]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Working alone in individual tools is going away; agents will do much of the work. [00:12:05] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 107]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Humans stay important but move to more advanced work instead of clicking send or making every call. [00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 113]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Jobs will soon become mostly management of agents. [00:13:06, 00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 114]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Moving from doing the work to running agents leaves people asking what their job now is. [00:13:29, 00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 116]
-
 ## Cold calling
 
 Sources: 3
@@ -2619,6 +2654,38 @@ Items:
 - claim (method): Jayden Leilua says: He usually turns off Sunday and sends from 9 a.m. to 7 p.m. in the prospect's time zone, with working hours as an option. Review the flow, then start; then you just reply to incoming leads and book them. [01:12:26, 01:12:56, 01:13:25, 01:13:44] [hpp8e7NZsDY; Schedule and launch, line 394]
 - claim (product): Jayden Leilua says: Aimfox costs about $50 a month per account, he believes, with a seven-day full trial he recommends. [01:13:44] [hpp8e7NZsDY; Schedule and launch, line 398]
 - claim (method): Tim Yakubson says: Then build LinkedIn sequences and fix what fails, in a repeating daily cycle. [00:13:25] [JV1rc3lbUZ4; Day to day, line 74]
+
+## Managing AI agents
+
+Sources: 3
+Also called: agent management, agents per person, human-to-agent ratio, span of control, agent autonomy
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Many humans are now a meat proxy, copy-paste middleware between AI sessions and agents, which does not scale. [00:09:16] [SIXvzGXWwPk; Position, line 14]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The new core skill is managing agents through delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Position, line 15]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: He has advised starting with 3 to 5 agents per person; he now thinks 6 to 8 can work. [00:13:50, 00:14:19, 00:14:56] [SIXvzGXWwPk; Position, line 16]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Humans should steer, set direction and bring creative ideas while agents do busy work. [00:09:16, 00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 88]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Across SDRs, AEs and marketers, 50 employees could mean 300 agents. [00:12:48, 00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 112]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: People who never managed will struggle with agents; executives already know delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 115]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Few people, Molinet included, have mastered managing agents, since agents work differently from people. [00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 117]
+- claim (result): Mike Molinet (guest), Sophie (host) says: One Dock user messaged that they reached eight agents after a week. [00:14:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 122]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Agents and humans are alike in many ways, including memory and context. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 128]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Span of control matters for agents as it does for humans. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 129]
+- claim (method): Mike Molinet (guest), Sophie (host) says: On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 130]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 133]
+- example: The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 142]
+- claim (prediction): Patrick Spychalski says: Agents will eventually run everything with no pointing and clicking, taking on more intellectual work over time. They already build and test workflows and run outbound campaigns, and will in time write copy, analyze campaigns, retest and create new audiences. [01:18:11, 01:18:41, 01:19:04] [3jIhI-joTMc; Where it is going, line 467]
+- claim (prediction): Patrick Spychalski says: Agents will optimize workflows, such as rewriting weak campaigns, and if later-stage deals close less they may analyze calls and suggest changes. [01:19:56] [3jIhI-joTMc; Where it is going, line 475]
+- claim (result): Auré and an unnamed Cargo host says: Cargo itself runs at level 4 of GTM autonomy today. [37:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 23]
+- claim (explanation): Auré and an unnamed Cargo host says: With agents it is hard to know what ran last night, what the agent changed and what it got wrong, and hard to stop specific things it has built. Cargo hit this when it began building its own GTM with coding agents. [05:28, 05:58] Sells: Cargo (own-offer). [b5cY2WkqlXs; The problem, line 34]
+- claim (product): Auré and an unnamed Cargo host says: The promise is a proactive agent that finds its own work, proposes PRs and runs once you approve. [15:54] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 56]
+- claim (explanation): Auré and an unnamed Cargo host says: Later in the webinar, the level 5 goal is described as the engine doing the job with no human review. [38:26, 38:53] Sells: Cargo (own-offer). [b5cY2WkqlXs; Five levels of autonomy, line 72]
+- example: Cargo's own repo opens many pull requests about things to build, which can be based on initiatives such as raising revenue and can name the TAM to engage. In one, the agent planned to engage 100 founder-led-sales accounts from YC and Speedrun; merging the pull request starts the work. [32:52, 33:22] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 139]
+- example: At Cargo the system can take over outbound, does customer success, ships product PRs from feedback and reads product logs to detect what needs improving. [33:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 144]
+- claim (result): Auré and an unnamed Cargo host says: Getting from level 3 to level 4 took longer than expected. Too much autonomy early gives ideas that make no sense because the agent does not know the business; early pull requests made nonsensical suggestions about customers, markets to pursue and whom to contact. The agent has to be taught, iteratively, what matters and what does not. [37:01, 37:31, 37:56] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 151]
+- claim (prediction): Auré and an unnamed Cargo host says: Cargo aims to reach level 5 of GTM autonomy within six months. [38:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 156]
+- claim (advice): Auré and an unnamed Cargo host says: The more detail on the plan and its constraints up front, the shorter the agent's learning period. Told only to raise revenue, for example, it may take the fastest route, such as asking customers to spend more, which may not be sensible. [38:53, 39:24] [b5cY2WkqlXs; Getting from level 3 to level 4, line 157]
+- example: Outbound needs no human until the lead reaches a salesperson. [41:01] [b5cY2WkqlXs; Bigger organizations, line 166]
+- claim (opinion): Auré and an unnamed Cargo host says: Not all of GTM can run automated, but some parts should be able to. [41:31] [b5cY2WkqlXs; Bigger organizations, line 167]
 
 ## Sales call support
 
@@ -2747,6 +2814,33 @@ Items:
 - claim (method): Mike Molinet (guest), Sophie (host) says: His agents answer support tickets at 2 a.m. while he sleeps. [00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 90]
 - claim (method): Mike Molinet (guest), Sophie (host) says: His agent sends check-in emails to users doing well, very well or poorly. [00:13:50] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 121]
 
+## AI adoption
+
+Sources: 2
+Also called: AI power users, how people use AI, what is an agent
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
+- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
+- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
+- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
+- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
+- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
+- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
+- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
+- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
+- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
+- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
+
 ## Cold email workload
 
 Sources: 2
@@ -2838,27 +2932,6 @@ Items:
 - claim (advice): Austin Schneider says: Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32] [h8u840Wm-BI; Pillar 3: the two touch rule, line 139]
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90]
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 139]
-
-## Managing AI agents
-
-Sources: 2
-Also called: agent management, agents per person, human-to-agent ratio, span of control
-
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Many humans are now a meat proxy, copy-paste middleware between AI sessions and agents, which does not scale. [00:09:16] [SIXvzGXWwPk; Position, line 14]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The new core skill is managing agents through delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Position, line 15]
-- claim (advice): Mike Molinet (guest), Sophie (host) says: He has advised starting with 3 to 5 agents per person; he now thinks 6 to 8 can work. [00:13:50, 00:14:19, 00:14:56] [SIXvzGXWwPk; Position, line 16]
-- claim (advice): Mike Molinet (guest), Sophie (host) says: Humans should steer, set direction and bring creative ideas while agents do busy work. [00:09:16, 00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 88]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Across SDRs, AEs and marketers, 50 employees could mean 300 agents. [00:12:48, 00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 112]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: People who never managed will struggle with agents; executives already know delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 115]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Few people, Molinet included, have mastered managing agents, since agents work differently from people. [00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 117]
-- claim (result): Mike Molinet (guest), Sophie (host) says: One Dock user messaged that they reached eight agents after a week. [00:14:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 122]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Agents and humans are alike in many ways, including memory and context. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 128]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Span of control matters for agents as it does for humans. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 129]
-- claim (method): Mike Molinet (guest), Sophie (host) says: On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 130]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 133]
-- example: The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 142]
-- claim (prediction): Patrick Spychalski says: Agents will eventually run everything with no pointing and clicking, taking on more intellectual work over time. They already build and test workflows and run outbound campaigns, and will in time write copy, analyze campaigns, retest and create new audiences. [01:18:11, 01:18:41, 01:19:04] [3jIhI-joTMc; Where it is going, line 467]
-- claim (prediction): Patrick Spychalski says: Agents will optimize workflows, such as rewriting weak campaigns, and if later-stage deals close less they may analyze calls and suggest changes. [01:19:56] [3jIhI-joTMc; Where it is going, line 475]
 
 ## Market and competitor monitoring
 
@@ -2993,24 +3066,6 @@ Items:
 - claim (advice): Tim Yakubson says: Start with your existing network. [00:58:35] [JV1rc3lbUZ4; Breaking in: general advice, line 264]
 - claim (advice): Tim Yakubson says: Find a client and an offer, and use your network to get a free list for the target audience. [01:08:48] [JV1rc3lbUZ4; Breaking in from zero, line 307]
 
-## AI adoption
-
-Sources: 1
-Also called: AI power users, how people use AI, what is an agent
-
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
-- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
-
 ## Closed-lost reactivation
 
 Sources: 1
@@ -3046,6 +3101,20 @@ Also called: 10x marketer, 10x seller, AI for business work, coding harnesses
 - claim (explanation): Mike Molinet (guest), Sophie (host) says: Coding has software factories where agents hand off work and the engineer leaves the middle. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 85]
 - claim (explanation): Mike Molinet (guest), Sophie (host) says: Business work has an equivalent of software factories, with a different shape. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 86]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Meeting users in their channels could help close the 10x seller and marketer gap. [00:16:58, 00:17:25] [SIXvzGXWwPk; Meeting business users where they are, line 150]
+
+## Company context for agents
+
+Sources: 1
+Also called: call capture, context capture, context layer
+
+Links:
+- shapes: AI assistants in outbound. An agent is useless without context, so context capture comes first. [b5cY2WkqlXs; Cookbooks, line 101]
+- comes before: List building. TAM building is run after context is updated and uses it to suggest a first TAM. [b5cY2WkqlXs; 2. TAM building, line 116]
+
+Items:
+- claim (advice): Auré and an unnamed Cargo host says: An agent is useless without context, so context capture comes first. [23:27] [b5cY2WkqlXs; Cookbooks, line 101]
+- tool: The call capture skill extracts company context into the repo. A script runs daily at 07:00 UTC to fetch call transcripts, and a daily pull request brings in the latest calls and summaries and updates the context layer with their objects and insights. Each morning you merge it, or comment so it gets edited (example prepared earlier on another repo). [07:00, 23:53, 26:32, 27:02, 27:33, 31:15] Sells: Cargo (own-offer). [b5cY2WkqlXs; 1. Call capture, line 107]
+- claim (advice): Auré and an unnamed Cargo host says: Record everything for the agent, including internal calls, customer calls if possible, and Slack channels. [37:56, 38:26] [b5cY2WkqlXs; Getting from level 3 to level 4, line 155]
 
 ## Creator and content research
 
@@ -3432,6 +3501,7 @@ Items:
 - SIXvzGXWwPk: Inside A 2-Person Company Run By 50 AI Agents / Mike Molinet (Co-Founder, Dock), Mike Molinet (guest), Sophie (host). https://www.youtube.com/watch?v=SIXvzGXWwPk
 - Vo9VUnzYqpw: How I Get Unlimited Leads Using Claude Code (For Cold Email), Taylor Haren. https://www.youtube.com/watch?v=Vo9VUnzYqpw
 - Wnwr4UOdpjQ: What Great B2B Product Marketing Looks Like: Positioning, Launches & Metrics, Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland. https://www.youtube.com/watch?v=Wnwr4UOdpjQ
+- b5cY2WkqlXs: Build Your Self-Driving GTM Engine, Auré and an unnamed Cargo host. https://www.youtube.com/watch?v=b5cY2WkqlXs
 - dWLu_pxswo8: How to Become a GTM Engineer in 2026 (Even With No Experience), Hlib Storchak. https://www.youtube.com/watch?v=dWLu_pxswo8
 - dvSdi86fa9A: GTM Engineering Is About to Change Forever (and nobody even realizes), Jai Toor. https://www.youtube.com/watch?v=dvSdi86fa9A
 - h8u840Wm-BI: The New Way of Cold Emailing in 2026, Austin Schneider. https://www.youtube.com/watch?v=h8u840Wm-BI

@@ -717,6 +717,19 @@
      "where": "Side topics, line 81"
     }
    }
+  },
+  "b5cY2WkqlXs": {
+   "title": "Build Your Self-Driving GTM Engine",
+   "speaker": "Auré and an unnamed Cargo host",
+   "file": "Work/condensed/build-your-self-driving-gtm-engine.md",
+   "link": "https://www.youtube.com/watch?v=b5cY2WkqlXs",
+   "interests": {
+    "Cargo": {
+     "kind": "own-offer",
+     "seen_in": "b5cY2WkqlXs",
+     "where": "Side topics, line 187"
+    }
+   }
   }
  },
  "topics": {
@@ -2786,6 +2799,14 @@
      "quote": "Avoid private-server email providers (about $5 an inbox), which often fail. [45:48, 46:17]",
      "where": "Deliverability, line 273",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "tool",
+     "interest": "Cargo",
+     "text": "Asked by David (name not checked) how to set up outbound: define and buy a sending domain inside Cargo (example cargogtm.com, name not checked), create a mailbox on it under your name, and create an agent that sends from that mailbox. The agentic engagement cookbook sets up the domain, mailbox and agents automatically. [34:25, 35:00, 35:28]",
+     "quote": "Host (audience question from David): how do you set up outbound with this? (name not checked) [34:25]",
+     "where": "Outbound setup, line 129",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {
@@ -2976,7 +2997,8 @@
     "Vo9VUnzYqpw",
     "hpp8e7NZsDY",
     "CdHBkAhQHNc",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "b5cY2WkqlXs"
    ]
   },
   "cold email deliverability": {
@@ -5775,6 +5797,14 @@
      "quote": "One result was Anika Digital (name not checked), already a client of his that has given a testimonial. [06:32]",
      "where": "Step 5: run a search, line 71",
      "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "tool",
+     "interest": "Cargo",
+     "text": "Run the TAM building cookbook after context is updated; it uses the context to suggest a good first TAM. It creates an infrastructure folder of code, including a data model that adapts to your context (the sample values shown are random). [28:02, 28:34, 29:01]",
+     "quote": "Auré: run it after context is updated; it uses the context to suggest a good first TAM. [28:02, 28:34]",
+     "where": "2. TAM building, line 116",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {
@@ -6131,6 +6161,17 @@
       "quote": "Rule: decide between TAM, ICP or several segments before opening any tool. [05:51, 06:42]",
       "where": "Strategy before scraping, line 44"
      }
+    ],
+    "company context for agents": [
+     {
+      "source": "b5cY2WkqlXs",
+      "type": "step-before",
+      "from": "company context for agents",
+      "to": "list building",
+      "reason": "TAM building is run after context is updated and uses it to suggest a first TAM.",
+      "quote": "Auré: run it after context is updated; it uses the context to suggest a good first TAM. [28:02, 28:34]",
+      "where": "2. TAM building, line 116"
+     }
     ]
    },
    "sources": [
@@ -6154,7 +6195,8 @@
     "qw0xdTtzK1w",
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
-    "53XfM3wM7HI"
+    "53XfM3wM7HI",
+    "b5cY2WkqlXs"
    ]
   },
   "market segmentation": {
@@ -8606,6 +8648,32 @@
      "quote": "Open the dashboard at predictleads.com/dashboard. [03:57]",
      "where": "Step 4: connect the MCP to Claude, line 53",
      "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Cargo",
+     "text": "A coding agent calls APIs, MCPs and CLIs, then loses it all when the session closes, including enrichment results and logic deployed into workflow or orchestration tools. The next session must pull the same data again, which makes a systematic, autonomous engine very hard to build. [05:58, 06:25, 06:54, 07:23]",
+     "quote": "Auré: a coding agent calls APIs, MCPs and CLIs, then loses it all when the session closes. [05:58]",
+     "where": "The problem, line 39",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "tool",
+     "interest": "Cargo",
+     "text": "The agentic engagement cookbook engages people directly from the TAM, running a new agent on every person you want to contact. The agent sends emails, listens to email events and replies, aiming to book a demo meeting. In the Cargo UI, the \"Engager\" agent (name not checked) uses a send-email action on the mailbox to book meetings. [30:08, 30:36, 31:15, 31:44, 35:56, 36:26]",
+     "quote": "Auré: it engages people directly from the TAM. [30:08, 30:36]",
+     "where": "3. Agentic engagement, line 123",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Some people write a spec with one agent harness and review it with another, which works well, and the same cross-review works for code. It can be built into how you set up your repo. [02:36, 02:59]",
+     "quote": "Host: some people write a spec with one agent harness and review it with another, and it works well. [02:36, 02:59]",
+     "where": "Side topics, line 189",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {
@@ -8948,6 +9016,17 @@
       "quote": "Build it as a Claude skill connected by MCP to Slack, email, the call recorder and a data API such as Deepline. [53:32, 54:01]",
       "where": "8. Meeting automation, line 316"
      }
+    ],
+    "company context for agents": [
+     {
+      "source": "b5cY2WkqlXs",
+      "type": "shapes",
+      "from": "company context for agents",
+      "to": "ai assistants in outbound",
+      "reason": "An agent is useless without context, so context capture comes first.",
+      "quote": "Auré: an agent is useless without context, so context capture comes first. [23:27]",
+      "where": "Cookbooks, line 101"
+     }
     ]
    },
    "sources": [
@@ -8973,7 +9052,8 @@
     "CdHBkAhQHNc",
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
-    "53XfM3wM7HI"
+    "53XfM3wM7HI",
+    "b5cY2WkqlXs"
    ]
   },
   "pain research": {
@@ -13611,6 +13691,42 @@
      "quote": "This video is higher level than many of his others, which demo how to build systems. [01:20:56]",
      "where": "Side topics, line 487",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Every couple of months Cargo researches something new and shares it with its community, and it will be back in a few weeks with more. [02:06, 45:30]",
+     "quote": "Host: every couple of months Cargo researches something new and shares it with its community. [02:06]",
+     "where": "Position, line 11",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Cargo",
+     "text": "If it works, Cargo will release this more widely, with webinar attendees first to implement it. [44:57]",
+     "quote": "Host: if it works, Cargo will release it more widely, with attendees first to implement it. [44:57]",
+     "where": "Actions and next steps, line 29",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Cargo",
+     "text": "Auré offers setup meetings: book one with him or message him on LinkedIn or \"Microsoft\" (name not checked). [44:57]",
+     "quote": "Auré: book a meeting with him or message him on LinkedIn or \"Microsoft\" (name not checked) for setup. [44:57]",
+     "where": "Actions and next steps, line 30",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Jonathan (name not checked) is one of the heaviest Cargo users. Event audiences are now spread widely, including many sign-ups from Latin America, whereas talks two years ago drew mostly Europeans and some Americans. This session was deliberately small, mostly people who have used Cargo or spoken with the team. [01:37, 02:59, 44:28]",
+     "quote": "Host: a user named Jonathan is one of the heaviest Cargo users. (name not checked) [02:59]",
+     "where": "Side topics, line 193",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {},
@@ -13636,7 +13752,8 @@
     "hpp8e7NZsDY",
     "J04_XStLzP0",
     "JV1rc3lbUZ4",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "b5cY2WkqlXs"
    ]
   },
   "data enrichment": {
@@ -16259,6 +16376,78 @@
      "quote": "The edge will come from discerning, data-based GTM people who prompt and build with craft. [01:20:25]",
      "where": "Where it is going, line 477",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Cargo",
+     "text": "Cargo has tried the repo-and-agents GTM approach in-house and seen very good results, though it has been doing it for only six or seven weeks. [02:06, 33:57]",
+     "quote": "Host: Cargo has tried this approach in-house and seen very good results. [02:06]",
+     "where": "Position, line 12",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Cargo",
+     "text": "GTM is splitting into two tracks. In the traditional one you build your engine and run the motion yourself; in the new one you give AI the problem, contacts and data, and loops work out what to build and run. [03:30, 04:00]",
+     "quote": "Host: GTM is splitting into two tracks. [03:30]",
+     "where": "Position, line 13",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Cargo",
+     "text": "Top-tier AI companies and AI labs are already on the new GTM track, where AI loops work out what to build and run. [04:00]",
+     "quote": "Host: top-tier AI companies and AI labs are already on the new track. [04:00]",
+     "where": "Position, line 16",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Cargo",
+     "text": "The traditional and AI-driven GTM tracks will converge because the new way is superior, a point the host calls arguable. [04:28]",
+     "quote": "Host: the two tracks will converge because the new way is superior, which he calls arguable. [04:28]",
+     "where": "Position, line 17",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Cargo",
+     "text": "Build the repo foundation to reach level 3, then level 4, then talk with Cargo one to one for help reaching proactive level 4. [44:28]",
+     "quote": "Host: build the repo foundation to reach level 3, then level 4. [44:28]",
+     "where": "Actions and next steps, line 26",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Smaller organizations can take on bigger chunks of this build, and larger ones smaller chunks. [44:28]",
+     "quote": "Host: smaller organizations can take on bigger chunks and larger ones smaller chunks. [44:28]",
+     "where": "Actions and next steps, line 28",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Cargo",
+     "text": "GTM has five autonomy levels, like self-driving cars. 1: you click through UIs to build workflows, send emails and work in the CRM, as for about 20 years. 2: you describe the job and a coding agent builds workflows and sequences, which began a bit over a year ago. 3: a runtime plus declarative files let the agent know what was done before. 4: the agent iterates and suggests improvements and fixes based on initiatives. 5: a fully autonomous engine works toward company goals and initiatives, though here you still approve its suggestions. [08:48, 09:15, 09:43, 10:10, 10:40, 11:38, 13:01, 13:27, 13:55]",
+     "quote": "Auré (analogy): like self-driving cars, from level 1 where you do all the driving to level 5 where you only give the destination. [08:48, 09:15]",
+     "where": "Five levels of autonomy, line 62",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Cargo",
+     "text": "GTM suits autonomy and it is a matter of time, though current organization structures make it harder. Old-style GTM engineering needs to evolve to match. [43:26]",
+     "quote": "Host: GTM suits autonomy and it is a matter of time, though current organization structures make it harder. [43:26]",
+     "where": "Where this is going, line 183",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {
@@ -16461,7 +16650,8 @@
     "DoPx2vGYkoA",
     "pudUuhy5BgQ",
     "JV1rc3lbUZ4",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "b5cY2WkqlXs"
    ]
   },
   "seo content": {
@@ -17354,6 +17544,112 @@
      "quote": "Alternative for cautious clients: AI only preps research and the rep writes from scratch, which also works well. [49:05, 49:31]",
      "where": "6. Human-in-the-loop outbound (GTM copilots), line 296",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Cargo",
+     "text": "Cargo built many infrastructure primitives for the AI-driven GTM track in the last few weeks. [04:28]",
+     "quote": "Host: Cargo built many infrastructure primitives for the new track in the last few weeks. [04:28]",
+     "where": "Position, line 18",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Cargo",
+     "text": "Today's GTM stack works very unlike a real software engineering stack. [06:25]",
+     "quote": "Auré: today's GTM stack works very unlike a real software engineering one. [06:25]",
+     "where": "Position, line 19",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Cargo",
+     "text": "The gap in today's coding agents for GTM is a runtime. The fix is to move from imperative, stateless CLI or MCP calls to a declarative system written in files. [11:38, 12:08, 12:33, 13:01]",
+     "quote": "Auré: the gap in today's coding agents for GTM is a runtime. [11:38, 12:08]",
+     "where": "Position, line 20",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Cargo",
+     "text": "Borrow the long-standing software practice of a file system that agents can read. The agent then works from written files instead of re-pulling data from many systems, and can try to work out what to do next. [07:23, 07:53, 08:19, 08:48]",
+     "quote": "Auré: borrow the long-standing software practice of a file system that agents can read. [07:23, 07:53]",
+     "where": "The fix: a file system the agent reads, line 47",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Cargo",
+     "text": "Put workflows (including outbound and inbound ones), the commands you want to run, and context (including ICP, personas and customers) into the agent-readable file system. [07:53, 08:19]",
+     "quote": "Auré: put workflows in it, including outbound and inbound ones. [07:53]",
+     "where": "The fix: a file system the agent reads, line 48",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Cargo",
+     "text": "Asked whether imperative means describing the engine in English and declarative means handing a machine a program to compile and send to Cargo, Auré likens imperative to a talk with no recording, forgotten by the next meeting. Declarative keeps everything clearly written in a GitHub repo, so the session no longer matters. [14:21, 14:54, 15:54]",
+     "quote": "Host (question): is imperative describing the engine in English, and declarative handing a machine a program to compile and send to Cargo? [14:21]",
+     "where": "The fix: a file system the agent reads, line 53",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Cargo",
+     "text": "GTM belongs in git: every change has a name, and you get diffs, history, what was merged and who deployed what. [16:23]",
+     "quote": "Auré: GTM belongs in git. [16:23]",
+     "where": "The fix: a file system the agent reads, line 57",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Cargo",
+     "text": "The GTM repo has these folders: Plan (company-level initiatives); Context (company facts such as ICP and personas, filled automatically by agents); Cadences (audit trail of changes and the reasoning behind them over the weeks); Infrastructure (all workflows, outbound sequences and Cargo setup as code); Evals (checks that agents work properly); and Initiatives (shown, not explained). [16:57, 17:25, 17:52, 21:23, 21:53]",
+     "quote": "| Auré | Plan | Company-level initiatives | [16:57] |",
+     "where": "Repo structure, line 78",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Cargo",
+     "text": "Asked whether this replaces or merges with an existing GTM repo: you can download the repo and start fresh, or pull in what is already in your Cargo workspace. [17:52, 18:18]",
+     "quote": "Host (question): does this replace or merge with an existing GTM repo? [17:52, 18:18]",
+     "where": "Repo structure, line 85",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "tool",
+     "interest": "Cargo",
+     "text": "Cargo setup: install the CLI with npm (package heard as \"cargo.ai/CLI\", name not checked), run the setup command (heard as \"cargo.ai\", name not checked), sign in through the browser and go to your workspace. Create a project (demo name \"demo 09032026\"), pick a use case or blank (blank in the demo), install everything including Cargo's skills, enter your company domain so the agent researches the company and starts filling context (the demo surfaced GTM engineers in B2B companies), and connect the GitHub repo to Cargo. [18:53, 19:23, 20:12, 20:50, 22:23]",
+     "quote": "Auré: install the Cargo CLI with npm; the package is heard as \"cargo.ai/CLI\" (name not checked). [18:53]",
+     "where": "Setup steps, line 89",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "tool",
+     "interest": "Cargo",
+     "text": "Cargo has five cookbooks today and plans to add more. Install one into the repo, open Claude Code and tell it what was installed; it then uses the skills to adapt the cookbook to your workspace, which takes a while. [24:27, 24:53, 26:01]",
+     "quote": "Auré: Cargo has five cookbooks today and plans to add more. [24:27]",
+     "where": "Cookbooks, line 102",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Cargo",
+     "text": "Installing the call capture cookbook defines the Cargo workspace as code, so the agent knows what exists and can change and deploy it. [24:53, 25:31]",
+     "quote": "Auré: installing it defines the Cargo workspace as code, so the agent knows what exists and can change and deploy it. [24:53, 25:31]",
+     "where": "1. Call capture, line 109",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {
@@ -17419,7 +17715,8 @@
     "DoPx2vGYkoA",
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "b5cY2WkqlXs"
    ]
   },
   "account scoring": {
@@ -17680,6 +17977,14 @@
      "quote": "The hard cases are the middle ones, such as telling a 1 from a 2 out of 10. [24:49]",
      "where": "2. Account scoring, line 139",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "tool",
+     "interest": "Cargo",
+     "text": "The TAM building cookbook runs agents for account tiering, and the workspace shows a table of tiers and what counts as a good account. [29:31]",
+     "quote": "Auré: it runs agents for account tiering. [29:31]",
+     "where": "2. TAM building, line 119",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {
@@ -17845,7 +18150,8 @@
     "dvSdi86fa9A",
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "b5cY2WkqlXs"
    ]
   },
   "buying signals": {
@@ -20348,13 +20654,41 @@
      "quote": "leaves people asking what their job now is",
      "where": "Agents on a go-to-market team a year out, line 116",
      "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Asked by Yorgos (name not checked) how a setup that looks built for a 10-person startup would work in larger commercial teams: companies will have to rethink how sales is structured, as engineering has, where teams now do the same work with fewer engineers. [39:24, 39:59, 40:31]",
+     "quote": "Host (question from an attendee, heard as Yorgos): this looks like a 10-person startup setup, so how would it work in larger commercial teams? (name not checked) [39:24, 39:59]",
+     "where": "Bigger organizations, line 161",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Sales teams have not made that shift and still value headcount, though Auré says he may be wrong. People in sales do not yet think about cutting a team in half, so this can be a challenge. [40:31, 41:01]",
+     "quote": "Auré: sales teams have not made that shift and still value headcount, which he says he may be wrong about. [40:31]",
+     "where": "Bigger organizations, line 164",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Frontier labs have done very well at automating coding work, and knowledge work is AI's next target, with whole teams of AI engineers on it. [42:57, 43:26]",
+     "quote": "Host: frontier labs have done very well at automating coding work. [42:57]",
+     "where": "Where this is going, line 181",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {},
    "sources": [
     "DtiKujg-gfc",
     "dvSdi86fa9A",
-    "SIXvzGXWwPk"
+    "SIXvzGXWwPk",
+    "b5cY2WkqlXs"
    ]
   },
   "product marketing role": {
@@ -24573,11 +24907,91 @@
      "quote": "chat tools are advisors or consultants, not like a hire",
      "where": "How buyers understand \"agent\", line 103",
      "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Cargo",
+     "text": "Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38]",
+     "quote": "Auré: most people in the audience are at level 2, and the big jump now is to level 3. [11:09, 11:38]",
+     "where": "Position, line 22",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25]",
+     "quote": "Auré: many people keep one session for everything until they hit the context limit and must summarize. [15:25]",
+     "where": "The problem, line 44",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31]",
+     "quote": "Host: break the team's knowledge and relationship work into pieces and take them one at a time. [41:31]",
+     "where": "Bigger organizations, line 168",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Cargo itself tries to automate everything internally. [42:00]",
+     "quote": "Auré: Cargo itself tries to automate everything internally. [42:00]",
+     "where": "Bigger organizations, line 169",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29]",
+     "quote": "Auré: in an organization of 100 or more, people own narrow areas, so automating everything at once will not work. [42:00]",
+     "where": "Bigger organizations, line 170",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29]",
+     "quote": "Host: start with the work that needs the least human involvement. [42:29]",
+     "where": "Bigger organizations, line 172",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57]",
+     "quote": "Auré (example): demand generation is one starting point. [42:29]",
+     "where": "Bigger organizations, line 174",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57]",
+     "quote": "Auré: change is harder in a mature team than from scratch. [43:26, 43:57]",
+     "where": "Bigger organizations, line 177",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59]",
+     "quote": "Host: audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59]",
+     "where": "Side topics, line 192",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {},
    "sources": [
-    "SIXvzGXWwPk"
+    "SIXvzGXWwPk",
+    "b5cY2WkqlXs"
    ]
   },
   "managing ai agents": {
@@ -24586,7 +25000,8 @@
     "agent management",
     "agents per person",
     "human-to-agent ratio",
-    "span of control"
+    "span of control",
+    "agent autonomy"
    ],
    "items": [
     {
@@ -24722,12 +25137,109 @@
      "quote": "Agents will optimize workflows, such as rewriting weak campaigns. [01:19:56]",
      "where": "Where it is going, line 475",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Cargo",
+     "text": "Cargo itself runs at level 4 of GTM autonomy today. [37:01]",
+     "quote": "Auré: Cargo itself runs at level 4 today. [37:01]",
+     "where": "Position, line 23",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Cargo",
+     "text": "With agents it is hard to know what ran last night, what the agent changed and what it got wrong, and hard to stop specific things it has built. Cargo hit this when it began building its own GTM with coding agents. [05:28, 05:58]",
+     "quote": "Auré: with agents it is hard to know what ran last night. [05:28]",
+     "where": "The problem, line 34",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Cargo",
+     "text": "The promise is a proactive agent that finds its own work, proposes PRs and runs once you approve. [15:54]",
+     "quote": "Host: the promise is a proactive agent that finds its own work, proposes PRs and runs once you approve. [15:54]",
+     "where": "The fix: a file system the agent reads, line 56",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Cargo",
+     "text": "Later in the webinar, the level 5 goal is described as the engine doing the job with no human review. [38:26, 38:53]",
+     "quote": "Auré: later he describes the level 5 goal as the engine doing the job with no human review. [38:26, 38:53]",
+     "where": "Five levels of autonomy, line 72",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "example",
+     "interest": "Cargo",
+     "text": "Cargo's own repo opens many pull requests about things to build, which can be based on initiatives such as raising revenue and can name the TAM to engage. In one, the agent planned to engage 100 founder-led-sales accounts from YC and Speedrun; merging the pull request starts the work. [32:52, 33:22]",
+     "quote": "Auré: Cargo's own repo opens many pull requests about things to build. [32:52]",
+     "where": "How Cargo runs it in-house, line 139",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "example",
+     "interest": "Cargo",
+     "text": "At Cargo the system can take over outbound, does customer success, ships product PRs from feedback and reads product logs to detect what needs improving. [33:57]",
+     "quote": "Host: it can take over outbound. [33:57]",
+     "where": "How Cargo runs it in-house, line 144",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Cargo",
+     "text": "Getting from level 3 to level 4 took longer than expected. Too much autonomy early gives ideas that make no sense because the agent does not know the business; early pull requests made nonsensical suggestions about customers, markets to pursue and whom to contact. The agent has to be taught, iteratively, what matters and what does not. [37:01, 37:31, 37:56]",
+     "quote": "Auré: it took longer than expected. [37:01]",
+     "where": "Getting from level 3 to level 4, line 151",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "Cargo",
+     "text": "Cargo aims to reach level 5 of GTM autonomy within six months. [38:26]",
+     "quote": "Auré: Cargo aims to reach level 5 within six months. [38:26]",
+     "where": "Getting from level 3 to level 4, line 156",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The more detail on the plan and its constraints up front, the shorter the agent's learning period. Told only to raise revenue, for example, it may take the fastest route, such as asking customers to spend more, which may not be sensible. [38:53, 39:24]",
+     "quote": "Host: the more detail on the plan and its constraints up front, the shorter the agent's learning period. [38:53]",
+     "where": "Getting from level 3 to level 4, line 157",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Outbound needs no human until the lead reaches a salesperson. [41:01]",
+     "quote": "Auré (example): outbound needs no human until the lead reaches a salesperson. [41:01]",
+     "where": "Bigger organizations, line 166",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Not all of GTM can run automated, but some parts should be able to. [41:31]",
+     "quote": "Auré: not all of GTM can run automated, but some parts should be able to. [41:31]",
+     "where": "Bigger organizations, line 167",
+     "source": "b5cY2WkqlXs"
     }
    ],
    "related": {},
    "sources": [
     "SIXvzGXWwPk",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "b5cY2WkqlXs"
    ]
   },
   "linkedin outreach": {
@@ -27321,6 +27833,69 @@
    "related": {},
    "sources": [
     "3jIhI-joTMc"
+   ]
+  },
+  "company context for agents": {
+   "name": "Company context for agents",
+   "aliases": [
+    "call capture",
+    "context capture",
+    "context layer"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "An agent is useless without context, so context capture comes first. [23:27]",
+     "quote": "Auré: an agent is useless without context, so context capture comes first. [23:27]",
+     "where": "Cookbooks, line 101",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "tool",
+     "interest": "Cargo",
+     "text": "The call capture skill extracts company context into the repo. A script runs daily at 07:00 UTC to fetch call transcripts, and a daily pull request brings in the latest calls and summaries and updates the context layer with their objects and insights. Each morning you merge it, or comment so it gets edited (example prepared earlier on another repo). [07:00, 23:53, 26:32, 27:02, 27:33, 31:15]",
+     "quote": "Auré: the skill extracts company context into the repo. [23:53]",
+     "where": "1. Call capture, line 107",
+     "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Record everything for the agent, including internal calls, customer calls if possible, and Slack channels. [37:56, 38:26]",
+     "quote": "Auré: record everything, including internal calls, customer calls if possible, and Slack channels. [37:56, 38:26]",
+     "where": "Getting from level 3 to level 4, line 155",
+     "source": "b5cY2WkqlXs"
+    }
+   ],
+   "related": {
+    "ai assistants in outbound": [
+     {
+      "source": "b5cY2WkqlXs",
+      "type": "shapes",
+      "from": "company context for agents",
+      "to": "ai assistants in outbound",
+      "reason": "An agent is useless without context, so context capture comes first.",
+      "quote": "Auré: an agent is useless without context, so context capture comes first. [23:27]",
+      "where": "Cookbooks, line 101"
+     }
+    ],
+    "list building": [
+     {
+      "source": "b5cY2WkqlXs",
+      "type": "step-before",
+      "from": "company context for agents",
+      "to": "list building",
+      "reason": "TAM building is run after context is updated and uses it to suggest a first TAM.",
+      "quote": "Auré: run it after context is updated; it uses the context to suggest a good first TAM. [28:02, 28:34]",
+      "where": "2. TAM building, line 116"
+     }
+    ]
+   },
+   "sources": [
+    "b5cY2WkqlXs"
    ]
   }
  }
