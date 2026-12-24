@@ -961,6 +961,29 @@
      "where": "Side topics, line 239"
     }
    }
+  },
+  "CFchTAjnMSQ": {
+   "title": "This Enterprise SDR Generated $16M+ In Pipeline (his full prospecting playbook)",
+   "speaker": "Abhinav Goklani, Chris Bussing",
+   "file": "Work/condensed/this-enterprise-sdr-generated-16m-in-pipeline-his.md",
+   "link": "https://www.youtube.com/watch?v=CFchTAjnMSQ",
+   "interests": {
+    "Goklani's SDR coaching": {
+     "kind": "own-offer",
+     "seen_in": "CFchTAjnMSQ",
+     "where": "Side topics, line 249"
+    },
+    "Goklani's book on prospecting and dating": {
+     "kind": "own-offer",
+     "seen_in": "CFchTAjnMSQ",
+     "where": "Side topics, line 252"
+    },
+    "Tech Sales Accelerator": {
+     "kind": "own-offer",
+     "seen_in": "CFchTAjnMSQ",
+     "where": "Side topics, line 256"
+    }
+   }
   }
  },
  "topics": {
@@ -14585,6 +14608,51 @@
      "quote": "Sponsor: Premium Inboxes paid for the episode, and Zartarian calls it the safest infrastructure he has tried. [09:40]",
      "where": "Side topics, line 266",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Goklani's SDR coaching",
+     "text": "Goklani offers SDR coaching, which he gains from, and says he will help a coaching client at a bad company find a new job at no charge. [39:41]",
+     "quote": "Goklani: he offers SDR coaching, which he gains from. [39:41]",
+     "where": "Side topics, line 249",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Goklani's book on prospecting and dating",
+     "text": "Goklani sells a book on prospecting and dating, which costs 99 cents or $6.99 in paperback. [55:35, 56:01]",
+     "quote": "Goklani: his book on prospecting and dating, which he sells, costs 99 cents or $6.99 in paperback. [55:35, 56:01]",
+     "where": "Side topics, line 252",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Goklani's book on prospecting and dating",
+     "text": "Goklani's book pitch is itself a business case: he was paid $1,200 per opportunity that reached evaluation at Procore. [56:01]",
+     "quote": "Goklani: his book pitch is itself a business case: he was paid $1,200 per opportunity that reached evaluation at Procore. [56:01]",
+     "where": "Side topics, line 253",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Goklani's book on prospecting and dating",
+     "text": "Goklani also says two evaluation meetings might be worth $500 to an enterprise rep, which does not agree with his $1,200 per opportunity. [56:30]",
+     "quote": "Goklani: he also says two evaluation meetings might be worth $500 to an enterprise rep, which does not agree with $1,200 each. [56:30]",
+     "where": "Side topics, line 254",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Tech Sales Accelerator",
+     "text": "Bussing promotes his own Tech Sales Accelerator coaching, which he sells. [13:25]",
+     "quote": "Bussing: he promotes his own Tech Sales Accelerator coaching, which he sells. [13:25]",
+     "where": "Side topics, line 256",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {},
@@ -14623,7 +14691,8 @@
     "HTAf1pWvUcY",
     "i_c2163FBtU",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "CFchTAjnMSQ"
    ]
   },
   "personalization": {
@@ -17022,6 +17091,59 @@
      "quote": "Amin, Anand and Tekriwal are tied to Clay, so they gain from Clay and the category; some unnamed clips may also come from Clay people. [01:25, 06:44, 12:36]",
      "where": "Side topics, line 239",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most of what Goklani learned about sales came from dating, because the two are very similar. [55:35]",
+     "quote": "Goklani: most of what he learned about sales came from dating, because the two are very similar. [55:35]",
+     "where": "Position, line 20",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Goklani has generated over $16 million in enterprise pipeline. Bussing believes $8 million of it closed, and asks to be corrected if wrong. [00:55, 55:09]",
+     "quote": "Bussing: Goklani has generated over $16 million in enterprise pipeline. [00:55, 55:09]",
+     "where": "Position, line 21",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Goklani's book on prospecting and dating",
+     "text": "Goklani says his book had to be kept short and could not hold everything. [36:28]",
+     "quote": "Goklani: he says the book had to be kept short and could not hold everything. [36:28]",
+     "where": "Side topics, line 255",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Goklani's book on prospecting and dating",
+     "text": "Justin Michael co-authored the book with Goklani and nudged him into two hours of daily prospecting. [53:46]",
+     "quote": "Bussing: he says Justin Michael co-authored the book with Goklani and nudged him into two hours of daily prospecting. [53:46]",
+     "where": "Side topics, line 257",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Goklani met his wife through Facebook, staying unhurried and messaging again after a year apart; they have talked for five years since. [54:15, 54:42]",
+     "quote": "Goklani: he met his wife through Facebook, staying unhurried and messaging again after a year apart; they have talked for five years since. [54:15, 54:42]",
+     "where": "Side topics, line 259",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Goklani's book on prospecting and dating",
+     "text": "Goklani wrote the book to share with many people what dating taught him, an angle he says nobody had brought to B2B. [55:35, 56:01]",
+     "quote": "Goklani: he wrote the book to share with many people what dating taught him, an angle he says nobody had brought to B2B. [55:35, 56:01]",
+     "where": "Side topics, line 260",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {},
@@ -17058,7 +17180,8 @@
     "JNs9AKrjT28",
     "jZR8ctZu8RI",
     "WJhUygkLl_0",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "CFchTAjnMSQ"
    ]
   },
   "data enrichment": {
@@ -18558,6 +18681,77 @@
      "quote": "Avoid assistants, investors and board-only roles: they may reply but are not the ones who take the call. [10:44]",
      "where": "Step 5: pick people and clean data, line 93",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "In companies of 4,000 to 5,000 employees many people are involved, so expect to be passed around. [23:00]",
+     "quote": "Goklani: in companies of 4,000 to 5,000 employees many people are involved, so expect to be passed around. [23:00]",
+     "where": "Cold call opener, line 47",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Sort out the decision process as early as possible: ask how decisions get made and whether the person decides alone or with a team, to find decision authority. [08:15, 09:41, 10:06]",
+     "quote": "| Goklani: ask how decisions get made and whether they decide alone or with a team | Finds decision authority and the process | [08:15, 09:41] |",
+     "where": "Qualifying questions, line 60",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A person running a $60 million to $80 million project with a team of 13 or 14 can often choose their own tech stack. [09:41]",
+     "quote": "Goklani: a person running a $60 million to $80 million project with a team of 13 or 14 can often choose their own tech stack. [09:41]",
+     "where": "Qualifying questions, line 67",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A decision maker often delegates the evaluation to someone and then it comes back up the chain, so map the whole buying committee. [10:06]",
+     "quote": "Bussing: a decision maker often delegates the evaluation to someone, then it comes back up the chain, so map the whole buying committee. [10:06]",
+     "where": "Qualifying questions, line 68",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Bussing's Oracle mentor cancelled CFO meetings when the CEO would not attend; that mentor showed him a million-dollar W-2 and now has an $8 million net worth. [08:15, 08:46]",
+     "quote": "Bussing: his Oracle mentor cancelled CFO meetings when the CEO would not attend. [08:46]",
+     "where": "Qualifying out and scoping, line 81",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "If AI sits with a separate committee, ask who is on it, and still ask this person for 15 minutes on their day-to-day work, so you have something solid to take higher. [30:33]",
+     "quote": "Goklani: if AI sits with a separate committee, ask who is on it. [30:33]",
+     "where": "AI as a hook, line 151",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "\"I'm not in charge\" does not mean the person is not worth talking to: many are frustrated that leadership will not decide. Ask whether they took part in earlier evaluations; if so, they can tell you why it failed. [32:10, 32:39]",
+     "quote": "Goklani: \"I'm not in charge\" does not mean the person is not worth talking to. [32:10]",
+     "where": "People who are not in charge, line 156",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Solve user adoption too, because a project manager team that rejects the software will block the purchase. [51:01]",
+     "quote": "Goklani: solve user adoption too, because a project manager team that rejects the software will block the purchase. [51:01]",
+     "where": "Speaking to CFOs and CEOs, line 231",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -18624,7 +18818,8 @@
     "F1U-YNM3zoA",
     "Vo9VUnzYqpw",
     "J4snZzT7HzY",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "CFchTAjnMSQ"
    ]
   },
   "cold email workload": {
@@ -23712,6 +23907,247 @@
      "quote": "Abraham: start a group chat with the prospect and the account executive, with a meme; he says it gave a good lift in what he calls appointment set rate on pure cold-call bookings. [58:25]",
      "where": "Follow-up and show rate, line 244",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A good cold call is a conversation long enough to judge whether the person belongs on your calendar. Aim for conversations rather than rushing to book meetings. [03:17, 52:30]",
+     "quote": "Goklani: a good cold call is a conversation long enough to judge whether the person belongs on your calendar. [03:17]",
+     "where": "Position, line 12",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "An SDR's or AE's one job is to source as many conversations as possible, because more talks bring more meetings. [52:30]",
+     "quote": "Goklani: an SDR's or AE's one job is to source as many conversations as possible, because more talks bring more meetings. [52:30]",
+     "where": "Position, line 14",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Psychology matters more than a perfect script. [12:50]",
+     "quote": "Bussing: psychology matters more than a perfect script. [12:50]",
+     "where": "Position, line 17",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Cold calling, meaning a good phone conversation with a stranger, converts highly. [21:13]",
+     "quote": "Bussing: cold calling, a good phone conversation with a stranger, converts highly. [21:13]",
+     "where": "Position, line 19",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Many reps apologise too much on the phone and feel they are disturbing the person. Starting apologetically hands the other side the leverage and makes closing harder. [01:26, 02:20, 02:48]",
+     "quote": "Goklani: many reps apologise too much on the phone and feel they are disturbing the person. [01:26]",
+     "where": "Mindset on calls, line 29",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Anxious, apologetic behaviour puts prospects off, as it would someone at a bar. [01:55]",
+     "quote": "Bussing: anxious, apologetic behaviour puts prospects off, as it would someone at a bar. [01:55]",
+     "where": "Mindset on calls, line 30",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not act desperate or chase; stay unattached and willing to walk away. [11:58]",
+     "quote": "Bussing: do not act desperate or chase; stay unattached and willing to walk away. [11:58]",
+     "where": "Mindset on calls, line 32",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Cold call opener: give your name and company, say you are looking for whoever owns decisions on a high-level area (example: project management strategy), specify someone beyond the IT team or you get sent into IT and lost, then stop talking and wait for the reply. Asking for the right person lowers pressure, since the listener does not think you are trying to book them. [22:32, 23:00, 23:31, 24:01]",
+     "quote": "Goklani: give your name and company, then say you are looking for whoever owns decisions on a high-level area (his example: project management strategy). [22:32, 23:31]",
+     "where": "Cold call opener, line 41",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Goklani's opener, asking for the right person, is as non-threatening as a lost person in New York asking directions. [23:31]",
+     "quote": "Bussing: the opener is as non-threatening as a lost person in New York asking directions. [23:31]",
+     "where": "Cold call opener, line 46",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The ask-for-the-owner cold call opener was first created by Justin Michael (name not checked). Goklani has tested it over 2024, 2025 and 2026 and says it still works. [22:32]",
+     "quote": "Goklani: Justin Michael first created this opener. (name not checked) [22:32]",
+     "where": "Cold call opener, line 48",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Silence is Goklani's best friend on calls. [24:01]",
+     "quote": "Goklani: silence is his best friend. [24:01]",
+     "where": "Cold call opener, line 50",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Stay quiet after a hard question; Bussing's Oracle mentor Gerald told him to live in the awkward silence (name not checked). [24:01]",
+     "quote": "Bussing: stay quiet after a hard question too. [24:01]",
+     "where": "Cold call opener, line 51",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "A long, good conversation teaches you about the company and whether there is an opportunity. Goklani says he booked about half of those who talked with him for more than five minutes. [19:48]",
+     "quote": "Goklani: a long, good conversation teaches you about the company and whether there is an opportunity. [19:48]",
+     "where": "Qualifying out and scoping, line 78",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "When asking for a meeting, ask for their timeline over the next few weeks instead of proposing a fixed slot such as Wednesday at 9 a.m. [11:28]",
+     "quote": "Goklani: ask for their timeline over the next few weeks instead of proposing a fixed slot such as Wednesday at 9 a.m. [11:28]",
+     "where": "Asking for the meeting, line 118",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask for 15 to 30 minutes: book 30 and say they can leave after 15 if they see no value. [11:28, 12:22]",
+     "quote": "Goklani: ask for 15 to 30 minutes. [11:28]",
+     "where": "Asking for the meeting, line 119",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "You only need enough curiosity to get the meeting; the real selling happens in the full conversation. [31:30]",
+     "quote": "Bussing: you only need enough curiosity to get the meeting; the real selling happens in the full conversation. [31:30]",
+     "where": "Asking for the meeting, line 121",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use Goklani's meeting-ask wording exactly, or change the words and keep the intent and psychology. [12:50]",
+     "quote": "Bussing: use Goklani's meeting-ask wording exactly, or change the words and keep the intent and psychology. [12:50]",
+     "where": "Asking for the meeting, line 123",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use AI as a hook: ask what their AI strategy is (Goklani's construction version says under 2.4% of the industry has adopted AI) and mention that your company just acquired an agentic, autonomous AI company that removes much monotonous work. [30:03]",
+     "quote": "Goklani: ask what their AI strategy is. [30:03]",
+     "where": "AI as a hook, line 148",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A new product in a buzzword area creates curiosity and lets you offer something useful even with no deal. [31:00]",
+     "quote": "Bussing: a new product in a buzzword area creates curiosity and lets you offer something useful even with no deal. [31:00]",
+     "where": "AI as a hook, line 153",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Some people say little on the phone and open up on a Zoom call. [32:10]",
+     "quote": "Goklani: some people say little on the phone and open up on a Zoom call. [32:10]",
+     "where": "People who are not in charge, line 159",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Voicemail: keep it short and crisp, under 15 to 20 seconds; give your name, company and phone number; name their project and estimate a gain, such as a 5% improvement and what it is worth; repeat your name, company and number at the end. [33:10, 33:39]",
+     "quote": "Goklani: keep it short and crisp, under 15 to 20 seconds. [33:10]",
+     "where": "Voicemail, line 162",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Stating your number in a voicemail gets callbacks; Bussing had one on a Google Cloud deal. [34:39]",
+     "quote": "Bussing: stating your number gets callbacks, and he had one on a Google Cloud deal. [34:39]",
+     "where": "Voicemail, line 172",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Saying in a voicemail that you will follow up may prompt the prospect to talk, if only to make it stop. [35:08, 35:36]",
+     "quote": "Bussing: saying you will follow up may prompt the prospect to talk, if only to make it stop. [35:08, 35:36]",
+     "where": "Voicemail, line 174",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A voicemail should show clear business value, acumen and relevance. [35:36]",
+     "quote": "Bussing: the voicemail should show clear business value, acumen and relevance. [35:36]",
+     "where": "Voicemail, line 175",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "One COO changes his voicemail greeting daily so callers know he listens to every message. [41:59, 42:29]",
+     "quote": "Goklani: one COO changes his voicemail greeting daily so callers know he listens to every message. [41:59, 42:29]",
+     "where": "Cold email and channel choice, line 197",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "An SVP of sales at Outreach said voicemail is the new email; she almost never answers cold calls but always listens to voicemail. [42:29]",
+     "quote": "Bussing: an SVP of sales at Outreach said voicemail is the new email; she almost never answers cold calls but always listens. [42:29]",
+     "where": "Cold email and channel choice, line 198",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "For broad platforms, Bussing booked meetings by citing resources such as the NetSuite acquisition and asking for 30 minutes to find out together whether there is a fit. [49:33]",
+     "quote": "Bussing: for broad platforms, he booked meetings by citing resources such as the NetSuite acquisition and asking for 30 minutes to find out together whether there is a fit. [49:33]",
+     "where": "Speaking to CFOs and CEOs, line 227",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -23742,7 +24178,8 @@
     "9ZgJyU9OCx0",
     "dWLu_pxswo8",
     "hpp8e7NZsDY",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "CFchTAjnMSQ"
    ]
   },
   "crm and pipeline management": {
@@ -24961,7 +25398,8 @@
    "aliases": [
     "customer success",
     "account plans",
-    "existing customer accounts"
+    "existing customer accounts",
+    "land and expand"
    ],
    "items": [
     {
@@ -25033,6 +25471,59 @@
      "quote": "his agent sends check-in emails to users",
      "where": "Human-to-agent ratio and span of control, line 121",
      "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not try to sell the whole company at once: win the few people with a real problem, get the struggling unit or division in quickly, then grow slowly so they stay five to seven years. [06:00, 07:16, 07:45]",
+     "quote": "Goklani: do not try to sell the whole company at once; win the few people with a real problem. [06:00]",
+     "where": "Land small, then expand, line 88",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "New-business reps who overpromise to raise ACV (annual contract value) produce near-certain churn. [07:16]",
+     "quote": "Goklani: new-business reps who overpromise to raise ACV (annual contract value) produce near-certain churn. [07:16]",
+     "where": "Land small, then expand, line 89",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "New-business and existing-customer teams often do not talk directly, except where a strategic AE handles both. [07:45]",
+     "quote": "Goklani: new-business and existing-customer teams often do not talk directly, except where a strategic AE handles both. [07:45]",
+     "where": "Land small, then expand, line 91",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "One team's pain may not be shared by their colleagues elsewhere in the company. [07:45]",
+     "quote": "Goklani: one team's pain may not be shared by their colleagues elsewhere in the company. [07:45]",
+     "where": "Land small, then expand, line 92",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "As a new Oracle AE, Bussing pitched broad transformation too soon, then learned to land one workload and expand. [06:26, 06:48]",
+     "quote": "Bussing: as a new Oracle AE he pitched broad transformation too soon, then learned to land one workload and expand. [06:26, 06:48]",
+     "where": "Land small, then expand, line 93",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Databricks reps can win a first workload alongside Snowflake and expand from there. [29:06]",
+     "quote": "Bussing: Databricks reps can win a first workload alongside Snowflake and expand from there. [29:06]",
+     "where": "Objections, line 145",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -25050,7 +25541,8 @@
    },
    "sources": [
     "DtiKujg-gfc",
-    "SIXvzGXWwPk"
+    "SIXvzGXWwPk",
+    "CFchTAjnMSQ"
    ]
   },
   "market and competitor monitoring": {
@@ -28171,6 +28663,24 @@
      "quote": "Jacquet: an assistant that coaches the rep can also raise win rate. [33:01]",
      "where": "Results to show, line 166",
      "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keeping deals without the budget signer out of your forecast spares you hard questions later. [10:33]",
+     "quote": "Goklani: keeping deals without the budget signer out of your forecast spares you hard questions later. [10:33]",
+     "where": "Qualifying out and scoping, line 83",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Forecasting deals that do not close costs you internal trust and reputation; Bussing has seen reps earn $800K at Databricks and be fired the next year for repeatedly missing forecast. [10:33, 11:01]",
+     "quote": "Bussing: he has seen reps earn $800K at Databricks and be fired the next year for repeatedly missing forecast. [10:33]",
+     "where": "Qualifying out and scoping, line 84",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -28199,7 +28709,8 @@
    },
    "sources": [
     "F1U-YNM3zoA",
-    "-dwof7n7ELE"
+    "-dwof7n7ELE",
+    "CFchTAjnMSQ"
    ]
   },
   "contact data quality": {
@@ -28952,6 +29463,95 @@
      "quote": "Abraham: they use 2-email sequences because their data showed all the positive replies coming on email one, leaving little reason for steps three and four. [00:27, 55:24, 55:52]",
      "where": "Sequence length, line 185",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep bumping the same message until they see it: once the business case has been sent, a short bump asking for their thoughts is enough, restating the company you helped and the business case. [45:45, 46:12]",
+     "quote": "Goklani: keep bumping the same message until they see it. [45:45]",
+     "where": "Follow-up, line 202",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Never tell a prospect you saw them open your email. [46:12]",
+     "quote": "Goklani: never tell a prospect you saw them open your email. [46:12]",
+     "where": "Follow-up, line 205",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Opens with no reply over the last seven touches are an answer: silence from a prospect is like being ignored after approaching someone at a bar. [46:12]",
+     "quote": "Goklani: opens with no reply over the last seven touches are an answer. [46:12]",
+     "where": "Follow-up, line 206",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Read the signals when a prospect is clearly ignoring you. [46:41]",
+     "quote": "Bussing: read the signals when a prospect is clearly ignoring you. [46:41]",
+     "where": "Follow-up, line 207",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Read the room, with enough emotional intelligence to notice what is off. [46:41, 47:11]",
+     "quote": "Goklani: read the room, with enough emotional intelligence to notice what is off. [46:41, 47:11]",
+     "where": "Follow-up, line 209",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A bare bump works only if the first email had real value; after fluff it is useless. [47:11, 47:39]",
+     "quote": "Bussing: a bare bump works only if the first email had real value; after fluff it is useless. [47:11, 47:39]",
+     "where": "Follow-up, line 210",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Follow-ups pay: Bussing quotes \"fat stacks in the circle backs\" and \"follow-ups fuel the finances\", and credits people such as Ryan Reisert with good sayings on follow-up (name not checked). [45:45]",
+     "quote": "Bussing: he quotes the line \"fat stacks in the circle backs\" to say follow-ups pay. [45:45]",
+     "where": "Follow-up, line 211",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "After 24 hours of silence Goklani cold called the director of projects instead of bumping the email; the director, who had not been on the last email, said he had been waiting for the call. [44:48]",
+     "quote": "Goklani: after 24 hours of silence he cold called the director instead of bumping the email. [44:48]",
+     "where": "Follow-up, line 216",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Moving from email to a phone call is what made that deal happen. [45:17]",
+     "quote": "Bussing: moving from email to a phone call is what made that deal happen. [45:17]",
+     "where": "Follow-up, line 218",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Bussing thinks Justin Michael quotes a follow-up saying in his book, Seven Figure Formula (name not checked). [45:45]",
+     "quote": "Bussing: he thinks Justin Michael quotes a follow-up saying in his book, Seven Figure Formula (name not checked). [45:45]",
+     "where": "Side topics, line 258",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -28965,6 +29565,17 @@
       "quote": "more emails teach spam filters you are a bulk sender",
       "where": "Pillar 3: the two touch rule, line 135"
      }
+    ],
+    "business case selling": [
+     {
+      "source": "CFchTAjnMSQ",
+      "type": "shapes",
+      "from": "business case selling",
+      "to": "follow up strategy",
+      "reason": "A bare bump works only if the first email had real value",
+      "quote": "Bussing: a bare bump works only if the first email had real value; after fluff it is useless. [47:11, 47:39]",
+      "where": "Follow-up, line 210"
+     }
     ]
    },
    "sources": [
@@ -28972,7 +29583,8 @@
     "J4snZzT7HzY",
     "rAnJtbvq6xo",
     "JNs9AKrjT28",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "CFchTAjnMSQ"
    ]
   },
   "career development": {
@@ -30109,6 +30721,24 @@
      "quote": "Narrator: this skill difference may decide whether the career lasts or the title fades within five years. [21:13]",
      "where": "Risks and what makes a good GTM engineer, line 217",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Much of success in sales and life is simple, and people overcomplicate it. [02:48]",
+     "quote": "Bussing: much of success in sales and life is simple, and people overcomplicate it. [02:48]",
+     "where": "Position, line 18",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Company choice limits a rep's growth, so move to a company where you can win. [40:10]",
+     "quote": "Bussing: company choice limits a rep's growth, so move to a company where you can win. [40:10]",
+     "where": "Side topics, line 251",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -30141,7 +30771,8 @@
     "3jIhI-joTMc",
     "eIO90LOus90",
     "vguSh8vN00Y",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "CFchTAjnMSQ"
    ]
   },
   "ideal customer profile": {
@@ -32065,6 +32696,33 @@
      "quote": "Then ask for a LinkedIn sequence, with copy written from the template. [05:50]",
      "where": "Step 6: campaign, line 87",
      "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not paste a generic \"what we help companies do\" message; build the outreach on a micro business case. [36:02]",
+     "quote": "Goklani: do not paste a generic \"what we help companies do\" message; build the outreach on a micro business case. [36:02]",
+     "where": "LinkedIn and text, line 180",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use voice messages and video messages in DMs. [36:28]",
+     "quote": "Goklani: use voice messages in DMs. [36:28]",
+     "where": "LinkedIn and text, line 181",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "In Sales Navigator, filter for people active on LinkedIn who post regularly, engage only with their real content (not reposted AI slop), tell them in a DM what you liked and chat naturally for two or three touches, then say your company and ask whether the micro business case makes sense for them. [36:28, 36:57, 37:27]",
+     "quote": "Goklani: in Sales Navigator, filter for people active on LinkedIn who post regularly. [36:28]",
+     "where": "LinkedIn and text, line 183",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -32122,6 +32780,17 @@
       "quote": "| 1 | All in, potentially multichannel with cold calls, email and LinkedIn | 06:19, 06:46 |",
       "where": "Step 7: work each tier differently, line 98"
      }
+    ],
+    "business case selling": [
+     {
+      "source": "CFchTAjnMSQ",
+      "type": "shapes",
+      "from": "business case selling",
+      "to": "linkedin outreach",
+      "reason": "LinkedIn outreach should be built on a micro business case instead of a generic message",
+      "quote": "Goklani: do not paste a generic \"what we help companies do\" message; build the outreach on a micro business case. [36:02]",
+      "where": "LinkedIn and text, line 180"
+     }
     ]
    },
    "sources": [
@@ -32129,7 +32798,8 @@
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
     "rAnJtbvq6xo",
-    "KBOk_ePE9Fk"
+    "KBOk_ePE9Fk",
+    "CFchTAjnMSQ"
    ]
   },
   "web scraping tools": {
@@ -33879,6 +34549,68 @@
      "quote": "Results in the first two quarters: 20 new opportunities, with accounts both previously contacted and never contacted. [00:34:15]",
      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 143",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Goklani summarised a quarter-old demo from Gong on a dead opportunity, sent the three problems back and asked if they remained, with no meeting ask. The contact said the problem remained and offered his director of projects, which sourced a $150,000 opportunity. [44:19, 44:48]",
+     "quote": "Goklani: example: he summarised a quarter-old demo from Gong on a dead opportunity, sent the three problems back and asked if they remained, with no meeting ask. [44:19]",
+     "where": "Follow-up, line 214",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "80% of results come from 20% of the effort. [21:13, 52:56]",
+     "quote": "Bussing: 80% of results come from 20% of the effort. [21:13, 52:56]",
+     "where": "Pareto prospecting (who to call first), line 234",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Go first to past intent, especially closed-lost opportunities: as a new rep, work all closed-lost accounts first to map your territory and find who is closest to revenue. [51:31, 52:01]",
+     "quote": "Goklani: go first to past intent, especially closed-lost opportunities. [51:31]",
+     "where": "Pareto prospecting (who to call first), line 235",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "People who have the problem are desperate to solve it anyway. [52:56]",
+     "quote": "Goklani: people who have the problem are desperate to solve it anyway. [52:56]",
+     "where": "Pareto prospecting (who to call first), line 236",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "On closed-lost accounts, identify the people in past messages, run a further \"layer three\" search for who replies to email and who answers the phone, contact each on the channel they respond to most, and if that gets nothing, combine channels. [52:01, 52:30]",
+     "quote": "Goklani: identify the people in those accounts' past messages. [52:01]",
+     "where": "Pareto prospecting (who to call first), line 239",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Find closed-lost records in the CRM and learn what they were trying to solve and who the key people were; these prospects know you and probably still have the problem. [53:18]",
+     "quote": "Bussing: find closed-lost records in the CRM, learn what they were trying to solve and who the key people were. [53:18]",
+     "where": "Pareto prospecting (who to call first), line 244",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Balance closed-lost targeting with sheer volume of conversations. [53:46]",
+     "quote": "Bussing: balance this targeting with sheer volume of conversations. [53:46]",
+     "where": "Pareto prospecting (who to call first), line 246",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -33917,7 +34649,8 @@
     ]
    },
    "sources": [
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "CFchTAjnMSQ"
    ]
   },
   "relationship selling": {
@@ -34023,6 +34756,86 @@
      "quote": "Latest move: he offered cocktails in Chicago; the contact declined but asked for a call the next week with the founder. [00:26:06, 00:26:36]",
      "where": "Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 104",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "People can feel when something is off in a conversation, even if they do not want to accept it. [13:52]",
+     "quote": "Goklani: people can feel when something is off in a conversation, even if they do not want to accept it. [13:52]",
+     "where": "Mindset on calls, line 33",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Talk as you would to someone met at a barbecue or bar, bringing a human side. A human, fluid conversation gets you remembered without annoying them. [18:56, 19:22, 19:48]",
+     "quote": "Goklani: talk as you would to someone met at a barbecue or bar, bringing a human side. [18:56, 19:22]",
+     "where": "Mindset on calls, line 34",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Some individuals are hard to connect with on a human level. [19:22]",
+     "quote": "Goklani: some individuals are hard to connect with on a human level. [19:22]",
+     "where": "Mindset on calls, line 36",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Be interested rather than trying to be interesting or showing off. [21:13, 21:42]",
+     "quote": "Bussing: be interested rather than trying to be interesting or showing off. [21:13, 21:42]",
+     "where": "Mindset on calls, line 37",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Rapport and authenticity can set you apart from competitors solving the same problem. [15:14, 15:44]",
+     "quote": "Bussing: rapport and authenticity can set you apart from competitors solving the same problem. [15:14, 15:44]",
+     "where": "Value and emotion, line 113",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask a prospect to mentor you, an idea Goklani credits to Josh Braun (name not checked). [37:27]",
+     "quote": "Goklani: ask a prospect to mentor you, an idea he credits to Josh Braun. (name not checked) [37:27]",
+     "where": "LinkedIn and text, line 187",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A head of technical acquisition was locked in a contract for three years, yet meets Goklani every three to four months to teach him the field; Goklani returns the favour with his luxury car sales background, helping them save thousands on a car. [37:52, 38:18]",
+     "quote": "Goklani: example: a head of technical acquisition was locked in a contract for three years, yet meets him every three to four months to teach him the field. [37:52]",
+     "where": "LinkedIn and text, line 188",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Add value beyond your product, for example help with an internship for a prospect's daughter. [39:18]",
+     "quote": "Bussing: add value beyond your product, for example help with an internship for a prospect's daughter. [39:18]",
+     "where": "LinkedIn and text, line 190",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Playing the long game with curiosity is the key to lasting success in sales and life. [38:18]",
+     "quote": "Bussing: playing the long game with curiosity is the key to lasting success in sales and life. [38:18]",
+     "where": "LinkedIn and text, line 191",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -34050,7 +34863,8 @@
     ]
    },
    "sources": [
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "CFchTAjnMSQ"
    ]
   },
   "video in outreach": {
@@ -36156,6 +36970,15 @@
      "quote": "He suggests asking Jimmy or TJ (names not checked) your technical and legal questions. [08:33]",
      "where": "Side topics, line 128",
      "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Goklani also texts prospects, because his ICP (ideal customer profile) lives on their phones. [36:02]",
+     "quote": "Goklani: he also texts prospects, because his ICP (ideal customer profile) lives on their phones. [36:02]",
+     "where": "LinkedIn and text, line 179",
+     "source": "CFchTAjnMSQ"
     }
    ],
    "related": {
@@ -36205,7 +37028,8 @@
     ]
    },
    "sources": [
-    "HTAf1pWvUcY"
+    "HTAf1pWvUcY",
+    "CFchTAjnMSQ"
    ]
   },
   "outreach legal rules": {
@@ -36335,6 +37159,532 @@
    "related": {},
    "sources": [
     "WJhUygkLl_0"
+   ]
+  },
+  "discovery and qualification": {
+   "name": "Discovery and qualification",
+   "aliases": [
+    "discovery calls",
+    "disqualification",
+    "qualifying questions"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Take Goklani's expensive-problem questions and use them to find out quickly whether an expensive problem exists. [05:32, 06:00, 15:44]",
+     "quote": "Bussing: take Goklani's expensive-problem questions and use them. [15:44]",
+     "where": "Actions and next steps, line 26",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The person asking the questions controls the conversation. [15:44]",
+     "quote": "Bussing: the person asking the questions controls the conversation. [15:44]",
+     "where": "Mindset on calls, line 38",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask bold questions: once the problem is identified, ask whether it costs six figures or seven, to surface its size. [04:38, 09:14]",
+     "quote": "| Goklani: ask whether the problem costs six figures or seven | Surfaces the size of the problem; asked once the problem is identified | [04:38, 09:14] |",
+     "where": "Qualifying questions, line 59",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Answer to the cost question: a former (churned) customer on a $60 million project said each missed notification did six figures of damage. [04:38, 05:00]",
+     "quote": "Goklani: example answer to the cost question: a former (churned) customer on a $60 million project said each missed notification did six figures of damage. [04:38, 05:00]",
+     "where": "Qualifying questions, line 66",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask who else is struggling with the problem; one lone sufferer may mean weak demand. [16:12]",
+     "quote": "| Goklani: ask who else is struggling with this | One lone sufferer may mean weak demand | [16:12] |",
+     "where": "Qualifying questions, line 61",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Every conversation that teaches you about the organisation brings you closer to qualifying or disqualifying, and a person who is not a fit may lead to someone else at the company who is. [03:17, 03:47]",
+     "quote": "Goklani: every conversation that teaches you about the organisation brings you closer to qualifying or disqualifying. [03:17, 03:47]",
+     "where": "Qualifying out and scoping, line 72",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Celebrate disqualifying early, as top earners qualify hard. [20:48]",
+     "quote": "Bussing: celebrate disqualifying early, as top earners qualify hard. [20:48]",
+     "where": "Qualifying out and scoping, line 74",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A 16-minute call showed one company was not a fit, since project efficiency made no difference to its pre-set margins; the account would go nowhere without a large government mandate. [19:48, 20:20]",
+     "quote": "Goklani: a 16-minute call showed one company was not a fit, since project efficiency made no difference to its pre-set margins. [19:48, 20:20]",
+     "where": "Qualifying out and scoping, line 75",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "That one call saved months of prospecting and follow-ups. [20:20, 20:48]",
+     "quote": "Bussing: that one call saved months of prospecting and follow-ups. [20:20, 20:48]",
+     "where": "Qualifying out and scoping, line 77",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Disqualifying matters as much as qualifying, as a mentor taught Goklani. [26:10]",
+     "quote": "Goklani: a mentor taught him that disqualifying matters as much as qualifying. [26:10]",
+     "where": "Qualifying out and scoping, line 80",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Find out what value means to the prospect. [18:56]",
+     "quote": "Goklani: find out what value means to the prospect. [18:56]",
+     "where": "Value and emotion, line 115",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A problem defined jointly, from the prospect's view, has great value and only comes from conversation. [31:54]",
+     "quote": "Bussing: a problem defined jointly, from the prospect's view, has great value and only comes from conversation. [31:54]",
+     "where": "Asking for the meeting, line 122",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Understand where the prospect is now before expecting a productive conversation. [34:39]",
+     "quote": "Bussing: understand where the prospect is now before expecting a productive conversation. [34:39]",
+     "where": "Voicemail, line 176",
+     "source": "CFchTAjnMSQ"
+    }
+   ],
+   "related": {
+    "business case selling": [
+     {
+      "source": "CFchTAjnMSQ",
+      "type": "tool-for",
+      "from": "business case selling",
+      "to": "discovery and qualification",
+      "reason": "Building a micro business case tests how strong a problem is",
+      "quote": "Goklani: test a problem's strength (pressure testing) by building a micro business case. [14:18]",
+      "where": "Micro business case, line 96"
+     }
+    ]
+   },
+   "sources": [
+    "CFchTAjnMSQ"
+   ]
+  },
+  "business case selling": {
+   "name": "Business case selling",
+   "aliases": [
+    "expensive problems",
+    "micro business case",
+    "value selling"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A problem that costs more than your solution makes the sale logically easy. Large companies with costly problems will pay well, for example $5 million a year against a $20 million problem. [05:32, 15:14, 15:44]",
+     "quote": "Bussing: a problem that costs more than your solution makes the sale logically easy. [15:14, 15:44]",
+     "where": "Position, line 15",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Work out your company's micro business case, meaning its clear value to a prospect. [38:49, 43:00]",
+     "quote": "Bussing: work out your company's micro business case, meaning its clear value to a prospect. [38:49, 43:00]",
+     "where": "Actions and next steps, line 25",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask what they would do with the time freed up, to surface the personal value: it can go to family, to doing more at the job, to clocking out earlier or to moving the team onto revenue-generating work. [16:40, 17:05]",
+     "quote": "| Goklani: ask what they would do with the time freed up | Surfaces the personal value | [16:40, 17:05] |",
+     "where": "Qualifying questions, line 62",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Test a problem's strength (pressure testing) by building a micro business case. [14:18]",
+     "quote": "Goklani: test a problem's strength (pressure testing) by building a micro business case. [14:18]",
+     "where": "Micro business case, line 96",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "An SDR who wants to close must know the numbers, including what the solution costs: source the metrics you qualify on from your CRM, such as Salesforce or HubSpot, and go through pricing with your account executive. [14:18, 14:45, 43:22, 43:50]",
+     "quote": "Goklani: an SDR who wants to close must know the numbers, including what the solution costs. [14:18, 14:45]",
+     "where": "Micro business case, line 97",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A $20,000 to $30,000 solution against a problem costing $100,000-plus per miss, which Goklani calls a 3x recovery right after implementation; the prospect said avoiding one missed notification would pay for the product. [14:45]",
+     "quote": "Goklani: example: a $20,000 to $30,000 solution against a $100,000-plus problem per miss, which he calls a 3x recovery right after implementation. [14:45]",
+     "where": "Micro business case, line 98",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Feed Claude or ChatGPT the data, what you sell, the customer's situation and the last seven Gong demo transcripts, and ask for a micro business case centred on their problem. [43:50]",
+     "quote": "Goklani: feed Claude or ChatGPT the data, what you sell, the customer's situation and the last seven Gong demo transcripts, and ask for a micro business case centred on their problem. [43:50]",
+     "where": "Micro business case, line 102",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Pitches about saving time or soft costs fail with workaholic team leaders who do not mind extra hours. [16:40]",
+     "quote": "Goklani: pitches about saving time or soft costs fail with workaholic team leaders who do not mind extra hours. [16:40]",
+     "where": "Value and emotion, line 105",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Research shows people cannot be productive for more than four hours of an eight-hour shift (study not named). [17:05]",
+     "quote": "Goklani: research shows people cannot be productive for more than four hours of an eight-hour shift (study not named). [17:05]",
+     "where": "Value and emotion, line 110",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Show how saved budget can be redeployed to growth or the mission, such as better learning outcomes at an education customer. [17:36]",
+     "quote": "Bussing: show how saved budget can be redeployed to growth or the mission, such as better learning outcomes at an education customer. [17:36]",
+     "where": "Value and emotion, line 111",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A friend at AWS closed a deal of about $135 million because a retiring CIO wanted to leave a legacy. [18:06, 18:31]",
+     "quote": "Bussing: a friend at AWS closed a deal of about $135 million because a retiring CIO wanted to leave a legacy. [18:06, 18:31]",
+     "where": "Value and emotion, line 112",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "CEOs and CFOs live in forecasting tools and spreadsheets, so speak that language. [47:39]",
+     "quote": "Goklani: CEOs and CFOs live in forecasting tools and spreadsheets, so speak that language. [47:39]",
+     "where": "Speaking to CFOs and CEOs, line 221",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "While Goklani advised a company (later acquired by Amex) on outbound, an enterprise CFO friend said a controllers' problem did not matter: the work could go to the Philippines at $2 an hour, and controllers paid $120,000 a year are expected to solve it, so it ranks lowest for the CFO. A VP of revenue or CRO reporting four weeks of unpaid sales commissions and expenses would get a meeting. [47:39, 48:08, 48:37]",
+     "quote": "Goklani: while advising a company (later acquired by Amex) on outbound, an enterprise CFO friend told him a controllers' problem did not matter, as the work could go to the Philippines at $2 an hour. [47:39, 48:08]",
+     "where": "Speaking to CFOs and CEOs, line 222",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A narrow \"people in your role struggle with X\" pitch does not work for broad suites such as Oracle or Procore. [49:05]",
+     "quote": "Goklani: a narrow \"people in your role struggle with X\" pitch does not work for broad suites such as Oracle or Procore. [49:05]",
+     "where": "Speaking to CFOs and CEOs, line 225",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "A narrow \"people in your role struggle with X\" pitch does work for a point solution covering one or two problems. [49:05]",
+     "quote": "Bussing: that narrow pitch does work for a point solution covering one or two problems. [49:05]",
+     "where": "Speaking to CFOs and CEOs, line 226",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A clear case on revenue, savings or risk can earn enough trust to learn the prospect's real priority, even if the case misses. [50:01]",
+     "quote": "Bussing: a clear case on revenue, savings or risk can earn enough trust to learn their real priority, even if it misses. [50:01]",
+     "where": "Speaking to CFOs and CEOs, line 228",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Give the money case and price early, because some CEOs and CFOs lack time for a 30-minute discovery and two 60-minute demos first. The demo and interface are for the users under the decision maker, so have their team join after the business case lands. [50:31, 51:01]",
+     "quote": "Goklani: give the money case and price early, because some CEOs and CFOs lack time for a 30-minute discovery and two 60-minute demos first. [50:31]",
+     "where": "Speaking to CFOs and CEOs, line 229",
+     "source": "CFchTAjnMSQ"
+    }
+   ],
+   "related": {
+    "follow up strategy": [
+     {
+      "source": "CFchTAjnMSQ",
+      "type": "shapes",
+      "from": "business case selling",
+      "to": "follow up strategy",
+      "reason": "A bare bump works only if the first email had real value",
+      "quote": "Bussing: a bare bump works only if the first email had real value; after fluff it is useless. [47:11, 47:39]",
+      "where": "Follow-up, line 210"
+     }
+    ],
+    "linkedin outreach": [
+     {
+      "source": "CFchTAjnMSQ",
+      "type": "shapes",
+      "from": "business case selling",
+      "to": "linkedin outreach",
+      "reason": "LinkedIn outreach should be built on a micro business case instead of a generic message",
+      "quote": "Goklani: do not paste a generic \"what we help companies do\" message; build the outreach on a micro business case. [36:02]",
+      "where": "LinkedIn and text, line 180"
+     }
+    ],
+    "discovery and qualification": [
+     {
+      "source": "CFchTAjnMSQ",
+      "type": "tool-for",
+      "from": "business case selling",
+      "to": "discovery and qualification",
+      "reason": "Building a micro business case tests how strong a problem is",
+      "quote": "Goklani: test a problem's strength (pressure testing) by building a micro business case. [14:18]",
+      "where": "Micro business case, line 96"
+     }
+    ]
+   },
+   "sources": [
+    "CFchTAjnMSQ"
+   ]
+  },
+  "objections and price questions": {
+   "name": "Objections and price questions",
+   "aliases": [
+    "competitor objection",
+    "objection handling"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Stay quiet after stating a price in a proposal, for example $500,000. [24:33]",
+     "quote": "Bussing: stay quiet after stating a price in a proposal, for example $500,000. [24:33]",
+     "where": "Cold call opener, line 53",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not dump claims such as G2 rankings at the first objection; that call goes nowhere unless the buyer is desperate. [18:56]",
+     "quote": "Goklani: do not dump claims such as G2 rankings at the first objection; that call goes nowhere unless the buyer is desperate. [18:56]",
+     "where": "Value and emotion, line 114",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "If asked for price, give a rough figure and say not to hold you to it, then book a meeting to find which modules fit, which matters for multi-module products such as Oracle or Procore. [24:33, 25:02]",
+     "quote": "Goklani: if asked for price, give a rough figure and say not to hold you to it. [24:33]",
+     "where": "Price questions, line 126",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Call a price a budgetary estimate to be refined with the prospect on scope, say you will push your leadership for the best discount, and manage expectations, since initial budgetary quotes could differ a lot from final ones. [25:22, 25:44]",
+     "quote": "Bussing: call it a budgetary estimate, to be refined with the prospect on scope. [25:22]",
+     "where": "Price questions, line 128",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A prospect who objects strongly to price may simply lack budget, so do not take it personally: one edtech reacted so badly to a high proposal that it would not talk further, which showed it was not a fit. [25:44, 26:10, 26:40]",
+     "quote": "Bussing: one edtech reacted so badly to a high proposal that it would not talk further, which showed it was not a fit. [25:44, 26:10]",
+     "where": "Price questions, line 131",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Common objections include not interested, rushing to a meeting and already using a competitor. [26:40]",
+     "quote": "Bussing: common objections include not interested, rushing to a meeting and already using a competitor. [26:40]",
+     "where": "Objections, line 135",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "On \"we use a competitor\" (example: Autodesk), first ask how long they are signed for; a contract running to 2028 is only a slight disqualification. Then ask what share of projects runs on each tool (example: 65% Procore, 35% Autodesk) and use it to argue for exploring now, despite two years left, because current processes could be more efficient. [27:08, 27:38]",
+     "quote": "Goklani: on \"we use a competitor\" (his example: Autodesk), first ask how long they are signed for. [27:08]",
+     "where": "Objections, line 136",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A new tool can be stacked alongside the old one, as companies use several data providers. [27:38]",
+     "quote": "Goklani: a new tool can be stacked alongside the old one, as companies use several data providers. [27:38]",
+     "where": "Objections, line 140",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An industry leader's product is hard for prospects not to run into, which leaves openings. [28:08]",
+     "quote": "Goklani: an industry leader's product is hard for prospects not to run into, which leaves openings. [28:08]",
+     "where": "Objections, line 141",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Against an incumbent contract, five years is a reason to shift elsewhere, one year is good and two or three is fairly far; knowing the contract end lets you time a low-key exploratory talk. [28:08, 28:40]",
+     "quote": "Bussing: a five-year contract is a reason to shift elsewhere; one year is good; two or three is fairly far. [28:08]",
+     "where": "Objections, line 142",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask questions that find a gap the current provider misses, and offer some education. [28:40]",
+     "quote": "Bussing: ask questions that find a gap the current provider misses, and offer some education. [28:40]",
+     "where": "Objections, line 144",
+     "source": "CFchTAjnMSQ"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "CFchTAjnMSQ"
+   ]
+  },
+  "multichannel outreach": {
+   "name": "Multichannel outreach",
+   "aliases": [
+    "channel choice"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "After a voicemail, send an email that follows from it and carries a micro business case; it may include a small link showing whom you have helped with the same thing. [33:39]",
+     "quote": "Goklani: send an email that follows from the voicemail. [33:39]",
+     "where": "Voicemail, line 166",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Close the email that follows a voicemail by asking how they handle this today, not by asking for a meeting. [34:08]",
+     "quote": "Goklani: close by asking how they handle this today, not by asking for a meeting. [34:08]",
+     "where": "Voicemail, line 170",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Asking how they handle the problem today avoids insulting prospects who are already solving it somehow. [34:08]",
+     "quote": "Bussing: that question avoids insulting prospects who are already solving the problem somehow. [34:08]",
+     "where": "Voicemail, line 171",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Data shows a voicemail that points to an email raises email response rates (source not named). [35:08]",
+     "quote": "Bussing: data shows a voicemail that points to an email raises email response rates (source not named). [35:08]",
+     "where": "Voicemail, line 173",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep the message consistent across platforms, since three different messages split attention, and keep building the micro business case. [41:30]",
+     "quote": "Goklani: keep the message consistent across platforms; three different messages split attention. [41:30]",
+     "where": "Cold email and channel choice, line 194",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask each prospect which channel they respond on best, so neither side has to chase. [41:59]",
+     "quote": "Goklani: ask each prospect which channel they respond on best, so neither side has to chase. [41:59]",
+     "where": "Cold email and channel choice, line 196",
+     "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Spread outbound across channels like a balanced investment portfolio. [40:37]",
+     "quote": "Bussing: spread outbound across channels like a balanced investment portfolio. [40:37]",
+     "where": "Cold email and channel choice, line 199",
+     "source": "CFchTAjnMSQ"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "CFchTAjnMSQ"
    ]
   }
  }

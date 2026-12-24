@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 35
+Sources: 36
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -104,10 +104,15 @@ Also called: selling through videos
 - example: In 2018, while in a corporate job, Illingworth ran cold email for himself and clients. He lost three of those clients in one week because their emails landed in spam; they were not getting results and he found the cause far too late. That problem is why he built Premium Inboxes. [07:43, 08:00] Sells: Premium Inboxes (own-offer). [JNs9AKrjT28; Deliverability and infrastructure, line 133]
 - claim (method): Nick Abraham says: Abraham invites viewers to book a call with his team. He is on LinkedIn and Twitter. [01:00:15, 01:00:44] Sells: Leadbird (own-offer). [WJhUygkLl_0; Side topics, line 265]
 - claim (product): Nick Abraham says: Premium Inboxes sponsored the episode, and Zartarian calls it the safest infrastructure he has tried. His code Zartarian20 gives 20% off, and the description link looks like an affiliate link. [09:40, 10:26] Sells: Premium Inboxes (partner). [WJhUygkLl_0; Side topics, line 266]
+- claim (product): Abhinav Goklani, Chris Bussing says: Goklani offers SDR coaching, which he gains from, and says he will help a coaching client at a bad company find a new job at no charge. [39:41] Sells: Goklani's SDR coaching (own-offer). [CFchTAjnMSQ; Side topics, line 249]
+- claim (product): Abhinav Goklani, Chris Bussing says: Goklani sells a book on prospecting and dating, which costs 99 cents or $6.99 in paperback. [55:35, 56:01] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 252]
+- claim (result): Abhinav Goklani, Chris Bussing says: Goklani's book pitch is itself a business case: he was paid $1,200 per opportunity that reached evaluation at Procore. [56:01] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 253]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Goklani also says two evaluation meetings might be worth $500 to an enterprise rep, which does not agree with his $1,200 per opportunity. [56:30] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 254]
+- claim (product): Abhinav Goklani, Chris Bussing says: Bussing promotes his own Tech Sales Accelerator coaching, which he sells. [13:25] Sells: Tech Sales Accelerator (own-offer). [CFchTAjnMSQ; Side topics, line 256]
 
 ## Speaker background
 
-Sources: 33
+Sources: 34
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -244,6 +249,12 @@ Also called: guest background, who is speaking
 - claim (product): Nick Abraham says: Abraham sells these services: he runs Leadbird, a cold email, LinkedIn and cold call agency with about 300 to 400 active clients. [00:57] Sells: Leadbird (own-offer). [WJhUygkLl_0; Side topics, line 263]
 - claim (product): Nick Abraham says: Abraham is a partner in Cleverly, which he calls the largest LinkedIn lead gen agency. Cleverly and Leadbird together have over 1,000 clients. [01:25] Sells: Cleverly (own-offer). [WJhUygkLl_0; Side topics, line 264]
 - claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Amin, Anand and Tekriwal are tied to Clay, so they gain from Clay and the category. Some unnamed clips may also come from Clay people. [01:25, 06:44, 12:36] [xJBMTwArrWg; Side topics, line 239]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Most of what Goklani learned about sales came from dating, because the two are very similar. [55:35] [CFchTAjnMSQ; Position, line 20]
+- claim (result): Abhinav Goklani, Chris Bussing says: Goklani has generated over $16 million in enterprise pipeline. Bussing believes $8 million of it closed, and asks to be corrected if wrong. [00:55, 55:09] [CFchTAjnMSQ; Position, line 21]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Goklani says his book had to be kept short and could not hold everything. [36:28] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 255]
+- claim (unknown): Abhinav Goklani, Chris Bussing says: Justin Michael co-authored the book with Goklani and nudged him into two hours of daily prospecting. [53:46] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 257]
+- example: Goklani met his wife through Facebook, staying unhurried and messaging again after a year apart; they have talked for five years since. [54:15, 54:42] [CFchTAjnMSQ; Side topics, line 259]
+- claim (product): Abhinav Goklani, Chris Bussing says: Goklani wrote the book to share with many people what dating taught him, an angle he says nobody had brought to B2B. [55:35, 56:01] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 260]
 
 ## AI assistants in outbound
 
@@ -2307,6 +2318,144 @@ Items:
 - claim (method): Michael Kyriakides says: Every address is validated with BounceBan or a catch-all verification tool, because bounces damage sending domains and deliverability is getting harder, especially with enterprise targets. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 103]
 - tool: Steps 4 and 5: MillionVerifier does standard SMTP validation and Scrubby handles catch-all addresses. [28:47] [WJhUygkLl_0; List building stack, line 135]
 
+## Career development
+
+Sources: 9
+Also called: career path, career switching, moving into a new role, skill building, GTM communities, GTM courses, creators to follow
+
+Links:
+- link not explained: GTM engineering. [DoPx2vGYkoA]
+- link not explained: GTM engineering. [pudUuhy5BgQ]
+
+Items:
+- claim (advice): Hlib Storchak says: Start from your current role; do not jump straight into GTM engineering. [07:15, 07:20] [dWLu_pxswo8; Path he recommends, line 105]
+- claim (advice): Hlib Storchak says: From sales or marketing, spend 6 to 12 months in your job building technical skills while improving at offers and selling. [07:20, 07:47] [dWLu_pxswo8; Path he recommends, line 106]
+- claim (advice): Hlib Storchak says: From a technical role, spend 6 to 12 months learning to sell, build offers and tell good accounts from bad. [07:47] [dWLu_pxswo8; Path he recommends, line 107]
+- claim (advice): Hlib Storchak says: After building the missing side, combine both and move into GTM engineering. [07:47] [dWLu_pxswo8; Path he recommends, line 108]
+- claim (opinion): Hlib Storchak says: Joining a GTM agency is the faster route into GTM engineering, the one he took: you deliver for a whole roster of clients at once so practice piles up quickly, you see many company types and their sales problems from the inside and learn to solve them, and what you learn can become case studies or proofs of concept to sell to other companies. [07:47, 08:15, 08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 111]
+- claim (opinion): Hlib Storchak says: 3 months at a GTM agency teaches more than 2 to 3 years in a corporate sales job. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 115]
+- claim (advice): Hlib Storchak says: If you get the chance to join a GTM agency, take it. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 116]
+- claim (advice): Hlib Storchak says: No new title or permission is needed; automate your own repetitive sales tasks with small agents, which makes you a GTM engineer in practice before on paper. [09:10] [dWLu_pxswo8; Start building while in sales, line 119]
+- claim (opinion): Hlib Storchak says: Building the account research agent already counts as GTM engineering in practice. [10:05] [dWLu_pxswo8; First build: account research agent, line 129]
+- claim (opinion): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: People who become GTM engineers stop waiting for others to build infrastructure and build it themselves. [00:11:40] [DoPx2vGYkoA; Actions and next steps, line 25]
+- claim (advice): Michael Saruggia says: The first milestone for a new GTM engineer is the first client, not a certification, and he calls it the biggest unlock. Skip learning to code and certifications and go straight to closing a first client. [00:18:13, 00:19:07] [pudUuhy5BgQ; Position, line 17]
+- claim (advice): Michael Saruggia says: Put time and energy into what helps you earn from the skill. The end goal is earning the most, not being the most technical, and he calls the most technical the most stupid. [00:06:45] [pudUuhy5BgQ; Position, line 19]
+- claim (opinion): Michael Saruggia says: No entrepreneur hires you for a certification. He calls certification procrastination that only feels productive, and unpaid work for nothing. [00:07:15, 00:07:45] [pudUuhy5BgQ; Certifications, line 66]
+- claim (advice): Tim Yakubson says: Start doing real work early, once reasonably good at both sales and technical skills, then learn by repetition and experience. [00:26:05, 00:27:59, 00:28:28, 00:32:50, 00:58:08] [JV1rc3lbUZ4; Position, line 13]
+- example: One speaker's tool path ran HubSpot, Salesforce, MailChimp, Apollo, then Clay, starting with email marketing in 2019. [00:06:43, 00:07:06] [JV1rc3lbUZ4; What a GTM engineer is, line 49]
+- claim (advice): Tim Yakubson says: A beginner in GTM engineering can start with one use case. [00:14:29] [JV1rc3lbUZ4; Scope beyond outbound, line 82]
+- claim (advice): Tim Yakubson says: Understand the SDR job and how sales and marketing cycles work. [00:22:12] [JV1rc3lbUZ4; Skills needed, line 109]
+- claim (advice): Tim Yakubson says: Be able to spot gaps across marketing, sales and RevOps. [00:22:37] [JV1rc3lbUZ4; Skills needed, line 111]
+- claim (advice): Tim Yakubson says: Learn Clay after Postman; Clay with n8n is a strong pair. [00:24:54, 00:25:21] [JV1rc3lbUZ4; Skills needed, line 116]
+- claim (method): Tim Yakubson says: For advanced questions such as MCP, the speaker goes to Brandon Charleson (name not checked) of Top of the Funnel. [00:24:54] [JV1rc3lbUZ4; Skills needed, line 117]
+- claim (advice): Tim Yakubson says: No deep technical skill is needed, but know integrations, APIs and webhooks. [00:25:36] [JV1rc3lbUZ4; Skills needed, line 118]
+- claim (opinion): Tim Yakubson says: High curiosity, interest in AI and systems, and fast learning matter for a GTM engineer. [00:26:05] [JV1rc3lbUZ4; Skills needed, line 119]
+- claim (opinion): Tim Yakubson says: Good communication and clear explanation compound with the other skills. [00:26:05] [JV1rc3lbUZ4; Skills needed, line 120]
+- claim (prediction): Tim Yakubson says: There are no real prerequisites for GTM engineering; six to eight months can make you known in the community. [00:26:33] [JV1rc3lbUZ4; Skills needed, line 121]
+- claim (advice): Tim Yakubson says: Being helpful and kind builds goodwill that takes you far. [00:26:33] [JV1rc3lbUZ4; Skills needed, line 122]
+- claim (advice): Tim Yakubson says: Most entrants start with only one side, sales or technical. Technical people who never sold should learn sales strategy, copy and client conversations. [00:27:29, 00:27:59] [JV1rc3lbUZ4; Skills needed, line 125]
+- claim (advice): Tim Yakubson says: Sales people moving into GTM engineering should learn basics such as JavaScript and SQL. [00:27:59] [JV1rc3lbUZ4; Skills needed, line 127]
+- claim (advice): Tim Yakubson says: Learn beginner JavaScript and beginner Python right away. [00:28:28] [JV1rc3lbUZ4; Programming, line 131]
+- claim (advice): Tim Yakubson says: Learn common business strategies and how sales and marketing connect; the job is a bit of everything, not expertise in sales, marketing or code. [00:28:48, 00:28:59] [JV1rc3lbUZ4; Programming, line 132]
+- claim (advice): Tim Yakubson says: Decide your own strength from your experience instead of following others' definition of the role. [00:31:15] [JV1rc3lbUZ4; Programming, line 140]
+- claim (advice): Tim Yakubson says: The best first step is landing a real role quickly: offer what you can do for someone rather than asking to be taught. The speaker started as an inbox manager. [00:32:50] [JV1rc3lbUZ4; Courses and learning sources, line 145]
+- claim (opinion): Tim Yakubson says: Clay University and some Eric Nowoslawski are enough to get started (name not checked). [00:32:50, 00:33:19] [JV1rc3lbUZ4; Courses and learning sources, line 148]
+- claim (product): Tim Yakubson says: The speaker has heard Unlock Clay is practical and much cheaper than others, and says people in their Pakistan community take it and land roles. [00:33:19] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 149]
+- claim (product): Tim Yakubson says: Unlock Clay suits complete beginners and still teaches experienced users something. [00:33:49, 00:34:18, 00:34:45] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 152]
+- claim (unknown): Tim Yakubson says: The speaker mentions a course by someone called Michael, possibly GTM operator material (name not checked). [00:34:45] [JV1rc3lbUZ4; Courses and learning sources, line 153]
+- claim (method): Tim Yakubson says: The speaker has taken only Unlock Clay and Clay's certification courses, and hears newsletters carry good material. [00:35:11] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 154]
+- claim (unknown): Tim Yakubson says: Courses include Unlock Clay, Stack Optimize's GTM engineering course and Clay cohorts. [00:35:11] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 155]
+- claim (advice): Tim Yakubson says: Diving straight into Clay is very worthwhile. [00:35:41] [JV1rc3lbUZ4; Courses and learning sources, line 156]
+- claim (result): Tim Yakubson says: One Udemy course on Postman, APIs and webhooks helped the speaker a lot. [00:35:41, 00:36:10] [JV1rc3lbUZ4; Courses and learning sources, line 158]
+- claim (advice): Tim Yakubson says: Beginners on a budget should take Unlock Clay, then practise by repetition. [00:36:10, 00:36:29] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 159]
+- claim (unknown): Tim Yakubson says: The speaker has heard Unlock Clay is very popular in Pakistan but has not checked it out. [00:36:58] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 160]
+- claim (result): Tim Yakubson says: Clay's own cohort has led people to good opportunities; Clay University is also a start. [00:37:27] [JV1rc3lbUZ4; Courses and learning sources, line 161]
+- claim (product): Tim Yakubson says: Stack Optimize's course is strong on strategy and copy. [00:37:27] [JV1rc3lbUZ4; Courses and learning sources, line 162]
+- claim (advice): Tim Yakubson says: With money to invest and high-ticket goals, choose Clay Bootcamp. [00:37:27, 00:37:57] Sells: Clay Bootcamp (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 163]
+- claim (method): Tim Yakubson says: The speaker has paid for a subscription (name unclear) for years to keep up with AI, LLMs and programming. [00:37:57, 00:38:16] [JV1rc3lbUZ4; Courses and learning sources, line 164]
+- claim (product): Tim Yakubson says: Clay University and Clay's playbooks show how companies use Clay and what they got. [00:38:16] [JV1rc3lbUZ4; Courses and learning sources, line 165]
+- claim (product): Tim Yakubson says: Nathan Lippi's Clay Bootcamp teaches a lot and gives many scholarships (name not checked). [00:38:16] Sells: Clay Bootcamp (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 166]
+- claim (advice): Tim Yakubson says: Watch the people doing well on LinkedIn, where much content is good. [00:38:43] [JV1rc3lbUZ4; Courses and learning sources, line 167]
+- claim (method): Tim Yakubson says: The speaker took no course and learned from YouTube, LinkedIn and doing the work. [00:38:58] [JV1rc3lbUZ4; Courses and learning sources, line 168]
+- claim (advice): Tim Yakubson says: For technical skills use DataCamp or Coursera, but self-learning matters most. [00:38:58] [JV1rc3lbUZ4; Courses and learning sources, line 169]
+- claim (method): Tim Yakubson says: Build custom GPTs from creators' YouTube transcripts to ask questions and get feedback; the speaker scraped videos by Pen Frank and Felix Frank of Stack Optimize (names not checked) and Eric Nowoslawski, and fed a GPT all three of Alex Hormozi's books. Keeping up questions to such a GPT trains a newcomer's thinking. [00:39:58, 00:40:28, 00:56:51] [JV1rc3lbUZ4; Courses and learning sources, line 170]
+- claim (advice): Tim Yakubson says: People to follow: Patrick of The Kiln for strong content (name not checked), Brandon Charleson, followed regularly (name not checked), Jacob Dietle for context engineering (name not checked), Nathan Lippi for good content, and Amir from Pakistan, who posts results from his Clay plays (name not checked). [00:39:33] [JV1rc3lbUZ4; People to follow, line 178]
+- claim (advice): Tim Yakubson says: Follow Alex Hormozi for offers and mindset. [00:39:58] [JV1rc3lbUZ4; People to follow, line 183]
+- claim (method): Tim Yakubson says: The speaker watched Yakubson and Eric Nowoslawski when starting. [00:40:28] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; People to follow, line 186]
+- claim (advice): Tim Yakubson says: Follow Brandon Charleson, who is quick to test new OpenAI models. [00:40:28, 00:40:55] [JV1rc3lbUZ4; People to follow, line 187]
+- claim (advice): Tim Yakubson says: Nayab of Stack Optimize has an insightful video (name not checked). [00:40:55, 00:41:18] [JV1rc3lbUZ4; People to follow, line 188]
+- claim (advice): Tim Yakubson says: Follow Javeria Shah, a Clay Cup winner. [00:41:18] [JV1rc3lbUZ4; People to follow, line 189]
+- claim (advice): Tim Yakubson says: Follow Brandon Charleson for custom builds, MCP and AI, and code for n8n and Instantly, from beginner to advanced. [00:41:48] [JV1rc3lbUZ4; People to follow, line 190]
+- claim (advice): Tim Yakubson says: Follow Patrick of The Kiln for simple, effective Clay tables and workflows, and Eric Nowoslawski, who is widely known. [00:42:17] [JV1rc3lbUZ4; People to follow, line 191]
+- claim (advice): Tim Yakubson says: Eric Nowoslawski's YouTube playlist suits beginners, and Yakubson's YouTube channel is a good channel. [00:43:38] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; People to follow, line 193]
+- claim (opinion): Tim Yakubson says: Mitchell Keller is the best Clay operator and list builder the speaker has seen, with computational thinking (name not checked). [00:43:38, 00:44:05] [JV1rc3lbUZ4; People to follow, line 195]
+- claim (opinion): Tim Yakubson says: Kellen Casebeer of The Deal Lab has the best model for launching an agency or selling lead generation. [00:44:05] Sells: Kellen Casebeer and The Deal Lab (own-offer). [JV1rc3lbUZ4; People to follow, line 196]
+- claim (advice): Tim Yakubson says: Follow Hans Dekker for outbound workflow ideas (name not checked). [00:44:05, 00:44:34] [JV1rc3lbUZ4; People to follow, line 197]
+- claim (advice): Tim Yakubson says: Kellen Casebeer has strategy talk in his community. [00:45:29] Sells: Kellen Casebeer and The Deal Lab (own-offer). [JV1rc3lbUZ4; People to follow, line 198]
+- claim (advice): Tim Yakubson says: Follow Eric Nowoslawski for basics and other topics, and Jordan Crawford for finding resonance with complex AI (name not checked). [00:45:58] [JV1rc3lbUZ4; People to follow, line 199]
+- claim (advice): Tim Yakubson says: Follow Fireship for daily AI news (name not checked) and Alex Hormozi for general business advice. [00:46:24] [JV1rc3lbUZ4; People to follow, line 201]
+- claim (advice): Tim Yakubson says: Michael Saruggia and Yakubson are good to follow (name not checked). [00:46:24] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; People to follow, line 203]
+- claim (opinion): Tim Yakubson says: Pen Frank is best at copywriting and its psychology (name not checked), and Jordan Crawford covers more advanced Clay and other topics. [00:46:48] [JV1rc3lbUZ4; People to follow, line 204]
+- claim (result): Tim Yakubson says: Samir learned a lot from Michael Saruggia as a beginner. [00:46:48, 00:47:16] [JV1rc3lbUZ4; People to follow, line 206]
+- claim (result): Tim Yakubson says: Pravesh, a friend of Samir (name not checked), taught him from zero and placed him in his roles. [00:47:16] [JV1rc3lbUZ4; People to follow, line 207]
+- claim (opinion): Tim Yakubson says: Pen Frank and Felix Frank of Stack Optimize (names not checked) write good posts and are little known. [00:47:16, 00:47:46] [JV1rc3lbUZ4; People to follow, line 208]
+- claim (advice): Tim Yakubson says: Follow Nayab for basics on breaking in. [00:47:46] [JV1rc3lbUZ4; People to follow, line 209]
+- claim (advice): Tim Yakubson says: Follow Spencer Hill for technical posts, including MCP servers (name not checked). [00:47:46, 00:48:14] [JV1rc3lbUZ4; People to follow, line 210]
+- claim (advice): Tim Yakubson says: Shah recommends Yakubson for simple, beginner-friendly content. [00:48:14, 00:48:44] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; People to follow, line 211]
+- claim (advice): Tim Yakubson says: Shah recommends Kellen Casebeer for strategy and messaging; Shah works with him. [00:48:14, 00:48:44] Sells: Kellen Casebeer and The Deal Lab (own-offer). [JV1rc3lbUZ4; People to follow, line 212]
+- claim (advice): Tim Yakubson says: Shah names Patrick and Eric as creators to follow, and Enzo Carasso for how to run an agency (name not checked). [00:49:14] [JV1rc3lbUZ4; People to follow, line 213]
+- claim (advice): Tim Yakubson says: Add the mutual connections of a strong creator, such as Eric, so your feed teaches you; for example, adding Brandon Charleson three or four months ago opened up learning about MCP. [00:42:46, 00:43:15] [JV1rc3lbUZ4; People to follow, line 216]
+- claim (advice): Tim Yakubson says: Follow creators, but network, ask people and interact with them instead of only consuming content passively. [00:49:42, 00:50:41] [JV1rc3lbUZ4; People to follow, line 218]
+- claim (advice): Tim Yakubson says: GTM Cafe's Slack community is Shah's first choice (name not checked); join its weekly Friday call at 10 a.m. Pacific. [00:48:44, 00:50:14] [JV1rc3lbUZ4; Communities, line 226]
+- claim (advice): Tim Yakubson says: Participating in a community is a great way to learn. [00:45:58] [JV1rc3lbUZ4; Communities, line 231]
+- claim (advice): Tim Yakubson says: Follow WhatsApp groups (including APAC ones), Clay Clubs, Slack communities and industry peers. [00:50:41] [JV1rc3lbUZ4; Communities, line 232]
+- claim (advice): Tim Yakubson says: Read Yakubson's newsletter and free content. [00:51:10] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; Communities, line 233]
+- claim (product): Tim Yakubson says: GTM Cafe (captions say "clay cafe"), which the speaker thinks Kellen Casebeer started, is unbiased and helpful. It has a job posting channel, and on its Friday call agency owners share the week's problems and swap ideas. [00:52:33, 00:53:01, 00:53:17] [JV1rc3lbUZ4; Communities, line 239]
+- claim (product): Tim Yakubson says: Pakistan has a WhatsApp community and local Clay Clubs have their own; GTM Cafe is the global option. [00:53:17] [JV1rc3lbUZ4; Communities, line 242]
+- claim (product): Tim Yakubson says: GTM Cafe suits intermediate and advanced users; Yakubson's community targets beginner to intermediate. [00:53:56, 00:54:24] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Communities, line 245]
+- claim (advice): Tim Yakubson says: Find a local group by messaging an expert in your city or country on LinkedIn. [00:54:24] [JV1rc3lbUZ4; Communities, line 246]
+- claim (advice): Tim Yakubson says: Subscribe to Clay's newsletter for in-person events on Luma, every two or three months, and ask in Clay's Slack who runs your city's Clay Club. [00:54:51] [JV1rc3lbUZ4; Communities, line 247]
+- claim (product): Tim Yakubson says: Instantly and Smartlead also have communities. [00:54:51, 00:55:20] [JV1rc3lbUZ4; Communities, line 249]
+- claim (advice): Tim Yakubson says: When stuck, for example on scraping Google Maps, search YouTube and AI tools. [00:55:20, 00:55:49] [JV1rc3lbUZ4; Breaking in: general advice, line 254]
+- claim (advice): Tim Yakubson says: Use videos from Eric, Yakubson and Patrick to learn and imitate: copy others' workflows, adapt them and deliver for a client. [00:55:49] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; Breaking in: general advice, line 255]
+- claim (opinion): Tim Yakubson says: The sign of good work is getting more work, not money or fame. [00:55:49, 00:56:18] [JV1rc3lbUZ4; Breaking in: general advice, line 257]
+- claim (advice): Tim Yakubson says: After trying it for a while, work out what you want from it, and decide between a career helping others build and your own business. [00:57:17] [JV1rc3lbUZ4; Breaking in: general advice, line 258]
+- claim (opinion): Tim Yakubson says: Tools such as Lovable can build an app in ten minutes, so going solo with outbound is possible. [00:57:17, 00:57:42] [JV1rc3lbUZ4; Breaking in: general advice, line 260]
+- claim (opinion): Tim Yakubson says: Working across verticals builds broad business understanding and helps in the long run. [00:57:42] [JV1rc3lbUZ4; Breaking in: general advice, line 261]
+- claim (advice): Tim Yakubson says: Choose between niching down and enjoying broad learning, then join a successful community. [00:57:42, 00:58:08] [JV1rc3lbUZ4; Breaking in: general advice, line 262]
+- claim (advice): Tim Yakubson says: Do not wait for a perfect plan; make a checklist, start and let results set the next actions. [00:58:08, 00:58:35] [JV1rc3lbUZ4; Breaking in: general advice, line 263]
+- claim (advice): Tim Yakubson says: LinkedIn content is very valuable now; start with middle and bottom funnel content. [00:59:02] [JV1rc3lbUZ4; Breaking in: general advice, line 265]
+- claim (advice): Tim Yakubson says: If technical, learn business, then intern unpaid at a GTM agency and build a portfolio. [00:59:02, 00:59:17] [JV1rc3lbUZ4; Breaking in: general advice, line 266]
+- claim (advice): Tim Yakubson says: If business-minded but not technical, learn some technical skills. [00:59:17] [JV1rc3lbUZ4; Breaking in: general advice, line 267]
+- claim (advice): Tim Yakubson says: With neither business nor technical skill, use Clay University, free YouTube and creators' wins. [00:59:17] [JV1rc3lbUZ4; Breaking in: general advice, line 268]
+- claim (advice): Tim Yakubson says: Volunteer to intern for a creator or agency owner you like; many would welcome it. [00:59:42] [JV1rc3lbUZ4; Breaking in: general advice, line 269]
+- claim (advice): Tim Yakubson says: Learn Clay and automation basics, then JSON, which sits behind Clay and most tools. [01:04:06] [JV1rc3lbUZ4; Top tools besides Clay, line 283]
+- claim (advice): Tim Yakubson says: You cannot master every new tool, so hold to the fundamentals; the speaker did not touch Make or similar tools for the first six months. [01:04:06, 01:04:32] [JV1rc3lbUZ4; Top tools besides Clay, line 300]
+- claim (advice): Tim Yakubson says: Teach in public on LinkedIn and YouTube, even about one small enrichment lesson. [01:07:45, 01:08:20] [JV1rc3lbUZ4; Breaking in from zero, line 304]
+- claim (advice): Tim Yakubson says: Write posts in your own words, without GPT. [01:08:20] [JV1rc3lbUZ4; Breaking in from zero, line 305]
+- claim (opinion): Tim Yakubson says: You can get into GTM engineering with very little if you want it enough. [01:08:20, 01:08:48] [JV1rc3lbUZ4; Breaking in from zero, line 306]
+- claim (advice): Tim Yakubson says: Split four hours of deep work into two of training and two of job hunting, posting and community networking. [01:09:14, 01:09:31] [JV1rc3lbUZ4; Breaking in from zero, line 308]
+- claim (advice): Tim Yakubson says: With some budget, a course or program is the fastest way in. [01:10:27] [JV1rc3lbUZ4; Breaking in from zero, line 311]
+- claim (opinion): Tim Yakubson says: A speaker who coaches at Clay Bootcamp says LinkedIn content currently gets offers and deals fastest. [01:10:27] [JV1rc3lbUZ4; Breaking in from zero, line 312]
+- claim (advice): Tim Yakubson says: Creators already build top-of-funnel audiences, so post case studies and workflows for the middle and bottom; relevant posts start conversations even with few likes or comments. [01:10:50] [JV1rc3lbUZ4; Breaking in from zero, line 313]
+- claim (advice): Tim Yakubson says: Start on LinkedIn once you have some knowledge. [01:11:18] [JV1rc3lbUZ4; Breaking in from zero, line 315]
+- claim (advice): Tim Yakubson says: Replicate builds by Eric Nowoslawski, Jordan Crawford, Patrick, Yakubson or the Franks, post how you did it and tag them; tagged creators comment about five times in ten, which brings visibility. [01:11:18] [JV1rc3lbUZ4; Breaking in from zero, line 316]
+- claim (advice): Tim Yakubson says: Gather what LinkedIn lead magnets and YouTube teach, and turn it into content. [01:11:48] [JV1rc3lbUZ4; Breaking in from zero, line 318]
+- claim (advice): Tim Yakubson says: Keep learning through Clay or Stack Optimize courses. [01:12:16, 01:12:45] [JV1rc3lbUZ4; Breaking in from zero, line 321]
+- claim (product): Tim Yakubson says: Clay Bootcamp costs $8,000 to $9,000, so Unlock Clay is an option for most; it has templates and very practical examples. [01:12:45, 01:13:11] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Breaking in from zero, line 322]
+- claim (advice): Tim Yakubson says: Practise daily on the Clay free trial: pick a company, build a lead list, qualify it, write prompts and research. [01:13:11, 01:13:41] [JV1rc3lbUZ4; Breaking in from zero, line 324]
+- claim (advice): Tim Yakubson says: To start today without paid courses, learn Clay first. [01:13:41] [JV1rc3lbUZ4; Breaking in from zero, line 325]
+- claim (advice): Patrick Spychalski says: Learn Claude Code and other CLI tools, which are essential for running a modern GTM org. [01:19:56, 01:20:25] [3jIhI-joTMc; Actions and next steps, line 79]
+- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: For a friend whose $1 million seed-funded startup is not working and who wants to return to an executive job, his advice is to shut down and find the best executive job, since investors knew the risk. [23:53, 24:22, 24:41, 26:27] [eIO90LOus90; Founder soft landings, line 112]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Many advise such a founder to find an acquirer that would also hire them, but that route offers a much smaller window of opportunity. [24:22, 25:04] [eIO90LOus90; Founder soft landings, line 113]
+- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Agrees the founder should shut down, as cold outreach to about eight possible buyers would likely get no interest. [26:27, 26:54] [eIO90LOus90; Founder soft landings, line 117]
+- example: A former founder-CEO wound down, joined a much bigger company and is now interviewing at QuotaPath. That person's sales, customer-facing and product skills fit QuotaPath's AI product launch. [25:34, 25:58] [eIO90LOus90; Founder soft landings, line 121]
+- claim (opinion): Crissy and Charlie says: Events are now worth attending for AI content and networking. [01:20] [vguSh8vN00Y; Side topics, line 219]
+- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: A year earlier, becoming a go-to-market architect at Anthropic would have surprised them. [12:07] [xJBMTwArrWg; Where the role came from, line 43]
+- claim (advice): Narrator (AVRAGE), with inserted clips of other speakers says: Starting from business problems may decide whether the GTM engineer career lasts or the title fades within five years. Knowing only Clay leaves you exposed if it changes or a rival wins, while knowledge of revenue systems, data, experimentation, automation and customer behaviour transfers across tools. [21:13, 21:31] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 217]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Much of success in sales and life is simple, and people overcomplicate it. [02:48] [CFchTAjnMSQ; Position, line 18]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Company choice limits a rep's growth, so move to a company where you can win. [40:10] [CFchTAjnMSQ; Side topics, line 251]
+
 ## Email warm-up
 
 Sources: 9
@@ -2535,141 +2684,49 @@ Items:
 - claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: Clay is building agents that could automate larger parts of the career it popularized. [22:39] [xJBMTwArrWg; Where it is heading, line 233]
 - claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer role will more likely change than disappear. Software engineers still exist alongside coding agents because someone decides what to build, how it connects and whether it works, and GTM engineering may likewise move from wiring tools to deciding which revenue systems should exist. [23:06, 23:24, 23:48] [xJBMTwArrWg; Where it is heading, line 234]
 
-## Career development
+## Stakeholder mapping
 
 Sources: 8
-Also called: career path, career switching, moving into a new role, skill building, GTM communities, GTM courses, creators to follow
+Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
 
 Links:
-- link not explained: GTM engineering. [DoPx2vGYkoA]
-- link not explained: GTM engineering. [pudUuhy5BgQ]
+- link not explained: Account-based marketing. [J4snZzT7HzY]
+- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- shapes: List building. The multi-persona hypothesis decides which people are picked. [rAnJtbvq6xo; Step 5: pick people and clean data, line 90]
+- shapes: Sales enablement. Sales got a guide per stakeholder built from the persona mapping. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 133]
 
 Items:
-- claim (advice): Hlib Storchak says: Start from your current role; do not jump straight into GTM engineering. [07:15, 07:20] [dWLu_pxswo8; Path he recommends, line 105]
-- claim (advice): Hlib Storchak says: From sales or marketing, spend 6 to 12 months in your job building technical skills while improving at offers and selling. [07:20, 07:47] [dWLu_pxswo8; Path he recommends, line 106]
-- claim (advice): Hlib Storchak says: From a technical role, spend 6 to 12 months learning to sell, build offers and tell good accounts from bad. [07:47] [dWLu_pxswo8; Path he recommends, line 107]
-- claim (advice): Hlib Storchak says: After building the missing side, combine both and move into GTM engineering. [07:47] [dWLu_pxswo8; Path he recommends, line 108]
-- claim (opinion): Hlib Storchak says: Joining a GTM agency is the faster route into GTM engineering, the one he took: you deliver for a whole roster of clients at once so practice piles up quickly, you see many company types and their sales problems from the inside and learn to solve them, and what you learn can become case studies or proofs of concept to sell to other companies. [07:47, 08:15, 08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 111]
-- claim (opinion): Hlib Storchak says: 3 months at a GTM agency teaches more than 2 to 3 years in a corporate sales job. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 115]
-- claim (advice): Hlib Storchak says: If you get the chance to join a GTM agency, take it. [08:42] [dWLu_pxswo8; Fast track: join a GTM agency, line 116]
-- claim (advice): Hlib Storchak says: No new title or permission is needed; automate your own repetitive sales tasks with small agents, which makes you a GTM engineer in practice before on paper. [09:10] [dWLu_pxswo8; Start building while in sales, line 119]
-- claim (opinion): Hlib Storchak says: Building the account research agent already counts as GTM engineering in practice. [10:05] [dWLu_pxswo8; First build: account research agent, line 129]
-- claim (opinion): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: People who become GTM engineers stop waiting for others to build infrastructure and build it themselves. [00:11:40] [DoPx2vGYkoA; Actions and next steps, line 25]
-- claim (advice): Michael Saruggia says: The first milestone for a new GTM engineer is the first client, not a certification, and he calls it the biggest unlock. Skip learning to code and certifications and go straight to closing a first client. [00:18:13, 00:19:07] [pudUuhy5BgQ; Position, line 17]
-- claim (advice): Michael Saruggia says: Put time and energy into what helps you earn from the skill. The end goal is earning the most, not being the most technical, and he calls the most technical the most stupid. [00:06:45] [pudUuhy5BgQ; Position, line 19]
-- claim (opinion): Michael Saruggia says: No entrepreneur hires you for a certification. He calls certification procrastination that only feels productive, and unpaid work for nothing. [00:07:15, 00:07:45] [pudUuhy5BgQ; Certifications, line 66]
-- claim (advice): Tim Yakubson says: Start doing real work early, once reasonably good at both sales and technical skills, then learn by repetition and experience. [00:26:05, 00:27:59, 00:28:28, 00:32:50, 00:58:08] [JV1rc3lbUZ4; Position, line 13]
-- example: One speaker's tool path ran HubSpot, Salesforce, MailChimp, Apollo, then Clay, starting with email marketing in 2019. [00:06:43, 00:07:06] [JV1rc3lbUZ4; What a GTM engineer is, line 49]
-- claim (advice): Tim Yakubson says: A beginner in GTM engineering can start with one use case. [00:14:29] [JV1rc3lbUZ4; Scope beyond outbound, line 82]
-- claim (advice): Tim Yakubson says: Understand the SDR job and how sales and marketing cycles work. [00:22:12] [JV1rc3lbUZ4; Skills needed, line 109]
-- claim (advice): Tim Yakubson says: Be able to spot gaps across marketing, sales and RevOps. [00:22:37] [JV1rc3lbUZ4; Skills needed, line 111]
-- claim (advice): Tim Yakubson says: Learn Clay after Postman; Clay with n8n is a strong pair. [00:24:54, 00:25:21] [JV1rc3lbUZ4; Skills needed, line 116]
-- claim (method): Tim Yakubson says: For advanced questions such as MCP, the speaker goes to Brandon Charleson (name not checked) of Top of the Funnel. [00:24:54] [JV1rc3lbUZ4; Skills needed, line 117]
-- claim (advice): Tim Yakubson says: No deep technical skill is needed, but know integrations, APIs and webhooks. [00:25:36] [JV1rc3lbUZ4; Skills needed, line 118]
-- claim (opinion): Tim Yakubson says: High curiosity, interest in AI and systems, and fast learning matter for a GTM engineer. [00:26:05] [JV1rc3lbUZ4; Skills needed, line 119]
-- claim (opinion): Tim Yakubson says: Good communication and clear explanation compound with the other skills. [00:26:05] [JV1rc3lbUZ4; Skills needed, line 120]
-- claim (prediction): Tim Yakubson says: There are no real prerequisites for GTM engineering; six to eight months can make you known in the community. [00:26:33] [JV1rc3lbUZ4; Skills needed, line 121]
-- claim (advice): Tim Yakubson says: Being helpful and kind builds goodwill that takes you far. [00:26:33] [JV1rc3lbUZ4; Skills needed, line 122]
-- claim (advice): Tim Yakubson says: Most entrants start with only one side, sales or technical. Technical people who never sold should learn sales strategy, copy and client conversations. [00:27:29, 00:27:59] [JV1rc3lbUZ4; Skills needed, line 125]
-- claim (advice): Tim Yakubson says: Sales people moving into GTM engineering should learn basics such as JavaScript and SQL. [00:27:59] [JV1rc3lbUZ4; Skills needed, line 127]
-- claim (advice): Tim Yakubson says: Learn beginner JavaScript and beginner Python right away. [00:28:28] [JV1rc3lbUZ4; Programming, line 131]
-- claim (advice): Tim Yakubson says: Learn common business strategies and how sales and marketing connect; the job is a bit of everything, not expertise in sales, marketing or code. [00:28:48, 00:28:59] [JV1rc3lbUZ4; Programming, line 132]
-- claim (advice): Tim Yakubson says: Decide your own strength from your experience instead of following others' definition of the role. [00:31:15] [JV1rc3lbUZ4; Programming, line 140]
-- claim (advice): Tim Yakubson says: The best first step is landing a real role quickly: offer what you can do for someone rather than asking to be taught. The speaker started as an inbox manager. [00:32:50] [JV1rc3lbUZ4; Courses and learning sources, line 145]
-- claim (opinion): Tim Yakubson says: Clay University and some Eric Nowoslawski are enough to get started (name not checked). [00:32:50, 00:33:19] [JV1rc3lbUZ4; Courses and learning sources, line 148]
-- claim (product): Tim Yakubson says: The speaker has heard Unlock Clay is practical and much cheaper than others, and says people in their Pakistan community take it and land roles. [00:33:19] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 149]
-- claim (product): Tim Yakubson says: Unlock Clay suits complete beginners and still teaches experienced users something. [00:33:49, 00:34:18, 00:34:45] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 152]
-- claim (unknown): Tim Yakubson says: The speaker mentions a course by someone called Michael, possibly GTM operator material (name not checked). [00:34:45] [JV1rc3lbUZ4; Courses and learning sources, line 153]
-- claim (method): Tim Yakubson says: The speaker has taken only Unlock Clay and Clay's certification courses, and hears newsletters carry good material. [00:35:11] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 154]
-- claim (unknown): Tim Yakubson says: Courses include Unlock Clay, Stack Optimize's GTM engineering course and Clay cohorts. [00:35:11] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 155]
-- claim (advice): Tim Yakubson says: Diving straight into Clay is very worthwhile. [00:35:41] [JV1rc3lbUZ4; Courses and learning sources, line 156]
-- claim (result): Tim Yakubson says: One Udemy course on Postman, APIs and webhooks helped the speaker a lot. [00:35:41, 00:36:10] [JV1rc3lbUZ4; Courses and learning sources, line 158]
-- claim (advice): Tim Yakubson says: Beginners on a budget should take Unlock Clay, then practise by repetition. [00:36:10, 00:36:29] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 159]
-- claim (unknown): Tim Yakubson says: The speaker has heard Unlock Clay is very popular in Pakistan but has not checked it out. [00:36:58] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 160]
-- claim (result): Tim Yakubson says: Clay's own cohort has led people to good opportunities; Clay University is also a start. [00:37:27] [JV1rc3lbUZ4; Courses and learning sources, line 161]
-- claim (product): Tim Yakubson says: Stack Optimize's course is strong on strategy and copy. [00:37:27] [JV1rc3lbUZ4; Courses and learning sources, line 162]
-- claim (advice): Tim Yakubson says: With money to invest and high-ticket goals, choose Clay Bootcamp. [00:37:27, 00:37:57] Sells: Clay Bootcamp (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 163]
-- claim (method): Tim Yakubson says: The speaker has paid for a subscription (name unclear) for years to keep up with AI, LLMs and programming. [00:37:57, 00:38:16] [JV1rc3lbUZ4; Courses and learning sources, line 164]
-- claim (product): Tim Yakubson says: Clay University and Clay's playbooks show how companies use Clay and what they got. [00:38:16] [JV1rc3lbUZ4; Courses and learning sources, line 165]
-- claim (product): Tim Yakubson says: Nathan Lippi's Clay Bootcamp teaches a lot and gives many scholarships (name not checked). [00:38:16] Sells: Clay Bootcamp (own-offer). [JV1rc3lbUZ4; Courses and learning sources, line 166]
-- claim (advice): Tim Yakubson says: Watch the people doing well on LinkedIn, where much content is good. [00:38:43] [JV1rc3lbUZ4; Courses and learning sources, line 167]
-- claim (method): Tim Yakubson says: The speaker took no course and learned from YouTube, LinkedIn and doing the work. [00:38:58] [JV1rc3lbUZ4; Courses and learning sources, line 168]
-- claim (advice): Tim Yakubson says: For technical skills use DataCamp or Coursera, but self-learning matters most. [00:38:58] [JV1rc3lbUZ4; Courses and learning sources, line 169]
-- claim (method): Tim Yakubson says: Build custom GPTs from creators' YouTube transcripts to ask questions and get feedback; the speaker scraped videos by Pen Frank and Felix Frank of Stack Optimize (names not checked) and Eric Nowoslawski, and fed a GPT all three of Alex Hormozi's books. Keeping up questions to such a GPT trains a newcomer's thinking. [00:39:58, 00:40:28, 00:56:51] [JV1rc3lbUZ4; Courses and learning sources, line 170]
-- claim (advice): Tim Yakubson says: People to follow: Patrick of The Kiln for strong content (name not checked), Brandon Charleson, followed regularly (name not checked), Jacob Dietle for context engineering (name not checked), Nathan Lippi for good content, and Amir from Pakistan, who posts results from his Clay plays (name not checked). [00:39:33] [JV1rc3lbUZ4; People to follow, line 178]
-- claim (advice): Tim Yakubson says: Follow Alex Hormozi for offers and mindset. [00:39:58] [JV1rc3lbUZ4; People to follow, line 183]
-- claim (method): Tim Yakubson says: The speaker watched Yakubson and Eric Nowoslawski when starting. [00:40:28] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; People to follow, line 186]
-- claim (advice): Tim Yakubson says: Follow Brandon Charleson, who is quick to test new OpenAI models. [00:40:28, 00:40:55] [JV1rc3lbUZ4; People to follow, line 187]
-- claim (advice): Tim Yakubson says: Nayab of Stack Optimize has an insightful video (name not checked). [00:40:55, 00:41:18] [JV1rc3lbUZ4; People to follow, line 188]
-- claim (advice): Tim Yakubson says: Follow Javeria Shah, a Clay Cup winner. [00:41:18] [JV1rc3lbUZ4; People to follow, line 189]
-- claim (advice): Tim Yakubson says: Follow Brandon Charleson for custom builds, MCP and AI, and code for n8n and Instantly, from beginner to advanced. [00:41:48] [JV1rc3lbUZ4; People to follow, line 190]
-- claim (advice): Tim Yakubson says: Follow Patrick of The Kiln for simple, effective Clay tables and workflows, and Eric Nowoslawski, who is widely known. [00:42:17] [JV1rc3lbUZ4; People to follow, line 191]
-- claim (advice): Tim Yakubson says: Eric Nowoslawski's YouTube playlist suits beginners, and Yakubson's YouTube channel is a good channel. [00:43:38] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; People to follow, line 193]
-- claim (opinion): Tim Yakubson says: Mitchell Keller is the best Clay operator and list builder the speaker has seen, with computational thinking (name not checked). [00:43:38, 00:44:05] [JV1rc3lbUZ4; People to follow, line 195]
-- claim (opinion): Tim Yakubson says: Kellen Casebeer of The Deal Lab has the best model for launching an agency or selling lead generation. [00:44:05] Sells: Kellen Casebeer and The Deal Lab (own-offer). [JV1rc3lbUZ4; People to follow, line 196]
-- claim (advice): Tim Yakubson says: Follow Hans Dekker for outbound workflow ideas (name not checked). [00:44:05, 00:44:34] [JV1rc3lbUZ4; People to follow, line 197]
-- claim (advice): Tim Yakubson says: Kellen Casebeer has strategy talk in his community. [00:45:29] Sells: Kellen Casebeer and The Deal Lab (own-offer). [JV1rc3lbUZ4; People to follow, line 198]
-- claim (advice): Tim Yakubson says: Follow Eric Nowoslawski for basics and other topics, and Jordan Crawford for finding resonance with complex AI (name not checked). [00:45:58] [JV1rc3lbUZ4; People to follow, line 199]
-- claim (advice): Tim Yakubson says: Follow Fireship for daily AI news (name not checked) and Alex Hormozi for general business advice. [00:46:24] [JV1rc3lbUZ4; People to follow, line 201]
-- claim (advice): Tim Yakubson says: Michael Saruggia and Yakubson are good to follow (name not checked). [00:46:24] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; People to follow, line 203]
-- claim (opinion): Tim Yakubson says: Pen Frank is best at copywriting and its psychology (name not checked), and Jordan Crawford covers more advanced Clay and other topics. [00:46:48] [JV1rc3lbUZ4; People to follow, line 204]
-- claim (result): Tim Yakubson says: Samir learned a lot from Michael Saruggia as a beginner. [00:46:48, 00:47:16] [JV1rc3lbUZ4; People to follow, line 206]
-- claim (result): Tim Yakubson says: Pravesh, a friend of Samir (name not checked), taught him from zero and placed him in his roles. [00:47:16] [JV1rc3lbUZ4; People to follow, line 207]
-- claim (opinion): Tim Yakubson says: Pen Frank and Felix Frank of Stack Optimize (names not checked) write good posts and are little known. [00:47:16, 00:47:46] [JV1rc3lbUZ4; People to follow, line 208]
-- claim (advice): Tim Yakubson says: Follow Nayab for basics on breaking in. [00:47:46] [JV1rc3lbUZ4; People to follow, line 209]
-- claim (advice): Tim Yakubson says: Follow Spencer Hill for technical posts, including MCP servers (name not checked). [00:47:46, 00:48:14] [JV1rc3lbUZ4; People to follow, line 210]
-- claim (advice): Tim Yakubson says: Shah recommends Yakubson for simple, beginner-friendly content. [00:48:14, 00:48:44] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; People to follow, line 211]
-- claim (advice): Tim Yakubson says: Shah recommends Kellen Casebeer for strategy and messaging; Shah works with him. [00:48:14, 00:48:44] Sells: Kellen Casebeer and The Deal Lab (own-offer). [JV1rc3lbUZ4; People to follow, line 212]
-- claim (advice): Tim Yakubson says: Shah names Patrick and Eric as creators to follow, and Enzo Carasso for how to run an agency (name not checked). [00:49:14] [JV1rc3lbUZ4; People to follow, line 213]
-- claim (advice): Tim Yakubson says: Add the mutual connections of a strong creator, such as Eric, so your feed teaches you; for example, adding Brandon Charleson three or four months ago opened up learning about MCP. [00:42:46, 00:43:15] [JV1rc3lbUZ4; People to follow, line 216]
-- claim (advice): Tim Yakubson says: Follow creators, but network, ask people and interact with them instead of only consuming content passively. [00:49:42, 00:50:41] [JV1rc3lbUZ4; People to follow, line 218]
-- claim (advice): Tim Yakubson says: GTM Cafe's Slack community is Shah's first choice (name not checked); join its weekly Friday call at 10 a.m. Pacific. [00:48:44, 00:50:14] [JV1rc3lbUZ4; Communities, line 226]
-- claim (advice): Tim Yakubson says: Participating in a community is a great way to learn. [00:45:58] [JV1rc3lbUZ4; Communities, line 231]
-- claim (advice): Tim Yakubson says: Follow WhatsApp groups (including APAC ones), Clay Clubs, Slack communities and industry peers. [00:50:41] [JV1rc3lbUZ4; Communities, line 232]
-- claim (advice): Tim Yakubson says: Read Yakubson's newsletter and free content. [00:51:10] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; Communities, line 233]
-- claim (product): Tim Yakubson says: GTM Cafe (captions say "clay cafe"), which the speaker thinks Kellen Casebeer started, is unbiased and helpful. It has a job posting channel, and on its Friday call agency owners share the week's problems and swap ideas. [00:52:33, 00:53:01, 00:53:17] [JV1rc3lbUZ4; Communities, line 239]
-- claim (product): Tim Yakubson says: Pakistan has a WhatsApp community and local Clay Clubs have their own; GTM Cafe is the global option. [00:53:17] [JV1rc3lbUZ4; Communities, line 242]
-- claim (product): Tim Yakubson says: GTM Cafe suits intermediate and advanced users; Yakubson's community targets beginner to intermediate. [00:53:56, 00:54:24] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Communities, line 245]
-- claim (advice): Tim Yakubson says: Find a local group by messaging an expert in your city or country on LinkedIn. [00:54:24] [JV1rc3lbUZ4; Communities, line 246]
-- claim (advice): Tim Yakubson says: Subscribe to Clay's newsletter for in-person events on Luma, every two or three months, and ask in Clay's Slack who runs your city's Clay Club. [00:54:51] [JV1rc3lbUZ4; Communities, line 247]
-- claim (product): Tim Yakubson says: Instantly and Smartlead also have communities. [00:54:51, 00:55:20] [JV1rc3lbUZ4; Communities, line 249]
-- claim (advice): Tim Yakubson says: When stuck, for example on scraping Google Maps, search YouTube and AI tools. [00:55:20, 00:55:49] [JV1rc3lbUZ4; Breaking in: general advice, line 254]
-- claim (advice): Tim Yakubson says: Use videos from Eric, Yakubson and Patrick to learn and imitate: copy others' workflows, adapt them and deliver for a client. [00:55:49] Sells: Yakubson's free content (own-offer). [JV1rc3lbUZ4; Breaking in: general advice, line 255]
-- claim (opinion): Tim Yakubson says: The sign of good work is getting more work, not money or fame. [00:55:49, 00:56:18] [JV1rc3lbUZ4; Breaking in: general advice, line 257]
-- claim (advice): Tim Yakubson says: After trying it for a while, work out what you want from it, and decide between a career helping others build and your own business. [00:57:17] [JV1rc3lbUZ4; Breaking in: general advice, line 258]
-- claim (opinion): Tim Yakubson says: Tools such as Lovable can build an app in ten minutes, so going solo with outbound is possible. [00:57:17, 00:57:42] [JV1rc3lbUZ4; Breaking in: general advice, line 260]
-- claim (opinion): Tim Yakubson says: Working across verticals builds broad business understanding and helps in the long run. [00:57:42] [JV1rc3lbUZ4; Breaking in: general advice, line 261]
-- claim (advice): Tim Yakubson says: Choose between niching down and enjoying broad learning, then join a successful community. [00:57:42, 00:58:08] [JV1rc3lbUZ4; Breaking in: general advice, line 262]
-- claim (advice): Tim Yakubson says: Do not wait for a perfect plan; make a checklist, start and let results set the next actions. [00:58:08, 00:58:35] [JV1rc3lbUZ4; Breaking in: general advice, line 263]
-- claim (advice): Tim Yakubson says: LinkedIn content is very valuable now; start with middle and bottom funnel content. [00:59:02] [JV1rc3lbUZ4; Breaking in: general advice, line 265]
-- claim (advice): Tim Yakubson says: If technical, learn business, then intern unpaid at a GTM agency and build a portfolio. [00:59:02, 00:59:17] [JV1rc3lbUZ4; Breaking in: general advice, line 266]
-- claim (advice): Tim Yakubson says: If business-minded but not technical, learn some technical skills. [00:59:17] [JV1rc3lbUZ4; Breaking in: general advice, line 267]
-- claim (advice): Tim Yakubson says: With neither business nor technical skill, use Clay University, free YouTube and creators' wins. [00:59:17] [JV1rc3lbUZ4; Breaking in: general advice, line 268]
-- claim (advice): Tim Yakubson says: Volunteer to intern for a creator or agency owner you like; many would welcome it. [00:59:42] [JV1rc3lbUZ4; Breaking in: general advice, line 269]
-- claim (advice): Tim Yakubson says: Learn Clay and automation basics, then JSON, which sits behind Clay and most tools. [01:04:06] [JV1rc3lbUZ4; Top tools besides Clay, line 283]
-- claim (advice): Tim Yakubson says: You cannot master every new tool, so hold to the fundamentals; the speaker did not touch Make or similar tools for the first six months. [01:04:06, 01:04:32] [JV1rc3lbUZ4; Top tools besides Clay, line 300]
-- claim (advice): Tim Yakubson says: Teach in public on LinkedIn and YouTube, even about one small enrichment lesson. [01:07:45, 01:08:20] [JV1rc3lbUZ4; Breaking in from zero, line 304]
-- claim (advice): Tim Yakubson says: Write posts in your own words, without GPT. [01:08:20] [JV1rc3lbUZ4; Breaking in from zero, line 305]
-- claim (opinion): Tim Yakubson says: You can get into GTM engineering with very little if you want it enough. [01:08:20, 01:08:48] [JV1rc3lbUZ4; Breaking in from zero, line 306]
-- claim (advice): Tim Yakubson says: Split four hours of deep work into two of training and two of job hunting, posting and community networking. [01:09:14, 01:09:31] [JV1rc3lbUZ4; Breaking in from zero, line 308]
-- claim (advice): Tim Yakubson says: With some budget, a course or program is the fastest way in. [01:10:27] [JV1rc3lbUZ4; Breaking in from zero, line 311]
-- claim (opinion): Tim Yakubson says: A speaker who coaches at Clay Bootcamp says LinkedIn content currently gets offers and deals fastest. [01:10:27] [JV1rc3lbUZ4; Breaking in from zero, line 312]
-- claim (advice): Tim Yakubson says: Creators already build top-of-funnel audiences, so post case studies and workflows for the middle and bottom; relevant posts start conversations even with few likes or comments. [01:10:50] [JV1rc3lbUZ4; Breaking in from zero, line 313]
-- claim (advice): Tim Yakubson says: Start on LinkedIn once you have some knowledge. [01:11:18] [JV1rc3lbUZ4; Breaking in from zero, line 315]
-- claim (advice): Tim Yakubson says: Replicate builds by Eric Nowoslawski, Jordan Crawford, Patrick, Yakubson or the Franks, post how you did it and tag them; tagged creators comment about five times in ten, which brings visibility. [01:11:18] [JV1rc3lbUZ4; Breaking in from zero, line 316]
-- claim (advice): Tim Yakubson says: Gather what LinkedIn lead magnets and YouTube teach, and turn it into content. [01:11:48] [JV1rc3lbUZ4; Breaking in from zero, line 318]
-- claim (advice): Tim Yakubson says: Keep learning through Clay or Stack Optimize courses. [01:12:16, 01:12:45] [JV1rc3lbUZ4; Breaking in from zero, line 321]
-- claim (product): Tim Yakubson says: Clay Bootcamp costs $8,000 to $9,000, so Unlock Clay is an option for most; it has templates and very practical examples. [01:12:45, 01:13:11] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Breaking in from zero, line 322]
-- claim (advice): Tim Yakubson says: Practise daily on the Clay free trial: pick a company, build a lead list, qualify it, write prompts and research. [01:13:11, 01:13:41] [JV1rc3lbUZ4; Breaking in from zero, line 324]
-- claim (advice): Tim Yakubson says: To start today without paid courses, learn Clay first. [01:13:41] [JV1rc3lbUZ4; Breaking in from zero, line 325]
-- claim (advice): Patrick Spychalski says: Learn Claude Code and other CLI tools, which are essential for running a modern GTM org. [01:19:56, 01:20:25] [3jIhI-joTMc; Actions and next steps, line 79]
-- claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: For a friend whose $1 million seed-funded startup is not working and who wants to return to an executive job, his advice is to shut down and find the best executive job, since investors knew the risk. [23:53, 24:22, 24:41, 26:27] [eIO90LOus90; Founder soft landings, line 112]
-- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Many advise such a founder to find an acquirer that would also hire them, but that route offers a much smaller window of opportunity. [24:22, 25:04] [eIO90LOus90; Founder soft landings, line 113]
-- claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Agrees the founder should shut down, as cold outreach to about eight possible buyers would likely get no interest. [26:27, 26:54] [eIO90LOus90; Founder soft landings, line 117]
-- example: A former founder-CEO wound down, joined a much bigger company and is now interviewing at QuotaPath. That person's sales, customer-facing and product skills fit QuotaPath's AI product launch. [25:34, 25:58] [eIO90LOus90; Founder soft landings, line 121]
-- claim (opinion): Crissy and Charlie says: Events are now worth attending for AI content and networking. [01:20] [vguSh8vN00Y; Side topics, line 219]
-- claim (opinion): Narrator (AVRAGE), with inserted clips of other speakers says: A year earlier, becoming a go-to-market architect at Anthropic would have surprised them. [12:07] [xJBMTwArrWg; Where the role came from, line 43]
-- claim (advice): Narrator (AVRAGE), with inserted clips of other speakers says: Starting from business problems may decide whether the GTM engineer career lasts or the title fades within five years. Knowing only Clay leaves you exposed if it changes or a rival wins, while knowledge of revenue systems, data, experimentation, automation and customer behaviour transfers across tools. [21:13, 21:31] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 217]
+- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
+- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
+- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
+- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
+- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
+- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
+- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
+- claim (method): Taylor Haren says: His team targets three leads per company from the Maps scrape [08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 87]
+- claim (method): Taylor Haren says: Their AI lead finder always tries to find three more contacts per company [09:01] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 94]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 124]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 183]
+- example: He left personas out of the first prompt and adds them afterwards. Demo persona 1 is MDs, founders and CEOs; demo persona 2 is sales leaders such as a chief revenue officer or director of business development; and demo persona 3 is marketing leaders such as a CMO or head of marketing. [06:36, 08:26, 08:55] [rAnJtbvq6xo; The demo brief, line 61]
+- claim (method): Michael Kyriakides says: His method, the multi-persona hypothesis, maps the buying group because purchases, especially in mid-market and enterprise, involve more than one buyer persona, and sometimes all three or all five need targeting. He built it because many clients did not know which role to target, especially in a new sector. [07:02, 07:30] [rAnJtbvq6xo; Step 2: who to target (multi-persona hypothesis), line 64]
+- claim (method): Michael Kyriakides says: Evidence from data, competitor case studies, job adverts and the client's own call recordings produces a matrix of the most relevant personas. Job adverts also show each persona's pain points and what they are measured on. [07:57] [rAnJtbvq6xo; Step 2: who to target (multi-persona hypothesis), line 68]
+- claim (advice): Michael Kyriakides says: The multi-persona hypothesis decides which people are picked. Cap personas at two to three per company; bigger companies get more personas, and most campaigns target two to three decision makers. [02:56, 03:25, 10:37, 10:44] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 35]
+- claim (advice): Michael Kyriakides says: Avoid assistants, investors and board-only roles when picking contacts: they may reply but are not the ones who take the call. [10:44] [rAnJtbvq6xo; Step 5: pick people and clean data, line 93]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: In companies of 4,000 to 5,000 employees many people are involved, so expect to be passed around. [23:00] [CFchTAjnMSQ; Cold call opener, line 47]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Sort out the decision process as early as possible: ask how decisions get made and whether the person decides alone or with a team, to find decision authority. [08:15, 09:41, 10:06] [CFchTAjnMSQ; Qualifying questions, line 60]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A person running a $60 million to $80 million project with a team of 13 or 14 can often choose their own tech stack. [09:41] [CFchTAjnMSQ; Qualifying questions, line 67]
+- claim (advice): Abhinav Goklani, Chris Bussing says: A decision maker often delegates the evaluation to someone and then it comes back up the chain, so map the whole buying committee. [10:06] [CFchTAjnMSQ; Qualifying questions, line 68]
+- example: Bussing's Oracle mentor cancelled CFO meetings when the CEO would not attend; that mentor showed him a million-dollar W-2 and now has an $8 million net worth. [08:15, 08:46] [CFchTAjnMSQ; Qualifying out and scoping, line 81]
+- claim (advice): Abhinav Goklani, Chris Bussing says: If AI sits with a separate committee, ask who is on it, and still ask this person for 15 minutes on their day-to-day work, so you have something solid to take higher. [30:33] [CFchTAjnMSQ; AI as a hook, line 151]
+- claim (advice): Abhinav Goklani, Chris Bussing says: "I'm not in charge" does not mean the person is not worth talking to: many are frustrated that leadership will not decide. Ask whether they took part in earlier evaluations; if so, they can tell you why it failed. [32:10, 32:39] [CFchTAjnMSQ; People who are not in charge, line 156]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Solve user adoption too, because a project manager team that rejects the software will block the purchase. [51:01] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 231]
 
 ## GTM tool spend
 
@@ -2860,42 +2917,6 @@ Items:
 - claim (opinion): Nick Abraham says: Niching down an agency is not worth it. A beginner will likely have to pivot niches and then rebuild niche-specific VSLs and pages. Serving many niches changes little in fulfilment beyond copy and lists, which differ per client anyway and are easy to do, and AI can teach you a new niche and its language for the copy. [42:04, 42:33, 42:51, 43:44] [WJhUygkLl_0; Advice for agencies, line 255]
 - example: Large lead gen firms doing $15 to $20 million a year, such as Callbox, Martal Group and CIENCE, do not niche their marketing. Some niched lead gen agencies do very well, but Abraham says most of the top performers are not niched. [42:51, 43:15] [WJhUygkLl_0; Advice for agencies, line 257]
 
-## Stakeholder mapping
-
-Sources: 7
-Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
-
-Links:
-- link not explained: Account-based marketing. [J4snZzT7HzY]
-- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
-- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
-- shapes: List building. The multi-persona hypothesis decides which people are picked. [rAnJtbvq6xo; Step 5: pick people and clean data, line 90]
-- shapes: Sales enablement. Sales got a guide per stakeholder built from the persona mapping. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 133]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
-- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
-- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
-- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
-- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
-- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
-- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
-- claim (method): Taylor Haren says: His team targets three leads per company from the Maps scrape [08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 87]
-- claim (method): Taylor Haren says: Their AI lead finder always tries to find three more contacts per company [09:01] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 94]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 124]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 183]
-- example: He left personas out of the first prompt and adds them afterwards. Demo persona 1 is MDs, founders and CEOs; demo persona 2 is sales leaders such as a chief revenue officer or director of business development; and demo persona 3 is marketing leaders such as a CMO or head of marketing. [06:36, 08:26, 08:55] [rAnJtbvq6xo; The demo brief, line 61]
-- claim (method): Michael Kyriakides says: His method, the multi-persona hypothesis, maps the buying group because purchases, especially in mid-market and enterprise, involve more than one buyer persona, and sometimes all three or all five need targeting. He built it because many clients did not know which role to target, especially in a new sector. [07:02, 07:30] [rAnJtbvq6xo; Step 2: who to target (multi-persona hypothesis), line 64]
-- claim (method): Michael Kyriakides says: Evidence from data, competitor case studies, job adverts and the client's own call recordings produces a matrix of the most relevant personas. Job adverts also show each persona's pain points and what they are measured on. [07:57] [rAnJtbvq6xo; Step 2: who to target (multi-persona hypothesis), line 68]
-- claim (advice): Michael Kyriakides says: The multi-persona hypothesis decides which people are picked. Cap personas at two to three per company; bigger companies get more personas, and most campaigns target two to three decision makers. [02:56, 03:25, 10:37, 10:44] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 35]
-- claim (advice): Michael Kyriakides says: Avoid assistants, investors and board-only roles when picking contacts: they may reply but are not the ones who take the call. [10:44] [rAnJtbvq6xo; Step 5: pick people and clean data, line 93]
-
 ## Web scraping tools
 
 Sources: 7
@@ -3036,6 +3057,81 @@ Items:
 - claim (method): Michael Kyriakides says: His agency stopped paying for Clay about six or seven months ago, because running campaigns inside Clay became very difficult around the 10th client. He grants that Clay has improved a lot, but says their own engine fits their approach better. [00:46, 01:16] Sells: Prospectology (own-offer). [rAnJtbvq6xo; Position, line 12]
 - claim (opinion): Michael Kyriakides says: Qualification, which could get technical and complicated in Clay, is very simple in Claude Code if the brief is clear. [09:54, 10:11] [rAnJtbvq6xo; Position, line 15]
 - claim (opinion): Michael Kyriakides says: Data cleanup is much more efficient in Claude Code than in a Clay table, and this is his agency's preference. [11:13] [rAnJtbvq6xo; Position, line 16]
+
+## Follow-up strategy
+
+Sources: 6
+Also called: follow-up count, number of follow-ups, sequence length, two touch rule
+
+Links:
+- is shaped by: Business case selling. A bare bump works only if the first email had real value [CFchTAjnMSQ; Follow-up, line 210]
+- shapes: Cold email deliverability. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
+
+Items:
+- claim (advice): Austin Schneider says: Two touch rule: send one first email, one follow-up, then move on. [09:10] [h8u840Wm-BI; Pillar 3: the two touch rule, line 129]
+- claim (result): Austin Schneider says: He calls himself data driven in answering the usual many-follow-ups advice: the first follow-up matters most and lifts replies by 49 (unit not stated, likely percent), a third email now gets 20 fewer responses (unit not stated) against a 9 percent lift in 2023, and response rates fall 55 percent by the fourth follow-up. [09:10, 09:35] [h8u840Wm-BI; Pillar 3: the two touch rule, line 130]
+- claim (explanation): Austin Schneider says: The old seven-step sequence now hurts senders: more follow-up emails teach spam filters you are a bulk sender, hurting deliverability and setup, and long sequences leave you with a poor view of your email service and providers. [09:35, 09:55] [h8u840Wm-BI; Pillar 3: the two touch rule, line 134]
+- claim (explanation): Austin Schneider says: No reply after email two or three means the prospect is not interested. [09:55, 10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 137]
+- claim (explanation): Austin Schneider says: The first email creates interest; the follow-up only bumps it. [10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 138]
+- claim (advice): Austin Schneider says: Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32] [h8u840Wm-BI; Pillar 3: the two touch rule, line 139]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 139]
+- claim (advice): Michael Kyriakides says: Do not send "following up" or "checking in" emails, which waste words. Emails 2 and 3 each bring a new angle or observation and still offer value. [17:14, 17:44] [rAnJtbvq6xo; Step 9: write the copy, line 153]
+- claim (advice): Michael Kyriakides says: Do not ask for a call in email 1, and he also tries to keep the ask out of email 2. A direct 20-minute call ask belongs in email 3 or 4. [17:44, 17:56] [rAnJtbvq6xo; Step 9: write the copy, line 155]
+- claim (advice): Richard Illingworth says: Follow up without annoying people. Hormozi's book says to contact each lead several times in several ways, which raises the chance of reaching them. [03:12] [JNs9AKrjT28; Follow-ups, line 59]
+- claim (advice): Richard Illingworth says: Each follow-up must add something new, such as a case study, a resource or new social proof. A bare "bumping this up" is the fastest way to be ignored. [03:12] [JNs9AKrjT28; Follow-ups, line 61]
+- claim (method): Nick Abraham says: Leadbird uses 2-email sequences because its data showed all the positive replies coming on email one, leaving little reason for steps three and four. A fourth email in a thread annoys an uninterested reader, and shorter sequences free sending capacity for new contacts. [00:27, 55:24, 55:52] [WJhUygkLl_0; Sequence length, line 185]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Keep bumping the same message until they see it: once the business case has been sent, a short bump asking for their thoughts is enough, restating the company you helped and the business case. [45:45, 46:12] [CFchTAjnMSQ; Follow-up, line 202]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Never tell a prospect you saw them open your email. [46:12] [CFchTAjnMSQ; Follow-up, line 205]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Opens with no reply over the last seven touches are an answer: silence from a prospect is like being ignored after approaching someone at a bar. [46:12] [CFchTAjnMSQ; Follow-up, line 206]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Read the signals when a prospect is clearly ignoring you. [46:41] [CFchTAjnMSQ; Follow-up, line 207]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Read the room, with enough emotional intelligence to notice what is off. [46:41, 47:11] [CFchTAjnMSQ; Follow-up, line 209]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A bare bump works only if the first email had real value; after fluff it is useless. [47:11, 47:39] [CFchTAjnMSQ; Follow-up, line 210]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Follow-ups pay: Bussing quotes "fat stacks in the circle backs" and "follow-ups fuel the finances", and credits people such as Ryan Reisert with good sayings on follow-up (name not checked). [45:45] [CFchTAjnMSQ; Follow-up, line 211]
+- example: After 24 hours of silence Goklani cold called the director of projects instead of bumping the email; the director, who had not been on the last email, said he had been waiting for the call. [44:48] [CFchTAjnMSQ; Follow-up, line 216]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Moving from email to a phone call is what made that deal happen. [45:17] [CFchTAjnMSQ; Follow-up, line 218]
+- claim (unknown): Abhinav Goklani, Chris Bussing says: Bussing thinks Justin Michael quotes a follow-up saying in his book, Seven Figure Formula (name not checked). [45:45] [CFchTAjnMSQ; Side topics, line 258]
+
+## LinkedIn outreach
+
+Sources: 6
+Also called: LinkedIn connection requests, LinkedIn limits
+
+Links:
+- is shaped by: Account scoring. Each lead tier gets its own workflow, and tier 1 may include LinkedIn among several channels. [KBOk_ePE9Fk; Step 7: work each tier differently, line 98]
+- is shaped by: Business case selling. LinkedIn outreach should be built on a micro business case instead of a generic message [CFchTAjnMSQ; LinkedIn and text, line 180]
+- is shaped by: Buying signals. Only contacts with strong signals get LinkedIn as well as email. [rAnJtbvq6xo; Channel routing, line 134]
+- link not explained: Email sequencers. [DoPx2vGYkoA]
+- is done with: Sales intelligence platforms. Sales Navigator is built into Aimfox for finding LinkedIn targets. [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
+- link not explained: Workflow automation. [hpp8e7NZsDY]
+
+Items:
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: One LinkedIn profile is limited to about 10 to 20 connection requests a day; the workaround is to scale out across several profiles. [00:04:55] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 77]
+- claim (opinion): Jayden Leilua says: Manual LinkedIn connection requests and copied DMs no longer work in 2026. [01:00:27] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 348]
+- claim (opinion): Jayden Leilua says: Few people know the automated LinkedIn tool yet, so the lane is wide open. [01:00:27] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 349]
+- claim (result): Jayden Leilua says: LinkedIn has brought hundreds of meetings for their agency. [01:00:27, 01:00:57] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 350]
+- claim (opinion): Jayden Leilua says: B2B sellers not using LinkedIn leave thousands of dollars behind. [01:00:57] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 351]
+- tool: Aimfox has Sales Navigator built in, so there is no copying URLs between tools. Lead sources: LinkedIn search, event attendees, a CSV of LinkedIn profiles, post engagers, group members, Sales Navigator, and sequencer imports such as Smartlead. [01:00:57, 01:01:26] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
+- claim (advice): Jayden Leilua says: Add the LinkedIn account to Aimfox through the Chrome extension (existing LinkedIn session, cookies) or email and password, both of which he calls safe; then select location and connect. [01:01:56, 01:02:25] [hpp8e7NZsDY; Account setup, line 356]
+- claim (advice): Jayden Leilua says: In Aimfox account settings, set weekly interaction limits and turn on warm-up for a new account. His weekly limits are 200 connection requests, 150 messages and 150 InMails; adjust them to how warmed up the account already is. [01:02:25, 01:02:54] [hpp8e7NZsDY; Account setup, line 358]
+- claim (advice): Jayden Leilua says: Create an Aimfox campaign under Campaigns: choose outbound (2nd and 3rd degree) or inbound (existing connections, such as a blast to them); name it, pick the LinkedIn account and choose email or connection outreach (he picks connect); max targets default shows 250, he thinks it is 199 without Sales Navigator and 299 with, and he uses 199; exclusions: previously targeted off, no profile photo on. [01:03:21, 01:03:50, 01:04:10, 01:04:31, 01:05:00] [hpp8e7NZsDY; Campaign setup, line 369]
+- claim (method): Jayden Leilua says: After creating the campaign, set Sales Navigator filters. His filters: founders and co-founders, staffing and recruiting, 1 to 10 employees, HQ in United States, English profile, and 'posted on LinkedIn' turned on, since inactive users are likely poor fits. Other filters: past company, company type, function, seniority, past title, years in company and role, geography, names, experience, groups, school, following your company, connections, past colleagues, shared experiences, job changes, plus workflows such as lead lists and saved leads. Preparing targets takes about 5 to 10 minutes; at 50% his list had about 960 leads. [01:05:13, 01:05:34, 01:05:44, 01:06:13, 01:06:25, 01:06:44, 01:07:13, 01:07:26, 01:07:46, 01:07:59] [hpp8e7NZsDY; Campaign setup, line 373]
+- claim (product): Jayden Leilua says: Free LinkedIn accounts get only five connection notes a month; notes need Premium. [01:08:39] [hpp8e7NZsDY; Sequence, line 382]
+- claim (method): Jayden Leilua says: Aimfox connection flows can be split tested; he uses connection flow A. Options are auto-translate to the prospect's language, view profile before connecting, and a connection note. He turns on reacting to a post two hours after the request, withdraws requests not accepted within seven days, and his example campaign sends connection requests only, no note. [01:08:23, 01:08:39, 01:09:09, 01:09:38, 01:10:07, 01:11:57] [hpp8e7NZsDY; Sequence, line 383]
+- claim (product): Jayden Leilua says: After acceptance, an Aimfox message sequence can follow; templates include re-engaging old leads and AI peer-to-peer questions, and voice notes are possible, he believes. [01:09:38, 01:10:07] [hpp8e7NZsDY; Sequence, line 386]
+- claim (product): Jayden Leilua says: Aimfox InMail templates use built-in ChatGPT, such as an event invite or a free lead magnet. Custom templates take a name, subject line, files, first name tags and an AI prompt, such as congratulating an achievement from their profile. [01:10:36, 01:11:06, 01:11:18, 01:11:47, 01:11:57] [hpp8e7NZsDY; Sequence, line 389]
+- claim (method): Jayden Leilua says: He usually turns off Sunday and sends from 9 a.m. to 7 p.m. in the prospect's time zone, with working hours as an option. Review the flow, then start; then you just reply to incoming leads and book them. [01:12:26, 01:12:56, 01:13:25, 01:13:44] [hpp8e7NZsDY; Schedule and launch, line 394]
+- claim (product): Jayden Leilua says: Aimfox costs about $50 a month per account, he believes, with a seven-day full trial he recommends. [01:13:44] [hpp8e7NZsDY; Schedule and launch, line 398]
+- claim (method): Tim Yakubson says: Then build LinkedIn sequences and fix what fails, in a repeating daily cycle. [00:13:25] [JV1rc3lbUZ4; Day to day, line 74]
+- claim (method): Michael Kyriakides says: An email found plus a solid observation tied to the offer gets email and LinkedIn; an email with only a fallback pain point gets email only; no email found (seen in the demo output) gets a LinkedIn message only. Signals cost credits, so the strong ones get more channels for return on spend. [14:20, 14:50, 20:20] [rAnJtbvq6xo; Channel routing, line 130]
+- claim (advice): Michael Kyriakides says: LinkedIn limits daily connections and messages before it throttles an account, so LinkedIn targets need the best copy the waterfall can produce. [15:09] [rAnJtbvq6xo; Channel routing, line 135]
+- example: The demo run produced about 18 personas. A contact with a good signal and an email gets a three-step email sequence and a two-step LinkedIn sequence. [20:05, 20:20] [rAnJtbvq6xo; The finished demo campaign, line 179]
+- example: Asked for 10 tier 1 profiles and a LinkedIn campaign idea for his own profile, the agent returned a shortlist of four tier 1 profiles, not 10. [05:21, 05:50] [KBOk_ePE9Fk; Step 6: campaign, line 84]
+- example: The campaign angle was that prospects need experienced execution to turn revenue targets into pipeline, not another strategy. [05:21, 05:50] [KBOk_ePE9Fk; Step 6: campaign, line 86]
+- claim (method): Alex Vacca says: Ask for a LinkedIn sequence with copy written from the template. The result has three steps: a connection request, a first message (copy shown on screen), and, with no reply, another message six days later from his LinkedIn profile. Then set the campaign settings and launch straight from Origami. [05:50, 06:19] [KBOk_ePE9Fk; Step 6: campaign, line 87]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Do not paste a generic "what we help companies do" message; build the outreach on a micro business case. [36:02] [CFchTAjnMSQ; LinkedIn and text, line 180]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Use voice messages and video messages in DMs. [36:28] [CFchTAjnMSQ; LinkedIn and text, line 181]
+- claim (method): Abhinav Goklani, Chris Bussing says: In Sales Navigator, filter for people active on LinkedIn who post regularly, engage only with their real content (not reposted AI slop), tell them in a DM what you liked and chat naturally for two or three touches, then say your company and ask whether the micro business case makes sense for them. [36:28, 36:57, 37:27] [CFchTAjnMSQ; LinkedIn and text, line 183]
 
 ## Managing AI agents
 
@@ -3212,6 +3308,54 @@ Items:
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 58]
 
+## Cold calling
+
+Sources: 5
+Also called: phone prospecting, dialers
+
+Links:
+- is shaped by: Account research. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
+- is a tool for: Reply handling. He calls repliers within five minutes using the number in their signature. [hpp8e7NZsDY; Part 7: replies, booking and objections, line 419]
+
+Items:
+- claim (product): Tim Yakubson says: Apollo's cold calling area has recently improved calling features. [01:56, 02:01] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 27]
+- claim (advice): Tim Yakubson says: Apollo phone numbers are found via settings, searching "calling", then Phone numbers; purchase a new number, choosing an area code such as +1, which costs credits, then set it as default with the three-dot menu. [28:10, 28:13, 28:17, 28:24, 28:28, 28:35] [9ZgJyU9OCx0; Part 6: cold calling, line 150]
+- claim (product): Tim Yakubson says: Clicking a prospect's number in Apollo prompts an international dialing add-on upsell; with the add-on, calls go out from Apollo on the connected number. [28:47, 28:52, 28:55, 28:59] [9ZgJyU9OCx0; Part 6: cold calling, line 153]
+- claim (advice): Tim Yakubson says: To call in Apollo, go to Engage, Calls, the call icon top right, then dial a number or a name. [29:06, 29:12, 29:16] [9ZgJyU9OCx0; Part 6: cold calling, line 155]
+- claim (product): Tim Yakubson says: Apollo's record call toggle gives an MP3 recording, and Apollo logs a call transcript automatically under the prospect. [29:18, 29:22, 29:26, 29:30] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 6: cold calling, line 156]
+- claim (product): Tim Yakubson says: Apollo recently released a power dialer and parallel dialer, not shown because his demo account would need upgrading. [29:34, 29:38, 29:44] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 6: cold calling, line 158]
+- claim (result): Nick Abraham says: Calling people known to have picked up cold calls before sharply raises connect rate. [26:28] [WJhUygkLl_0; Lead scoring from past replies, line 149]
+- example: An SDR voicemail announces a new email with a calendar link under the subject "purple monkey". Unusual voicemail scripts make SDRs sound more enthusiastic than the usual monotone. [56:50, 57:18, 57:29] [WJhUygkLl_0; Follow-up and show rate, line 240]
+- claim (explanation): Nick Abraham says: Show rates are often very low for meetings booked purely by cold call, and SDRs chasing dial targets may book people with little interest or no intent to attend. [57:58, 58:25] [WJhUygkLl_0; Follow-up and show rate, line 242]
+- claim (result): Nick Abraham says: Start a group chat with the prospect and the account executive, with a meme. Abraham says it gave a good lift in what he calls appointment set rate on pure cold-call bookings. [58:25] [WJhUygkLl_0; Follow-up and show rate, line 244]
+- claim (advice): Abhinav Goklani, Chris Bussing says: A good cold call is a conversation long enough to judge whether the person belongs on your calendar. Aim for conversations rather than rushing to book meetings. [03:17, 52:30] [CFchTAjnMSQ; Position, line 12]
+- claim (advice): Abhinav Goklani, Chris Bussing says: An SDR's or AE's one job is to source as many conversations as possible, because more talks bring more meetings. [52:30] [CFchTAjnMSQ; Position, line 14]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Psychology matters more than a perfect script. [12:50] [CFchTAjnMSQ; Position, line 17]
+- claim (result): Abhinav Goklani, Chris Bussing says: Cold calling, meaning a good phone conversation with a stranger, converts highly. [21:13] [CFchTAjnMSQ; Position, line 19]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Many reps apologise too much on the phone and feel they are disturbing the person. Starting apologetically hands the other side the leverage and makes closing harder. [01:26, 02:20, 02:48] [CFchTAjnMSQ; Mindset on calls, line 29]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Anxious, apologetic behaviour puts prospects off, as it would someone at a bar. [01:55] [CFchTAjnMSQ; Mindset on calls, line 30]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Do not act desperate or chase; stay unattached and willing to walk away. [11:58] [CFchTAjnMSQ; Mindset on calls, line 32]
+- claim (method): Abhinav Goklani, Chris Bussing says: Cold call opener: give your name and company, say you are looking for whoever owns decisions on a high-level area (example: project management strategy), specify someone beyond the IT team or you get sent into IT and lost, then stop talking and wait for the reply. Asking for the right person lowers pressure, since the listener does not think you are trying to book them. [22:32, 23:00, 23:31, 24:01] [CFchTAjnMSQ; Cold call opener, line 41]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Goklani's opener, asking for the right person, is as non-threatening as a lost person in New York asking directions. [23:31] [CFchTAjnMSQ; Cold call opener, line 46]
+- claim (result): Abhinav Goklani, Chris Bussing says: The ask-for-the-owner cold call opener was first created by Justin Michael (name not checked). Goklani has tested it over 2024, 2025 and 2026 and says it still works. [22:32] [CFchTAjnMSQ; Cold call opener, line 48]
+- claim (method): Abhinav Goklani, Chris Bussing says: Silence is Goklani's best friend on calls. [24:01] [CFchTAjnMSQ; Cold call opener, line 50]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Stay quiet after a hard question; Bussing's Oracle mentor Gerald told him to live in the awkward silence (name not checked). [24:01] [CFchTAjnMSQ; Cold call opener, line 51]
+- claim (result): Abhinav Goklani, Chris Bussing says: A long, good conversation teaches you about the company and whether there is an opportunity. Goklani says he booked about half of those who talked with him for more than five minutes. [19:48] [CFchTAjnMSQ; Qualifying out and scoping, line 78]
+- claim (advice): Abhinav Goklani, Chris Bussing says: When asking for a meeting, ask for their timeline over the next few weeks instead of proposing a fixed slot such as Wednesday at 9 a.m. [11:28] [CFchTAjnMSQ; Asking for the meeting, line 118]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask for 15 to 30 minutes: book 30 and say they can leave after 15 if they see no value. [11:28, 12:22] [CFchTAjnMSQ; Asking for the meeting, line 119]
+- claim (advice): Abhinav Goklani, Chris Bussing says: You only need enough curiosity to get the meeting; the real selling happens in the full conversation. [31:30] [CFchTAjnMSQ; Asking for the meeting, line 121]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Use Goklani's meeting-ask wording exactly, or change the words and keep the intent and psychology. [12:50] [CFchTAjnMSQ; Asking for the meeting, line 123]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Use AI as a hook: ask what their AI strategy is (Goklani's construction version says under 2.4% of the industry has adopted AI) and mention that your company just acquired an agentic, autonomous AI company that removes much monotonous work. [30:03] [CFchTAjnMSQ; AI as a hook, line 148]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A new product in a buzzword area creates curiosity and lets you offer something useful even with no deal. [31:00] [CFchTAjnMSQ; AI as a hook, line 153]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Some people say little on the phone and open up on a Zoom call. [32:10] [CFchTAjnMSQ; People who are not in charge, line 159]
+- claim (method): Abhinav Goklani, Chris Bussing says: Voicemail: keep it short and crisp, under 15 to 20 seconds; give your name, company and phone number; name their project and estimate a gain, such as a 5% improvement and what it is worth; repeat your name, company and number at the end. [33:10, 33:39] [CFchTAjnMSQ; Voicemail, line 162]
+- claim (result): Abhinav Goklani, Chris Bussing says: Stating your number in a voicemail gets callbacks; Bussing had one on a Google Cloud deal. [34:39] [CFchTAjnMSQ; Voicemail, line 172]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Saying in a voicemail that you will follow up may prompt the prospect to talk, if only to make it stop. [35:08, 35:36] [CFchTAjnMSQ; Voicemail, line 174]
+- claim (advice): Abhinav Goklani, Chris Bussing says: A voicemail should show clear business value, acumen and relevance. [35:36] [CFchTAjnMSQ; Voicemail, line 175]
+- example: One COO changes his voicemail greeting daily so callers know he listens to every message. [41:59, 42:29] [CFchTAjnMSQ; Cold email and channel choice, line 197]
+- example: An SVP of sales at Outreach said voicemail is the new email; she almost never answers cold calls but always listens to voicemail. [42:29] [CFchTAjnMSQ; Cold email and channel choice, line 198]
+- claim (method): Abhinav Goklani, Chris Bussing says: For broad platforms, Bussing booked meetings by citing resources such as the NetSuite acquisition and asking for 30 minutes to find out together whether there is a fit. [49:33] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 227]
+
 ## Cold email versus cold calling and ads
 
 Sources: 5
@@ -3273,29 +3417,6 @@ Items:
 - claim (advice): Hoani Taylor says: He has not seen texting unverified lists cause problems, but if many failures start causing issues, verification may be worth adding. [07:07, 07:37] [HTAf1pWvUcY; Cleaning the data, line 89]
 - claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Sales data decays as people change jobs, companies rename, emails fail and databases disagree. [08:33] [xJBMTwArrWg; Waterfall enrichment, line 115]
 
-## Follow-up strategy
-
-Sources: 5
-Also called: follow-up count, number of follow-ups, sequence length, two touch rule
-
-Links:
-- shapes: Cold email deliverability. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
-
-Items:
-- claim (advice): Austin Schneider says: Two touch rule: send one first email, one follow-up, then move on. [09:10] [h8u840Wm-BI; Pillar 3: the two touch rule, line 129]
-- claim (result): Austin Schneider says: He calls himself data driven in answering the usual many-follow-ups advice: the first follow-up matters most and lifts replies by 49 (unit not stated, likely percent), a third email now gets 20 fewer responses (unit not stated) against a 9 percent lift in 2023, and response rates fall 55 percent by the fourth follow-up. [09:10, 09:35] [h8u840Wm-BI; Pillar 3: the two touch rule, line 130]
-- claim (explanation): Austin Schneider says: The old seven-step sequence now hurts senders: more follow-up emails teach spam filters you are a bulk sender, hurting deliverability and setup, and long sequences leave you with a poor view of your email service and providers. [09:35, 09:55] [h8u840Wm-BI; Pillar 3: the two touch rule, line 134]
-- claim (explanation): Austin Schneider says: No reply after email two or three means the prospect is not interested. [09:55, 10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 137]
-- claim (explanation): Austin Schneider says: The first email creates interest; the follow-up only bumps it. [10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 138]
-- claim (advice): Austin Schneider says: Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32] [h8u840Wm-BI; Pillar 3: the two touch rule, line 139]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 139]
-- claim (advice): Michael Kyriakides says: Do not send "following up" or "checking in" emails, which waste words. Emails 2 and 3 each bring a new angle or observation and still offer value. [17:14, 17:44] [rAnJtbvq6xo; Step 9: write the copy, line 153]
-- claim (advice): Michael Kyriakides says: Do not ask for a call in email 1, and he also tries to keep the ask out of email 2. A direct 20-minute call ask belongs in email 3 or 4. [17:44, 17:56] [rAnJtbvq6xo; Step 9: write the copy, line 155]
-- claim (advice): Richard Illingworth says: Follow up without annoying people. Hormozi's book says to contact each lead several times in several ways, which raises the chance of reaching them. [03:12] [JNs9AKrjT28; Follow-ups, line 59]
-- claim (advice): Richard Illingworth says: Each follow-up must add something new, such as a case study, a resource or new social proof. A bare "bumping this up" is the fastest way to be ignored. [03:12] [JNs9AKrjT28; Follow-ups, line 61]
-- claim (method): Nick Abraham says: Leadbird uses 2-email sequences because its data showed all the positive replies coming on email one, leaving little reason for steps three and four. A fourth email in a thread annoys an uninterested reader, and shorter sequences free sending capacity for new contacts. [00:27, 55:24, 55:52] [WJhUygkLl_0; Sequence length, line 185]
-
 ## Is cold email dead
 
 Sources: 5
@@ -3320,64 +3441,6 @@ Items:
 - claim (opinion): Nick Abraham says: With good deliverability cold email still scales, though a lead may take more emails than a year earlier. [02:20] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 14]
 - claim (opinion): Nick Abraham says: Getting campaigns working takes more effort than when Abraham started. [03:41] [WJhUygkLl_0; Position, line 17]
 - claim (prediction): Nick Abraham says: Cold email is still a healthy channel, with much more to come and a good future. [03:13] Sells: Leadbird (own-offer). [WJhUygkLl_0; Position, line 18]
-
-## LinkedIn outreach
-
-Sources: 5
-Also called: LinkedIn connection requests, LinkedIn limits
-
-Links:
-- is shaped by: Account scoring. Each lead tier gets its own workflow, and tier 1 may include LinkedIn among several channels. [KBOk_ePE9Fk; Step 7: work each tier differently, line 98]
-- is shaped by: Buying signals. Only contacts with strong signals get LinkedIn as well as email. [rAnJtbvq6xo; Channel routing, line 134]
-- link not explained: Email sequencers. [DoPx2vGYkoA]
-- is done with: Sales intelligence platforms. Sales Navigator is built into Aimfox for finding LinkedIn targets. [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
-- link not explained: Workflow automation. [hpp8e7NZsDY]
-
-Items:
-- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: One LinkedIn profile is limited to about 10 to 20 connection requests a day; the workaround is to scale out across several profiles. [00:04:55] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 77]
-- claim (opinion): Jayden Leilua says: Manual LinkedIn connection requests and copied DMs no longer work in 2026. [01:00:27] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 348]
-- claim (opinion): Jayden Leilua says: Few people know the automated LinkedIn tool yet, so the lane is wide open. [01:00:27] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 349]
-- claim (result): Jayden Leilua says: LinkedIn has brought hundreds of meetings for their agency. [01:00:27, 01:00:57] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 350]
-- claim (opinion): Jayden Leilua says: B2B sellers not using LinkedIn leave thousands of dollars behind. [01:00:57] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 351]
-- tool: Aimfox has Sales Navigator built in, so there is no copying URLs between tools. Lead sources: LinkedIn search, event attendees, a CSV of LinkedIn profiles, post engagers, group members, Sales Navigator, and sequencer imports such as Smartlead. [01:00:57, 01:01:26] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
-- claim (advice): Jayden Leilua says: Add the LinkedIn account to Aimfox through the Chrome extension (existing LinkedIn session, cookies) or email and password, both of which he calls safe; then select location and connect. [01:01:56, 01:02:25] [hpp8e7NZsDY; Account setup, line 356]
-- claim (advice): Jayden Leilua says: In Aimfox account settings, set weekly interaction limits and turn on warm-up for a new account. His weekly limits are 200 connection requests, 150 messages and 150 InMails; adjust them to how warmed up the account already is. [01:02:25, 01:02:54] [hpp8e7NZsDY; Account setup, line 358]
-- claim (advice): Jayden Leilua says: Create an Aimfox campaign under Campaigns: choose outbound (2nd and 3rd degree) or inbound (existing connections, such as a blast to them); name it, pick the LinkedIn account and choose email or connection outreach (he picks connect); max targets default shows 250, he thinks it is 199 without Sales Navigator and 299 with, and he uses 199; exclusions: previously targeted off, no profile photo on. [01:03:21, 01:03:50, 01:04:10, 01:04:31, 01:05:00] [hpp8e7NZsDY; Campaign setup, line 369]
-- claim (method): Jayden Leilua says: After creating the campaign, set Sales Navigator filters. His filters: founders and co-founders, staffing and recruiting, 1 to 10 employees, HQ in United States, English profile, and 'posted on LinkedIn' turned on, since inactive users are likely poor fits. Other filters: past company, company type, function, seniority, past title, years in company and role, geography, names, experience, groups, school, following your company, connections, past colleagues, shared experiences, job changes, plus workflows such as lead lists and saved leads. Preparing targets takes about 5 to 10 minutes; at 50% his list had about 960 leads. [01:05:13, 01:05:34, 01:05:44, 01:06:13, 01:06:25, 01:06:44, 01:07:13, 01:07:26, 01:07:46, 01:07:59] [hpp8e7NZsDY; Campaign setup, line 373]
-- claim (product): Jayden Leilua says: Free LinkedIn accounts get only five connection notes a month; notes need Premium. [01:08:39] [hpp8e7NZsDY; Sequence, line 382]
-- claim (method): Jayden Leilua says: Aimfox connection flows can be split tested; he uses connection flow A. Options are auto-translate to the prospect's language, view profile before connecting, and a connection note. He turns on reacting to a post two hours after the request, withdraws requests not accepted within seven days, and his example campaign sends connection requests only, no note. [01:08:23, 01:08:39, 01:09:09, 01:09:38, 01:10:07, 01:11:57] [hpp8e7NZsDY; Sequence, line 383]
-- claim (product): Jayden Leilua says: After acceptance, an Aimfox message sequence can follow; templates include re-engaging old leads and AI peer-to-peer questions, and voice notes are possible, he believes. [01:09:38, 01:10:07] [hpp8e7NZsDY; Sequence, line 386]
-- claim (product): Jayden Leilua says: Aimfox InMail templates use built-in ChatGPT, such as an event invite or a free lead magnet. Custom templates take a name, subject line, files, first name tags and an AI prompt, such as congratulating an achievement from their profile. [01:10:36, 01:11:06, 01:11:18, 01:11:47, 01:11:57] [hpp8e7NZsDY; Sequence, line 389]
-- claim (method): Jayden Leilua says: He usually turns off Sunday and sends from 9 a.m. to 7 p.m. in the prospect's time zone, with working hours as an option. Review the flow, then start; then you just reply to incoming leads and book them. [01:12:26, 01:12:56, 01:13:25, 01:13:44] [hpp8e7NZsDY; Schedule and launch, line 394]
-- claim (product): Jayden Leilua says: Aimfox costs about $50 a month per account, he believes, with a seven-day full trial he recommends. [01:13:44] [hpp8e7NZsDY; Schedule and launch, line 398]
-- claim (method): Tim Yakubson says: Then build LinkedIn sequences and fix what fails, in a repeating daily cycle. [00:13:25] [JV1rc3lbUZ4; Day to day, line 74]
-- claim (method): Michael Kyriakides says: An email found plus a solid observation tied to the offer gets email and LinkedIn; an email with only a fallback pain point gets email only; no email found (seen in the demo output) gets a LinkedIn message only. Signals cost credits, so the strong ones get more channels for return on spend. [14:20, 14:50, 20:20] [rAnJtbvq6xo; Channel routing, line 130]
-- claim (advice): Michael Kyriakides says: LinkedIn limits daily connections and messages before it throttles an account, so LinkedIn targets need the best copy the waterfall can produce. [15:09] [rAnJtbvq6xo; Channel routing, line 135]
-- example: The demo run produced about 18 personas. A contact with a good signal and an email gets a three-step email sequence and a two-step LinkedIn sequence. [20:05, 20:20] [rAnJtbvq6xo; The finished demo campaign, line 179]
-- example: Asked for 10 tier 1 profiles and a LinkedIn campaign idea for his own profile, the agent returned a shortlist of four tier 1 profiles, not 10. [05:21, 05:50] [KBOk_ePE9Fk; Step 6: campaign, line 84]
-- example: The campaign angle was that prospects need experienced execution to turn revenue targets into pipeline, not another strategy. [05:21, 05:50] [KBOk_ePE9Fk; Step 6: campaign, line 86]
-- claim (method): Alex Vacca says: Ask for a LinkedIn sequence with copy written from the template. The result has three steps: a connection request, a first message (copy shown on screen), and, with no reply, another message six days later from his LinkedIn profile. Then set the campaign settings and launch straight from Origami. [05:50, 06:19] [KBOk_ePE9Fk; Step 6: campaign, line 87]
-
-## Cold calling
-
-Sources: 4
-Also called: phone prospecting, dialers
-
-Links:
-- is shaped by: Account research. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
-- is a tool for: Reply handling. He calls repliers within five minutes using the number in their signature. [hpp8e7NZsDY; Part 7: replies, booking and objections, line 419]
-
-Items:
-- claim (product): Tim Yakubson says: Apollo's cold calling area has recently improved calling features. [01:56, 02:01] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 27]
-- claim (advice): Tim Yakubson says: Apollo phone numbers are found via settings, searching "calling", then Phone numbers; purchase a new number, choosing an area code such as +1, which costs credits, then set it as default with the three-dot menu. [28:10, 28:13, 28:17, 28:24, 28:28, 28:35] [9ZgJyU9OCx0; Part 6: cold calling, line 150]
-- claim (product): Tim Yakubson says: Clicking a prospect's number in Apollo prompts an international dialing add-on upsell; with the add-on, calls go out from Apollo on the connected number. [28:47, 28:52, 28:55, 28:59] [9ZgJyU9OCx0; Part 6: cold calling, line 153]
-- claim (advice): Tim Yakubson says: To call in Apollo, go to Engage, Calls, the call icon top right, then dial a number or a name. [29:06, 29:12, 29:16] [9ZgJyU9OCx0; Part 6: cold calling, line 155]
-- claim (product): Tim Yakubson says: Apollo's record call toggle gives an MP3 recording, and Apollo logs a call transcript automatically under the prospect. [29:18, 29:22, 29:26, 29:30] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 6: cold calling, line 156]
-- claim (product): Tim Yakubson says: Apollo recently released a power dialer and parallel dialer, not shown because his demo account would need upgrading. [29:34, 29:38, 29:44] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 6: cold calling, line 158]
-- claim (result): Nick Abraham says: Calling people known to have picked up cold calls before sharply raises connect rate. [26:28] [WJhUygkLl_0; Lead scoring from past replies, line 149]
-- example: An SDR voicemail announces a new email with a calendar link under the subject "purple monkey". Unusual voicemail scripts make SDRs sound more enthusiastic than the usual monotone. [56:50, 57:18, 57:29] [WJhUygkLl_0; Follow-up and show rate, line 240]
-- claim (explanation): Nick Abraham says: Show rates are often very low for meetings booked purely by cold call, and SDRs chasing dial targets may book people with little interest or no intent to attend. [57:58, 58:25] [WJhUygkLl_0; Follow-up and show rate, line 242]
-- claim (result): Nick Abraham says: Start a group chat with the prospect and the account executive, with a meme. Abraham says it gave a good lift in what he calls appointment set rate on pure cold-call bookings. [58:25] [WJhUygkLl_0; Follow-up and show rate, line 244]
 
 ## CRM and pipeline management
 
@@ -3515,6 +3578,30 @@ Items:
 - claim (advice): Alex Lindahl and Everett (Clay) says: GTM engineers can codify how the best reps work and deploy it to everyone, raising the whole team's floor. [34:26] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay API vs Clay MCP, line 164]
 - claim (opinion): Alex Lindahl and Everett (Clay) says: Skills that call Clay and other tools suit distribution to a sales team through Codex, ChatGPT or Claude. [26:32] Sells: Clay (own-offer). [jZR8ctZu8RI; Side topics, line 196]
 
+## Account management
+
+Sources: 3
+Also called: customer success, account plans, existing customer accounts, land and expand
+
+Links:
+- link not explained: Sales call support. [DtiKujg-gfc]
+
+Items:
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista has one Customer expert bot per strategic customer for a weekly account routine, Slack listening and usage tracking. Every Monday morning it reviews videos, blog posts and leadership for each strategic customer, it listens to shared customer Slack channels and logs feature requests, and it monitors customer usage, such as CLI users, and next steps [00:14:04, 00:14:08, 00:14:12, 00:14:18, 00:14:25, 00:14:30, 00:14:34, 00:15:15, 00:15:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 84]
+- example: After researching a customer video, the bot drafts an email on three points the CTO raised and puts it in Gmail drafts [00:06:05, 00:06:15, 00:06:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 70]
+- example: When the changelog ships a requested feature, the bot drafts outreach, as with Candle Wick Labs who asked a month or two before [00:14:39, 00:14:43, 00:14:49] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 86]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot can track Linear tickets and say when a customer's flagged bugs are fixed [00:15:04, 00:15:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 87]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The account plan in Notion updates itself after every call and can be changed through the bot, and Krista never edits it by hand; it holds stakeholders, agendas, usage, open Slack questions, risks and meeting logs [00:16:37, 00:16:40, 00:16:44, 00:17:01, 00:17:06, 00:17:09, 00:17:14, 00:17:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 89]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista shares the account plan internally, for example to prep a leader meeting the customer's CEO [00:17:26, 00:17:30] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 92]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His agents answer support tickets at 2 a.m. while he sleeps. [00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 90]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His agent sends check-in emails to users doing well, very well or poorly. [00:13:50] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 121]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Do not try to sell the whole company at once: win the few people with a real problem, get the struggling unit or division in quickly, then grow slowly so they stay five to seven years. [06:00, 07:16, 07:45] [CFchTAjnMSQ; Land small, then expand, line 88]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: New-business reps who overpromise to raise ACV (annual contract value) produce near-certain churn. [07:16] [CFchTAjnMSQ; Land small, then expand, line 89]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: New-business and existing-customer teams often do not talk directly, except where a strategic AE handles both. [07:45] [CFchTAjnMSQ; Land small, then expand, line 91]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: One team's pain may not be shared by their colleagues elsewhere in the company. [07:45] [CFchTAjnMSQ; Land small, then expand, line 92]
+- example: As a new Oracle AE, Bussing pitched broad transformation too soon, then learned to land one workload and expand. [06:26, 06:48] [CFchTAjnMSQ; Land small, then expand, line 93]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Databricks reps can win a first workload alongside Snowflake and expand from there. [29:06] [CFchTAjnMSQ; Objections, line 145]
+
 ## Growing a software company
 
 Sources: 3
@@ -3615,6 +3702,26 @@ Items:
 - claim (opinion): Guillaume Jacquet and Matthew Volm says: The alternative to leading the AI work is being handed urgent tasks with no agenda of your own. [36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 181]
 - claim (opinion): Guillaume Jacquet and Matthew Volm says: Sticking with the status quo is how you end up on the chopping block, and there is plenty of unfinished strategic work to take on. [37:22, 37:48] [-dwof7n7ELE; The trap and the cost of waiting, line 183]
 - claim (advice): Alex Lindahl and Everett (Clay) says: RevOps could build observability apps across Clay tables and workflows. [19:22, 19:46] Sells: Clay (own-offer). [jZR8ctZu8RI; Ideas to extend the app, line 175]
+
+## Sales team management
+
+Sources: 3
+Also called: SDR management, rep performance, rep evaluation, sales soft skills
+
+Links:
+- is done with: Managing AI agents. Agents can take over managers' data work, call review and deal review. [-dwof7n7ELE; Results to show, line 168]
+- is shaped by: Outbound metrics. Without the metrics, rep judgments become guesses such as a PIP. [F1U-YNM3zoA; Converting: soft skills, line 191]
+
+Items:
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure reps against each other, including rep soft skills, only after the four upstream C's and upstream KPIs are fixed and equal across reps, and ICP and territory are uniform. [00:50:25, 00:50:27, 00:50:46, 00:50:55, 00:50:57] [F1U-YNM3zoA; Position, line 16]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The converting C covers rep soft skills such as objection handling. [00:50:06, 00:50:18] [F1U-YNM3zoA; Converting: soft skills, line 187]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Do not judge an SDR on top-line meetings booked without checking ICP, territory, data source and export flow. [00:50:59, 00:51:12, 00:51:16, 00:51:21] [F1U-YNM3zoA; Converting: soft skills, line 189]
+- claim (result): Guillaume Jacquet and Matthew Volm says: The SaaS benchmark for quota to OTE is 4 to 5 times, so a rep paid 200 thousand should book 800 thousand to 1 million. [31:53, 32:17] [-dwof7n7ELE; Results to show, line 159]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: The ratio of managers to individual contributors is usually 1 to 5 for reps or SDRs, and agents can make it 1 to 10 by taking over managers' data work, call review, playbook checks, alerts and deal review. A wider ratio lets a company scale with fewer managers and more contributors. [33:24, 33:54, 33:56] [-dwof7n7ELE; Results to show, line 160]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: Reps spend much of their time on account research. In the best case a rep's bookings reach 2 million as selling time rises from 30% to as much as 95%, and RevOps people who can show this metric moving become heroes. [32:17, 33:01] [-dwof7n7ELE; Results to show, line 164]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: An assistant that coaches the rep can also raise win rate. [33:01] [-dwof7n7ELE; Results to show, line 166]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Keeping deals without the budget signer out of your forecast spares you hard questions later. [10:33] [CFchTAjnMSQ; Qualifying out and scoping, line 83]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Forecasting deals that do not close costs you internal trust and reputation; Bussing has seen reps earn $800K at Databricks and be fired the next year for repeatedly missing forecast. [10:33, 11:01] [CFchTAjnMSQ; Qualifying out and scoping, line 84]
 
 ## Video in outreach
 
@@ -3732,24 +3839,6 @@ Items:
 - tool: Higgsfield AI covers basic design up to long videos to send prospects; he thinks it reached about $700 million ARR in about eight months. [01:00:05] [3jIhI-joTMc; 10. ABM asset generation, line 348]
 - claim (advice): Patrick Spychalski says: Make a separate skill for each asset type (images, slide decks, GIFs) and roll them out as a plugin, alone or inside a wider sales plugin, which is the recommended option. The agency also uses it to make client tutorials with GIFs and images. [01:00:32, 01:00:59] [3jIhI-joTMc; 10. ABM asset generation, line 350]
 
-## Account management
-
-Sources: 2
-Also called: customer success, account plans, existing customer accounts
-
-Links:
-- link not explained: Sales call support. [DtiKujg-gfc]
-
-Items:
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista has one Customer expert bot per strategic customer for a weekly account routine, Slack listening and usage tracking. Every Monday morning it reviews videos, blog posts and leadership for each strategic customer, it listens to shared customer Slack channels and logs feature requests, and it monitors customer usage, such as CLI users, and next steps [00:14:04, 00:14:08, 00:14:12, 00:14:18, 00:14:25, 00:14:30, 00:14:34, 00:15:15, 00:15:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 84]
-- example: After researching a customer video, the bot drafts an email on three points the CTO raised and puts it in Gmail drafts [00:06:05, 00:06:15, 00:06:21] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 70]
-- example: When the changelog ships a requested feature, the bot drafts outreach, as with Candle Wick Labs who asked a month or two before [00:14:39, 00:14:43, 00:14:49] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 86]
-- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot can track Linear tickets and say when a customer's flagged bugs are fixed [00:15:04, 00:15:10] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 87]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The account plan in Notion updates itself after every call and can be changed through the bot, and Krista never edits it by hand; it holds stakeholders, agendas, usage, open Slack questions, risks and meeting logs [00:16:37, 00:16:40, 00:16:44, 00:17:01, 00:17:06, 00:17:09, 00:17:14, 00:17:18] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 89]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista shares the account plan internally, for example to prep a leader meeting the customer's CEO [00:17:26, 00:17:30] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 92]
-- claim (method): Mike Molinet (guest), Sophie (host) says: His agents answer support tickets at 2 a.m. while he sleeps. [00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 90]
-- claim (method): Mike Molinet (guest), Sophie (host) says: His agent sends check-in emails to users doing well, very well or poorly. [00:13:50] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 121]
-
 ## Campaign briefs
 
 Sources: 2
@@ -3769,6 +3858,30 @@ Items:
 - claim (advice): Michael Kyriakides says: The brief should state who not to target as well as the ideal customer. Real client briefs set out fit and non-fit in more detail than the demo. [10:11] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 37]
 - claim (method): Hlib Storchak says: When a new client signs, a deep research agent researches their industry, competitors and more, and creates and sends onboarding forms. He estimates this happens within 15 minutes of the company signing up to Slack. [03:29, 03:56] [i_c2163FBtU; Deep research agent, line 37]
 
+## Closed-lost reactivation
+
+Sources: 2
+Also called: closed-lost campaigns, wake the dead, win-back
+
+Links:
+- link not explained: Account scoring. [J4snZzT7HzY]
+- link not explained: Offer creation. [J4snZzT7HzY]
+- is shaped by: Positioning and differentiation. Loss reasons let Recurly reframe the offer for closed-lost buyers instead of teaching a new market. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 115]
+
+Items:
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: After two strong quarters, Recurly is widening the target list of its closed-lost play, giving sales more attempts at large brands. [00:35:55, 00:36:25] [J4snZzT7HzY; Next steps named, line 24]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Recurly targeted 200 closed-lost opportunities from the last two years that had evaluated the full platform and seen pricing or a demo. All CRM accounts were already tiered; she narrowed to closed-lost subscription management deals, then filtered further by firmographics, excluding Shopify merchants because the offer would not fit them. [00:27:51, 00:29:31, 00:35:27, 00:35:55] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 110]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The loss reasons were not the product: CTOs ruled out touching core billing, others lacked budget or needed board approval, and some only had a payments problem. They rejected a full rip-and-replace migration, not Recurly. [00:27:51, 00:28:21, 00:28:39] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 111]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Closed-lost accounts were chosen because buyers already knew Recurly and felt the pain, and loss reasons from sales allowed reframing instead of teaching a new market. [00:29:05] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 115]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: In the first two quarters the closed-lost play brought 20 new opportunities, from accounts both previously contacted and never contacted, and about $3.3M in total pipeline. [00:34:15] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 143]
+- example: Goklani summarised a quarter-old demo from Gong on a dead opportunity, sent the three problems back and asked if they remained, with no meeting ask. The contact said the problem remained and offered his director of projects, which sourced a $150,000 opportunity. [44:19, 44:48] [CFchTAjnMSQ; Follow-up, line 214]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: 80% of results come from 20% of the effort. [21:13, 52:56] [CFchTAjnMSQ; Pareto prospecting (who to call first), line 234]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Go first to past intent, especially closed-lost opportunities: as a new rep, work all closed-lost accounts first to map your territory and find who is closest to revenue. [51:31, 52:01] [CFchTAjnMSQ; Pareto prospecting (who to call first), line 235]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: People who have the problem are desperate to solve it anyway. [52:56] [CFchTAjnMSQ; Pareto prospecting (who to call first), line 236]
+- claim (method): Abhinav Goklani, Chris Bussing says: On closed-lost accounts, identify the people in past messages, run a further "layer three" search for who replies to email and who answers the phone, contact each on the channel they respond to most, and if that gets nothing, combine channels. [52:01, 52:30] [CFchTAjnMSQ; Pareto prospecting (who to call first), line 239]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Find closed-lost records in the CRM and learn what they were trying to solve and who the key people were; these prospects know you and probably still have the problem. [53:18] [CFchTAjnMSQ; Pareto prospecting (who to call first), line 244]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Balance closed-lost targeting with sheer volume of conversations. [53:46] [CFchTAjnMSQ; Pareto prospecting (who to call first), line 246]
+
 ## Cold email workload
 
 Sources: 2
@@ -3787,6 +3900,36 @@ Items:
 - claim (opinion): Austin Schneider says: He found the email infrastructure setup process daunting at first and once hired a team to do it because it took so long. [03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 56]
 - claim (product): Austin Schneider says: He says Instantly's done-for-you setup saves him a lot of time and hassle. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 71]
 - claim (product): Austin Schneider says: He frames AI writing as avoiding writing 25 personal emails by hand. [07:37, 08:18] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 112]
+
+## Cold SMS outreach
+
+Sources: 2
+Also called: SMS outbound, cold texting, text message outreach
+
+Links:
+- is set against: Cold email deliverability. Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked. [HTAf1pWvUcY; Phone number data, line 72]
+- is shaped by: List building. Reply rate depends mostly on list quality and the offer. [HTAf1pWvUcY; Results to expect, line 38]
+- is shaped by: Offer creation. Reply rate depends mostly on list quality and the offer. [HTAf1pWvUcY; Results to expect, line 38]
+- is shaped by: Outreach legal rules. Possible legal risk must be investigated before starting cold SMS. [HTAf1pWvUcY; Key learnings, line 122]
+
+Items:
+- claim (opinion): Hoani Taylor says: Cold SMS is among the most underused B2B outreach channels. [00:00] [HTAf1pWvUcY; Position, line 11]
+- claim (opinion): Hoani Taylor says: Common failures with cold SMS are not using the channel at all, using it the wrong way, running into technical trouble, getting accounts blocked or banned, and getting too few replies. [00:00] [HTAf1pWvUcY; Position, line 12]
+- claim (method): Hoani Taylor says: The aim of his cold SMS method is the simplest way to get hundreds or thousands of leads. [00:00] [HTAf1pWvUcY; Position, line 17]
+- claim (result): Hoani Taylor says: Over three weeks through Sendivo he sent almost 200,000 messages with about 48.7% delivered, an "update rate" (likely opt-out rate, not checked) of about 0.13% that he calls healthy, and a 2.12% response rate that he says seems low. Delivery is low because the numbers come from Google Maps and many are landlines, which fail. [00:52, 05:10] [HTAf1pWvUcY; Results to expect, line 28]
+- claim (result): Hoani Taylor says: A typical cold SMS reply rate is 4 to 10% of delivered messages, based on his experience and talks with others in the field. [01:22] [HTAf1pWvUcY; Results to expect, line 37]
+- claim (explanation): Hoani Taylor says: Cold SMS reply rate depends mostly on list quality and the offer. A good list means numbers whose owners actually use text messages, and a list full of people who text should keep you near the 10% end. [01:22, 01:53] [HTAf1pWvUcY; Results to expect, line 38]
+- claim (method): Hoani Taylor says: For B2B, he has texted business owners when he believes there is something valuable for them. [01:53] [HTAf1pWvUcY; Who it is for, line 44]
+- example: B2C pattern: get data, text people about services such as roofing, pool cleaning or tree trimming, then sell the leads to companies. For example, text every number in an area code offering a free tree-trimming quote and sell the leads to tree companies. [02:22, 02:43] [HTAf1pWvUcY; Who it is for, line 47]
+- claim (advice): Hoani Taylor says: He has never done B2C outreach but knows others who do it through Sendivo, and suggests asking Sendivo to connect you with someone who does. [01:53, 02:22, 02:43] Sells: Sendivo (partner). [HTAf1pWvUcY; Who it is for, line 45]
+- claim (advice): Hoani Taylor says: Do not try to sell in the text; aim to start a conversation. Cold SMS is probably the lowest-trust form of cold outbound, and prospects are very unlikely to buy from a cold sender without a call. [03:13, 09:03] [HTAf1pWvUcY; Offers, line 54]
+- claim (opinion): Hoani Taylor says: An advantage of SMS is that moving from a text to a phone call is very easy, by asking whether you may ring them. [03:13, 03:42] [HTAf1pWvUcY; Offers, line 57]
+- claim (explanation): Hoani Taylor says: Notifications make a text far more likely than an email to be read on arrival. [03:42] [HTAf1pWvUcY; Offers, line 58]
+- claim (product): Hoani Taylor says: He paid Sendivo to set up the phone numbers, the companies they sit under, the carriers and the campaigns, and did no setup work himself. Standard setup took about a week and cost about $7; fast-tracked setup, which he thinks is overnight, costs a couple of hundred dollars. [07:37, 08:04] Sells: Sendivo (partner). [HTAf1pWvUcY; Account setup, line 94]
+- claim (opinion): Hoani Taylor says: Cold SMS is far easier to set up and run than cold email, which he calls the massive upside. It is also much cheaper and gets far more leads, more easily. [10:52] [HTAf1pWvUcY; Key learnings, line 119]
+- claim (advice): Hoani Taylor says: Talk to Sendivo, judge whether it suits you and weigh your own risk tolerance. [11:19] Sells: Sendivo (partner). [HTAf1pWvUcY; Key learnings, line 123]
+- claim (advice): Hoani Taylor says: He suggests asking Jimmy or TJ (names not checked) your technical and legal questions about cold SMS, and calls them very knowledgeable on the subject. [08:33] [HTAf1pWvUcY; Side topics, line 128]
+- claim (method): Abhinav Goklani, Chris Bussing says: Goklani also texts prospects, because his ICP (ideal customer profile) lives on their phones. [36:02] [CFchTAjnMSQ; LinkedIn and text, line 179]
 
 ## Company context for agents
 
@@ -3939,6 +4082,37 @@ Items:
 - claim (method): Hlib Storchak says: To set up the client reporting integrations, give Claude Code the API key, let it work out the rest (it reads API documentation in seconds and integrations are built by connecting API keys), then pick a dashboard format. [04:54, 05:21, 06:12] [i_c2163FBtU; Client reporting dashboard, line 55]
 - claim (method): Hlib Storchak says: Each client has a dashboard that pulls all campaigns and results from Salesforge, the sending tool, and gets a detailed report each Friday, for example at 2 pm CT, covering the past week's launched campaigns and results. He values this reporting layer because clients can easily see what is happening. [05:21, 05:46, 06:12] Sells: Salesforge (partner). [i_c2163FBtU; Client reporting dashboard, line 57]
 
+## Relationship selling
+
+Sources: 2
+Also called: rapport building, referral programs, warm introductions
+
+Links:
+- link not explained: Account-based marketing. [J4snZzT7HzY]
+- link not explained: Sales and marketing alignment. [J4snZzT7HzY]
+
+Items:
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Run one-to-one ABM, not one-to-many programmatic, by starting without a plan and building it as the relationship develops; let tactics evolve with the relationship and let the person lead. [00:07:16, 00:24:20] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 69]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He set up an employee referral program for leads at Amsive, with bonuses of up to $10,000; a few people have earned it. [00:19:41] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 80]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Leading by example, he built his own LinkedIn list and asked a former colleague, now head of HR at the target, to introduce him to the head of marketing; that intro started what became a 12-month program. [00:19:41, 00:20:10] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 81]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He found a personal connection on the first call: the contact was a new dad, up for promotion, shared mutual contacts in their city, and cared about underserved neighborhoods, a focus of his company and a community Jordan once volunteered and lived in. Empathy matters, a point Dave made before the call. [00:21:29] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 84]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: For credibility and value he used a colleague's AEO assessment offer, his own agency's offer, personalized to show the target its gaps against competitors. [00:22:27] Sells: Amsive AEO assessment (own-offer). [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 87]
+- example: A partner from the partnership marketing program Amsive set up this year was also the target's client and recommended Amsive. [00:22:56] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 88]
+- example: The target is an urgent care chain near his home; he became a patient with his son and left a good review. [00:23:21] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 89]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The one-to-one account is in final conversations, not closed, and the account is kept private. [00:23:21] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 97]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: What worked was familiarity, credibility, patience and human attention, not any single tactic. [00:24:20] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 98]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Timing on when to back off or push came from close work with sales, who ran budget and qualification checks, and from knowing the incumbent. [00:25:42] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 102]
+- example: His latest move was offering cocktails in Chicago; the contact declined but asked for a call the next week with the founder. [00:26:06, 00:26:36] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 104]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: People can feel when something is off in a conversation, even if they do not want to accept it. [13:52] [CFchTAjnMSQ; Mindset on calls, line 33]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Talk as you would to someone met at a barbecue or bar, bringing a human side. A human, fluid conversation gets you remembered without annoying them. [18:56, 19:22, 19:48] [CFchTAjnMSQ; Mindset on calls, line 34]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Some individuals are hard to connect with on a human level. [19:22] [CFchTAjnMSQ; Mindset on calls, line 36]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Be interested rather than trying to be interesting or showing off. [21:13, 21:42] [CFchTAjnMSQ; Mindset on calls, line 37]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: Rapport and authenticity can set you apart from competitors solving the same problem. [15:14, 15:44] [CFchTAjnMSQ; Value and emotion, line 113]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask a prospect to mentor you, an idea Goklani credits to Josh Braun (name not checked). [37:27] [CFchTAjnMSQ; LinkedIn and text, line 187]
+- example: A head of technical acquisition was locked in a contract for three years, yet meets Goklani every three to four months to teach him the field; Goklani returns the favour with his luxury car sales background, helping them save thousands on a car. [37:52, 38:18] [CFchTAjnMSQ; LinkedIn and text, line 188]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Add value beyond your product, for example help with an internship for a prospect's daughter. [39:18] [CFchTAjnMSQ; LinkedIn and text, line 190]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Playing the long game with curiosity is the key to lasting success in sales and life. [38:18] [CFchTAjnMSQ; LinkedIn and text, line 191]
+
 ## Sales and marketing alignment
 
 Sources: 2
@@ -3963,24 +4137,6 @@ Items:
 - claim (advice): Crissy and Charlie says: Follow up with people who know you and have raised a hand. [32:45] [vguSh8vN00Y; Three audience groups (Charlie), line 188]
 - claim (prediction): Crissy and Charlie says: With good marketing, many people who know you but have not raised a hand will reach out when in market. [32:45, 33:05] [vguSh8vN00Y; Three audience groups (Charlie), line 189]
 - claim (opinion): Crissy and Charlie says: She doubts most companies' marketing is good enough for people who know them but have not raised a hand to come forward. [33:05] [vguSh8vN00Y; Three audience groups (Charlie), line 192]
-
-## Sales team management
-
-Sources: 2
-Also called: SDR management, rep performance, rep evaluation, sales soft skills
-
-Links:
-- is done with: Managing AI agents. Agents can take over managers' data work, call review and deal review. [-dwof7n7ELE; Results to show, line 168]
-- is shaped by: Outbound metrics. Without the metrics, rep judgments become guesses such as a PIP. [F1U-YNM3zoA; Converting: soft skills, line 191]
-
-Items:
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure reps against each other, including rep soft skills, only after the four upstream C's and upstream KPIs are fixed and equal across reps, and ICP and territory are uniform. [00:50:25, 00:50:27, 00:50:46, 00:50:55, 00:50:57] [F1U-YNM3zoA; Position, line 16]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The converting C covers rep soft skills such as objection handling. [00:50:06, 00:50:18] [F1U-YNM3zoA; Converting: soft skills, line 187]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Do not judge an SDR on top-line meetings booked without checking ICP, territory, data source and export flow. [00:50:59, 00:51:12, 00:51:16, 00:51:21] [F1U-YNM3zoA; Converting: soft skills, line 189]
-- claim (result): Guillaume Jacquet and Matthew Volm says: The SaaS benchmark for quota to OTE is 4 to 5 times, so a rep paid 200 thousand should book 800 thousand to 1 million. [31:53, 32:17] [-dwof7n7ELE; Results to show, line 159]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: The ratio of managers to individual contributors is usually 1 to 5 for reps or SDRs, and agents can make it 1 to 10 by taking over managers' data work, call review, playbook checks, alerts and deal review. A wider ratio lets a company scale with fewer managers and more contributors. [33:24, 33:54, 33:56] [-dwof7n7ELE; Results to show, line 160]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: Reps spend much of their time on account research. In the best case a rep's bookings reach 2 million as selling time rises from 30% to as much as 95%, and RevOps people who can show this metric moving become heroes. [32:17, 33:01] [-dwof7n7ELE; Results to show, line 164]
-- claim (prediction): Guillaume Jacquet and Matthew Volm says: An assistant that coaches the rep can also raise win rate. [33:01] [-dwof7n7ELE; Results to show, line 166]
 
 ## Winning first clients
 
@@ -4028,22 +4184,34 @@ Also called: AI product stickiness, Anthropic, OpenAI
 - tool: Google's AI Mode on google.com is very good and preferable. Sherry (name not checked), described as at the forefront, said AI Mode was underrated. [33:10, 34:06] [eIO90LOus90; AI product stickiness, line 162]
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Replit, Lovable and Bolt watch each other but mostly leave Cursor alone. Only far bigger, better capitalized firms such as Anthropic and OpenAI are comfortable competing with Cursor. [37:21] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 178]
 
-## Closed-lost reactivation
+## Business case selling
 
 Sources: 1
-Also called: closed-lost campaigns, wake the dead, win-back
+Also called: expensive problems, micro business case, value selling
 
 Links:
-- link not explained: Account scoring. [J4snZzT7HzY]
-- link not explained: Offer creation. [J4snZzT7HzY]
-- is shaped by: Positioning and differentiation. Loss reasons let Recurly reframe the offer for closed-lost buyers instead of teaching a new market. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 115]
+- is a tool for: Discovery and qualification. Building a micro business case tests how strong a problem is [CFchTAjnMSQ; Micro business case, line 96]
+- shapes: Follow-up strategy. A bare bump works only if the first email had real value [CFchTAjnMSQ; Follow-up, line 210]
+- shapes: LinkedIn outreach. LinkedIn outreach should be built on a micro business case instead of a generic message [CFchTAjnMSQ; LinkedIn and text, line 180]
 
 Items:
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: After two strong quarters, Recurly is widening the target list of its closed-lost play, giving sales more attempts at large brands. [00:35:55, 00:36:25] [J4snZzT7HzY; Next steps named, line 24]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Recurly targeted 200 closed-lost opportunities from the last two years that had evaluated the full platform and seen pricing or a demo. All CRM accounts were already tiered; she narrowed to closed-lost subscription management deals, then filtered further by firmographics, excluding Shopify merchants because the offer would not fit them. [00:27:51, 00:29:31, 00:35:27, 00:35:55] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 110]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The loss reasons were not the product: CTOs ruled out touching core billing, others lacked budget or needed board approval, and some only had a payments problem. They rejected a full rip-and-replace migration, not Recurly. [00:27:51, 00:28:21, 00:28:39] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 111]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Closed-lost accounts were chosen because buyers already knew Recurly and felt the pain, and loss reasons from sales allowed reframing instead of teaching a new market. [00:29:05] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 115]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: In the first two quarters the closed-lost play brought 20 new opportunities, from accounts both previously contacted and never contacted, and about $3.3M in total pipeline. [00:34:15] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 143]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A problem that costs more than your solution makes the sale logically easy. Large companies with costly problems will pay well, for example $5 million a year against a $20 million problem. [05:32, 15:14, 15:44] [CFchTAjnMSQ; Position, line 15]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Work out your company's micro business case, meaning its clear value to a prospect. [38:49, 43:00] [CFchTAjnMSQ; Actions and next steps, line 25]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask what they would do with the time freed up, to surface the personal value: it can go to family, to doing more at the job, to clocking out earlier or to moving the team onto revenue-generating work. [16:40, 17:05] [CFchTAjnMSQ; Qualifying questions, line 62]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Test a problem's strength (pressure testing) by building a micro business case. [14:18] [CFchTAjnMSQ; Micro business case, line 96]
+- claim (advice): Abhinav Goklani, Chris Bussing says: An SDR who wants to close must know the numbers, including what the solution costs: source the metrics you qualify on from your CRM, such as Salesforce or HubSpot, and go through pricing with your account executive. [14:18, 14:45, 43:22, 43:50] [CFchTAjnMSQ; Micro business case, line 97]
+- example: A $20,000 to $30,000 solution against a problem costing $100,000-plus per miss, which Goklani calls a 3x recovery right after implementation; the prospect said avoiding one missed notification would pay for the product. [14:45] [CFchTAjnMSQ; Micro business case, line 98]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Feed Claude or ChatGPT the data, what you sell, the customer's situation and the last seven Gong demo transcripts, and ask for a micro business case centred on their problem. [43:50] [CFchTAjnMSQ; Micro business case, line 102]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Pitches about saving time or soft costs fail with workaholic team leaders who do not mind extra hours. [16:40] [CFchTAjnMSQ; Value and emotion, line 105]
+- claim (result): Abhinav Goklani, Chris Bussing says: Research shows people cannot be productive for more than four hours of an eight-hour shift (study not named). [17:05] [CFchTAjnMSQ; Value and emotion, line 110]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Show how saved budget can be redeployed to growth or the mission, such as better learning outcomes at an education customer. [17:36] [CFchTAjnMSQ; Value and emotion, line 111]
+- example: A friend at AWS closed a deal of about $135 million because a retiring CIO wanted to leave a legacy. [18:06, 18:31] [CFchTAjnMSQ; Value and emotion, line 112]
+- claim (advice): Abhinav Goklani, Chris Bussing says: CEOs and CFOs live in forecasting tools and spreadsheets, so speak that language. [47:39] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 221]
+- example: While Goklani advised a company (later acquired by Amex) on outbound, an enterprise CFO friend said a controllers' problem did not matter: the work could go to the Philippines at $2 an hour, and controllers paid $120,000 a year are expected to solve it, so it ranks lowest for the CFO. A VP of revenue or CRO reporting four weeks of unpaid sales commissions and expenses would get a meeting. [47:39, 48:08, 48:37] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 222]
+- claim (advice): Abhinav Goklani, Chris Bussing says: A narrow "people in your role struggle with X" pitch does not work for broad suites such as Oracle or Procore. [49:05] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 225]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: A narrow "people in your role struggle with X" pitch does work for a point solution covering one or two problems. [49:05] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 226]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A clear case on revenue, savings or risk can earn enough trust to learn the prospect's real priority, even if the case misses. [50:01] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 228]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Give the money case and price early, because some CEOs and CFOs lack time for a 30-minute discovery and two 60-minute demos first. The demo and interface are for the users under the decision maker, so have their team join after the business case lands. [50:31, 51:01] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 229]
 
 ## Coding agents versus business agents
 
@@ -4063,35 +4231,6 @@ Also called: 10x marketer, 10x seller, AI for business work, coding harnesses
 - claim (explanation): Mike Molinet (guest), Sophie (host) says: Coding has software factories where agents hand off work and the engineer leaves the middle. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 85]
 - claim (explanation): Mike Molinet (guest), Sophie (host) says: Business work has an equivalent of software factories, with a different shape. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 86]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Meeting users in their channels could help close the 10x seller and marketer gap. [00:16:58, 00:17:25] [SIXvzGXWwPk; Meeting business users where they are, line 150]
-
-## Cold SMS outreach
-
-Sources: 1
-Also called: SMS outbound, cold texting, text message outreach
-
-Links:
-- is set against: Cold email deliverability. Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked. [HTAf1pWvUcY; Phone number data, line 72]
-- is shaped by: List building. Reply rate depends mostly on list quality and the offer. [HTAf1pWvUcY; Results to expect, line 38]
-- is shaped by: Offer creation. Reply rate depends mostly on list quality and the offer. [HTAf1pWvUcY; Results to expect, line 38]
-- is shaped by: Outreach legal rules. Possible legal risk must be investigated before starting cold SMS. [HTAf1pWvUcY; Key learnings, line 122]
-
-Items:
-- claim (opinion): Hoani Taylor says: Cold SMS is among the most underused B2B outreach channels. [00:00] [HTAf1pWvUcY; Position, line 11]
-- claim (opinion): Hoani Taylor says: Common failures with cold SMS are not using the channel at all, using it the wrong way, running into technical trouble, getting accounts blocked or banned, and getting too few replies. [00:00] [HTAf1pWvUcY; Position, line 12]
-- claim (method): Hoani Taylor says: The aim of his cold SMS method is the simplest way to get hundreds or thousands of leads. [00:00] [HTAf1pWvUcY; Position, line 17]
-- claim (result): Hoani Taylor says: Over three weeks through Sendivo he sent almost 200,000 messages with about 48.7% delivered, an "update rate" (likely opt-out rate, not checked) of about 0.13% that he calls healthy, and a 2.12% response rate that he says seems low. Delivery is low because the numbers come from Google Maps and many are landlines, which fail. [00:52, 05:10] [HTAf1pWvUcY; Results to expect, line 28]
-- claim (result): Hoani Taylor says: A typical cold SMS reply rate is 4 to 10% of delivered messages, based on his experience and talks with others in the field. [01:22] [HTAf1pWvUcY; Results to expect, line 37]
-- claim (explanation): Hoani Taylor says: Cold SMS reply rate depends mostly on list quality and the offer. A good list means numbers whose owners actually use text messages, and a list full of people who text should keep you near the 10% end. [01:22, 01:53] [HTAf1pWvUcY; Results to expect, line 38]
-- claim (method): Hoani Taylor says: For B2B, he has texted business owners when he believes there is something valuable for them. [01:53] [HTAf1pWvUcY; Who it is for, line 44]
-- example: B2C pattern: get data, text people about services such as roofing, pool cleaning or tree trimming, then sell the leads to companies. For example, text every number in an area code offering a free tree-trimming quote and sell the leads to tree companies. [02:22, 02:43] [HTAf1pWvUcY; Who it is for, line 47]
-- claim (advice): Hoani Taylor says: He has never done B2C outreach but knows others who do it through Sendivo, and suggests asking Sendivo to connect you with someone who does. [01:53, 02:22, 02:43] Sells: Sendivo (partner). [HTAf1pWvUcY; Who it is for, line 45]
-- claim (advice): Hoani Taylor says: Do not try to sell in the text; aim to start a conversation. Cold SMS is probably the lowest-trust form of cold outbound, and prospects are very unlikely to buy from a cold sender without a call. [03:13, 09:03] [HTAf1pWvUcY; Offers, line 54]
-- claim (opinion): Hoani Taylor says: An advantage of SMS is that moving from a text to a phone call is very easy, by asking whether you may ring them. [03:13, 03:42] [HTAf1pWvUcY; Offers, line 57]
-- claim (explanation): Hoani Taylor says: Notifications make a text far more likely than an email to be read on arrival. [03:42] [HTAf1pWvUcY; Offers, line 58]
-- claim (product): Hoani Taylor says: He paid Sendivo to set up the phone numbers, the companies they sit under, the carriers and the campaigns, and did no setup work himself. Standard setup took about a week and cost about $7; fast-tracked setup, which he thinks is overnight, costs a couple of hundred dollars. [07:37, 08:04] Sells: Sendivo (partner). [HTAf1pWvUcY; Account setup, line 94]
-- claim (opinion): Hoani Taylor says: Cold SMS is far easier to set up and run than cold email, which he calls the massive upside. It is also much cheaper and gets far more leads, more easily. [10:52] [HTAf1pWvUcY; Key learnings, line 119]
-- claim (advice): Hoani Taylor says: Talk to Sendivo, judge whether it suits you and weigh your own risk tolerance. [11:19] Sells: Sendivo (partner). [HTAf1pWvUcY; Key learnings, line 123]
-- claim (advice): Hoani Taylor says: He suggests asking Jimmy or TJ (names not checked) your technical and legal questions about cold SMS, and calls them very knowledgeable on the subject. [08:33] [HTAf1pWvUcY; Side topics, line 128]
 
 ## Creator and content research
 
@@ -4126,6 +4265,29 @@ Links:
 Items:
 - claim (explanation): Jayden Leilua says: Demand capture targets people actively looking now (shopping for shampoo now; looking for lead gen now); your job is to be the most credible option, with low volume and high conversion. Demand generation targets people with the problem who do not know they need you (has a dry scalp; needs leads, not yet sold on a service); your job is to shift belief and show the problem first, with high volume and low conversion. [00:43:21, 00:43:50, 00:44:19] [hpp8e7NZsDY; Demand capture and demand generation, line 237]
 - claim (advice): Jayden Leilua says: Copy for demand capture is a direct problem and solution, short; copy for demand generation is education first, a pain question then the offer, longer. [00:44:19, 00:44:48] [hpp8e7NZsDY; Demand capture and demand generation, line 242]
+
+## Discovery and qualification
+
+Sources: 1
+Also called: discovery calls, disqualification, qualifying questions
+
+Links:
+- is done with: Business case selling. Building a micro business case tests how strong a problem is [CFchTAjnMSQ; Micro business case, line 96]
+
+Items:
+- claim (advice): Abhinav Goklani, Chris Bussing says: Take Goklani's expensive-problem questions and use them to find out quickly whether an expensive problem exists. [05:32, 06:00, 15:44] [CFchTAjnMSQ; Actions and next steps, line 26]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: The person asking the questions controls the conversation. [15:44] [CFchTAjnMSQ; Mindset on calls, line 38]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask bold questions: once the problem is identified, ask whether it costs six figures or seven, to surface its size. [04:38, 09:14] [CFchTAjnMSQ; Qualifying questions, line 59]
+- example: Answer to the cost question: a former (churned) customer on a $60 million project said each missed notification did six figures of damage. [04:38, 05:00] [CFchTAjnMSQ; Qualifying questions, line 66]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask who else is struggling with the problem; one lone sufferer may mean weak demand. [16:12] [CFchTAjnMSQ; Qualifying questions, line 61]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Every conversation that teaches you about the organisation brings you closer to qualifying or disqualifying, and a person who is not a fit may lead to someone else at the company who is. [03:17, 03:47] [CFchTAjnMSQ; Qualifying out and scoping, line 72]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Celebrate disqualifying early, as top earners qualify hard. [20:48] [CFchTAjnMSQ; Qualifying out and scoping, line 74]
+- example: A 16-minute call showed one company was not a fit, since project efficiency made no difference to its pre-set margins; the account would go nowhere without a large government mandate. [19:48, 20:20] [CFchTAjnMSQ; Qualifying out and scoping, line 75]
+- claim (result): Abhinav Goklani, Chris Bussing says: That one call saved months of prospecting and follow-ups. [20:20, 20:48] [CFchTAjnMSQ; Qualifying out and scoping, line 77]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Disqualifying matters as much as qualifying, as a mentor taught Goklani. [26:10] [CFchTAjnMSQ; Qualifying out and scoping, line 80]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Find out what value means to the prospect. [18:56] [CFchTAjnMSQ; Value and emotion, line 115]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A problem defined jointly, from the prospect's view, has great value and only comes from conversation. [31:54] [CFchTAjnMSQ; Asking for the meeting, line 122]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Understand where the prospect is now before expecting a productive conversation. [34:39] [CFchTAjnMSQ; Voicemail, line 176]
 
 ## Gifting
 
@@ -4198,6 +4360,36 @@ Items:
 - claim (advice): Sam Jacobs, Asad Zaman, AJ Bruno says: Where founders lack backing or resources, getting rid of the company and starting again is better. [19:28] [eIO90LOus90; Non-AI exits and tired founders, line 91]
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: People see through an "exit" that returned no money, even after a $50 million raise. [27:17, 27:44] [eIO90LOus90; Founder soft landings, line 120]
 - claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: In M&A some companies had heavy demand while others tried desperately to sell. [36:26] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 175]
+
+## Multichannel outreach
+
+Sources: 1
+Also called: channel choice
+
+- claim (method): Abhinav Goklani, Chris Bussing says: After a voicemail, send an email that follows from it and carries a micro business case; it may include a small link showing whom you have helped with the same thing. [33:39] [CFchTAjnMSQ; Voicemail, line 166]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Close the email that follows a voicemail by asking how they handle this today, not by asking for a meeting. [34:08] [CFchTAjnMSQ; Voicemail, line 170]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Asking how they handle the problem today avoids insulting prospects who are already solving it somehow. [34:08] [CFchTAjnMSQ; Voicemail, line 171]
+- claim (result): Abhinav Goklani, Chris Bussing says: Data shows a voicemail that points to an email raises email response rates (source not named). [35:08] [CFchTAjnMSQ; Voicemail, line 173]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Keep the message consistent across platforms, since three different messages split attention, and keep building the micro business case. [41:30] [CFchTAjnMSQ; Cold email and channel choice, line 194]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask each prospect which channel they respond on best, so neither side has to chase. [41:59] [CFchTAjnMSQ; Cold email and channel choice, line 196]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Spread outbound across channels like a balanced investment portfolio. [40:37] [CFchTAjnMSQ; Cold email and channel choice, line 199]
+
+## Objections and price questions
+
+Sources: 1
+Also called: competitor objection, objection handling
+
+- claim (advice): Abhinav Goklani, Chris Bussing says: Stay quiet after stating a price in a proposal, for example $500,000. [24:33] [CFchTAjnMSQ; Cold call opener, line 53]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Do not dump claims such as G2 rankings at the first objection; that call goes nowhere unless the buyer is desperate. [18:56] [CFchTAjnMSQ; Value and emotion, line 114]
+- claim (advice): Abhinav Goklani, Chris Bussing says: If asked for price, give a rough figure and say not to hold you to it, then book a meeting to find which modules fit, which matters for multi-module products such as Oracle or Procore. [24:33, 25:02] [CFchTAjnMSQ; Price questions, line 126]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Call a price a budgetary estimate to be refined with the prospect on scope, say you will push your leadership for the best discount, and manage expectations, since initial budgetary quotes could differ a lot from final ones. [25:22, 25:44] [CFchTAjnMSQ; Price questions, line 128]
+- claim (advice): Abhinav Goklani, Chris Bussing says: A prospect who objects strongly to price may simply lack budget, so do not take it personally: one edtech reacted so badly to a high proposal that it would not talk further, which showed it was not a fit. [25:44, 26:10, 26:40] [CFchTAjnMSQ; Price questions, line 131]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: Common objections include not interested, rushing to a meeting and already using a competitor. [26:40] [CFchTAjnMSQ; Objections, line 135]
+- claim (advice): Abhinav Goklani, Chris Bussing says: On "we use a competitor" (example: Autodesk), first ask how long they are signed for; a contract running to 2028 is only a slight disqualification. Then ask what share of projects runs on each tool (example: 65% Procore, 35% Autodesk) and use it to argue for exploring now, despite two years left, because current processes could be more efficient. [27:08, 27:38] [CFchTAjnMSQ; Objections, line 136]
+- claim (explanation): Abhinav Goklani, Chris Bussing says: A new tool can be stacked alongside the old one, as companies use several data providers. [27:38] [CFchTAjnMSQ; Objections, line 140]
+- claim (opinion): Abhinav Goklani, Chris Bussing says: An industry leader's product is hard for prospects not to run into, which leaves openings. [28:08] [CFchTAjnMSQ; Objections, line 141]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Against an incumbent contract, five years is a reason to shift elsewhere, one year is good and two or three is fairly far; knowing the contract end lets you time a low-key exploratory talk. [28:08, 28:40] [CFchTAjnMSQ; Objections, line 142]
+- claim (advice): Abhinav Goklani, Chris Bussing says: Ask questions that find a gap the current provider misses, and offer some education. [28:40] [CFchTAjnMSQ; Objections, line 144]
 
 ## Outbound channel fit
 
@@ -4347,28 +4539,6 @@ Items:
 - claim (method): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Late at Drift he ran the brand team to lead the story and visuals, working with a separate product marketing team. [42:10, 42:16, 42:20] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 193]
 - claim (opinion): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: There is no perfect team formula; it depends on the people, such as a strong storyteller on brand leading messaging. [42:30, 42:36, 42:41] [Wnwr4UOdpjQ; Who owns positioning: PMM or brand, line 194]
 
-## Relationship selling
-
-Sources: 1
-Also called: rapport building, referral programs, warm introductions
-
-Links:
-- link not explained: Account-based marketing. [J4snZzT7HzY]
-- link not explained: Sales and marketing alignment. [J4snZzT7HzY]
-
-Items:
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Run one-to-one ABM, not one-to-many programmatic, by starting without a plan and building it as the relationship develops; let tactics evolve with the relationship and let the person lead. [00:07:16, 00:24:20] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 69]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He set up an employee referral program for leads at Amsive, with bonuses of up to $10,000; a few people have earned it. [00:19:41] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 80]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Leading by example, he built his own LinkedIn list and asked a former colleague, now head of HR at the target, to introduce him to the head of marketing; that intro started what became a 12-month program. [00:19:41, 00:20:10] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 81]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He found a personal connection on the first call: the contact was a new dad, up for promotion, shared mutual contacts in their city, and cared about underserved neighborhoods, a focus of his company and a community Jordan once volunteered and lived in. Empathy matters, a point Dave made before the call. [00:21:29] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 84]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: For credibility and value he used a colleague's AEO assessment offer, his own agency's offer, personalized to show the target its gaps against competitors. [00:22:27] Sells: Amsive AEO assessment (own-offer). [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 87]
-- example: A partner from the partnership marketing program Amsive set up this year was also the target's client and recommended Amsive. [00:22:56] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 88]
-- example: The target is an urgent care chain near his home; he became a patient with his son and left a good review. [00:23:21] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 89]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The one-to-one account is in final conversations, not closed, and the account is kept private. [00:23:21] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 97]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: What worked was familiarity, credibility, patience and human attention, not any single tactic. [00:24:20] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 98]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Timing on when to back off or push came from close work with sales, who ran budget and qualification checks, and from knowing the incumbent. [00:25:42] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 102]
-- example: His latest move was offering cocktails in Chicago; the contact declined but asked for a call the next week with the founder. [00:26:06, 00:26:36] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 104]
-
 ## SEO content
 
 Sources: 1
@@ -4451,6 +4621,7 @@ Items:
 - 53XfM3wM7HI: How to Use PredictLeads in 2026: Sales Signals and Triggers in Claude (Full Tutorial), Tim Yakubson. https://www.youtube.com/watch?v=53XfM3wM7HI
 - 9ZgJyU9OCx0: How To Use Apollo.io 2026 - Full Tutorial, Tim Yakubson. https://www.youtube.com/watch?v=9ZgJyU9OCx0
 - BUG4J-NFA9A: I Sent 4,500,000 Cold Emails in 90 days. Here's What Works in 2026, Aaron Shepherd. https://www.youtube.com/watch?v=BUG4J-NFA9A
+- CFchTAjnMSQ: This Enterprise SDR Generated $16M+ In Pipeline (his full prospecting playbook), Abhinav Goklani, Chris Bussing. https://www.youtube.com/watch?v=CFchTAjnMSQ
 - CdHBkAhQHNc: Claude Code just built me an clay alternative (COPY ME), Remo Duzkale. https://www.youtube.com/watch?v=CdHBkAhQHNc
 - DoPx2vGYkoA: Ultimate Guide to GTM Engineering for 2026, Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed). https://www.youtube.com/watch?v=DoPx2vGYkoA
 - DtiKujg-gfc: Grok Bot for GTM with Krista Letz (Ent GTM, SpaceXAI) and Eric Nowoslawski (Founder, GrowthEngineX), Brendan Short (host), Krista Letz, Eric Nowoslawski. https://www.youtube.com/watch?v=DtiKujg-gfc

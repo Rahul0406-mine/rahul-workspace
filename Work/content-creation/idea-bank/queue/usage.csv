@@ -308,3 +308,4 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-25 00:18,jEkDgA8hPmo,2-names-only-low,all,21449,0,3900,23,28.0,60.0,21447,claude-sonnet-5-6
 2026-12-25 00:18,CFchTAjnMSQ,3-points-rows1,all,1927,0,379,4,28.0,60.0,1925,claude-sonnet-5-6
 2026-12-25 00:18,jEkDgA8hPmo,2-names-only-low-rows1,all,2189,0,57,2,29.0,60.0,2187,claude-sonnet-5-6
+2026-12-25 00:18,CFchTAjnMSQ,3-topic-names,all,4806,0,182,3,29.0,60.0,4804,claude-sonnet-5-6
