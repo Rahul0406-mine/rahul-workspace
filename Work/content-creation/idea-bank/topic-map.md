@@ -91,6 +91,127 @@ Also called: selling through videos
 - claim (product): Aaron Shepherd says: He sells an accelerator programme with his system, scripts and frameworks, linked below the video. [03:39] Sells: Aaron Shepherd accelerator programme (own-offer). [BUG4J-NFA9A; Side topics, line 155]
 - claim (product): Aaron Shepherd says: He sells done-for-you cold email through his team, linked in the description. [03:39] Sells: GrowthFlare done-for-you cold email (own-offer). [BUG4J-NFA9A; Side topics, line 156]
 
+## Speaker background
+
+Sources: 25
+Also called: guest background, who is speaking
+
+- claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
+- example: The video description says the integration works in Claude.ai, but the title and opening of the description say Claude Code [description] [ko1iHUuk3vA; Side topics, line 82]
+- example: Christian says Daniel is a new ListKit customer who has never sent a cold email [00:01, 00:05] [N_HAfuyMlpM; Position, line 11]
+- example: Daniel's agency builds YouTube channels for coaches, consultants and agency owners so they win clients [00:40, 00:43, 00:45] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Position, line 15]
+- example: Daniel wants to test whether cold email works for his agency [00:47, 00:48] [N_HAfuyMlpM; Position, line 16]
+- claim (unknown): Cody Schneider says: Cody Schneider says he is co-founder of Graphed with over 15 years in marketing [00:48, 00:51] [paF4J941uqg; Position, line 19]
+- claim (unknown): Cody Schneider says: Cody Schneider asks viewers to subscribe to his YouTube channel, post questions as comments and follow him on Twitter and LinkedIn [07:09, 12:48, 12:54, 12:56, 12:59, 13:01] [paF4J941uqg; Side topics, line 96]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura is a GTM engineer who works at Air.inc, where he is the only GTM engineer and works with an intern. [00:00, 00:02, 09:13, 09:15] [xcmKswWJSY0; Position, line 11]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: The talk covers how he built his company's outbound motion as a state machine. [00:04, 00:06, 00:07] [xcmKswWJSY0; Position, line 12]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: Tom Bonagura calls himself very results-driven. [09:11] [xcmKswWJSY0; Questions, line 117]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura gives a shout-out to Jai Toor, Deepline co-founder, and to Anand. [02:35] [xcmKswWJSY0; Side topics, line 123]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura says the Deepline tool is named after what he called his outbound engine. [02:37, 02:39] [xcmKswWJSY0; Side topics, line 124]
+- claim (prediction): Tim Yakubson says: He says that by the end of the video viewers will have a clean Apollo setup and know every key feature for 2026. [00:40, 00:46] [9ZgJyU9OCx0; Position, line 12]
+- claim (unknown): Tim Yakubson says: The tutorial assumes the viewer has already picked a plan on Apollo.io. [02:31, 02:35] [9ZgJyU9OCx0; Position, line 16]
+- claim (unknown): Tim Yakubson says: He offers separate videos on Apollo's dialers and workflows if viewers request them. [29:40, 33:09] [9ZgJyU9OCx0; Side topics, line 192]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista works on the SpaceXAI enterprise GTM team that sells Grok Bot and Cursor, so she gains from the product [00:01:27, 00:02:44] [DtiKujg-gfc; Side topics, line 255]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric runs GrowthEngineX, an agency of four years, and promotes his public coldoutboundskills repo [00:22:26, 00:49:36] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 258]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric was employee 11 at Clay, and his workflows run on the Clay CLI [00:22:28] [DtiKujg-gfc; Side topics, line 259]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's agency clients have included Reddit, HubSpot, Intercom, Notion and Instantly.ai [00:22:33, 00:22:39] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 260]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric prefers direct response and dislikes enterprise sales [00:22:44, 00:22:47] [DtiKujg-gfc; Side topics, line 261]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has used OpenClaw and Hermes and pays for all major AI subscriptions [00:22:56, 00:22:58] [DtiKujg-gfc; Side topics, line 262]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric is a sub-affiliate for firms buying business data to sell to frontier labs [00:51:36, 00:51:42] Sells: Business data reselling (partner). [DtiKujg-gfc; Side topics, line 263]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric presented with the SellBetter team the day before on fully autonomous AI campaigns [00:50:55, 00:51:01] [DtiKujg-gfc; Side topics, line 264]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt started in public relations, then moved into product marketing. [03:09] [Wnwr4UOdpjQ; Panel, line 21]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio is head of growth and product marketing at Navattic and is based in New York. She is not a trained product marketer, is taking on more product marketing this quarter, and set up the session partly to learn how to structure a product marketing function. [05:52, 05:56, 06:00, 06:05, 06:09, 06:17] [Wnwr4UOdpjQ; Panel, line 22]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley lives in Collingwood, Ontario, and has always been a founding product marketer, the first product marketer at a startup. [06:27, 06:30] [Wnwr4UOdpjQ; Panel, line 26]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley runs Productive PMM, which sells services to and helps other founding product marketers. [06:36] Sells: Productive PMM (own-offer). [Wnwr4UOdpjQ; Panel, line 28]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley makes interactive demos with Eric Holland through their agency DemoDash. [06:44] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 29]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland co-runs DemoDash on the side. [07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 34]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley and Eric Holland sell interactive demos through their agency DemoDash. [06:44, 07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Side topics, line 252]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland lives in Carlisle, Pennsylvania, and has about six years in product marketing, half in large manufacturing and half in tech, plus some sales and customer success. He just started as senior product marketer at Betterworks and does a podcast called We're Not Marketers. [06:54, 07:00, 07:04, 07:09, 07:22, 07:26] [Wnwr4UOdpjQ; Panel, line 30]
+- claim (product): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio works for Navattic, which sells interactive demos, and plugs demos as a one-pager replacement. [48:39] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 250]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley is a Navattic adviser. [23:28] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 251]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt promotes the podcast LinkedIn Famous by Brad Zomick through a hat and says it is not a paid plug. [01:03, 01:10] [Wnwr4UOdpjQ; Side topics, line 254]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The session covers only pre-opportunity metrics. [00:03:29] [F1U-YNM3zoA; Position, line 13]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: As a lifelong seller, Bedard complained about bad data himself. [00:44:09, 00:44:13] [F1U-YNM3zoA; Connecting: correctness, line 164]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Mark Bedard is a former ZoomInfo and Cognism executive with about 15 years in data who founded Upcell a couple of years ago. [00:01:20, 00:01:25, 00:01:28] [F1U-YNM3zoA; Side topics, line 195]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell has held sales roles from BDR to managing AEs and now manages SDRs. [00:01:51, 00:01:56] [F1U-YNM3zoA; Side topics, line 196]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell is a long-standing Upcell customer. [00:01:32, 00:01:48] Sells: Upcell (own-offer). [F1U-YNM3zoA; Side topics, line 200]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Volm shared O'Connell's LinkedIn profile and the upcell.io site in chat. [00:53:40, 00:53:46] [F1U-YNM3zoA; Side topics, line 203]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Webinar attendees get a two-question feedback survey on leaving. [00:53:55] [F1U-YNM3zoA; Side topics, line 204]
+- claim (result): Alan D'Souza and Abhishek says: Alan has been cold emailing across startups since 2010; he got into cold email because it worked for him in his earlier startups, then turned that knowledge into a product. [00:03:32, 00:03:35, 00:03:38, 00:14:48, 00:14:52] [EWSGECVxbCc; Zapmail growth story, line 31]
+- claim (explanation): Alan D'Souza and Abhishek says: Before Zapmail, Alan looked for people to set up infrastructure for his own outreach, and he started Zapmail out of frustration with infrastructure providers. [00:06:31, 00:06:32, 00:06:37] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 57]
+- claim (unknown): Alan D'Souza and Abhishek says: Alan is founder and CEO of Zapmail, so every Zapmail figure and comparison he gives is about his own product. [00:05:09, 00:07:49, 00:19:38] Sells: Zapmail (own-offer). [EWSGECVxbCc; Side topics, line 155]
+- claim (unknown): Austin Schneider says: The video description says the examples shown are not typical results. [description] [h8u840Wm-BI; Side topics, line 160]
+- claim (method): Hlib Storchak says: Hlib Storchak worked as an account executive at several outbound agencies, sourcing his own pipeline with no SDR. [05:52, 06:22] [dWLu_pxswo8; His own path, line 94]
+- claim (result): Hlib Storchak says: Cold calling got Hlib Storchak results, and to scale he launched cold email campaigns into several markets; his record is 256 demos booked in one month. [06:22] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; His own path, line 96]
+- claim (explanation): Hlib Storchak says: Sourcing his own pipeline taught Hlib Storchak creative outbound plays and unusual thinking. [06:45] [dWLu_pxswo8; His own path, line 99]
+- claim (method): Hlib Storchak says: Hlib Storchak's next job was account executive at a Clay agency that is a Clay enterprise partner, where he learned Clay, enrichments and workflows. [06:45] [dWLu_pxswo8; His own path, line 100]
+- claim (method): Hlib Storchak says: Hlib Storchak moved into GTM engineering just over a year ago by combining sales and technical skills. [06:45] [dWLu_pxswo8; His own path, line 102]
+- claim (unknown): Jai Toor says: The talk is aimed at outbound teams, growth engineers, RevOps and anyone building systems to find, qualify and reach buyers. [00:00] [dvSdi86fa9A; Position, line 12]
+- claim (unknown): Jai Toor says: Jai Toor has years in growth and data at Uber, Ferishop (name not checked) and Capchase, and felt the shift directly because he moved often between coding and go-to-market work. [00:14, 00:32] [dvSdi86fa9A; Position, line 14]
+- tool: He links a skill for the signal audit in the video comments. [12:06] [dvSdi86fa9A; Side topics, line 150]
+- claim (unknown): Taylor Haren says: Neither Taylor Haren nor James, his right-hand man, can write code [00:00] [Vo9VUnzYqpw; Position, line 12]
+- claim (explanation): Taylor Haren says: The video is an unscripted look behind the curtain because authenticity is one of his core principles [01:02] [Vo9VUnzYqpw; Position, line 19]
+- claim (result): Mike Molinet (guest), Sophie (host) says: His first company, Branch, a mobile linking business, reached 500 employees and $100M ARR. [00:02:33] [SIXvzGXWwPk; What Dock is, line 35]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet studied the AI agent space long before committing to Dock. [00:06:23] [SIXvzGXWwPk; How his thinking evolved, line 67]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet started his first company in 2014, which he calls 10 years ago, and started another company at the end of 2022, before AI was really useful. About a year ago he decided to go fully into AI. [00:06:23, 00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 68]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His team built agents for themselves first, starting with the small things they needed. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 71]
+- claim (method): Mike Molinet (guest), Sophie (host) says: He held hundreds of conversations, probably 500, over at least the last six months. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 72]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: GTMfund, which owns GTMnow, is an investor in Dock. [00:00:54] [SIXvzGXWwPk; Side topics, line 156]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is one of the portfolio company founders of GTMfund, a VC firm in early-stage B2B software, backed by 350 go-to-market leaders. [00:00:00] [SIXvzGXWwPk; Side topics, line 157]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: The event audience was 150 go-to-market leaders, founders and investors. [00:00:00] [SIXvzGXWwPk; Side topics, line 159]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is selling Dock, which he co-founded, and gives the room a waitlist bypass. [00:17:25, 00:18:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Side topics, line 160]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Molinet is deep in AI agents and the person to go to on them. [00:00:54] [SIXvzGXWwPk; Side topics, line 161]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Sophie recommends Molinet's newsletter. [00:00:54] [SIXvzGXWwPk; Side topics, line 162]
+- example: The channel names Alex Vacca as ColdIQ co-founder; ColdIQ is not pitched in the video itself. [Ouq5ayjDmmI; Side topics, line 185]
+- claim (result): Michael Saruggia says: He says he has trained over 120 GTM engineers one to one, which he calls probably a world record (number not checked). [00:00:50] Sells: GTM engineer training program (own-offer). [pudUuhy5BgQ; Position, line 13]
+- claim (unknown): Michael Saruggia says: He calls himself one of the first GTM engineers in the world. [00:00:50] [pudUuhy5BgQ; Position, line 14]
+- claim (unknown): Michael Saruggia says: He consults well-known companies on GTM engineering processes and AI operations. The video description lists past advisory clients: Beamery, Vidyard, Teramind, Carepay, Sendcloud, Procore, Appcues, HeyReach and Isendu (exited) (names not checked). [00:00:00, 00:01:13] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Position, line 15]
+- claim (opinion): Michael Saruggia says: He calls himself probably the most expensive GTM engineer out there. [00:05:18] [pudUuhy5BgQ; Position, line 16]
+- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The session hosts are Dave Gerhardt (Exit Five founder) and Dasha (VP of marketing at Proton). The presenters are Joicee Lu (ABM, Snowflake), Jordan Voskuil (head of marketing, Amsive), Jen Leaver (senior director of demand gen, Recurly) and Shawn White (senior lifecycle marketing manager, Lendio). [00:00:56, 00:02:10, 00:06:48, 00:07:16, 00:07:41] [J4snZzT7HzY; Position, line 11]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The audience vote winner of the session was Shawn White's Lendio gifting play. [00:50:46] [J4snZzT7HzY; Position, line 19]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Take notes and act on what you hear in the session, or there is no point attending. [00:08:06] [J4snZzT7HzY; Next steps named, line 22]
+- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Amanda Wei planned and ran the operations of Snowflake's CMO video ad play (name not checked). [00:08:43] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 31]
+- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He worked on the gifting play with Jake Newby to stand out from the noise; the idea came from Jake Newby, Spud Rule and the team (names not checked). [00:37:48, 00:44:28] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 169]
+- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He says he won because he gave practical steps start to finish, and he ordered every custom AirPod by hand; he quoted laws of copywriting through the talk. [00:51:30, 00:51:55, 00:52:13] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 213]
+- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Shawn's talk worked because of a strong opening hook, examples, screenshots and specifics. [00:51:10] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 215]
+- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Previous Exit Five session winners named are Logan, and Molly from Customer.io (name not checked). [00:06:00] [J4snZzT7HzY; Side topics, line 238]
+- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: After feedback that earlier sessions were too fast, the format changed to four speakers, seven minutes each, Q&A, then a vote. [00:05:24, 00:06:25] [J4snZzT7HzY; Side topics, line 240]
+- claim (result): Jayden Leilua says: He says he has sent hundreds of thousands of outreach messages and booked thousands of sales calls, for himself and for clients in many industries. [00:00:00] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 11]
+- claim (result): Jayden Leilua says: He says he has burned domains and run campaigns with zero replies. [00:00:00] [hpp8e7NZsDY; Position, line 15]
+- claim (method): Jayden Leilua says: He says the course is practice, not theory: it is the process he uses now for his business and his clients. [00:00:00, 00:00:29] [hpp8e7NZsDY; Position, line 14]
+- claim (opinion): Jayden Leilua says: The system built in the course can be run alone or handed to a team. [00:00:55] [hpp8e7NZsDY; Position, line 18]
+- example: Velocityflow clients mentioned: service businesses, UGC agencies, fractional CFOs, staffing firms, and finance firms starting now. [00:57:48] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Two-part video framework, line 334]
+- claim (unknown): Jayden Leilua says: He posts cold outreach videos weekly. [01:19:35] [hpp8e7NZsDY; Side topics, line 432]
+- claim (result): Matt Lucero says: He runs Anevo, a cold outreach agency that sends over 1 million cold emails a month, and he has scraped tens of millions of leads. [00:37] Sells: Anevo (own-offer). [J04_XStLzP0; Position, line 15]
+- claim (method): Tim Yakubson says: Many LinkedIn messages asked Yakubson how to become a GTM engineer and what the job is, so he asked on LinkedIn for nominations of the best GTM engineers and interviewed nominees. He says he ran more than 10 separate interviews over three weeks. [00:00:00, 00:00:22, 00:00:49, 00:08:44] [JV1rc3lbUZ4; Why the video exists, line 16]
+- claim (unknown): Tim Yakubson says: Javeria Shah, introduced by Yakubson as Clay's 2025 GTM World Cup champion, went from electronics engineer to tech sales to GTM engineering. She started using Clay as the GTM term emerged and liked that it combined her interests, works at The Deal Lab with Kellen Casebeer (name not checked) and does mostly cold outbound. [00:01:18, 00:01:45, 00:01:51, 00:02:21] [JV1rc3lbUZ4; Who is speaking, line 25]
+- claim (unknown): Tim Yakubson says: Hafsa has one year in GTM engineering and works for Nucleus, a software development company in Pakistan (name not checked). She was approached a year ago as a copywriter by Darcy and Jamie of Bumbuddy (name not checked), and with them mostly did campaign strategy rather than building Clay tables. [00:02:21, 00:02:45] [JV1rc3lbUZ4; Who is speaking, line 30]
+- claim (unknown): Tim Yakubson says: Katie Anderson (name not checked) has two to three years as a GTM engineer and works with Yakubson and a few consulting clients. [00:02:45, 00:03:12] [JV1rc3lbUZ4; Who is speaking, line 33]
+- claim (result): Tim Yakubson says: Umar is a GTM engineer at K Reach (name not checked) working from home in Pakistan. Umar joined last November at 2.5M ARR, now 9M, aiming for 10M this year. [00:03:12, 00:03:40, 00:03:58] [JV1rc3lbUZ4; Who is speaking, line 34]
+- claim (unknown): Tim Yakubson says: The Techweeb founder freelanced, worked at B2B Boosted with Yakubson, and is now launching the agency Techweeb (name not checked). [00:03:58] [JV1rc3lbUZ4; Who is speaking, line 36]
+- claim (unknown): Tim Yakubson says: A former Stack Optimize GTM engineer just left to start their own thing, with four years in B2B growth marketing and sales (name not checked). [00:04:27] [JV1rc3lbUZ4; Who is speaking, line 37]
+- claim (unknown): Tim Yakubson says: Samir is from Nepal with two years in the field, was head of GTM engineering at EOC (name not checked), and is now at Playbook Agency and coaches at Clay Bootcamp (name not checked). [00:04:48] [JV1rc3lbUZ4; Who is speaking, line 38]
+- claim (unknown): Tim Yakubson says: The 317 Lab speaker has almost two years in, started with Josiah (name not checked), worked about six months with Enzo at 317 Lab (name not checked) across varied clients and strategies, and has coached several people at Clay Bootcamp. [00:04:48, 00:05:14] [JV1rc3lbUZ4; Who is speaking, line 40]
+- example: One speaker studied electrical engineering with C++ and C#, then did about five years of sales and RevOps, and also founded an Amazon e-commerce company. [00:27:00, 00:27:29] [JV1rc3lbUZ4; Skills needed, line 123]
+- claim (unknown): Tim Yakubson says: Yakubson says he runs his own business. [00:00:00] [JV1rc3lbUZ4; Side topics, line 331]
+- claim (unknown): Tim Yakubson says: Clay Bootcamp is recommended by or linked to speakers who coach there. [00:04:48, 00:05:14] Sells: Clay Bootcamp (own-offer). [JV1rc3lbUZ4; Side topics, line 333]
+- claim (unknown): Tim Yakubson says: Shah recommends Kellen Casebeer, whom she works with. [00:48:44] Sells: Kellen Casebeer and The Deal Lab (own-offer). [JV1rc3lbUZ4; Side topics, line 334]
+- claim (unknown): Tim Yakubson says: One speaker who gives course advice also coaches three private students. [01:13:11] [JV1rc3lbUZ4; Side topics, line 335]
+- claim (unknown): Tim Yakubson says: The speaker who coaches three private students says someone shared access to Unlock Clay with them. [01:12:45] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Side topics, line 336]
+- claim (prediction): Patrick Spychalski says: The information in this GTM engineering walkthrough is likely useful for only about 4 to 8 months because things change so fast. He says not to watch it more than eight months after September 2026. [00:55] [3jIhI-joTMc; Shelf life and credentials, line 13]
+- claim (product): Patrick Spychalski says: He co-founded an agency that has done GTM engineering for two to three years, has built hundreds of GTM systems, serves clients from one-person startups to the Fortune 5 and has partnered with most larger AI companies. The systems shown were built, field tested and drove results; the agency builds them for hire and he invites enquiries. [01:24, 01:54, 01:21:25] Sells: The Kiln agency services (own-offer). [3jIhI-joTMc; Shelf life and credentials, line 16]
+- claim (unknown): Patrick Spychalski says: He was an early employee at Clay, has friends there and says he may be biased about it. [01:24, 01:15:21] [3jIhI-joTMc; Shelf life and credentials, line 17]
+- claim (unknown): Patrick Spychalski says: He planned to buy Salesforce stock while it was down on AI fears, but it rose after an Anthropic partnership first. [01:13:03, 01:13:24] [3jIhI-joTMc; Side topics, line 485]
+- claim (unknown): Patrick Spychalski says: This video is higher level than many of his others, which demo how to build systems. [01:20:56] [3jIhI-joTMc; Side topics, line 487]
+- claim (method): Auré and an unnamed Cargo host says: Every couple of months Cargo researches something new and shares it with its community, and it will be back in a few weeks with more. [02:06, 45:30] [b5cY2WkqlXs; Position, line 11]
+- claim (prediction): Auré and an unnamed Cargo host says: If it works, Cargo will release this more widely, with webinar attendees first to implement it. [44:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; Actions and next steps, line 29]
+- claim (product): Auré and an unnamed Cargo host says: Auré offers setup meetings: book one with him or message him on LinkedIn or "Microsoft" (name not checked). [44:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; Actions and next steps, line 30]
+- claim (unknown): Auré and an unnamed Cargo host says: Jonathan (name not checked) is one of the heaviest Cargo users. Event audiences are now spread widely, including many sign-ups from Latin America, whereas talks two years ago drew mostly Europeans and some Americans. This session was deliberately small, mostly people who have used Cargo or spoken with the team. [01:37, 02:59, 44:28] [b5cY2WkqlXs; Side topics, line 193]
+- claim (result): Aaron Shepherd says: Aaron Shepherd says he has sent over 4.5 million cold emails in the past 90 days, which leads some people to call him a spammer. He claims the last three months gave him data most people would take years to see. [00:00] [BUG4J-NFA9A; Position, line 11]
+- claim (unknown): Aaron Shepherd says: He points to a next video on getting 240 positive replies in one week. [11:53] [BUG4J-NFA9A; Side topics, line 157]
+- claim (product): Guillaume Jacquet and Matthew Volm says: Guillaume Jacquet sells Vasco, a revenue data layer for AI agents, and gains from the approach he recommends. [01:49, 18:24] Sells: Vasco (own-offer). [-dwof7n7ELE; Side topics, line 190]
+- claim (unknown): Guillaume Jacquet and Matthew Volm says: Matthew Volm runs RevOps Co-op, whose own podcast this is, and puts the community at more than 20,000 professionals. [00:26] Sells: RevOps Co-op (own-offer). [-dwof7n7ELE; Side topics, line 191]
+
 ## AI assistants in outbound
 
 Sources: 24
@@ -369,125 +490,6 @@ Items:
 - claim (explanation): Auré and an unnamed Cargo host says: A coding agent calls APIs, MCPs and CLIs, then loses it all when the session closes, including enrichment results and logic deployed into workflow or orchestration tools. The next session must pull the same data again, which makes a systematic, autonomous engine very hard to build. [05:58, 06:25, 06:54, 07:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; The problem, line 39]
 - tool: The agentic engagement cookbook engages people directly from the TAM, running a new agent on every person you want to contact. The agent sends emails, listens to email events and replies, aiming to book a demo meeting. In the Cargo UI, the "Engager" agent (name not checked) uses a send-email action on the mailbox to book meetings. [30:08, 30:36, 31:15, 31:44, 35:56, 36:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; 3. Agentic engagement, line 123]
 - claim (advice): Auré and an unnamed Cargo host says: Some people write a spec with one agent harness and review it with another, which works well, and the same cross-review works for code. It can be built into how you set up your repo. [02:36, 02:59] [b5cY2WkqlXs; Side topics, line 189]
-
-## Speaker background
-
-Sources: 24
-Also called: guest background, who is speaking
-
-- claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
-- example: The video description says the integration works in Claude.ai, but the title and opening of the description say Claude Code [description] [ko1iHUuk3vA; Side topics, line 82]
-- example: Christian says Daniel is a new ListKit customer who has never sent a cold email [00:01, 00:05] [N_HAfuyMlpM; Position, line 11]
-- example: Daniel's agency builds YouTube channels for coaches, consultants and agency owners so they win clients [00:40, 00:43, 00:45] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Position, line 15]
-- example: Daniel wants to test whether cold email works for his agency [00:47, 00:48] [N_HAfuyMlpM; Position, line 16]
-- claim (unknown): Cody Schneider says: Cody Schneider says he is co-founder of Graphed with over 15 years in marketing [00:48, 00:51] [paF4J941uqg; Position, line 19]
-- claim (unknown): Cody Schneider says: Cody Schneider asks viewers to subscribe to his YouTube channel, post questions as comments and follow him on Twitter and LinkedIn [07:09, 12:48, 12:54, 12:56, 12:59, 13:01] [paF4J941uqg; Side topics, line 96]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura is a GTM engineer who works at Air.inc, where he is the only GTM engineer and works with an intern. [00:00, 00:02, 09:13, 09:15] [xcmKswWJSY0; Position, line 11]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: The talk covers how he built his company's outbound motion as a state machine. [00:04, 00:06, 00:07] [xcmKswWJSY0; Position, line 12]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: Tom Bonagura calls himself very results-driven. [09:11] [xcmKswWJSY0; Questions, line 117]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura gives a shout-out to Jai Toor, Deepline co-founder, and to Anand. [02:35] [xcmKswWJSY0; Side topics, line 123]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura says the Deepline tool is named after what he called his outbound engine. [02:37, 02:39] [xcmKswWJSY0; Side topics, line 124]
-- claim (prediction): Tim Yakubson says: He says that by the end of the video viewers will have a clean Apollo setup and know every key feature for 2026. [00:40, 00:46] [9ZgJyU9OCx0; Position, line 12]
-- claim (unknown): Tim Yakubson says: The tutorial assumes the viewer has already picked a plan on Apollo.io. [02:31, 02:35] [9ZgJyU9OCx0; Position, line 16]
-- claim (unknown): Tim Yakubson says: He offers separate videos on Apollo's dialers and workflows if viewers request them. [29:40, 33:09] [9ZgJyU9OCx0; Side topics, line 192]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista works on the SpaceXAI enterprise GTM team that sells Grok Bot and Cursor, so she gains from the product [00:01:27, 00:02:44] [DtiKujg-gfc; Side topics, line 255]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric runs GrowthEngineX, an agency of four years, and promotes his public coldoutboundskills repo [00:22:26, 00:49:36] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 258]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric was employee 11 at Clay, and his workflows run on the Clay CLI [00:22:28] [DtiKujg-gfc; Side topics, line 259]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's agency clients have included Reddit, HubSpot, Intercom, Notion and Instantly.ai [00:22:33, 00:22:39] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 260]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric prefers direct response and dislikes enterprise sales [00:22:44, 00:22:47] [DtiKujg-gfc; Side topics, line 261]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has used OpenClaw and Hermes and pays for all major AI subscriptions [00:22:56, 00:22:58] [DtiKujg-gfc; Side topics, line 262]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric is a sub-affiliate for firms buying business data to sell to frontier labs [00:51:36, 00:51:42] Sells: Business data reselling (partner). [DtiKujg-gfc; Side topics, line 263]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric presented with the SellBetter team the day before on fully autonomous AI campaigns [00:50:55, 00:51:01] [DtiKujg-gfc; Side topics, line 264]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt started in public relations, then moved into product marketing. [03:09] [Wnwr4UOdpjQ; Panel, line 21]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio is head of growth and product marketing at Navattic and is based in New York. She is not a trained product marketer, is taking on more product marketing this quarter, and set up the session partly to learn how to structure a product marketing function. [05:52, 05:56, 06:00, 06:05, 06:09, 06:17] [Wnwr4UOdpjQ; Panel, line 22]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley lives in Collingwood, Ontario, and has always been a founding product marketer, the first product marketer at a startup. [06:27, 06:30] [Wnwr4UOdpjQ; Panel, line 26]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley runs Productive PMM, which sells services to and helps other founding product marketers. [06:36] Sells: Productive PMM (own-offer). [Wnwr4UOdpjQ; Panel, line 28]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley makes interactive demos with Eric Holland through their agency DemoDash. [06:44] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 29]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland co-runs DemoDash on the side. [07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 34]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley and Eric Holland sell interactive demos through their agency DemoDash. [06:44, 07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Side topics, line 252]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland lives in Carlisle, Pennsylvania, and has about six years in product marketing, half in large manufacturing and half in tech, plus some sales and customer success. He just started as senior product marketer at Betterworks and does a podcast called We're Not Marketers. [06:54, 07:00, 07:04, 07:09, 07:22, 07:26] [Wnwr4UOdpjQ; Panel, line 30]
-- claim (product): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio works for Navattic, which sells interactive demos, and plugs demos as a one-pager replacement. [48:39] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 250]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley is a Navattic adviser. [23:28] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 251]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt promotes the podcast LinkedIn Famous by Brad Zomick through a hat and says it is not a paid plug. [01:03, 01:10] [Wnwr4UOdpjQ; Side topics, line 254]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The session covers only pre-opportunity metrics. [00:03:29] [F1U-YNM3zoA; Position, line 13]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: As a lifelong seller, Bedard complained about bad data himself. [00:44:09, 00:44:13] [F1U-YNM3zoA; Connecting: correctness, line 164]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Mark Bedard is a former ZoomInfo and Cognism executive with about 15 years in data who founded Upcell a couple of years ago. [00:01:20, 00:01:25, 00:01:28] [F1U-YNM3zoA; Side topics, line 195]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell has held sales roles from BDR to managing AEs and now manages SDRs. [00:01:51, 00:01:56] [F1U-YNM3zoA; Side topics, line 196]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell is a long-standing Upcell customer. [00:01:32, 00:01:48] Sells: Upcell (own-offer). [F1U-YNM3zoA; Side topics, line 200]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Volm shared O'Connell's LinkedIn profile and the upcell.io site in chat. [00:53:40, 00:53:46] [F1U-YNM3zoA; Side topics, line 203]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Webinar attendees get a two-question feedback survey on leaving. [00:53:55] [F1U-YNM3zoA; Side topics, line 204]
-- claim (result): Alan D'Souza and Abhishek says: Alan has been cold emailing across startups since 2010; he got into cold email because it worked for him in his earlier startups, then turned that knowledge into a product. [00:03:32, 00:03:35, 00:03:38, 00:14:48, 00:14:52] [EWSGECVxbCc; Zapmail growth story, line 31]
-- claim (explanation): Alan D'Souza and Abhishek says: Before Zapmail, Alan looked for people to set up infrastructure for his own outreach, and he started Zapmail out of frustration with infrastructure providers. [00:06:31, 00:06:32, 00:06:37] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 57]
-- claim (unknown): Alan D'Souza and Abhishek says: Alan is founder and CEO of Zapmail, so every Zapmail figure and comparison he gives is about his own product. [00:05:09, 00:07:49, 00:19:38] Sells: Zapmail (own-offer). [EWSGECVxbCc; Side topics, line 155]
-- claim (unknown): Austin Schneider says: The video description says the examples shown are not typical results. [description] [h8u840Wm-BI; Side topics, line 160]
-- claim (method): Hlib Storchak says: Hlib Storchak worked as an account executive at several outbound agencies, sourcing his own pipeline with no SDR. [05:52, 06:22] [dWLu_pxswo8; His own path, line 94]
-- claim (result): Hlib Storchak says: Cold calling got Hlib Storchak results, and to scale he launched cold email campaigns into several markets; his record is 256 demos booked in one month. [06:22] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; His own path, line 96]
-- claim (explanation): Hlib Storchak says: Sourcing his own pipeline taught Hlib Storchak creative outbound plays and unusual thinking. [06:45] [dWLu_pxswo8; His own path, line 99]
-- claim (method): Hlib Storchak says: Hlib Storchak's next job was account executive at a Clay agency that is a Clay enterprise partner, where he learned Clay, enrichments and workflows. [06:45] [dWLu_pxswo8; His own path, line 100]
-- claim (method): Hlib Storchak says: Hlib Storchak moved into GTM engineering just over a year ago by combining sales and technical skills. [06:45] [dWLu_pxswo8; His own path, line 102]
-- claim (unknown): Jai Toor says: The talk is aimed at outbound teams, growth engineers, RevOps and anyone building systems to find, qualify and reach buyers. [00:00] [dvSdi86fa9A; Position, line 12]
-- claim (unknown): Jai Toor says: Jai Toor has years in growth and data at Uber, Ferishop (name not checked) and Capchase, and felt the shift directly because he moved often between coding and go-to-market work. [00:14, 00:32] [dvSdi86fa9A; Position, line 14]
-- tool: He links a skill for the signal audit in the video comments. [12:06] [dvSdi86fa9A; Side topics, line 150]
-- claim (unknown): Taylor Haren says: Neither Taylor Haren nor James, his right-hand man, can write code [00:00] [Vo9VUnzYqpw; Position, line 12]
-- claim (explanation): Taylor Haren says: The video is an unscripted look behind the curtain because authenticity is one of his core principles [01:02] [Vo9VUnzYqpw; Position, line 19]
-- claim (result): Mike Molinet (guest), Sophie (host) says: His first company, Branch, a mobile linking business, reached 500 employees and $100M ARR. [00:02:33] [SIXvzGXWwPk; What Dock is, line 35]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet studied the AI agent space long before committing to Dock. [00:06:23] [SIXvzGXWwPk; How his thinking evolved, line 67]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet started his first company in 2014, which he calls 10 years ago, and started another company at the end of 2022, before AI was really useful. About a year ago he decided to go fully into AI. [00:06:23, 00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 68]
-- claim (method): Mike Molinet (guest), Sophie (host) says: His team built agents for themselves first, starting with the small things they needed. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 71]
-- claim (method): Mike Molinet (guest), Sophie (host) says: He held hundreds of conversations, probably 500, over at least the last six months. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 72]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: GTMfund, which owns GTMnow, is an investor in Dock. [00:00:54] [SIXvzGXWwPk; Side topics, line 156]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is one of the portfolio company founders of GTMfund, a VC firm in early-stage B2B software, backed by 350 go-to-market leaders. [00:00:00] [SIXvzGXWwPk; Side topics, line 157]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: The event audience was 150 go-to-market leaders, founders and investors. [00:00:00] [SIXvzGXWwPk; Side topics, line 159]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is selling Dock, which he co-founded, and gives the room a waitlist bypass. [00:17:25, 00:18:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Side topics, line 160]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Molinet is deep in AI agents and the person to go to on them. [00:00:54] [SIXvzGXWwPk; Side topics, line 161]
-- claim (advice): Mike Molinet (guest), Sophie (host) says: Sophie recommends Molinet's newsletter. [00:00:54] [SIXvzGXWwPk; Side topics, line 162]
-- example: The channel names Alex Vacca as ColdIQ co-founder; ColdIQ is not pitched in the video itself. [Ouq5ayjDmmI; Side topics, line 185]
-- claim (result): Michael Saruggia says: He says he has trained over 120 GTM engineers one to one, which he calls probably a world record (number not checked). [00:00:50] Sells: GTM engineer training program (own-offer). [pudUuhy5BgQ; Position, line 13]
-- claim (unknown): Michael Saruggia says: He calls himself one of the first GTM engineers in the world. [00:00:50] [pudUuhy5BgQ; Position, line 14]
-- claim (unknown): Michael Saruggia says: He consults well-known companies on GTM engineering processes and AI operations. The video description lists past advisory clients: Beamery, Vidyard, Teramind, Carepay, Sendcloud, Procore, Appcues, HeyReach and Isendu (exited) (names not checked). [00:00:00, 00:01:13] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Position, line 15]
-- claim (opinion): Michael Saruggia says: He calls himself probably the most expensive GTM engineer out there. [00:05:18] [pudUuhy5BgQ; Position, line 16]
-- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The session hosts are Dave Gerhardt (Exit Five founder) and Dasha (VP of marketing at Proton). The presenters are Joicee Lu (ABM, Snowflake), Jordan Voskuil (head of marketing, Amsive), Jen Leaver (senior director of demand gen, Recurly) and Shawn White (senior lifecycle marketing manager, Lendio). [00:00:56, 00:02:10, 00:06:48, 00:07:16, 00:07:41] [J4snZzT7HzY; Position, line 11]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The audience vote winner of the session was Shawn White's Lendio gifting play. [00:50:46] [J4snZzT7HzY; Position, line 19]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Take notes and act on what you hear in the session, or there is no point attending. [00:08:06] [J4snZzT7HzY; Next steps named, line 22]
-- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Amanda Wei planned and ran the operations of Snowflake's CMO video ad play (name not checked). [00:08:43] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 31]
-- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He worked on the gifting play with Jake Newby to stand out from the noise; the idea came from Jake Newby, Spud Rule and the team (names not checked). [00:37:48, 00:44:28] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 169]
-- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He says he won because he gave practical steps start to finish, and he ordered every custom AirPod by hand; he quoted laws of copywriting through the talk. [00:51:30, 00:51:55, 00:52:13] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 213]
-- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Shawn's talk worked because of a strong opening hook, examples, screenshots and specifics. [00:51:10] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 215]
-- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Previous Exit Five session winners named are Logan, and Molly from Customer.io (name not checked). [00:06:00] [J4snZzT7HzY; Side topics, line 238]
-- claim (unknown): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: After feedback that earlier sessions were too fast, the format changed to four speakers, seven minutes each, Q&A, then a vote. [00:05:24, 00:06:25] [J4snZzT7HzY; Side topics, line 240]
-- claim (result): Jayden Leilua says: He says he has sent hundreds of thousands of outreach messages and booked thousands of sales calls, for himself and for clients in many industries. [00:00:00] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 11]
-- claim (result): Jayden Leilua says: He says he has burned domains and run campaigns with zero replies. [00:00:00] [hpp8e7NZsDY; Position, line 15]
-- claim (method): Jayden Leilua says: He says the course is practice, not theory: it is the process he uses now for his business and his clients. [00:00:00, 00:00:29] [hpp8e7NZsDY; Position, line 14]
-- claim (opinion): Jayden Leilua says: The system built in the course can be run alone or handed to a team. [00:00:55] [hpp8e7NZsDY; Position, line 18]
-- example: Velocityflow clients mentioned: service businesses, UGC agencies, fractional CFOs, staffing firms, and finance firms starting now. [00:57:48] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Two-part video framework, line 334]
-- claim (unknown): Jayden Leilua says: He posts cold outreach videos weekly. [01:19:35] [hpp8e7NZsDY; Side topics, line 432]
-- claim (result): Matt Lucero says: He runs Anevo, a cold outreach agency that sends over 1 million cold emails a month, and he has scraped tens of millions of leads. [00:37] Sells: Anevo (own-offer). [J04_XStLzP0; Position, line 15]
-- claim (method): Tim Yakubson says: Many LinkedIn messages asked Yakubson how to become a GTM engineer and what the job is, so he asked on LinkedIn for nominations of the best GTM engineers and interviewed nominees. He says he ran more than 10 separate interviews over three weeks. [00:00:00, 00:00:22, 00:00:49, 00:08:44] [JV1rc3lbUZ4; Why the video exists, line 16]
-- claim (unknown): Tim Yakubson says: Javeria Shah, introduced by Yakubson as Clay's 2025 GTM World Cup champion, went from electronics engineer to tech sales to GTM engineering. She started using Clay as the GTM term emerged and liked that it combined her interests, works at The Deal Lab with Kellen Casebeer (name not checked) and does mostly cold outbound. [00:01:18, 00:01:45, 00:01:51, 00:02:21] [JV1rc3lbUZ4; Who is speaking, line 25]
-- claim (unknown): Tim Yakubson says: Hafsa has one year in GTM engineering and works for Nucleus, a software development company in Pakistan (name not checked). She was approached a year ago as a copywriter by Darcy and Jamie of Bumbuddy (name not checked), and with them mostly did campaign strategy rather than building Clay tables. [00:02:21, 00:02:45] [JV1rc3lbUZ4; Who is speaking, line 30]
-- claim (unknown): Tim Yakubson says: Katie Anderson (name not checked) has two to three years as a GTM engineer and works with Yakubson and a few consulting clients. [00:02:45, 00:03:12] [JV1rc3lbUZ4; Who is speaking, line 33]
-- claim (result): Tim Yakubson says: Umar is a GTM engineer at K Reach (name not checked) working from home in Pakistan. Umar joined last November at 2.5M ARR, now 9M, aiming for 10M this year. [00:03:12, 00:03:40, 00:03:58] [JV1rc3lbUZ4; Who is speaking, line 34]
-- claim (unknown): Tim Yakubson says: The Techweeb founder freelanced, worked at B2B Boosted with Yakubson, and is now launching the agency Techweeb (name not checked). [00:03:58] [JV1rc3lbUZ4; Who is speaking, line 36]
-- claim (unknown): Tim Yakubson says: A former Stack Optimize GTM engineer just left to start their own thing, with four years in B2B growth marketing and sales (name not checked). [00:04:27] [JV1rc3lbUZ4; Who is speaking, line 37]
-- claim (unknown): Tim Yakubson says: Samir is from Nepal with two years in the field, was head of GTM engineering at EOC (name not checked), and is now at Playbook Agency and coaches at Clay Bootcamp (name not checked). [00:04:48] [JV1rc3lbUZ4; Who is speaking, line 38]
-- claim (unknown): Tim Yakubson says: The 317 Lab speaker has almost two years in, started with Josiah (name not checked), worked about six months with Enzo at 317 Lab (name not checked) across varied clients and strategies, and has coached several people at Clay Bootcamp. [00:04:48, 00:05:14] [JV1rc3lbUZ4; Who is speaking, line 40]
-- example: One speaker studied electrical engineering with C++ and C#, then did about five years of sales and RevOps, and also founded an Amazon e-commerce company. [00:27:00, 00:27:29] [JV1rc3lbUZ4; Skills needed, line 123]
-- claim (unknown): Tim Yakubson says: Yakubson says he runs his own business. [00:00:00] [JV1rc3lbUZ4; Side topics, line 331]
-- claim (unknown): Tim Yakubson says: Clay Bootcamp is recommended by or linked to speakers who coach there. [00:04:48, 00:05:14] Sells: Clay Bootcamp (own-offer). [JV1rc3lbUZ4; Side topics, line 333]
-- claim (unknown): Tim Yakubson says: Shah recommends Kellen Casebeer, whom she works with. [00:48:44] Sells: Kellen Casebeer and The Deal Lab (own-offer). [JV1rc3lbUZ4; Side topics, line 334]
-- claim (unknown): Tim Yakubson says: One speaker who gives course advice also coaches three private students. [01:13:11] [JV1rc3lbUZ4; Side topics, line 335]
-- claim (unknown): Tim Yakubson says: The speaker who coaches three private students says someone shared access to Unlock Clay with them. [01:12:45] Sells: Unlock Clay (own-offer). [JV1rc3lbUZ4; Side topics, line 336]
-- claim (prediction): Patrick Spychalski says: The information in this GTM engineering walkthrough is likely useful for only about 4 to 8 months because things change so fast. He says not to watch it more than eight months after September 2026. [00:55] [3jIhI-joTMc; Shelf life and credentials, line 13]
-- claim (product): Patrick Spychalski says: He co-founded an agency that has done GTM engineering for two to three years, has built hundreds of GTM systems, serves clients from one-person startups to the Fortune 5 and has partnered with most larger AI companies. The systems shown were built, field tested and drove results; the agency builds them for hire and he invites enquiries. [01:24, 01:54, 01:21:25] Sells: The Kiln agency services (own-offer). [3jIhI-joTMc; Shelf life and credentials, line 16]
-- claim (unknown): Patrick Spychalski says: He was an early employee at Clay, has friends there and says he may be biased about it. [01:24, 01:15:21] [3jIhI-joTMc; Shelf life and credentials, line 17]
-- claim (unknown): Patrick Spychalski says: He planned to buy Salesforce stock while it was down on AI fears, but it rose after an Anthropic partnership first. [01:13:03, 01:13:24] [3jIhI-joTMc; Side topics, line 485]
-- claim (unknown): Patrick Spychalski says: This video is higher level than many of his others, which demo how to build systems. [01:20:56] [3jIhI-joTMc; Side topics, line 487]
-- claim (method): Auré and an unnamed Cargo host says: Every couple of months Cargo researches something new and shares it with its community, and it will be back in a few weeks with more. [02:06, 45:30] [b5cY2WkqlXs; Position, line 11]
-- claim (prediction): Auré and an unnamed Cargo host says: If it works, Cargo will release this more widely, with webinar attendees first to implement it. [44:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; Actions and next steps, line 29]
-- claim (product): Auré and an unnamed Cargo host says: Auré offers setup meetings: book one with him or message him on LinkedIn or "Microsoft" (name not checked). [44:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; Actions and next steps, line 30]
-- claim (unknown): Auré and an unnamed Cargo host says: Jonathan (name not checked) is one of the heaviest Cargo users. Event audiences are now spread widely, including many sign-ups from Latin America, whereas talks two years ago drew mostly Europeans and some Americans. This session was deliberately small, mostly people who have used Cargo or spoken with the team. [01:37, 02:59, 44:28] [b5cY2WkqlXs; Side topics, line 193]
-- claim (result): Aaron Shepherd says: Aaron Shepherd says he has sent over 4.5 million cold emails in the past 90 days, which leads some people to call him a spammer. He claims the last three months gave him data most people would take years to see. [00:00] [BUG4J-NFA9A; Position, line 11]
-- claim (unknown): Aaron Shepherd says: He points to a next video on getting 240 positive replies in one week. [11:53] [BUG4J-NFA9A; Side topics, line 157]
 
 ## List building
 
@@ -1965,7 +1967,7 @@ Items:
 
 ## Ideal customer profile
 
-Sources: 7
+Sources: 8
 Also called: ICP, ICP definition
 
 Links:
@@ -1975,6 +1977,7 @@ Links:
 - shapes: Data enrichment. The lead database compares which vendor has the most valid data for each ideal customer. [Vo9VUnzYqpw; Tool 6: private lead database, line 131]
 - comes before: List building. The target (TAM, ICP or segments) is decided before opening any tool to build the list. [J04_XStLzP0; Strategy before scraping, line 44]
 - shapes: List building. Lookalike lists should start from proven best clients rather than an assumed ideal customer profile. [BUG4J-NFA9A; Method, line 102]
+- is done with: Managing AI agents. An ICP analyst agent is hired to work on the ICP. [-dwof7n7ELE; Worked example: an ICP analyst agent, line 104]
 - is part of: Market segmentation. The ideal customer profile is one of the segments. [hpp8e7NZsDY; Part 2: list building (manual, Apollo to Clay), line 126]
 - is done with: Offer testing. With too few deals, messaging is tested on different ICPs. [3jIhI-joTMc; 1. ICP definition, line 97]
 
@@ -1997,6 +2000,44 @@ Items:
 - claim (advice): Patrick Spychalski says: For ICP analysis, about 100 closed-won deals is more than enough for significance (his slide shows 500). Use deals that have run their course or run for a long time. [15:49, 16:18] [3jIhI-joTMc; 1. ICP definition, line 91]
 - claim (advice): Patrick Spychalski says: LLM analysis of past deals needs CRM data that is clean, fairly current and accurate. [16:18, 16:48] [3jIhI-joTMc; 1. ICP definition, line 95]
 - claim (opinion): Patrick Spychalski says: LLM analysis of past deals is quick, cheap to do in-house and needs no agency, and usually surfaces findings that intuition or an analyst might miss. Many clients had not tried it for ICP work. [16:18, 16:48, 17:39] [3jIhI-joTMc; 1. ICP definition, line 94]
+- example: Hire an ICP analyst agent, because today the ICP sits in about five spreadsheets and Google Docs and keeps changing, and learning why customers buy or leave means hearing thousands of calls. [22:33, 22:58, 23:26] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 102]
+- example: The ICP analyst agent reports to the VP of Marketing or the CRO and outputs a quarterly ICP analysis. The team stops the yearly ICP debate from memory and arguing from the last closed deal. [23:26] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 105]
+- example: The job profile goes into Claude with little extra prompting, on top of correct data. The demo result shown on screen came from a single prompt using this method. [23:55, 24:10, 24:29] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 108]
+- example: The demo gave five defining customer traits, of which only some can be made out: B2B SaaS, a size range of 1 to 100 million (measure not clear), HubSpot as the main CRM, and selling into the US and Canada. [24:29] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 110]
+- example: The demo gave a combined ICP view with ACV range, close rate, the category the ICP sits in, and reasons for buying taken from calls on all deals closed in the last two quarters. [24:29, 24:55] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 115]
+- example: The demo listed customer pain points: CRM data integrity, channel attribution and reporting limits. [24:55, 25:16] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 120]
+- example: The demo listed buying triggers: a VP of RevOps is hired or promoted, and preparing QBRs takes a lot of manual work. [25:16] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 123]
+- example: The demo showed the spread of customers by company size and by geography, and performance by channel. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 125]
+- example: The demo gave targeting recommendations and what each function should do to improve. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 128]
+- example: The demo estimated that following the plan adds about 100 thousand (captions unclear on the measure) and cuts churn by 45 thousand. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 130]
+
+## Account research
+
+Sources: 6
+Also called: target account research, trigger events
+
+Links:
+- is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
+- shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
+- comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
+- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
+- is done with: Managing AI agents. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
+- shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
+- example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
+- claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
+- example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
+- claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
+- claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
+- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
+- claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
+- example: Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24] [-dwof7n7ELE; Results to show, line 151]
 
 ## Sales intelligence platforms
 
@@ -2053,31 +2094,31 @@ Items:
 - claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 124]
 - claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 183]
 
-## Account research
+## AI and jobs
 
 Sources: 5
-Also called: target account research, trigger events
+Also called: job replacement, headcount
 
-Links:
-- is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
-- shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
-- comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
-- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
-- shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
-- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
-- example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
-- claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
-- example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
-- claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
-- claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
-- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
-- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
-- claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
+- claim (opinion): Jai Toor says: Repeating manual work now looks absurdly costly. [10:39] [dvSdi86fa9A; Why it changes now, line 136]
+- claim (opinion): Jai Toor says: Most business work turns out to be small, messy tasks repeated for pay; repeated GTM tasks include researching an account, spotting a signal, cleaning a list or CSV, qualifying a lead and routing a record, then doing it all again next week. [10:39, 11:05] [dvSdi86fa9A; Why it changes now, line 137]
+- claim (method): Mike Molinet (guest), Sophie (host) says: Dock as a company is 2 people and 50 agents. [00:02:33] [SIXvzGXWwPk; What Dock is, line 34]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: His goal is to reach 500-employee, $100M ARR scale with two people. [00:02:33] [SIXvzGXWwPk; What Dock is, line 36]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Nobody can predict AI a year ahead when two or three months is uncertain. [00:11:47] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 106]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Working alone in individual tools is going away; agents will do much of the work. [00:12:05] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 107]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Humans stay important but move to more advanced work instead of clicking send or making every call. [00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 113]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Jobs will soon become mostly management of agents. [00:13:06, 00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 114]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Moving from doing the work to running agents leaves people asking what their job now is. [00:13:29, 00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 116]
+- claim (prediction): Auré and an unnamed Cargo host says: Asked by Yorgos (name not checked) how a setup that looks built for a 10-person startup would work in larger commercial teams: companies will have to rethink how sales is structured, as engineering has, where teams now do the same work with fewer engineers. [39:24, 39:59, 40:31] [b5cY2WkqlXs; Bigger organizations, line 161]
+- claim (opinion): Auré and an unnamed Cargo host says: Sales teams have not made that shift and still value headcount, though Auré says he may be wrong. People in sales do not yet think about cutting a team in half, so this can be a challenge. [40:31, 41:01] [b5cY2WkqlXs; Bigger organizations, line 164]
+- claim (explanation): Auré and an unnamed Cargo host says: Frontier labs have done very well at automating coding work, and knowledge work is AI's next target, with whole teams of AI engineers on it. [42:57, 43:26] [b5cY2WkqlXs; Where this is going, line 181]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Operators ask whether agents will replace them, but in almost 18 years of work he has never had more to do than now. [27:16, 27:42] [-dwof7n7ELE; Jobs and the future of RevOps, line 136]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: Everyone can get a team of AI agents that sharply raises productivity. [28:31] [-dwof7n7ELE; Jobs and the future of RevOps, line 138]
 
 ## Automated experimentation
 
@@ -2458,30 +2499,6 @@ Items:
 - tool: Apify MCP is used for ads data and similar. [06:14] [qw0xdTtzK1w; Data tools, line 135]
 - claim (advice): Patrick Spychalski says: Government contractors and regulated, registered businesses appear in public databases that are legal to scrape: have Claude code a Python scraper, pull down the database or build one with Octoparse. Vendors sell the same data for more, so hire someone to scrape rather than pay about $50,000. [40:27, 40:49] [3jIhI-joTMc; Public-record industries, line 237]
 
-## AI and jobs
-
-Sources: 4
-Also called: job replacement, headcount
-
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Freed time is filled with more work, so Eric does not yet see AI replacing people [00:53:39, 00:53:47] [DtiKujg-gfc; Chat answers, line 250]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cites Elon Musk on Joe Rogan's podcast that unlimited robots, intelligence and energy sounds like a good world [00:53:54, 00:54:00] [DtiKujg-gfc; Chat answers, line 251]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan is working far more, exhausted and energised, and finds keeping up hard [00:54:13, 00:54:21] [DtiKujg-gfc; Chat answers, line 252]
-- claim (opinion): Jai Toor says: Repeating manual work now looks absurdly costly. [10:39] [dvSdi86fa9A; Why it changes now, line 136]
-- claim (opinion): Jai Toor says: Most business work turns out to be small, messy tasks repeated for pay; repeated GTM tasks include researching an account, spotting a signal, cleaning a list or CSV, qualifying a lead and routing a record, then doing it all again next week. [10:39, 11:05] [dvSdi86fa9A; Why it changes now, line 137]
-- claim (method): Mike Molinet (guest), Sophie (host) says: Dock as a company is 2 people and 50 agents. [00:02:33] [SIXvzGXWwPk; What Dock is, line 34]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: His goal is to reach 500-employee, $100M ARR scale with two people. [00:02:33] [SIXvzGXWwPk; What Dock is, line 36]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Nobody can predict AI a year ahead when two or three months is uncertain. [00:11:47] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 106]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Working alone in individual tools is going away; agents will do much of the work. [00:12:05] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 107]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Humans stay important but move to more advanced work instead of clicking send or making every call. [00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 113]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Jobs will soon become mostly management of agents. [00:13:06, 00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 114]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Moving from doing the work to running agents leaves people asking what their job now is. [00:13:29, 00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 116]
-- claim (prediction): Auré and an unnamed Cargo host says: Asked by Yorgos (name not checked) how a setup that looks built for a 10-person startup would work in larger commercial teams: companies will have to rethink how sales is structured, as engineering has, where teams now do the same work with fewer engineers. [39:24, 39:59, 40:31] [b5cY2WkqlXs; Bigger organizations, line 161]
-- claim (opinion): Auré and an unnamed Cargo host says: Sales teams have not made that shift and still value headcount, though Auré says he may be wrong. People in sales do not yet think about cutting a team in half, so this can be a challenge. [40:31, 41:01] [b5cY2WkqlXs; Bigger organizations, line 164]
-- claim (explanation): Auré and an unnamed Cargo host says: Frontier labs have done very well at automating coding work, and knowledge work is AI's next target, with whole teams of AI engineers on it. [42:57, 43:26] [b5cY2WkqlXs; Where this is going, line 181]
-
 ## Build versus buy
 
 Sources: 4
@@ -2599,6 +2616,51 @@ Items:
 - claim (opinion): Jayden Leilua says: Cold outreach is not magic; it runs on a proven system. [00:00:00] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 12]
 - claim (opinion): Jayden Leilua says: Cold outreach is simple once the parts fit, but not easy. [00:00:00] [hpp8e7NZsDY; Position, line 13]
 
+## Managing AI agents
+
+Sources: 4
+Also called: agent management, agents per person, human-to-agent ratio, span of control, agent autonomy
+
+Links:
+- is a tool for: Account research. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
+- is shaped by: Company context for agents. An agent is only as good as the data under it. [-dwof7n7ELE; Position, line 12]
+- is a tool for: Ideal customer profile. An ICP analyst agent is hired to work on the ICP. [-dwof7n7ELE; Worked example: an ICP analyst agent, line 104]
+- is a tool for: Sales team management. Agents can take over managers' data work, call review and deal review. [-dwof7n7ELE; Results to show, line 168]
+
+Items:
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Many humans are now a meat proxy, copy-paste middleware between AI sessions and agents, which does not scale. [00:09:16] [SIXvzGXWwPk; Position, line 14]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The new core skill is managing agents through delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Position, line 15]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: He has advised starting with 3 to 5 agents per person; he now thinks 6 to 8 can work. [00:13:50, 00:14:19, 00:14:56] [SIXvzGXWwPk; Position, line 16]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Humans should steer, set direction and bring creative ideas while agents do busy work. [00:09:16, 00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 88]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Across SDRs, AEs and marketers, 50 employees could mean 300 agents. [00:12:48, 00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 112]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: People who never managed will struggle with agents; executives already know delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 115]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Few people, Molinet included, have mastered managing agents, since agents work differently from people. [00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 117]
+- claim (result): Mike Molinet (guest), Sophie (host) says: One Dock user messaged that they reached eight agents after a week. [00:14:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 122]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Agents and humans are alike in many ways, including memory and context. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 128]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Span of control matters for agents as it does for humans. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 129]
+- claim (method): Mike Molinet (guest), Sophie (host) says: On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 130]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 133]
+- example: The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 142]
+- claim (prediction): Patrick Spychalski says: Agents will eventually run everything with no pointing and clicking, taking on more intellectual work over time. They already build and test workflows and run outbound campaigns, and will in time write copy, analyze campaigns, retest and create new audiences. [01:18:11, 01:18:41, 01:19:04] [3jIhI-joTMc; Where it is going, line 467]
+- claim (prediction): Patrick Spychalski says: Agents will optimize workflows, such as rewriting weak campaigns, and if later-stage deals close less they may analyze calls and suggest changes. [01:19:56] [3jIhI-joTMc; Where it is going, line 475]
+- claim (result): Auré and an unnamed Cargo host says: Cargo itself runs at level 4 of GTM autonomy today. [37:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 23]
+- claim (explanation): Auré and an unnamed Cargo host says: With agents it is hard to know what ran last night, what the agent changed and what it got wrong, and hard to stop specific things it has built. Cargo hit this when it began building its own GTM with coding agents. [05:28, 05:58] Sells: Cargo (own-offer). [b5cY2WkqlXs; The problem, line 34]
+- claim (product): Auré and an unnamed Cargo host says: The promise is a proactive agent that finds its own work, proposes PRs and runs once you approve. [15:54] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 56]
+- claim (explanation): Auré and an unnamed Cargo host says: Later in the webinar, the level 5 goal is described as the engine doing the job with no human review. [38:26, 38:53] Sells: Cargo (own-offer). [b5cY2WkqlXs; Five levels of autonomy, line 72]
+- example: Cargo's own repo opens many pull requests about things to build, which can be based on initiatives such as raising revenue and can name the TAM to engage. In one, the agent planned to engage 100 founder-led-sales accounts from YC and Speedrun; merging the pull request starts the work. [32:52, 33:22] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 139]
+- example: At Cargo the system can take over outbound, does customer success, ships product PRs from feedback and reads product logs to detect what needs improving. [33:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 144]
+- claim (result): Auré and an unnamed Cargo host says: Getting from level 3 to level 4 took longer than expected. Too much autonomy early gives ideas that make no sense because the agent does not know the business; early pull requests made nonsensical suggestions about customers, markets to pursue and whom to contact. The agent has to be taught, iteratively, what matters and what does not. [37:01, 37:31, 37:56] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 151]
+- claim (prediction): Auré and an unnamed Cargo host says: Cargo aims to reach level 5 of GTM autonomy within six months. [38:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 156]
+- claim (advice): Auré and an unnamed Cargo host says: The more detail on the plan and its constraints up front, the shorter the agent's learning period. Told only to raise revenue, for example, it may take the fastest route, such as asking customers to spend more, which may not be sensible. [38:53, 39:24] [b5cY2WkqlXs; Getting from level 3 to level 4, line 157]
+- example: Outbound needs no human until the lead reaches a salesperson. [41:01] [b5cY2WkqlXs; Bigger organizations, line 166]
+- claim (opinion): Auré and an unnamed Cargo host says: Not all of GTM can run automated, but some parts should be able to. [41:31] [b5cY2WkqlXs; Bigger organizations, line 167]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Agents can give a team superpowers if they are built the right way. [01:49, 02:16] [-dwof7n7ELE; Position, line 13]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Treat an agent like a new hire, not something that reads your mind from a few words. Give it the same context and feedback a person hired for that job would get. [20:31] [-dwof7n7ELE; Position, line 16]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: The payoff to weigh against the build effort is an agent that, set up correctly, does manual work nonstop, through nights and evenings, at over 98% accuracy instead of 10 to 30%. [18:48, 19:21] [-dwof7n7ELE; Agents as hires, line 80]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Handing work to agents is uncomfortable for operators, because it is work they used to do themselves. [19:42] [-dwof7n7ELE; Agents as hires, line 82]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Prompting an agent is not very hard: write the prompt as the job description you would use to hire someone for that work, framed as a job to be done as product teams do. Results are much better this way. [21:00, 21:27] [-dwof7n7ELE; Agents as hires, line 85]
+- claim (method): Guillaume Jacquet and Matthew Volm says: His agent scorecard states the job it is hired to do; who it reports to (CRO or a lower manager, which shapes the depth of insight); cadence, such as weekly or daily; outputs that land in someone's inbox; trade-offs, meaning what the team stops doing; and KPIs and results, meaning how it works and what it should deliver. [21:49, 22:06, 22:33, 23:26] [-dwof7n7ELE; Agents as hires, line 90]
+
 ## Pain research
 
 Sources: 4
@@ -2636,6 +2698,34 @@ Items:
 - example: Data gap: Claude reported a nearly full disk, so the pains came from the first 192 items only; he went on. [07:47, 07:59] [t2G1N1pS_dY; Step 3: turn problems into an offer angle, line 34]
 - claim (method): Jayden Leilua says: He uses the same research for new clients in fields he does not know. [11:47] [t2G1N1pS_dY; Step 4: write the copy, line 50]
 - claim (method): Remo Duzkale says: The automation researches the pain points each company is dealing with, so campaigns are well informed. [05:54] [CdHBkAhQHNc; Step 4: daily automated flow, line 106]
+
+## AI adoption
+
+Sources: 3
+Also called: AI power users, how people use AI, what is an agent
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
+- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
+- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
+- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
+- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
+- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
+- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
+- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
+- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
+- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
+- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
 
 ## Cold calling
 
@@ -2696,38 +2786,6 @@ Items:
 - claim (method): Jayden Leilua says: He usually turns off Sunday and sends from 9 a.m. to 7 p.m. in the prospect's time zone, with working hours as an option. Review the flow, then start; then you just reply to incoming leads and book them. [01:12:26, 01:12:56, 01:13:25, 01:13:44] [hpp8e7NZsDY; Schedule and launch, line 394]
 - claim (product): Jayden Leilua says: Aimfox costs about $50 a month per account, he believes, with a seven-day full trial he recommends. [01:13:44] [hpp8e7NZsDY; Schedule and launch, line 398]
 - claim (method): Tim Yakubson says: Then build LinkedIn sequences and fix what fails, in a repeating daily cycle. [00:13:25] [JV1rc3lbUZ4; Day to day, line 74]
-
-## Managing AI agents
-
-Sources: 3
-Also called: agent management, agents per person, human-to-agent ratio, span of control, agent autonomy
-
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Many humans are now a meat proxy, copy-paste middleware between AI sessions and agents, which does not scale. [00:09:16] [SIXvzGXWwPk; Position, line 14]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The new core skill is managing agents through delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Position, line 15]
-- claim (advice): Mike Molinet (guest), Sophie (host) says: He has advised starting with 3 to 5 agents per person; he now thinks 6 to 8 can work. [00:13:50, 00:14:19, 00:14:56] [SIXvzGXWwPk; Position, line 16]
-- claim (advice): Mike Molinet (guest), Sophie (host) says: Humans should steer, set direction and bring creative ideas while agents do busy work. [00:09:16, 00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 88]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Across SDRs, AEs and marketers, 50 employees could mean 300 agents. [00:12:48, 00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 112]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: People who never managed will struggle with agents; executives already know delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 115]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Few people, Molinet included, have mastered managing agents, since agents work differently from people. [00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 117]
-- claim (result): Mike Molinet (guest), Sophie (host) says: One Dock user messaged that they reached eight agents after a week. [00:14:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 122]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Agents and humans are alike in many ways, including memory and context. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 128]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Span of control matters for agents as it does for humans. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 129]
-- claim (method): Mike Molinet (guest), Sophie (host) says: On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 130]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 133]
-- example: The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 142]
-- claim (prediction): Patrick Spychalski says: Agents will eventually run everything with no pointing and clicking, taking on more intellectual work over time. They already build and test workflows and run outbound campaigns, and will in time write copy, analyze campaigns, retest and create new audiences. [01:18:11, 01:18:41, 01:19:04] [3jIhI-joTMc; Where it is going, line 467]
-- claim (prediction): Patrick Spychalski says: Agents will optimize workflows, such as rewriting weak campaigns, and if later-stage deals close less they may analyze calls and suggest changes. [01:19:56] [3jIhI-joTMc; Where it is going, line 475]
-- claim (result): Auré and an unnamed Cargo host says: Cargo itself runs at level 4 of GTM autonomy today. [37:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 23]
-- claim (explanation): Auré and an unnamed Cargo host says: With agents it is hard to know what ran last night, what the agent changed and what it got wrong, and hard to stop specific things it has built. Cargo hit this when it began building its own GTM with coding agents. [05:28, 05:58] Sells: Cargo (own-offer). [b5cY2WkqlXs; The problem, line 34]
-- claim (product): Auré and an unnamed Cargo host says: The promise is a proactive agent that finds its own work, proposes PRs and runs once you approve. [15:54] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 56]
-- claim (explanation): Auré and an unnamed Cargo host says: Later in the webinar, the level 5 goal is described as the engine doing the job with no human review. [38:26, 38:53] Sells: Cargo (own-offer). [b5cY2WkqlXs; Five levels of autonomy, line 72]
-- example: Cargo's own repo opens many pull requests about things to build, which can be based on initiatives such as raising revenue and can name the TAM to engage. In one, the agent planned to engage 100 founder-led-sales accounts from YC and Speedrun; merging the pull request starts the work. [32:52, 33:22] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 139]
-- example: At Cargo the system can take over outbound, does customer success, ships product PRs from feedback and reads product logs to detect what needs improving. [33:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 144]
-- claim (result): Auré and an unnamed Cargo host says: Getting from level 3 to level 4 took longer than expected. Too much autonomy early gives ideas that make no sense because the agent does not know the business; early pull requests made nonsensical suggestions about customers, markets to pursue and whom to contact. The agent has to be taught, iteratively, what matters and what does not. [37:01, 37:31, 37:56] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 151]
-- claim (prediction): Auré and an unnamed Cargo host says: Cargo aims to reach level 5 of GTM autonomy within six months. [38:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 156]
-- claim (advice): Auré and an unnamed Cargo host says: The more detail on the plan and its constraints up front, the shorter the agent's learning period. Told only to raise revenue, for example, it may take the fastest route, such as asking customers to spend more, which may not be sensible. [38:53, 39:24] [b5cY2WkqlXs; Getting from level 3 to level 4, line 157]
-- example: Outbound needs no human until the lead reaches a salesperson. [41:01] [b5cY2WkqlXs; Bigger organizations, line 166]
-- claim (opinion): Auré and an unnamed Cargo host says: Not all of GTM can run automated, but some parts should be able to. [41:31] [b5cY2WkqlXs; Bigger organizations, line 167]
 
 ## Sales call support
 
@@ -2920,33 +2978,6 @@ Items:
 - claim (method): Mike Molinet (guest), Sophie (host) says: His agents answer support tickets at 2 a.m. while he sleeps. [00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 90]
 - claim (method): Mike Molinet (guest), Sophie (host) says: His agent sends check-in emails to users doing well, very well or poorly. [00:13:50] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 121]
 
-## AI adoption
-
-Sources: 2
-Also called: AI power users, how people use AI, what is an agent
-
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
-- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
-- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
-- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
-- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
-- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
-- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
-- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
-- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
-- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
-- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
-
 ## Cold email workload
 
 Sources: 2
@@ -2965,6 +2996,56 @@ Items:
 - claim (opinion): Austin Schneider says: He found the email infrastructure setup process daunting at first and once hired a team to do it because it took so long. [03:59] [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 56]
 - claim (product): Austin Schneider says: He says Instantly's done-for-you setup saves him a lot of time and hassle. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 71]
 - claim (product): Austin Schneider says: He frames AI writing as avoiding writing 25 personal emails by hand. [07:37, 08:18] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 112]
+
+## Company context for agents
+
+Sources: 2
+Also called: call capture, context capture, context layer, context graph, revenue data layer, semantic layer
+
+Links:
+- shapes: AI assistants in outbound. An agent is useless without context, so context capture comes first. [b5cY2WkqlXs; Cookbooks, line 101]
+- comes before: List building. TAM building is run after context is updated and uses it to suggest a first TAM. [b5cY2WkqlXs; 2. TAM building, line 116]
+- shapes: Managing AI agents. An agent is only as good as the data under it. [-dwof7n7ELE; Position, line 12]
+- is part of: RevOps role. Owning how metrics are measured is named as RevOps work. [-dwof7n7ELE; Jobs and the future of RevOps, line 146]
+
+Items:
+- claim (advice): Auré and an unnamed Cargo host says: An agent is useless without context, so context capture comes first. [23:27] [b5cY2WkqlXs; Cookbooks, line 101]
+- tool: The call capture skill extracts company context into the repo. A script runs daily at 07:00 UTC to fetch call transcripts, and a daily pull request brings in the latest calls and summaries and updates the context layer with their objects and insights. Each morning you merge it, or comment so it gets edited (example prepared earlier on another repo). [07:00, 23:53, 26:32, 27:02, 27:33, 31:15] Sells: Cargo (own-offer). [b5cY2WkqlXs; 1. Call capture, line 107]
+- claim (advice): Auré and an unnamed Cargo host says: Record everything for the agent, including internal calls, customer calls if possible, and Slack channels. [37:56, 38:26] [b5cY2WkqlXs; Getting from level 3 to level 4, line 155]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: An agent is only as good as the data under it, and looking after that data has been RevOps' job. [01:49] [-dwof7n7ELE; Position, line 12]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Hallucination is the first thing people blame for wrong answers, but stronger models alone do not remove the problem. [07:35, 08:01] [-dwof7n7ELE; Position, line 14]
+- claim (method): Guillaume Jacquet and Matthew Volm says: To build the data base the hard route, with your own data team and business analysts, start by writing the metric definitions. [17:27] [-dwof7n7ELE; Actions and next steps, line 19]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Settle in detail how figures roll up, such as by quarter and velocity, starting from raw facts before totals. [17:27] [-dwof7n7ELE; Actions and next steps, line 22]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Define how the different account records are reconciled. [17:57] [-dwof7n7ELE; Actions and next steps, line 23]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Make the many spreadsheet versions of the data agree; he gives 16 versions. [17:57] [-dwof7n7ELE; Actions and next steps, line 24]
+- claim (method): Guillaume Jacquet and Matthew Volm says: Load the data into BigQuery, then connect it into a context graph with each account linked to all its contacts. [17:57] [-dwof7n7ELE; Actions and next steps, line 25]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: There is no shortcut to building the semantic layer. [18:24] Sells: Vasco (own-offer). [-dwof7n7ELE; Actions and next steps, line 28]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Claude made him feel he had superpowers after about two months of use, but easy, good-looking answers lead people to trust them without knowing how to check them. [02:16, 02:48] [-dwof7n7ELE; The problem: confident but wrong, line 31]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: The risk of wrong answers grows when Stripe, Gong, HubSpot, Salesforce, Slack and other sources are combined through MCP, and the combined output may report that you are on track. [03:19, 03:44] [-dwof7n7ELE; The problem: confident but wrong, line 33]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Claude's output looks polished and confident, so you feel you understand the whole business. Starting is so easy and the first answer so confident that the gains look easy too. [04:12, 35:15] [-dwof7n7ELE; The problem: confident but wrong, line 35]
+- example: Scenario he says he hears from CROs and VPs of Sales: a new VP of RevOps promises the CRO an AI strategy and connects HubSpot, Salesforce, Gong, Slack and Zenith (name not checked) through MCP. The reports impress a high-stakes weekly business review and everything looks on plan, but definitions differ, a conversion rate is wrong, something said on a call never reached the CRM so a real risk read as fine, the revenue target is missed by 21%, and it is realised late that much more pipeline is needed to make the quarter. [04:31, 05:00, 05:28, 05:52] [-dwof7n7ELE; The problem: confident but wrong, line 36]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Connecting systems and APIs will not by itself make a tool understand your business accurately. [05:28, 05:52] Sells: Vasco (own-offer). [-dwof7n7ELE; The problem: confident but wrong, line 41]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: AI sounds like a person who knows, so your job is to question what it returns. [06:18, 06:47] [-dwof7n7ELE; The problem: confident but wrong, line 44]
+- example: Asked how many deals closed this year, Claude queries the systems and guesses what the data means. Old CRM setup decisions, with HubSpot as his example, create technical quirks that make those guesses wrong. [08:01, 08:29, 08:52] [-dwof7n7ELE; The problem: confident but wrong, line 46]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: A model will not know your company's own terms unless they are connected to it. [09:21] [-dwof7n7ELE; The problem: confident but wrong, line 48]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Accurate answers need identity resolution: one person or account recognised as the same across HubSpot, Salesforce, Intercom and Slack. Without it, some account data will always be off. [09:48, 10:18] [-dwof7n7ELE; The four things that make answers accurate, line 54]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Accurate answers need agreed meanings for measures such as ARR. Without shared definitions, marketing and others ask Claude and present stories built on metrics RevOps does not recognise. [10:18, 10:46] [-dwof7n7ELE; The four things that make answers accurate, line 55]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Accurate answers need actuals compared with targets (inferred from garbled captions), which is what you take to the CRO, because whether a figure is good or bad depends on what you set out to achieve. [11:12, 11:23] [-dwof7n7ELE; The four things that make answers accurate, line 56]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Accurate answers need memory: past results and judgements are kept, so they are not worked out again each time. [11:23] [-dwof7n7ELE; The four things that make answers accurate, line 57]
+- claim (result): Guillaume Jacquet and Matthew Volm says: With a context graph built for LLMs, the same questions on the same data go from 11 to 30% accuracy up to 98%. That gap separates a prototype from a production agent trusted for daily decisions. [11:46] Sells: Vasco (own-offer). [-dwof7n7ELE; The four things that make answers accurate, line 62]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Answers that are 11 to 30% accurate cannot support a decision, while 98% accurate answers can. [12:14] [-dwof7n7ELE; The four things that make answers accurate, line 64]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: RevOps has long said a company needs a data dictionary. [12:14, 12:44] [-dwof7n7ELE; The four things that make answers accurate, line 65]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Without a data dictionary, people go straight to the source and build data points that support their own story; sales reps are skilled at picking data that sells whatever case they want. [13:42] [-dwof7n7ELE; The four things that make answers accurate, line 66]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: BI tools such as Looker, Tableau and Power BI hit the same problem 10 years ago, and it has now returned in the AI era. [16:36, 17:27] [-dwof7n7ELE; Why the semantic layer matters, line 70]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Accurate BI needs a semantic layer between the data sources and the dashboards that holds definitions and identity resolution. He cites Gartner that about 70 to 80% of BI projects fail, which he ties to not building that layer. [17:05] Sells: Vasco (own-offer). [-dwof7n7ELE; Why the semantic layer matters, line 71]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: LLMs reason better on a context graph and can find their own way through it. [18:24] Sells: Vasco (own-offer). [-dwof7n7ELE; Why the semantic layer matters, line 74]
+- claim (product): Guillaume Jacquet and Matthew Volm says: Vasco's engineers have spent some years building the semantic layer properly. [18:24] Sells: Vasco (own-offer). [-dwof7n7ELE; Why the semantic layer matters, line 75]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Connecting identities across Gong, HubSpot, Salesforce and other tools sounds very hard, and agreeing definitions and keeping memory add to the workload, so where to start is unclear. [15:48, 16:10] [-dwof7n7ELE; Why the semantic layer matters, line 76]
+- claim (explanation): Guillaume Jacquet and Matthew Volm says: Reporting becomes easy and accurate when it rests on four parts: identity, metric definitions, actuals against targets and memory. [26:13] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 132]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: The worst case is a well-received report that proves half wrong and has to be rebuilt. [26:45] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 133]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: At RevOps conferences he hears that bad data and CRM limits eat the time meant for strategy. AI can be the catalyst to clean the data, because it only works on well-built systems. [28:54, 29:24] [-dwof7n7ELE; Jobs and the future of RevOps, line 139]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: You can keep your CRM platform and add the semantic layer he described to get what the CRM lacks. [29:39] Sells: Vasco (own-offer). [-dwof7n7ELE; Jobs and the future of RevOps, line 143]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Much unseen groundwork comes first, such as writing job descriptions nobody enjoys writing, and he would rather do the hard work up front. Without it, months later the demos and slides still have not reached production. [35:37, 36:20, 36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 176]
 
 ## Contact data quality
 
@@ -3087,6 +3168,24 @@ Items:
 - claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: As a company grows its facts change, so its claim can become being the biggest or having the most templates or designers. [19:45, 19:52, 20:01] [Wnwr4UOdpjQ; Differentiation, line 82]
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The core message to closed-lost accounts: you said no to replacing your whole billing system; this is something else. [00:28:39] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 114]
 
+## Sales team management
+
+Sources: 2
+Also called: SDR management, rep performance, rep evaluation, sales soft skills
+
+Links:
+- is done with: Managing AI agents. Agents can take over managers' data work, call review and deal review. [-dwof7n7ELE; Results to show, line 168]
+- is shaped by: Outbound metrics. Without the metrics, rep judgments become guesses such as a PIP. [F1U-YNM3zoA; Converting: soft skills, line 191]
+
+Items:
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure reps against each other, including rep soft skills, only after the four upstream C's and upstream KPIs are fixed and equal across reps, and ICP and territory are uniform. [00:50:25, 00:50:27, 00:50:46, 00:50:55, 00:50:57] [F1U-YNM3zoA; Position, line 16]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The converting C covers rep soft skills such as objection handling. [00:50:06, 00:50:18] [F1U-YNM3zoA; Converting: soft skills, line 187]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Do not judge an SDR on top-line meetings booked without checking ICP, territory, data source and export flow. [00:50:59, 00:51:12, 00:51:16, 00:51:21] [F1U-YNM3zoA; Converting: soft skills, line 189]
+- claim (result): Guillaume Jacquet and Matthew Volm says: The SaaS benchmark for quota to OTE is 4 to 5 times, so a rep paid 200 thousand should book 800 thousand to 1 million. [31:53, 32:17] [-dwof7n7ELE; Results to show, line 159]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: The ratio of managers to individual contributors is usually 1 to 5 for reps or SDRs, and agents can make it 1 to 10 by taking over managers' data work, call review, playbook checks, alerts and deal review. A wider ratio lets a company scale with fewer managers and more contributors. [33:24, 33:54, 33:56] [-dwof7n7ELE; Results to show, line 160]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: Reps spend much of their time on account research. In the best case a rep's bookings reach 2 million as selling time rises from 30% to as much as 95%, and RevOps people who can show this metric moving become heroes. [32:17, 33:01] [-dwof7n7ELE; Results to show, line 164]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: An assistant that coaches the rep can also raise win rate. [33:01] [-dwof7n7ELE; Results to show, line 166]
+
 ## Winning first clients
 
 Sources: 2
@@ -3147,20 +3246,6 @@ Also called: 10x marketer, 10x seller, AI for business work, coding harnesses
 - claim (explanation): Mike Molinet (guest), Sophie (host) says: Coding has software factories where agents hand off work and the engineer leaves the middle. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 85]
 - claim (explanation): Mike Molinet (guest), Sophie (host) says: Business work has an equivalent of software factories, with a different shape. [00:08:49] [SIXvzGXWwPk; What the most AI-pilled teams do, line 86]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Meeting users in their channels could help close the 10x seller and marketer gap. [00:16:58, 00:17:25] [SIXvzGXWwPk; Meeting business users where they are, line 150]
-
-## Company context for agents
-
-Sources: 1
-Also called: call capture, context capture, context layer
-
-Links:
-- shapes: AI assistants in outbound. An agent is useless without context, so context capture comes first. [b5cY2WkqlXs; Cookbooks, line 101]
-- comes before: List building. TAM building is run after context is updated and uses it to suggest a first TAM. [b5cY2WkqlXs; 2. TAM building, line 116]
-
-Items:
-- claim (advice): Auré and an unnamed Cargo host says: An agent is useless without context, so context capture comes first. [23:27] [b5cY2WkqlXs; Cookbooks, line 101]
-- tool: The call capture skill extracts company context into the repo. A script runs daily at 07:00 UTC to fetch call transcripts, and a daily pull request brings in the latest calls and summaries and updates the context layer with their objects and insights. Each morning you merge it, or comment so it gets edited (example prepared earlier on another repo). [07:00, 23:53, 26:32, 27:02, 27:33, 31:15] Sells: Cargo (own-offer). [b5cY2WkqlXs; 1. Call capture, line 107]
-- claim (advice): Auré and an unnamed Cargo host says: Record everything for the agent, including internal calls, customer calls if possible, and Slack channels. [37:56, 38:26] [b5cY2WkqlXs; Getting from level 3 to level 4, line 155]
 
 ## Creator and content research
 
@@ -3450,6 +3535,30 @@ Items:
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Timing on when to back off or push came from close work with sales, who ran budget and qualification checks, and from knowing the incumbent. [00:25:42] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 102]
 - example: His latest move was offering cocktails in Chicago; the contact declined but asked for a call the next week with the founder. [00:26:06, 00:26:36] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 104]
 
+## RevOps role
+
+Sources: 1
+Also called: RevOps, revenue operations
+
+Links:
+- includes: Company context for agents. Owning how metrics are measured is named as RevOps work. [-dwof7n7ELE; Jobs and the future of RevOps, line 146]
+
+Items:
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Fixing the data behind wrong AI answers is RevOps' responsibility. [15:25] [-dwof7n7ELE; Position, line 15]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Pressure to adopt AI from VCs, boards, executives and the wider company creates the opening for RevOps. [29:24] [-dwof7n7ELE; Jobs and the future of RevOps, line 141]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: RevOps can take a strategic role and stop making weekly reports for people who ask without much thought. [29:39] [-dwof7n7ELE; Jobs and the future of RevOps, line 142]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: RevOps people suit this AI work because they are systems people. [30:09] [-dwof7n7ELE; Jobs and the future of RevOps, line 144]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: Self-serve answers through Claude can replace many ad hoc tickets to RevOps. [14:10, 14:34] [-dwof7n7ELE; Jobs and the future of RevOps, line 145]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: RevOps, not a data team lacking business detail, should own how metrics are measured. Owning this is a chance to get a strategic seat that should not be missed. [14:10, 14:54] [-dwof7n7ELE; Jobs and the future of RevOps, line 146]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: RevOps should prove ROI with data, with four metrics at the centre. [31:00, 31:53] [-dwof7n7ELE; Results to show, line 150]
+- claim (result): Guillaume Jacquet and Matthew Volm says: About 30% of RevOps time goes to system building and 70% to other, largely reactive work (garbled). Giving the team self-serve BI through agents returns time to RevOps for building systems. [33:56, 34:26] [-dwof7n7ELE; Results to show, line 161]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: A metric to show is speed of insight to the CRO (inferred): data arrives at the start of the month, not a month late. [34:26] [-dwof7n7ELE; Results to show, line 162]
+- claim (prediction): Guillaume Jacquet and Matthew Volm says: In his model, at 5 to 20 million ARR, moving these metrics is worth 1.2 to 3.4 million. He calls that almost 30% of revenue from basics alone, though 1.2 on 5 is 24% and 3.4 on 20 is 17%. [34:26, 34:48] [-dwof7n7ELE; Results to show, line 171]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Doing the groundwork for agents puts you far ahead of others, including your own team. [36:05, 36:20] [-dwof7n7ELE; The trap and the cost of waiting, line 177]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: A CRO's job lasts about 18 months, with about two quarters to prove themselves, and helping the CRO succeed can make you a hero with a seat at the table. [36:47, 36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 179]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: The alternative to leading the AI work is being handed urgent tasks with no agenda of your own. [36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 181]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Sticking with the status quo is how you end up on the chopping block, and there is plenty of unfinished strategic work to take on. [37:22, 37:48] [-dwof7n7ELE; The trap and the cost of waiting, line 183]
+
 ## Sales and marketing alignment
 
 Sources: 1
@@ -3471,19 +3580,6 @@ Items:
 - claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The biggest ABM mistake is relying on tech without strategy and sales alignment; tech does little without them. [00:34:32, 00:47:22] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 146]
 - claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The gifting play won sales alignment and executive buy-in internally. [00:43:58] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 166]
 - claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: At Lendio the AE is the centre of the marketing, appearing in ads, cold outreach, nurture, the handwritten note and the follow-up call, to build trust person-to-person, not only company-to-company. Prospects have said they saw the AE's face everywhere. [00:41:46, 00:42:12] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 196]
-
-## Sales team management
-
-Sources: 1
-Also called: SDR management, rep performance, rep evaluation, sales soft skills
-
-Links:
-- is shaped by: Outbound metrics. Without the metrics, rep judgments become guesses such as a PIP. [F1U-YNM3zoA; Converting: soft skills, line 191]
-
-Items:
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure reps against each other, including rep soft skills, only after the four upstream C's and upstream KPIs are fixed and equal across reps, and ICP and territory are uniform. [00:50:25, 00:50:27, 00:50:46, 00:50:55, 00:50:57] [F1U-YNM3zoA; Position, line 16]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The converting C covers rep soft skills such as objection handling. [00:50:06, 00:50:18] [F1U-YNM3zoA; Converting: soft skills, line 187]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Do not judge an SDR on top-line meetings booked without checking ICP, territory, data source and export flow. [00:50:59, 00:51:12, 00:51:16, 00:51:21] [F1U-YNM3zoA; Converting: soft skills, line 189]
 
 ## SEO content
 
@@ -3528,6 +3624,7 @@ Items:
 
 ## Sources
 
+- -dwof7n7ELE: RevOpsAF Podcast Episode 92: Why AI Agents Need RevOps, Guillaume Jacquet and Matthew Volm. https://www.youtube.com/watch?v=-dwof7n7ELE
 - 3jIhI-joTMc: GTM Engineering in 2026 - A Complete Walkthrough, Patrick Spychalski. https://www.youtube.com/watch?v=3jIhI-joTMc
 - 53XfM3wM7HI: How to Use PredictLeads in 2026: Sales Signals and Triggers in Claude (Full Tutorial), Tim Yakubson. https://www.youtube.com/watch?v=53XfM3wM7HI
 - 9ZgJyU9OCx0: How To Use Apollo.io 2026 - Full Tutorial, Tim Yakubson. https://www.youtube.com/watch?v=9ZgJyU9OCx0

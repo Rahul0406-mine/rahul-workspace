@@ -748,6 +748,24 @@
      "where": "Side topics, line 155"
     }
    }
+  },
+  "-dwof7n7ELE": {
+   "title": "RevOpsAF Podcast Episode 92: Why AI Agents Need RevOps",
+   "speaker": "Guillaume Jacquet and Matthew Volm",
+   "file": "Work/condensed/revopsaf-podcast-episode-92-why-ai-agents-need.md",
+   "link": "https://www.youtube.com/watch?v=-dwof7n7ELE",
+   "interests": {
+    "Vasco": {
+     "kind": "own-offer",
+     "seen_in": "-dwof7n7ELE",
+     "where": "Side topics, line 190"
+    },
+    "RevOps Co-op": {
+     "kind": "own-offer",
+     "seen_in": "-dwof7n7ELE",
+     "where": "Side topics, line 191"
+    }
+   }
   }
  },
  "topics": {
@@ -14115,6 +14133,24 @@
      "quote": "Points to a next video on getting 240 positive replies in one week. [11:53]",
      "where": "Side topics, line 157",
      "source": "BUG4J-NFA9A"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Vasco",
+     "text": "Guillaume Jacquet sells Vasco, a revenue data layer for AI agents, and gains from the approach he recommends. [01:49, 18:24]",
+     "quote": "Jacquet sells Vasco, a revenue data layer for AI agents, and gains from the approach he recommends. [01:49, 18:24]",
+     "where": "Side topics, line 190",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "RevOps Co-op",
+     "text": "Matthew Volm runs RevOps Co-op, whose own podcast this is, and puts the community at more than 20,000 professionals. [00:26]",
+     "quote": "Volm runs RevOps Co-op, whose own podcast this is; he puts the community at more than 20,000 professionals. [00:26]",
+     "where": "Side topics, line 191",
+     "source": "-dwof7n7ELE"
     }
    ],
    "related": {},
@@ -14142,7 +14178,8 @@
     "JV1rc3lbUZ4",
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "-dwof7n7ELE"
    ]
   },
   "data enrichment": {
@@ -15109,6 +15146,14 @@
      "quote": "A speaker: first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12]",
      "where": "Scope beyond outbound, line 83",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24]",
+     "quote": "Jacquet's agent example: preparing account research. [31:24]",
+     "where": "Results to show, line 151",
+     "source": "-dwof7n7ELE"
     }
    ],
    "related": {
@@ -15184,6 +15229,17 @@
       "quote": "better cold call pitches, or knowing how to sell",
       "where": "First build: account research agent, line 127"
      }
+    ],
+    "managing ai agents": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "tool-for",
+      "from": "managing ai agents",
+      "to": "account research",
+      "reason": "Every team can have an agent that prepares research and surfaces signals.",
+      "quote": "Jacquet: every team can have an agent that prepares research and surfaces signals. [31:24]",
+      "where": "Results to show, line 154"
+     }
     ]
    },
    "sources": [
@@ -15191,7 +15247,8 @@
     "DtiKujg-gfc",
     "dWLu_pxswo8",
     "DoPx2vGYkoA",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "-dwof7n7ELE"
    ]
   },
   "stakeholder mapping": {
@@ -21070,6 +21127,24 @@
      "quote": "Host: frontier labs have done very well at automating coding work. [42:57]",
      "where": "Where this is going, line 181",
      "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Operators ask whether agents will replace them, but in almost 18 years of work he has never had more to do than now. [27:16, 27:42]",
+     "quote": "Volm: operators ask whether agents will replace them. [27:16]",
+     "where": "Jobs and the future of RevOps, line 136",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Everyone can get a team of AI agents that sharply raises productivity. [28:31]",
+     "quote": "Jacquet: everyone can get a team of AI agents that sharply raises productivity. [28:31]",
+     "where": "Jobs and the future of RevOps, line 138",
+     "source": "-dwof7n7ELE"
     }
    ],
    "related": {},
@@ -21077,7 +21152,8 @@
     "DtiKujg-gfc",
     "dvSdi86fa9A",
     "SIXvzGXWwPk",
-    "b5cY2WkqlXs"
+    "b5cY2WkqlXs",
+    "-dwof7n7ELE"
    ]
   },
   "product marketing role": {
@@ -22894,6 +22970,42 @@
      "quote": "do not judge an SDR on top-line meetings booked without checking ICP, territory, data source and export flow",
      "where": "Converting: soft skills, line 189",
      "source": "F1U-YNM3zoA"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The SaaS benchmark for quota to OTE is 4 to 5 times, so a rep paid 200 thousand should book 800 thousand to 1 million. [31:53, 32:17]",
+     "quote": "| Quota to OTE | SaaS benchmark is 4 to 5 times, so a rep paid 200 thousand should book 800 thousand to 1 million | [31:53, 32:17] |",
+     "where": "Results to show, line 159",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "The ratio of managers to individual contributors is usually 1 to 5 for reps or SDRs, and agents can make it 1 to 10 by taking over managers' data work, call review, playbook checks, alerts and deal review. A wider ratio lets a company scale with fewer managers and more contributors. [33:24, 33:54, 33:56]",
+     "quote": "| Manager to individual contributor | Usually 1 to 5 for reps or SDRs; agents can make it 1 to 10 | [33:24, 33:54] |",
+     "where": "Results to show, line 160",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Reps spend much of their time on account research. In the best case a rep's bookings reach 2 million as selling time rises from 30% to as much as 95%, and RevOps people who can show this metric moving become heroes. [32:17, 33:01]",
+     "quote": "Jacquet: reps spend much of their time on account research. [32:17]",
+     "where": "Results to show, line 164",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "An assistant that coaches the rep can also raise win rate. [33:01]",
+     "quote": "Jacquet: an assistant that coaches the rep can also raise win rate. [33:01]",
+     "where": "Results to show, line 166",
+     "source": "-dwof7n7ELE"
     }
    ],
    "related": {
@@ -22907,10 +23019,22 @@
       "quote": "without these metrics, people jump to conclusions, such as putting a rep on a PIP or a rep blaming garbage data",
       "where": "Converting: soft skills, line 191"
      }
+    ],
+    "managing ai agents": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "tool-for",
+      "from": "managing ai agents",
+      "to": "sales team management",
+      "reason": "Agents can take over managers' data work, call review and deal review.",
+      "quote": "Jacquet: agents can take over managers' data work, call review, playbook checks, alerts and deal review. [33:24]",
+      "where": "Results to show, line 168"
+     }
     ]
    },
    "sources": [
-    "F1U-YNM3zoA"
+    "F1U-YNM3zoA",
+    "-dwof7n7ELE"
    ]
   },
   "contact data quality": {
@@ -24659,6 +24783,86 @@
      "quote": "It is quick, cheap to do in-house and needs no agency. [16:18]",
      "where": "1. ICP definition, line 94",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Hire an ICP analyst agent, because today the ICP sits in about five spreadsheets and Google Docs and keeps changing, and learning why customers buy or leave means hearing thousands of calls. [22:33, 22:58, 23:26]",
+     "quote": "Jacquet: today the ICP sits in about five spreadsheets and Google Docs and keeps changing. [22:33, 22:58]",
+     "where": "Worked example: an ICP analyst agent, line 102",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The ICP analyst agent reports to the VP of Marketing or the CRO and outputs a quarterly ICP analysis. The team stops the yearly ICP debate from memory and arguing from the last closed deal. [23:26]",
+     "quote": "Jacquet: it reports to the VP of Marketing or the CRO. [23:26]",
+     "where": "Worked example: an ICP analyst agent, line 105",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The job profile goes into Claude with little extra prompting, on top of correct data. The demo result shown on screen came from a single prompt using this method. [23:55, 24:10, 24:29]",
+     "quote": "Jacquet: the job profile goes into Claude with little extra prompting, on top of correct data. [23:55, 24:10]",
+     "where": "Worked example: an ICP analyst agent, line 108",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo gave five defining customer traits, of which only some can be made out: B2B SaaS, a size range of 1 to 100 million (measure not clear), HubSpot as the main CRM, and selling into the US and Canada. [24:29]",
+     "quote": "Demo output: five defining customer traits, of which only some can be made out. [24:29]",
+     "where": "Worked example: an ICP analyst agent, line 110",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo gave a combined ICP view with ACV range, close rate, the category the ICP sits in, and reasons for buying taken from calls on all deals closed in the last two quarters. [24:29, 24:55]",
+     "quote": "Demo output: a combined ICP view. [24:29]",
+     "where": "Worked example: an ICP analyst agent, line 115",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo listed customer pain points: CRM data integrity, channel attribution and reporting limits. [24:55, 25:16]",
+     "quote": "Demo pain point: CRM data integrity. [24:55, 25:16]",
+     "where": "Worked example: an ICP analyst agent, line 120",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo listed buying triggers: a VP of RevOps is hired or promoted, and preparing QBRs takes a lot of manual work. [25:16]",
+     "quote": "Demo buying trigger: a VP of RevOps is hired or promoted. [25:16]",
+     "where": "Worked example: an ICP analyst agent, line 123",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo showed the spread of customers by company size and by geography, and performance by channel. [25:46]",
+     "quote": "Demo output: spread of customers by company size. [25:46]",
+     "where": "Worked example: an ICP analyst agent, line 125",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo gave targeting recommendations and what each function should do to improve. [25:46]",
+     "quote": "Demo output: targeting recommendations. [25:46]",
+     "where": "Worked example: an ICP analyst agent, line 128",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo estimated that following the plan adds about 100 thousand (captions unclear on the measure) and cuts churn by 45 thousand. [25:46]",
+     "quote": "Demo estimate: following the plan adds about 100 thousand (captions unclear on the measure). [25:46]",
+     "where": "Worked example: an ICP analyst agent, line 130",
+     "source": "-dwof7n7ELE"
     }
    ],
    "related": {
@@ -24747,6 +24951,17 @@
       "quote": "With too few deals (common early on and with high contract values), test messaging on different ICPs. [16:48, 17:09]",
       "where": "1. ICP definition, line 97"
      }
+    ],
+    "managing ai agents": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "tool-for",
+      "from": "managing ai agents",
+      "to": "ideal customer profile",
+      "reason": "An ICP analyst agent is hired to work on the ICP.",
+      "quote": "Jacquet: hire an ICP analyst agent for this. [22:58, 23:26]",
+      "where": "Worked example: an ICP analyst agent, line 104"
+     }
     ]
    },
    "sources": [
@@ -24756,7 +24971,8 @@
     "J04_XStLzP0",
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "-dwof7n7ELE"
    ]
   },
   "build versus buy": {
@@ -25385,12 +25601,22 @@
      "quote": "Host: audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59]",
      "where": "Side topics, line 192",
      "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12]",
+     "quote": "Volm: your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. [37:48]",
+     "where": "The trap and the cost of waiting, line 185",
+     "source": "-dwof7n7ELE"
     }
    ],
    "related": {},
    "sources": [
     "SIXvzGXWwPk",
-    "b5cY2WkqlXs"
+    "b5cY2WkqlXs",
+    "-dwof7n7ELE"
    ]
   },
   "managing ai agents": {
@@ -25632,13 +25858,113 @@
      "quote": "Auré: not all of GTM can run automated, but some parts should be able to. [41:31]",
      "where": "Bigger organizations, line 167",
      "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Agents can give a team superpowers if they are built the right way. [01:49, 02:16]",
+     "quote": "Jacquet: agents can give a team superpowers if they are built the right way. [01:49, 02:16]",
+     "where": "Position, line 13",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Treat an agent like a new hire, not something that reads your mind from a few words. Give it the same context and feedback a person hired for that job would get. [20:31]",
+     "quote": "Jacquet: treat an agent like a new hire, not something that reads your mind from a few words. [20:31]",
+     "where": "Position, line 16",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The payoff to weigh against the build effort is an agent that, set up correctly, does manual work nonstop, through nights and evenings, at over 98% accuracy instead of 10 to 30%. [18:48, 19:21]",
+     "quote": "Volm: an agent working through nights and evenings is the payoff to weigh against the build effort. [18:48]",
+     "where": "Agents as hires, line 80",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Handing work to agents is uncomfortable for operators, because it is work they used to do themselves. [19:42]",
+     "quote": "Volm: this is uncomfortable for operators, because it is work they used to do themselves. [19:42]",
+     "where": "Agents as hires, line 82",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Prompting an agent is not very hard: write the prompt as the job description you would use to hire someone for that work, framed as a job to be done as product teams do. Results are much better this way. [21:00, 21:27]",
+     "quote": "Jacquet: the prompting itself is not very hard. [21:00]",
+     "where": "Agents as hires, line 85",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His agent scorecard states the job it is hired to do; who it reports to (CRO or a lower manager, which shapes the depth of insight); cadence, such as weekly or daily; outputs that land in someone's inbox; trade-offs, meaning what the team stops doing; and KPIs and results, meaning how it works and what it should deliver. [21:49, 22:06, 22:33, 23:26]",
+     "quote": "Jacquet's agent scorecard:",
+     "where": "Agents as hires, line 90",
+     "source": "-dwof7n7ELE"
     }
    ],
-   "related": {},
+   "related": {
+    "company context for agents": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "shapes",
+      "from": "company context for agents",
+      "to": "managing ai agents",
+      "reason": "An agent is only as good as the data under it.",
+      "quote": "Jacquet: an agent is only as good as the data under it, and that data has been RevOps' job. [01:49]",
+      "where": "Position, line 12"
+     }
+    ],
+    "ideal customer profile": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "tool-for",
+      "from": "managing ai agents",
+      "to": "ideal customer profile",
+      "reason": "An ICP analyst agent is hired to work on the ICP.",
+      "quote": "Jacquet: hire an ICP analyst agent for this. [22:58, 23:26]",
+      "where": "Worked example: an ICP analyst agent, line 104"
+     }
+    ],
+    "account research": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "tool-for",
+      "from": "managing ai agents",
+      "to": "account research",
+      "reason": "Every team can have an agent that prepares research and surfaces signals.",
+      "quote": "Jacquet: every team can have an agent that prepares research and surfaces signals. [31:24]",
+      "where": "Results to show, line 154"
+     }
+    ],
+    "sales team management": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "tool-for",
+      "from": "managing ai agents",
+      "to": "sales team management",
+      "reason": "Agents can take over managers' data work, call review and deal review.",
+      "quote": "Jacquet: agents can take over managers' data work, call review, playbook checks, alerts and deal review. [33:24]",
+      "where": "Results to show, line 168"
+     }
+    ]
+   },
    "sources": [
     "SIXvzGXWwPk",
     "3jIhI-joTMc",
-    "b5cY2WkqlXs"
+    "b5cY2WkqlXs",
+    "-dwof7n7ELE"
    ]
   },
   "linkedin outreach": {
@@ -28288,7 +28614,10 @@
    "aliases": [
     "call capture",
     "context capture",
-    "context layer"
+    "context layer",
+    "context graph",
+    "revenue data layer",
+    "semantic layer"
    ],
    "items": [
     {
@@ -28316,6 +28645,310 @@
      "quote": "Auré: record everything, including internal calls, customer calls if possible, and Slack channels. [37:56, 38:26]",
      "where": "Getting from level 3 to level 4, line 155",
      "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An agent is only as good as the data under it, and looking after that data has been RevOps' job. [01:49]",
+     "quote": "Jacquet: an agent is only as good as the data under it, and that data has been RevOps' job. [01:49]",
+     "where": "Position, line 12",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Hallucination is the first thing people blame for wrong answers, but stronger models alone do not remove the problem. [07:35, 08:01]",
+     "quote": "Jacquet: hallucination is the first thing people blame, but stronger models alone do not remove the problem. [07:35, 08:01]",
+     "where": "Position, line 14",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "To build the data base the hard route, with your own data team and business analysts, start by writing the metric definitions. [17:27]",
+     "quote": "Jacquet's way to build the data base, the hard route with your own data team and business analysts:",
+     "where": "Actions and next steps, line 19",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Settle in detail how figures roll up, such as by quarter and velocity, starting from raw facts before totals. [17:27]",
+     "quote": "Settle the detail of how figures roll up, such as by quarter and velocity, starting from raw facts before totals. [17:27]",
+     "where": "Actions and next steps, line 22",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Define how the different account records are reconciled. [17:57]",
+     "quote": "Define how the different account records are reconciled. [17:57]",
+     "where": "Actions and next steps, line 23",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Make the many spreadsheet versions of the data agree; he gives 16 versions. [17:57]",
+     "quote": "Make the many spreadsheet versions (he says 16) agree. [17:57]",
+     "where": "Actions and next steps, line 24",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Load the data into BigQuery, then connect it into a context graph with each account linked to all its contacts. [17:57]",
+     "quote": "Load the data into BigQuery. [17:57]",
+     "where": "Actions and next steps, line 25",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Vasco",
+     "text": "There is no shortcut to building the semantic layer. [18:24]",
+     "quote": "Jacquet: there is no shortcut to building this semantic layer. [18:24]",
+     "where": "Actions and next steps, line 28",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Claude made him feel he had superpowers after about two months of use, but easy, good-looking answers lead people to trust them without knowing how to check them. [02:16, 02:48]",
+     "quote": "Volm: Claude made him feel he had superpowers after about two months of use. [02:16]",
+     "where": "The problem: confident but wrong, line 31",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The risk of wrong answers grows when Stripe, Gong, HubSpot, Salesforce, Slack and other sources are combined through MCP, and the combined output may report that you are on track. [03:19, 03:44]",
+     "quote": "Volm: the risk grows when Stripe, Gong, HubSpot, Salesforce, Slack and other sources are combined through MCP. [03:19]",
+     "where": "The problem: confident but wrong, line 33",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Claude's output looks polished and confident, so you feel you understand the whole business. Starting is so easy and the first answer so confident that the gains look easy too. [04:12, 35:15]",
+     "quote": "Jacquet: Claude's output looks polished and confident, so you feel you understand the whole business. [04:12]",
+     "where": "The problem: confident but wrong, line 35",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Scenario he says he hears from CROs and VPs of Sales: a new VP of RevOps promises the CRO an AI strategy and connects HubSpot, Salesforce, Gong, Slack and Zenith (name not checked) through MCP. The reports impress a high-stakes weekly business review and everything looks on plan, but definitions differ, a conversion rate is wrong, something said on a call never reached the CRM so a real risk read as fine, the revenue target is missed by 21%, and it is realised late that much more pipeline is needed to make the quarter. [04:31, 05:00, 05:28, 05:52]",
+     "quote": "Jacquet's scenario: a new VP of RevOps promises an AI strategy to the CRO and connects HubSpot, Salesforce, Gong, Slack and Zenith (name not checked) through MCP. [04:31]",
+     "where": "The problem: confident but wrong, line 36",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Vasco",
+     "text": "Connecting systems and APIs will not by itself make a tool understand your business accurately. [05:28, 05:52]",
+     "quote": "Jacquet: connecting systems and APIs will not by itself make a tool understand your business accurately. [05:28, 05:52]",
+     "where": "The problem: confident but wrong, line 41",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "AI sounds like a person who knows, so your job is to question what it returns. [06:18, 06:47]",
+     "quote": "Volm: AI sounds like a person who knows, so your job is to question what it returns. [06:18, 06:47]",
+     "where": "The problem: confident but wrong, line 44",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Asked how many deals closed this year, Claude queries the systems and guesses what the data means. Old CRM setup decisions, with HubSpot as his example, create technical quirks that make those guesses wrong. [08:01, 08:29, 08:52]",
+     "quote": "Jacquet's example: asked how many deals closed this year, Claude queries the systems and guesses what the data means. [08:01, 08:29]",
+     "where": "The problem: confident but wrong, line 46",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A model will not know your company's own terms unless they are connected to it. [09:21]",
+     "quote": "Jacquet: a model will not know your company's own terms unless they are connected to it. [09:21]",
+     "where": "The problem: confident but wrong, line 48",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Accurate answers need identity resolution: one person or account recognised as the same across HubSpot, Salesforce, Intercom and Slack. Without it, some account data will always be off. [09:48, 10:18]",
+     "quote": "| Identity | One person or account recognised as the same across HubSpot, Salesforce, Intercom and Slack | [09:48] |",
+     "where": "The four things that make answers accurate, line 54",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Accurate answers need agreed meanings for measures such as ARR. Without shared definitions, marketing and others ask Claude and present stories built on metrics RevOps does not recognise. [10:18, 10:46]",
+     "quote": "| Metric definitions | Agreed meanings for measures such as ARR | [10:18, 10:46] |",
+     "where": "The four things that make answers accurate, line 55",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Accurate answers need actuals compared with targets (inferred from garbled captions), which is what you take to the CRO, because whether a figure is good or bad depends on what you set out to achieve. [11:12, 11:23]",
+     "quote": "| Actuals against targets (inferred from garbled captions) | Results compared with plan, which is what you take to the CRO | [11:23] |",
+     "where": "The four things that make answers accurate, line 56",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Accurate answers need memory: past results and judgements are kept, so they are not worked out again each time. [11:23]",
+     "quote": "| Memory | Past results and judgements are kept, so they are not worked out again each time | [11:23] |",
+     "where": "The four things that make answers accurate, line 57",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Vasco",
+     "text": "With a context graph built for LLMs, the same questions on the same data go from 11 to 30% accuracy up to 98%. That gap separates a prototype from a production agent trusted for daily decisions. [11:46]",
+     "quote": "Jacquet: with a context graph built for LLMs, the same questions on the same data go from 11 to 30% accuracy up to 98%. [11:46]",
+     "where": "The four things that make answers accurate, line 62",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Answers that are 11 to 30% accurate cannot support a decision, while 98% accurate answers can. [12:14]",
+     "quote": "Volm: 11 to 30% cannot support a decision, while 98% can. [12:14]",
+     "where": "The four things that make answers accurate, line 64",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "RevOps has long said a company needs a data dictionary. [12:14, 12:44]",
+     "quote": "Volm: RevOps has long said a company needs a data dictionary. [12:14, 12:44]",
+     "where": "The four things that make answers accurate, line 65",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Without a data dictionary, people go straight to the source and build data points that support their own story; sales reps are skilled at picking data that sells whatever case they want. [13:42]",
+     "quote": "A speaker: without it, people go straight to the source and build data points that support their own story. [13:42]",
+     "where": "The four things that make answers accurate, line 66",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "BI tools such as Looker, Tableau and Power BI hit the same problem 10 years ago, and it has now returned in the AI era. [16:36, 17:27]",
+     "quote": "Jacquet: BI tools such as Looker, Tableau and Power BI hit the same problem 10 years ago. [16:36]",
+     "where": "Why the semantic layer matters, line 70",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Vasco",
+     "text": "Accurate BI needs a semantic layer between the data sources and the dashboards that holds definitions and identity resolution. He cites Gartner that about 70 to 80% of BI projects fail, which he ties to not building that layer. [17:05]",
+     "quote": "Jacquet: accurate BI needs a semantic layer between the data sources and the dashboards, holding definitions and identity resolution. [17:05]",
+     "where": "Why the semantic layer matters, line 71",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "Vasco",
+     "text": "LLMs reason better on a context graph and can find their own way through it. [18:24]",
+     "quote": "Jacquet: LLMs reason better on a context graph and can find their own way through it. [18:24]",
+     "where": "Why the semantic layer matters, line 74",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Vasco",
+     "text": "Vasco's engineers have spent some years building the semantic layer properly. [18:24]",
+     "quote": "Jacquet: Vasco's engineers have spent some years building this properly. [18:24]",
+     "where": "Why the semantic layer matters, line 75",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Connecting identities across Gong, HubSpot, Salesforce and other tools sounds very hard, and agreeing definitions and keeping memory add to the workload, so where to start is unclear. [15:48, 16:10]",
+     "quote": "Volm: connecting identities across Gong, HubSpot, Salesforce and other tools sounds very hard. [15:48]",
+     "where": "Why the semantic layer matters, line 76",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Reporting becomes easy and accurate when it rests on four parts: identity, metric definitions, actuals against targets and memory. [26:13]",
+     "quote": "Volm: reporting becomes easy and accurate when it rests on the four parts. [26:13]",
+     "where": "Worked example: an ICP analyst agent, line 132",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The worst case is a well-received report that proves half wrong and has to be rebuilt. [26:45]",
+     "quote": "Volm: the worst case is a well-received report that proves half wrong and has to be rebuilt. [26:45]",
+     "where": "Worked example: an ICP analyst agent, line 133",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "At RevOps conferences he hears that bad data and CRM limits eat the time meant for strategy. AI can be the catalyst to clean the data, because it only works on well-built systems. [28:54, 29:24]",
+     "quote": "Jacquet: at RevOps conferences he hears that bad data and CRM limits eat the time meant for strategy. [28:54]",
+     "where": "Jobs and the future of RevOps, line 139",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Vasco",
+     "text": "You can keep your CRM platform and add the semantic layer he described to get what the CRM lacks. [29:39]",
+     "quote": "Jacquet: you can keep your CRM platform and add the layer he described to get what it lacks. [29:39]",
+     "where": "Jobs and the future of RevOps, line 143",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Much unseen groundwork comes first, such as writing job descriptions nobody enjoys writing, and he would rather do the hard work up front. Without it, months later the demos and slides still have not reached production. [35:37, 36:20, 36:58]",
+     "quote": "Jacquet: much unseen groundwork comes first, such as writing job descriptions nobody enjoys writing. [35:37]",
+     "where": "The trap and the cost of waiting, line 176",
+     "source": "-dwof7n7ELE"
     }
    ],
    "related": {
@@ -28340,10 +28973,184 @@
       "quote": "Auré: run it after context is updated; it uses the context to suggest a good first TAM. [28:02, 28:34]",
       "where": "2. TAM building, line 116"
      }
+    ],
+    "managing ai agents": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "shapes",
+      "from": "company context for agents",
+      "to": "managing ai agents",
+      "reason": "An agent is only as good as the data under it.",
+      "quote": "Jacquet: an agent is only as good as the data under it, and that data has been RevOps' job. [01:49]",
+      "where": "Position, line 12"
+     }
+    ],
+    "revops role": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "part-of",
+      "from": "company context for agents",
+      "to": "revops role",
+      "reason": "Owning how metrics are measured is named as RevOps work.",
+      "quote": "A speaker: RevOps, not a data team lacking business detail, should own how metrics are measured. [14:54]",
+      "where": "Jobs and the future of RevOps, line 146"
+     }
     ]
    },
    "sources": [
-    "b5cY2WkqlXs"
+    "b5cY2WkqlXs",
+    "-dwof7n7ELE"
+   ]
+  },
+  "revops role": {
+   "name": "RevOps role",
+   "aliases": [
+    "RevOps",
+    "revenue operations"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Fixing the data behind wrong AI answers is RevOps' responsibility. [15:25]",
+     "quote": "Volm: fixing the data behind wrong answers is RevOps' responsibility. [15:25]",
+     "where": "Position, line 15",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Pressure to adopt AI from VCs, boards, executives and the wider company creates the opening for RevOps. [29:24]",
+     "quote": "Jacquet: pressure to adopt AI from VCs, boards, executives and the wider company creates the opening. [29:24]",
+     "where": "Jobs and the future of RevOps, line 141",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "RevOps can take a strategic role and stop making weekly reports for people who ask without much thought. [29:39]",
+     "quote": "Jacquet: RevOps can take a strategic role and stop making weekly reports for people who ask without much thought. [29:39]",
+     "where": "Jobs and the future of RevOps, line 142",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "RevOps people suit this AI work because they are systems people. [30:09]",
+     "quote": "Jacquet: RevOps people suit this because they are systems people. [30:09]",
+     "where": "Jobs and the future of RevOps, line 144",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Self-serve answers through Claude can replace many ad hoc tickets to RevOps. [14:10, 14:34]",
+     "quote": "A speaker: self-serve answers through Claude can replace many ad hoc tickets to RevOps. [14:10, 14:34]",
+     "where": "Jobs and the future of RevOps, line 145",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "RevOps, not a data team lacking business detail, should own how metrics are measured. Owning this is a chance to get a strategic seat that should not be missed. [14:10, 14:54]",
+     "quote": "A speaker: RevOps, not a data team lacking business detail, should own how metrics are measured. [14:54]",
+     "where": "Jobs and the future of RevOps, line 146",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "RevOps should prove ROI with data, with four metrics at the centre. [31:00, 31:53]",
+     "quote": "Jacquet: RevOps should prove ROI with data. [31:00]",
+     "where": "Results to show, line 150",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "About 30% of RevOps time goes to system building and 70% to other, largely reactive work (garbled). Giving the team self-serve BI through agents returns time to RevOps for building systems. [33:56, 34:26]",
+     "quote": "| RevOps time on system building | About 30% goes to building and 70% to other, largely reactive work (garbled) | [33:56] |",
+     "where": "Results to show, line 161",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "A metric to show is speed of insight to the CRO (inferred): data arrives at the start of the month, not a month late. [34:26]",
+     "quote": "| Speed of insight to the CRO (inferred) | Data arrives at the start of the month, not a month late | [34:26] |",
+     "where": "Results to show, line 162",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "In his model, at 5 to 20 million ARR, moving these metrics is worth 1.2 to 3.4 million. He calls that almost 30% of revenue from basics alone, though 1.2 on 5 is 24% and 3.4 on 20 is 17%. [34:26, 34:48]",
+     "quote": "Jacquet's model: at 5 to 20 million ARR, moving these metrics is worth 1.2 to 3.4 million. [34:26, 34:48]",
+     "where": "Results to show, line 171",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Doing the groundwork for agents puts you far ahead of others, including your own team. [36:05, 36:20]",
+     "quote": "Volm: doing that groundwork puts you far ahead of others, including your own team. [36:05, 36:20]",
+     "where": "The trap and the cost of waiting, line 177",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A CRO's job lasts about 18 months, with about two quarters to prove themselves, and helping the CRO succeed can make you a hero with a seat at the table. [36:47, 36:58]",
+     "quote": "Jacquet: a CRO's job lasts about 18 months, with about two quarters to prove themselves. [36:47]",
+     "where": "The trap and the cost of waiting, line 179",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The alternative to leading the AI work is being handed urgent tasks with no agenda of your own. [36:58]",
+     "quote": "Jacquet: the alternative to leading this is being handed urgent tasks with no agenda of your own. [36:58]",
+     "where": "The trap and the cost of waiting, line 181",
+     "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Sticking with the status quo is how you end up on the chopping block, and there is plenty of unfinished strategic work to take on. [37:22, 37:48]",
+     "quote": "Volm: sticking with the status quo is how you end up on the chopping block. [37:22]",
+     "where": "The trap and the cost of waiting, line 183",
+     "source": "-dwof7n7ELE"
+    }
+   ],
+   "related": {
+    "company context for agents": [
+     {
+      "source": "-dwof7n7ELE",
+      "type": "part-of",
+      "from": "company context for agents",
+      "to": "revops role",
+      "reason": "Owning how metrics are measured is named as RevOps work.",
+      "quote": "A speaker: RevOps, not a data team lacking business detail, should own how metrics are measured. [14:54]",
+      "where": "Jobs and the future of RevOps, line 146"
+     }
+    ]
+   },
+   "sources": [
+    "-dwof7n7ELE"
    ]
   }
  }
