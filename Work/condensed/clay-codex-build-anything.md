@@ -133,7 +133,7 @@ None yet.
 - Everett: completed runs are not enough; for example, 10 complete runs with only 2 LinkedIn profiles signals a needed change. [31:49]
 - Everett: most attendees ended up enriched to acceptable quality. [32:31]
 - Everett: after judging quality good enough, Codex edited the app code to receive the enriched data. [32:31]
-- Everett: the finished app showed meetings by day with Clay data, for example Monica Perez, global head of customer success at Lovable, with research on her. [34:48]
+- Everett: the finished app showed meetings by day with Clay data, for example Monica Perez, global head of customer success at Lovable, with research on her. (name not checked) [34:48]
 
 ## Clay workflows vs Clay tables
 | Speaker and point | Tables | Workflows | Time |
