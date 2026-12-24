@@ -70,7 +70,7 @@ None yet.
 
 ### Offer 1: lead list (run for his own business)
 - Offer a list of the prospect's ideal-fit customers, with light personalisation. [05:13]
-- Example email: tell George you built a list of 70 e-commerce and consumer brands wanting influencer marketing and follower growth, and ask to share it. [05:13]
+- Example email: tell George you built a list of 70 e-commerce and consumer brands wanting influencer marketing and follower growth, and ask to share it. (name not checked) [05:13]
 - Why it works: it offers, very briefly, something they obviously value. [05:13, 05:42]
 - Get interest in the lead magnet first, then work toward the call. [05:42]
 - You can hand over the lead magnet up front if you are very confident in it. [05:42]
