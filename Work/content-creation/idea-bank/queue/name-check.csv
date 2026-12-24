@@ -2761,3 +2761,102 @@ iZn-AXStCB0,Instantly,121,number,Proof line in the sample: says they helped,conf
 iZn-AXStCB0,Instantly,122,number,Offer in the sample: a list of 100,confirmed,,100,transcript
 iZn-AXStCB0,Instantly,131,tool,"Unibox, Instantly reply inbox",confirmed,,Unibox,transcript
 iZn-AXStCB0,Instantly,145,number,He points to another video on the lead,confirmed,,100,transcript
+RcTjoLcUtgw,Jordan Platten,1,tool,Claude AI in video title,confirmed,,Claude AI,title or description
+RcTjoLcUtgw,Jordan Platten,3,person,Video author,confirmed,,Jordan Platten,title or description
+RcTjoLcUtgw,Jordan Platten,3,company,Video platform,confirmed,,YouTube,title or description
+RcTjoLcUtgw,Jordan Platten,11,number,Main claim: his system books two to eight,confirmed,,two,transcript
+RcTjoLcUtgw,Jordan Platten,11,number,Main claim: his system books two to eight,confirmed,,eight,transcript
+RcTjoLcUtgw,Jordan Platten,13,number,It sends across five channels.,confirmed,,five,transcript
+RcTjoLcUtgw,Jordan Platten,15,number,Credential: over 10 years in sales.,confirmed,,10,transcript
+RcTjoLcUtgw,Jordan Platten,16,company,Platten's marketing agency,confirmed,,affluent.co,transcript
+RcTjoLcUtgw,Jordan Platten,16,number,"Credential: built his marketing agency, affluent.co, to eight",confirmed,,eight,transcript
+RcTjoLcUtgw,Jordan Platten,26,number,Number of system parts,confirmed,,Five,transcript
+RcTjoLcUtgw,Jordan Platten,27,tool,Database tool,confirmed,,Supabase,transcript
+RcTjoLcUtgw,Jordan Platten,28,number,Enriched leads in database,confirmed,,"52,000",transcript
+RcTjoLcUtgw,Jordan Platten,29,tool,Email sending tool,confirmed,,Smartlead,transcript
+RcTjoLcUtgw,Jordan Platten,30,tool,Coding tool running the system,confirmed,,Claude Code,transcript
+RcTjoLcUtgw,Jordan Platten,30,tool,Code editor,confirmed,,VS Code,transcript
+RcTjoLcUtgw,Jordan Platten,32,number,Example: a second instance importing a case study,confirmed,,700K,transcript
+RcTjoLcUtgw,Jordan Platten,32,number,Example: a second instance importing a case study,confirmed,,4 million,transcript
+RcTjoLcUtgw,Jordan Platten,40,number,Divide the enriched market over three months (90,confirmed,,three,transcript
+RcTjoLcUtgw,Jordan Platten,40,number,Divide the enriched market over three months (90,confirmed,,90,transcript
+RcTjoLcUtgw,Jordan Platten,43,number,Why three months: leads can be rotated back,confirmed,,three,transcript
+RcTjoLcUtgw,Jordan Platten,44,number,Manual baseline: one person handled 30 to 50,confirmed,,30,transcript
+RcTjoLcUtgw,Jordan Platten,44,number,Manual baseline: one person handled 30 to 50,confirmed,,50,transcript
+RcTjoLcUtgw,Jordan Platten,52,number,Lead count used in daily calculation,confirmed,,"52,000",transcript
+RcTjoLcUtgw,Jordan Platten,52,number,Days in rotation cycle,confirmed,,90,transcript
+RcTjoLcUtgw,Jordan Platten,52,number,"Computed daily leads, 52,000 over 90",confirmed,,578,transcript
+RcTjoLcUtgw,Jordan Platten,52,number,"New leads entering per day 880 (52,000 over",confirmed,,880,transcript
+RcTjoLcUtgw,Jordan Platten,53,number,Personalised emails per day,confirmed,,"3,000",transcript
+RcTjoLcUtgw,Jordan Platten,53,number,"Personalised emails per day, follow-ups included 3,000, with",confirmed,,three,transcript
+RcTjoLcUtgw,Jordan Platten,54,number,"Low end meeting book rate, percent",confirmed,,0.2%,transcript
+RcTjoLcUtgw,Jordan Platten,54,number,Meeting book rate on total leads 0.2% to,confirmed,,1,transcript
+RcTjoLcUtgw,Jordan Platten,55,number,"Meetings booked 2 to 8 a day, 60",confirmed,,2,transcript
+RcTjoLcUtgw,Jordan Platten,55,number,"Meetings booked 2 to 8 a day, 60",confirmed,,8,transcript
+RcTjoLcUtgw,Jordan Platten,55,number,"Meetings booked 2 to 8 a day, 60",confirmed,,60,transcript
+RcTjoLcUtgw,Jordan Platten,55,number,"Meetings booked 2 to 8 a day, 60",confirmed,,240,transcript
+RcTjoLcUtgw,Jordan Platten,56,number,"Show rate benchmark, percent",confirmed,,60%,transcript
+RcTjoLcUtgw,Jordan Platten,57,number,Low end attended meetings per month,confirmed,,36,transcript
+RcTjoLcUtgw,Jordan Platten,57,number,High end attended meetings per month,confirmed,,144,transcript
+RcTjoLcUtgw,Jordan Platten,58,number,New clients per month at a 20% close,confirmed,,20,transcript
+RcTjoLcUtgw,Jordan Platten,58,number,New clients per month at a 20% close,confirmed,,7,transcript
+RcTjoLcUtgw,Jordan Platten,58,number,New clients per month at a 20% close,confirmed,,29,transcript
+RcTjoLcUtgw,Jordan Platten,59,number,"Close rate across his business, helped by inbound",confirmed,,40,transcript
+RcTjoLcUtgw,Jordan Platten,60,number,"Lifetime value of the smaller leads reached £60,000",confirmed,,"60,000",transcript
+RcTjoLcUtgw,Jordan Platten,61,number,Computed value of 29 clients,confirmed,,"£1,740,000",transcript
+RcTjoLcUtgw,Jordan Platten,61,number,"Lifetime value added per month, as stated £420,000",confirmed,,"420,000",transcript
+RcTjoLcUtgw,Jordan Platten,61,number,"Lifetime value added per month, as stated £420,000",confirmed,,"870,000",transcript
+RcTjoLcUtgw,Jordan Platten,61,number,"Lifetime value added per month, as stated £420,000",confirmed,,29,transcript
+RcTjoLcUtgw,Jordan Platten,61,number,"Lifetime value added per month, as stated £420,000",confirmed,,"60,000",transcript
+RcTjoLcUtgw,Jordan Platten,63,number,He calls 20% a very conservative close rate.,confirmed,,20,transcript
+RcTjoLcUtgw,Jordan Platten,64,number,Book rate in lead quality range,confirmed,,0.2%,transcript
+RcTjoLcUtgw,Jordan Platten,64,number,Lead quality is one driver of where the,confirmed,,1,transcript
+RcTjoLcUtgw,Jordan Platten,69,number,Average cold email book rate,confirmed,,0.5%,transcript
+RcTjoLcUtgw,Jordan Platten,79,number,Score every lead from 0 to 100 and,confirmed,,0,transcript
+RcTjoLcUtgw,Jordan Platten,79,number,Score every lead from 0 to 100 and,confirmed,,100,transcript
+RcTjoLcUtgw,Jordan Platten,83,tool,Fallback email finder,confirmed,,LeadMagic,transcript
+RcTjoLcUtgw,Jordan Platten,84,tool,Fallback email finder with guessing,confirmed,,Hunter.io,transcript
+RcTjoLcUtgw,Jordan Platten,92,number,Mobile numbers cost about five times more to,confirmed,,five,transcript
+RcTjoLcUtgw,Jordan Platten,98,number,"Companies scraped that match his profile About 76,000",confirmed,,"76,000",transcript
+RcTjoLcUtgw,Jordan Platten,99,number,"Contactable with one provider About 21,000",confirmed,,"21,000",transcript
+RcTjoLcUtgw,Jordan Platten,100,number,Leads without email after one provider,confirmed,,"55,000",transcript
+RcTjoLcUtgw,Jordan Platten,101,number,Contactable leads after waterfall,confirmed,,"52,000",transcript
+RcTjoLcUtgw,Jordan Platten,103,tool,Favourite enrichment provider,confirmed,,Clay,transcript
+RcTjoLcUtgw,Jordan Platten,106,number,Waterfall total in comparison,confirmed,,"52,000",transcript
+RcTjoLcUtgw,Jordan Platten,106,number,Single-provider total in comparison,confirmed,,"21,000",transcript
+RcTjoLcUtgw,Jordan Platten,106,number,Computed gain multiple,confirmed,,2.5,transcript
+RcTjoLcUtgw,Jordan Platten,108,tool,Messaging channel,confirmed,,WhatsApp,transcript
+RcTjoLcUtgw,Jordan Platten,114,number,Daily sends Enriched market divided by 90 days,confirmed,,90,transcript
+RcTjoLcUtgw,Jordan Platten,115,number,Email accounts Daily sends divided by 10 (10,confirmed,,10,transcript
+RcTjoLcUtgw,Jordan Platten,115,number,Email accounts Daily sends divided by 10 (10,confirmed,,10,transcript
+RcTjoLcUtgw,Jordan Platten,116,number,Domains Email accounts divided by 15 (15 accounts,confirmed,,15,transcript
+RcTjoLcUtgw,Jordan Platten,116,number,Domains Email accounts divided by 15 (15 accounts,confirmed,,15,transcript
+RcTjoLcUtgw,Jordan Platten,117,number,"Warm-up 2 weeks minimum, up to 4",confirmed,,2,transcript
+RcTjoLcUtgw,Jordan Platten,117,number,"Warm-up 2 weeks minimum, up to 4",confirmed,,4,transcript
+RcTjoLcUtgw,Jordan Platten,118,number,"Backup accounts share, percent",confirmed,,10%,transcript
+RcTjoLcUtgw,Jordan Platten,120,number,His setup: 300 warmed email accounts for this,confirmed,,300,transcript
+RcTjoLcUtgw,Jordan Platten,121,number,His setup: around 20 domains bought at the,confirmed,,20,transcript
+RcTjoLcUtgw,Jordan Platten,124,number,"Warm-up emails reaching inbox, percent",confirmed,,100%,transcript
+RcTjoLcUtgw,Jordan Platten,124,number,Example: one domain shows 55 warm-up emails in,confirmed,,55,transcript
+RcTjoLcUtgw,Jordan Platten,124,number,Example: one domain shows 55 warm-up emails in,confirmed,,seven,transcript
+RcTjoLcUtgw,Jordan Platten,128,tool,Tool for setting up domain records,not settled,,Claude Code,none
+RcTjoLcUtgw,Jordan Platten,129,company,Freelance marketplace,confirmed,,Fiverr,transcript
+RcTjoLcUtgw,Jordan Platten,134,number,"His running cost: about $2,000 a month at",confirmed,,"$2,000",transcript
+RcTjoLcUtgw,Jordan Platten,144,other,Copywriting framework,confirmed,,AIDA,transcript
+RcTjoLcUtgw,Jordan Platten,147,company,Company page used as lead data,confirmed,,LinkedIn,title or description
+RcTjoLcUtgw,Jordan Platten,163,number,"Every two weeks the system reviews replies, ignored",confirmed,,two,transcript
+RcTjoLcUtgw,Jordan Platten,171,number,"Priority Above 50 Email, WhatsApp or SMS by",confirmed,,50,transcript
+RcTjoLcUtgw,Jordan Platten,172,number,Top 75 and up All of the above,confirmed,,75,transcript
+RcTjoLcUtgw,Jordan Platten,176,number,Usual number of follow-ups,confirmed,,three,transcript
+RcTjoLcUtgw,Jordan Platten,190,number,Speed to lead: AI answers a 2am reply,confirmed,,eight,transcript
+RcTjoLcUtgw,Jordan Platten,191,number,Claim: replying within 10 minutes makes conversion 20,confirmed,,10,transcript
+RcTjoLcUtgw,Jordan Platten,191,number,Claim: replying within 10 minutes makes conversion 20,confirmed,,20,transcript
+RcTjoLcUtgw,Jordan Platten,196,number,Leads that did not convert or engage re-enter,confirmed,,90,transcript
+RcTjoLcUtgw,Jordan Platten,209,other,Platten's social handle,confirmed,,@jordanplatten,title or description
+RcTjoLcUtgw,Jordan Platten,209,company,Social network for lead magnet,confirmed,,Instagram,transcript
+RcTjoLcUtgw,Jordan Platten,209,tool,Document tool for lead magnet,confirmed,,Notion,transcript
+RcTjoLcUtgw,Jordan Platten,210,number,Competition: comment your biggest business obstacle; one in,confirmed,,100,transcript
+RcTjoLcUtgw,Jordan Platten,216,company,Platten's offer in description,confirmed,,Affluent Academy,title or description
+RcTjoLcUtgw,Jordan Platten,216,tool,Trial tool in description,confirmed,,Appointwise,title or description
+RcTjoLcUtgw,Jordan Platten,216,tool,Trial tool in description,confirmed,,GoHighLevel,title or description
+RcTjoLcUtgw,Jordan Platten,216,other,Podcast in description,confirmed,,Agency Giants,title or description
