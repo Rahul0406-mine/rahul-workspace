@@ -83,7 +83,7 @@ None yet.
 | Lead magnet example | Detail | Time |
 |---|---|---|
 | Mini audit | A 2 minute Loom teardown of their funnel | [04:18] |
-| Tactical checklist | Such as three changes that cut churn in 45 days | [04:18] |
+| Tactical checklist | Such as three changes that cut churn in 45 days (number not checked) | [04:18] |
 | Script or template | One that actually worked for someone else | [04:18] |
 
 - Why it works: value is already delivered, so the offer is an easy yes. [04:18]
@@ -92,7 +92,7 @@ None yet.
 - To scale, turn the free value into a system. [04:48]
 - Keep the same structure, talking points and format, and swap only the prospect's details. [04:48]
 - With a templated Loom audit of a landing page, you can do 10 in an hour instead of one per hour. [04:48]
-- Example: Aidan, pitching LinkedIn management, made Illingworth two weeks of free LinkedIn content. [05:17]
+- Example: Aidan, pitching LinkedIn management, made Illingworth two weeks of free LinkedIn content. (name not checked) [05:17]
 - Aidan also made him a lead magnet. [05:17]
 - That outreach got a call with Illingworth, though no deal yet. [05:17]
 - Illingworth does not know if Aidan used a system with a GPT or one-to-one research, but it felt very personal. [05:17]
