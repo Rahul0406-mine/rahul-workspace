@@ -1071,6 +1071,19 @@
      "where": "Side topics, line 144"
     }
    }
+  },
+  "v3DIZLYgGrE": {
+   "title": "The Outbound Equation: A proven methodology to secure high-quality meetings in 2026",
+   "speaker": "Jason Bay",
+   "file": "Work/condensed/the-outbound-equation-a-proven-methodology-to-secure.md",
+   "link": "https://www.youtube.com/watch?v=v3DIZLYgGrE",
+   "interests": {
+    "Outbound Squad": {
+     "kind": "own-offer",
+     "seen_in": "v3DIZLYgGrE",
+     "where": "Side topics, line 274"
+    }
+   }
   }
  },
  "topics": {
@@ -1197,6 +1210,15 @@
      "quote": "Abraham: he still finds the channel healthy, with much more to come and a good future. [03:13]",
      "where": "Position, line 18",
      "source": "WJhUygkLl_0"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Average skill no longer scales in outbound: reps need top 25% skill to make it in 2026, with no lazy calling, mass blasts or unworked AI copy. [00:15:43, 00:16:10, 00:16:41]",
+     "quote": "Main claim: average skill no longer scales in outbound. [00:15:43, 00:16:10]",
+     "where": "Position, line 11",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -1237,7 +1259,8 @@
     "F1U-YNM3zoA",
     "h8u840Wm-BI",
     "hpp8e7NZsDY",
-    "WJhUygkLl_0"
+    "WJhUygkLl_0",
+    "v3DIZLYgGrE"
    ]
   },
   "cold email results": {
@@ -1667,6 +1690,15 @@
      "quote": "Fyxer AI: sending peaked at over 8.8 million cold emails a month. (name not checked) [00:26]",
      "where": "Proof cited, line 17",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Study of 85 million cold emails (Outbound Squad, Gong, 30 Minutes to President's Club): the average rep books 3 meetings per 1,000 emails and a top 10% rep books 23. [00:16:10]",
+     "quote": "| Study base, cold email (Outbound Squad, Gong, 30 Minutes to President's Club) | 85 million emails | [00:16:10] |",
+     "where": "Performance benchmarks, line 76",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -1906,7 +1938,8 @@
     "WJhUygkLl_0",
     "26YGlf4IxQE",
     "XKXKCbAcsnA",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "v3DIZLYgGrE"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -11401,6 +11434,93 @@
      "quote": "Campaign data can be queried in conversation with an AI agent such as Claude Code. [03:31]",
      "where": "Step 2: infrastructure, line 48",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "tool",
+     "interest": "Outbound Squad",
+     "text": "AI prompts for research and messaging were shared by link in the webinar chat. [00:46:10, 00:46:40]",
+     "quote": "Get the AI prompts (research and messaging), shared by link in the webinar chat. [00:46:10, 00:46:40]",
+     "where": "Actions and next steps, line 19",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Workshopping a messaging matrix by hand takes him an hour per persona; with AI it takes 10 to 15 minutes per persona, useful for small enablement teams, and he says the result beats what marketing, you or a sales leader would write, using real customer voice and data. [00:44:00, 00:47:11]",
+     "quote": "Workshopping one by hand takes him an hour per persona. [00:44:00]",
+     "where": "Messaging team and matrix, line 221",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "He now prefers Perplexity, which offers ChatGPT, Gemini and other models in one place; he finds it much better than ChatGPT or Gemini alone and says ChatGPT hallucinates a lot. [00:44:34, 00:45:02]",
+     "quote": "He now prefers Perplexity, which offers ChatGPT, Gemini and other models in one place. [00:44:34, 00:45:02]",
+     "where": "Building the matrix with AI, line 224",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Build the messaging matrix with AI from transcripts, marketing's persona messaging, marketing materials and business cases: tell it who you sell to and what they care about, ask for a matrix, then use it as the base for AI-written emails and talk tracks. [00:45:02, 00:45:33, 00:46:10]",
+     "quote": "Inputs: transcripts, marketing's persona messaging, marketing materials and business cases. [00:45:02, 00:45:33]",
+     "where": "Building the matrix with AI, line 226",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Treat AI like a new personal assistant: onboard, train, work alongside and give feedback. [00:49:10, 00:49:53]",
+     "quote": "Treat AI like a new personal assistant: onboard, train, work alongside and give feedback. [00:49:10, 00:49:53]",
+     "where": "AI, line 240",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Common complaints that AI is generic, inaccurate, slow and complicated are valid but partly a matter of expectations. [00:49:53, 00:50:22]",
+     "quote": "Common complaints (generic, inaccurate, slow, complicated) are valid but partly a matter of expectations. [00:49:53, 00:50:22]",
+     "where": "AI, line 241",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "AI won't do your job or replace people soon, but a rep who has mastered it will. [00:50:22, 00:50:52]",
+     "quote": "AI won't do your job or replace people soon, but a rep who has mastered it will. [00:50:22, 00:50:52]",
+     "where": "AI, line 242",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The organisation should build reps custom GPTs, ChatGPT projects or Gemini Gems with good prompts and context about what you do, aiming for one or two inputs and little copy and paste. A Gemini Gem holding the account research prompts needs only a website URL to run them all; a ChatGPT project can hold the prompts as files, and one instruction plus an account name such as T-Mobile runs them all. [00:50:52, 00:51:22, 00:51:55, 00:52:27, 00:53:28]",
+     "quote": "Build custom GPTs, ChatGPT projects or Gemini Gems with good prompts and context about what you do. [00:50:52]",
+     "where": "AI, line 243",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "tool",
+     "interest": "Outbound Squad",
+     "text": "His prompt set covers account research, messaging matrix, closed-lost re-engagement, executive-to-executive cold email, cold emails following his data-backed guidance, phone call scripts, deal status summary, follow-up email and a quick business case as a table. [00:45:33, 00:51:22, 00:52:27, 00:52:56]",
+     "quote": "| Account research | [00:51:22] |",
+     "where": "Prompts in his set, line 252",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He personally uses the deal summary, follow-up email and business case prompts, pitched at full-cycle sellers. [00:52:56]",
+     "quote": "He personally uses the deal summary, follow-up email and business case prompts, pitched at full-cycle sellers. [00:52:56]",
+     "where": "Prompts in his set, line 262",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -11868,7 +11988,8 @@
     "WJhUygkLl_0",
     "jEkDgA8hPmo",
     "26YGlf4IxQE",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "v3DIZLYgGrE"
    ]
   },
   "pain research": {
@@ -13203,6 +13324,15 @@
      "quote": "What works differs sharply between clients. [08:49]",
      "where": "Copy and deliverability rules, line 95",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Email endings studied with Gong, by effect on reply rate: asking for a meeting at a set time is 44% lower; asking about their problems, usually open-ended (such as challenges with their cybersecurity posture), is 29% lower; asking whether they are interested in talking is 7% higher; offering something of value is 28% higher. [00:24:59, 00:25:31]",
+     "quote": "| Asking for a meeting at a set time | 44% lower | [00:24:59] |",
+     "where": "Email ask data (studied with Gong), line 135",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -13298,6 +13428,15 @@
       "reason": "A strong offer must back the templates and the principle check.",
       "quote": "A strong offer must back the templates and the principle check. [24:17]",
       "where": "Position, line 16"
+     },
+     {
+      "source": "v3DIZLYgGrE",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "Ending an email by offering something of value raised reply rate by 28%.",
+      "quote": "| Offering something of value | 28% higher | [00:25:31] |",
+      "where": "Email ask data (studied with Gong), line 138"
      }
     ],
     "offer testing": [
@@ -13638,7 +13777,8 @@
     "jEkDgA8hPmo",
     "26YGlf4IxQE",
     "XKXKCbAcsnA",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "v3DIZLYgGrE"
    ]
   },
   "offer creation": {
@@ -14444,6 +14584,136 @@
      "quote": "A strong offer matters more than any copy technique. [10:20]",
      "where": "Copy and deliverability rules, line 105",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Buyers take meetings to fix an immediate problem, such as thin pipeline coverage or too few opportunities and meetings, or from fear of missing out, wanting insight on what peers or competitors do. [00:23:22, 00:23:57, 00:24:28]",
+     "quote": "Reason 1: to fix an immediate problem, such as thin pipeline coverage or too few opportunities and meetings. [00:23:22, 00:23:57]",
+     "where": "Why buyers take meetings, line 127",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "On average only 3% of a total addressable market has a problem now, admits it and is seeking help, while about half to two thirds have the problem but are not looking for a fix. [00:23:57, 00:24:28]",
+     "quote": "On average only 3% of a total addressable market has a problem now, admits it and is seeking help. [00:23:57]",
+     "where": "Why buyers take meetings, line 128",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Test an offer by asking what the buyer gains from the meeting if they never buy, beyond learning about your product; which offers you can use depends on what you sell. [00:26:03, 00:26:34]",
+     "quote": "Offer test: what does the buyer gain from the meeting if they never buy, beyond learning about your product? [00:26:03]",
+     "where": "Email ask data (studied with Gong), line 140",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Offer types: experience the brand (act as their customer and share what you saw in the first call), show the problem with data on their account, sell the blind date (build up the person they will meet), assessments (which need more help from marketing) and free things such as data or samples. [00:26:34, 00:27:33, 00:28:28, 00:28:53, 00:31:20, 00:32:52]",
+     "quote": "Experience the brand: act as their customer and share what you saw in the first call. [00:26:34, 00:27:33]",
+     "where": "Offer types, line 144",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Experiencing the brand works when selling to consumer brands, whose website and stores you can use and buy from, and for some B2B firms where you can buy, add to cart or talk to storefront staff; it is harder for something like assessing a cybersecurity posture. [00:26:34, 00:27:04, 00:27:33]",
+     "quote": "Selling to consumer brands lets you use their website and stores and buy from them. [00:26:34]",
+     "where": "Experience the brand, line 151",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A Shopify rep visited a big retailer's store, talked to staff, emailed a selfie taken outside and quickly got a meeting with a marketing exec. [00:26:34, 00:27:04]",
+     "quote": "Shopify rep visited a big retailer's store, talked to staff, emailed a selfie taken outside and quickly got a meeting with a marketing exec. [00:26:34, 00:27:04]",
+     "where": "Experience the brand, line 152",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example pitch: your site loads about 3 times slower than named competitors, which can cut conversion by up to 28%; let's talk. [00:28:02, 00:28:28]",
+     "quote": "Example pitch: your site loads about 3 times slower than named competitors, which can cut conversion by up to 28%; let's talk. [00:28:02, 00:28:28]",
+     "where": "Show the problem, line 159",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Every seller should hype the meeting partner as for a friend's blind date: SDRs hype the AE, and AEs hype themselves or a technical person they bring, covering their experience and possibly the logos they have worked with. [00:28:28, 00:28:53, 00:29:21, 00:30:49]",
+     "quote": "Applies to every seller: hype the meeting partner as you would for a friend's blind date. [00:28:28, 00:28:53]",
+     "where": "Sell the blind date, line 162",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Path Robotics sells automated welding (hardware and software) for large, hard-to-automate items such as trailers, to buyers facing a severe shortage of welders in America. Example SDR pitch: meet David, a manufacturing veteran who recently worked with Caterpillar (name not checked), to hear how peers handle the shortage and look at automating hard welds, with useful insight promised regardless. [00:29:21, 00:29:51, 00:30:20]",
+     "quote": "Path Robotics sells automated welding (hardware and software) for large, hard-to-automate items such as trailers. [00:29:21, 00:29:51]",
+     "where": "Sell the blind date, line 165",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Winolo, a marketplace for booking temporary workers without a temp agency, offered to share the state of the labour and gig economy; its first meeting promised a look at how Amazon and others think about labour, to help the buyer compete for workers. [00:30:49, 00:31:20]",
+     "quote": "Winolo, a marketplace for booking temporary workers without a temp agency, offered to share the state of the labour and gig economy. [00:30:49, 00:31:20]",
+     "where": "Sell the blind date, line 169",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Several years back Simplr mystery shopped over 200 e-commerce businesses and analysed their customer experience, including average reply time, operating hours and channels. Call opener example: we mystery shopped Patagonia, North Face and Columbia, your chat replies take 3 times longer, and you may be losing website sales to rivals. [00:31:49, 00:32:20]",
+     "quote": "Simplr, several years back, mystery shopped over 200 e-commerce businesses and analysed their customer experience. [00:31:49]",
+     "where": "Assessments and free items, line 173",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "When naming other clients, leave the logo out and describe similar companies, for example \"other Fortune 100 sports apparel brands\" instead of Nike. [00:32:20, 00:32:52]",
+     "quote": "Q&A (naming other clients): leave the logo out and describe similar companies, for example \"other Fortune 100 sports apparel brands\" instead of Nike. [00:32:20, 00:32:52]",
+     "where": "Assessments and free items, line 176",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "ZoomInfo-style sellers could give away free data. [00:32:52]",
+     "quote": "ZoomInfo-style sellers could give away free data. [00:32:52]",
+     "where": "Assessments and free items, line 177",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He agreed with participants' suggestions of peer lunches or dinners, which can be powerful, and of an office lunch and learn. [00:33:21, 00:33:57, 00:34:29]",
+     "quote": "A participant suggested peer lunches or dinners, and he agreed they can be powerful. [00:33:21, 00:33:57]",
+     "where": "Assessments and free items, line 178",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A pilot is probably not a good offer, since pilots shouldn't go to unqualified buyers and need give and take; offer something smaller than a pilot, namely knowledge. [00:33:57, 00:34:29]",
+     "quote": "Q&A (pilot as offer): probably not, since pilots shouldn't go to unqualified buyers and need give and take. [00:33:57]",
+     "where": "Assessments and free items, line 180",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -14559,6 +14829,15 @@
       "reason": "A strong offer must back the templates and the principle check.",
       "quote": "A strong offer must back the templates and the principle check. [24:17]",
       "where": "Position, line 16"
+     },
+     {
+      "source": "v3DIZLYgGrE",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "Ending an email by offering something of value raised reply rate by 28%.",
+      "quote": "| Offering something of value | 28% higher | [00:25:31] |",
+      "where": "Email ask data (studied with Gong), line 138"
      }
     ],
     "cold email deliverability": [
@@ -14675,6 +14954,17 @@
       "quote": "A copy and offer creation skill drafts both from the onboarding materials. [04:26]",
       "where": "Skills and knowledge base, line 50"
      }
+    ],
+    "account research": [
+     {
+      "source": "v3DIZLYgGrE",
+      "type": "tool-for",
+      "from": "account research",
+      "to": "offer creation",
+      "reason": "Data on the buyer's account is used to show the problem as the offer.",
+      "quote": "Show the problem with data on their account. [00:27:33]",
+      "where": "Offer types, line 145"
+     }
     ]
    },
    "sources": [
@@ -14696,7 +14986,8 @@
     "JNs9AKrjT28",
     "WJhUygkLl_0",
     "XKXKCbAcsnA",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "v3DIZLYgGrE"
    ]
   },
   "choosing an ai model for writing": {
@@ -15802,6 +16093,48 @@
      "quote": "Sells: a done-for-you build of this system for SaaS, AI and B2B services companies through a free intro call. [05:10, 15:03]",
      "where": "Side topics, line 143",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "example",
+     "interest": "Outbound Squad",
+     "text": "The slide deck, shared in the chat, holds material the session did not cover, and he said it would also be emailed. [00:53:55, 00:54:28]",
+     "quote": "Get the slide deck, shared in the chat, which holds material the session did not cover; he said it would also be emailed. [00:53:55, 00:54:28]",
+     "where": "Actions and next steps, line 20",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "Outbound Squad",
+     "text": "He promised cold call talk track samples as a free resource. [00:01:22]",
+     "quote": "He also promised cold call talk track samples as a free resource. [00:01:22]",
+     "where": "Actions and next steps, line 21",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "Outbound Squad",
+     "text": "The deck's skills section covers the state of cold calling and his cold call framework, plus the state of cold email and examples of good emails, including one with an offer (shown on screen). [00:53:55]",
+     "quote": "The deck's skills section covers the state of cold calling and his cold call framework. [00:53:55]",
+     "where": "Prompts in his set, line 263",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "Outbound Squad",
+     "text": "He is CEO of Outbound Squad, which sells sales training and consulting. It began in 2016 as an appointment-setting agency doing bulk email and LinkedIn outreach, then moved to training as mass blasting went out of style. Clients he names include Zoom, Gong and Shopify. [00:00:01, 00:00:29, 00:00:52]",
+     "quote": "Outbound Squad, his company, sells sales training and consulting; he is its CEO. [00:00:01, 00:00:29]",
+     "where": "Side topics, line 274",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Outbound Squad",
+     "text": "He promotes a free cold calling audit with benchmarking, his own offer that serves his business, for sales or enablement leaders with 20 or more reps, about three spots a month. [00:56:32, 00:57:03, 00:57:32]",
+     "quote": "He promotes a free cold calling audit with benchmarking, which he calls his own offer; it serves his business. [00:56:32, 00:57:03]",
+     "where": "Side topics, line 278",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {},
@@ -15845,7 +16178,8 @@
     "jEkDgA8hPmo",
     "26YGlf4IxQE",
     "XKXKCbAcsnA",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "v3DIZLYgGrE"
    ]
   },
   "personalization": {
@@ -18395,6 +18729,15 @@
      "quote": "Track record claimed: he has built cold email into a large revenue channel many times. [00:00]",
      "where": "Position, line 13",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Gong is both a client and his partner for the data cited. [00:00:52, 00:16:10]",
+     "quote": "Gong is both a client and his partner for the data cited. [00:00:52, 00:16:10]",
+     "where": "Side topics, line 277",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {},
@@ -18434,7 +18777,8 @@
     "xJBMTwArrWg",
     "CFchTAjnMSQ",
     "jEkDgA8hPmo",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "v3DIZLYgGrE"
    ]
   },
   "data enrichment": {
@@ -19691,6 +20035,14 @@
      "quote": "Narrator, citing Clay: account agents read CRM history, calls, email, product usage and other data to understand an account. [22:14]",
      "where": "Where it is heading, line 230",
      "source": "xJBMTwArrWg"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Shopify marketing and sales built an internal GPT that puts account insights in a dashboard, and Shopify also has an audit tool that produces a free report, including site load speed, across many accounts. [00:27:33, 00:28:02]",
+     "quote": "Shopify marketing and sales built an internal GPT that puts account insights in a dashboard. [00:27:33, 00:28:02]",
+     "where": "Show the problem, line 157",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -19797,6 +20149,17 @@
       "quote": "Alex: those appearances are good sources for hooks and conversation starters. [04:53, 05:22]",
       "where": "Step 2: pick the idea, line 57"
      }
+    ],
+    "offer creation": [
+     {
+      "source": "v3DIZLYgGrE",
+      "type": "tool-for",
+      "from": "account research",
+      "to": "offer creation",
+      "reason": "Data on the buyer's account is used to show the problem as the offer.",
+      "quote": "Show the problem with data on their account. [00:27:33]",
+      "where": "Offer types, line 145"
+     }
     ]
    },
    "sources": [
@@ -19809,7 +20172,8 @@
     "rAnJtbvq6xo",
     "jZR8ctZu8RI",
     "WJhUygkLl_0",
-    "xJBMTwArrWg"
+    "xJBMTwArrWg",
+    "v3DIZLYgGrE"
    ]
   },
   "stakeholder mapping": {
@@ -25697,6 +26061,86 @@
      "quote": "Bussing: for broad platforms, he booked meetings by citing resources such as the NetSuite acquisition and asking for 30 minutes to find out together whether there is a fit. [49:33]",
      "where": "Speaking to CFOs and CEOs, line 227",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "There are new gatekeepers: Google, Microsoft, Apple, often the US government and possibly the EU. Apple's iOS call screener asks callers who they want and why, Google Voice has screened this way for a long time, and blocking unknown callers to voicemail has been easy for the last five or six years. [00:13:07, 00:13:39, 00:14:09]",
+     "quote": "New gatekeepers: Google, Microsoft, Apple, often the US government, and possibly the EU. [00:13:07]",
+     "where": "Attention is harder to get, line 61",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "In three or four years few meetings will be booked in live cold call conversations. Cold calling is not dead and the phone is more alive than ever, but its use for booking should change sharply in two or three years, shifting to getting through gatekeepers or AI assistants and leaving compelling voicemails. [00:14:09, 00:14:37]",
+     "quote": "Prediction: in three or four years, few meetings will be booked in live cold call conversations. [00:14:09]",
+     "where": "Attention is harder to get, line 65",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Gong study of 300 million cold calls: the average rep has a 5.4% pickup rate (about 20 dials per pickup) and a 4.6% booking rate in meetings per prospect reached (about 20 conversations per meeting), which might take an SDR a month or an AE a quarter. Results differ drastically between average reps and the top 25%, whose figures are shown on screen. [00:14:37, 00:15:13, 00:15:43]",
+     "quote": "| Study base, cold calls (Gong) | 300 million calls | [00:14:37] |",
+     "where": "Performance benchmarks, line 73",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Over the phone, customer language about their problems converts to booked meetings 3 times better. [00:41:27, 00:41:55]",
+     "quote": "Claim: over the phone, customer language about their problems converts to booked meetings 3 times better. [00:41:27, 00:41:55]",
+     "where": "Messaging, line 209",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Phone pickup rates fall every year; the question put to him was about a skilled SDR of 20 years who did very well last year but gets almost no pickups in January. [00:54:28, 00:54:58]",
+     "quote": "Example asked: a skilled SDR of 20 years who did very well last year gets almost no pickups in January. [00:54:28, 00:54:58]",
+     "where": "Q&A on calling, line 266",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "TitanX checks a list and finds who answers: about 200 to 300 of 1,000, at pickup rates of 25% or more. He says TitanX is not a sponsor and does not pay him. [00:54:58, 00:55:27]",
+     "quote": "TitanX checks a list and finds who answers: about 200 to 300 of 1,000, at pickup rates of 25% or more. [00:54:58, 00:55:27]",
+     "where": "Q&A on calling, line 268",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "In his trial he got 10 pickups from 30 calls to CROs and sales VPs in one hour. [00:55:27]",
+     "quote": "His trial: 10 pickups from 30 calls to CROs and sales VPs in one hour. [00:55:27]",
+     "where": "Q&A on calling, line 269",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Check pickup rate reports and time calls for when answers peak. [00:55:59]",
+     "quote": "Check pickup rate reports and time calls for when answers peak. [00:55:59]",
+     "where": "Q&A on calling, line 270",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "When a prospect accepts a LinkedIn request or opens an email, call right away. [00:55:59, 00:56:32]",
+     "quote": "When a prospect accepts a LinkedIn request or opens an email, call right away. [00:55:59, 00:56:32]",
+     "where": "Q&A on calling, line 271",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -25721,6 +26165,28 @@
       "quote": "Tip: call within five minutes using the number in their signature; it is a warm call since they replied. [01:17:23]",
       "where": "Part 7: replies, booking and objections, line 419"
      }
+    ],
+    "positioning and differentiation": [
+     {
+      "source": "v3DIZLYgGrE",
+      "type": "shapes",
+      "from": "positioning and differentiation",
+      "to": "cold calling",
+      "reason": "Customer language about problems is said to convert to booked meetings 3 times better over the phone.",
+      "quote": "Claim: over the phone, customer language about their problems converts to booked meetings 3 times better. [00:41:27, 00:41:55]",
+      "where": "Messaging, line 209"
+     }
+    ],
+    "sales team management": [
+     {
+      "source": "v3DIZLYgGrE",
+      "type": "shapes",
+      "from": "sales team management",
+      "to": "cold calling",
+      "reason": "Leaders joining call sessions brought a big lift in AE outbound at iHeartMedia.",
+      "quote": "iHeartMedia saw a big lift in AE outbound when leaders joined in. [00:37:00]",
+      "where": "Reinforcement (leaders), line 190"
+     }
     ]
    },
    "sources": [
@@ -25728,7 +26194,8 @@
     "dWLu_pxswo8",
     "hpp8e7NZsDY",
     "WJhUygkLl_0",
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "v3DIZLYgGrE"
    ]
   },
   "crm and pipeline management": {
@@ -28789,6 +29256,48 @@
      "quote": "AJ: buyers purchase to fill a need and do not want to be sold to. [15:46]",
      "where": "Chart: venture money moved to AI (AJ), line 134",
      "source": "eIO90LOus90"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "In this economy messaging must be sharp and built on what similar buyers say, not on your product: sell buyers what they are already sold on (goals, priorities and removing problems in the way), since they see your product as a nice-to-have. [00:39:20, 00:39:51, 00:40:25]",
+     "quote": "In this economy, messaging must be sharp and built on what similar buyers say, not on your product. [00:39:20, 00:39:51]",
+     "where": "Messaging, line 202",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "AI has made writing in the customer's language very easy. [00:39:51]",
+     "quote": "AI has made writing in the customer's language very easy. [00:39:51]",
+     "where": "Messaging, line 203",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Avoid product voice, such as a jargon-heavy unified commerce platform across all retail touchpoints. Use customer voice: tell of a founder under competitive pressure with a costly e-commerce platform that clashes with point of sale, and end by asking how it compares with what they see. [00:40:25, 00:40:57, 00:41:27]",
+     "quote": "Product voice to avoid: a jargon-heavy description such as a unified commerce platform across all retail touchpoints. [00:40:25, 00:40:57]",
+     "where": "Messaging, line 206",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "GoGuardian's SDR and AE teams raised qualified meetings set by 42% quarter over quarter, with the motto priorities over product. They formed a messaging team of about 8 to 12 (top SDRs, AEs, leaders and a marketer or two) that set messaging for everyone, rather than sales leaders or marketing alone. [00:41:55, 00:42:27]",
+     "quote": "GoGuardian's SDR and AE teams raised qualified meetings set by 42% quarter over quarter. [00:41:55]",
+     "where": "Messaging team and matrix, line 212",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "GoGuardian's team built a messaging matrix with a priorities column written from the customer's point of view and nothing about the product. For a curriculum director: priorities are unfinished learning, learning targets, test scores and graduation rates; the problem is assessment data that is inconsistent and arrives too late to act, causing year-end surprises; the desired outcome is consistent data that guides improvement in learning outcomes, targets and graduation rates. [00:42:56, 00:43:27, 00:44:00]",
+     "quote": "They built a messaging matrix with a priorities column written from the customer's point of view. [00:42:56]",
+     "where": "Messaging team and matrix, line 216",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -28835,12 +29344,24 @@
       "quote": "Sam: an AI story is needed only for a premium price, and non-AI companies can still sell. [15:46, 16:16]",
       "where": "Position, line 14"
      }
+    ],
+    "cold calling": [
+     {
+      "source": "v3DIZLYgGrE",
+      "type": "shapes",
+      "from": "positioning and differentiation",
+      "to": "cold calling",
+      "reason": "Customer language about problems is said to convert to booked meetings 3 times better over the phone.",
+      "quote": "Claim: over the phone, customer language about their problems converts to booked meetings 3 times better. [00:41:27, 00:41:55]",
+      "where": "Messaging, line 209"
+     }
     ]
    },
    "sources": [
     "Wnwr4UOdpjQ",
     "J4snZzT7HzY",
-    "eIO90LOus90"
+    "eIO90LOus90",
+    "v3DIZLYgGrE"
    ]
   },
   "sales enablement": {
@@ -29036,6 +29557,15 @@
      "quote": "A speaker: skills that call Clay and other tools suit distribution to a sales team through Codex, ChatGPT or Claude. [26:32]",
      "where": "Side topics, line 196",
      "source": "jZR8ctZu8RI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep a simple database, even a spreadsheet, of past customers with customer, industry and two or three sentences on the problem and what you did; he says Gong did this very well. It saves digging through long case studies not sorted by industry, AI can build it, and it serves account research, emails and messaging, including as a source your AI pulls from. [00:47:38, 00:48:08]",
+     "quote": "Keep a simple database, even a spreadsheet, of past customers; he says Gong did this very well. [00:47:38]",
+     "where": "Customer snippet bank, line 233",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -29077,7 +29607,8 @@
     "Wnwr4UOdpjQ",
     "J4snZzT7HzY",
     "3jIhI-joTMc",
-    "jZR8ctZu8RI"
+    "jZR8ctZu8RI",
+    "v3DIZLYgGrE"
    ]
   },
   "launches and product messaging": {
@@ -30279,6 +30810,15 @@
      "quote": "Example: the campaign with the most positive replies was beaten by another on meetings booked. [14:30, 14:59]",
      "where": "Step 7: tracking, line 139",
      "source": "BGGD08Hponc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Track conversion of calls and emails, meeting show rate and meeting-to-opportunity rate. [00:21:41]",
+     "quote": "Track conversion of calls and emails, meeting show rate and meeting-to-opportunity rate. [00:21:41]",
+     "where": "Tech and measurement, line 122",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -30329,7 +30869,8 @@
    },
    "sources": [
     "F1U-YNM3zoA",
-    "BGGD08Hponc"
+    "BGGD08Hponc",
+    "v3DIZLYgGrE"
    ]
   },
   "sales team management": {
@@ -30421,6 +30962,58 @@
      "quote": "Bussing: he has seen reps earn $800K at Databricks and be fired the next year for repeatedly missing forecast. [10:33]",
      "where": "Qualifying out and scoping, line 84",
      "source": "CFchTAjnMSQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "AEs expected to prospect need the tools and the data; a common mistake is telling them to prospect without the Outreach or Salesloft licence that SDRs get. [00:21:09]",
+     "quote": "Common mistake: AEs are told to prospect but get no Outreach or Salesloft licence, unlike SDRs. [00:21:09]",
+     "where": "Tech and measurement, line 120",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Leaders have to go first on outbound, show the team how it's done and make regular coaching and reinforcement a priority; his most successful clients have leaders doing the work beside reps. [00:34:29, 00:35:02, 00:36:30, 00:37:00]",
+     "quote": "Leaders have to go first on outbound and show the team how it's done. [00:34:29, 00:35:02]",
+     "where": "Reinforcement (leaders), line 184",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "He made about $30,000 in a summer in 2008 selling house painting door to door. As a manager the next year he left when reps had to knock doors, and they weren't doing it; his VP, Dan (name not checked), said skipping the work with reps costs respect and their accountability to do it. [00:35:02, 00:35:31, 00:36:01, 00:36:30]",
+     "quote": "His story: in 2008 he made about $30,000 in a summer selling house painting door to door. [00:35:02, 00:35:31]",
+     "where": "Reinforcement (leaders), line 186",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "iHeartMedia saw a big lift in AE outbound when leaders joined in. It runs mandatory sessions where AEs call together and leaders join, on what he thinks are three office days a week, and mandatory org-wide outbound blocks where every rep calls at the same time, whatever their tenure. [00:37:00, 00:37:31]",
+     "quote": "iHeartMedia saw a big lift in AE outbound when leaders joined in. [00:37:00]",
+     "where": "Reinforcement (leaders), line 190",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Leaders should make calls alongside reps in outbound blocks, which remotely can be a muted Zoom call or a virtual call floor such as Orum or Nooks; blocks can be for email as well as calls. [00:37:31, 00:38:00, 00:38:53]",
+     "quote": "Leaders should make calls alongside reps during these sessions. [00:37:31, 00:38:00]",
+     "where": "Reinforcement (leaders), line 193",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Block dedicated time for call coaching, set a KPI for calls each manager coaches per week and check it with Outreach or Gong reports on which recordings managers open and coach. BuildOps SDRs had their best month of sales accepted opportunities, and their managers block coaching time. [00:38:00, 00:38:28, 00:38:53]",
+     "quote": "Block dedicated time for call coaching. [00:38:00, 00:38:28]",
+     "where": "Reinforcement (leaders), line 196",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -30445,12 +31038,24 @@
       "quote": "Jacquet: agents can take over managers' data work, call review, playbook checks, alerts and deal review. [33:24]",
       "where": "Results to show, line 168"
      }
+    ],
+    "cold calling": [
+     {
+      "source": "v3DIZLYgGrE",
+      "type": "shapes",
+      "from": "sales team management",
+      "to": "cold calling",
+      "reason": "Leaders joining call sessions brought a big lift in AE outbound at iHeartMedia.",
+      "quote": "iHeartMedia saw a big lift in AE outbound when leaders joined in. [00:37:00]",
+      "where": "Reinforcement (leaders), line 190"
+     }
     ]
    },
    "sources": [
     "F1U-YNM3zoA",
     "-dwof7n7ELE",
-    "CFchTAjnMSQ"
+    "CFchTAjnMSQ",
+    "v3DIZLYgGrE"
    ]
   },
   "contact data quality": {
@@ -37164,6 +37769,24 @@
      "quote": "| Copy | Direct problem and solution, short | Education first, pain question then offer, longer | 00:44:19, 00:44:48 |",
      "where": "Demand capture and demand generation, line 242",
      "source": "hpp8e7NZsDY"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Inbound acquisition cost has risen sharply, especially since AI: SEO costs much more and often fails, pay-per-click works much less well, buyers increasingly look for information on AI platforms, and with tight budgets fewer companies look for new solutions. He expects many listeners' companies to prioritise outbound in 2026 because inbound is down and too costly. [00:16:41, 00:17:11, 00:17:43]",
+     "quote": "Inbound acquisition cost has risen sharply, especially since AI. [00:16:41, 00:17:11]",
+     "where": "Why still do outbound, line 84",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Outbound lets you take control of your own results; he likes the saying that today's inbound lead was yesterday's outbound lead, so reach people with the problem early. [00:17:43, 00:18:12]",
+     "quote": "Outbound lets you take control of your own results. [00:17:43]",
+     "where": "Why still do outbound, line 91",
+     "source": "v3DIZLYgGrE"
     }
    ],
    "related": {
@@ -37191,7 +37814,8 @@
     ]
    },
    "sources": [
-    "hpp8e7NZsDY"
+    "hpp8e7NZsDY",
+    "v3DIZLYgGrE"
    ]
   },
   "inbound lead capture and routing": {
@@ -39705,6 +40329,213 @@
    },
    "sources": [
     "26YGlf4IxQE"
+   ]
+  },
+  "outbound programme design": {
+   "name": "Outbound programme design",
+   "aliases": [
+    "outbound equation",
+    "outbound methodology"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Outbound Squad",
+     "text": "The method rests on over 200 training and consulting engagements in the last four or five years, and he calls it the first and, he believes, only outbound methodology of its kind built from client work. [00:00:01, 00:00:52]",
+     "quote": "The method rests on over 200 training and consulting engagements in the last four or five years. [00:00:52]",
+     "where": "Position, line 13",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Build outbound in order: the organisation supplies the foundation, leaders teach and coach it, then reps execute. A common mistake is starting with reps, for example handing them a script and pipeline training first. [00:18:43, 00:19:12]",
+     "quote": "Order: the organisation supplies the foundation, leaders teach and coach it, then reps execute. [00:18:43, 00:19:12]",
+     "where": "Position, line 15",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The best AEs self-source a third to two thirds of pipeline, depending on average deal size. [00:17:43]",
+     "quote": "The best AEs self-source a third to two thirds of pipeline, depending on average deal size. [00:17:43]",
+     "where": "Why still do outbound, line 90",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The outbound equation: org foundation is strategy (who to target, numbers, offer, messaging), process (playbooks and plays, in place before rep enablement) and tech (data, AI, sales engagement platforms, tools); org execution is reinforcement (leaders reinforcing and coaching), measurement (reporting across the funnel) and culture (top-down participation); rep execution is productivity (how reps prioritise time) and soft skills (phone, email, social, AI, in person). He says there are nine parts; eight can be made out from the audio and the diagram is shown on screen. [00:19:12, 00:19:42, 00:20:40, 00:21:09, 00:21:41, 00:22:11]",
+     "quote": "| Org foundation | Strategy | Who to target, the numbers, offer, messaging | [00:19:12, 00:19:42] |",
+     "where": "The outbound equation, line 98",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For ICPs and personas, pick a few verticals (three in his example) with the highest win rates and likelihood to engage. [00:19:42]",
+     "quote": "ICPs and personas: pick a few verticals (three in his example) with the highest win rates and likelihood to engage. [00:19:42]",
+     "where": "Strategy contents, line 110",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Outbound strategy also covers account scoring, the offer (what buyers get in return for their time), messaging, AE and SDR alignment, and compensation. [00:19:42, 00:20:12, 00:20:40]",
+     "quote": "Account scoring. [00:19:42]",
+     "where": "Strategy contents, line 111",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do sales math by working back from quota (example $1 million) to deals, intro calls and outbound activities, and give a daily number from the rep's own conversion rates, such as 37 calls, not an arbitrary 50. [00:19:42, 00:20:12]",
+     "quote": "Sales math: work back from quota (example $1 million) to deals, intro calls and outbound activities. [00:19:42, 00:20:12]",
+     "where": "Strategy contents, line 112",
+     "source": "v3DIZLYgGrE"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "v3DIZLYgGrE"
+   ]
+  },
+  "buyer behaviour and sales climate": {
+   "name": "Buyer behaviour and sales climate",
+   "aliases": [
+    "buyer scepticism",
+    "economic uncertainty",
+    "sales cycles"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Buyers bring invisible scripts, meaning subconscious beliefs that shape behaviour, about sellers into conversations, as he was raised in America to assume college and a white collar job. Chat examples: spammer, pushy, only wants to sell, car salesman, sleazy, doesn't know our business, interruption, another insurance man, \"is this a sales call?\". [00:02:20, 00:02:50, 00:03:17, 00:03:47]",
+     "quote": "Invisible script: a subconscious belief that shapes behaviour. [00:02:20]",
+     "where": "Buyer scepticism, line 26",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "See outreach from the receiver's side, with empathy, which makes the method work much better, and show you are unlike the people who spam and call with only a pitch. [00:03:47, 00:04:19, 00:06:03]",
+     "quote": "Seeing outreach from the receiver's side, with empathy, makes the method work much better. [00:03:47, 00:04:19]",
+     "where": "Buyer scepticism, line 30",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Gartner figure: three quarters of buyers would prefer to buy without a rep. [00:04:19]",
+     "quote": "Gartner figure: three quarters of buyers would prefer to buy without a rep. [00:04:19]",
+     "where": "Buyer scepticism, line 31",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "RAIN Group figure: buyers call 58% of the meetings they attend a waste of time. [00:04:49]",
+     "quote": "RAIN Group figure: buyers call 58% of the meetings they attend a waste of time. [00:04:49]",
+     "where": "Buyer scepticism, line 32",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Gong figure: 91% of buyers don't feel reps understand their role or company, which he sees as the problem sellers can most control. [00:04:49, 00:05:17]",
+     "quote": "Gong figure: 91% of buyers don't feel reps understand their role or company, which he sees as the problem sellers can most control. [00:04:49, 00:05:17]",
+     "where": "Buyer scepticism, line 33",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Selling is one of few professions, perhaps with law and politics, where you start behind; patients don't usually doubt a doctor at a first meeting. [00:05:17, 00:05:45]",
+     "quote": "Selling is one of few professions, perhaps with law and politics, where you start behind; patients don't usually doubt a doctor at first meeting. [00:05:17, 00:05:45]",
+     "where": "Buyer scepticism, line 34",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Buyers are flooded with choices, more than two or three years ago, much as online dating widened the market: most couples met through friends before 2010 and over half meet online as of 2025. He and his wife met on Tinder and would otherwise almost certainly never have met. [00:06:32, 00:07:34, 00:08:06]",
+     "quote": "Buyers are flooded with choices, more than two or three years ago. [00:06:32]",
+     "where": "Too many options, line 38",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "He puts restaurant tech at a $315 billion industry in under 10 years, where over half of software buyers come to regret the purchase (part of the sentence is missing from the captions). Marketing tech has tens of thousands of vendors, is on the way to a multi-billion or trillion dollar industry, and over half of its buyers also regret the purchase. [00:08:06, 00:08:36, 00:09:06]",
+     "quote": "Restaurant tech example: he puts it at a $315 billion industry in under 10 years. [00:08:06]",
+     "where": "Too many options, line 41",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Citing Challenger research, the buyer's hard part is choosing the right solution without making a wrong choice, more than seeing a need to change, so sellers must show up as experts and trusted advisors. [00:09:06, 00:09:35]",
+     "quote": "Citing Challenger research, he says the buyer's hard part is choosing the right solution without making a wrong choice, more than seeing a need to change. [00:09:06, 00:09:35]",
+     "where": "Too many options, line 46",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Economic worry and price consciousness now stall many deals, and with no easy money, getting meetings means tying to business goals and problems. [00:09:35, 00:10:01, 00:12:16]",
+     "quote": "Economic worry and price consciousness now stall many deals. [00:09:35, 00:10:01]",
+     "where": "Economic uncertainty, line 50",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "America's longest bull run lasted from March 2009 to March 2020, then came a Covid blip, a recovery and a 2022 downturn. In the boom, buyers with PE, VC or public-company cash made meetings and deals much easier. [00:10:36, 00:11:07]",
+     "quote": "America's longest bull run lasted from March 2009 to March 2020, then came a Covid blip, a recovery and a 2022 downturn. [00:10:36]",
+     "where": "Economic uncertainty, line 51",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Sales cycles are 40% longer than in 2022, deals involve 25% more stakeholders than in 2023, deal sizes have shrunk 22% year over year and buyers want to start smaller. [00:11:07, 00:11:39]",
+     "quote": "Sales cycles are 40% longer than in 2022. [00:11:07, 00:11:39]",
+     "where": "Economic uncertainty, line 53",
+     "source": "v3DIZLYgGrE"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Attention is harder to get: digital distraction is far higher than when he finished high school in 2007, and sellers compete with all the other apps on the phone. [00:12:45, 00:13:07, 00:14:37]",
+     "quote": "Digital distraction is far higher than when he finished high school in 2007. [00:12:45, 00:13:07]",
+     "where": "Attention is harder to get, line 60",
+     "source": "v3DIZLYgGrE"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "v3DIZLYgGrE"
    ]
   }
  }
