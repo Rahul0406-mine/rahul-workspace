@@ -165,7 +165,7 @@ None yet.
 - A better lead magnet generates more leads over the long term. [25:34]
 
 ## Side topics
-- He sells the AI Automation Insiders community, with a Claude Code module and app building lessons (leadgenjay.com/aia). [16:31, 17:01, 25:11]
+- He sells the AI Automation Insiders community, with a Claude Code module and app building lessons (leadgenjay.com/aia). (name not checked) [16:31, 17:01, 25:11]
 - Members can copy his apps, such as a thumbnail generator and sales director, and his skills repository. [17:01]
 - The community also teaches how he uses OpenClaw. [17:01]
 - He says it offers done-for-you templates for common verticals and has over 3,000 members. [25:34]
@@ -173,7 +173,7 @@ None yet.
 - Consultee AI (name not checked) is his own SaaS. [05:43]
 - He promotes deals on his own site, vault.leadgenjay.com. [19:09]
 - He says he got a free year of Bolt through it and does not use that plan. [19:09]
-- Deal shown there: 15% off Lovable's annual business plan. [19:28]
+- Deal shown there: 15% off Lovable's annual business plan. (number not checked) [19:28]
 - Deal shown there: 50% off an "AI paid programmer" tool (name not checked). [19:44]
 - The video description carries his Instantly referral link and discount code. [06:03]
 - He points viewers to his earlier perceived value magnet video. [26:01]
