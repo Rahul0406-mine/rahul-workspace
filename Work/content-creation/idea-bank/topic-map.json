@@ -689,6 +689,34 @@
      "where": "Side topics, line 480"
     }
    }
+  },
+  "53XfM3wM7HI": {
+   "title": "How to Use PredictLeads in 2026: Sales Signals and Triggers in Claude (Full Tutorial)",
+   "speaker": "Tim Yakubson",
+   "file": "Work/condensed/how-to-use-predictleads-in-2026-sales-signals.md",
+   "link": "https://www.youtube.com/watch?v=53XfM3wM7HI",
+   "interests": {
+    "PredictLeads": {
+     "kind": "partner",
+     "seen_in": "53XfM3wM7HI",
+     "where": "Side topics, line 78"
+    },
+    "Tim Yakubson's client services": {
+     "kind": "own-offer",
+     "seen_in": "53XfM3wM7HI",
+     "where": "Step 5: run a search, line 71"
+    },
+    "B2B sales tools directory": {
+     "kind": "own-offer",
+     "seen_in": "53XfM3wM7HI",
+     "where": "Side topics, line 80"
+    },
+    "Unlock GTME": {
+     "kind": "own-offer",
+     "seen_in": "53XfM3wM7HI",
+     "where": "Side topics, line 81"
+    }
+   }
   }
  },
  "topics": {
@@ -5705,6 +5733,48 @@
      "quote": "Find public databases to scrape. [40:49]",
      "where": "When nothing else works, line 243",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "tool",
+     "interest": "PredictLeads",
+     "text": "PredictLeads can find similar companies: it takes current customers such as Nike, Puma and Adidas and may find others such as Reebok and New Balance. [01:29]",
+     "quote": "| Similar companies | Takes current customers, such as Nike, Puma and Adidas, and may find others such as Reebok and New Balance | 01:29 |",
+     "where": "Step 3: what it can find, line 39",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "PredictLeads",
+     "text": "PredictLeads collects what a company lists on its service or product pages, which helps pre-qualify recipients when you sell a niche product or service. For example, one of his clients targets dental practices that offer Invisalign. [02:30, 02:46]",
+     "quote": "| Products | Collects what a company lists on its service or product pages | 02:46 |",
+     "where": "Step 3: what it can find, line 44",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "example",
+     "interest": "PredictLeads",
+     "text": "Example search prompt: 20 UK SEO agencies with fewer than 50 employees that use HubSpot and have recent hiring in fulfilment roles such as project manager, campaign manager or client success manager. The search combines what he calls people search with employee count, technology and open role filters. [05:15, 05:44]",
+     "quote": "Example prompt: UK SEO agencies with fewer than 50 employees that use HubSpot. [05:15]",
+     "where": "Step 5: run a search, line 65",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "PredictLeads",
+     "text": "The search sourced companies, checked HubSpot use and looked for open roles, showing seven examples as the taste of accounts he asked for. One company's SEO account manager opening was confirmed on its careers page. [06:32, 07:02]",
+     "quote": "Result: it sourced companies, checked HubSpot use and looked for open roles. [06:32]",
+     "where": "Step 5: run a search, line 69",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "example",
+     "interest": "Tim Yakubson's client services",
+     "text": "He aimed to find lookalikes of his client Anika Digital (name not checked), which has given a testimonial, without using the word \"lookalikes\". He says the search did, and Anika Digital itself was one of the results. [06:32, 07:02]",
+     "quote": "One result was Anika Digital (name not checked), already a client of his that has given a testimonial. [06:32]",
+     "where": "Step 5: run a search, line 71",
+     "source": "53XfM3wM7HI"
     }
    ],
    "related": {
@@ -5989,6 +6059,15 @@
       "reason": "Job postings are used as a trigger when filtering leads for a staffing client.",
       "quote": "For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35]",
       "where": "Apollo filtering, line 144"
+     },
+     {
+      "source": "53XfM3wM7HI",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "The search filters the company list by technology and open roles alongside employee count.",
+      "quote": "The search combines what he calls people search with employee count, technology and open role filters. [05:44]",
+      "where": "Step 5: run a search, line 68"
      }
     ],
     "outbound system architecture": [
@@ -6074,7 +6153,8 @@
     "CdHBkAhQHNc",
     "qw0xdTtzK1w",
     "NjNHNa1R_OM",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "53XfM3wM7HI"
    ]
   },
   "market segmentation": {
@@ -8500,6 +8580,32 @@
      "quote": "Proposals, follow-ups and CRM updates should be controlled by someone who understands systems, not by each rep. [01:09:50]",
      "where": "Claude, line 399",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "tool",
+     "interest": "PredictLeads",
+     "text": "PredictLeads can feed an existing stack through software such as Clay, or give an AI tool direct access through the PredictLeads MCP. The AI tools named are Claude, ChatGPT, Claude Code, Codex or another of your choice. [00:00, 00:28]",
+     "quote": "It can feed an existing stack through software such as Clay. [00:00]",
+     "where": "Position, line 12",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "PredictLeads",
+     "text": "He favours PredictLeads because you work inside your own AI tool instead of clicking through a dashboard. [05:44, 07:29]",
+     "quote": "He favours it because you work inside your own AI tool instead of clicking through a dashboard. [05:44, 07:29]",
+     "where": "Position, line 15",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "PredictLeads",
+     "text": "To connect the MCP, open predictleads.com/dashboard, find the MCP connection option on the right and choose your AI tool. For Claude, open the PredictLeads listing (a community project in the Claude directory), click to connect, authorise access to your account (a screen he says provides the authentication keys and other details) and check it shows as connected. Then start a new chat, open the plus button and connectors, scroll down and check the PredictLeads toggle is on. Other tools, such as Visual Studio Code or ChatGPT, connect the same way: click the tool and authorise. [03:57, 04:26, 04:55, 05:15, 06:13]",
+     "quote": "Open the dashboard at predictleads.com/dashboard. [03:57]",
+     "where": "Step 4: connect the MCP to Claude, line 53",
+     "source": "53XfM3wM7HI"
     }
    ],
    "related": {
@@ -8866,7 +8972,8 @@
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
     "NjNHNa1R_OM",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "53XfM3wM7HI"
    ]
   },
   "pain research": {
@@ -11401,6 +11508,50 @@
      "quote": "He sells help growing B2B lead gen agencies through growb2b.io. [description]",
      "where": "Side topics, line 120",
      "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "PredictLeads",
+     "text": "The description's PredictLeads link carries a referral tag, and he promotes a free credit deal he says he got from them. [00:28, 03:15]",
+     "quote": "The description's PredictLeads link carries a referral tag, and he promotes a free credit deal he says he got from them. [00:28, 03:15]",
+     "where": "Side topics, line 78",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Tim Yakubson's client services",
+     "text": "He says he does cold outreach to win clients. [01:29]",
+     "quote": "He says he does cold outreach to win clients. [01:29]",
+     "where": "Side topics, line 79",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "B2B sales tools directory",
+     "text": "He promotes his B2B sales tools directory, which offers discounts and is linked in the description. [07:44, 08:10]",
+     "quote": "He promotes his B2B sales tools directory, which offers discounts and is linked in the description. [07:44, 08:10]",
+     "where": "Side topics, line 80",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Unlock GTME",
+     "text": "The video description promotes his go-to-market community, Unlock GTME. [03:34]",
+     "quote": "The description promotes his go-to-market community, Unlock GTME. [03:34]",
+     "where": "Side topics, line 81",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "example",
+     "interest": "Tim Yakubson's client services",
+     "text": "He points to another of his videos about the Anika client, titled along the lines of \"50 plus leads, eight weeks\". [06:32]",
+     "quote": "He points to another of his videos about the Anika client, titled along the lines of \"50 plus leads, eight weeks\". [06:32]",
+     "where": "Side topics, line 82",
+     "source": "53XfM3wM7HI"
     }
    ],
    "related": {},
@@ -11430,7 +11581,8 @@
     "J04_XStLzP0",
     "JV1rc3lbUZ4",
     "qw0xdTtzK1w",
-    "NjNHNa1R_OM"
+    "NjNHNa1R_OM",
+    "53XfM3wM7HI"
    ]
   },
   "personalization": {
@@ -11883,6 +12035,15 @@
      "quote": "The human touch makes a major difference in results for some companies. [48:15, 48:38]",
      "where": "6. Human-in-the-loop outbound (GTM copilots), line 290",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "PredictLeads",
+     "text": "PredictLeads crawls company websites for the main customers named there; in cold email, name the prospect's key customers in the opening line or subject line. His reasoning is that a founder or executive who sees big customers named will likely think the email is legitimate. [01:29, 01:57]",
+     "quote": "| Key customers | Crawls company websites for the main customers named there | 01:29 |",
+     "where": "Step 3: what it can find, line 40",
+     "source": "53XfM3wM7HI"
     }
    ],
    "related": {
@@ -12064,7 +12225,8 @@
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
     "NjNHNa1R_OM",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "53XfM3wM7HI"
    ]
   },
   "automated experimentation": {
@@ -18073,6 +18235,68 @@
      "quote": "A signal every competitor uses, such as a Y Combinator raise, gets a prospect 10 to 30 similar pitches and no reply. [34:45]",
      "where": "Signal: custom signals, line 198",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "PredictLeads",
+     "text": "PredictLeads supplies sales signals and triggers on target companies. [00:00]",
+     "quote": "PredictLeads supplies sales signals and triggers on target companies. [00:00]",
+     "where": "Position, line 11",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "PredictLeads",
+     "text": "To sign up, go to predictleads.com, click the free sign-up button at the top right and fill in your details. The account page shows an API key and API token, with MCP connection instructions on the right side. Confirm your email address from the message PredictLeads sends so that Claude or another AI model can connect. [00:28, 00:58, 00:59, 04:26, 04:55]",
+     "quote": "Go to predictleads.com and click the free sign-up button at the top right. [00:28]",
+     "where": "Step 1: sign up, line 18",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "PredictLeads",
+     "text": "A free PredictLeads account starts with 100 API credits, and the price per API call falls as volume grows. [02:46]",
+     "quote": "A free account starts with 100 API credits. [02:46]",
+     "where": "Step 2: pricing and free credits, line 25",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "PredictLeads",
+     "text": "His offer is over 50,000 free API credits in the captions but 5,000 ($150 value) in the description, so the figures do not agree. Within the first 14 days of a free account, message the PredictLeads web chat at the bottom right and mention Tim Yakubson, Unlock, Unlock GTME or Unlock Clay (name not checked), and support should add the credits. He assumes that if the data proves itself, you can then afford a paid plan from their website. [03:15, 03:34, 03:57, 07:44]",
+     "quote": "His offer in the captions is over 50,000 free API credits, but the description says 5,000 ($150 value), so the figures do not agree. [03:15]",
+     "where": "Step 2: pricing and free credits, line 27",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "tool",
+     "interest": "PredictLeads",
+     "text": "PredictLeads builds lists of companies and scans a list of companies or contacts for news events and job openings. [00:59, 02:08]",
+     "quote": "| Company lists | Builds lists of companies | 00:59 |",
+     "where": "Step 3: what it can find, line 38",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "PredictLeads",
+     "text": "Technologies a company uses are typically drawn from job descriptions; for example, a sales rep job ad will probably name the CRM, such as Salesforce or HubSpot. [02:08, 02:30]",
+     "quote": "| Technologies used | Typically drawn from job descriptions | 02:08 |",
+     "where": "Step 3: what it can find, line 43",
+     "source": "53XfM3wM7HI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "PredictLeads",
+     "text": "PredictLeads job data comes from each company's own careers page, while he says recruiters and most people probably only check Indeed, Glassdoor and LinkedIn Jobs. [07:02]",
+     "quote": "Job data comes from each company's own careers page. [07:02]",
+     "where": "Step 5: run a search, line 74",
+     "source": "53XfM3wM7HI"
     }
    ],
    "related": {
@@ -18161,6 +18385,15 @@
       "reason": "Job postings are used as a trigger when filtering leads for a staffing client.",
       "quote": "For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35]",
       "where": "Apollo filtering, line 144"
+     },
+     {
+      "source": "53XfM3wM7HI",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "The search filters the company list by technology and open roles alongside employee count.",
+      "quote": "The search combines what he calls people search with employee count, technology and open role filters. [05:44]",
+      "where": "Step 5: run a search, line 68"
      }
     ],
     "offer creation": [
@@ -18187,7 +18420,8 @@
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
     "NjNHNa1R_OM",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "53XfM3wM7HI"
    ]
   },
   "sales intelligence platforms": {

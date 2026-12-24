@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 26
+Sources: 27
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -83,10 +83,15 @@ Also called: selling through videos
 - tool: The description's Clay sign-up link offers a 2-week trial and 2,000 credits; its tracking tag suggests an affiliate link. Sells: Clay (partner). [NjNHNa1R_OM; Side topics, line 118]
 - claim (product): Michael Gardiner says: He sells done-for-you cold email campaigns through dfymeetings.com. Sells: dfymeetings.com (own-offer). [NjNHNa1R_OM; Side topics, line 119]
 - claim (product): Michael Gardiner says: He sells help growing B2B lead gen agencies through growb2b.io. Sells: growb2b.io (own-offer). [NjNHNa1R_OM; Side topics, line 120]
+- claim (unknown): Tim Yakubson says: The description's PredictLeads link carries a referral tag, and he promotes a free credit deal he says he got from them. [00:28, 03:15] Sells: PredictLeads (partner). [53XfM3wM7HI; Side topics, line 78]
+- claim (method): Tim Yakubson says: He says he does cold outreach to win clients. [01:29] Sells: Tim Yakubson's client services (own-offer). [53XfM3wM7HI; Side topics, line 79]
+- claim (product): Tim Yakubson says: He promotes his B2B sales tools directory, which offers discounts and is linked in the description. [07:44, 08:10] Sells: B2B sales tools directory (own-offer). [53XfM3wM7HI; Side topics, line 80]
+- claim (product): Tim Yakubson says: The video description promotes his go-to-market community, Unlock GTME. [03:34] Sells: Unlock GTME (own-offer). [53XfM3wM7HI; Side topics, line 81]
+- example: He points to another of his videos about the Anika client, titled along the lines of "50 plus leads, eight weeks". [06:32] Sells: Tim Yakubson's client services (own-offer). [53XfM3wM7HI; Side topics, line 82]
 
 ## AI assistants in outbound
 
-Sources: 22
+Sources: 23
 Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams
 
 Links:
@@ -355,6 +360,9 @@ Items:
 - claim (opinion): Patrick Spychalski says: Claude is the most powerful tool in GTM tech now, agentic CLIs are here to stay, and Anthropic keeps shipping things that help GTM builders. [01:09:07] [3jIhI-joTMc; Claude, line 396]
 - claim (advice): Patrick Spychalski says: Build a Claude plugin of GTM skills for the whole sales team, the best current way to build with Claude for large GTM teams. On a team plan everyone who joins gets it immediately, and a setup skill walks each user through installing the MCPs they need. [01:09:26, 01:09:50, 01:10:14] [3jIhI-joTMc; Claude, line 398]
 - claim (advice): Patrick Spychalski says: Proposals, follow-ups and CRM updates should be controlled by someone who understands systems, not by each rep. [01:09:50] [3jIhI-joTMc; Claude, line 399]
+- tool: PredictLeads can feed an existing stack through software such as Clay, or give an AI tool direct access through the PredictLeads MCP. The AI tools named are Claude, ChatGPT, Claude Code, Codex or another of your choice. [00:00, 00:28] Sells: PredictLeads (partner). [53XfM3wM7HI; Position, line 12]
+- claim (opinion): Tim Yakubson says: He favours PredictLeads because you work inside your own AI tool instead of clicking through a dashboard. [05:44, 07:29] Sells: PredictLeads (partner). [53XfM3wM7HI; Position, line 15]
+- claim (advice): Tim Yakubson says: To connect the MCP, open predictleads.com/dashboard, find the MCP connection option on the right and choose your AI tool. For Claude, open the PredictLeads listing (a community project in the Claude directory), click to connect, authorise access to your account (a screen he says provides the authentication keys and other details) and check it shows as connected. Then start a new chat, open the plus button and connectors, scroll down and check the PredictLeads toggle is on. Other tools, such as Visual Studio Code or ChatGPT, connect the same way: click the tool and authorise. [03:57, 04:26, 04:55, 05:15, 06:13] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 4: connect the MCP to Claude, line 53]
 
 ## Speaker background
 
@@ -471,7 +479,7 @@ Also called: guest background, who is speaking
 
 ## List building
 
-Sources: 20
+Sources: 21
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -486,6 +494,7 @@ Links:
 - is shaped by: Buying signals. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
 - is shaped by: Buying signals. The lead categories let you reach warm leads first instead of fully cold contacts. [DoPx2vGYkoA; Step 1: data, line 61]
 - is shaped by: Buying signals. Job postings are used as a trigger when filtering leads for a staffing client. [hpp8e7NZsDY; Apollo filtering, line 144]
+- is shaped by: Buying signals. The search filters the company list by technology and open roles alongside employee count. [53XfM3wM7HI; Step 5: run a search, line 68]
 - is part of: Campaign monitoring. The daily check runs a Clay workflow to refill leads when the campaign falls below the floor. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 134]
 - comes before: Data enrichment. The list is sourced before emails and phones are enriched. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is shaped by: Data enrichment. Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source. [F1U-YNM3zoA; Call out: high fill rates as a warning, line 140]
@@ -676,6 +685,11 @@ Items:
 - claim (method): Patrick Spychalski says: Local businesses (dentists, auto body, HVAC owners) have a physical location and are rarely on LinkedIn: get a base list from Serper (a Google Maps scraper) or Clay's Google Maps source, for example every HVAC company in the US, then narrow by specialty with an AI search tool such as Exa or Parallel. [37:28, 37:57, 38:14, 01:12:25] [3jIhI-joTMc; Local businesses, line 218]
 - tool: Ecommerce stores need their own data provider and much detail is available, such as average product price, estimated sales, popular products, product pictures, sales numbers and website traffic. Clay has a good ecommerce database, believed to be built on Store Leads, which can be used directly. [38:53, 39:14] [3jIhI-joTMc; Ecommerce stores, line 228]
 - claim (advice): Patrick Spychalski says: When other list sources do not work, find public databases to scrape, build from web search with Exa or Parallel and write Python scripts instead of scraping manually. For example, a script went through professional databases (he calls them doctors to hide the client), found emails and validated them. [40:49, 41:12, 41:40] [3jIhI-joTMc; When nothing else works, line 243]
+- tool: PredictLeads can find similar companies: it takes current customers such as Nike, Puma and Adidas and may find others such as Reebok and New Balance. [01:29] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 39]
+- claim (advice): Tim Yakubson says: PredictLeads collects what a company lists on its service or product pages, which helps pre-qualify recipients when you sell a niche product or service. For example, one of his clients targets dental practices that offer Invisalign. [02:30, 02:46] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 44]
+- example: Example search prompt: 20 UK SEO agencies with fewer than 50 employees that use HubSpot and have recent hiring in fulfilment roles such as project manager, campaign manager or client success manager. The search combines what he calls people search with employee count, technology and open role filters. [05:15, 05:44] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 5: run a search, line 65]
+- claim (result): Tim Yakubson says: The search sourced companies, checked HubSpot use and looked for open roles, showing seven examples as the taste of accounts he asked for. One company's SEO account manager opening was confirmed on its careers page. [06:32, 07:02] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 5: run a search, line 69]
+- example: He aimed to find lookalikes of his client Anika Digital (name not checked), which has given a testimonial, without using the word "lookalikes". He says the search did, and Anika Digital itself was one of the results. [06:32, 07:02] Sells: Tim Yakubson's client services (own-offer). [53XfM3wM7HI; Step 5: run a search, line 71]
 
 ## Data enrichment
 
@@ -948,7 +962,7 @@ Items:
 
 ## Personalization
 
-Sources: 15
+Sources: 16
 Also called: custom fields
 
 Links:
@@ -1021,6 +1035,77 @@ Items:
 - example: For a site-speed client a year or two ago, they pulled each store's product price, estimated monthly sales and site speed; the email argued that 500 ms of added speed could lift conversion 7%, with revenue gain calculated per store. The offer cost about $5,000, which made it an easy decision. [39:38, 40:05] [3jIhI-joTMc; Ecommerce stores, line 232]
 - claim (method): Patrick Spychalski says: Agents fill variable sentences or part sentences in the template, Mad Libs style; for example about half is static, such as the value proposition, with a dynamic opening on why you are reaching out. [44:25, 44:47] [3jIhI-joTMc; Copywriting, line 263]
 - claim (result): Patrick Spychalski says: The human touch makes a major difference in results for some companies: a person can call or follow up informally, and his casual hand-written messages do much better than formulaic AI outbound. [48:15, 48:38] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 290]
+- claim (advice): Tim Yakubson says: PredictLeads crawls company websites for the main customers named there; in cold email, name the prospect's key customers in the opening line or subject line. His reasoning is that a founder or executive who sees big customers named will likely think the email is legitimate. [01:29, 01:57] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 40]
+
+## Buying signals
+
+Sources: 13
+Also called: intent signals
+
+Links:
+- comes before: Account scoring. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
+- is part of: Account scoring. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- shapes: Account scoring. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+- shapes: Account scoring. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
+- shapes: Account scoring. A strong cluster of signals can lift an account into a higher tier of outreach. [3jIhI-joTMc; 2. Account scoring, line 125]
+- is part of: Ideal customer profile. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
+- shapes: List building. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
+- shapes: List building. The lead categories let you reach warm leads first instead of fully cold contacts. [DoPx2vGYkoA; Step 1: data, line 61]
+- shapes: List building. Job postings are used as a trigger when filtering leads for a staffing client. [hpp8e7NZsDY; Apollo filtering, line 144]
+- shapes: List building. The search filters the company list by technology and open roles alongside employee count. [53XfM3wM7HI; Step 5: run a search, line 68]
+- shapes: Offer creation. Disruption in energy and manufacturing is the trigger for the offer. [CdHBkAhQHNc; Step 2: campaign plan, line 60]
+
+Items:
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Signals state, web visitors, recent hires, web scraping and any other signals feed in. [03:18, 03:20, 03:22] [xcmKswWJSY0; The account states, line 61]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Domain state, signals become a company domain. [03:24] [xcmKswWJSY0; The account states, line 62]
+- claim (product): Tim Yakubson says: Apollo's prospecting signals area covers scores, website visitors and lookalikes, all newly launched. [01:36, 01:41] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 25]
+- claim (explanation): Tim Yakubson says: A job change filter helps because new hires may be more open to tools that help them ramp up. [11:20, 11:27] [9ZgJyU9OCx0; Part 2: people and company lists, line 74]
+- claim (advice): Tim Yakubson says: Job postings show priorities, such as hiring compliance managers suggesting compliance matters; mention the opening in outreach. [12:42, 12:50] [9ZgJyU9OCx0; Part 2: people and company lists, line 81]
+- claim (product): Tim Yakubson says: Apollo's signals filter offers thousands of custom people or company signals, and its news filter covers acquisitions, expansions, new offerings and investments. [12:59, 13:04, 13:48, 13:51] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 2: people and company lists, line 82]
+- claim (product): Tim Yakubson says: Apollo's website visitors feature captures contact details of site visitors who never fill a form. [29:58, 30:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 161]
+- claim (advice): Tim Yakubson says: Set up Apollo website visitors via Inbound, Website visitors, Add website, paste the domain (his example is unlockclay.com), Save, then paste one Apollo code snippet onto the site; visitors then appear in the Website visitors tab. [30:12, 30:18, 30:23, 30:28, 30:39, 30:44, 30:52] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 162]
+- claim (advice): Jai Toor says: This week, run a signal evaluation on closed-won and closed-lost accounts if historical data exists, back testing which signals told wins from losses before the deal closed. [07:54, 08:19] [dvSdi86fa9A; Actions, line 24]
+- claim (advice): Jai Toor says: Gather as many signals as possible by script: contacts, intent, website changes, CRM, first-party and third-party data. [08:19] [dvSdi86fa9A; Actions, line 25]
+- claim (explanation): Jai Toor says: A signal audit sounds messy and once needed a data science team; what changed is that everything can be tested by script, cheaply and quickly, and even 50 wins and 20 losses give something interesting. [08:19, 08:42] [dvSdi86fa9A; Signal audit, line 114]
+- claim (explanation): Jai Toor says: Which signals matter is one of the two most common questions he gets; which data provider and which signals were hard questions that now get directional answers fast and cheaply. [08:42, 09:11] [dvSdi86fa9A; Signal audit, line 118]
+- claim (explanation): Jai Toor says: In a signal audit, agents pull data, compare providers, generate hypotheses, back test signals and show where assumptions hold or fail. [09:11] [dvSdi86fa9A; Signal audit, line 120]
+- claim (advice): Jai Toor says: The goal of a signal audit is to disprove what you believed, not build a statistically significant model. [09:11] [dvSdi86fa9A; Signal audit, line 121]
+- tool: His team built scrapers for the Google and LinkedIn ad libraries that find every company running ads in the last 30 or 60 days, or any window set, and can filter by how many ads a company runs [10:11] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 104]
+- claim (explanation): Taylor Haren says: Advertisers are trying to grow and likely have budget set aside for winning clients, so they are warmer leads [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
+- claim (opinion): Taylor Haren says: Nobody else has ad library scraping at his team's scale [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 108]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Sort leads into categories, including people who are already active (detail unclear) and people who already know the brand and engage with it, so you reach warm leads first instead of fully cold contacts. The first category is lost in a caption gap. [00:02:26, 00:02:33] [DoPx2vGYkoA; Step 1: data, line 58]
+- tool: Vector tracked which contacts engaged and visited the page, and tracked buying intent before, during and after the gifting play. [00:40:56, 00:42:43] Sells: Vector (partner). [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 193]
+- claim (product): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Vector paid for the session, and in its ad Dave says Vector blends contact-level signals, scores accounts openly, puts ads before the buying committee and proves pipeline impact. [00:02:48, 00:03:18] Sells: Vector (partner). [J4snZzT7HzY; Side topics, line 229]
+- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Jordan praises Vector and its staff, notes it is the sponsor, and says he may buy it next year. [00:48:43, 00:49:07] Sells: Vector (partner). [J4snZzT7HzY; Side topics, line 233]
+- claim (explanation): Jayden Leilua says: For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35] [hpp8e7NZsDY; Apollo filtering, line 144]
+- claim (advice): Tim Yakubson says: Monitor non-responders' companies for new signals to time re-engagement. [00:14:29] [JV1rc3lbUZ4; Scope beyond outbound, line 81]
+- example: He questioned why LinkedIn Jobs was in the source list. Claude answered that a company posting energy procurement roles is likely dealing with supply chain pain, granted the question was fair (the rest of its reply is unclear) and cautioned that LinkedIn Jobs may be a lower-intent signal. He said to keep it if it has a use. [06:57, 07:26, 07:55] [CdHBkAhQHNc; Step 5: fixes during the build, line 110]
+- claim (method): Michael Gardiner says: Job post campaign: pull active job postings, then gather extra company details to personalise with. Clay returned the first results after a few minutes. [01:19, 02:18] Sells: Clay (partner). [NjNHNa1R_OM; Campaign 1: active job posts, line 33]
+- claim (advice): Michael Gardiner says: He recommends running the job post campaign. His team actively runs it for itself and for a number of clients, and he expects it to do very well. [04:52] Sells: dfymeetings.com (own-offer). [NjNHNa1R_OM; Campaign 1: active job posts, line 49]
+- claim (opinion): Patrick Spychalski says: "Signal" is overused by people who do not understand it. Companies often bought black-box platforms such as 6sense just to have signals, but their data is often vague and not fully actionable, though sometimes helpful. [25:19, 25:47] [3jIhI-joTMc; 3. Signals, line 144]
+- claim (advice): Patrick Spychalski says: Too many alerts create noise reps learn to ignore; for example, ten signals across all ICP accounts can send reps 10 to 50 Slack messages a day, and he stops opening channels with constant low-value messages. Signals should feel like real alerts reps are keen to act on. [25:47, 26:15, 26:45] [3jIhI-joTMc; 3. Signals, line 147]
+- claim (advice): Patrick Spychalski says: Decide precisely which signals to track, their priority and how they shape the account view. Rank by funnel position (a website visit shows more intent than a funding round) and weight differently even at the same level: for Salesforce, a job post seeking a new CRM beats a funding round, so both should not weigh 10. [27:12, 27:35, 27:50] [3jIhI-joTMc; 3. Signals, line 151]
+- claim (advice): Patrick Spychalski says: The website visit signal is highly recommended: it has worked across many accounts from startup to enterprise and takes little time to set up. [28:16] [3jIhI-joTMc; Signal: website visits, line 157]
+- claim (explanation): Patrick Spychalski says: Website visits complement other signals: a visit two days after a sales call may mean the prospect is reading case studies or showing a superior. [28:41, 28:53] [3jIhI-joTMc; Signal: website visits, line 159]
+- tool: RB2B de-anonymizes website visitors. No visitor platform is perfect and RB2B sometimes returns random people (such as a barista on a CRM vendor's site), so run visitors through qualification to cut noise. [28:53, 29:22, 01:12:25] [3jIhI-joTMc; Signal: website visits, line 161]
+- claim (advice): Patrick Spychalski says: Job listings are the most underrated signal, but the value is in the text, not the mere presence of a post (the weak use: Salesforce contacting any company with a RevOps opening). Posts can reveal new tech, initiatives and regions, and hundreds from one company can paint a picture of its internal plans. [29:22, 29:52, 30:19] [3jIhI-joTMc; Signal: job listings, line 167]
+- tool: Centrion (name not checked) is a job-listing aggregator for job signals that infers company information; it showed inside information about a company he knows well, including things that later happened, and has a large database of hard-to-source historical listings. Build your own model or use it; it is run by his friend Rafael and he says he is not paid to mention it. [30:19, 30:48, 31:14, 01:14:04] [3jIhI-joTMc; Signal: job listings, line 172]
+- claim (method): Patrick Spychalski says: Champion tracking is very easy to set up and one of the highest-converting signals the agency has built: put all past contacts and customers from Salesforce or the warehouse in a table (a Clay table can do it), include only people neutral or positive about your product, and alert on job changes. [31:44, 32:12, 32:40] [3jIhI-joTMc; Signal: champion tracking, line 178]
+- claim (result): Patrick Spychalski says: People tend to rebuy what they used before, especially fairly basic tools; he reports seeing champion tracking conversion rates of 90% or more. [32:12] [3jIhI-joTMc; Signal: champion tracking, line 182]
+- claim (advice): Patrick Spychalski says: Product-led (PLG) companies often leave usage data unused for outreach, so detect many signups from one company; for example, a client with about 70,000 free signups a week would not notice 15 from Google. [32:40, 33:05] [3jIhI-joTMc; Signal: product usage, line 187]
+- claim (advice): Patrick Spychalski says: Detect product feature combinations that predict purchase of a third feature. [33:32] [3jIhI-joTMc; Signal: product usage, line 190]
+- claim (advice): Patrick Spychalski says: Pitch a manager on moving their 15 free users to an enterprise plan, arguing that the manager now has no control over what those users do with the product. [33:32, 33:52] [3jIhI-joTMc; Signal: product usage, line 191]
+- claim (advice): Patrick Spychalski says: Usage signals from the CRM and warehouse also help renewals. [33:52] [3jIhI-joTMc; Signal: product usage, line 193]
+- claim (advice): Patrick Spychalski says: For service or high-value businesses, mine client Slack, Gmail or Intercom service messages for trends and if-then rules. [33:52, 34:20] [3jIhI-joTMc; Signal: product usage, line 194]
+- claim (advice): Patrick Spychalski says: The most useful signals are usually unique to your company, often found in deep product usage and ICP data; for example, an influencer brand-deal agency could spot accounts jumping from 10 to 100k followers before others (hypothetical). They take more thought but return significantly more, as seen across clients. [34:20, 34:45, 35:14, 35:42] [3jIhI-joTMc; Signal: custom signals, line 197]
+- claim (explanation): Patrick Spychalski says: A signal every competitor uses, such as a Y Combinator raise, gets a prospect 10 to 30 similar pitches and no reply. [34:45] [3jIhI-joTMc; Signal: custom signals, line 198]
+- claim (product): Tim Yakubson says: PredictLeads supplies sales signals and triggers on target companies. [00:00] Sells: PredictLeads (partner). [53XfM3wM7HI; Position, line 11]
+- claim (advice): Tim Yakubson says: To sign up, go to predictleads.com, click the free sign-up button at the top right and fill in your details. The account page shows an API key and API token, with MCP connection instructions on the right side. Confirm your email address from the message PredictLeads sends so that Claude or another AI model can connect. [00:28, 00:58, 00:59, 04:26, 04:55] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 1: sign up, line 18]
+- claim (product): Tim Yakubson says: A free PredictLeads account starts with 100 API credits, and the price per API call falls as volume grows. [02:46] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 2: pricing and free credits, line 25]
+- claim (product): Tim Yakubson says: His offer is over 50,000 free API credits in the captions but 5,000 ($150 value) in the description, so the figures do not agree. Within the first 14 days of a free account, message the PredictLeads web chat at the bottom right and mention Tim Yakubson, Unlock, Unlock GTME or Unlock Clay (name not checked), and support should add the credits. He assumes that if the data proves itself, you can then afford a paid plan from their website. [03:15, 03:34, 03:57, 07:44] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 2: pricing and free credits, line 27]
+- tool: PredictLeads builds lists of companies and scans a list of companies or contacts for news events and job openings. [00:59, 02:08] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 38]
+- claim (product): Tim Yakubson says: Technologies a company uses are typically drawn from job descriptions; for example, a sales rep job ad will probably name the CRM, such as Salesforce or HubSpot. [02:08, 02:30] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 43]
+- claim (product): Tim Yakubson says: PredictLeads job data comes from each company's own careers page, while he says recruiters and most people probably only check Indeed, Glassdoor and LinkedIn Jobs. [07:02] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 5: run a search, line 74]
 
 ## Cold email results
 
@@ -1071,68 +1156,6 @@ Items:
 - claim (result): Eric Nowoslawski says: Eric Nowoslawski's team has over 50 customers, and he reports giving 200 to 300 positive responses a day across them. [00:00] [qw0xdTtzK1w; Results he reports, line 31]
 - claim (result): Eric Nowoslawski says: An enterprise customer that was fully willing to try the idea, after being presented the strategy, saw reply rates double with the team writing no emails and uploading no leads by hand. [00:00, 01:27] [qw0xdTtzK1w; Results he reports, line 33]
 - claim (result): Eric Nowoslawski says: From April 6 to 17, with figures pulled through the Smartlead API, automatic campaigns got 20.71 replies per 1,000 against 10.71 (about 1%) for other campaigns. The automatic ones held their pace into the second week, so he does not see it as a fluke. [00:29, 00:58] [qw0xdTtzK1w; Results he reports, line 36]
-
-## Buying signals
-
-Sources: 12
-Also called: intent signals
-
-Links:
-- comes before: Account scoring. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
-- is part of: Account scoring. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- shapes: Account scoring. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
-- shapes: Account scoring. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
-- shapes: Account scoring. A strong cluster of signals can lift an account into a higher tier of outreach. [3jIhI-joTMc; 2. Account scoring, line 125]
-- is part of: Ideal customer profile. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
-- shapes: List building. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
-- shapes: List building. The lead categories let you reach warm leads first instead of fully cold contacts. [DoPx2vGYkoA; Step 1: data, line 61]
-- shapes: List building. Job postings are used as a trigger when filtering leads for a staffing client. [hpp8e7NZsDY; Apollo filtering, line 144]
-- shapes: Offer creation. Disruption in energy and manufacturing is the trigger for the offer. [CdHBkAhQHNc; Step 2: campaign plan, line 60]
-
-Items:
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Signals state, web visitors, recent hires, web scraping and any other signals feed in. [03:18, 03:20, 03:22] [xcmKswWJSY0; The account states, line 61]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Domain state, signals become a company domain. [03:24] [xcmKswWJSY0; The account states, line 62]
-- claim (product): Tim Yakubson says: Apollo's prospecting signals area covers scores, website visitors and lookalikes, all newly launched. [01:36, 01:41] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 25]
-- claim (explanation): Tim Yakubson says: A job change filter helps because new hires may be more open to tools that help them ramp up. [11:20, 11:27] [9ZgJyU9OCx0; Part 2: people and company lists, line 74]
-- claim (advice): Tim Yakubson says: Job postings show priorities, such as hiring compliance managers suggesting compliance matters; mention the opening in outreach. [12:42, 12:50] [9ZgJyU9OCx0; Part 2: people and company lists, line 81]
-- claim (product): Tim Yakubson says: Apollo's signals filter offers thousands of custom people or company signals, and its news filter covers acquisitions, expansions, new offerings and investments. [12:59, 13:04, 13:48, 13:51] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 2: people and company lists, line 82]
-- claim (product): Tim Yakubson says: Apollo's website visitors feature captures contact details of site visitors who never fill a form. [29:58, 30:05] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 161]
-- claim (advice): Tim Yakubson says: Set up Apollo website visitors via Inbound, Website visitors, Add website, paste the domain (his example is unlockclay.com), Save, then paste one Apollo code snippet onto the site; visitors then appear in the Website visitors tab. [30:12, 30:18, 30:23, 30:28, 30:39, 30:44, 30:52] [9ZgJyU9OCx0; Part 7: website visitors, tasks and pipeline, line 162]
-- claim (advice): Jai Toor says: This week, run a signal evaluation on closed-won and closed-lost accounts if historical data exists, back testing which signals told wins from losses before the deal closed. [07:54, 08:19] [dvSdi86fa9A; Actions, line 24]
-- claim (advice): Jai Toor says: Gather as many signals as possible by script: contacts, intent, website changes, CRM, first-party and third-party data. [08:19] [dvSdi86fa9A; Actions, line 25]
-- claim (explanation): Jai Toor says: A signal audit sounds messy and once needed a data science team; what changed is that everything can be tested by script, cheaply and quickly, and even 50 wins and 20 losses give something interesting. [08:19, 08:42] [dvSdi86fa9A; Signal audit, line 114]
-- claim (explanation): Jai Toor says: Which signals matter is one of the two most common questions he gets; which data provider and which signals were hard questions that now get directional answers fast and cheaply. [08:42, 09:11] [dvSdi86fa9A; Signal audit, line 118]
-- claim (explanation): Jai Toor says: In a signal audit, agents pull data, compare providers, generate hypotheses, back test signals and show where assumptions hold or fail. [09:11] [dvSdi86fa9A; Signal audit, line 120]
-- claim (advice): Jai Toor says: The goal of a signal audit is to disprove what you believed, not build a statistically significant model. [09:11] [dvSdi86fa9A; Signal audit, line 121]
-- tool: His team built scrapers for the Google and LinkedIn ad libraries that find every company running ads in the last 30 or 60 days, or any window set, and can filter by how many ads a company runs [10:11] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 104]
-- claim (explanation): Taylor Haren says: Advertisers are trying to grow and likely have budget set aside for winning clients, so they are warmer leads [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
-- claim (opinion): Taylor Haren says: Nobody else has ad library scraping at his team's scale [10:38] [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 108]
-- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Sort leads into categories, including people who are already active (detail unclear) and people who already know the brand and engage with it, so you reach warm leads first instead of fully cold contacts. The first category is lost in a caption gap. [00:02:26, 00:02:33] [DoPx2vGYkoA; Step 1: data, line 58]
-- tool: Vector tracked which contacts engaged and visited the page, and tracked buying intent before, during and after the gifting play. [00:40:56, 00:42:43] Sells: Vector (partner). [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 193]
-- claim (product): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Vector paid for the session, and in its ad Dave says Vector blends contact-level signals, scores accounts openly, puts ads before the buying committee and proves pipeline impact. [00:02:48, 00:03:18] Sells: Vector (partner). [J4snZzT7HzY; Side topics, line 229]
-- claim (opinion): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Jordan praises Vector and its staff, notes it is the sponsor, and says he may buy it next year. [00:48:43, 00:49:07] Sells: Vector (partner). [J4snZzT7HzY; Side topics, line 233]
-- claim (explanation): Jayden Leilua says: For a staffing client, job postings are a trigger, because a hiring company may need a staffing firm. [00:21:35] [hpp8e7NZsDY; Apollo filtering, line 144]
-- claim (advice): Tim Yakubson says: Monitor non-responders' companies for new signals to time re-engagement. [00:14:29] [JV1rc3lbUZ4; Scope beyond outbound, line 81]
-- example: He questioned why LinkedIn Jobs was in the source list. Claude answered that a company posting energy procurement roles is likely dealing with supply chain pain, granted the question was fair (the rest of its reply is unclear) and cautioned that LinkedIn Jobs may be a lower-intent signal. He said to keep it if it has a use. [06:57, 07:26, 07:55] [CdHBkAhQHNc; Step 5: fixes during the build, line 110]
-- claim (method): Michael Gardiner says: Job post campaign: pull active job postings, then gather extra company details to personalise with. Clay returned the first results after a few minutes. [01:19, 02:18] Sells: Clay (partner). [NjNHNa1R_OM; Campaign 1: active job posts, line 33]
-- claim (advice): Michael Gardiner says: He recommends running the job post campaign. His team actively runs it for itself and for a number of clients, and he expects it to do very well. [04:52] Sells: dfymeetings.com (own-offer). [NjNHNa1R_OM; Campaign 1: active job posts, line 49]
-- claim (opinion): Patrick Spychalski says: "Signal" is overused by people who do not understand it. Companies often bought black-box platforms such as 6sense just to have signals, but their data is often vague and not fully actionable, though sometimes helpful. [25:19, 25:47] [3jIhI-joTMc; 3. Signals, line 144]
-- claim (advice): Patrick Spychalski says: Too many alerts create noise reps learn to ignore; for example, ten signals across all ICP accounts can send reps 10 to 50 Slack messages a day, and he stops opening channels with constant low-value messages. Signals should feel like real alerts reps are keen to act on. [25:47, 26:15, 26:45] [3jIhI-joTMc; 3. Signals, line 147]
-- claim (advice): Patrick Spychalski says: Decide precisely which signals to track, their priority and how they shape the account view. Rank by funnel position (a website visit shows more intent than a funding round) and weight differently even at the same level: for Salesforce, a job post seeking a new CRM beats a funding round, so both should not weigh 10. [27:12, 27:35, 27:50] [3jIhI-joTMc; 3. Signals, line 151]
-- claim (advice): Patrick Spychalski says: The website visit signal is highly recommended: it has worked across many accounts from startup to enterprise and takes little time to set up. [28:16] [3jIhI-joTMc; Signal: website visits, line 157]
-- claim (explanation): Patrick Spychalski says: Website visits complement other signals: a visit two days after a sales call may mean the prospect is reading case studies or showing a superior. [28:41, 28:53] [3jIhI-joTMc; Signal: website visits, line 159]
-- tool: RB2B de-anonymizes website visitors. No visitor platform is perfect and RB2B sometimes returns random people (such as a barista on a CRM vendor's site), so run visitors through qualification to cut noise. [28:53, 29:22, 01:12:25] [3jIhI-joTMc; Signal: website visits, line 161]
-- claim (advice): Patrick Spychalski says: Job listings are the most underrated signal, but the value is in the text, not the mere presence of a post (the weak use: Salesforce contacting any company with a RevOps opening). Posts can reveal new tech, initiatives and regions, and hundreds from one company can paint a picture of its internal plans. [29:22, 29:52, 30:19] [3jIhI-joTMc; Signal: job listings, line 167]
-- tool: Centrion (name not checked) is a job-listing aggregator for job signals that infers company information; it showed inside information about a company he knows well, including things that later happened, and has a large database of hard-to-source historical listings. Build your own model or use it; it is run by his friend Rafael and he says he is not paid to mention it. [30:19, 30:48, 31:14, 01:14:04] [3jIhI-joTMc; Signal: job listings, line 172]
-- claim (method): Patrick Spychalski says: Champion tracking is very easy to set up and one of the highest-converting signals the agency has built: put all past contacts and customers from Salesforce or the warehouse in a table (a Clay table can do it), include only people neutral or positive about your product, and alert on job changes. [31:44, 32:12, 32:40] [3jIhI-joTMc; Signal: champion tracking, line 178]
-- claim (result): Patrick Spychalski says: People tend to rebuy what they used before, especially fairly basic tools; he reports seeing champion tracking conversion rates of 90% or more. [32:12] [3jIhI-joTMc; Signal: champion tracking, line 182]
-- claim (advice): Patrick Spychalski says: Product-led (PLG) companies often leave usage data unused for outreach, so detect many signups from one company; for example, a client with about 70,000 free signups a week would not notice 15 from Google. [32:40, 33:05] [3jIhI-joTMc; Signal: product usage, line 187]
-- claim (advice): Patrick Spychalski says: Detect product feature combinations that predict purchase of a third feature. [33:32] [3jIhI-joTMc; Signal: product usage, line 190]
-- claim (advice): Patrick Spychalski says: Pitch a manager on moving their 15 free users to an enterprise plan, arguing that the manager now has no control over what those users do with the product. [33:32, 33:52] [3jIhI-joTMc; Signal: product usage, line 191]
-- claim (advice): Patrick Spychalski says: Usage signals from the CRM and warehouse also help renewals. [33:52] [3jIhI-joTMc; Signal: product usage, line 193]
-- claim (advice): Patrick Spychalski says: For service or high-value businesses, mine client Slack, Gmail or Intercom service messages for trends and if-then rules. [33:52, 34:20] [3jIhI-joTMc; Signal: product usage, line 194]
-- claim (advice): Patrick Spychalski says: The most useful signals are usually unique to your company, often found in deep product usage and ICP data; for example, an influencer brand-deal agency could spot accounts jumping from 10 to 100k followers before others (hypothetical). They take more thought but return significantly more, as seen across clients. [34:20, 34:45, 35:14, 35:42] [3jIhI-joTMc; Signal: custom signals, line 197]
-- claim (explanation): Patrick Spychalski says: A signal every competitor uses, such as a Y Combinator raise, gets a prospect 10 to 30 similar pitches and no reply. [34:45] [3jIhI-joTMc; Signal: custom signals, line 198]
 
 ## Sending infrastructure
 
@@ -3391,6 +3414,7 @@ Items:
 ## Sources
 
 - 3jIhI-joTMc: GTM Engineering in 2026 - A Complete Walkthrough, Patrick Spychalski. https://www.youtube.com/watch?v=3jIhI-joTMc
+- 53XfM3wM7HI: How to Use PredictLeads in 2026: Sales Signals and Triggers in Claude (Full Tutorial), Tim Yakubson. https://www.youtube.com/watch?v=53XfM3wM7HI
 - 9ZgJyU9OCx0: How To Use Apollo.io 2026 - Full Tutorial, Tim Yakubson. https://www.youtube.com/watch?v=9ZgJyU9OCx0
 - CdHBkAhQHNc: Claude Code just built me an clay alternative (COPY ME), Remo Duzkale. https://www.youtube.com/watch?v=CdHBkAhQHNc
 - DoPx2vGYkoA: Ultimate Guide to GTM Engineering for 2026, Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed). https://www.youtube.com/watch?v=DoPx2vGYkoA
