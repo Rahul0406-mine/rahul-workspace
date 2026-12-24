@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 36
+Sources: 37
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -109,10 +109,12 @@ Also called: selling through videos
 - claim (result): Abhinav Goklani, Chris Bussing says: Goklani's book pitch is itself a business case: he was paid $1,200 per opportunity that reached evaluation at Procore. [56:01] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 253]
 - claim (opinion): Abhinav Goklani, Chris Bussing says: Goklani also says two evaluation meetings might be worth $500 to an enterprise rep, which does not agree with his $1,200 per opportunity. [56:30] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 254]
 - claim (product): Abhinav Goklani, Chris Bussing says: Bussing promotes his own Tech Sales Accelerator coaching, which he sells. [13:25] Sells: Tech Sales Accelerator (own-offer). [CFchTAjnMSQ; Side topics, line 256]
+- claim (explanation): Matt Lucero says: He gets a kickback from his Clay sign-up link. The link's free credits require a paid plan; the description puts them at 3,000. [00:58, 34:35] Sells: Clay (partner). [jEkDgA8hPmo; Side topics, line 192]
+- claim (product): Matt Lucero says: He sells outbound agency services (cold calls and cold email) and invites applications. [11:09, 34:35] Sells: His outbound agency (own-offer). [jEkDgA8hPmo; Side topics, line 194]
 
 ## Speaker background
 
-Sources: 34
+Sources: 35
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -255,10 +257,12 @@ Also called: guest background, who is speaking
 - claim (unknown): Abhinav Goklani, Chris Bussing says: Justin Michael co-authored the book with Goklani and nudged him into two hours of daily prospecting. [53:46] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 257]
 - example: Goklani met his wife through Facebook, staying unhurried and messaging again after a year apart; they have talked for five years since. [54:15, 54:42] [CFchTAjnMSQ; Side topics, line 259]
 - claim (product): Abhinav Goklani, Chris Bussing says: Goklani wrote the book to share with many people what dating taught him, an angle he says nobody had brought to B2B. [55:35, 56:01] Sells: Goklani's book on prospecting and dating (own-offer). [CFchTAjnMSQ; Side topics, line 260]
+- claim (explanation): Matt Lucero says: Clay's updates to features and pricing since his video of a bit over a year earlier prompted this new tutorial. He has since used Clay longer and taught it to people on his team. [00:00] [jEkDgA8hPmo; Position, line 11]
+- claim (result): Matt Lucero says: Clay is one platform behind over a million cold emails a month for his agency and its clients, and just under 5,000 sales meetings have been booked for them. [00:00] Sells: His outbound agency (own-offer). [jEkDgA8hPmo; Position, line 13]
 
 ## AI assistants in outbound
 
-Sources: 29
+Sources: 30
 Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams, Codex app building, vibe coding
 
 Links:
@@ -601,14 +605,19 @@ Items:
 - claim (opinion): Nick Abraham says: AI is very good at first drafts, and given the segment and its big problem it can write very good copy. [46:50, 47:42] [WJhUygkLl_0; Writing with AI, line 203]
 - claim (method): Nick Abraham says: Give AI a rough idea, get 4 to 5 versions and combine the best sentences. Ask it to make robotic drafts more casual, then fix the remaining stiff phrases yourself. Abraham dictates voice notes through Wispr Flow into Claude to produce 5 or 6 variations. [47:18, 47:42, 48:38, 49:00] [WJhUygkLl_0; Writing with AI, line 204]
 - claim (advice): Nick Abraham says: AI overuses the company name variable. Say "you" as a person would. [48:10] [WJhUygkLl_0; Writing with AI, line 207]
+- claim (product): Matt Lucero says: Claygents are AI agents or web scrapers that run through tables, and Claygent templates let you build your own agent and run it in tables. [05:21, 33:19] Sells: Clay (partner). [jEkDgA8hPmo; Features, line 59]
+- tool: Clay's MCP is a plugin connection to Claude or ChatGPT. [05:50] Sells: Clay (partner). [jEkDgA8hPmo; Features, line 61]
+- claim (product): Matt Lucero says: Sculptor, Clay's built-in AI assistant, takes plain English instructions and stays in a side panel as a co-pilot. Search filters can be set by hand under new workbook, then find people, but Sculptor makes it easier, especially for beginners. [06:19, 08:24, 08:44, 10:39] Sells: Clay (partner). [jEkDgA8hPmo; Features, line 62]
+- claim (product): Matt Lucero says: Clay offers AI types for web research, content modification and image creation, with models including Clay's own, Claude Haiku 4.5 and GPT 4.1. [14:34] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 107]
 
 ## List building
 
-Sources: 28
+Sources: 29
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
 - comes after: Account scoring. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
+- comes before: Account scoring. The workflow scrapes a lead list, then checks with AI that each lead fits. [jEkDgA8hPmo; Workflow order, line 25]
 - is done with: AI assistants in outbound. Claude Code runs the lead search through Get Leads. [xmaYkKmE0aM; Step 2: lead list, line 48]
 - is done with: AI assistants in outbound. Get Leads is run through Claude or another assistant. [xLgUmmygR2I; Step 3: lead list, line 41]
 - is done with: AI assistants in outbound. He uses Claude Code plugged into databases to build and enrich lists. [RLHzU2_Xl5g; Position, line 14]
@@ -848,21 +857,29 @@ Items:
 - claim (advice): Richard Illingworth says: Hormozi is obsessive about lead quality while most people focus on sending more, because a bad list kills a campaign before any email is sent. [00:00, 00:29] [JNs9AKrjT28; Lead list and targeting, line 19]
 - claim (opinion): Nick Abraham says: Many companies go straight to list building with no strategy to justify the list. [29:42] [WJhUygkLl_0; Segment and strategy, line 83]
 - tool: Step 1 of the list stack: DiscoLike finds lookalike companies for a unique micro segment. [26:57, 27:53] [WJhUygkLl_0; List building stack, line 132]
+- tool: Clay finds leads with its own scraper or third-party sources: Ocean for lookalike lists, Google Maps for local businesses, Openmart for small businesses, and HG Insights for companies using specific enterprise technology. [03:53, 04:23, 09:14] [jEkDgA8hPmo; Features, line 55]
+- example: Example list: people who became CMO in the last three months, who likely have marketing budget to spend. Prompted for recently promoted US CMOs, Sculptor asked clarifying questions, took an added filter of 11 to 200 employees to skip tiny companies, and built a people search with at most three months in role and a CMO or similar job title. [06:49, 07:18, 07:28, 07:55] Sells: Clay (partner). [jEkDgA8hPmo; Step 1: build the lead list, line 86]
+- claim (advice): Matt Lucero says: When unsure which lead tool to use, ask Clay's AI; it gives direction but is not perfect. [09:14] Sells: Clay (partner). [jEkDgA8hPmo; Step 1: build the lead list, line 92]
+- claim (method): Matt Lucero says: He capped the demo at 50 people to avoid burning credits and saved the results to a new workbook. Clay suggested enrichments (full profile, AI summary of LinkedIn, work email and professional posts), but he skipped extra enrichment and created the table of 50 or so leads. [09:43, 10:10, 10:39] [jEkDgA8hPmo; Step 1: build the lead list, line 93]
+- claim (product): Matt Lucero says: The whole list build can be done in a few minutes. [19:43] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 130]
+- claim (opinion): Matt Lucero says: Phone numbers or an AI personalised first line are optional further enrichments, but for his outbound a targeted list with emails is pretty much enough. [26:23] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 158]
 
 ## Data enrichment
 
-Sources: 24
+Sources: 25
 Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers, waterfall enrichment
 
 Links:
 - shapes: Account scoring. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
 - comes before: Account scoring. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
 - link not explained: Account scoring. [hpp8e7NZsDY]
+- comes after: Account scoring. Work emails are found after the leads are checked for fit. [jEkDgA8hPmo; Workflow order, line 26]
 - is done with: AI assistants in outbound. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
 - comes before: AI assistants in outbound. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is done with: AI assistants in outbound. Claude Code, with company tools connected, is used to run enrichment logic. [dWLu_pxswo8; Tool stack, line 134]
 - comes before: Automated experimentation. Every wanted data point and signal is collected before experimenting. [qw0xdTtzK1w; Step 2: full TAM data up front, line 81]
 - is set against: Contact data quality. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- comes before: Email verification. Emails are found and then validated. [jEkDgA8hPmo; Workflow order, line 27]
 - is a tool for: Gifting. Clay found the contacts and HQ addresses the gifts were sent to. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 207]
 - is part of: GTM engineering. Enriching data at scale is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 72]
 - is part of: GTM engineering. Clay's definition of the role includes data enrichment. [xJBMTwArrWg; The role, line 21]
@@ -965,10 +982,17 @@ Items:
 - tool: Clay linked a spreadsheet to the internet, so a row could pull outside data about a person or company without code, finding more from a company website or a person's name. Users combined APIs, databases and automation in one table, reaching workflows that once needed far more technical work. [02:45, 03:13] [xJBMTwArrWg; Clay's history, line 57]
 - claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's waterfall runs outside data providers in sequence in one workflow, moving on after a failure until there is a confident result or no options remain. For 10,000 work emails one provider might find 6,000 and others catch some of the rest; doing this by hand can mean paying for several tools and moving many CSV files. [07:29, 07:59] [xJBMTwArrWg; Waterfall enrichment, line 109]
 - claim (product): Narrator (AVRAGE), with inserted clips of other speakers says: Clay's work email waterfall can query more than 100 providers. Elsewhere Clay promotes upwards of 150 or 200 data sources, varying by workflow. [08:20] Sells: Clay (own-offer). [xJBMTwArrWg; Waterfall enrichment, line 113]
+- claim (product): Matt Lucero says: Clay has hundreds of enrichments grouped in categories under "view all enrichments", with the tools section covering AI, data enrichment, company enrichment and work email finding. AI tools there can scrape or generate videos. [12:15] Sells: Clay (partner). [jEkDgA8hPmo; Integrations, line 75]
+- claim (explanation): Matt Lucero says: A waterfall tries several providers for each email for maximum coverage, whereas one provider such as Apollo or ZoomInfo might cover only about 50 percent of a list (his illustrative figure, number not checked). Clay runs five or ten providers in one click, with no separate exports. [21:10, 21:40, 22:09] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 136]
+- tool: The Clay work email enrichment shown uses 11 providers, including Findymail, Hunter, Prospeo, Kit (name not checked) and Datagma. [22:09, 22:38] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 141]
+- claim (product): Matt Lucero says: Work email enrichment inputs include full name, company website, company name and social profiles; optional fields improve results. [22:38] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 142]
+- claim (method): Matt Lucero says: Waterfall providers run in order and can be reordered. He puts providers he has API keys for first (LeadMagic is one), removes ones he may lack a key for, and moves Prospeo, which he likes using, to the front of the queue. [22:38, 23:07, 23:37] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 144]
+- claim (product): Matt Lucero says: Phone numbers are found by waterfall the same way, with 14 mobile providers, but full mobile coverage on cold leads is hard, unlike with opt-in form leads. [24:06] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 151]
+- claim (result): Matt Lucero says: The sample run gave valid emails for 9 of 10. The tenth had an email flagged invalid, including Hunter's result; he guesses the person may have left the job. [25:14, 25:43] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 155]
 
 ## Cold email copy
 
-Sources: 20
+Sources: 21
 Also called: copywriting
 
 Links:
@@ -1107,10 +1131,11 @@ Items:
 - claim (advice): Nick Abraham says: Treat cold email as marketing that has to stand apart from others using the same scripts. For example, holiday intros, such as a Thanksgiving turkey-stuffing joke about their inbox, help the email stand out. [50:50, 51:16] [WJhUygkLl_0; Relevance and personalisation, line 217]
 - claim (advice): Nick Abraham says: A free giveaway is usually the best thing to put in the email, if the client has one. An agency can do little for a client selling something nobody wants. [52:03, 52:32] [WJhUygkLl_0; Calls to action, line 221]
 - claim (advice): Nick Abraham says: The best calls to action are frictionless and easy to say yes to. Abraham likes saying what you do, how and for whom, then asking only whether they are interested; the yoga client can simply ask when would be a good time to stop by. [52:32, 53:01] [WJhUygkLl_0; Calls to action, line 223]
+- example: Example opener: mention the recent CMO promotion and that the company sells B2B, then pitch lead generation. [19:43] [jEkDgA8hPmo; Step 2: qualify with AI, line 129]
 
 ## Personalization
 
-Sources: 20
+Sources: 21
 Also called: custom fields
 
 Links:
@@ -1120,6 +1145,7 @@ Links:
 - is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
 - is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
 - is done with: AI assistants in outbound. Claude researched each account and wrote the brief behind each personalized podcast. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 201]
+- is shaped by: Buying signals. A signal can serve as personalisation in outreach. [jEkDgA8hPmo; Step 5: signals, line 186]
 - is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
 - shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
 - link not explained: Cold email copy. [DoPx2vGYkoA]
@@ -1201,7 +1227,7 @@ Items:
 
 ## Buying signals
 
-Sources: 19
+Sources: 20
 Also called: intent signals
 
 Links:
@@ -1220,6 +1246,7 @@ Links:
 - shapes: List building. The search filters the company list by technology and open roles alongside employee count. [53XfM3wM7HI; Step 5: run a search, line 68]
 - shapes: List building. A data source that carries buying signals is named as one of the pieces that turns random names into qualified leads. [KBOk_ePE9Fk; Position, line 13]
 - shapes: Offer creation. Disruption in energy and manufacturing is the trigger for the offer. [CdHBkAhQHNc; Step 2: campaign plan, line 60]
+- shapes: Personalization. A signal can serve as personalisation in outreach. [jEkDgA8hPmo; Step 5: signals, line 186]
 - is done with: Web scraping tools. Post engagement is scraped into a CSV with each person's LinkedIn profile, using Apify as the scraper. [KBOk_ePE9Fk; Step 3: tools, line 44]
 
 Items:
@@ -1310,10 +1337,17 @@ Items:
 - claim (advice): Nick Abraham says: Signals never supply enough volume, so layer volume campaigns on well-chosen segments on top. [36:04, 36:34] [WJhUygkLl_0; Signal-based plays (launch as many as possible in month one), line 166]
 - claim (advice): Narrator (AVRAGE), with inserted clips of other speakers says: Response odds are much better when a recent event makes the product relevant, such as a new executive, a certain job posting, a funding round or another change showing the problem. Signals let a workflow react to events, so nobody has to watch thousands of accounts by hand. [08:33, 09:01] [xJBMTwArrWg; Signals, line 118]
 - example: A cybersecurity firm targets companies that just hired their first chief security officer. The workflow spots the hire, researches and qualifies the company, finds contacts, updates Salesforce and alerts sales. [09:01, 09:28] [xJBMTwArrWg; Signals, line 121]
+- claim (product): Matt Lucero says: Clay Signals monitor a chosen action across a chosen dataset, such as job changes, new hires or job postings, and send alerts into a table or CRM. [04:52, 30:53] Sells: Clay (partner). [jEkDgA8hPmo; Features, line 56]
+- claim (product): Matt Lucero says: A new hire signal, such as being told when a chosen set of accounts hires a new CMO, needs company LinkedIn URLs and only watches companies already in the dataset. Catching every new CMO anywhere would mean scraping a huge number of companies, which he says would probably cost Clay a lot of money. [29:56, 30:24] [jEkDgA8hPmo; Step 5: signals, line 175]
+- example: Example: watch the CMO list's companies for fundraising through the news and fundraising signal; other news, such as downsizing, can be monitored too. [30:53, 31:22] Sells: Clay (partner). [jEkDgA8hPmo; Step 5: signals, line 180]
+- claim (product): Matt Lucero says: Signal check frequency can be daily, weekly, quarterly and so on; he thinks he set this one to monthly. [31:22, 31:52, 32:21] [jEkDgA8hPmo; Step 5: signals, line 182]
+- example: The signal preview showed six companies with recent funding, with company, domain and news link; one had raised a Series B of over 110 million. [31:52] Sells: Clay (partner). [jEkDgA8hPmo; Step 5: signals, line 183]
+- claim (product): Matt Lucero says: Signal alerts can go to Slack, or update Salesforce or HubSpot. [31:52, 32:21] Sells: Clay (partner). [jEkDgA8hPmo; Step 5: signals, line 185]
+- claim (advice): Matt Lucero says: A signal can trigger outreach or serve as personalisation. [32:21, 32:50] [jEkDgA8hPmo; Step 5: signals, line 186]
 
 ## Email sequencers
 
-Sources: 19
+Sources: 20
 Also called: sending tools, sales engagement platform, SEP
 
 Links:
@@ -1321,6 +1355,7 @@ Links:
 - is a tool for: Campaign monitoring. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
 - link not explained: Cold email workload. [N_HAfuyMlpM]
 - comes after: Email verification. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- comes after: Email verification. Validated leads are then pushed to a sending tool or campaign. [jEkDgA8hPmo; Workflow order, line 28]
 - link not explained: Email warm-up. [xmaYkKmE0aM]
 - is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
 - is part of: GTM engineering. Sending providers are one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 36]
@@ -1375,6 +1410,10 @@ Items:
 - tool: Large sales teams running GTM copilots often use Outreach, Salesloft or Apollo as the sequencer; his tool list names Outreach. [49:05, 01:12:37] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 294]
 - tool: lemlist is probably the favorite multichannel sequencer, though multichannel sequencing risks a LinkedIn ban since LinkedIn hates automation. [01:12:37] [3jIhI-joTMc; Other tools, line 423]
 - tool: Origami stores the lead data and runs enrichment and sending. The whole team can open its lists in an interface, and its built-in sequencer sends emails from where the data lives. [02:26] [KBOk_ePE9Fk; Step 3: tools, line 45]
+- claim (advice): Matt Lucero says: For 1,000, 5,000 or 10,000 cold emails a day, use your own sequencer such as Smartlead or Instantly. His own route is exporting a CSV to Smartlead or another standalone tool, which he prefers over sending from Clay. [27:21, 28:28, 29:27] [jEkDgA8hPmo; Position, line 19]
+- claim (opinion): Matt Lucero says: Clay's own sequencer suits small account-based campaigns and is an option if you want to avoid needing many other tools. [27:21, 28:28] Sells: Clay (partner). [jEkDgA8hPmo; Position, line 20]
+- tool: Clay's tools section exports to sequencers such as Clay, Smartlead, Instantly or Email Bison, with HeyReach mentioned for LinkedIn outreach. [26:52] [jEkDgA8hPmo; Step 4: send, line 164]
+- claim (product): Matt Lucero says: Clay added cold email Campaigns in the last few months or so (he believes it is a white-labelled Smartlead). A campaign can be created in the same workbook: Clay's AI can generate the sequence (he used a demo product launch email with first name and company name fields and room for a few sentences on relevance), then connect and choose email accounts, set options and launch. Generated messaging seems to draw on a setting elsewhere, which he would probably configure first. [02:26, 05:21, 27:21, 27:51, 28:20, 28:28, 28:58, 29:27] Sells: Clay (partner). [jEkDgA8hPmo; Uses, line 39]
 
 ## Cold email results
 
@@ -1792,6 +1831,91 @@ Items:
 - claim (method): Nick Abraham says: Apart from these changes, Leadbird's infrastructure has not really changed in about 6 to 12 months. [20:08] [WJhUygkLl_0; Sending infrastructure, line 107]
 - tool: With Premium Inboxes you buy domains, and it sets up Google and Microsoft inboxes and connects your sequencer within six hours of the order. It supports about 2,000 businesses, and pretty much all of Zartarian's campaigns run on its inboxes. [10:09, 10:26] Sells: Premium Inboxes (partner). [WJhUygkLl_0; Side topics, line 267]
 
+## Account scoring
+
+Sources: 14
+Also called: account tiering, account triage, account qualification, MQLs, lead scoring
+
+Links:
+- shapes: Account-based marketing. Tiering let Recurly put spend where the upside was largest without breaking a test budget. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 123]
+- is done with: AI assistants in outbound. A custom AI prompt sorts prospects into ICP or bad fit. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
+- is done with: AI assistants in outbound. Claude is used to qualify and sort leads. [KBOk_ePE9Fk; Step 3: tools, line 43]
+- comes after: Buying signals. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
+- includes: Buying signals. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- is shaped by: Buying signals. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
+- is shaped by: Buying signals. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
+- is shaped by: Buying signals. A strong cluster of signals can lift an account into a higher tier of outreach. [3jIhI-joTMc; 2. Account scoring, line 125]
+- is set against: Buying signals. Charlie says to rethink outbound with AI and signals instead of refining scoring and MQLs. [vguSh8vN00Y; Three audience groups (Charlie), line 194]
+- link not explained: Closed-lost reactivation. [J4snZzT7HzY]
+- shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
+- is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
+- comes after: Data enrichment. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
+- link not explained: Data enrichment. [hpp8e7NZsDY]
+- comes before: Data enrichment. Work emails are found after the leads are checked for fit. [jEkDgA8hPmo; Workflow order, line 26]
+- is part of: GTM engineering. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
+- shapes: LinkedIn outreach. Each lead tier gets its own workflow, and tier 1 may include LinkedIn among several channels. [KBOk_ePE9Fk; Step 7: work each tier differently, line 98]
+- comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
+- comes after: List building. The workflow scrapes a lead list, then checks with AI that each lead fits. [jEkDgA8hPmo; Workflow order, line 25]
+- comes before: Stakeholder mapping. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+
+Items:
+- claim (method): Tom Bonagura (audience members ask questions) says: He calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27] [xcmKswWJSY0; Position, line 20]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05] [xcmKswWJSY0; The account states, line 65]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Triage recheck state, re-enrichment every 60 days brings back companies that were too small. [03:53, 03:55, 03:59] [xcmKswWJSY0; The account states, line 66]
+- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25] [xcmKswWJSY0; The account states, line 69]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: The scoring algorithm helped the meeting booked rate a lot. [08:10, 08:13] [xcmKswWJSY0; Questions, line 110]
+- claim (advice): Tim Yakubson says: Apollo's scores filter is set up manually at first through Manage scores: create a score via settings, Scoring, Create score, name it and apply it to every prospect added to any list; the score then works as a filter. [19:27, 19:31, 19:33, 19:38, 19:41, 19:46, 19:50] [9ZgJyU9OCx0; Part 3: advanced filters, line 111]
+- claim (advice): Tim Yakubson says: Drag each signal into excellent, good and fair boxes, which takes a while; his example signals scored excellent are a new product or service and recent funding. [19:59, 20:01, 20:06, 20:09] [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
+- claim (product): Tim Yakubson says: Once Apollo scores are set, one click filters to excellent or good fits only. [20:15, 20:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 116]
+- example: His qualify prompt defines ideal prospects as associates at consulting firms and outputs "ICP" or "bad fit". [24:14, 24:17, 24:26] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
+- claim (advice): Tim Yakubson says: After Apply updates, each Apollo row shows its AI result, such as ICP; filter the AI custom field to ICP to drop prospects who do not fit. [24:40, 24:45, 24:52, 24:55, 25:02] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 135]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: At scale Krista hands the bot a list of companies from a large book of business: her skill pulls accounts from Salesforce and builds a Google Sheet with intent data, using job postings, engineering headcount growth and warmest contacts as signals [00:12:24, 00:12:35, 00:12:43, 00:12:48, 00:12:50, 00:13:25, 00:13:30, 00:13:34] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 78]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks top accounts, five at a time for Krista, though more is possible [00:12:53, 00:12:55] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 80]
+- claim (advice): Jai Toor says: Turn the signal audit result into a better outbound scoring or inbound qualification system. [09:41] [dvSdi86fa9A; Actions, line 27]
+- claim (explanation): Jai Toor says: In code, an agent can enrich accounts, score them, explain why, and back test against past wins and losses. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 54]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Snowflake selected accounts with sales using past pipeline, open engagement and product signals. They were mostly existing customers with white space for a new line of business, plus prospects already engaged or in late-stage pipeline. [00:10:15, 00:16:31] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 38]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Recurly split the list by loss reason and by whether there had been a prior conversation or the account was fully cold. Tier 1 was 50 accounts chosen with sales, with high personal touch: AEs and SDRs as one team on deep account research, stakeholder mapping, event invites and a Claude skill for rough revenue recovery math. Tiers 2 and 3 were 150 accounts with digital air cover, SDR outreach based on persona research, persona content and email nurture. Tiering let spend go where upside was largest without breaking a test budget. [00:29:31, 00:30:01, 00:35:27, 00:35:55] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 119]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: With sales, Lendio found home service platforms were likely the highest ACV, and each AE hand-picked accounts, 10 in total. All 10 were ice cold, with no engagement and little prior outreach, because the goal was only to see if one cold account could be activated. [00:40:27, 00:43:05] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 168]
+- claim (method): Jayden Leilua says: ICP confirmation agent in Clay: an AI column reads the company website and outputs 'yes' only for a fit, nothing otherwise. The prompt must describe your ideal customer, refined over several rounds. Leaving non-fits blank lets you filter the column to 'is not empty'. Other AI columns, such as a touch point, use the same method. [00:25:06, 00:25:36, 00:25:54, 00:26:23] [hpp8e7NZsDY; Clay enrichment, line 160]
+- claim (opinion): Patrick Spychalski says: Even billion-dollar clients often score accounts by guesswork: RevOps asks sales for a gut-feel formula using a few facts such as revenue, company size and one technology, checks it on two or three companies and leaves it. [18:05, 18:35] [3jIhI-joTMc; 2. Account scoring, line 102]
+- claim (explanation): Patrick Spychalski says: Scoring can be deterministic (fixed points for ranges, such as funding of $50M to $100M versus $100M to $500M), agentic (an agent scores from written heuristics and exceptions, which can work surprisingly well) or in between (an agent runs the equation, handles exceptions and explains the score to reps). The agency often runs the in-between model. [19:01, 19:26, 19:55] [3jIhI-joTMc; 2. Account scoring, line 109]
+- claim (advice): Patrick Spychalski says: With millions of ICP companies agentic scoring may cost too much, so use deterministic. When allocation of sales capacity must be very precise, agentic or in-between scoring may be worth it. [20:15, 20:40] [3jIhI-joTMc; 2. Account scoring, line 115]
+- claim (advice): Patrick Spychalski says: Keep two separate scores: a firmographic score of slow-changing facts (industry, location, headcount) for basic fit, and a signal score of fast changes that may call for quick action, such as a new RevOps hire, buying technology that complements yours or a financial disclosure in a 10-K. [20:40, 21:09, 21:39] [3jIhI-joTMc; 2. Account scoring, line 117]
+- claim (method): Patrick Spychalski says: Run the firmographic score first, then the signal score. For example, on a 0 to 100 scale drop accounts below about 40 and make 90 to 100 tier one. [21:57] [3jIhI-joTMc; 2. Account scoring, line 123]
+- claim (advice): Patrick Spychalski says: A strong cluster of signals can lift a tier two account into tier one outreach, and a signal score change should notify the rep. [21:57, 22:26] [3jIhI-joTMc; 2. Account scoring, line 125]
+- claim (advice): Patrick Spychalski says: Do not score yes or no around one cutoff; use at least three tiers. Tier 1 gets heavy SDR and sales time, manual or human-in-the-loop; tier 2 an automated sequence or SDR email plus calls; tier 3 (good fit) a fully automated sequence. [22:26, 22:57, 23:23] [3jIhI-joTMc; 2. Account scoring, line 127]
+- claim (advice): Patrick Spychalski says: A common mistake is to set an account score once and never revisit it. [23:52] [3jIhI-joTMc; 2. Account scoring, line 135]
+- claim (advice): Patrick Spychalski says: Calibrate scoring with 10 to 20 sure-fit accounts and 10 to 20 sure non-fits (for enterprise SaaS, Google is a sure fit and an underwater welding firm a zero). Sure fits should always score 10 and non-fits 0; close every gap, using the agent to find it. [23:52, 24:20, 24:49] [3jIhI-joTMc; 2. Account scoring, line 136]
+- claim (advice): Patrick Spychalski says: The hard cases are the middle ones, such as telling a 1 from a 2 out of 10, so test uncertain accounts against your own guess. The system is good when the agent's reasoned answers consistently match or improve on your guesses. [24:49, 25:19] [3jIhI-joTMc; 2. Account scoring, line 139]
+- tool: The TAM building cookbook runs agents for account tiering, and the workspace shows a table of tiers and what counts as a good account. [29:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 2. TAM building, line 119]
+- claim (advice): Crissy and Charlie says: Stop sending scored-up MQLs to sales, send hand raisers, and run outbound on real buying signals. Calling a hand raiser an MQL is fine, as long as hand raisers are what gets sent. [32:19, 32:45, 38:56] [vguSh8vN00Y; Position, line 15]
+- claim (result): Crissy and Charlie says: Apart from hand raisers, scored MQLs often convert about the same as outbound unless the scoring is very strict. [27:38, 28:04] [vguSh8vN00Y; Position, line 16]
+- claim (method): Crissy and Charlie says: Matt on the CS2 team (name not checked) will analyse how many MQLs from this client were recycled and later converted as hand raisers. This tests whether people who become ready would reach out anyway if MQLs were turned off. [36:02, 36:32] [vguSh8vN00Y; Actions and next steps, line 19]
+- claim (prediction): Crissy and Charlie says: CS2 will probably then recommend that this client turn scored MQLs off and focus on true buying signals. [36:32, 37:03] [vguSh8vN00Y; Actions and next steps, line 21]
+- claim (explanation): Crissy and Charlie says: Many companies are working out how to harvest signals, send them to sales and prioritise accounts, while also scoring leads into MQLs and passing those to sales. [27:08, 27:38] [vguSh8vN00Y; The MQL problem, line 152]
+- claim (explanation): Crissy and Charlie says: Companies keep sending scored leads because they fear holding back someone who might be interested, which suggests low confidence in marketing's ability to keep inbound people engaged. [28:04, 28:30] [vguSh8vN00Y; The MQL problem, line 154]
+- claim (explanation): Crissy and Charlie says: Scored MQLs that rarely convert also compete with signal work for reps' time. [28:58] [vguSh8vN00Y; The MQL problem, line 156]
+- claim (opinion): Crissy and Charlie says: They have argued for about 10 years or more to send only hand raisers, but lacked an alternative as good as AI now allows. [29:27] [vguSh8vN00Y; The MQL problem, line 157]
+- example: One client's scoring was broken, with thousands of MQLs over six months to a year and basically no revenue from them. [36:02] [vguSh8vN00Y; The MQL problem, line 158]
+- claim (result): Crissy and Charlie says: This pattern of broken lead scoring shows up across CS2's work, though advice varies by client. [38:31] Sells: CS2 (own-offer). [vguSh8vN00Y; The MQL problem, line 159]
+- claim (advice): Crissy and Charlie says: Rethink outbound with AI instead of refining scoring and MQLs. [33:33] [vguSh8vN00Y; Three audience groups (Charlie), line 194]
+- claim (result): Crissy and Charlie says: In data CS2 has looked at, even some bad outbound converts as well as MQLs, so the bar to beat is low. [38:01] Sells: CS2 (own-offer). [vguSh8vN00Y; Why signal programmes fail, line 210]
+- claim (method): Michael Kyriakides says: Claude orchestrates qualification and applies the ideal customer fit criteria, with Supabase. [09:54] [rAnJtbvq6xo; Step 4: qualify, line 87]
+- claim (explanation): Alex Vacca says: An email address or a comment does not make someone a fit. Some people comment out of real interest in the product, while others comment only to farm engagement for their own content. [00:58, 01:27] [KBOk_ePE9Fk; Step 2: tiering filter, line 30]
+- claim (explanation): Alex Vacca says: An unfiltered list holds hundreds of leads who will never buy. This wastes a sales team's time on the wrong people, and wastes an AI automation's tokens on people who would not buy. [01:27] [KBOk_ePE9Fk; Step 2: tiering filter, line 33]
+- claim (method): Alex Vacca says: The filter removes poor fits, then puts the remaining leads into three tiers, each with its own workflow. [01:27, 06:19] [KBOk_ePE9Fk; Step 2: tiering filter, line 36]
+- claim (method): Alex Vacca says: Ask Claude to tier the list, which it builds directly in Origami. Origami creates the columns, including employee count, researches whether each company is VC backed, checks whether each person is an agency or freelancer, then assigns the tier. The example shown is a lead flagged as running an agency, consultancy, freelance or solo coaching business. [03:53, 04:22, 04:52, 05:21] [KBOk_ePE9Fk; Step 5: scrape and tier (live build), line 65]
+- claim (method): Alex Vacca says: Tier 1 is head of sales, VP sales, CRO, founder or CEO at B2B companies with at least 20 employees. Tier 2 is go-to-market roles at B2B VC-backed companies. Tier 3 is everyone else. All agency owners and freelancers are excluded. [03:53, 04:22, 04:52] [KBOk_ePE9Fk; Step 5: scrape and tier (live build), line 69]
+- claim (advice): Alex Vacca says: Go all in on tier 1 leads, potentially multichannel with cold calls, email and LinkedIn. The simple LinkedIn campaign shown is only an example; dream accounts get much more than one message. [06:19, 06:46] [KBOk_ePE9Fk; Step 7: work each tier differently, line 98]
+- claim (advice): Alex Vacca says: For tier 2 leads, account executives reach out by hand. [06:46] [KBOk_ePE9Fk; Step 7: work each tier differently, line 99]
+- claim (advice): Alex Vacca says: Work tier 3 leads with a fully automated cold email campaign. [06:46] [KBOk_ePE9Fk; Step 7: work each tier differently, line 100]
+- example: A campaign to all of Leadbird's past positive repliers, pitching B2B lead gen with a free trial, got about 8% replies and close to 40% positive. Abraham posted that campaign on Twitter about 3 to 4 months before the interview. [00:00, 25:31] [WJhUygkLl_0; Lead scoring from past replies, line 145]
+- claim (method): Nick Abraham says: People who have shown interest in cold email before are likelier to reply again, so score them to the top of the list. Leadbird stores every positive response from email, LinkedIn and cold calls in one database for scoring. [25:59, 26:28] [WJhUygkLl_0; Lead scoring from past replies, line 147]
+- claim (method): Matt Lucero says: Scraped rows include names, locations and company information but do not show whether a company is B2B, which matters because his agency's ideal customers are B2B. Checking each website by hand is tedious, so an AI agent can read each one. [11:09, 11:38, 12:07] [jEkDgA8hPmo; Step 1: build the lead list, line 97]
+- claim (method): Matt Lucero says: To set up AI qualification in Clay, open tools, choose "use AI" and describe the task in plain words, such as true if the company is B2B and false if not. The meta prompter expands a lazy prompt into a detailed one with role, true or false output, instructions and evidence, and sets up the output fields. A configure button allows more detail, and typing a slash inserts data from another column (the company domain was already inserted). [13:14, 13:43, 14:05, 15:33, 16:02, 16:31, 17:00] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 103]
+- example: The AI output adds a B2B checkbox, with reasoning in the response field. One lead qualified because its homepage copy was clearly aimed at businesses; a consumer sunscreen online shop was rejected, which he checked on its website. [18:15, 18:44] [jEkDgA8hPmo; Step 2: qualify with AI, line 123]
+- claim (opinion): Matt Lucero says: The web agent is pretty good with the right model, good prompts and best practices, but not perfect. [18:44, 19:14] Sells: Clay (partner). [jEkDgA8hPmo; Step 2: qualify with AI, line 126]
+
 ## Market segmentation
 
 Sources: 14
@@ -1849,84 +1973,96 @@ Items:
 - claim (advice): Nick Abraham says: Ask the client why they want a segment: a favourite, or something unique they do for it. A segment can rest on things such as a case study, depending on what the client has. One chosen for no reason gets average results, about a 1% reply rate with 5% to 6% of replies interested. [30:10, 30:40] [WJhUygkLl_0; Segment and strategy, line 78]
 - claim (advice): Nick Abraham says: The best segment is where the problem you solve is most relevant and painful. For lead gen, for example, narrow from all businesses to small ones with no acquisition channel, then to services with higher lifetime value. [31:11, 31:41, 32:04] [WJhUygkLl_0; Segment and strategy, line 81]
 
-## Account scoring
+## Workflow automation
 
-Sources: 13
-Also called: account tiering, account triage, account qualification, MQLs, lead scoring
+Sources: 14
+Also called: workflows, tool integrations, Zapier, Clay workflows
 
 Links:
-- shapes: Account-based marketing. Tiering let Recurly put spend where the upside was largest without breaking a test budget. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 123]
-- is done with: AI assistants in outbound. A custom AI prompt sorts prospects into ICP or bad fit. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
-- is done with: AI assistants in outbound. Claude is used to qualify and sort leads. [KBOk_ePE9Fk; Step 3: tools, line 43]
-- comes after: Buying signals. Signals are the first state; they become domains that later pass through triage and scoring. [xcmKswWJSY0; The account states, line 62]
-- includes: Buying signals. Signals such as recent funding are placed into score tiers. [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- is shaped by: Buying signals. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
-- is shaped by: Buying signals. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
-- is shaped by: Buying signals. A strong cluster of signals can lift an account into a higher tier of outreach. [3jIhI-joTMc; 2. Account scoring, line 125]
-- is set against: Buying signals. Charlie says to rethink outbound with AI and signals instead of refining scoring and MQLs. [vguSh8vN00Y; Three audience groups (Charlie), line 194]
-- link not explained: Closed-lost reactivation. [J4snZzT7HzY]
-- shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
-- is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
-- comes after: Data enrichment. In the typical build, accounts are enriched before they are qualified and classified. [dvSdi86fa9A; Old way: piping data between tools, line 31]
-- link not explained: Data enrichment. [hpp8e7NZsDY]
-- is part of: GTM engineering. Finding and scoring good accounts is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 71]
-- shapes: LinkedIn outreach. Each lead tier gets its own workflow, and tier 1 may include LinkedIn among several channels. [KBOk_ePE9Fk; Step 7: work each tier differently, line 98]
-- comes before: List building. Contacts are found only after an account reaches the scored state. [xcmKswWJSY0; The account states, line 71]
-- comes before: Stakeholder mapping. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- is set against: AI assistants in outbound. He says automation tools are now useless because Claude can put the described need live. [pudUuhy5BgQ; Tech stack, line 48]
+- link not explained: AI assistants in outbound. [jZR8ctZu8RI]
+- is a tool for: Data enrichment. The Clay workflow takes the domain and runs enrichment. [jZR8ctZu8RI; Step 5: build the Clay workflow, line 98]
+- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
+- is part of: GTM engineering. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
+- is a tool for: GTM engineering. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
+- is part of: GTM engineering. Clay's definition of the role centres on automated revenue systems built with workflow automation. [xJBMTwArrWg; The role, line 21]
+- link not explained: LinkedIn outreach. [hpp8e7NZsDY]
+- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
+- is a tool for: Reply handling. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
+- includes: Web scraping tools. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
 
 Items:
-- claim (method): Tom Bonagura (audience members ask questions) says: He calibrates strong scoring weights against win-loss history. [01:23, 01:25, 01:27] [xcmKswWJSY0; Position, line 20]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Triaging state, basic firmographic signals auto-disqualify accounts not worth rep time, and in the Triage pass state, accounts with good enough firmographic data move on to scoring. [03:44, 03:45, 03:47, 04:01, 04:02, 04:05] [xcmKswWJSY0; The account states, line 65]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Triage recheck state, re-enrichment every 60 days brings back companies that were too small. [03:53, 03:55, 03:59] [xcmKswWJSY0; The account states, line 66]
-- claim (method): Tom Bonagura (audience members ask questions) says: In the Scoring algorithm state, one large scoring play takes all the data, scores and tiers it, and the Scored state is the official score state for an account. [04:16, 04:18, 04:22, 04:25] [xcmKswWJSY0; The account states, line 69]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: The scoring algorithm helped the meeting booked rate a lot. [08:10, 08:13] [xcmKswWJSY0; Questions, line 110]
-- claim (advice): Tim Yakubson says: Apollo's scores filter is set up manually at first through Manage scores: create a score via settings, Scoring, Create score, name it and apply it to every prospect added to any list; the score then works as a filter. [19:27, 19:31, 19:33, 19:38, 19:41, 19:46, 19:50] [9ZgJyU9OCx0; Part 3: advanced filters, line 111]
-- claim (advice): Tim Yakubson says: Drag each signal into excellent, good and fair boxes, which takes a while; his example signals scored excellent are a new product or service and recent funding. [19:59, 20:01, 20:06, 20:09] [9ZgJyU9OCx0; Part 3: advanced filters, line 114]
-- claim (product): Tim Yakubson says: Once Apollo scores are set, one click filters to excellent or good fits only. [20:15, 20:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 3: advanced filters, line 116]
-- example: His qualify prompt defines ideal prospects as associates at consulting firms and outputs "ICP" or "bad fit". [24:14, 24:17, 24:26] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 132]
-- claim (advice): Tim Yakubson says: After Apply updates, each Apollo row shows its AI result, such as ICP; filter the AI custom field to ICP to drop prospects who do not fit. [24:40, 24:45, 24:52, 24:55, 25:02] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 135]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: At scale Krista hands the bot a list of companies from a large book of business: her skill pulls accounts from Salesforce and builds a Google Sheet with intent data, using job postings, engineering headcount growth and warmest contacts as signals [00:12:24, 00:12:35, 00:12:43, 00:12:48, 00:12:50, 00:13:25, 00:13:30, 00:13:34] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 78]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks top accounts, five at a time for Krista, though more is possible [00:12:53, 00:12:55] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 80]
-- claim (advice): Jai Toor says: Turn the signal audit result into a better outbound scoring or inbound qualification system. [09:41] [dvSdi86fa9A; Actions, line 27]
-- claim (explanation): Jai Toor says: In code, an agent can enrich accounts, score them, explain why, and back test against past wins and losses. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 54]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Snowflake selected accounts with sales using past pipeline, open engagement and product signals. They were mostly existing customers with white space for a new line of business, plus prospects already engaged or in late-stage pipeline. [00:10:15, 00:16:31] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 38]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Recurly split the list by loss reason and by whether there had been a prior conversation or the account was fully cold. Tier 1 was 50 accounts chosen with sales, with high personal touch: AEs and SDRs as one team on deep account research, stakeholder mapping, event invites and a Claude skill for rough revenue recovery math. Tiers 2 and 3 were 150 accounts with digital air cover, SDR outreach based on persona research, persona content and email nurture. Tiering let spend go where upside was largest without breaking a test budget. [00:29:31, 00:30:01, 00:35:27, 00:35:55] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 119]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: With sales, Lendio found home service platforms were likely the highest ACV, and each AE hand-picked accounts, 10 in total. All 10 were ice cold, with no engagement and little prior outreach, because the goal was only to see if one cold account could be activated. [00:40:27, 00:43:05] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 168]
-- claim (method): Jayden Leilua says: ICP confirmation agent in Clay: an AI column reads the company website and outputs 'yes' only for a fit, nothing otherwise. The prompt must describe your ideal customer, refined over several rounds. Leaving non-fits blank lets you filter the column to 'is not empty'. Other AI columns, such as a touch point, use the same method. [00:25:06, 00:25:36, 00:25:54, 00:26:23] [hpp8e7NZsDY; Clay enrichment, line 160]
-- claim (opinion): Patrick Spychalski says: Even billion-dollar clients often score accounts by guesswork: RevOps asks sales for a gut-feel formula using a few facts such as revenue, company size and one technology, checks it on two or three companies and leaves it. [18:05, 18:35] [3jIhI-joTMc; 2. Account scoring, line 102]
-- claim (explanation): Patrick Spychalski says: Scoring can be deterministic (fixed points for ranges, such as funding of $50M to $100M versus $100M to $500M), agentic (an agent scores from written heuristics and exceptions, which can work surprisingly well) or in between (an agent runs the equation, handles exceptions and explains the score to reps). The agency often runs the in-between model. [19:01, 19:26, 19:55] [3jIhI-joTMc; 2. Account scoring, line 109]
-- claim (advice): Patrick Spychalski says: With millions of ICP companies agentic scoring may cost too much, so use deterministic. When allocation of sales capacity must be very precise, agentic or in-between scoring may be worth it. [20:15, 20:40] [3jIhI-joTMc; 2. Account scoring, line 115]
-- claim (advice): Patrick Spychalski says: Keep two separate scores: a firmographic score of slow-changing facts (industry, location, headcount) for basic fit, and a signal score of fast changes that may call for quick action, such as a new RevOps hire, buying technology that complements yours or a financial disclosure in a 10-K. [20:40, 21:09, 21:39] [3jIhI-joTMc; 2. Account scoring, line 117]
-- claim (method): Patrick Spychalski says: Run the firmographic score first, then the signal score. For example, on a 0 to 100 scale drop accounts below about 40 and make 90 to 100 tier one. [21:57] [3jIhI-joTMc; 2. Account scoring, line 123]
-- claim (advice): Patrick Spychalski says: A strong cluster of signals can lift a tier two account into tier one outreach, and a signal score change should notify the rep. [21:57, 22:26] [3jIhI-joTMc; 2. Account scoring, line 125]
-- claim (advice): Patrick Spychalski says: Do not score yes or no around one cutoff; use at least three tiers. Tier 1 gets heavy SDR and sales time, manual or human-in-the-loop; tier 2 an automated sequence or SDR email plus calls; tier 3 (good fit) a fully automated sequence. [22:26, 22:57, 23:23] [3jIhI-joTMc; 2. Account scoring, line 127]
-- claim (advice): Patrick Spychalski says: A common mistake is to set an account score once and never revisit it. [23:52] [3jIhI-joTMc; 2. Account scoring, line 135]
-- claim (advice): Patrick Spychalski says: Calibrate scoring with 10 to 20 sure-fit accounts and 10 to 20 sure non-fits (for enterprise SaaS, Google is a sure fit and an underwater welding firm a zero). Sure fits should always score 10 and non-fits 0; close every gap, using the agent to find it. [23:52, 24:20, 24:49] [3jIhI-joTMc; 2. Account scoring, line 136]
-- claim (advice): Patrick Spychalski says: The hard cases are the middle ones, such as telling a 1 from a 2 out of 10, so test uncertain accounts against your own guess. The system is good when the agent's reasoned answers consistently match or improve on your guesses. [24:49, 25:19] [3jIhI-joTMc; 2. Account scoring, line 139]
-- tool: The TAM building cookbook runs agents for account tiering, and the workspace shows a table of tiers and what counts as a good account. [29:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 2. TAM building, line 119]
-- claim (advice): Crissy and Charlie says: Stop sending scored-up MQLs to sales, send hand raisers, and run outbound on real buying signals. Calling a hand raiser an MQL is fine, as long as hand raisers are what gets sent. [32:19, 32:45, 38:56] [vguSh8vN00Y; Position, line 15]
-- claim (result): Crissy and Charlie says: Apart from hand raisers, scored MQLs often convert about the same as outbound unless the scoring is very strict. [27:38, 28:04] [vguSh8vN00Y; Position, line 16]
-- claim (method): Crissy and Charlie says: Matt on the CS2 team (name not checked) will analyse how many MQLs from this client were recycled and later converted as hand raisers. This tests whether people who become ready would reach out anyway if MQLs were turned off. [36:02, 36:32] [vguSh8vN00Y; Actions and next steps, line 19]
-- claim (prediction): Crissy and Charlie says: CS2 will probably then recommend that this client turn scored MQLs off and focus on true buying signals. [36:32, 37:03] [vguSh8vN00Y; Actions and next steps, line 21]
-- claim (explanation): Crissy and Charlie says: Many companies are working out how to harvest signals, send them to sales and prioritise accounts, while also scoring leads into MQLs and passing those to sales. [27:08, 27:38] [vguSh8vN00Y; The MQL problem, line 152]
-- claim (explanation): Crissy and Charlie says: Companies keep sending scored leads because they fear holding back someone who might be interested, which suggests low confidence in marketing's ability to keep inbound people engaged. [28:04, 28:30] [vguSh8vN00Y; The MQL problem, line 154]
-- claim (explanation): Crissy and Charlie says: Scored MQLs that rarely convert also compete with signal work for reps' time. [28:58] [vguSh8vN00Y; The MQL problem, line 156]
-- claim (opinion): Crissy and Charlie says: They have argued for about 10 years or more to send only hand raisers, but lacked an alternative as good as AI now allows. [29:27] [vguSh8vN00Y; The MQL problem, line 157]
-- example: One client's scoring was broken, with thousands of MQLs over six months to a year and basically no revenue from them. [36:02] [vguSh8vN00Y; The MQL problem, line 158]
-- claim (result): Crissy and Charlie says: This pattern of broken lead scoring shows up across CS2's work, though advice varies by client. [38:31] Sells: CS2 (own-offer). [vguSh8vN00Y; The MQL problem, line 159]
-- claim (advice): Crissy and Charlie says: Rethink outbound with AI instead of refining scoring and MQLs. [33:33] [vguSh8vN00Y; Three audience groups (Charlie), line 194]
-- claim (result): Crissy and Charlie says: In data CS2 has looked at, even some bad outbound converts as well as MQLs, so the bar to beat is low. [38:01] Sells: CS2 (own-offer). [vguSh8vN00Y; Why signal programmes fail, line 210]
-- claim (method): Michael Kyriakides says: Claude orchestrates qualification and applies the ideal customer fit criteria, with Supabase. [09:54] [rAnJtbvq6xo; Step 4: qualify, line 87]
-- claim (explanation): Alex Vacca says: An email address or a comment does not make someone a fit. Some people comment out of real interest in the product, while others comment only to farm engagement for their own content. [00:58, 01:27] [KBOk_ePE9Fk; Step 2: tiering filter, line 30]
-- claim (explanation): Alex Vacca says: An unfiltered list holds hundreds of leads who will never buy. This wastes a sales team's time on the wrong people, and wastes an AI automation's tokens on people who would not buy. [01:27] [KBOk_ePE9Fk; Step 2: tiering filter, line 33]
-- claim (method): Alex Vacca says: The filter removes poor fits, then puts the remaining leads into three tiers, each with its own workflow. [01:27, 06:19] [KBOk_ePE9Fk; Step 2: tiering filter, line 36]
-- claim (method): Alex Vacca says: Ask Claude to tier the list, which it builds directly in Origami. Origami creates the columns, including employee count, researches whether each company is VC backed, checks whether each person is an agency or freelancer, then assigns the tier. The example shown is a lead flagged as running an agency, consultancy, freelance or solo coaching business. [03:53, 04:22, 04:52, 05:21] [KBOk_ePE9Fk; Step 5: scrape and tier (live build), line 65]
-- claim (method): Alex Vacca says: Tier 1 is head of sales, VP sales, CRO, founder or CEO at B2B companies with at least 20 employees. Tier 2 is go-to-market roles at B2B VC-backed companies. Tier 3 is everyone else. All agency owners and freelancers are excluded. [03:53, 04:22, 04:52] [KBOk_ePE9Fk; Step 5: scrape and tier (live build), line 69]
-- claim (advice): Alex Vacca says: Go all in on tier 1 leads, potentially multichannel with cold calls, email and LinkedIn. The simple LinkedIn campaign shown is only an example; dream accounts get much more than one message. [06:19, 06:46] [KBOk_ePE9Fk; Step 7: work each tier differently, line 98]
-- claim (advice): Alex Vacca says: For tier 2 leads, account executives reach out by hand. [06:46] [KBOk_ePE9Fk; Step 7: work each tier differently, line 99]
-- claim (advice): Alex Vacca says: Work tier 3 leads with a fully automated cold email campaign. [06:46] [KBOk_ePE9Fk; Step 7: work each tier differently, line 100]
-- example: A campaign to all of Leadbird's past positive repliers, pitching B2B lead gen with a free trial, got about 8% replies and close to 40% positive. Abraham posted that campaign on Twitter about 3 to 4 months before the interview. [00:00, 25:31] [WJhUygkLl_0; Lead scoring from past replies, line 145]
-- claim (method): Nick Abraham says: People who have shown interest in cold email before are likelier to reply again, so score them to the top of the list. Leadbird stores every positive response from email, LinkedIn and cold calls in one database for scoring. [25:59, 26:28] [WJhUygkLl_0; Lead scoring from past replies, line 147]
+- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
+- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
+- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
+- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
+- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
+- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
+- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
+- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
+- claim (advice): Alex Vacca says: Automation agencies can use any Apify actor as a step inside larger workflows. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+- claim (method): Alex Vacca says: His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 74]
+- claim (opinion): Michael Saruggia says: Layer 3 of the tech stack, automation, is workflow tools such as Make, n8n and Zapier. He claims Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20] [pudUuhy5BgQ; Tech stack, line 37]
+- example: Simple route without code: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16] [pudUuhy5BgQ; Coding, line 59]
+- claim (method): Jayden Leilua says: Aimfox integrates with Smartlead, Instantly, n8n workflows and Slack; they send replies to Slack and answer from there. [01:14:13] [hpp8e7NZsDY; Schedule and launch, line 399]
+- claim (method): Tim Yakubson says: Umar gets one or two daily requests for custom integrations where no native one exists. [00:11:30, 00:11:58] [JV1rc3lbUZ4; Day to day, line 69]
+- claim (method): Tim Yakubson says: Then automate collecting the data points the copy needs, on a schedule, with Clay or other tools. [00:15:41] [JV1rc3lbUZ4; Scope beyond outbound, line 86]
+- tool: Learn Postman to test APIs and webhooks without waiting for test or live data. n8n can also test a webhook with an HTTP POST call. [00:23:56, 00:24:26] [JV1rc3lbUZ4; Skills needed, line 114]
+- claim (advice): Tim Yakubson says: Learn HTTP APIs and webhooks, and connect email sequencers by API. [00:30:46] [JV1rc3lbUZ4; Programming, line 138]
+- claim (advice): Tim Yakubson says: Clay plus an automation tool (n8n, Make or Zapier) is a must today. [00:30:46] [JV1rc3lbUZ4; Programming, line 139]
+- tool: n8n (or Make, Zapier) is a top pick: n8n is more flexible but can be harder, and it always offers a way round a blocker. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 278]
+- tool: n8n or Make helps you think beyond Clay, which orchestrates the middle. [01:02:08, 01:02:16] [JV1rc3lbUZ4; Top tools besides Clay, line 281]
+- tool: n8n or Make is very important for automation. [01:06:44, 01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 290]
+- tool: Trigger.dev schedules and runs the automation. [05:33, 05:54] [CdHBkAhQHNc; Step 3: what was built, line 84]
+- example: The automated flow runs every day at 7 a.m.: check energy demand by scraping four sources, deduplicate, find each company's domain, enrich the company, find a contact, verify the contact, write the copy, store the record in Supabase and route it automatically to Instantly. The automation also checks that supply and demand fit. [05:54, 06:28, 06:57] [CdHBkAhQHNc; Step 4: daily automated flow, line 94]
+- tool: Clay is an orchestration layer with infrastructure you would otherwise build yourself: it runs hundreds of thousands of rows concurrently (hard to do with APIs), has built-in audiences and functions, has an MCP that lets Claude build Clay systems with each run visible in Clay, and offers hundreds of data providers in its marketplace. [01:10:41, 01:11:09] [3jIhI-joTMc; Clay, line 405]
+- claim (advice): Patrick Spychalski says: Clay pricing is complex (action and data credits), so size the build before buying, using a credit calculator such as the one on Clay's website. [01:11:37] [3jIhI-joTMc; Clay, line 410]
+- claim (product): Patrick Spychalski says: He offers The Kiln's internal Clay credit calculator to viewers who ask. [01:11:37] Sells: The Kiln agency services (own-offer). [3jIhI-joTMc; Side topics, line 482]
+- tool: n8n handles complex workflows beyond Clay's scope and has a good MCP. [01:14:04] [3jIhI-joTMc; Other tools, line 426]
+- tool: Clients use Snowflake, Segment, BigQuery and Databricks as data warehouses and lakes for product data. [01:14:55] [3jIhI-joTMc; Other tools, line 431]
+- tool: Claude Code is a building tool that writes code for automations, scheduled jobs and agents, including agent harnesses. It can stand in for what people use n8n or in-platform automation for. [12:33, 25:12] [vguSh8vN00Y; Context, line 85]
+- claim (advice): Crissy and Charlie says: Do not replace deterministic automation (marketing automation, Salesforce) with a non-deterministic system, which would be worse and probably costlier. [13:02] [vguSh8vN00Y; Context, line 87]
+- claim (prediction): Crissy and Charlie says: Much of the value will come from level three, where processes run automatically and can be added to. Level three work may later become level four, which raises the platform choice again. [18:07, 18:37] [vguSh8vN00Y; Which to use, line 112]
+- claim (advice): Crissy and Charlie says: Keep AI for what if-then logic cannot solve and for things not possible before, and afterwards refactor anything that runs AI but would work without it. The same applies to Clay and Claude Code, and CS2 has Claude Code builds that run fixed scripts for analysis. [24:14, 24:42] [vguSh8vN00Y; Enrichment and agents, line 136]
+- tool: An integrations folder holds Python scripts and data for the integrations and tools used daily, including Serper, Instantly (sending), Typeform (creating onboarding forms), HubSpot (CRM integration), and the OpenAI client and Anthropic client (deep research through the API account). [06:12, 06:39, 07:06] [i_c2163FBtU; Integrations folder, line 64]
+- tool: Clay is one of the tools in the agency's integrations folder. It is named in the video and carries his affiliate link in the description. [06:39] Sells: Clay (partner). [i_c2163FBtU; Integrations folder, line 68]
+- tool: Prospeo is in the agency's integrations folder as a database. It is named in the video and carries his affiliate link in the description. [06:39] Sells: Prospeo (partner). [i_c2163FBtU; Integrations folder, line 71]
+- tool: Salesforge is in the agency's integrations folder as a sending tool. It is named in the video and carries his affiliate link in the description. [05:46, 06:39] Sells: Salesforge (partner). [i_c2163FBtU; Integrations folder, line 73]
+- claim (method): Hlib Storchak says: Workflows are created with Python scripts, for example client onboarding, a GTM strategy builder and an ICP list builder. [07:06, 07:34] [i_c2163FBtU; Workflows, line 80]
+- claim (explanation): Hlib Storchak says: Fed with each tool's capabilities, the AI picks the most suitable tool for a given client. [07:34] [i_c2163FBtU; Workflows, line 84]
+- claim (method): Alex Lindahl and Everett (Clay) says: A short plain-language request to create a Clay workflow, starting with emails as input, is enough. Codex builds it like code using the Clay agent plugin. [08:34, 10:52] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 87]
+- claim (advice): Alex Lindahl and Everett (Clay) says: Tools do not always use attached skills well, so for best results name the actions, enrichments or waterfalls in the workflow and their order. [09:01] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 89]
+- claim (advice): Alex Lindahl and Everett (Clay) says: Check the workflow in Clay's interface to confirm it works as intended, and edit it by hand there if Codex does not get it right. The interface remains useful for double-checking, observability and test runs. [10:52, 11:21, 14:36] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 91]
+- example: Before creating the draft, Codex showed a visual map of the webhook-based workflow, recommended providers and asked for approval, which internal email domain to exclude and whether to return the five best web appearances per person. He approved, excluded clay.com emails, said yes to the appearances and asked to connect Google Calendar. [12:16, 12:45] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 92]
+- example: The workflow takes a calendar event as a webhook, extracts the email, gets the domain and runs enrichment. A conditional block skips clay.com attendees so no enrichment credits are spent on them. [14:36, 16:37] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 97]
+- claim (explanation): Alex Lindahl and Everett (Clay) says: Codex ran the CLI command Clay workflows create, which uses the Clay API underneath, with no separate API setup needed. [15:32, 16:01] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 102]
+- claim (product): Alex Lindahl and Everett (Clay) says: You can tell Codex to change a Clay workflow to use fewer credits, and it edits the nodes and republishes. This works like changing code or a website layout. [25:08, 25:34] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 121]
+- example: Codex hit a payload problem, noticed it was sending failed payloads and went back to fix the wiring on its own. The failed run then completed, and Codex sent more test payloads. [25:08, 27:57, 28:21, 30:52, 31:21] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 123]
+- claim (advice): Alex Lindahl and Everett (Clay) says: Use recent runs in Clay to see the data Codex sends through the workflow. Click into an error to find a wiring issue or an enrichment that is not running, then fix it yourself or, better, let Codex fix it. [27:57, 28:50, 29:20] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 124]
+- claim (product): Alex Lindahl and Everett (Clay) says: You can see which workflow runs fail or succeed and each record's path through the workflow. [28:50] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 127]
+- claim (product): Alex Lindahl and Everett (Clay) says: Pairing Codex with Clay adds input inspection, run history, version control and observability that calling data providers directly from Codex lacks. [28:21] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 126]
+- claim (product): Alex Lindahl and Everett (Clay) says: The Clay plugin's skill tells Codex how to edit and interact with Clay workflows, and returns errors and suggested fixes to Codex. [30:26, 30:52] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 130]
+- claim (product): Alex Lindahl and Everett (Clay) says: Clay tables are a spreadsheet with column-by-column enrichment, good for debugging and scrolling data. Clay workflows are a step-based flow, described as tables 2.0. [17:06, 17:39] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 141]
+- claim (product): Alex Lindahl and Everett (Clay) says: Clay tables are capped at 50,000 rows and cannot observe hundreds of thousands of record runs at once. Workflows remove the row limit and can observe runs at that scale. [17:18, 17:39] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 142]
+- claim (product): Alex Lindahl and Everett (Clay) says: Clay workflows handle advanced logic, can loop back and accept vibe-coded nodes. Tables get very messy with many conditional statements, cannot loop back and cannot take vibe-coded nodes. [17:18, 17:39] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 143]
+- claim (product): Alex Lindahl and Everett (Clay) says: The agent plugin can read Clay table data but cannot build tables, while workflows are connected to it and can be built from it. Tables need a person at the computer to correct errors, whereas workflow tooling can observe and correct them. [17:39, 29:41] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 147]
+- claim (prediction): Alex Lindahl and Everett (Clay) says: Clay tables and workflows can often do the same things, but over time workflows will be the main way people use Clay through coding tools. [16:37, 30:07] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 150]
+- claim (product): Alex Lindahl and Everett (Clay) says: Clay lets you pick a stronger model for tasks such as web research. [27:29] Sells: Clay (own-offer). [jZR8ctZu8RI; Side topics, line 200]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Ordinary automation followed fixed rules, such as copying a value when a field changes or checking for more than 500 employees, and always struggled with messy information. LLMs made read-and-judge AI tasks much easier to automate, and modern AI can read sites, summarize calls, understand job posts, classify companies and judge account fit, for example whether a company is preparing for a security certification, its website suggests it sells to hospitals or a job posting hints at a new department. [09:55, 10:24, 16:58, 17:23] [xJBMTwArrWg; AI research, line 125]
+- example: An example workflow goes from company list to outside enrichment, Claygent for unclear questions, scoring, CRM write-back and next step. The table was becoming something like a programming environment for revenue teams without engineer titles. [10:50] [xJBMTwArrWg; AI research, line 133]
+- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Automation speeds a good process and also makes a bad one fail at huge scale. [20:20] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 196]
+- tool: Clay seems aware of the risk and is moving beyond tables and enrichment: in 2026 it expanded tools for workflows, audiences, account agents, sequencing and agent-driven building. [21:47] [xJBMTwArrWg; Where it is heading, line 222]
+- claim (product): Matt Lucero says: Clay is a data orchestrator: one canvas of workbooks and tables that connects the data, validation and sending tools of a go-to-market stack, for scraping, scoring and working on leads with hundreds of tools in one place. Using the tools separately is painful and makes automation and joint working hard. [01:27, 01:56, 03:24, 03:53, 33:49] Sells: Clay (partner). [jEkDgA8hPmo; Position, line 15]
+- claim (opinion): Matt Lucero says: Much of Clay's value is pulling in specialist tools, more than its own scraper or email sender, because specialist tools usually beat tools that try to do everything. [03:53, 04:23] Sells: Clay (partner). [jEkDgA8hPmo; Position, line 17]
+- claim (product): Matt Lucero says: Clay workflows can chain scraping, table, monitoring and email campaign, and automated rules can push leads to campaigns, ping Slack or sync with a CRM. [32:50, 33:49] Sells: Clay (partner). [jEkDgA8hPmo; Workflow order, line 31]
+- claim (product): Matt Lucero says: Listed Clay use cases include CRM enrichment (connect the CRM and re-enrich its data with other tools), outbound (scrape, enrich and validate leads, then run campaigns), automated inbound, account research and territory planning. [01:27, 02:26] Sells: Clay (partner). [jEkDgA8hPmo; Uses, line 36]
+- claim (product): Matt Lucero says: Clay's Ads feature builds audiences and ad campaigns; his plan does not include it. [05:21] [jEkDgA8hPmo; Features, line 57]
+- claim (product): Matt Lucero says: Clay Functions are reusable groups of enrichments or workflows, such as your own waterfall. [05:50, 33:19, 33:49] Sells: Clay (partner). [jEkDgA8hPmo; Features, line 60]
+- claim (product): Matt Lucero says: Clay has pages of native integrations usable with a click, and a tool without one can be called through its API. Examples: Lemlist for email sequences, ZoomInfo for pulling in data, Prospeo for phone numbers and RB2B for website data. [12:15, 12:45, 13:14] Sells: Clay (partner). [jEkDgA8hPmo; Integrations, line 78]
+- claim (method): Matt Lucero says: Conditional logic limits which rows run; Clay's sample condition is a score over 4.2. To run only where the location contains New York, his first wording wrongly skipped a New York lead, and rewording to "location contains" fixed it. [17:00, 17:29, 17:46] [jEkDgA8hPmo; Step 2: qualify with AI, line 119]
+- claim (advice): Matt Lucero says: Run 10 rows as a sample to check nothing breaks before running everything, then run the rest (here the remaining 40 for qualification, and later the empty or out-of-date rows for emails). [17:46, 19:14, 23:37, 25:43] [jEkDgA8hPmo; Step 2: qualify with AI, line 122]
+- claim (method): Matt Lucero says: Filter to rows with the B2B box checked (33 of 50) so the email enrichment runs only on those; an active table filter limits the run. Without a filter, set a run condition on the B2B checkbox. [20:12, 24:35, 25:04] [jEkDgA8hPmo; Step 2: qualify with AI, line 131]
+- claim (product): Matt Lucero says: New people, for example from signals, can be pushed into the same table to run through the workflow. [26:23] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 160]
 
 ## GTM engineering
 
@@ -2124,85 +2260,42 @@ Items:
 - claim (product): Narrator (AVRAGE), with inserted clips of other speakers says: The speaker says they are building that self-learning revenue engine. [22:14] Sells: Clay (own-offer). [xJBMTwArrWg; Where it is heading, line 229]
 - claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer may wire fewer rules and spend more time on goals, data, limits and checking decisions. [22:39] [xJBMTwArrWg; Where it is heading, line 232]
 
-## Workflow automation
+## Email verification
 
-Sources: 13
-Also called: workflows, tool integrations, Zapier, Clay workflows
+Sources: 11
+Also called: list verification, email checks
 
 Links:
-- is set against: AI assistants in outbound. He says automation tools are now useless because Claude can put the described need live. [pudUuhy5BgQ; Tech stack, line 48]
-- link not explained: AI assistants in outbound. [jZR8ctZu8RI]
-- is a tool for: Data enrichment. The Clay workflow takes the domain and runs enrichment. [jZR8ctZu8RI; Step 5: build the Clay workflow, line 98]
-- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
-- is part of: GTM engineering. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
-- is a tool for: GTM engineering. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
-- is part of: GTM engineering. Clay's definition of the role centres on automated revenue systems built with workflow automation. [xJBMTwArrWg; The role, line 21]
-- link not explained: LinkedIn outreach. [hpp8e7NZsDY]
-- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
-- is a tool for: Reply handling. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
-- includes: Web scraping tools. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+- comes before: Cold email copy. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
+- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
+- shapes: Cold email deliverability. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
+- shapes: Cold email deliverability. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
+- comes after: Data enrichment. Emails are found and then validated. [jEkDgA8hPmo; Workflow order, line 27]
+- comes before: Email sequencers. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- comes before: Email sequencers. Validated leads are then pushed to a sending tool or campaign. [jEkDgA8hPmo; Workflow order, line 28]
+- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
+- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- link not explained: List building. [hpp8e7NZsDY]
+- comes after: List building. In the multi-tool order, companies and contacts are found first and then validated. [J04_XStLzP0; Method 2: several tools combined, line 98]
+- shapes: Sending infrastructure. A high bounce rate wrecks the infrastructure, so emails must be validated. [hpp8e7NZsDY; Scraping and verifying, line 153]
 
 Items:
-- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
-- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
-- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
-- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
-- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
-- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
-- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
-- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
-- claim (advice): Alex Vacca says: Automation agencies can use any Apify actor as a step inside larger workflows. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 72]
-- claim (method): Alex Vacca says: His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 74]
-- claim (opinion): Michael Saruggia says: Layer 3 of the tech stack, automation, is workflow tools such as Make, n8n and Zapier. He claims Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20] [pudUuhy5BgQ; Tech stack, line 37]
-- example: Simple route without code: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16] [pudUuhy5BgQ; Coding, line 59]
-- claim (method): Jayden Leilua says: Aimfox integrates with Smartlead, Instantly, n8n workflows and Slack; they send replies to Slack and answer from there. [01:14:13] [hpp8e7NZsDY; Schedule and launch, line 399]
-- claim (method): Tim Yakubson says: Umar gets one or two daily requests for custom integrations where no native one exists. [00:11:30, 00:11:58] [JV1rc3lbUZ4; Day to day, line 69]
-- claim (method): Tim Yakubson says: Then automate collecting the data points the copy needs, on a schedule, with Clay or other tools. [00:15:41] [JV1rc3lbUZ4; Scope beyond outbound, line 86]
-- tool: Learn Postman to test APIs and webhooks without waiting for test or live data. n8n can also test a webhook with an HTTP POST call. [00:23:56, 00:24:26] [JV1rc3lbUZ4; Skills needed, line 114]
-- claim (advice): Tim Yakubson says: Learn HTTP APIs and webhooks, and connect email sequencers by API. [00:30:46] [JV1rc3lbUZ4; Programming, line 138]
-- claim (advice): Tim Yakubson says: Clay plus an automation tool (n8n, Make or Zapier) is a must today. [00:30:46] [JV1rc3lbUZ4; Programming, line 139]
-- tool: n8n (or Make, Zapier) is a top pick: n8n is more flexible but can be harder, and it always offers a way round a blocker. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 278]
-- tool: n8n or Make helps you think beyond Clay, which orchestrates the middle. [01:02:08, 01:02:16] [JV1rc3lbUZ4; Top tools besides Clay, line 281]
-- tool: n8n or Make is very important for automation. [01:06:44, 01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 290]
-- tool: Trigger.dev schedules and runs the automation. [05:33, 05:54] [CdHBkAhQHNc; Step 3: what was built, line 84]
-- example: The automated flow runs every day at 7 a.m.: check energy demand by scraping four sources, deduplicate, find each company's domain, enrich the company, find a contact, verify the contact, write the copy, store the record in Supabase and route it automatically to Instantly. The automation also checks that supply and demand fit. [05:54, 06:28, 06:57] [CdHBkAhQHNc; Step 4: daily automated flow, line 94]
-- tool: Clay is an orchestration layer with infrastructure you would otherwise build yourself: it runs hundreds of thousands of rows concurrently (hard to do with APIs), has built-in audiences and functions, has an MCP that lets Claude build Clay systems with each run visible in Clay, and offers hundreds of data providers in its marketplace. [01:10:41, 01:11:09] [3jIhI-joTMc; Clay, line 405]
-- claim (advice): Patrick Spychalski says: Clay pricing is complex (action and data credits), so size the build before buying, using a credit calculator such as the one on Clay's website. [01:11:37] [3jIhI-joTMc; Clay, line 410]
-- claim (product): Patrick Spychalski says: He offers The Kiln's internal Clay credit calculator to viewers who ask. [01:11:37] Sells: The Kiln agency services (own-offer). [3jIhI-joTMc; Side topics, line 482]
-- tool: n8n handles complex workflows beyond Clay's scope and has a good MCP. [01:14:04] [3jIhI-joTMc; Other tools, line 426]
-- tool: Clients use Snowflake, Segment, BigQuery and Databricks as data warehouses and lakes for product data. [01:14:55] [3jIhI-joTMc; Other tools, line 431]
-- tool: Claude Code is a building tool that writes code for automations, scheduled jobs and agents, including agent harnesses. It can stand in for what people use n8n or in-platform automation for. [12:33, 25:12] [vguSh8vN00Y; Context, line 85]
-- claim (advice): Crissy and Charlie says: Do not replace deterministic automation (marketing automation, Salesforce) with a non-deterministic system, which would be worse and probably costlier. [13:02] [vguSh8vN00Y; Context, line 87]
-- claim (prediction): Crissy and Charlie says: Much of the value will come from level three, where processes run automatically and can be added to. Level three work may later become level four, which raises the platform choice again. [18:07, 18:37] [vguSh8vN00Y; Which to use, line 112]
-- claim (advice): Crissy and Charlie says: Keep AI for what if-then logic cannot solve and for things not possible before, and afterwards refactor anything that runs AI but would work without it. The same applies to Clay and Claude Code, and CS2 has Claude Code builds that run fixed scripts for analysis. [24:14, 24:42] [vguSh8vN00Y; Enrichment and agents, line 136]
-- tool: An integrations folder holds Python scripts and data for the integrations and tools used daily, including Serper, Instantly (sending), Typeform (creating onboarding forms), HubSpot (CRM integration), and the OpenAI client and Anthropic client (deep research through the API account). [06:12, 06:39, 07:06] [i_c2163FBtU; Integrations folder, line 64]
-- tool: Clay is one of the tools in the agency's integrations folder. It is named in the video and carries his affiliate link in the description. [06:39] Sells: Clay (partner). [i_c2163FBtU; Integrations folder, line 68]
-- tool: Prospeo is in the agency's integrations folder as a database. It is named in the video and carries his affiliate link in the description. [06:39] Sells: Prospeo (partner). [i_c2163FBtU; Integrations folder, line 71]
-- tool: Salesforge is in the agency's integrations folder as a sending tool. It is named in the video and carries his affiliate link in the description. [05:46, 06:39] Sells: Salesforge (partner). [i_c2163FBtU; Integrations folder, line 73]
-- claim (method): Hlib Storchak says: Workflows are created with Python scripts, for example client onboarding, a GTM strategy builder and an ICP list builder. [07:06, 07:34] [i_c2163FBtU; Workflows, line 80]
-- claim (explanation): Hlib Storchak says: Fed with each tool's capabilities, the AI picks the most suitable tool for a given client. [07:34] [i_c2163FBtU; Workflows, line 84]
-- claim (method): Alex Lindahl and Everett (Clay) says: A short plain-language request to create a Clay workflow, starting with emails as input, is enough. Codex builds it like code using the Clay agent plugin. [08:34, 10:52] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 87]
-- claim (advice): Alex Lindahl and Everett (Clay) says: Tools do not always use attached skills well, so for best results name the actions, enrichments or waterfalls in the workflow and their order. [09:01] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 89]
-- claim (advice): Alex Lindahl and Everett (Clay) says: Check the workflow in Clay's interface to confirm it works as intended, and edit it by hand there if Codex does not get it right. The interface remains useful for double-checking, observability and test runs. [10:52, 11:21, 14:36] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 91]
-- example: Before creating the draft, Codex showed a visual map of the webhook-based workflow, recommended providers and asked for approval, which internal email domain to exclude and whether to return the five best web appearances per person. He approved, excluded clay.com emails, said yes to the appearances and asked to connect Google Calendar. [12:16, 12:45] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 92]
-- example: The workflow takes a calendar event as a webhook, extracts the email, gets the domain and runs enrichment. A conditional block skips clay.com attendees so no enrichment credits are spent on them. [14:36, 16:37] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 97]
-- claim (explanation): Alex Lindahl and Everett (Clay) says: Codex ran the CLI command Clay workflows create, which uses the Clay API underneath, with no separate API setup needed. [15:32, 16:01] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 5: build the Clay workflow, line 102]
-- claim (product): Alex Lindahl and Everett (Clay) says: You can tell Codex to change a Clay workflow to use fewer credits, and it edits the nodes and republishes. This works like changing code or a website layout. [25:08, 25:34] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 121]
-- example: Codex hit a payload problem, noticed it was sending failed payloads and went back to fix the wiring on its own. The failed run then completed, and Codex sent more test payloads. [25:08, 27:57, 28:21, 30:52, 31:21] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 123]
-- claim (advice): Alex Lindahl and Everett (Clay) says: Use recent runs in Clay to see the data Codex sends through the workflow. Click into an error to find a wiring issue or an enrichment that is not running, then fix it yourself or, better, let Codex fix it. [27:57, 28:50, 29:20] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 124]
-- claim (product): Alex Lindahl and Everett (Clay) says: You can see which workflow runs fail or succeed and each record's path through the workflow. [28:50] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 127]
-- claim (product): Alex Lindahl and Everett (Clay) says: Pairing Codex with Clay adds input inspection, run history, version control and observability that calling data providers directly from Codex lacks. [28:21] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 126]
-- claim (product): Alex Lindahl and Everett (Clay) says: The Clay plugin's skill tells Codex how to edit and interact with Clay workflows, and returns errors and suggested fixes to Codex. [30:26, 30:52] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 7: debug and check data quality, line 130]
-- claim (product): Alex Lindahl and Everett (Clay) says: Clay tables are a spreadsheet with column-by-column enrichment, good for debugging and scrolling data. Clay workflows are a step-based flow, described as tables 2.0. [17:06, 17:39] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 141]
-- claim (product): Alex Lindahl and Everett (Clay) says: Clay tables are capped at 50,000 rows and cannot observe hundreds of thousands of record runs at once. Workflows remove the row limit and can observe runs at that scale. [17:18, 17:39] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 142]
-- claim (product): Alex Lindahl and Everett (Clay) says: Clay workflows handle advanced logic, can loop back and accept vibe-coded nodes. Tables get very messy with many conditional statements, cannot loop back and cannot take vibe-coded nodes. [17:18, 17:39] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 143]
-- claim (product): Alex Lindahl and Everett (Clay) says: The agent plugin can read Clay table data but cannot build tables, while workflows are connected to it and can be built from it. Tables need a person at the computer to correct errors, whereas workflow tooling can observe and correct them. [17:39, 29:41] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 147]
-- claim (prediction): Alex Lindahl and Everett (Clay) says: Clay tables and workflows can often do the same things, but over time workflows will be the main way people use Clay through coding tools. [16:37, 30:07] Sells: Clay (own-offer). [jZR8ctZu8RI; Clay workflows vs Clay tables, line 150]
-- claim (product): Alex Lindahl and Everett (Clay) says: Clay lets you pick a stronger model for tasks such as web research. [27:29] Sells: Clay (own-offer). [jZR8ctZu8RI; Side topics, line 200]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Ordinary automation followed fixed rules, such as copying a value when a field changes or checking for more than 500 employees, and always struggled with messy information. LLMs made read-and-judge AI tasks much easier to automate, and modern AI can read sites, summarize calls, understand job posts, classify companies and judge account fit, for example whether a company is preparing for a security certification, its website suggests it sells to hospitals or a job posting hints at a new department. [09:55, 10:24, 16:58, 17:23] [xJBMTwArrWg; AI research, line 125]
-- example: An example workflow goes from company list to outside enrichment, Claygent for unclear questions, scoring, CRM write-back and next step. The table was becoming something like a programming environment for revenue teams without engineer titles. [10:50] [xJBMTwArrWg; AI research, line 133]
-- claim (explanation): Narrator (AVRAGE), with inserted clips of other speakers says: Automation speeds a good process and also makes a bad one fail at huge scale. [20:20] [xJBMTwArrWg; Risks and what makes a good GTM engineer, line 196]
-- tool: Clay seems aware of the risk and is moving beyond tables and enrichment: in 2026 it expanded tools for workflows, audiences, account agents, sequencing and agent-driven building. [21:47] [xJBMTwArrWg; Where it is heading, line 222]
+- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
+- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
+- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- claim (advice): Jayden Leilua says: Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 153]
+- tool: He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18] [hpp8e7NZsDY; Scraping and verifying, line 150]
+- example: Of his example list only about 5,000 emails were valid. [00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 155]
+- tool: Upload the Apollo export to ListMint, his validation tool of choice, then download the validated list. [21:18] [J04_XStLzP0; ListMint: validate, line 137]
+- claim (product): Matt Lucero says: Get Leads appears to do email validation itself. [21:18] Sells: Get Leads (partner). [J04_XStLzP0; ListMint: validate, line 138]
+- claim (advice): Remo Duzkale says: An email that is already found and verified does not need a second verification pass. [06:57] [CdHBkAhQHNc; Step 5: fixes during the build, line 109]
+- claim (method): Remo Duzkale says: Rule in the pipeline: only verified contacts get copy. [09:54, 10:24] [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
+- claim (advice): Eric Nowoslawski says: No email goes into Smartlead unless MillionVerifier has approved it. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- claim (advice): Patrick Spychalski says: Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 225]
+- claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
+- claim (method): Michael Kyriakides says: Every address is validated with BounceBan or a catch-all verification tool, because bounces damage sending domains and deliverability is getting harder, especially with enterprise targets. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 103]
+- tool: Steps 4 and 5: MillionVerifier does standard SMTP validation and Scrubby handles catch-all addresses. [28:47] [WJhUygkLl_0; List building stack, line 135]
+- claim (product): Matt Lucero says: In the Clay waterfall each found email is validated between steps, since found does not mean good. The validation provider can be switched, for example to ListMint. [23:07] Sells: Clay (partner). [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 145]
 
 ## Offer testing
 
@@ -2284,39 +2377,102 @@ Items:
 - tool: Clay launched Claygent in September 2023, an AI agent that searches the web and turns unstructured information into data. It had crossed 1 billion runs by June 2025 and later reached 5 billion. [09:55] [xJBMTwArrWg; AI research, line 126]
 - tool: Citing Clay, its account agents read CRM history, calls, email, product usage and other data to understand an account, decide inside a workflow, take permitted actions and remember results for later runs. [22:14] Sells: Clay (own-offer). [xJBMTwArrWg; Where it is heading, line 230]
 
-## Email verification
+## Outbound system architecture
 
 Sources: 10
-Also called: list verification, email checks
+Also called: GTM as code, outbound state machine, modular GTM code, versioning and rollback, Outbound iteration and testing
 
 Links:
-- comes before: Cold email copy. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
-- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
-- shapes: Cold email deliverability. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
-- shapes: Cold email deliverability. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
-- comes before: Email sequencers. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
-- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
-- link not explained: List building. [hpp8e7NZsDY]
-- comes after: List building. In the multi-tool order, companies and contacts are found first and then validated. [J04_XStLzP0; Method 2: several tools combined, line 98]
-- shapes: Sending infrastructure. A high bounce rate wrecks the infrastructure, so emails must be validated. [hpp8e7NZsDY; Scraping and verifying, line 153]
+- is done with: AI assistants in outbound. Claude and Deepline built the outbound system from his whiteboard spec. [xcmKswWJSY0; How it was built, line 46]
+- is done with: AI assistants in outbound. Agents write and run the code that builds GTM systems. [dvSdi86fa9A; Why it changes now, line 134]
+- link not explained: GTM engineering. [DoPx2vGYkoA]
+- link not explained: List building. [DoPx2vGYkoA]
+- is set against: Workflow automation. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
 
 Items:
-- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
-- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
-- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
-- claim (advice): Jayden Leilua says: Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 153]
-- tool: He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18] [hpp8e7NZsDY; Scraping and verifying, line 150]
-- example: Of his example list only about 5,000 emails were valid. [00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 155]
-- tool: Upload the Apollo export to ListMint, his validation tool of choice, then download the validated list. [21:18] [J04_XStLzP0; ListMint: validate, line 137]
-- claim (product): Matt Lucero says: Get Leads appears to do email validation itself. [21:18] Sells: Get Leads (partner). [J04_XStLzP0; ListMint: validate, line 138]
-- claim (advice): Remo Duzkale says: An email that is already found and verified does not need a second verification pass. [06:57] [CdHBkAhQHNc; Step 5: fixes during the build, line 109]
-- claim (method): Remo Duzkale says: Rule in the pipeline: only verified contacts get copy. [09:54, 10:24] [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
-- claim (advice): Eric Nowoslawski says: No email goes into Smartlead unless MillionVerifier has approved it. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- claim (advice): Patrick Spychalski says: Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 225]
-- claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
-- claim (method): Michael Kyriakides says: Every address is validated with BounceBan or a catch-all verification tool, because bounces damage sending domains and deliverability is getting harder, especially with enterprise targets. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 103]
-- tool: Steps 4 and 5: MillionVerifier does standard SMTP validation and Scrubby handles catch-all addresses. [28:47] [WJhUygkLl_0; List building stack, line 135]
+- claim (advice): Tom Bonagura (audience members ask questions) says: GTM systems should all be built as modular code, and modularity is the most important part of a code engine for outbound or other GTM work. Modularity is why he chose code over a no-code canvas. [00:09, 00:11, 05:57, 05:59, 06:01, 06:16, 06:18] [xcmKswWJSY0; Position, line 13]
+- claim (advice): Tom Bonagura (audience members ask questions) says: His hypothesis is that outbound should run like a state machine, treated as a real engineering project, not no-code tools held together by prayer. His company bet on the state machine approach alongside him. [00:55, 00:57, 00:59, 01:01, 01:03, 01:04, 01:06] [xcmKswWJSY0; Position, line 14]
+- claim (method): Tom Bonagura (audience members ask questions) says: His GTM theory is quick iterations with slow final decisions. [06:27, 06:34, 06:37] [xcmKswWJSY0; Position, line 21]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: Most teams run no-code tables such as Zapier and Clay, joined by hand. [00:17, 00:19, 00:21] [xcmKswWJSY0; The problem with no-code, line 24]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, single providers get linked through columns or nodes that may not work together. [00:22, 00:25, 00:27] [xcmKswWJSY0; The problem with no-code, line 25]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, a single small edit can break three other parts of the system. [00:30, 00:31, 05:14] [xcmKswWJSY0; The problem with no-code, line 26]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, a failed step often fails silently, with no Slack alert: in Clay-like tools, a flag or error in a cell often just stops the row, and most people using such tools have no alert telling them something went wrong. [00:31, 00:33, 00:35, 04:51, 04:53, 04:55, 04:58, 04:59, 05:01] [xcmKswWJSY0; The problem with no-code, line 27]
+- claim (method): Tom Bonagura (audience members ask questions) says: He built outbound with no-code tools for a while and it worked. [00:37, 00:39] [xcmKswWJSY0; The problem with no-code, line 28]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: He was not proud of his earlier no-code setup, because it was not modular and was not built to report breakage. [00:39, 00:42, 00:43] [xcmKswWJSY0; The problem with no-code, line 29]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: A state machine is like a package that is placed, shipped or delivered: the package always sits in exactly one state, never in two states or in none. [01:41, 01:45, 01:47, 01:49, 01:51] [xcmKswWJSY0; What a state machine is, line 33]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, a package does not vanish when something goes wrong; a package that hits a problem is held with a reason, you are told it is delayed, and it is rechecked constantly. [01:53, 01:55, 01:56, 01:57, 01:59] [xcmKswWJSY0; What a state machine is, line 36]
+- claim (advice): Tom Bonagura (audience members ask questions) says: Treat every account in the pipeline the way a state machine treats a package. [02:02, 02:03, 02:05] [xcmKswWJSY0; What a state machine is, line 39]
+- claim (method): Tom Bonagura (audience members ask questions) says: He set out to act like a systems architect when building outbound, taking a team from Toronto into a basement for about 5 hours of whiteboarding. They mapped table schemas, the pipeline with the scraper, deduplication and the scoring logic. [02:07, 02:09, 02:11, 02:13, 02:15, 02:18, 02:21, 02:23] [xcmKswWJSY0; How it was built, line 42]
+- tool: Deepline builds each step of the outbound system as a play, creates the Postgres tables for the system and wires them through one central orchestration play. It makes each part modular, swappable and versioned. [02:53, 02:55, 02:57, 02:59, 03:02, 03:03] Sells: Deepline (own-offer). [xcmKswWJSY0; How it was built, line 51]
+- claim (method): Tom Bonagura (audience members ask questions) says: Each block is both a state and the script that moves records to the next state. [03:09, 03:12, 03:16] [xcmKswWJSY0; The account states, line 57]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, data is explicit with no hidden flags, no hidden Salesforce field errors or dead Clay cells, and everything in the system can be pointed to and explained. [04:46, 04:49, 04:51, 05:46, 05:47, 05:48, 05:51, 05:53] [xcmKswWJSY0; Why a state machine, line 75]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, each state is named and carries a reason, so he knows every reason a company did not reach the scoring state. [05:04, 05:06, 05:08, 05:10, 05:12] [xcmKswWJSY0; Why a state machine, line 78]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, swapping one stage breaks nothing else; for example, the scoring algorithm can be replaced while triage and contact finding stay intact. [05:20, 05:21, 05:24, 05:26, 05:27, 05:30] [xcmKswWJSY0; Why a state machine, line 80]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: In spreadsheet-style tools, a stopped record is easy to forget, while in a state machine, a stopped record is held and rechecked automatically. [05:35, 05:37, 05:41, 05:43] [xcmKswWJSY0; Why a state machine, line 82]
+- claim (method): Tom Bonagura (audience members ask questions) says: One router serves as the orchestration play that calls the other parts: the Salesforce eligibility check, triage, full scoring and contact search. [06:03, 06:06, 06:08, 06:09, 06:12, 06:13] [xcmKswWJSY0; Modularity, line 89]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: A new version of any stage can go straight to live traffic, and a wrong version is reverted instantly. [06:21, 06:23, 06:25, 06:26] [xcmKswWJSY0; Modularity, line 92]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: Drag-and-drop workflows have no diffs, no rollbacks and no way back to yesterday, so returning to the last working state is always hard; his code setup avoids this rollback problem. [06:40, 06:41, 06:43, 06:46, 06:47, 06:49] [xcmKswWJSY0; Modularity, line 94]
+- claim (method): Tom Bonagura (audience members ask questions) says: His outbound system is modular and still growing. [06:53, 06:56] [xcmKswWJSY0; Where it stands, line 99]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: He is confident in the input system, enrichment, scoring and prospecting. [06:56, 06:58, 07:01] [xcmKswWJSY0; Where it stands, line 100]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: What keeps changing in his system is everything upstream. [07:01, 07:03, 07:05] [xcmKswWJSY0; Where it stands, line 101]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the outreach sequence steps and copy are versioned. [07:27, 07:39, 07:42] [xcmKswWJSY0; Questions, line 106]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: The main benefit of the system is how fast he can iterate, including swapping providers. [08:17, 08:19, 08:22] [xcmKswWJSY0; Questions, line 111]
+- example: One test changed the ad signal from counting the assets in an advertiser's ads to comparing 6 months ago with today. [08:33, 08:34, 08:38] [xcmKswWJSY0; Questions, line 113]
+- claim (method): Tom Bonagura (audience members ask questions) says: His test method is to move fast, push a change live, run it a week, and revert if the rate drops or anything goes wrong within the week. [08:40, 08:43, 08:44, 09:18, 09:20, 09:21] [xcmKswWJSY0; Questions, line 114]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked about deterministic plays for evals and how each step of each module is evaluated. [08:48, 08:51, 08:53] [xcmKswWJSY0; Questions, line 115]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: He admits his evaluation of each step is somewhat naive. [08:57, 08:59] [xcmKswWJSY0; Questions, line 116]
+- claim (method): Hlib Storchak says: Build the outbound system once, feed it new data and leads daily, and it books calls for sales every day. [02:14, 02:43] [dWLu_pxswo8; Why it is high leverage, line 45]
+- claim (explanation): Jai Toor says: GTM logic used to sit in tools, prompts, spreadsheets and people's heads; now it can sit in code, where anyone can inspect, share and test it. Agents can then test, evaluate, copy and improve it because the rules are no longer locked in a UI, a person or a tool config, and agents are not good at using tool configurations. [00:55, 01:36] [dvSdi86fa9A; Position, line 16]
+- claim (explanation): Jai Toor says: The problem is that GTM logic is usually trapped across many data tools and workflows: a Clay table or workflow, a script, n8n, an LLM prompt, a CRM rule or someone's head. Asked whether it can be reused for inbound or outbound, the usual answer is maybe, and asked what changed since the last campaign, someone must reverse engineer the logs. [02:12] [dvSdi86fa9A; Problem: logic spread across tools, line 39]
+- claim (explanation): Jai Toor says: Logic spread across tools holds up for ad hoc testing but fails when making systems production-ready and repeatable on real accounts, prospects, data and routing. Production GTM systems need reliability, review and constant monitoring, which is hard when data sits in every system. [02:12, 02:41] [dvSdi86fa9A; Problem: logic spread across tools, line 43]
+- claim (explanation): Jai Toor says: Qualitative ICP rules can now become context, and the systems around that context can be code. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 53]
+- claim (explanation): Jai Toor says: Agent-run GTM logic in code now runs across the whole funnel. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 55]
+- claim (advice): Jai Toor says: Define what good looks like first, then work back to what was built by hand before. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 56]
+- claim (opinion): Jai Toor says: Before, the GTM system lived in the workflow UI; with everything in code, the table, prompt or workflow is no longer the part worth owning. [04:06] [dvSdi86fa9A; Problem: logic spread across tools, line 57]
+- claim (explanation): Jai Toor says: GTM is shifting from one-off workflows to full systems with shared infrastructure, definitions and reusable code. [09:41, 10:10] [dvSdi86fa9A; Why it changes now, line 128]
+- claim (prediction): Jai Toor says: GTM is now moving to a more standard approach, with parallels to Terraform in DevOps and dbt in data engineering, which gave a common language for solvable but hard-to-port, custom-built work across companies and teams. [10:10] [dvSdi86fa9A; Why it changes now, line 129]
+- claim (advice): Jai Toor says: Once GTM work is in code, focus on defining good and let the system keep improving. [11:05] [dvSdi86fa9A; Why it changes now, line 139]
+- claim (explanation): Jai Toor says: Logic once gathered from outbound tools, CRMs and data providers becomes explainable, observable infrastructure. [11:05, 11:35] [dvSdi86fa9A; Why it changes now, line 140]
+- claim (opinion): Jai Toor says: All of the GTM logic can be expressed in code. [11:35] [dvSdi86fa9A; Why it changes now, line 141]
+- claim (opinion): Jai Toor says: Judgment can become rules, examples, constraints, evaluations and review gates, and the value lies in turning it into rules and checks because that allows testable systems. [11:55, 12:06] [dvSdi86fa9A; Why it changes now, line 144]
+- claim (result): Taylor Haren says: Their own lead system processes 272,000 leads per second, given as 1 million in five seconds, though that figure works out to under 4 seconds per million, so the five seconds is rounded up [00:00, 00:29, 06:09] [Vo9VUnzYqpw; Position, line 15]
+- tool: His team is moving lead data from Postgres to Convex, the planned replacement for Postgres in their stack, for better real-time handling [04:52] [Vo9VUnzYqpw; Plans in progress (his), line 22]
+- tool: GitHub is their cloud store for code, kept organised and backed up [02:58] [Vo9VUnzYqpw; Stack, line 55]
+- tool: Railway runs the workers that process their code and leads [02:58, 03:24] [Vo9VUnzYqpw; Stack, line 56]
+- tool: Postgres on Railway holds every lead, validation result and enrichment [04:23, 04:52] [Vo9VUnzYqpw; Stack, line 57]
+- tool: Vercel hosts their dashboards and visual interfaces and syncs with GitHub so new code can be previewed [05:40] [Vo9VUnzYqpw; Stack, line 59]
+- tool: WorkOS provides login protection on their internal tools [15:57] [Vo9VUnzYqpw; Stack, line 60]
+- claim (method): Taylor Haren says: Workers are like little robots processing leads around the clock, and about 50 workers run at the same time in their lead system [03:54] [Vo9VUnzYqpw; Stack, line 62]
+- tool: An older n8n instance on Railway processed about 12 million items an hour [03:24, 03:54] [Vo9VUnzYqpw; Stack, line 66]
+- claim (opinion): Taylor Haren says: Convex is not for everything, and Outfound will use a custom Postgres database [04:52, 05:15] [Vo9VUnzYqpw; Stack, line 67]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The GTM engineering system starts from a data foundation. [00:01:27] [DoPx2vGYkoA; Step 1: data, line 50]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The speaker praises the Forge stack and says its parts work together: Salesforge for sending and sequences, LeadsForge for prospect data, and MailForge and InfraForge used for the emails. [00:08:21] Sells: Forge stack (own-offer). [DoPx2vGYkoA; Side topics, line 120]
+- tool: Use Miro for mapping and planning: plan the whole system first to avoid rebuilding, and find the easiest ROI. [01:02:45, 01:03:15, 01:03:38] [JV1rc3lbUZ4; Top tools besides Clay, line 282]
+- tool: Open a Supabase account for data storage. Supabase lets you store any number of tables and rows. [00:53] [CdHBkAhQHNc; Step 1: setup, line 24]
+- example: The plan lists the files to be created, including skills and Python scripts, and covers the intro, lead sourcing and copy. It has two sides, a selling side and a buying side, including energy providers with spare capacity, and names where to find each side, with sources and usable skills. [02:55, 03:23, 04:16, 04:44] [CdHBkAhQHNc; Step 2: campaign plan, line 59]
+- example: The build has Python scripts to scrape energy demand and energy supply, and scripts to run the demand campaign and the supply campaign. [05:08] [CdHBkAhQHNc; Step 3: what was built, line 72]
+- example: Supabase tables were created for both demand and supply, with fields for company domain, contact enrichment, email copy, pain points, competitors and supply. [06:18, 06:28] [CdHBkAhQHNc; Step 3: what was built, line 85]
+- claim (result): Remo Duzkale says: The end-to-end build took about four hours. [16:20] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Result, line 185]
+- claim (prediction): Remo Duzkale says: The system is now good to run for the rest of the year. [16:20] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Result, line 186]
+- claim (explanation): Patrick Spychalski says: Every GTM system shares one shape: source data (CRM records, inbound leads or outbound lists from providers such as ZoomInfo); enrich the seed data, for example on web form submitters; orchestrate it so it can go to an output such as a Slack message or email; and reason, where an LLM infers things about the company from the combined data. [11:39, 12:00, 12:27] [3jIhI-joTMc; Shape shared by every system, line 71]
+- claim (explanation): Patrick Spychalski says: The reasoning layer is the only part of GTM systems that changed drastically, and it made them much more scalable and effective. [11:39, 12:27, 12:56] [3jIhI-joTMc; Shape shared by every system, line 75]
+- claim (advice): Patrick Spychalski says: Fully automated outbound does not work for everyone. It fits low contract value with a large prospect pool, where manual writing returns poorly and testing does little damage (such clients have had a lot of success), or proven message-market fit where SDR intervention is no longer needed. [41:40, 42:09, 42:38, 43:04] [3jIhI-joTMc; 5. Fully automated outbound, line 249]
+- claim (method): Patrick Spychalski says: The fully automated outbound stack is list building, then Clay for enrichment and workflow, then a template. [43:04] [3jIhI-joTMc; 5. Fully automated outbound, line 253]
+- claim (method): Patrick Spychalski says: Human-in-the-loop outbound (GTM copilots) uses the same sourcing, enrichment and research as automated outbound, but a person audits or edits; usually an SDR or BDR edits the drafted message and sends it. [47:52, 48:15, 49:05] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 289]
+- claim (advice): Patrick Spychalski says: For cautious clients, AI can only prepare research while the rep writes from scratch, which also works well. [49:05, 49:31] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 296]
+- claim (product): Auré and an unnamed Cargo host says: Cargo built many infrastructure primitives for the AI-driven GTM track in the last few weeks. [04:28] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 18]
+- claim (opinion): Auré and an unnamed Cargo host says: Today's GTM stack works very unlike a real software engineering stack. [06:25] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 19]
+- claim (explanation): Auré and an unnamed Cargo host says: The gap in today's coding agents for GTM is a runtime. The fix is to move from imperative, stateless CLI or MCP calls to a declarative system written in files. [11:38, 12:08, 12:33, 13:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 20]
+- claim (advice): Auré and an unnamed Cargo host says: Borrow the long-standing software practice of a file system that agents can read. The agent then works from written files instead of re-pulling data from many systems, and can try to work out what to do next. [07:23, 07:53, 08:19, 08:48] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 47]
+- claim (advice): Auré and an unnamed Cargo host says: Put workflows (including outbound and inbound ones), the commands you want to run, and context (including ICP, personas and customers) into the agent-readable file system. [07:53, 08:19] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 48]
+- claim (explanation): Auré and an unnamed Cargo host says: Asked whether imperative means describing the engine in English and declarative means handing a machine a program to compile and send to Cargo, Auré likens imperative to a talk with no recording, forgotten by the next meeting. Declarative keeps everything clearly written in a GitHub repo, so the session no longer matters. [14:21, 14:54, 15:54] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 53]
+- claim (advice): Auré and an unnamed Cargo host says: GTM belongs in git: every change has a name, and you get diffs, history, what was merged and who deployed what. [16:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 57]
+- claim (method): Auré and an unnamed Cargo host says: The GTM repo has these folders: Plan (company-level initiatives); Context (company facts such as ICP and personas, filled automatically by agents); Cadences (audit trail of changes and the reasoning behind them over the weeks); Infrastructure (all workflows, outbound sequences and Cargo setup as code); Evals (checks that agents work properly); and Initiatives (shown, not explained). [16:57, 17:25, 17:52, 21:23, 21:53] Sells: Cargo (own-offer). [b5cY2WkqlXs; Repo structure, line 78]
+- claim (product): Auré and an unnamed Cargo host says: Asked whether this replaces or merges with an existing GTM repo: you can download the repo and start fresh, or pull in what is already in your Cargo workspace. [17:52, 18:18] Sells: Cargo (own-offer). [b5cY2WkqlXs; Repo structure, line 85]
+- tool: Cargo setup: install the CLI with npm (package heard as "cargo.ai/CLI", name not checked), run the setup command (heard as "cargo.ai", name not checked), sign in through the browser and go to your workspace. Create a project (demo name "demo 09032026"), pick a use case or blank (blank in the demo), install everything including Cargo's skills, enter your company domain so the agent researches the company and starts filling context (the demo surfaced GTM engineers in B2B companies), and connect the GitHub repo to Cargo. [18:53, 19:23, 20:12, 20:50, 22:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; Setup steps, line 89]
+- tool: Cargo has five cookbooks today and plans to add more. Install one into the repo, open Claude Code and tell it what was installed; it then uses the skills to adapt the cookbook to your workspace, which takes a while. [24:27, 24:53, 26:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Cookbooks, line 102]
+- claim (product): Auré and an unnamed Cargo host says: Installing the call capture cookbook defines the Cargo workspace as code, so the agent knows what exists and can change and deploy it. [24:53, 25:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 1. Call capture, line 109]
+- claim (method): Matt Lucero says: His outbound workflow is: scrape a lead list, check with AI that each lead fits, find work emails, validate them, then push the leads to a sending tool or campaign. His typical volume for this flow is tens or hundreds of thousands of people. [00:29, 00:58, 23:07, 34:18] [jEkDgA8hPmo; Workflow order, line 24]
 
 ## Career development
 
@@ -2541,102 +2697,6 @@ Items:
 - example: The demo estimated that following the plan adds about 100 thousand (captions unclear on the measure) and cuts churn by 45 thousand. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 130]
 - claim (explanation): Nick Abraham says: Many founders do not know their ideal customer or what keeps that customer up at night. Weak lead gen usually comes from no product-market fit, or from not knowing the customer well enough to write compelling messages. [32:23, 32:52, 33:21] [WJhUygkLl_0; Segment and strategy, line 84]
 
-## Outbound system architecture
-
-Sources: 9
-Also called: GTM as code, outbound state machine, modular GTM code, versioning and rollback, Outbound iteration and testing
-
-Links:
-- is done with: AI assistants in outbound. Claude and Deepline built the outbound system from his whiteboard spec. [xcmKswWJSY0; How it was built, line 46]
-- is done with: AI assistants in outbound. Agents write and run the code that builds GTM systems. [dvSdi86fa9A; Why it changes now, line 134]
-- link not explained: GTM engineering. [DoPx2vGYkoA]
-- link not explained: List building. [DoPx2vGYkoA]
-- is set against: Workflow automation. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
-
-Items:
-- claim (advice): Tom Bonagura (audience members ask questions) says: GTM systems should all be built as modular code, and modularity is the most important part of a code engine for outbound or other GTM work. Modularity is why he chose code over a no-code canvas. [00:09, 00:11, 05:57, 05:59, 06:01, 06:16, 06:18] [xcmKswWJSY0; Position, line 13]
-- claim (advice): Tom Bonagura (audience members ask questions) says: His hypothesis is that outbound should run like a state machine, treated as a real engineering project, not no-code tools held together by prayer. His company bet on the state machine approach alongside him. [00:55, 00:57, 00:59, 01:01, 01:03, 01:04, 01:06] [xcmKswWJSY0; Position, line 14]
-- claim (method): Tom Bonagura (audience members ask questions) says: His GTM theory is quick iterations with slow final decisions. [06:27, 06:34, 06:37] [xcmKswWJSY0; Position, line 21]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: Most teams run no-code tables such as Zapier and Clay, joined by hand. [00:17, 00:19, 00:21] [xcmKswWJSY0; The problem with no-code, line 24]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, single providers get linked through columns or nodes that may not work together. [00:22, 00:25, 00:27] [xcmKswWJSY0; The problem with no-code, line 25]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, a single small edit can break three other parts of the system. [00:30, 00:31, 05:14] [xcmKswWJSY0; The problem with no-code, line 26]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In no-code setups, a failed step often fails silently, with no Slack alert: in Clay-like tools, a flag or error in a cell often just stops the row, and most people using such tools have no alert telling them something went wrong. [00:31, 00:33, 00:35, 04:51, 04:53, 04:55, 04:58, 04:59, 05:01] [xcmKswWJSY0; The problem with no-code, line 27]
-- claim (method): Tom Bonagura (audience members ask questions) says: He built outbound with no-code tools for a while and it worked. [00:37, 00:39] [xcmKswWJSY0; The problem with no-code, line 28]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: He was not proud of his earlier no-code setup, because it was not modular and was not built to report breakage. [00:39, 00:42, 00:43] [xcmKswWJSY0; The problem with no-code, line 29]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: A state machine is like a package that is placed, shipped or delivered: the package always sits in exactly one state, never in two states or in none. [01:41, 01:45, 01:47, 01:49, 01:51] [xcmKswWJSY0; What a state machine is, line 33]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, a package does not vanish when something goes wrong; a package that hits a problem is held with a reason, you are told it is delayed, and it is rechecked constantly. [01:53, 01:55, 01:56, 01:57, 01:59] [xcmKswWJSY0; What a state machine is, line 36]
-- claim (advice): Tom Bonagura (audience members ask questions) says: Treat every account in the pipeline the way a state machine treats a package. [02:02, 02:03, 02:05] [xcmKswWJSY0; What a state machine is, line 39]
-- claim (method): Tom Bonagura (audience members ask questions) says: He set out to act like a systems architect when building outbound, taking a team from Toronto into a basement for about 5 hours of whiteboarding. They mapped table schemas, the pipeline with the scraper, deduplication and the scoring logic. [02:07, 02:09, 02:11, 02:13, 02:15, 02:18, 02:21, 02:23] [xcmKswWJSY0; How it was built, line 42]
-- tool: Deepline builds each step of the outbound system as a play, creates the Postgres tables for the system and wires them through one central orchestration play. It makes each part modular, swappable and versioned. [02:53, 02:55, 02:57, 02:59, 03:02, 03:03] Sells: Deepline (own-offer). [xcmKswWJSY0; How it was built, line 51]
-- claim (method): Tom Bonagura (audience members ask questions) says: Each block is both a state and the script that moves records to the next state. [03:09, 03:12, 03:16] [xcmKswWJSY0; The account states, line 57]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, data is explicit with no hidden flags, no hidden Salesforce field errors or dead Clay cells, and everything in the system can be pointed to and explained. [04:46, 04:49, 04:51, 05:46, 05:47, 05:48, 05:51, 05:53] [xcmKswWJSY0; Why a state machine, line 75]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, each state is named and carries a reason, so he knows every reason a company did not reach the scoring state. [05:04, 05:06, 05:08, 05:10, 05:12] [xcmKswWJSY0; Why a state machine, line 78]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In a state machine, swapping one stage breaks nothing else; for example, the scoring algorithm can be replaced while triage and contact finding stay intact. [05:20, 05:21, 05:24, 05:26, 05:27, 05:30] [xcmKswWJSY0; Why a state machine, line 80]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: In spreadsheet-style tools, a stopped record is easy to forget, while in a state machine, a stopped record is held and rechecked automatically. [05:35, 05:37, 05:41, 05:43] [xcmKswWJSY0; Why a state machine, line 82]
-- claim (method): Tom Bonagura (audience members ask questions) says: One router serves as the orchestration play that calls the other parts: the Salesforce eligibility check, triage, full scoring and contact search. [06:03, 06:06, 06:08, 06:09, 06:12, 06:13] [xcmKswWJSY0; Modularity, line 89]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: A new version of any stage can go straight to live traffic, and a wrong version is reverted instantly. [06:21, 06:23, 06:25, 06:26] [xcmKswWJSY0; Modularity, line 92]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: Drag-and-drop workflows have no diffs, no rollbacks and no way back to yesterday, so returning to the last working state is always hard; his code setup avoids this rollback problem. [06:40, 06:41, 06:43, 06:46, 06:47, 06:49] [xcmKswWJSY0; Modularity, line 94]
-- claim (method): Tom Bonagura (audience members ask questions) says: His outbound system is modular and still growing. [06:53, 06:56] [xcmKswWJSY0; Where it stands, line 99]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: He is confident in the input system, enrichment, scoring and prospecting. [06:56, 06:58, 07:01] [xcmKswWJSY0; Where it stands, line 100]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: What keeps changing in his system is everything upstream. [07:01, 07:03, 07:05] [xcmKswWJSY0; Where it stands, line 101]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the outreach sequence steps and copy are versioned. [07:27, 07:39, 07:42] [xcmKswWJSY0; Questions, line 106]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: The main benefit of the system is how fast he can iterate, including swapping providers. [08:17, 08:19, 08:22] [xcmKswWJSY0; Questions, line 111]
-- example: One test changed the ad signal from counting the assets in an advertiser's ads to comparing 6 months ago with today. [08:33, 08:34, 08:38] [xcmKswWJSY0; Questions, line 113]
-- claim (method): Tom Bonagura (audience members ask questions) says: His test method is to move fast, push a change live, run it a week, and revert if the rate drops or anything goes wrong within the week. [08:40, 08:43, 08:44, 09:18, 09:20, 09:21] [xcmKswWJSY0; Questions, line 114]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked about deterministic plays for evals and how each step of each module is evaluated. [08:48, 08:51, 08:53] [xcmKswWJSY0; Questions, line 115]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: He admits his evaluation of each step is somewhat naive. [08:57, 08:59] [xcmKswWJSY0; Questions, line 116]
-- claim (method): Hlib Storchak says: Build the outbound system once, feed it new data and leads daily, and it books calls for sales every day. [02:14, 02:43] [dWLu_pxswo8; Why it is high leverage, line 45]
-- claim (explanation): Jai Toor says: GTM logic used to sit in tools, prompts, spreadsheets and people's heads; now it can sit in code, where anyone can inspect, share and test it. Agents can then test, evaluate, copy and improve it because the rules are no longer locked in a UI, a person or a tool config, and agents are not good at using tool configurations. [00:55, 01:36] [dvSdi86fa9A; Position, line 16]
-- claim (explanation): Jai Toor says: The problem is that GTM logic is usually trapped across many data tools and workflows: a Clay table or workflow, a script, n8n, an LLM prompt, a CRM rule or someone's head. Asked whether it can be reused for inbound or outbound, the usual answer is maybe, and asked what changed since the last campaign, someone must reverse engineer the logs. [02:12] [dvSdi86fa9A; Problem: logic spread across tools, line 39]
-- claim (explanation): Jai Toor says: Logic spread across tools holds up for ad hoc testing but fails when making systems production-ready and repeatable on real accounts, prospects, data and routing. Production GTM systems need reliability, review and constant monitoring, which is hard when data sits in every system. [02:12, 02:41] [dvSdi86fa9A; Problem: logic spread across tools, line 43]
-- claim (explanation): Jai Toor says: Qualitative ICP rules can now become context, and the systems around that context can be code. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 53]
-- claim (explanation): Jai Toor says: Agent-run GTM logic in code now runs across the whole funnel. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 55]
-- claim (advice): Jai Toor says: Define what good looks like first, then work back to what was built by hand before. [03:40] [dvSdi86fa9A; Problem: logic spread across tools, line 56]
-- claim (opinion): Jai Toor says: Before, the GTM system lived in the workflow UI; with everything in code, the table, prompt or workflow is no longer the part worth owning. [04:06] [dvSdi86fa9A; Problem: logic spread across tools, line 57]
-- claim (explanation): Jai Toor says: GTM is shifting from one-off workflows to full systems with shared infrastructure, definitions and reusable code. [09:41, 10:10] [dvSdi86fa9A; Why it changes now, line 128]
-- claim (prediction): Jai Toor says: GTM is now moving to a more standard approach, with parallels to Terraform in DevOps and dbt in data engineering, which gave a common language for solvable but hard-to-port, custom-built work across companies and teams. [10:10] [dvSdi86fa9A; Why it changes now, line 129]
-- claim (advice): Jai Toor says: Once GTM work is in code, focus on defining good and let the system keep improving. [11:05] [dvSdi86fa9A; Why it changes now, line 139]
-- claim (explanation): Jai Toor says: Logic once gathered from outbound tools, CRMs and data providers becomes explainable, observable infrastructure. [11:05, 11:35] [dvSdi86fa9A; Why it changes now, line 140]
-- claim (opinion): Jai Toor says: All of the GTM logic can be expressed in code. [11:35] [dvSdi86fa9A; Why it changes now, line 141]
-- claim (opinion): Jai Toor says: Judgment can become rules, examples, constraints, evaluations and review gates, and the value lies in turning it into rules and checks because that allows testable systems. [11:55, 12:06] [dvSdi86fa9A; Why it changes now, line 144]
-- claim (result): Taylor Haren says: Their own lead system processes 272,000 leads per second, given as 1 million in five seconds, though that figure works out to under 4 seconds per million, so the five seconds is rounded up [00:00, 00:29, 06:09] [Vo9VUnzYqpw; Position, line 15]
-- tool: His team is moving lead data from Postgres to Convex, the planned replacement for Postgres in their stack, for better real-time handling [04:52] [Vo9VUnzYqpw; Plans in progress (his), line 22]
-- tool: GitHub is their cloud store for code, kept organised and backed up [02:58] [Vo9VUnzYqpw; Stack, line 55]
-- tool: Railway runs the workers that process their code and leads [02:58, 03:24] [Vo9VUnzYqpw; Stack, line 56]
-- tool: Postgres on Railway holds every lead, validation result and enrichment [04:23, 04:52] [Vo9VUnzYqpw; Stack, line 57]
-- tool: Vercel hosts their dashboards and visual interfaces and syncs with GitHub so new code can be previewed [05:40] [Vo9VUnzYqpw; Stack, line 59]
-- tool: WorkOS provides login protection on their internal tools [15:57] [Vo9VUnzYqpw; Stack, line 60]
-- claim (method): Taylor Haren says: Workers are like little robots processing leads around the clock, and about 50 workers run at the same time in their lead system [03:54] [Vo9VUnzYqpw; Stack, line 62]
-- tool: An older n8n instance on Railway processed about 12 million items an hour [03:24, 03:54] [Vo9VUnzYqpw; Stack, line 66]
-- claim (opinion): Taylor Haren says: Convex is not for everything, and Outfound will use a custom Postgres database [04:52, 05:15] [Vo9VUnzYqpw; Stack, line 67]
-- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The GTM engineering system starts from a data foundation. [00:01:27] [DoPx2vGYkoA; Step 1: data, line 50]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The speaker praises the Forge stack and says its parts work together: Salesforge for sending and sequences, LeadsForge for prospect data, and MailForge and InfraForge used for the emails. [00:08:21] Sells: Forge stack (own-offer). [DoPx2vGYkoA; Side topics, line 120]
-- tool: Use Miro for mapping and planning: plan the whole system first to avoid rebuilding, and find the easiest ROI. [01:02:45, 01:03:15, 01:03:38] [JV1rc3lbUZ4; Top tools besides Clay, line 282]
-- tool: Open a Supabase account for data storage. Supabase lets you store any number of tables and rows. [00:53] [CdHBkAhQHNc; Step 1: setup, line 24]
-- example: The plan lists the files to be created, including skills and Python scripts, and covers the intro, lead sourcing and copy. It has two sides, a selling side and a buying side, including energy providers with spare capacity, and names where to find each side, with sources and usable skills. [02:55, 03:23, 04:16, 04:44] [CdHBkAhQHNc; Step 2: campaign plan, line 59]
-- example: The build has Python scripts to scrape energy demand and energy supply, and scripts to run the demand campaign and the supply campaign. [05:08] [CdHBkAhQHNc; Step 3: what was built, line 72]
-- example: Supabase tables were created for both demand and supply, with fields for company domain, contact enrichment, email copy, pain points, competitors and supply. [06:18, 06:28] [CdHBkAhQHNc; Step 3: what was built, line 85]
-- claim (result): Remo Duzkale says: The end-to-end build took about four hours. [16:20] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Result, line 185]
-- claim (prediction): Remo Duzkale says: The system is now good to run for the rest of the year. [16:20] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Result, line 186]
-- claim (explanation): Patrick Spychalski says: Every GTM system shares one shape: source data (CRM records, inbound leads or outbound lists from providers such as ZoomInfo); enrich the seed data, for example on web form submitters; orchestrate it so it can go to an output such as a Slack message or email; and reason, where an LLM infers things about the company from the combined data. [11:39, 12:00, 12:27] [3jIhI-joTMc; Shape shared by every system, line 71]
-- claim (explanation): Patrick Spychalski says: The reasoning layer is the only part of GTM systems that changed drastically, and it made them much more scalable and effective. [11:39, 12:27, 12:56] [3jIhI-joTMc; Shape shared by every system, line 75]
-- claim (advice): Patrick Spychalski says: Fully automated outbound does not work for everyone. It fits low contract value with a large prospect pool, where manual writing returns poorly and testing does little damage (such clients have had a lot of success), or proven message-market fit where SDR intervention is no longer needed. [41:40, 42:09, 42:38, 43:04] [3jIhI-joTMc; 5. Fully automated outbound, line 249]
-- claim (method): Patrick Spychalski says: The fully automated outbound stack is list building, then Clay for enrichment and workflow, then a template. [43:04] [3jIhI-joTMc; 5. Fully automated outbound, line 253]
-- claim (method): Patrick Spychalski says: Human-in-the-loop outbound (GTM copilots) uses the same sourcing, enrichment and research as automated outbound, but a person audits or edits; usually an SDR or BDR edits the drafted message and sends it. [47:52, 48:15, 49:05] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 289]
-- claim (advice): Patrick Spychalski says: For cautious clients, AI can only prepare research while the rep writes from scratch, which also works well. [49:05, 49:31] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 296]
-- claim (product): Auré and an unnamed Cargo host says: Cargo built many infrastructure primitives for the AI-driven GTM track in the last few weeks. [04:28] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 18]
-- claim (opinion): Auré and an unnamed Cargo host says: Today's GTM stack works very unlike a real software engineering stack. [06:25] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 19]
-- claim (explanation): Auré and an unnamed Cargo host says: The gap in today's coding agents for GTM is a runtime. The fix is to move from imperative, stateless CLI or MCP calls to a declarative system written in files. [11:38, 12:08, 12:33, 13:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 20]
-- claim (advice): Auré and an unnamed Cargo host says: Borrow the long-standing software practice of a file system that agents can read. The agent then works from written files instead of re-pulling data from many systems, and can try to work out what to do next. [07:23, 07:53, 08:19, 08:48] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 47]
-- claim (advice): Auré and an unnamed Cargo host says: Put workflows (including outbound and inbound ones), the commands you want to run, and context (including ICP, personas and customers) into the agent-readable file system. [07:53, 08:19] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 48]
-- claim (explanation): Auré and an unnamed Cargo host says: Asked whether imperative means describing the engine in English and declarative means handing a machine a program to compile and send to Cargo, Auré likens imperative to a talk with no recording, forgotten by the next meeting. Declarative keeps everything clearly written in a GitHub repo, so the session no longer matters. [14:21, 14:54, 15:54] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 53]
-- claim (advice): Auré and an unnamed Cargo host says: GTM belongs in git: every change has a name, and you get diffs, history, what was merged and who deployed what. [16:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 57]
-- claim (method): Auré and an unnamed Cargo host says: The GTM repo has these folders: Plan (company-level initiatives); Context (company facts such as ICP and personas, filled automatically by agents); Cadences (audit trail of changes and the reasoning behind them over the weeks); Infrastructure (all workflows, outbound sequences and Cargo setup as code); Evals (checks that agents work properly); and Initiatives (shown, not explained). [16:57, 17:25, 17:52, 21:23, 21:53] Sells: Cargo (own-offer). [b5cY2WkqlXs; Repo structure, line 78]
-- claim (product): Auré and an unnamed Cargo host says: Asked whether this replaces or merges with an existing GTM repo: you can download the repo and start fresh, or pull in what is already in your Cargo workspace. [17:52, 18:18] Sells: Cargo (own-offer). [b5cY2WkqlXs; Repo structure, line 85]
-- tool: Cargo setup: install the CLI with npm (package heard as "cargo.ai/CLI", name not checked), run the setup command (heard as "cargo.ai", name not checked), sign in through the browser and go to your workspace. Create a project (demo name "demo 09032026"), pick a use case or blank (blank in the demo), install everything including Cargo's skills, enter your company domain so the agent researches the company and starts filling context (the demo surfaced GTM engineers in B2B companies), and connect the GitHub repo to Cargo. [18:53, 19:23, 20:12, 20:50, 22:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; Setup steps, line 89]
-- tool: Cargo has five cookbooks today and plans to add more. Install one into the repo, open Claude Code and tell it what was installed; it then uses the skills to adapt the cookbook to your workspace, which takes a while. [24:27, 24:53, 26:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Cookbooks, line 102]
-- claim (product): Auré and an unnamed Cargo host says: Installing the call capture cookbook defines the Cargo workspace as code, so the agent knows what exists and can change and deploy it. [24:53, 25:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 1. Call capture, line 109]
-
 ## AI and jobs
 
 Sources: 8
@@ -2684,6 +2744,47 @@ Items:
 - claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: Clay is building agents that could automate larger parts of the career it popularized. [22:39] [xJBMTwArrWg; Where it is heading, line 233]
 - claim (prediction): Narrator (AVRAGE), with inserted clips of other speakers says: The GTM engineer role will more likely change than disappear. Software engineers still exist alongside coding agents because someone decides what to build, how it connects and whether it works, and GTM engineering may likewise move from wiring tools to deciding which revenue systems should exist. [23:06, 23:24, 23:48] [xJBMTwArrWg; Where it is heading, line 234]
 
+## GTM tool spend
+
+Sources: 8
+Also called: AI subscription costs, inference costs
+
+Links:
+- link not explained: Build versus buy. [hpp8e7NZsDY]
+- link not explained: Web scraping tools. [Ouq5ayjDmmI]
+
+Items:
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
+- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
+- claim (result): Taylor Haren says: The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40] [Vo9VUnzYqpw; Position, line 16]
+- tool: Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 44]
+- tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
+- claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
+- claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
+- claim (advice): Alex Vacca says: Start on the Apify free plan, test the actors you need, and upgrade once something works. [00:12:52] [Ouq5ayjDmmI; Position, line 21]
+- claim (product): Alex Vacca says: Some Apify actors are free and some are paid; paid actors are billed either by Apify or by community developers. Some actors, mostly community-built ones, add their own charge per result or per run on top of Apify credits, so check before running. [00:01:28, 00:12:23, 00:12:52] [Ouq5ayjDmmI; How Apify works, line 28]
+- claim (product): Alex Vacca says: Apify runs on credits and each run uses some, depending on data volume and run length. A free plan gives a limited monthly credit amount, usually enough to test actors and run small jobs; paid plans give more credits and are needed for heavy scraping, and pricing scales with usage. [00:12:07, 00:12:23] [Ouq5ayjDmmI; Pricing, line 175]
+- claim (opinion): Alex Vacca says: An upside he names: the same Apify credits can test many different scrapers. [00:12:23] [Ouq5ayjDmmI; Pricing, line 180]
+- claim (product): Jayden Leilua says: Clay charges credits, waterfall enrichments and AI credits per row, and bills reach the thousands. Clay plans: Launch at $185 a month with 15K credits, Growth at $495 a month, and Custom. He adds OpenAI and model credits on top of Clay, while his Claude Code run cost $20. [00:29:05, 00:37:01] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 174]
+- claim (product): Jayden Leilua says: Claude plans are $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 176]
+- claim (product): Remo Duzkale says: Clay raised its prices the week before recording and users are angry. Using your own HTTP APIs in Clay now costs about $500 a month. [00:00, 00:28] [CdHBkAhQHNc; Position, line 11]
+- claim (opinion): Remo Duzkale says: Clay raised its prices on purpose, to push out people who use third-party APIs. [00:00] [CdHBkAhQHNc; Position, line 13]
+- claim (explanation): Crissy and Charlie says: Cutting subscriptions by vibe coding can just move the cost onto an employee, who costs more with taxes, benefits, management and keeping them happy. Hiring those people is good, but looking only at the subscription cost is the mistake. [06:04, 06:32] [vguSh8vN00Y; Cost of building your own tool, line 50]
+- claim (opinion): Crissy and Charlie says: Clay likely gives more control over cost and token use than heavy action loads in Claude Code, though she would need to see it in practice. [17:16] [vguSh8vN00Y; Which to use, line 108]
+- claim (result): Crissy and Charlie says: Some CS2 clients get much value from Clay while barely touching their yearly credits, and built the right way Clay can return much data basically free. People who find Clay costly may not have set it up efficiently. [25:42, 26:11] [vguSh8vN00Y; Risk and cost, line 143]
+- claim (explanation): Alex Lindahl and Everett (Clay) says: Running the workflows spends real Clay credits and actions, and building with Codex spends real OpenAI tokens. [02:31] [jZR8ctZu8RI; Basics: what runs where, line 30]
+- claim (method): Alex Lindahl and Everett (Clay) says: Codex states the Clay credit cost and you approve it. The demo ran on Clay's own workspace, shown with a 50 million credit balance. [24:45] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 6: connect real data, line 114]
+- claim (advice): Alex Lindahl and Everett (Clay) says: Check the selected model, since the coding tool opens with the last one used and may waste tokens. [27:29, 27:57] [jZR8ctZu8RI; Side topics, line 201]
+- claim (product): Matt Lucero says: Clay plans run from free to custom and data credits are the main billing unit; the Launch plan shown has 2,500. A change in roughly the last 12 months added action credits, so you can pay Clay for data or bring your own API keys and pay action credits for platform activity. He records on a legacy plan, so action limits do not bind him. [02:55, 09:43, 15:33] [jEkDgA8hPmo; Pricing, line 42]
+- claim (product): Matt Lucero says: Scraping people with Clay's native search used no data credits. [09:43] Sells: Clay (partner). [jEkDgA8hPmo; Pricing, line 47]
+- claim (method): Matt Lucero says: He uses GPT models with his own OpenAI API key instead of Clay's models to save cost: usage bills to OpenAI and not to Clay credits, and your own key lets you run hundreds of enrichments at once. He picked GPT 5.1 for this run. [15:03, 15:33] [jEkDgA8hPmo; Step 2: qualify with AI, line 109]
+- claim (result): Matt Lucero says: An AI qualification run is expected to cost under a cent to a couple of cents depending on the model, with cheap models costing fractions of a penny. The run shown would cost 1.1 Clay credits, and it cost about two cents. [15:03, 16:31, 19:14] [jEkDgA8hPmo; Step 2: qualify with AI, line 110]
+- claim (advice): Matt Lucero says: Set a max cost to cap spend on an AI run. [16:31] [jEkDgA8hPmo; Step 2: qualify with AI, line 116]
+
 ## Stakeholder mapping
 
 Sources: 8
@@ -2727,42 +2828,6 @@ Items:
 - claim (advice): Abhinav Goklani, Chris Bussing says: If AI sits with a separate committee, ask who is on it, and still ask this person for 15 minutes on their day-to-day work, so you have something solid to take higher. [30:33] [CFchTAjnMSQ; AI as a hook, line 151]
 - claim (advice): Abhinav Goklani, Chris Bussing says: "I'm not in charge" does not mean the person is not worth talking to: many are frustrated that leadership will not decide. Ask whether they took part in earlier evaluations; if so, they can tell you why it failed. [32:10, 32:39] [CFchTAjnMSQ; People who are not in charge, line 156]
 - claim (advice): Abhinav Goklani, Chris Bussing says: Solve user adoption too, because a project manager team that rejects the software will block the purchase. [51:01] [CFchTAjnMSQ; Speaking to CFOs and CEOs, line 231]
-
-## GTM tool spend
-
-Sources: 7
-Also called: AI subscription costs, inference costs
-
-Links:
-- link not explained: Build versus buy. [hpp8e7NZsDY]
-- link not explained: Web scraping tools. [Ouq5ayjDmmI]
-
-Items:
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
-- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
-- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
-- claim (result): Taylor Haren says: The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40] [Vo9VUnzYqpw; Position, line 16]
-- tool: Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 44]
-- tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
-- claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
-- claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
-- claim (advice): Alex Vacca says: Start on the Apify free plan, test the actors you need, and upgrade once something works. [00:12:52] [Ouq5ayjDmmI; Position, line 21]
-- claim (product): Alex Vacca says: Some Apify actors are free and some are paid; paid actors are billed either by Apify or by community developers. Some actors, mostly community-built ones, add their own charge per result or per run on top of Apify credits, so check before running. [00:01:28, 00:12:23, 00:12:52] [Ouq5ayjDmmI; How Apify works, line 28]
-- claim (product): Alex Vacca says: Apify runs on credits and each run uses some, depending on data volume and run length. A free plan gives a limited monthly credit amount, usually enough to test actors and run small jobs; paid plans give more credits and are needed for heavy scraping, and pricing scales with usage. [00:12:07, 00:12:23] [Ouq5ayjDmmI; Pricing, line 175]
-- claim (opinion): Alex Vacca says: An upside he names: the same Apify credits can test many different scrapers. [00:12:23] [Ouq5ayjDmmI; Pricing, line 180]
-- claim (product): Jayden Leilua says: Clay charges credits, waterfall enrichments and AI credits per row, and bills reach the thousands. Clay plans: Launch at $185 a month with 15K credits, Growth at $495 a month, and Custom. He adds OpenAI and model credits on top of Clay, while his Claude Code run cost $20. [00:29:05, 00:37:01] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 174]
-- claim (product): Jayden Leilua says: Claude plans are $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 176]
-- claim (product): Remo Duzkale says: Clay raised its prices the week before recording and users are angry. Using your own HTTP APIs in Clay now costs about $500 a month. [00:00, 00:28] [CdHBkAhQHNc; Position, line 11]
-- claim (opinion): Remo Duzkale says: Clay raised its prices on purpose, to push out people who use third-party APIs. [00:00] [CdHBkAhQHNc; Position, line 13]
-- claim (explanation): Crissy and Charlie says: Cutting subscriptions by vibe coding can just move the cost onto an employee, who costs more with taxes, benefits, management and keeping them happy. Hiring those people is good, but looking only at the subscription cost is the mistake. [06:04, 06:32] [vguSh8vN00Y; Cost of building your own tool, line 50]
-- claim (opinion): Crissy and Charlie says: Clay likely gives more control over cost and token use than heavy action loads in Claude Code, though she would need to see it in practice. [17:16] [vguSh8vN00Y; Which to use, line 108]
-- claim (result): Crissy and Charlie says: Some CS2 clients get much value from Clay while barely touching their yearly credits, and built the right way Clay can return much data basically free. People who find Clay costly may not have set it up efficiently. [25:42, 26:11] [vguSh8vN00Y; Risk and cost, line 143]
-- claim (explanation): Alex Lindahl and Everett (Clay) says: Running the workflows spends real Clay credits and actions, and building with Codex spends real OpenAI tokens. [02:31] [jZR8ctZu8RI; Basics: what runs where, line 30]
-- claim (method): Alex Lindahl and Everett (Clay) says: Codex states the Clay credit cost and you approve it. The demo ran on Clay's own workspace, shown with a 50 million credit balance. [24:45] Sells: Clay (own-offer). [jZR8ctZu8RI; Step 6: connect real data, line 114]
-- claim (advice): Alex Lindahl and Everett (Clay) says: Check the selected model, since the coding tool opens with the last one used and may waste tokens. [27:29, 27:57] [jZR8ctZu8RI; Side topics, line 201]
 
 ## Hiring and job search
 
@@ -4082,6 +4147,16 @@ Items:
 - claim (method): Hlib Storchak says: To set up the client reporting integrations, give Claude Code the API key, let it work out the rest (it reads API documentation in seconds and integrations are built by connecting API keys), then pick a dashboard format. [04:54, 05:21, 06:12] [i_c2163FBtU; Client reporting dashboard, line 55]
 - claim (method): Hlib Storchak says: Each client has a dashboard that pulls all campaigns and results from Salesforge, the sending tool, and gets a detailed report each Friday, for example at 2 pm CT, covering the past week's launched campaigns and results. He values this reporting layer because clients can easily see what is happening. [05:21, 05:46, 06:12] Sells: Salesforge (partner). [i_c2163FBtU; Client reporting dashboard, line 57]
 
+## Outbound channel fit
+
+Sources: 2
+Also called: who cold email fits
+
+- claim (advice): Nick Abraham says: The first criterion for cold email is a customer lifetime value above about $2,000 to $4,000. Below that, an outsourced agency rarely pays off. [06:50, 07:10] [WJhUygkLl_0; Who cold email fits, line 41]
+- claim (advice): Nick Abraham says: The company should be used to running an outbound sales process, because outbound leads are much harder to work than referrals. Founders who have never seen outbound sales tend to do worse with the service, unless they are outliers. [07:10, 07:31] [WJhUygkLl_0; Who cold email fits, line 42]
+- claim (advice): Nick Abraham says: Match expectations to the client's goals to check the agency is the right partner. Some clients only want a set volume of outbound activity and accept low conversion. [10:56, 11:22] [WJhUygkLl_0; Who cold email fits, line 45]
+- claim (method): Matt Lucero says: The 33 leads could be reached on LinkedIn, manually or with a sequencing tool, but he would still use more than one channel, or a large cold email campaign for bigger lists. For cold calls, pull phone numbers from the same table. [20:41, 21:10, 26:52] [jEkDgA8hPmo; Step 3: find work emails with a waterfall, line 134]
+
 ## Relationship selling
 
 Sources: 2
@@ -4391,15 +4466,6 @@ Also called: competitor objection, objection handling
 - claim (advice): Abhinav Goklani, Chris Bussing says: Against an incumbent contract, five years is a reason to shift elsewhere, one year is good and two or three is fairly far; knowing the contract end lets you time a low-key exploratory talk. [28:08, 28:40] [CFchTAjnMSQ; Objections, line 142]
 - claim (advice): Abhinav Goklani, Chris Bussing says: Ask questions that find a gap the current provider misses, and offer some education. [28:40] [CFchTAjnMSQ; Objections, line 144]
 
-## Outbound channel fit
-
-Sources: 1
-Also called: who cold email fits
-
-- claim (advice): Nick Abraham says: The first criterion for cold email is a customer lifetime value above about $2,000 to $4,000. Below that, an outsourced agency rarely pays off. [06:50, 07:10] [WJhUygkLl_0; Who cold email fits, line 41]
-- claim (advice): Nick Abraham says: The company should be used to running an outbound sales process, because outbound leads are much harder to work than referrals. Founders who have never seen outbound sales tend to do worse with the service, unless they are outliers. [07:10, 07:31] [WJhUygkLl_0; Who cold email fits, line 42]
-- claim (advice): Nick Abraham says: Match expectations to the client's goals to check the agency is the right partner. Some clients only want a set volume of outbound activity and accept low conversion. [10:56, 11:22] [WJhUygkLl_0; Who cold email fits, line 45]
-
 ## Outbound metrics
 
 Sources: 1
@@ -4649,6 +4715,7 @@ Items:
 - h8u840Wm-BI: The New Way of Cold Emailing in 2026, Austin Schneider. https://www.youtube.com/watch?v=h8u840Wm-BI
 - hpp8e7NZsDY: The Cold Outreach Blueprint That Prints Leads (1+ hours), Jayden Leilua. https://www.youtube.com/watch?v=hpp8e7NZsDY
 - i_c2163FBtU: I Built a GTM Operating System with Claude Code (Learn HOW), Hlib Storchak. https://www.youtube.com/watch?v=i_c2163FBtU
+- jEkDgA8hPmo: FREE Clay.com Crash Course For 2026, Matt Lucero. https://www.youtube.com/watch?v=jEkDgA8hPmo
 - jZR8ctZu8RI: Clay + Codex = Build Anything, Alex Lindahl and Everett (Clay). https://www.youtube.com/watch?v=jZR8ctZu8RI
 - ko1iHUuk3vA: You Can Now Use Clay INSIDE Claude (Full Demo), Hlib Storchak. https://www.youtube.com/watch?v=ko1iHUuk3vA
 - paF4J941uqg: GTM Engineering with Claude Code Crash Course, Cody Schneider. https://www.youtube.com/watch?v=paF4J941uqg
