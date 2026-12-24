@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 29
+Sources: 30
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -95,10 +95,12 @@ Also called: selling through videos
 - claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Is writing an introduction to P&L fluency course for Pavilion. [32:41] Sells: Pavilion (own-offer). [eIO90LOus90; Side topics, line 213]
 - claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: His thesis will also be in his Topline newsletter. [12:43] Sells: Topline newsletter (own-offer). [eIO90LOus90; Side topics, line 214]
 - claim (product): Sam Jacobs, Asad Zaman, AJ Bruno says: Mentions QuotaPath's coming AI product. [25:58] Sells: QuotaPath (own-offer). [eIO90LOus90; Side topics, line 215]
+- example: CS2 has an earlier podcast video on its AI pipeline analysis. [36:02] Sells: CS2 (own-offer). [vguSh8vN00Y; Side topics, line 220]
+- claim (unknown): Crissy and Charlie says: Seller interest: the channel is CS2's own, and the hosts cite CS2's client work, maturity framework and videos. [14:54, 36:02] Sells: CS2 (own-offer). [vguSh8vN00Y; Side topics, line 221]
 
 ## Speaker background
 
-Sources: 26
+Sources: 27
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -222,6 +224,8 @@ Also called: guest background, who is speaking
 - claim (unknown): Sam Jacobs, Asad Zaman, AJ Bruno says: The show is heading into year four. [47:57] [eIO90LOus90; Side topics, line 222]
 - claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Acquired and Founders took about nine years each to take off (name not checked). [48:23] [eIO90LOus90; Side topics, line 223]
 - example: Sam read one book over the break instead of 15: Slough House by Mick Herron, from the series behind Slow Horses. [01:26, 01:50] [eIO90LOus90; Side topics, line 219]
+- claim (opinion): Crissy and Charlie says: She will attend the San Francisco event of Winning by Design, which she calls a great agency, the following week, and they hope to go to Demand and Expand (name not checked) the week after. [00:00, 00:26, 01:20] [vguSh8vN00Y; Side topics, line 216]
+- claim (product): Crissy and Charlie says: A discount code is mentioned for CMOs or CROs in San Francisco (event not clear). [01:49] Sells: San Francisco event with discount code (event not clear) (partner). [vguSh8vN00Y; Side topics, line 218]
 
 ## AI assistants in outbound
 
@@ -732,7 +736,7 @@ Items:
 
 ## Data enrichment
 
-Sources: 18
+Sources: 19
 Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers
 
 Links:
@@ -830,6 +834,12 @@ Items:
 - tool: Use a Clay or Deepline waterfall, or both together, to enrich inbound form leads. [51:52, 52:17] [3jIhI-joTMc; 7. Inbound forms and routing, line 306]
 - claim (advice): Patrick Spychalski says: For fields like funding rounds, enrich first, then compare with the CRM value. [01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 387]
 - tool: Deepline is an MCP that aggregates data providers for Claude workflows, with great coverage and waterfalls. [01:12:04] [3jIhI-joTMc; Other tools, line 417]
+- claim (advice): Crissy and Charlie says: Claude Code is very good for a one-off hunt for a specialist data point across all accounts, such as web research, tools used or job descriptions. [14:01, 14:29] [vguSh8vN00Y; Which to use, line 94]
+- claim (advice): Crissy and Charlie says: For building a proprietary data set with some core enrichment and then pushing the account list in, either Clay or Claude Code works, and Claude Code may be quicker without complex Clay tables. [14:29, 14:54, 15:21] [vguSh8vN00Y; Which to use, line 95]
+- claim (product): Crissy and Charlie says: Clay makes data types and sources easier to understand and access for GTM use cases. [17:37] [vguSh8vN00Y; Which to use, line 109]
+- claim (explanation): Crissy and Charlie says: Easy enrichment means fields such as industry and job title, while richer enrichment structures unstructured web data to find data points no database has yet. [18:37, 19:06] [vguSh8vN00Y; Enrichment and agents, line 116]
+- claim (advice): Crissy and Charlie says: Core enrichment, even complex agent-based research on unstructured data, should run the same way each time, so level three is enough; the freedom of a level four agent, which can decide to do things differently, might suit the edges, not the chosen core data points. A client example, finding job descriptions showing a change in how legal contracts are handled and pushing that to Salesforce, has little agency, and he questions whether it needs Claude Code at all. [19:06, 19:34, 20:02] [vguSh8vN00Y; Enrichment and agents, line 118]
+- claim (advice): Crissy and Charlie says: Plain contact finding and CRM refresh needs no AI or tokens, only enrichment vendors; in a client example a Clay process finds and refreshes CRM contacts for new accounts and accounts that meet thresholds. AI is needed to structure unstructured data such as job descriptions. [21:56, 22:27, 24:14] [vguSh8vN00Y; Enrichment and agents, line 127]
 
 ## Email sequencers
 
@@ -1085,62 +1095,9 @@ Items:
 - claim (explanation): Aaron Shepherd says: A few years ago, hand-researched prospects, relevant first lines and tailored pitches were hard to do at scale, so the few who did it well stood out. AI tools have made mass personalisation available to nearly everyone, so it is now the baseline and no longer an edge, yet most senders have not noticed and keep reusing templates that do not work. [00:26, 00:43, 01:12] [BUG4J-NFA9A; Why personalisation stopped working, line 21]
 - claim (opinion): Aaron Shepherd says: The harder an email tries to look human and personal, the more it reads as an outbound campaign. People who get dozens of these a week ignore them faster than ever. [00:43] [BUG4J-NFA9A; Why personalisation stopped working, line 24]
 
-## Cold email results
-
-Sources: 14
-Also called: cold email benchmarks, meeting booked rate, Outbound results
-
-Links:
-- is shaped by: Account scoring. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
-- link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
-- link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
-- link not explained: GTM engineering. [DoPx2vGYkoA]
-- is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
-- link not explained: Is cold email dead. [hpp8e7NZsDY]
-- is shaped by: List building. He claims a lookalike list is far more relevant than a filtered one, and relevance is what gets replies. [BUG4J-NFA9A; Method, line 107]
-- is shaped by: Market segmentation. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
-- is shaped by: Market segmentation. He says an email that is not specific gets no replies, so campaigns should run on segments. [J04_XStLzP0; Strategy before scraping, line 41]
-- is shaped by: Offer creation. A good email and video still fail if the offer is not unique, because there is no reason to reply. [BUG4J-NFA9A; The problem, line 64]
-- shapes: Offer testing. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
-- shapes: Offer testing. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
-- link not explained: Offer testing. [t2G1N1pS_dY]
-- is shaped by: Reply handling. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
-- is shaped by: Reply handling. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
-
-Items:
-- example: Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 12]
-- example: Of those calls, about 55 showed up. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 13]
-- example: About 11 proposals went out that week. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 14]
-- claim (opinion): Jayden Leilua says: He says parts of the results dashboard, which he built with Claude, are not accurate. [15:46] [xmaYkKmE0aM; Position and results, line 15]
-- claim (prediction): Jayden Leilua says: His projection: a 10 percent close rate on 62 calls is five to six deals, stated as per month. [16:10] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 16]
-- claim (result): Jayden Leilua says: Credential: over 2 million emails sent and thousands of sales calls booked. [00:40] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 13]
-- claim (result): Jayden Leilua says: Credential: over a million cold emails sent; later in the video he says millions. [00:00, 11:39] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Position, line 12]
-- claim (prediction): Christian Bonnier, Daniel says: Christian says the campaign could bring Daniel up to a quarter million dollars in sales by year end, and that this outcome depends on Daniel keeping up with his inboxes and closing deals [00:25, 00:27, 00:29, 00:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 13]
-- claim (prediction): Christian Bonnier, Daniel says: Christian bases his projection on a single ListKit bundle campaign: 1,000 sends a day over 22 sending days a month, reaching 10,000 people a month, about 220 replies and 11 positive replies a month, 11 qualified leads a month, which he calls a very conservative figure, meetings with 4 of the 11 and 1 client closed a month. He puts one of Daniel's clients at $3,000 to $5,000 a month, assumes a client stays 6 months, and projects about $18,000 a month in lifetime value signed and over $100,000 to $200,000 a year in retainers from one campaign [00:58, 01:02, 01:04, 01:06, 01:09, 01:11, 01:13, 01:15, 01:17, 01:19, 01:22, 01:23, 01:25, 01:27, 01:29, 01:32, 01:33, 01:35] Sells: ListKit (own-offer). [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 28]
-- claim (unknown): Christian Bonnier, Daniel says: Condenser's check: 1,000 sends a day for 22 days is 22,000 sends, and Christian does not say how that becomes 10,000 people; the $18,000 lifetime value matches the low end of $3,000 a month for 6 months, and 12 times $18,000 is $216,000 [01:04, 01:11, 01:23, 01:29, 01:32] [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 41]
-- claim (result): Tom Bonagura (audience members ask questions) says: Meeting booked rate on assigned accounts went from 1% to over 6%, and is above 7% as of the talk. [01:09, 01:13, 01:15, 01:17] [xcmKswWJSY0; Position, line 17]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: He also credits his reps for the rise in meeting booked rate. [01:22, 01:23] [xcmKswWJSY0; Position, line 19]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the gain from 1% to 6% came from enrichment or from tuning copy and sequences. [07:47, 07:50, 07:54] [xcmKswWJSY0; Questions, line 107]
-- claim (explanation): Tom Bonagura (audience members ask questions) says: Team and list size stayed the same during the rise in meeting booked rate, and copy has not changed once since the rise from 1% to 6%. [08:02, 08:04, 08:06, 08:08, 08:10] [xcmKswWJSY0; Questions, line 108]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot launched on Tuesday August 11 and by Wednesday had fixed everything, which Eric says doubled the customer's reply rate [00:30:42, 00:31:01, 00:31:03] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 139]
-- claim (result): Austin Schneider says: Top Instantly users get 5 to 10 percent reply rates with this system, against 1 to 5 percent for most senders, and they book hundreds of demos for their business or agency. [00:00] Sells: Instantly (own-offer). [h8u840Wm-BI; Position, line 12]
-- claim (result): Austin Schneider says: Cold email reply rates fell 1 percent from 2023 to 2024, and the current average cold email reply rate is 1 to 5 percent. [00:58] [h8u840Wm-BI; Why the old way stopped working, line 27]
-- claim (result): Hlib Storchak says: His team builds and runs outbound systems for B2B companies and claims to book over 1,500 sales calls a month using Clay, cold email, cold calling and LinkedIn. [description] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; Side topics, line 158]
-- example: RB2B reached $4 million annual recurring revenue in four months, 42% from his agency's cold email [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 162]
-- example: His agency generated $4.3 million annual pipeline for Fyxer AI [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 163]
-- example: Covering Fyxer AI's whole market every 60 days would have meant $32.2 million recurring, counted as signups to paid [16:26, 16:55] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 164]
-- example: Directive Consulting books 15 to 20 meetings a day through cold email [16:55] [Vo9VUnzYqpw; Side topics, line 165]
-- example: He points to another video on the Fyxer AI setup sending 8.8 million emails a month [16:55, 17:24] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 166]
-- claim (result): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Salesforge's own 5-person team books over 500 meetings a month, also described as over 500 demos a month, with this setup. Figures are the speaker's, not checked. [00:04:55, 00:10:12] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Position, line 15]
-- claim (result): Jayden Leilua says: He says this exact system runs daily and brings him hundreds of meetings. [01:19:22] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 19]
-- claim (result): Eric Nowoslawski says: Eric Nowoslawski's team has over 50 customers, and he reports giving 200 to 300 positive responses a day across them. [00:00] [qw0xdTtzK1w; Results he reports, line 31]
-- claim (result): Eric Nowoslawski says: An enterprise customer that was fully willing to try the idea, after being presented the strategy, saw reply rates double with the team writing no emails and uploading no leads by hand. [00:00, 01:27] [qw0xdTtzK1w; Results he reports, line 33]
-- claim (result): Eric Nowoslawski says: From April 6 to 17, with figures pulled through the Smartlead API, automatic campaigns got 20.71 replies per 1,000 against 10.71 (about 1%) for other campaigns. The automatic ones held their pace into the second week, so he does not see it as a fluke. [00:29, 00:58] [qw0xdTtzK1w; Results he reports, line 36]
-- claim (result): Aaron Shepherd says: He claims over 3,000 calls booked for clients in the past year and over 45 million in pipeline revenue for clients (currency not stated). [00:00, 03:39] Sells: GrowthFlare done-for-you cold email (own-offer). [BUG4J-NFA9A; Position, line 13]
-
 ## Buying signals
 
-Sources: 13
+Sources: 14
 Also called: intent signals
 
 Links:
@@ -1149,6 +1106,7 @@ Links:
 - shapes: Account scoring. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
 - shapes: Account scoring. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
 - shapes: Account scoring. A strong cluster of signals can lift an account into a higher tier of outreach. [3jIhI-joTMc; 2. Account scoring, line 125]
+- is set against: Account scoring. Charlie says to rethink outbound with AI and signals instead of refining scoring and MQLs. [vguSh8vN00Y; Three audience groups (Charlie), line 194]
 - is part of: Ideal customer profile. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
 - shapes: List building. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
 - shapes: List building. The lead categories let you reach warm leads first instead of fully cold contacts. [DoPx2vGYkoA; Step 1: data, line 61]
@@ -1207,6 +1165,77 @@ Items:
 - tool: PredictLeads builds lists of companies and scans a list of companies or contacts for news events and job openings. [00:59, 02:08] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 38]
 - claim (product): Tim Yakubson says: Technologies a company uses are typically drawn from job descriptions; for example, a sales rep job ad will probably name the CRM, such as Salesforce or HubSpot. [02:08, 02:30] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 43]
 - claim (product): Tim Yakubson says: PredictLeads job data comes from each company's own careers page, while he says recruiters and most people probably only check Indeed, Glassdoor and LinkedIn Jobs. [07:02] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 5: run a search, line 74]
+- claim (explanation): Crissy and Charlie says: AI changes what can be extracted from signals to tell whether someone is in market, making it possible to prioritise likely in-market accounts, which was very hard before. With that system running, you can be more confident turning off scored MQLs. [29:57, 32:19] [vguSh8vN00Y; Timing and signals, line 162]
+- claim (explanation): Crissy and Charlie says: Outbound has always been about timing, which comes from signals showing someone is open to a conversation or explicitly in need. Someone shopping for a computer mouse will likely click even a very poor email offering one, while someone who does not need a mouse ignores even the best email and offer. [29:57, 30:28, 30:57] [vguSh8vN00Y; Timing and signals, line 163]
+- claim (advice): Crissy and Charlie says: Job descriptions for open roles are a rich signal, and some clients have seen them call for buying their product. A transformation initiative and plans to bring AI into the function your product serves are also signals. [30:57, 31:21] [vguSh8vN00Y; Timing and signals, line 167]
+- claim (advice): Crissy and Charlie says: Funding alone is not a great signal, but with AI you can extract why they raised and what they plan to spend on, then check it is relevant to you. [31:50] [vguSh8vN00Y; Timing and signals, line 170]
+- claim (opinion): Crissy and Charlie says: Meaningful outbound should probably convert far better than about 0.1 (unit not stated). [33:33] [vguSh8vN00Y; Timing and signals, line 174]
+- claim (advice): Crissy and Charlie says: A signal should be strong enough to show there is a project and give context for why you are reaching out. A website visit is weak, like a content download, and may not even identify the person; a generic signal does not justify the effort of effective outbound. [34:03, 34:34, 35:04] [vguSh8vN00Y; Timing and signals, line 175]
+- claim (advice): Crissy and Charlie says: Strong influence is another case where a signal qualifies. [34:34] [vguSh8vN00Y; Timing and signals, line 177]
+- claim (advice): Crissy and Charlie says: Activity from a targeted account that shows it is a priority can be strong enough; then getting in front of the person on your site and making the visit good is worthwhile. [34:34] [vguSh8vN00Y; Timing and signals, line 178]
+- claim (advice): Crissy and Charlie says: For a generic signal from someone who already knows you, try to convert them and keep marketing to them. [35:32] [vguSh8vN00Y; Timing and signals, line 182]
+- claim (advice): Crissy and Charlie says: Focus outbound on people who do not know you and are showing signals. Reaching unaware accounts grows the pool who may come to you when they have a need, especially for lesser-known brands. [33:05, 33:33] [vguSh8vN00Y; Three audience groups (Charlie), line 190]
+- claim (advice): Crissy and Charlie says: Step one from signal to action: find a signal that gives a meaningful reason to reach out. [37:03] [vguSh8vN00Y; From signal to action (Charlie), line 197]
+- claim (advice): Crissy and Charlie says: Step two from signal to action: extract the extra data from the signal. [37:03] [vguSh8vN00Y; From signal to action (Charlie), line 198]
+- claim (advice): Crissy and Charlie says: Step three from signal to action: prioritise the account. [37:03] [vguSh8vN00Y; From signal to action (Charlie), line 199]
+- claim (advice): Crissy and Charlie says: Step four from signal to action: get it to the sales rep in a usable way, not as an alert they will ignore. [37:03] [vguSh8vN00Y; From signal to action (Charlie), line 200]
+- claim (advice): Crissy and Charlie says: Step five from signal to action: help the rep write the copy. [37:31] [vguSh8vN00Y; From signal to action (Charlie), line 201]
+- claim (advice): Crissy and Charlie says: Step six: keep automating more of the path from signal to action so it carries all the way through. [37:31] [vguSh8vN00Y; From signal to action (Charlie), line 202]
+- claim (explanation): Crissy and Charlie says: Signal programmes fail when companies treat signals as a box to tick: the signal is dull, no extra data is extracted, and sales only gets an alert and has to do all the work. [37:03, 37:31] [vguSh8vN00Y; Why signal programmes fail, line 205]
+- claim (opinion): Crissy and Charlie says: Done properly, signal work does succeed, and at minimum you reach people you would not have talked to before. The aim is to save rep time for signal work. [38:01] [vguSh8vN00Y; Why signal programmes fail, line 209]
+
+## Cold email results
+
+Sources: 14
+Also called: cold email benchmarks, meeting booked rate, Outbound results
+
+Links:
+- is shaped by: Account scoring. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
+- link not explained: Cold email versus cold calling and ads. [xmaYkKmE0aM]
+- link not explained: Cold email versus cold calling and ads. [xLgUmmygR2I]
+- link not explained: GTM engineering. [DoPx2vGYkoA]
+- is used as proof for: Is cold email dead. He uses the week's booked calls as proof that cold email is not dead. [xmaYkKmE0aM; Position and results, line 12]
+- link not explained: Is cold email dead. [hpp8e7NZsDY]
+- is shaped by: List building. He claims a lookalike list is far more relevant than a filtered one, and relevance is what gets replies. [BUG4J-NFA9A; Method, line 107]
+- is shaped by: Market segmentation. He says small campaigns get far higher reply rates than large ones. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 78]
+- is shaped by: Market segmentation. He says an email that is not specific gets no replies, so campaigns should run on segments. [J04_XStLzP0; Strategy before scraping, line 41]
+- is shaped by: Offer creation. A good email and video still fail if the offer is not unique, because there is no reason to reply. [BUG4J-NFA9A; The problem, line 64]
+- shapes: Offer testing. The reply rate decides which offers go to the next round. [xmaYkKmE0aM; Step 3: offer, line 65]
+- shapes: Offer testing. The offer that performs better stays and meets the next one. [xLgUmmygR2I; Step 4: offer, line 61]
+- link not explained: Offer testing. [t2G1N1pS_dY]
+- is shaped by: Reply handling. He says a fast reply raises the share of calls booked. [xmaYkKmE0aM; Step 5: replies, line 85]
+- is shaped by: Reply handling. Christian says the projected sales depend on Daniel keeping up with his inboxes and closing deals. [N_HAfuyMlpM; Position, line 14]
+
+Items:
+- example: Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 12]
+- example: Of those calls, about 55 showed up. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 13]
+- example: About 11 proposals went out that week. [15:50] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 14]
+- claim (opinion): Jayden Leilua says: He says parts of the results dashboard, which he built with Claude, are not accurate. [15:46] [xmaYkKmE0aM; Position and results, line 15]
+- claim (prediction): Jayden Leilua says: His projection: a 10 percent close rate on 62 calls is five to six deals, stated as per month. [16:10] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Position and results, line 16]
+- claim (result): Jayden Leilua says: Credential: over 2 million emails sent and thousands of sales calls booked. [00:40] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 13]
+- claim (result): Jayden Leilua says: Credential: over a million cold emails sent; later in the video he says millions. [00:00, 11:39] Sells: His cold email service (own-offer). [t2G1N1pS_dY; Position, line 12]
+- claim (prediction): Christian Bonnier, Daniel says: Christian says the campaign could bring Daniel up to a quarter million dollars in sales by year end, and that this outcome depends on Daniel keeping up with his inboxes and closing deals [00:25, 00:27, 00:29, 00:31] Sells: ListKit (own-offer). [N_HAfuyMlpM; Position, line 13]
+- claim (prediction): Christian Bonnier, Daniel says: Christian bases his projection on a single ListKit bundle campaign: 1,000 sends a day over 22 sending days a month, reaching 10,000 people a month, about 220 replies and 11 positive replies a month, 11 qualified leads a month, which he calls a very conservative figure, meetings with 4 of the 11 and 1 client closed a month. He puts one of Daniel's clients at $3,000 to $5,000 a month, assumes a client stays 6 months, and projects about $18,000 a month in lifetime value signed and over $100,000 to $200,000 a year in retainers from one campaign [00:58, 01:02, 01:04, 01:06, 01:09, 01:11, 01:13, 01:15, 01:17, 01:19, 01:22, 01:23, 01:25, 01:27, 01:29, 01:32, 01:33, 01:35] Sells: ListKit (own-offer). [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 28]
+- claim (unknown): Christian Bonnier, Daniel says: Condenser's check: 1,000 sends a day for 22 days is 22,000 sends, and Christian does not say how that becomes 10,000 people; the $18,000 lifetime value matches the low end of $3,000 a month for 6 months, and 12 times $18,000 is $216,000 [01:04, 01:11, 01:23, 01:29, 01:32] [N_HAfuyMlpM; Numbers Christian gives for one campaign, line 41]
+- claim (result): Tom Bonagura (audience members ask questions) says: Meeting booked rate on assigned accounts went from 1% to over 6%, and is above 7% as of the talk. [01:09, 01:13, 01:15, 01:17] [xcmKswWJSY0; Position, line 17]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: He also credits his reps for the rise in meeting booked rate. [01:22, 01:23] [xcmKswWJSY0; Position, line 19]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: An audience member asked whether the gain from 1% to 6% came from enrichment or from tuning copy and sequences. [07:47, 07:50, 07:54] [xcmKswWJSY0; Questions, line 107]
+- claim (explanation): Tom Bonagura (audience members ask questions) says: Team and list size stayed the same during the rise in meeting booked rate, and copy has not changed once since the rise from 1% to 6%. [08:02, 08:04, 08:06, 08:08, 08:10] [xcmKswWJSY0; Questions, line 108]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok Bot launched on Tuesday August 11 and by Wednesday had fixed everything, which Eric says doubled the customer's reply rate [00:30:42, 00:31:01, 00:31:03] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 139]
+- claim (result): Austin Schneider says: Top Instantly users get 5 to 10 percent reply rates with this system, against 1 to 5 percent for most senders, and they book hundreds of demos for their business or agency. [00:00] Sells: Instantly (own-offer). [h8u840Wm-BI; Position, line 12]
+- claim (result): Austin Schneider says: Cold email reply rates fell 1 percent from 2023 to 2024, and the current average cold email reply rate is 1 to 5 percent. [00:58] [h8u840Wm-BI; Why the old way stopped working, line 27]
+- claim (result): Hlib Storchak says: His team builds and runs outbound systems for B2B companies and claims to book over 1,500 sales calls a month using Clay, cold email, cold calling and LinkedIn. [description] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; Side topics, line 158]
+- example: RB2B reached $4 million annual recurring revenue in four months, 42% from his agency's cold email [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 162]
+- example: His agency generated $4.3 million annual pipeline for Fyxer AI [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 163]
+- example: Covering Fyxer AI's whole market every 60 days would have meant $32.2 million recurring, counted as signups to paid [16:26, 16:55] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 164]
+- example: Directive Consulting books 15 to 20 meetings a day through cold email [16:55] [Vo9VUnzYqpw; Side topics, line 165]
+- example: He points to another video on the Fyxer AI setup sending 8.8 million emails a month [16:55, 17:24] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 166]
+- claim (result): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Salesforge's own 5-person team books over 500 meetings a month, also described as over 500 demos a month, with this setup. Figures are the speaker's, not checked. [00:04:55, 00:10:12] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Position, line 15]
+- claim (result): Jayden Leilua says: He says this exact system runs daily and brings him hundreds of meetings. [01:19:22] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 19]
+- claim (result): Eric Nowoslawski says: Eric Nowoslawski's team has over 50 customers, and he reports giving 200 to 300 positive responses a day across them. [00:00] [qw0xdTtzK1w; Results he reports, line 31]
+- claim (result): Eric Nowoslawski says: An enterprise customer that was fully willing to try the idea, after being presented the strategy, saw reply rates double with the team writing no emails and uploading no leads by hand. [00:00, 01:27] [qw0xdTtzK1w; Results he reports, line 33]
+- claim (result): Eric Nowoslawski says: From April 6 to 17, with figures pulled through the Smartlead API, automatic campaigns got 20.71 replies per 1,000 against 10.71 (about 1%) for other campaigns. The automatic ones held their pace into the second week, so he does not see it as a fluke. [00:29, 00:58] [qw0xdTtzK1w; Results he reports, line 36]
+- claim (result): Aaron Shepherd says: He claims over 3,000 calls booked for clients in the past year and over 45 million in pipeline revenue for clients (currency not stated). [00:00, 03:39] Sells: GrowthFlare done-for-you cold email (own-offer). [BUG4J-NFA9A; Position, line 13]
 
 ## Sending infrastructure
 
@@ -1532,8 +1561,8 @@ Items:
 
 ## Account scoring
 
-Sources: 9
-Also called: account tiering, account triage, account qualification
+Sources: 10
+Also called: account tiering, account triage, account qualification, MQLs, lead scoring
 
 Links:
 - shapes: Account-based marketing. Tiering let Recurly put spend where the upside was largest without breaking a test budget. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 123]
@@ -1543,6 +1572,7 @@ Links:
 - is shaped by: Buying signals. The bot uses intent signals when it picks top accounts and contacts. [DtiKujg-gfc; Krista: GTM use cases, line 82]
 - is shaped by: Buying signals. The result of back testing signals is turned into a better outbound scoring or inbound qualification system. [dvSdi86fa9A; Actions, line 27]
 - is shaped by: Buying signals. A strong cluster of signals can lift an account into a higher tier of outreach. [3jIhI-joTMc; 2. Account scoring, line 125]
+- is set against: Buying signals. Charlie says to rethink outbound with AI and signals instead of refining scoring and MQLs. [vguSh8vN00Y; Three audience groups (Charlie), line 194]
 - link not explained: Closed-lost reactivation. [J4snZzT7HzY]
 - shapes: Cold email results. Asked where the rise from 1% to 6% came from, he says the scoring algorithm helped a lot. [xcmKswWJSY0; Questions, line 110]
 - is shaped by: Data enrichment. Data pulled by the provider plays is what the scoring play scores and tiers. [xcmKswWJSY0; The account states, line 69]
@@ -1582,6 +1612,67 @@ Items:
 - claim (advice): Patrick Spychalski says: Calibrate scoring with 10 to 20 sure-fit accounts and 10 to 20 sure non-fits (for enterprise SaaS, Google is a sure fit and an underwater welding firm a zero). Sure fits should always score 10 and non-fits 0; close every gap, using the agent to find it. [23:52, 24:20, 24:49] [3jIhI-joTMc; 2. Account scoring, line 136]
 - claim (advice): Patrick Spychalski says: The hard cases are the middle ones, such as telling a 1 from a 2 out of 10, so test uncertain accounts against your own guess. The system is good when the agent's reasoned answers consistently match or improve on your guesses. [24:49, 25:19] [3jIhI-joTMc; 2. Account scoring, line 139]
 - tool: The TAM building cookbook runs agents for account tiering, and the workspace shows a table of tiers and what counts as a good account. [29:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 2. TAM building, line 119]
+- claim (advice): Crissy and Charlie says: Stop sending scored-up MQLs to sales, send hand raisers, and run outbound on real buying signals. Calling a hand raiser an MQL is fine, as long as hand raisers are what gets sent. [32:19, 32:45, 38:56] [vguSh8vN00Y; Position, line 15]
+- claim (result): Crissy and Charlie says: Apart from hand raisers, scored MQLs often convert about the same as outbound unless the scoring is very strict. [27:38, 28:04] [vguSh8vN00Y; Position, line 16]
+- claim (method): Crissy and Charlie says: Matt on the CS2 team (name not checked) will analyse how many MQLs from this client were recycled and later converted as hand raisers. This tests whether people who become ready would reach out anyway if MQLs were turned off. [36:02, 36:32] [vguSh8vN00Y; Actions and next steps, line 19]
+- claim (prediction): Crissy and Charlie says: CS2 will probably then recommend that this client turn scored MQLs off and focus on true buying signals. [36:32, 37:03] [vguSh8vN00Y; Actions and next steps, line 21]
+- claim (explanation): Crissy and Charlie says: Many companies are working out how to harvest signals, send them to sales and prioritise accounts, while also scoring leads into MQLs and passing those to sales. [27:08, 27:38] [vguSh8vN00Y; The MQL problem, line 152]
+- claim (explanation): Crissy and Charlie says: Companies keep sending scored leads because they fear holding back someone who might be interested, which suggests low confidence in marketing's ability to keep inbound people engaged. [28:04, 28:30] [vguSh8vN00Y; The MQL problem, line 154]
+- claim (explanation): Crissy and Charlie says: Scored MQLs that rarely convert also compete with signal work for reps' time. [28:58] [vguSh8vN00Y; The MQL problem, line 156]
+- claim (opinion): Crissy and Charlie says: They have argued for about 10 years or more to send only hand raisers, but lacked an alternative as good as AI now allows. [29:27] [vguSh8vN00Y; The MQL problem, line 157]
+- example: One client's scoring was broken, with thousands of MQLs over six months to a year and basically no revenue from them. [36:02] [vguSh8vN00Y; The MQL problem, line 158]
+- claim (result): Crissy and Charlie says: This pattern of broken lead scoring shows up across CS2's work, though advice varies by client. [38:31] Sells: CS2 (own-offer). [vguSh8vN00Y; The MQL problem, line 159]
+- claim (advice): Crissy and Charlie says: Rethink outbound with AI instead of refining scoring and MQLs. [33:33] [vguSh8vN00Y; Three audience groups (Charlie), line 194]
+- claim (result): Crissy and Charlie says: In data CS2 has looked at, even some bad outbound converts as well as MQLs, so the bar to beat is low. [38:01] Sells: CS2 (own-offer). [vguSh8vN00Y; Why signal programmes fail, line 210]
+
+## Workflow automation
+
+Sources: 10
+Also called: workflows, tool integrations, Zapier
+
+Links:
+- is set against: AI assistants in outbound. He says automation tools are now useless because Claude can put the described need live. [pudUuhy5BgQ; Tech stack, line 48]
+- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
+- is part of: GTM engineering. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
+- is a tool for: GTM engineering. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
+- link not explained: LinkedIn outreach. [hpp8e7NZsDY]
+- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
+- is a tool for: Reply handling. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
+- includes: Web scraping tools. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+
+Items:
+- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
+- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
+- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
+- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
+- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
+- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
+- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
+- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
+- claim (advice): Alex Vacca says: Automation agencies can use any Apify actor as a step inside larger workflows. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+- claim (method): Alex Vacca says: His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 74]
+- claim (opinion): Michael Saruggia says: Layer 3 of the tech stack, automation, is workflow tools such as Make, n8n and Zapier. He claims Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20] [pudUuhy5BgQ; Tech stack, line 37]
+- example: Simple route without code: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16] [pudUuhy5BgQ; Coding, line 59]
+- claim (method): Jayden Leilua says: Aimfox integrates with Smartlead, Instantly, n8n workflows and Slack; they send replies to Slack and answer from there. [01:14:13] [hpp8e7NZsDY; Schedule and launch, line 399]
+- claim (method): Tim Yakubson says: Umar gets one or two daily requests for custom integrations where no native one exists. [00:11:30, 00:11:58] [JV1rc3lbUZ4; Day to day, line 69]
+- claim (method): Tim Yakubson says: Then automate collecting the data points the copy needs, on a schedule, with Clay or other tools. [00:15:41] [JV1rc3lbUZ4; Scope beyond outbound, line 86]
+- tool: Learn Postman to test APIs and webhooks without waiting for test or live data. n8n can also test a webhook with an HTTP POST call. [00:23:56, 00:24:26] [JV1rc3lbUZ4; Skills needed, line 114]
+- claim (advice): Tim Yakubson says: Learn HTTP APIs and webhooks, and connect email sequencers by API. [00:30:46] [JV1rc3lbUZ4; Programming, line 138]
+- claim (advice): Tim Yakubson says: Clay plus an automation tool (n8n, Make or Zapier) is a must today. [00:30:46] [JV1rc3lbUZ4; Programming, line 139]
+- tool: n8n (or Make, Zapier) is a top pick: n8n is more flexible but can be harder, and it always offers a way round a blocker. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 278]
+- tool: n8n or Make helps you think beyond Clay, which orchestrates the middle. [01:02:08, 01:02:16] [JV1rc3lbUZ4; Top tools besides Clay, line 281]
+- tool: n8n or Make is very important for automation. [01:06:44, 01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 290]
+- tool: Trigger.dev schedules and runs the automation. [05:33, 05:54] [CdHBkAhQHNc; Step 3: what was built, line 84]
+- example: The automated flow runs every day at 7 a.m.: check energy demand by scraping four sources, deduplicate, find each company's domain, enrich the company, find a contact, verify the contact, write the copy, store the record in Supabase and route it automatically to Instantly. The automation also checks that supply and demand fit. [05:54, 06:28, 06:57] [CdHBkAhQHNc; Step 4: daily automated flow, line 94]
+- tool: Clay is an orchestration layer with infrastructure you would otherwise build yourself: it runs hundreds of thousands of rows concurrently (hard to do with APIs), has built-in audiences and functions, has an MCP that lets Claude build Clay systems with each run visible in Clay, and offers hundreds of data providers in its marketplace. [01:10:41, 01:11:09] [3jIhI-joTMc; Clay, line 405]
+- claim (advice): Patrick Spychalski says: Clay pricing is complex (action and data credits), so size the build before buying, using a credit calculator such as the one on Clay's website. [01:11:37] [3jIhI-joTMc; Clay, line 410]
+- claim (product): Patrick Spychalski says: He offers The Kiln's internal Clay credit calculator to viewers who ask. [01:11:37] Sells: The Kiln agency services (own-offer). [3jIhI-joTMc; Side topics, line 482]
+- tool: n8n handles complex workflows beyond Clay's scope and has a good MCP. [01:14:04] [3jIhI-joTMc; Other tools, line 426]
+- tool: Clients use Snowflake, Segment, BigQuery and Databricks as data warehouses and lakes for product data. [01:14:55] [3jIhI-joTMc; Other tools, line 431]
+- tool: Claude Code is a building tool that writes code for automations, scheduled jobs and agents, including agent harnesses. It can stand in for what people use n8n or in-platform automation for. [12:33, 25:12] [vguSh8vN00Y; Context, line 85]
+- claim (advice): Crissy and Charlie says: Do not replace deterministic automation (marketing automation, Salesforce) with a non-deterministic system, which would be worse and probably costlier. [13:02] [vguSh8vN00Y; Context, line 87]
+- claim (prediction): Crissy and Charlie says: Much of the value will come from level three, where processes run automatically and can be added to. Level three work may later become level four, which raises the platform choice again. [18:07, 18:37] [vguSh8vN00Y; Which to use, line 112]
+- claim (advice): Crissy and Charlie says: Keep AI for what if-then logic cannot solve and for things not possible before, and afterwards refactor anything that runs AI but would work without it. The same applies to Clay and Claude Code, and CS2 has Claude Code builds that run fixed scripts for analysis. [24:14, 24:42] [vguSh8vN00Y; Enrichment and agents, line 136]
 
 ## GTM engineering
 
@@ -1863,51 +1954,6 @@ Items:
 - tool: Cargo has five cookbooks today and plans to add more. Install one into the repo, open Claude Code and tell it what was installed; it then uses the skills to adapt the cookbook to your workspace, which takes a while. [24:27, 24:53, 26:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Cookbooks, line 102]
 - claim (product): Auré and an unnamed Cargo host says: Installing the call capture cookbook defines the Cargo workspace as code, so the agent knows what exists and can change and deploy it. [24:53, 25:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 1. Call capture, line 109]
 
-## Workflow automation
-
-Sources: 9
-Also called: workflows, tool integrations, Zapier
-
-Links:
-- is set against: AI assistants in outbound. He says automation tools are now useless because Claude can put the described need live. [pudUuhy5BgQ; Tech stack, line 48]
-- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
-- is part of: GTM engineering. Automation is one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 37]
-- is a tool for: GTM engineering. Clay plus an automation tool is called a must for the job today. [JV1rc3lbUZ4; Programming, line 139]
-- link not explained: LinkedIn outreach. [hpp8e7NZsDY]
-- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
-- is a tool for: Reply handling. They send LinkedIn replies to Slack and answer from there. [hpp8e7NZsDY; Schedule and launch, line 400]
-- includes: Web scraping tools. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
-
-Items:
-- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
-- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
-- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
-- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
-- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
-- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
-- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
-- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
-- claim (advice): Alex Vacca says: Automation agencies can use any Apify actor as a step inside larger workflows. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 72]
-- claim (method): Alex Vacca says: His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 74]
-- claim (opinion): Michael Saruggia says: Layer 3 of the tech stack, automation, is workflow tools such as Make, n8n and Zapier. He claims Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20] [pudUuhy5BgQ; Tech stack, line 37]
-- example: Simple route without code: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16] [pudUuhy5BgQ; Coding, line 59]
-- claim (method): Jayden Leilua says: Aimfox integrates with Smartlead, Instantly, n8n workflows and Slack; they send replies to Slack and answer from there. [01:14:13] [hpp8e7NZsDY; Schedule and launch, line 399]
-- claim (method): Tim Yakubson says: Umar gets one or two daily requests for custom integrations where no native one exists. [00:11:30, 00:11:58] [JV1rc3lbUZ4; Day to day, line 69]
-- claim (method): Tim Yakubson says: Then automate collecting the data points the copy needs, on a schedule, with Clay or other tools. [00:15:41] [JV1rc3lbUZ4; Scope beyond outbound, line 86]
-- tool: Learn Postman to test APIs and webhooks without waiting for test or live data. n8n can also test a webhook with an HTTP POST call. [00:23:56, 00:24:26] [JV1rc3lbUZ4; Skills needed, line 114]
-- claim (advice): Tim Yakubson says: Learn HTTP APIs and webhooks, and connect email sequencers by API. [00:30:46] [JV1rc3lbUZ4; Programming, line 138]
-- claim (advice): Tim Yakubson says: Clay plus an automation tool (n8n, Make or Zapier) is a must today. [00:30:46] [JV1rc3lbUZ4; Programming, line 139]
-- tool: n8n (or Make, Zapier) is a top pick: n8n is more flexible but can be harder, and it always offers a way round a blocker. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 278]
-- tool: n8n or Make helps you think beyond Clay, which orchestrates the middle. [01:02:08, 01:02:16] [JV1rc3lbUZ4; Top tools besides Clay, line 281]
-- tool: n8n or Make is very important for automation. [01:06:44, 01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 290]
-- tool: Trigger.dev schedules and runs the automation. [05:33, 05:54] [CdHBkAhQHNc; Step 3: what was built, line 84]
-- example: The automated flow runs every day at 7 a.m.: check energy demand by scraping four sources, deduplicate, find each company's domain, enrich the company, find a contact, verify the contact, write the copy, store the record in Supabase and route it automatically to Instantly. The automation also checks that supply and demand fit. [05:54, 06:28, 06:57] [CdHBkAhQHNc; Step 4: daily automated flow, line 94]
-- tool: Clay is an orchestration layer with infrastructure you would otherwise build yourself: it runs hundreds of thousands of rows concurrently (hard to do with APIs), has built-in audiences and functions, has an MCP that lets Claude build Clay systems with each run visible in Clay, and offers hundreds of data providers in its marketplace. [01:10:41, 01:11:09] [3jIhI-joTMc; Clay, line 405]
-- claim (advice): Patrick Spychalski says: Clay pricing is complex (action and data credits), so size the build before buying, using a credit calculator such as the one on Clay's website. [01:11:37] [3jIhI-joTMc; Clay, line 410]
-- claim (product): Patrick Spychalski says: He offers The Kiln's internal Clay credit calculator to viewers who ask. [01:11:37] Sells: The Kiln agency services (own-offer). [3jIhI-joTMc; Side topics, line 482]
-- tool: n8n handles complex workflows beyond Clay's scope and has a good MCP. [01:14:04] [3jIhI-joTMc; Other tools, line 426]
-- tool: Clients use Snowflake, Segment, BigQuery and Databricks as data warehouses and lakes for product data. [01:14:55] [3jIhI-joTMc; Other tools, line 431]
-
 ## Email verification
 
 Sources: 8
@@ -2022,39 +2068,15 @@ Items:
 - example: The demo gave targeting recommendations and what each function should do to improve. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 128]
 - example: The demo estimated that following the plan adds about 100 thousand (captions unclear on the measure) and cuts churn by 45 thousand. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 130]
 
-## Account research
-
-Sources: 6
-Also called: target account research, trigger events
-
-Links:
-- is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
-- shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
-- comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
-- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
-- is done with: Managing AI agents. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
-- shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
-- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
-- example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
-- claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
-- example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
-- claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
-- claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
-- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
-- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
-- claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
-- example: Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24] [-dwof7n7ELE; Results to show, line 151]
-
 ## AI and jobs
 
-Sources: 6
+Sources: 7
 Also called: job replacement, headcount, layoffs
 
+Links:
+- is shaped by: Build versus buy. A home-built tool might save salespeople but require more ops people. [vguSh8vN00Y; Expectations and choosing use cases, line 72]
+
+Items:
 - claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has never worked more and often dictates to Grok Bot while his wife watches TV [00:52:45, 00:53:02] [DtiKujg-gfc; Chat answers, line 247]
 - claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric let go underperformers kept only as extra hands for emergencies, since the tools replace that button pushing [00:53:10, 00:53:21, 00:53:24] [DtiKujg-gfc; Chat answers, line 248]
 - claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Headcount is down while campaigns, emails, customisation and segmentation are higher than ever [00:53:29, 00:53:33] [DtiKujg-gfc; Chat answers, line 249]
@@ -2083,10 +2105,16 @@ Also called: job replacement, headcount, layoffs
 - claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: More upper mid-market and enterprise firms will learn to get AI benefits and then cut, without the average layoff per company falling much. [44:37] [eIO90LOus90; Chart: layoffs (Asad), line 197]
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Laid-off people can still reskill into other jobs. [44:59] [eIO90LOus90; Chart: layoffs (Asad), line 198]
 - claim (prediction): Sam Jacobs, Asad Zaman, AJ Bruno says: The early big cutters were the leaders, and another tranche of companies will follow: after firms like Meta or Amazon, thousands of companies valued around $3 billion will work out how to cut. [46:10] [eIO90LOus90; Chart: layoffs (Asad), line 207]
+- claim (prediction): Crissy and Charlie says: AI will likely land in a happy medium, removing much busy work while companies still need teams. His view has swung between AI taking everything and AI being useless after a bad Claude Code session. [02:42, 03:11, 04:09] [vguSh8vN00Y; Position, line 11]
+- claim (opinion): Crissy and Charlie says: The question is whether AI replaces people, when it can feel like you need to add people to make it effective. That view is probably the opposite of what VCs want to hear. [01:49, 02:14] [vguSh8vN00Y; Headcount, line 28]
+- claim (explanation): Crissy and Charlie says: Many ops people now spend the day on hard work plus coaching AI on easy work, which can be overwhelming, because repetitive work such as list scrubbing used to give the brain a break. A teammate, Alison (name not checked), said much of her current work is complex because AI now takes the simple tasks. [03:11, 03:41] [vguSh8vN00Y; Headcount, line 32]
+- claim (prediction): Crissy and Charlie says: Jobs will shift, with more of some roles and fewer of others. On balance companies will need more ops people to own and maintain AI builds, and in-house teams may have to hire far more than expected. [05:07, 05:37] [vguSh8vN00Y; Headcount, line 36]
+- claim (advice): Crissy and Charlie says: Be careful about promising that a build will reduce headcount: for example, it might save three salespeople but need three more ops people. [09:14, 09:40] [vguSh8vN00Y; Expectations and choosing use cases, line 71]
+- claim (opinion): Crissy and Charlie says: The salesperson's role may be changing. [20:32] [vguSh8vN00Y; Enrichment and agents, line 123]
 
 ## Career development
 
-Sources: 6
+Sources: 7
 Also called: career path, career switching, moving into a new role, skill building, GTM communities, GTM courses, creators to follow
 
 Links:
@@ -2216,6 +2244,68 @@ Items:
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Many advise such a founder to find an acquirer that would also hire them, but that route offers a much smaller window of opportunity. [24:22, 25:04] [eIO90LOus90; Founder soft landings, line 113]
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Agrees the founder should shut down, as cold outreach to about eight possible buyers would likely get no interest. [26:27, 26:54] [eIO90LOus90; Founder soft landings, line 117]
 - example: A former founder-CEO wound down, joined a much bigger company and is now interviewing at QuotaPath. That person's sales, customer-facing and product skills fit QuotaPath's AI product launch. [25:34, 25:58] [eIO90LOus90; Founder soft landings, line 121]
+- claim (opinion): Crissy and Charlie says: Events are now worth attending for AI content and networking. [01:20] [vguSh8vN00Y; Side topics, line 219]
+
+## Account research
+
+Sources: 6
+Also called: target account research, trigger events
+
+Links:
+- is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
+- shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
+- comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
+- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
+- is done with: Managing AI agents. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
+- shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
+- example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
+- claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
+- example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
+- claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
+- claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
+- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
+- claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
+- example: Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24] [-dwof7n7ELE; Results to show, line 151]
+
+## GTM tool spend
+
+Sources: 6
+Also called: AI subscription costs, inference costs
+
+Links:
+- link not explained: Build versus buy. [hpp8e7NZsDY]
+- link not explained: Web scraping tools. [Ouq5ayjDmmI]
+
+Items:
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
+- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
+- claim (result): Taylor Haren says: The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40] [Vo9VUnzYqpw; Position, line 16]
+- tool: Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 44]
+- tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
+- claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
+- claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
+- claim (advice): Alex Vacca says: Start on the Apify free plan, test the actors you need, and upgrade once something works. [00:12:52] [Ouq5ayjDmmI; Position, line 21]
+- claim (product): Alex Vacca says: Some Apify actors are free and some are paid; paid actors are billed either by Apify or by community developers. Some actors, mostly community-built ones, add their own charge per result or per run on top of Apify credits, so check before running. [00:01:28, 00:12:23, 00:12:52] [Ouq5ayjDmmI; How Apify works, line 28]
+- claim (product): Alex Vacca says: Apify runs on credits and each run uses some, depending on data volume and run length. A free plan gives a limited monthly credit amount, usually enough to test actors and run small jobs; paid plans give more credits and are needed for heavy scraping, and pricing scales with usage. [00:12:07, 00:12:23] [Ouq5ayjDmmI; Pricing, line 175]
+- claim (opinion): Alex Vacca says: An upside he names: the same Apify credits can test many different scrapers. [00:12:23] [Ouq5ayjDmmI; Pricing, line 180]
+- claim (product): Jayden Leilua says: Clay charges credits, waterfall enrichments and AI credits per row, and bills reach the thousands. Clay plans: Launch at $185 a month with 15K credits, Growth at $495 a month, and Custom. He adds OpenAI and model credits on top of Clay, while his Claude Code run cost $20. [00:29:05, 00:37:01] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 174]
+- claim (product): Jayden Leilua says: Claude plans are $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 176]
+- claim (product): Remo Duzkale says: Clay raised its prices the week before recording and users are angry. Using your own HTTP APIs in Clay now costs about $500 a month. [00:00, 00:28] [CdHBkAhQHNc; Position, line 11]
+- claim (opinion): Remo Duzkale says: Clay raised its prices on purpose, to push out people who use third-party APIs. [00:00] [CdHBkAhQHNc; Position, line 13]
+- claim (explanation): Crissy and Charlie says: Cutting subscriptions by vibe coding can just move the cost onto an employee, who costs more with taxes, benefits, management and keeping them happy. Hiring those people is good, but looking only at the subscription cost is the mistake. [06:04, 06:32] [vguSh8vN00Y; Cost of building your own tool, line 50]
+- claim (opinion): Crissy and Charlie says: Clay likely gives more control over cost and token use than heavy action loads in Claude Code, though she would need to see it in practice. [17:16] [vguSh8vN00Y; Which to use, line 108]
+- claim (result): Crissy and Charlie says: Some CS2 clients get much value from Clay while barely touching their yearly credits, and built the right way Clay can return much data basically free. People who find Clay costly may not have set it up efficiently. [25:42, 26:11] [vguSh8vN00Y; Risk and cost, line 143]
 
 ## Hiring and job search
 
@@ -2337,6 +2427,41 @@ Items:
 - claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 124]
 - claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 183]
 
+## AI adoption
+
+Sources: 5
+Also called: AI power users, how people use AI, what is an agent
+
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
+- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
+- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
+- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
+- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
+- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
+- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
+- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
+- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
+- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
+- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
+- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
+- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
+- claim (prediction): Crissy and Charlie says: AI is an incredible tool that will greatly improve what go-to-market teams can do and will open up things that were never possible before. [03:11, 04:09] [vguSh8vN00Y; Headcount, line 31]
+- claim (advice): Crissy and Charlie says: Some AI use cases do save much time, unlock value and cut people hours, so start with those with the most value and time saved and the least babysitting. Be careful with high-value, time-saving ones needing heavy babysitting, such as a home-built CRM; a value against babysitting matrix could probably be built. [09:40, 10:10, 10:38] [vguSh8vN00Y; Expectations and choosing use cases, line 73]
+- claim (explanation): Crissy and Charlie says: Level two of his maturity framework is a human working through a process with AI help, here Claude Code. [14:54] Sells: CS2 (own-offer). [vguSh8vN00Y; Which to use, line 101]
+- claim (advice): Crissy and Charlie says: Marketers should start from a clear goal for what they are building. [18:07] [vguSh8vN00Y; Which to use, line 111]
+
 ## Automated experimentation
 
 Sources: 5
@@ -2390,6 +2515,67 @@ Items:
 - claim (advice): Eric Nowoslawski says: Keep the call to action locked, which he calls the most important part: a meeting-booking goal stays on booking meetings and a lead magnet offer stays on that lead magnet, while the wording may vary. The reason is a fear that a generated campaign might give a customer's software away free. [08:45, 09:11] [qw0xdTtzK1w; Guardrails he says to keep, line 166]
 - claim (explanation): Eric Nowoslawski says: He had shown customer company and TAM files stored in Supabase, but your copy runs locally from a CSV file, so no cloud setup is needed. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 174]
 
+## Build versus buy
+
+Sources: 5
+Also called: building your own tools, in-house tools, replacing Clay, Clay versus Claude Code
+
+Links:
+- shapes: AI and jobs. A home-built tool might save salespeople but require more ops people. [vguSh8vN00Y; Expectations and choosing use cases, line 72]
+- is done with: AI assistants in outbound. Claude Code is what the team used to build its own lead system instead of buying one. [Vo9VUnzYqpw; How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4]
+- link not explained: AI assistants in outbound. [hpp8e7NZsDY]
+- link not explained: GTM tool spend. [hpp8e7NZsDY]
+
+Items:
+- claim (result): Taylor Haren says: Last week his team ran 5 million leads through their own system, built with Claude Code [00:00] [Vo9VUnzYqpw; Position, line 11]
+- claim (result): Taylor Haren says: James learned Claude Code only three weeks before building the lead system, and built the whole core lead system in a week while new to all the tools [00:00, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 48]
+- claim (method): Taylor Haren says: His team is about to remove Clay from their stack entirely [00:00] [Vo9VUnzYqpw; Position, line 14]
+- claim (result): Taylor Haren says: At one point his team was Clay's largest user, at 17.3 million hits a week [00:29] [Vo9VUnzYqpw; Position, line 17]
+- claim (opinion): Taylor Haren says: He still likes Clay and says everyone should use it, but it could not keep up with their scale. One client, Fyxer AI, alone needed 9 million leads a month at peak [00:29, 01:25] [Vo9VUnzYqpw; Position, line 18]
+- tool: Clay limits tables to 50,000 rows and workspaces to 12.5 million rows, and deleted Clay tables take a few days to clear [01:25] [Vo9VUnzYqpw; Why they built their own, line 32]
+- claim (explanation): Taylor Haren says: At millions of leads, Clay meant clicking run thousands of times and waiting days. In Clay, 1 million leads takes 27 hours at best, and errors force reruns [01:55, 06:09] [Vo9VUnzYqpw; Why they built their own, line 34]
+- claim (explanation): Taylor Haren says: Clay began testing charges per custom HTTP row and custom columns, so his team moved before it hurt [01:55, 02:13] [Vo9VUnzYqpw; Why they built their own, line 35]
+- claim (explanation): Taylor Haren says: A tool built for one team is faster because it only needs tuning for that team and can be fixed when it breaks [04:23] [Vo9VUnzYqpw; Why they built their own, line 37]
+- claim (explanation): Taylor Haren says: A 1% error rate at Clay affects hundreds of thousands of users, so Clay and an in-house tool are built for different needs [04:23] [Vo9VUnzYqpw; Why they built their own, line 38]
+- claim (advice): Taylor Haren says: Building your own lead tools needs no developer skills, he says, giving himself as proof, though it can still be a lot [14:10, 14:26] [Vo9VUnzYqpw; Building your own (his advice), line 141]
+- claim (advice): Taylor Haren says: When building your own tools, start with one pain point, not everything at once, and pick the task that slows you down most as the first thing to build [14:45] [Vo9VUnzYqpw; Building your own (his advice), line 145]
+- claim (method): Taylor Haren says: His team's first build tackled processing speed and rate limits [14:45, 15:28] [Vo9VUnzYqpw; Building your own (his advice), line 147]
+- claim (result): Taylor Haren says: High-volume lead prep used to take a month and now takes a few days [14:45, 15:11] [Vo9VUnzYqpw; Building your own (his advice), line 148]
+- claim (advice): Taylor Haren says: After solving one problem with your own tool, move to the next [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 149]
+- claim (advice): Taylor Haren says: To build your own tools, ask good questions and be willing to learn [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 151]
+- claim (opinion): Taylor Haren says: Building your own still takes time and the tools are imperfect, but effort up front buys time back through automation [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 152]
+- claim (opinion): Taylor Haren says: What matters when building with AI is knowing the goal, not understanding the code [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 153]
+- claim (advice): Taylor Haren says: There are two paths: build your own lead system one piece at a time, or hire his agency [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Building your own (his advice), line 155]
+- claim (product): Jayden Leilua says: Claude Code replaces Clay for a fraction of the cost and gives better results; in Clay the same work needs AI columns, costs a lot and some outputs are wrong. [00:28:35, 00:29:30, 00:34:56] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 172]
+- claim (result): Jayden Leilua says: Manual Clay work takes hours; his Claude Code run took 10 to 15 minutes. [00:37:30] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 204]
+- claim (product): Remo Duzkale says: Claude at about $100 a month is an alternative to Clay, and the $100 Max plan gives enough Claude Code use. Setup starts by upgrading to Claude Pro or Max. [00:28, 00:53] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Position, line 14]
+- claim (opinion): Remo Duzkale says: People who are neither engineers nor go-to-market agencies need a cost-efficient option. [00:00] [CdHBkAhQHNc; Position, line 16]
+- claim (result): Remo Duzkale says: The campaign was built and run with Claude in place of Clay. The system covers choosing which sources to use and creating the APIs and endpoints, and automates his whole outbound. [15:33, 16:02, 16:20] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Result, line 179]
+- claim (opinion): Patrick Spychalski says: Claude Code will not completely replace Clay: Clay's moat is its data-provider marketplace, which he doubts Anthropic (worth probably nearly half a trillion dollars, with many other priorities) will try to copy, and Clay has strong platform engineering and a compliant interface large enterprises need. [01:15:21, 01:15:47, 01:16:14] [3jIhI-joTMc; Will Claude Code replace Clay?, line 449]
+- claim (opinion): Patrick Spychalski says: Claude Code has the most powerful models, is very flexible and is far cheaper than Clay for certain workflows; it connects to tools and data providers, and Supabase or Google Sheets can mimic Clay's interface. [01:16:14, 01:16:43] [3jIhI-joTMc; Will Claude Code replace Clay?, line 454]
+- claim (opinion): Patrick Spychalski says: Claude with Blitz API or Deepline can often replace Clay's data, though some providers remain a Clay moat, such as HG Insights for tech stack. Claygent's native models cannot be bought off the shelf, but Claude is probably enough for many cases. [01:17:13, 01:17:41] [3jIhI-joTMc; Will Claude Code replace Clay?, line 460]
+- claim (opinion): Patrick Spychalski says: Clay is probably still best for CRM cases, while lists and campaigns are easy to build in Claude. For example, Eric Nowoslawski (name not checked), his friend whom he praises, uses Claude Code to send millions of emails a day for clients. [01:17:41, 01:18:11] [3jIhI-joTMc; Will Claude Code replace Clay?, line 463]
+- claim (opinion): Crissy and Charlie says: Clay and Claude Code are not an either-or choice, and most value comes from having both. [16:18, 26:40] [vguSh8vN00Y; Position, line 12]
+- claim (advice): Crissy and Charlie says: A company should have both Clay and Claude Code. [26:40] [vguSh8vN00Y; Position, line 13]
+- claim (method): Crissy and Charlie says: They have both Clay and Claude Code themselves. [26:40] [vguSh8vN00Y; Position, line 14]
+- claim (explanation): Crissy and Charlie says: A vibe-coded or custom-built tool needs much more babysitting than a bought one. It brings maintenance, implementation and user training, makes you the support team, puts hosting and security on you, requires every agentic build to be monitored, improved and built on, and means managing token cost. [04:09, 04:37, 08:43] [vguSh8vN00Y; Cost of building your own tool, line 41]
+- claim (advice): Crissy and Charlie says: Do not replace Salesforce with a vibe-coded CRM: Salesforce has thousands of people maintaining it, and a home-built one would need at least one hire to maintain it and train people as the company grows. CRMs backed by billions of dollars still draw complaints, so a home-built one is unlikely to be better or keep pace over three years. [05:37, 10:38, 11:03] [vguSh8vN00Y; Cost of building your own tool, line 46]
+- claim (explanation): Crissy and Charlie says: Gong's CEO and co-founder posted that building is 10% and running and supporting is the other 90% (she notes he runs a tech company). His checklist: who is on call at 3 a.m. for production, who watches the uptime SLA, who catches bugs, security and compliance, maintenance of every integration including when an API breaks, performance cost such as tokens, docs and support, and what happens when the builder leaves. [06:32, 07:00, 07:28] [vguSh8vN00Y; Cost of building your own tool, line 53]
+- claim (explanation): Crissy and Charlie says: Operators tend to understand the upkeep because keeping systems and processes working like products is a big part of their job. The problem comes when a job or tool is seen as simply running itself. [07:51, 08:13] [vguSh8vN00Y; Expectations and choosing use cases, line 66]
+- claim (explanation): Crissy and Charlie says: Businesses have long expected a bought tool to do far more with far less, while someone still had to look after it. [08:13] [vguSh8vN00Y; Expectations and choosing use cases, line 68]
+- claim (explanation): Crissy and Charlie says: Support and similar costs are part of why tech companies struggle to become profitable. [08:43] [vguSh8vN00Y; Expectations and choosing use cases, line 70]
+- claim (opinion): Crissy and Charlie says: Clay recently announced an MCP connection to Claude, around the time of or just after its Functions release (name not checked), and she finds the tie-up very interesting. [11:32] [vguSh8vN00Y; Context, line 81]
+- claim (opinion): Crissy and Charlie says: Her concern is that people ask whether they need Clay without thinking how the switch would work in practice. [12:02] [vguSh8vN00Y; Context, line 83]
+- claim (opinion): Crissy and Charlie says: Build versus buy is being called the biggest RevOps debate, per a LinkedIn post he saw. [12:02, 12:33] [vguSh8vN00Y; Context, line 84]
+- claim (opinion): Crissy and Charlie says: Clay has the edge for an always-on flow of new account, research, enrichment waterfalls, standardised data and push to CRM. For most companies needing automated AI enrichment and data transformation he does not see Claude Code replacing Clay now, though he may change his mind, nor them rebuilding Clay in it and maintaining it, or using it as the automation layer wired into their systems and enrichment vendors. [13:02, 13:33, 14:01] [vguSh8vN00Y; Which to use, line 93]
+- claim (opinion): Crissy and Charlie says: Choose Clay for signals, AI, enrichment and transformation connected to GTM tools with governance. Its enterprise features include governance, visibility of how flows are built, token-use reporting and security, and scale-ups and enterprises that CS2 deals with require a mature product for these workflows. [15:21, 15:49] [vguSh8vN00Y; Which to use, line 96]
+- claim (opinion): Crissy and Charlie says: A small startup might be fine without Clay, but security and guardrail needs give Clay the edge. [16:18] [vguSh8vN00Y; Which to use, line 105]
+- claim (advice): Crissy and Charlie says: The main dividing question between the tools is whether the job must be automated or is one-off. [16:18] [vguSh8vN00Y; Which to use, line 106]
+- claim (opinion): Crissy and Charlie says: Large automated processes benefit from a platform with governance and visibility. [16:46] [vguSh8vN00Y; Which to use, line 107]
+- claim (explanation): Crissy and Charlie says: A bought platform comes with a team that looks into problems. [17:37] [vguSh8vN00Y; Which to use, line 110]
+- claim (advice): Crissy and Charlie says: With Claude Code, be clear on guardrails, safety and what access it gets, and weigh what could be risked or lost by moving Clay's core use cases to it. [25:12, 25:42] [vguSh8vN00Y; Risk and cost, line 141]
+- claim (explanation): Crissy and Charlie says: Moving off good-value Clay means a more complex setup where you build guardrails and enterprise security yourself, work that a vendor with millions of dollars of funding does for you. [26:11, 26:40] [vguSh8vN00Y; Risk and cost, line 146]
+
 ## Choosing an AI model for writing
 
 Sources: 5
@@ -2409,35 +2595,53 @@ Items:
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Grok 4.6 is built to code enterprise software, so sending emails is easy for it [00:36:32, 00:36:39] [DtiKujg-gfc; Eric: maintenance, line 191]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: Outbound emails and LinkedIn posts written by Claude or other LLMs come out as AI slop. [00:05:28] [SIXvzGXWwPk; Why business people have no 10x moment yet, line 58]
 
-## GTM tool spend
+## Managing AI agents
 
 Sources: 5
-Also called: AI subscription costs, inference costs
+Also called: agent management, agents per person, human-to-agent ratio, span of control, agent autonomy
 
 Links:
-- link not explained: Build versus buy. [hpp8e7NZsDY]
-- link not explained: Web scraping tools. [Ouq5ayjDmmI]
+- is a tool for: Account research. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
+- is shaped by: Company context for agents. An agent is only as good as the data under it. [-dwof7n7ELE; Position, line 12]
+- is a tool for: Ideal customer profile. An ICP analyst agent is hired to work on the ICP. [-dwof7n7ELE; Worked example: an ICP analyst agent, line 104]
+- is a tool for: Sales team management. Agents can take over managers' data work, call review and deal review. [-dwof7n7ELE; Results to show, line 168]
 
 Items:
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
-- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
-- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
-- claim (result): Taylor Haren says: The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40] [Vo9VUnzYqpw; Position, line 16]
-- tool: Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 44]
-- tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
-- claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
-- claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
-- claim (advice): Alex Vacca says: Start on the Apify free plan, test the actors you need, and upgrade once something works. [00:12:52] [Ouq5ayjDmmI; Position, line 21]
-- claim (product): Alex Vacca says: Some Apify actors are free and some are paid; paid actors are billed either by Apify or by community developers. Some actors, mostly community-built ones, add their own charge per result or per run on top of Apify credits, so check before running. [00:01:28, 00:12:23, 00:12:52] [Ouq5ayjDmmI; How Apify works, line 28]
-- claim (product): Alex Vacca says: Apify runs on credits and each run uses some, depending on data volume and run length. A free plan gives a limited monthly credit amount, usually enough to test actors and run small jobs; paid plans give more credits and are needed for heavy scraping, and pricing scales with usage. [00:12:07, 00:12:23] [Ouq5ayjDmmI; Pricing, line 175]
-- claim (opinion): Alex Vacca says: An upside he names: the same Apify credits can test many different scrapers. [00:12:23] [Ouq5ayjDmmI; Pricing, line 180]
-- claim (product): Jayden Leilua says: Clay charges credits, waterfall enrichments and AI credits per row, and bills reach the thousands. Clay plans: Launch at $185 a month with 15K credits, Growth at $495 a month, and Custom. He adds OpenAI and model credits on top of Clay, while his Claude Code run cost $20. [00:29:05, 00:37:01] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 174]
-- claim (product): Jayden Leilua says: Claude plans are $20 a month and $100 a month, plus team and enterprise; he may upgrade, but says $20 works fine. [00:29:30, 00:29:59] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 176]
-- claim (product): Remo Duzkale says: Clay raised its prices the week before recording and users are angry. Using your own HTTP APIs in Clay now costs about $500 a month. [00:00, 00:28] [CdHBkAhQHNc; Position, line 11]
-- claim (opinion): Remo Duzkale says: Clay raised its prices on purpose, to push out people who use third-party APIs. [00:00] [CdHBkAhQHNc; Position, line 13]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Many humans are now a meat proxy, copy-paste middleware between AI sessions and agents, which does not scale. [00:09:16] [SIXvzGXWwPk; Position, line 14]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: The new core skill is managing agents through delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Position, line 15]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: He has advised starting with 3 to 5 agents per person; he now thinks 6 to 8 can work. [00:13:50, 00:14:19, 00:14:56] [SIXvzGXWwPk; Position, line 16]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Humans should steer, set direction and bring creative ideas while agents do busy work. [00:09:16, 00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 88]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: Across SDRs, AEs and marketers, 50 employees could mean 300 agents. [00:12:48, 00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 112]
+- claim (prediction): Mike Molinet (guest), Sophie (host) says: People who never managed will struggle with agents; executives already know delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 115]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Few people, Molinet included, have mastered managing agents, since agents work differently from people. [00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 117]
+- claim (result): Mike Molinet (guest), Sophie (host) says: One Dock user messaged that they reached eight agents after a week. [00:14:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 122]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Agents and humans are alike in many ways, including memory and context. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 128]
+- claim (explanation): Mike Molinet (guest), Sophie (host) says: Span of control matters for agents as it does for humans. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 129]
+- claim (method): Mike Molinet (guest), Sophie (host) says: On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 130]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 133]
+- example: The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 142]
+- claim (prediction): Patrick Spychalski says: Agents will eventually run everything with no pointing and clicking, taking on more intellectual work over time. They already build and test workflows and run outbound campaigns, and will in time write copy, analyze campaigns, retest and create new audiences. [01:18:11, 01:18:41, 01:19:04] [3jIhI-joTMc; Where it is going, line 467]
+- claim (prediction): Patrick Spychalski says: Agents will optimize workflows, such as rewriting weak campaigns, and if later-stage deals close less they may analyze calls and suggest changes. [01:19:56] [3jIhI-joTMc; Where it is going, line 475]
+- claim (result): Auré and an unnamed Cargo host says: Cargo itself runs at level 4 of GTM autonomy today. [37:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 23]
+- claim (explanation): Auré and an unnamed Cargo host says: With agents it is hard to know what ran last night, what the agent changed and what it got wrong, and hard to stop specific things it has built. Cargo hit this when it began building its own GTM with coding agents. [05:28, 05:58] Sells: Cargo (own-offer). [b5cY2WkqlXs; The problem, line 34]
+- claim (product): Auré and an unnamed Cargo host says: The promise is a proactive agent that finds its own work, proposes PRs and runs once you approve. [15:54] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 56]
+- claim (explanation): Auré and an unnamed Cargo host says: Later in the webinar, the level 5 goal is described as the engine doing the job with no human review. [38:26, 38:53] Sells: Cargo (own-offer). [b5cY2WkqlXs; Five levels of autonomy, line 72]
+- example: Cargo's own repo opens many pull requests about things to build, which can be based on initiatives such as raising revenue and can name the TAM to engage. In one, the agent planned to engage 100 founder-led-sales accounts from YC and Speedrun; merging the pull request starts the work. [32:52, 33:22] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 139]
+- example: At Cargo the system can take over outbound, does customer success, ships product PRs from feedback and reads product logs to detect what needs improving. [33:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 144]
+- claim (result): Auré and an unnamed Cargo host says: Getting from level 3 to level 4 took longer than expected. Too much autonomy early gives ideas that make no sense because the agent does not know the business; early pull requests made nonsensical suggestions about customers, markets to pursue and whom to contact. The agent has to be taught, iteratively, what matters and what does not. [37:01, 37:31, 37:56] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 151]
+- claim (prediction): Auré and an unnamed Cargo host says: Cargo aims to reach level 5 of GTM autonomy within six months. [38:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 156]
+- claim (advice): Auré and an unnamed Cargo host says: The more detail on the plan and its constraints up front, the shorter the agent's learning period. Told only to raise revenue, for example, it may take the fastest route, such as asking customers to spend more, which may not be sensible. [38:53, 39:24] [b5cY2WkqlXs; Getting from level 3 to level 4, line 157]
+- example: Outbound needs no human until the lead reaches a salesperson. [41:01] [b5cY2WkqlXs; Bigger organizations, line 166]
+- claim (opinion): Auré and an unnamed Cargo host says: Not all of GTM can run automated, but some parts should be able to. [41:31] [b5cY2WkqlXs; Bigger organizations, line 167]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Agents can give a team superpowers if they are built the right way. [01:49, 02:16] [-dwof7n7ELE; Position, line 13]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Treat an agent like a new hire, not something that reads your mind from a few words. Give it the same context and feedback a person hired for that job would get. [20:31] [-dwof7n7ELE; Position, line 16]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: The payoff to weigh against the build effort is an agent that, set up correctly, does manual work nonstop, through nights and evenings, at over 98% accuracy instead of 10 to 30%. [18:48, 19:21] [-dwof7n7ELE; Agents as hires, line 80]
+- claim (opinion): Guillaume Jacquet and Matthew Volm says: Handing work to agents is uncomfortable for operators, because it is work they used to do themselves. [19:42] [-dwof7n7ELE; Agents as hires, line 82]
+- claim (advice): Guillaume Jacquet and Matthew Volm says: Prompting an agent is not very hard: write the prompt as the job description you would use to hire someone for that work, framed as a job to be done as product teams do. Results are much better this way. [21:00, 21:27] [-dwof7n7ELE; Agents as hires, line 85]
+- claim (method): Guillaume Jacquet and Matthew Volm says: His agent scorecard states the job it is hired to do; who it reports to (CRO or a lower manager, which shapes the depth of insight); cadence, such as weekly or daily; outputs that land in someone's inbox; trade-offs, meaning what the team stops doing; and KPIs and results, meaning how it works and what it should deliver. [21:49, 22:06, 22:33, 23:26] [-dwof7n7ELE; Agents as hires, line 90]
+- claim (opinion): Crissy and Charlie says: The one case she sees for a level four agent is owning the whole research-to-salesperson process, though she is not saying it should go that way. It would research, summarise, find key contacts and missing data points, verify people on LinkedIn, then ask the salesperson to approve the sequence or email strategy. [20:32, 21:01, 21:27] [vguSh8vN00Y; Enrichment and agents, line 124]
+- claim (advice): Crissy and Charlie says: The reasoning agent belongs on top of all the inputs to make sense of them. In a client example, Actively AI (name not checked) reasons over the inputs, picks which accounts go to sales and when, gives the rep context for prospecting the account and writes the rep's emails. [22:53] [vguSh8vN00Y; Enrichment and agents, line 130]
+- claim (advice): Crissy and Charlie says: Data and enrichment run by automation, while the agent reasons and serves results to the rep. It could act like an SDR who researches and strategises with the rep, as in weekly target account calls. [23:22, 23:48] [vguSh8vN00Y; Enrichment and agents, line 134]
 
 ## Reply handling
 
@@ -2534,77 +2738,6 @@ Items:
 - tool: Apify MCP is used for ads data and similar. [06:14] [qw0xdTtzK1w; Data tools, line 135]
 - claim (advice): Patrick Spychalski says: Government contractors and regulated, registered businesses appear in public databases that are legal to scrape: have Claude code a Python scraper, pull down the database or build one with Octoparse. Vendors sell the same data for more, so hire someone to scrape rather than pay about $50,000. [40:27, 40:49] [3jIhI-joTMc; Public-record industries, line 237]
 
-## AI adoption
-
-Sources: 4
-Also called: AI power users, how people use AI, what is an agent
-
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Most people want a finished product, a Mac moment: they want to buy a MacBook Pro in a store, click a few buttons and use it, not get parts to build their own agent setup. Today's AI power users are like 1970s builders assembling computers from individual parts. [00:03:48, 00:04:17] [SIXvzGXWwPk; Position, line 13]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Claude and OpenAI opened his eyes to a lot. [00:03:02] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 41]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: A GTM leader audience sits in a bubble within a bubble, at the far extreme of AI use. [00:03:27] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 44]
-- claim (result): Mike Molinet (guest), Sophie (host) says: 99.9% of people, even in tech, use little more than AI chat, and most people do not know AI routines, memory systems or context management. [00:03:27, 00:03:48] [SIXvzGXWwPk; Dock compared with Claude and ChatGPT, line 45]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: About 99.9% of people do not get the value AI could give, because tools are not there yet. [00:06:48, 00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 74]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Models, tools and integrations are improving, but full AI value for most people is still far off. [00:07:18] [SIXvzGXWwPk; How his thinking evolved, line 75]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The top less than 1% of AI users is probably the GTM leaders in the room. [00:07:34] [SIXvzGXWwPk; What the most AI-pilled teams do, line 78]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Six to nine months ago most people, even sophisticated tech people, did not know what an agent was, and the word agent was only starting to come around. [00:09:56] [SIXvzGXWwPk; How buyers understand "agent", line 93]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Definitions vary, but an agent is mostly an LLM plus memory, context, tool access and running on a loop. [00:09:56, 00:10:25] [SIXvzGXWwPk; How buyers understand "agent", line 95]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: OpenClaw was when most people grasped what an AI agent is, as they saw an agent build a site or mobile app, or go somewhere, on request. [00:10:25, 00:10:49, 00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 96]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Before OpenClaw, Claude Chat and ChatGPT only turned a prompt into words. These earlier chat tools did not run on routines, had no good memory across chats (at most within one session), could not be proactive or act on their own, and lacked access to most tools, as MCPs were only starting. [00:10:25, 00:10:49] [SIXvzGXWwPk; How buyers understand "agent", line 97]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Chat tools are advisors or consultants, not like a hire, because they respond rather than do work. [00:11:17] [SIXvzGXWwPk; How buyers understand "agent", line 103]
-- claim (opinion): Auré and an unnamed Cargo host says: Most people in the webinar audience are at level 2 of GTM autonomy, and the big jump now is to level 3. [11:09, 11:38] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 22]
-- claim (explanation): Auré and an unnamed Cargo host says: Many people keep one agent session for everything until they hit the context limit and must summarize. [15:25] [b5cY2WkqlXs; The problem, line 44]
-- claim (advice): Auré and an unnamed Cargo host says: Break the team's knowledge and relationship work into pieces and take them one at a time. [41:31] [b5cY2WkqlXs; Bigger organizations, line 168]
-- claim (method): Auré and an unnamed Cargo host says: Cargo itself tries to automate everything internally. [42:00] [b5cY2WkqlXs; Bigger organizations, line 169]
-- claim (advice): Auré and an unnamed Cargo host says: In an organization of 100 or more, people own narrow areas, so automating everything at once will not work. Start with specific initiatives that can run automatically. [41:01, 42:00, 42:29] [b5cY2WkqlXs; Bigger organizations, line 170]
-- claim (advice): Auré and an unnamed Cargo host says: Start automating with the work that needs the least human involvement, for example demand generation or nurturing. [42:29] [b5cY2WkqlXs; Bigger organizations, line 172]
-- example: Demand generation and retention are starting points where the agent can do all the work, with a human only at the end of the process. [42:29, 42:57] [b5cY2WkqlXs; Bigger organizations, line 174]
-- claim (explanation): Auré and an unnamed Cargo host says: Change is harder in a mature team than from scratch, but still possible if you prioritize which initiatives to focus on. [43:26, 43:57] [b5cY2WkqlXs; Bigger organizations, line 177]
-- tool: Audience members report using Claude Code, Codex, Cursor, Zed, Qwen, MiniMax and Cargo. [01:10, 02:36, 02:59] [b5cY2WkqlXs; Side topics, line 192]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: Your team will use ChatGPT, Claude and similar tools whether you see it or not, so take control of it. Otherwise 50 people produce 50 versions of one number from unapproved tools, and you will be held responsible for the conflicting numbers. [37:48, 38:12] [-dwof7n7ELE; The trap and the cost of waiting, line 185]
-- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: Puts their ChatGPT use at 70/30 in answer to a personal versus business question. [32:14] [eIO90LOus90; AI product stickiness, line 157]
-- claim (method): Sam Jacobs, Asad Zaman, AJ Bruno says: ChatGPT was very useful for thinking through his 2026 personal goals and philosophy. [32:14] [eIO90LOus90; AI product stickiness, line 158]
-- claim (result): Sam Jacobs, Asad Zaman, AJ Bruno says: Very few enterprises got anything out of their AI experiments in 2025: an MIT study found 95% of enterprise AI pilots give no ROI, so returns sit with 5%. [36:26, 41:19] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 174]
-
-## Build versus buy
-
-Sources: 4
-Also called: building your own tools, in-house tools, replacing Clay
-
-Links:
-- is done with: AI assistants in outbound. Claude Code is what the team used to build its own lead system instead of buying one. [Vo9VUnzYqpw; How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4]
-- link not explained: AI assistants in outbound. [hpp8e7NZsDY]
-- link not explained: GTM tool spend. [hpp8e7NZsDY]
-
-Items:
-- claim (result): Taylor Haren says: Last week his team ran 5 million leads through their own system, built with Claude Code [00:00] [Vo9VUnzYqpw; Position, line 11]
-- claim (result): Taylor Haren says: James learned Claude Code only three weeks before building the lead system, and built the whole core lead system in a week while new to all the tools [00:00, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 48]
-- claim (method): Taylor Haren says: His team is about to remove Clay from their stack entirely [00:00] [Vo9VUnzYqpw; Position, line 14]
-- claim (result): Taylor Haren says: At one point his team was Clay's largest user, at 17.3 million hits a week [00:29] [Vo9VUnzYqpw; Position, line 17]
-- claim (opinion): Taylor Haren says: He still likes Clay and says everyone should use it, but it could not keep up with their scale. One client, Fyxer AI, alone needed 9 million leads a month at peak [00:29, 01:25] [Vo9VUnzYqpw; Position, line 18]
-- tool: Clay limits tables to 50,000 rows and workspaces to 12.5 million rows, and deleted Clay tables take a few days to clear [01:25] [Vo9VUnzYqpw; Why they built their own, line 32]
-- claim (explanation): Taylor Haren says: At millions of leads, Clay meant clicking run thousands of times and waiting days. In Clay, 1 million leads takes 27 hours at best, and errors force reruns [01:55, 06:09] [Vo9VUnzYqpw; Why they built their own, line 34]
-- claim (explanation): Taylor Haren says: Clay began testing charges per custom HTTP row and custom columns, so his team moved before it hurt [01:55, 02:13] [Vo9VUnzYqpw; Why they built their own, line 35]
-- claim (explanation): Taylor Haren says: A tool built for one team is faster because it only needs tuning for that team and can be fixed when it breaks [04:23] [Vo9VUnzYqpw; Why they built their own, line 37]
-- claim (explanation): Taylor Haren says: A 1% error rate at Clay affects hundreds of thousands of users, so Clay and an in-house tool are built for different needs [04:23] [Vo9VUnzYqpw; Why they built their own, line 38]
-- claim (advice): Taylor Haren says: Building your own lead tools needs no developer skills, he says, giving himself as proof, though it can still be a lot [14:10, 14:26] [Vo9VUnzYqpw; Building your own (his advice), line 141]
-- claim (advice): Taylor Haren says: When building your own tools, start with one pain point, not everything at once, and pick the task that slows you down most as the first thing to build [14:45] [Vo9VUnzYqpw; Building your own (his advice), line 145]
-- claim (method): Taylor Haren says: His team's first build tackled processing speed and rate limits [14:45, 15:28] [Vo9VUnzYqpw; Building your own (his advice), line 147]
-- claim (result): Taylor Haren says: High-volume lead prep used to take a month and now takes a few days [14:45, 15:11] [Vo9VUnzYqpw; Building your own (his advice), line 148]
-- claim (advice): Taylor Haren says: After solving one problem with your own tool, move to the next [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 149]
-- claim (advice): Taylor Haren says: To build your own tools, ask good questions and be willing to learn [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 151]
-- claim (opinion): Taylor Haren says: Building your own still takes time and the tools are imperfect, but effort up front buys time back through automation [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 152]
-- claim (opinion): Taylor Haren says: What matters when building with AI is knowing the goal, not understanding the code [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 153]
-- claim (advice): Taylor Haren says: There are two paths: build your own lead system one piece at a time, or hire his agency [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Building your own (his advice), line 155]
-- claim (product): Jayden Leilua says: Claude Code replaces Clay for a fraction of the cost and gives better results; in Clay the same work needs AI columns, costs a lot and some outputs are wrong. [00:28:35, 00:29:30, 00:34:56] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 172]
-- claim (result): Jayden Leilua says: Manual Clay work takes hours; his Claude Code run took 10 to 15 minutes. [00:37:30] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 204]
-- claim (product): Remo Duzkale says: Claude at about $100 a month is an alternative to Clay, and the $100 Max plan gives enough Claude Code use. Setup starts by upgrading to Claude Pro or Max. [00:28, 00:53] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Position, line 14]
-- claim (opinion): Remo Duzkale says: People who are neither engineers nor go-to-market agencies need a cost-efficient option. [00:00] [CdHBkAhQHNc; Position, line 16]
-- claim (result): Remo Duzkale says: The campaign was built and run with Claude in place of Clay. The system covers choosing which sources to use and creating the APIs and endpoints, and automates his whole outbound. [15:33, 16:02, 16:20] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Result, line 179]
-- claim (opinion): Patrick Spychalski says: Claude Code will not completely replace Clay: Clay's moat is its data-provider marketplace, which he doubts Anthropic (worth probably nearly half a trillion dollars, with many other priorities) will try to copy, and Clay has strong platform engineering and a compliant interface large enterprises need. [01:15:21, 01:15:47, 01:16:14] [3jIhI-joTMc; Will Claude Code replace Clay?, line 449]
-- claim (opinion): Patrick Spychalski says: Claude Code has the most powerful models, is very flexible and is far cheaper than Clay for certain workflows; it connects to tools and data providers, and Supabase or Google Sheets can mimic Clay's interface. [01:16:14, 01:16:43] [3jIhI-joTMc; Will Claude Code replace Clay?, line 454]
-- claim (opinion): Patrick Spychalski says: Claude with Blitz API or Deepline can often replace Clay's data, though some providers remain a Clay moat, such as HG Insights for tech stack. Claygent's native models cannot be bought off the shelf, but Claude is probably enough for many cases. [01:17:13, 01:17:41] [3jIhI-joTMc; Will Claude Code replace Clay?, line 460]
-- claim (opinion): Patrick Spychalski says: Clay is probably still best for CRM cases, while lists and campaigns are easy to build in Claude. For example, Eric Nowoslawski (name not checked), his friend whom he praises, uses Claude Code to send millions of emails a day for clients. [01:17:41, 01:18:11] [3jIhI-joTMc; Will Claude Code replace Clay?, line 463]
-
 ## Campaign monitoring
 
 Sources: 4
@@ -2681,51 +2814,6 @@ Items:
 - claim (advice): Austin Schneider says: Cold email senders must adapt to both the technical changes and the market. [02:06, 02:19] [h8u840Wm-BI; Why the old way stopped working, line 37]
 - claim (opinion): Jayden Leilua says: Cold outreach is not magic; it runs on a proven system. [00:00:00] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 12]
 - claim (opinion): Jayden Leilua says: Cold outreach is simple once the parts fit, but not easy. [00:00:00] [hpp8e7NZsDY; Position, line 13]
-
-## Managing AI agents
-
-Sources: 4
-Also called: agent management, agents per person, human-to-agent ratio, span of control, agent autonomy
-
-Links:
-- is a tool for: Account research. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
-- is shaped by: Company context for agents. An agent is only as good as the data under it. [-dwof7n7ELE; Position, line 12]
-- is a tool for: Ideal customer profile. An ICP analyst agent is hired to work on the ICP. [-dwof7n7ELE; Worked example: an ICP analyst agent, line 104]
-- is a tool for: Sales team management. Agents can take over managers' data work, call review and deal review. [-dwof7n7ELE; Results to show, line 168]
-
-Items:
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Many humans are now a meat proxy, copy-paste middleware between AI sessions and agents, which does not scale. [00:09:16] [SIXvzGXWwPk; Position, line 14]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: The new core skill is managing agents through delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Position, line 15]
-- claim (advice): Mike Molinet (guest), Sophie (host) says: He has advised starting with 3 to 5 agents per person; he now thinks 6 to 8 can work. [00:13:50, 00:14:19, 00:14:56] [SIXvzGXWwPk; Position, line 16]
-- claim (advice): Mike Molinet (guest), Sophie (host) says: Humans should steer, set direction and bring creative ideas while agents do busy work. [00:09:16, 00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 88]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: Across SDRs, AEs and marketers, 50 employees could mean 300 agents. [00:12:48, 00:13:06] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 112]
-- claim (prediction): Mike Molinet (guest), Sophie (host) says: People who never managed will struggle with agents; executives already know delegation, oversight and auditing. [00:13:29] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 115]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Few people, Molinet included, have mastered managing agents, since agents work differently from people. [00:13:50] [SIXvzGXWwPk; Agents on a go-to-market team a year out, line 117]
-- claim (result): Mike Molinet (guest), Sophie (host) says: One Dock user messaged that they reached eight agents after a week. [00:14:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 122]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Agents and humans are alike in many ways, including memory and context. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 128]
-- claim (explanation): Mike Molinet (guest), Sophie (host) says: Span of control matters for agents as it does for humans. [00:14:56] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 129]
-- claim (method): Mike Molinet (guest), Sophie (host) says: On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 130]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 133]
-- example: The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 142]
-- claim (prediction): Patrick Spychalski says: Agents will eventually run everything with no pointing and clicking, taking on more intellectual work over time. They already build and test workflows and run outbound campaigns, and will in time write copy, analyze campaigns, retest and create new audiences. [01:18:11, 01:18:41, 01:19:04] [3jIhI-joTMc; Where it is going, line 467]
-- claim (prediction): Patrick Spychalski says: Agents will optimize workflows, such as rewriting weak campaigns, and if later-stage deals close less they may analyze calls and suggest changes. [01:19:56] [3jIhI-joTMc; Where it is going, line 475]
-- claim (result): Auré and an unnamed Cargo host says: Cargo itself runs at level 4 of GTM autonomy today. [37:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Position, line 23]
-- claim (explanation): Auré and an unnamed Cargo host says: With agents it is hard to know what ran last night, what the agent changed and what it got wrong, and hard to stop specific things it has built. Cargo hit this when it began building its own GTM with coding agents. [05:28, 05:58] Sells: Cargo (own-offer). [b5cY2WkqlXs; The problem, line 34]
-- claim (product): Auré and an unnamed Cargo host says: The promise is a proactive agent that finds its own work, proposes PRs and runs once you approve. [15:54] Sells: Cargo (own-offer). [b5cY2WkqlXs; The fix: a file system the agent reads, line 56]
-- claim (explanation): Auré and an unnamed Cargo host says: Later in the webinar, the level 5 goal is described as the engine doing the job with no human review. [38:26, 38:53] Sells: Cargo (own-offer). [b5cY2WkqlXs; Five levels of autonomy, line 72]
-- example: Cargo's own repo opens many pull requests about things to build, which can be based on initiatives such as raising revenue and can name the TAM to engage. In one, the agent planned to engage 100 founder-led-sales accounts from YC and Speedrun; merging the pull request starts the work. [32:52, 33:22] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 139]
-- example: At Cargo the system can take over outbound, does customer success, ships product PRs from feedback and reads product logs to detect what needs improving. [33:57] Sells: Cargo (own-offer). [b5cY2WkqlXs; How Cargo runs it in-house, line 144]
-- claim (result): Auré and an unnamed Cargo host says: Getting from level 3 to level 4 took longer than expected. Too much autonomy early gives ideas that make no sense because the agent does not know the business; early pull requests made nonsensical suggestions about customers, markets to pursue and whom to contact. The agent has to be taught, iteratively, what matters and what does not. [37:01, 37:31, 37:56] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 151]
-- claim (prediction): Auré and an unnamed Cargo host says: Cargo aims to reach level 5 of GTM autonomy within six months. [38:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; Getting from level 3 to level 4, line 156]
-- claim (advice): Auré and an unnamed Cargo host says: The more detail on the plan and its constraints up front, the shorter the agent's learning period. Told only to raise revenue, for example, it may take the fastest route, such as asking customers to spend more, which may not be sensible. [38:53, 39:24] [b5cY2WkqlXs; Getting from level 3 to level 4, line 157]
-- example: Outbound needs no human until the lead reaches a salesperson. [41:01] [b5cY2WkqlXs; Bigger organizations, line 166]
-- claim (opinion): Auré and an unnamed Cargo host says: Not all of GTM can run automated, but some parts should be able to. [41:31] [b5cY2WkqlXs; Bigger organizations, line 167]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: Agents can give a team superpowers if they are built the right way. [01:49, 02:16] [-dwof7n7ELE; Position, line 13]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: Treat an agent like a new hire, not something that reads your mind from a few words. Give it the same context and feedback a person hired for that job would get. [20:31] [-dwof7n7ELE; Position, line 16]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: The payoff to weigh against the build effort is an agent that, set up correctly, does manual work nonstop, through nights and evenings, at over 98% accuracy instead of 10 to 30%. [18:48, 19:21] [-dwof7n7ELE; Agents as hires, line 80]
-- claim (opinion): Guillaume Jacquet and Matthew Volm says: Handing work to agents is uncomfortable for operators, because it is work they used to do themselves. [19:42] [-dwof7n7ELE; Agents as hires, line 82]
-- claim (advice): Guillaume Jacquet and Matthew Volm says: Prompting an agent is not very hard: write the prompt as the job description you would use to hire someone for that work, framed as a job to be done as product teams do. Results are much better this way. [21:00, 21:27] [-dwof7n7ELE; Agents as hires, line 85]
-- claim (method): Guillaume Jacquet and Matthew Volm says: His agent scorecard states the job it is hired to do; who it reports to (CRO or a lower manager, which shapes the depth of insight); cadence, such as weekly or daily; outputs that land in someone's inbox; trade-offs, meaning what the team stops doing; and KPIs and results, meaning how it works and what it should deliver. [21:49, 22:06, 22:33, 23:26] [-dwof7n7ELE; Agents as hires, line 90]
 
 ## Pain research
 
@@ -3231,6 +3319,31 @@ Items:
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan and Eric want GTM talk to move to X from LinkedIn [00:21:44, 00:21:51] [DtiKujg-gfc; Side topics, line 266]
 - claim (product): Alex Vacca says: With Apify, competitor research stops taking hours. [00:00:08, 00:00:37] [Ouq5ayjDmmI; Position, line 17]
 
+## Sales and marketing alignment
+
+Sources: 2
+Also called: revenue team, sales and marketing on the same page, sales buy-in
+
+Links:
+- is shaped by: Account-based marketing. Dave says ABM gets marketing and sales on the same page. [J4snZzT7HzY; Position, line 13]
+- link not explained: Relationship selling. [J4snZzT7HzY]
+- link not explained: Sales enablement. [J4snZzT7HzY]
+
+Items:
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The common thread across all four ABM plays in the session is that sales was involved from account selection onward. [00:13:47, 00:34:32, 00:40:00] [J4snZzT7HzY; Position, line 18]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Both the account owner and the regional sales VP agreed to Snowflake's CMO video program up front. [00:10:15] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 39]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The results of the CMO video play raised sales buy-in. [00:13:00] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 57]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The play worked because sales was in from the start: account choice, script writing and keen follow-up. [00:13:47] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 62]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He joined the first call with sales: sales ran their qualification and he handled the relationship side. [00:20:33] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 83]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sales and marketing should work as one revenue team; at Amsive they built rapport with sales through shared lunches and events. [00:20:33] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 95]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: A common ABM problem is that marketing picks accounts and builds creative, and then sales never uses it. [00:26:36] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 107]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The biggest ABM mistake is relying on tech without strategy and sales alignment; tech does little without them. [00:34:32, 00:47:22] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 146]
+- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The gifting play won sales alignment and executive buy-in internally. [00:43:58] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 166]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: At Lendio the AE is the centre of the marketing, appearing in ads, cold outreach, nurture, the handwritten note and the follow-up call, to build trust person-to-person, not only company-to-company. Prospects have said they saw the AE's face everywhere. [00:41:46, 00:42:12] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 196]
+- claim (advice): Crissy and Charlie says: Follow up with people who know you and have raised a hand. [32:45] [vguSh8vN00Y; Three audience groups (Charlie), line 188]
+- claim (prediction): Crissy and Charlie says: With good marketing, many people who know you but have not raised a hand will reach out when in market. [32:45, 33:05] [vguSh8vN00Y; Three audience groups (Charlie), line 189]
+- claim (opinion): Crissy and Charlie says: She doubts most companies' marketing is good enough for people who know them but have not raised a hand to come forward. [33:05] [vguSh8vN00Y; Three audience groups (Charlie), line 192]
+
 ## Sales team management
 
 Sources: 2
@@ -3654,28 +3767,6 @@ Items:
 - claim (opinion): Guillaume Jacquet and Matthew Volm says: The alternative to leading the AI work is being handed urgent tasks with no agenda of your own. [36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 181]
 - claim (opinion): Guillaume Jacquet and Matthew Volm says: Sticking with the status quo is how you end up on the chopping block, and there is plenty of unfinished strategic work to take on. [37:22, 37:48] [-dwof7n7ELE; The trap and the cost of waiting, line 183]
 
-## Sales and marketing alignment
-
-Sources: 1
-Also called: revenue team, sales and marketing on the same page, sales buy-in
-
-Links:
-- is shaped by: Account-based marketing. Dave says ABM gets marketing and sales on the same page. [J4snZzT7HzY; Position, line 13]
-- link not explained: Relationship selling. [J4snZzT7HzY]
-- link not explained: Sales enablement. [J4snZzT7HzY]
-
-Items:
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The common thread across all four ABM plays in the session is that sales was involved from account selection onward. [00:13:47, 00:34:32, 00:40:00] [J4snZzT7HzY; Position, line 18]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Both the account owner and the regional sales VP agreed to Snowflake's CMO video program up front. [00:10:15] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 39]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The results of the CMO video play raised sales buy-in. [00:13:00] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 57]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The play worked because sales was in from the start: account choice, script writing and keen follow-up. [00:13:47] [J4snZzT7HzY; Play 1: Joicee Lu, Snowflake, personalized CMO video ads, line 62]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He joined the first call with sales: sales ran their qualification and he handled the relationship side. [00:20:33] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 83]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sales and marketing should work as one revenue team; at Amsive they built rapport with sales through shared lunches and events. [00:20:33] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 95]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: A common ABM problem is that marketing picks accounts and builds creative, and then sales never uses it. [00:26:36] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 107]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The biggest ABM mistake is relying on tech without strategy and sales alignment; tech does little without them. [00:34:32, 00:47:22] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 146]
-- claim (result): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: The gifting play won sales alignment and executive buy-in internally. [00:43:58] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 166]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: At Lendio the AE is the centre of the marketing, appearing in ads, cold outreach, nurture, the handwritten note and the follow-up call, to build trust person-to-person, not only company-to-company. Prospects have said they saw the AE's face everywhere. [00:41:46, 00:42:12] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 196]
-
 ## SEO content
 
 Sources: 1
@@ -3785,6 +3876,7 @@ Items:
 - pudUuhy5BgQ: If I Started as a GTM Engineer in 2026, I'd Do This, Michael Saruggia. https://www.youtube.com/watch?v=pudUuhy5BgQ
 - qw0xdTtzK1w: Claude Code + Karpathy Destroys Every Lead Gen Agency, Eric Nowoslawski. https://www.youtube.com/watch?v=qw0xdTtzK1w
 - t2G1N1pS_dY: How To Write Copy So Good it Feels Illegal (with claude code), Jayden Leilua. https://www.youtube.com/watch?v=t2G1N1pS_dY
+- vguSh8vN00Y: Can AI Really do More with Less Time?, Clay v. Claude Code, Replace Scoring with Signals?, Crissy and Charlie. https://www.youtube.com/watch?v=vguSh8vN00Y
 - xLgUmmygR2I: How To Send 1,000 Cold Emails/day So You Never Have to Cold Call Again, Jayden Leilua. https://www.youtube.com/watch?v=xLgUmmygR2I
 - xcmKswWJSY0: How Air.inc Runs Outbound as a State Machine | Tom Bonagura, GTM Engineer, Tom Bonagura (audience members ask questions). https://www.youtube.com/watch?v=xcmKswWJSY0
 - xmaYkKmE0aM: I Tried sending 62,000 Cold Emails in a week (raw results), Jayden Leilua. https://www.youtube.com/watch?v=xmaYkKmE0aM
