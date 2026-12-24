@@ -16,7 +16,7 @@ None yet.
 - Crissy: apart from hand raisers, scored MQLs often convert about the same as outbound unless the scoring is very strict. [27:38, 28:04]
 
 ## Actions and next steps
-- Charlie: Matt on the CS2 team will analyse how many MQLs from this client were recycled and later converted as hand raisers. [36:02, 36:32]
+- Charlie: Matt on the CS2 team will analyse how many MQLs from this client were recycled and later converted as hand raisers. (name not checked) [36:02, 36:32]
 - Charlie: the analysis will test whether people who become ready would reach out anyway if MQLs were turned off. [36:32]
 - Charlie: CS2 will probably then recommend that this client turn scored MQLs off and focus on true buying signals. [36:32, 37:03]
 - Charlie: listeners whose scored MQLs do perform well are asked to say what they do differently. [38:56]
@@ -29,7 +29,7 @@ None yet.
 - Crissy: that view is probably the opposite of what VCs want to hear. [02:14]
 - Charlie: his view has swung between AI taking everything and AI being useless after a bad Claude Code session. [02:42]
 - Charlie: AI is an incredible tool that will greatly improve what go-to-market teams can do. [03:11]
-- Charlie: a teammate, Alison, said much of her current work is complex because AI now takes the simple tasks. [03:11, 03:41]
+- Charlie: a teammate, Alison, said much of her current work is complex because AI now takes the simple tasks. (name not checked) [03:11, 03:41]
 - Charlie: repetitive work such as list scrubbing used to give the brain a break. [03:41]
 - Charlie: many ops people now spend the day on hard work plus coaching AI on easy work, which can be overwhelming. [03:41]
 - Charlie: AI will open up things that were never possible before. [04:09]
@@ -128,7 +128,7 @@ None yet.
 - Charlie: client example, a Clay process finds and refreshes contacts in CRM for new accounts and accounts that meet thresholds. [21:56]
 - Charlie: AI is needed to structure unstructured data such as job descriptions. [22:27, 24:14]
 - Charlie: the reasoning agent belongs on top of all the inputs, to make sense of them. [22:53]
-- Charlie: client example, Actively AI reasons over the inputs and picks which accounts go to sales and when. [22:53]
+- Charlie: client example, Actively AI reasons over the inputs and picks which accounts go to sales and when. (name not checked) [22:53]
 - Charlie: in that setup it also gives the rep the context for how to prospect the account. [22:53]
 - Charlie: it also writes the emails for the rep. [22:53]
 - Crissy: data and enrichment run by automation, while the agent reasons and serves results to the rep. [23:22]
@@ -214,7 +214,7 @@ None yet.
 
 ## Side topics
 - Crissy: she will attend the event of Winning by Design, which she calls a great agency, in San Francisco the following week. [00:00, 00:26]
-- Crissy: they hope to go to Demand and Expand the week after that. [00:26, 01:20]
+- Crissy: they hope to go to Demand and Expand the week after that. (name not checked) [00:26, 01:20]
 - A speaker: a discount code is mentioned for CMOs or CROs in San Francisco (event not clear). [01:49]
 - Charlie: events are now worth attending for AI content and networking. [01:20]
 - Charlie: CS2 has an earlier podcast video on its AI pipeline analysis. [36:02]

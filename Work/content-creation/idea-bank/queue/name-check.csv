@@ -1668,3 +1668,37 @@ eIO90LOus90,Topline (podcast),227,company,SpaceX,confirmed,,SpaceX,transcript
 eIO90LOus90,Topline (podcast),229,person,Team member Leonard,confirmed,,Leonard,transcript
 eIO90LOus90,Topline (podcast),229,person,Team member Neil,not settled,,Neil,none
 eIO90LOus90,Topline (podcast),229,person,Team member Kyla,not settled,,Kyla,none
+vguSh8vN00Y,CS2 - GTM Ops,1,tool,"Clay, GTM data tool",confirmed,,Clay,title or description
+vguSh8vN00Y,CS2 - GTM Ops,1,tool,"Claude Code, coding tool",confirmed,,Claude Code,title or description
+vguSh8vN00Y,CS2 - GTM Ops,3,company,"CS2, channel and podcast company",confirmed,,CS2,title or description
+vguSh8vN00Y,CS2 - GTM Ops,3,tool,"YouTube, video platform",confirmed,,YouTube,title or description
+vguSh8vN00Y,CS2 - GTM Ops,4,person,"Crissy, host",confirmed,,Crissy,title or description
+vguSh8vN00Y,CS2 - GTM Ops,4,person,"Charlie, host",confirmed,,Charlie,title or description
+vguSh8vN00Y,CS2 - GTM Ops,7,person,"Rahul, named in the FIXED heading",not settled,,Rahul,none
+vguSh8vN00Y,CS2 - GTM Ops,19,person,"Matt, CS2 teammate",not settled,,Matt,none
+vguSh8vN00Y,CS2 - GTM Ops,32,person,"Alison, CS2 teammate",not settled,,Alison,none
+vguSh8vN00Y,CS2 - GTM Ops,46,tool,"Salesforce, CRM",confirmed,,Salesforce,transcript
+vguSh8vN00Y,CS2 - GTM Ops,49,number,Charlie: CRMs backed by billions of dollars still,confirmed,,three,transcript
+vguSh8vN00Y,CS2 - GTM Ops,53,company,"Gong, company whose CEO posted",confirmed,,Gong,transcript
+vguSh8vN00Y,CS2 - GTM Ops,53,number,"Building share of the work, 10%",confirmed,,10,transcript
+vguSh8vN00Y,CS2 - GTM Ops,53,number,"Running and supporting share, 90%",confirmed,,90,transcript
+vguSh8vN00Y,CS2 - GTM Ops,56,number,Crissy: who is on call at 3 a.m.,confirmed,,3,transcript
+vguSh8vN00Y,CS2 - GTM Ops,72,number,"Charlie: example of the mismatch, a build might",confirmed,,three,transcript
+vguSh8vN00Y,CS2 - GTM Ops,72,number,"Charlie: example of the mismatch, a build might",confirmed,,three,transcript
+vguSh8vN00Y,CS2 - GTM Ops,81,tool,"Claude, AI model Clay connects to",confirmed,,Claude,title or description
+vguSh8vN00Y,CS2 - GTM Ops,81,tool,"Functions, Clay release",not settled,,Functions,none
+vguSh8vN00Y,CS2 - GTM Ops,84,tool,"LinkedIn, social network",confirmed,,LinkedIn,title or description
+vguSh8vN00Y,CS2 - GTM Ops,86,tool,"n8n, automation tool",confirmed,,n8n,transcript
+vguSh8vN00Y,CS2 - GTM Ops,101,number,Charlie: his maturity framework's level two is a,confirmed,,two,transcript
+vguSh8vN00Y,CS2 - GTM Ops,112,number,Crissy: much of the value will come from,confirmed,,three,transcript
+vguSh8vN00Y,CS2 - GTM Ops,113,number,Crissy: level three work may later become level,confirmed,,three,transcript
+vguSh8vN00Y,CS2 - GTM Ops,113,number,Crissy: level three work may later become level,confirmed,,four,transcript
+vguSh8vN00Y,CS2 - GTM Ops,118,number,Charlie: level four is an automated agent with,confirmed,,four,transcript
+vguSh8vN00Y,CS2 - GTM Ops,119,number,"Charlie: core enrichment, even complex agent-based research on",confirmed,,three,transcript
+vguSh8vN00Y,CS2 - GTM Ops,124,number,Crissy: the one case she sees for a,confirmed,,four,transcript
+vguSh8vN00Y,CS2 - GTM Ops,131,tool,"Actively AI, reasoning tool for accounts",not settled,,Actively AI,none
+vguSh8vN00Y,CS2 - GTM Ops,157,number,Charlie: they have argued for about 10 years,confirmed,,10,transcript
+vguSh8vN00Y,CS2 - GTM Ops,158,number,"Charlie: one client's scoring was broken, with thousands",confirmed,,six,transcript
+vguSh8vN00Y,CS2 - GTM Ops,174,number,Charlie: meaningful outbound should probably convert far better,confirmed,,0.1,transcript
+vguSh8vN00Y,CS2 - GTM Ops,216,company,"Winning by Design, event host",confirmed,,Winning by Design,transcript
+vguSh8vN00Y,CS2 - GTM Ops,217,other,"Demand and Expand, event",not settled,,Demand and Expand,none
