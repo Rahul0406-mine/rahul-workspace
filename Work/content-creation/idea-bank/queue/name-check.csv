@@ -1855,3 +1855,43 @@ i_c2163FBtU,Hlib Storchak,89,other,"Shoptalk, conference with the attendee list"
 i_c2163FBtU,Hlib Storchak,90,tool,"Cookie tool heard as ""cookie cutter""",not settled,,cookie cutter,none
 i_c2163FBtU,Hlib Storchak,98,tool,"VS Code, code editor",confirmed,,VS Code,transcript
 i_c2163FBtU,Hlib Storchak,99,tool,"GitHub, code hosting",confirmed,,GitHub,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),1,tool,"Claude, the AI tool",confirmed,,Claude,title or description
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),3,person,"Alex Vacca, the speaker",confirmed,,Alex Vacca,title or description
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),3,company,"ColdIQ, company in channel name",confirmed,,ColdIQ,title or description
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),3,tool,YouTube platform,not settled,,YouTube,none
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),4,tool,LinkedIn platform,confirmed,,LinkedIn,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),7,person,"Rahul, named in the FIXED heading",not settled,,Rahul,none
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),11,number,Main claim: most tutorials miss two pieces that,confirmed,,two,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),13,number,Missing piece 1 is a data source that,confirmed,,1,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),14,number,"Missing piece number 2, tiering system",confirmed,,2,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),16,number,Result cited: one campaign built this way had,confirmed,,830,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),16,number,Result cited: one campaign built this way had,confirmed,,5.5,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),17,company,"Frontal, Alex's agency",confirmed,,Frontal,title or description
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),17,number,Credential: runs the agency Frontal and has worked,confirmed,,250,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),21,tool,"Apollo, lead source",confirmed,,Apollo,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),21,tool,"AP5, second lead source",not settled,,AP5,none
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),36,number,"The filter removes poor fits, then puts the",confirmed,,three,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),44,tool,"Apify, scraping tool",confirmed,,Apify,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),45,tool,"Origami, lead data and sending tool",not settled,,Origami,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),49,tool,"Instagram, actor source",confirmed,,Instagram,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),49,tool,"Google Maps, actor source",confirmed,,Google Maps,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),57,tool,Claude Code,confirmed,,Claude Code,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),63,number,Pick your recent posts; Alex uses three of,confirmed,,three,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),69,number,"1 Head of sales, VP sales, CRO, founder",confirmed,,1,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),69,number,"1 Head of sales, VP sales, CRO, founder",confirmed,,20,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),70,number,2 Go-to-market roles at B2B VC-backed companies,confirmed,,2,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),71,number,3 Everyone else,confirmed,,3,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),74,tool,"Clay, compared with Origami",confirmed,,Clay,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),84,number,Ask for 10 tier 1 profiles and a,confirmed,,10,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),84,number,Ask for 10 tier 1 profiles and a,confirmed,,1,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),85,number,The agent returned a shortlist of four tier,confirmed,,four,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),85,number,The agent returned a shortlist of four tier,confirmed,,1,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),85,number,The agent returned a shortlist of four tier,confirmed,,10,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),88,number,The result is a three-step LinkedIn sequence.,confirmed,,three,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),91,number,"With no reply, another message goes out six",confirmed,,six,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),98,number,"1 All in, potentially multichannel with cold calls,",confirmed,,1,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),99,number,2 Account executives reach out by hand,confirmed,,2,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),100,number,Tier number 3 in tier table,confirmed,,3,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),102,number,"For tier 1, consider changing the offer.",confirmed,,1,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),103,number,"For tier 1, consider free work to get",confirmed,,1,transcript
+KBOk_ePE9Fk,Alex Vacca (ColdIQ co-founder),108,number,"He offers a free 30-minute Frontal call, linked",confirmed,,30,transcript
