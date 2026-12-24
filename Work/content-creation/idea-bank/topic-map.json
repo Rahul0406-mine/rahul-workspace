@@ -853,6 +853,34 @@
      "where": "Side topics, line 133"
     }
    }
+  },
+  "i_c2163FBtU": {
+   "title": "I Built a GTM Operating System with Claude Code (Learn HOW)",
+   "speaker": "Hlib Storchak",
+   "file": "Work/condensed/i-built-a-gtm-operating-system-with-claude.md",
+   "link": "https://www.youtube.com/watch?v=i_c2163FBtU",
+   "interests": {
+    "Strongest Group": {
+     "kind": "own-offer",
+     "seen_in": "i_c2163FBtU",
+     "where": "Side topics, line 108"
+    },
+    "Salesforge": {
+     "kind": "partner",
+     "seen_in": "i_c2163FBtU",
+     "where": "Side topics, line 109"
+    },
+    "Clay": {
+     "kind": "partner",
+     "seen_in": "i_c2163FBtU",
+     "where": "Side topics, line 110"
+    },
+    "Prospeo": {
+     "kind": "partner",
+     "seen_in": "i_c2163FBtU",
+     "where": "Side topics, line 111"
+    }
+   }
   }
  },
  "topics": {
@@ -9194,6 +9222,111 @@
      "quote": "The engine sends a live review link when it finishes. [19:44, 20:05]",
      "where": "Step 11: review and launch, line 173",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Strongest Group",
+     "text": "He counts Claude Code as one more employee, used to run the agency's go-to-market operations. [00:00]",
+     "quote": "He counts Claude Code as one more employee, used to run the agency's go-to-market operations. [00:00]",
+     "where": "Position, line 12",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The Claude Code setup approach can be copied by and is useful for any company or startup founder, not only go-to-market agencies. [01:22, 01:48]",
+     "quote": "He says the approach can be copied by and is useful for any company or startup founder, not only go-to-market agencies. [01:22, 01:48]",
+     "where": "Position, line 13",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "His setup is not perfect and much still needs improving: he expects experienced coders to find mistakes and flaws, and says others on LinkedIn and X are building things well beyond his level. [02:12, 10:42, 11:12]",
+     "quote": "He expects experienced coders to find mistakes and flaws in his setup. [02:12]",
+     "where": "Position, line 15",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Strongest Group",
+     "text": "The setup has worked really well for his team and adds leverage to operations: a couple of clicks now ships many updates and automates tasks such as client onboarding. [02:12, 11:12]",
+     "quote": "He says the setup has worked really well for his team and adds leverage to operations. [02:12]",
+     "where": "Position, line 16",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Ignoring Claude Code in 2026 is ridiculous. [11:12, 11:37]",
+     "quote": "He calls ignoring Claude Code in 2026 ridiculous. [11:12, 11:37]",
+     "where": "Position, line 20",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Claude Code is an AI agent that writes code, can build a codebase from scratch, and can find and fix mistakes in existing code. Given access to your computer, it creates the folders that hold the code, materials and builds. [00:26, 00:53, 02:42, 03:00]",
+     "quote": "It is an AI agent that writes code. [00:26]",
+     "where": "What Claude Code is, line 23",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Claude Code installs with a single line, connects to your Claude account, and runs on desktop, in a terminal or on a phone. [00:53, 01:22]",
+     "quote": "It installs with a single line and connects to your Claude account. [00:53]",
+     "where": "What Claude Code is, line 24",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "A clients folder holds a separate folder for each of the roughly 14 clients, which makes navigation easy. The onboarding form, called the GTM intelligence form, sits as an MD file in the client's folder. [03:00, 03:29, 04:26]",
+     "quote": "A clients folder holds a separate folder for each of the roughly 14 clients, which makes navigation easy. [03:00, 03:29]",
+     "where": "Client folders, line 33",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "A campaign creation bot, which he says works pretty well, creates campaigns from zero: it takes the deep research and the client's filled-in onboarding form, combines them, applies his own frameworks based on the agency's best-performing strategies, copy and offers, and asks Claude Code for a new approach and new campaigns for that client. [03:56, 04:26]",
+     "quote": "He has a bot that creates campaigns from zero, and says it works pretty well. [03:56, 04:26]",
+     "where": "Campaign creation agent, line 42",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He works with Claude Code in the terminal and prefers it, and the terminal view he shows is closer to his real working setup than a demo. VS Code is an alternative. [09:25, 10:42]",
+     "quote": "The terminal view he shows is closer to his real working setup than a demo. [09:25]",
+     "where": "Working from the terminal, line 96",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Code hosted on GitHub can be synced so the repository updates automatically. [09:52]",
+     "quote": "Code hosted on GitHub can be synced so the repository updates automatically. [09:52]",
+     "where": "Working from the terminal, line 99",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Asked to find the script and materials in the YouTube folder for a planned video on Claude Code in GTM, Claude Code created a folder structure and described the folders. He says he probably does not follow that structure and that this does not matter. [09:52, 10:18]",
+     "quote": "Example request: find the script and materials in the YouTube folder for a planned video on Claude Code in GTM. [09:52, 10:18]",
+     "where": "Working from the terminal, line 100",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {
@@ -9558,6 +9691,28 @@
       "quote": "The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. [02:28]",
       "where": "Step 1: client brief (crib sheet), line 31"
      }
+    ],
+    "marketing analytics": [
+     {
+      "source": "i_c2163FBtU",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "marketing analytics",
+      "reason": "Claude Code is given the API key and builds the client reporting setup.",
+      "quote": "Setup: give Claude Code the API key, let it work out the rest, then pick a dashboard format. [06:12]",
+      "where": "Client reporting dashboard, line 61"
+     }
+    ],
+    "content creation": [
+     {
+      "source": "i_c2163FBtU",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "content creation",
+      "reason": "He says Claude Code is used to write LinkedIn posts.",
+      "quote": "Personal brand use: he says Claude Code is pretty good at writing LinkedIn posts. [12:05]",
+      "where": "Side topics, line 105"
+     }
     ]
    },
    "sources": [
@@ -9585,7 +9740,8 @@
     "3jIhI-joTMc",
     "53XfM3wM7HI",
     "b5cY2WkqlXs",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "i_c2163FBtU"
    ]
   },
   "pain research": {
@@ -11409,6 +11565,15 @@
      "quote": "You will probably have some risk reversal, or an offer that carries little risk by nature. [09:27]",
      "where": "When someone replies, line 107",
      "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "A copy and offer creation skill drafts both from the onboarding materials, aiming for the offers the AI judges most promising and quickest to get results. The knowledge base normally holds PDFs on how the agency writes copy and does its work. [04:26, 04:54]",
+     "quote": "A copy and offer creation skill drafts both from the onboarding materials. [04:26]",
+     "where": "Skills and knowledge base, line 50",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {
@@ -11602,6 +11767,17 @@
       "quote": "Reply rate depends mostly on list quality and the offer. [01:22]",
       "where": "Results to expect, line 38"
      }
+    ],
+    "campaign briefs": [
+     {
+      "source": "i_c2163FBtU",
+      "type": "shapes",
+      "from": "campaign briefs",
+      "to": "offer creation",
+      "reason": "Copy and offers are drafted from the onboarding materials.",
+      "quote": "A copy and offer creation skill drafts both from the onboarding materials. [04:26]",
+      "where": "Skills and knowledge base, line 50"
+     }
     ]
    },
    "sources": [
@@ -11617,7 +11793,8 @@
     "3jIhI-joTMc",
     "BUG4J-NFA9A",
     "rAnJtbvq6xo",
-    "HTAf1pWvUcY"
+    "HTAf1pWvUcY",
+    "i_c2163FBtU"
    ]
   },
   "choosing an ai model for writing": {
@@ -12535,6 +12712,15 @@
      "quote": "Interest: he has an affiliate link for Sendivo and gets a kickback from it. [08:33, 11:19]",
      "where": "Side topics, line 126",
      "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Strongest Group",
+     "text": "He sells what is shown: the video description offers a paid build and run of outbound systems by his agency, starting with a discovery call. [00:00]",
+     "quote": "He sells what is shown: the description offers a paid build and run of outbound systems by his agency, starting with a discovery call. [00:00]",
+     "where": "Side topics, line 108",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {},
@@ -12570,7 +12756,8 @@
     "eIO90LOus90",
     "vguSh8vN00Y",
     "rAnJtbvq6xo",
-    "HTAf1pWvUcY"
+    "HTAf1pWvUcY",
+    "i_c2163FBtU"
    ]
   },
   "personalization": {
@@ -17718,6 +17905,15 @@
      "quote": "Host: GTM suits autonomy and it is a matter of time, though current organization structures make it harder. [43:26]",
      "where": "Where this is going, line 183",
      "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He says he is not a coder, and builds systems as a go-to-market engineer without writing code himself. [01:48]",
+     "quote": "He says he is not a coder, and builds systems as a go-to-market engineer without writing code himself. [01:48]",
+     "where": "Position, line 14",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {
@@ -17921,7 +18117,8 @@
     "pudUuhy5BgQ",
     "JV1rc3lbUZ4",
     "3jIhI-joTMc",
-    "b5cY2WkqlXs"
+    "b5cY2WkqlXs",
+    "i_c2163FBtU"
    ]
   },
   "seo content": {
@@ -18170,6 +18367,24 @@
      "quote": "He says everything he showed can be done in Graphed.",
      "where": "Side topics, line 92",
      "source": "paF4J941uqg"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "To set up the client reporting integrations, give Claude Code the API key, let it work out the rest (it reads API documentation in seconds and integrations are built by connecting API keys), then pick a dashboard format. [04:54, 05:21, 06:12]",
+     "quote": "Claude Code reads API documentation in seconds. [04:54, 05:21]",
+     "where": "Client reporting dashboard, line 55",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Salesforge",
+     "text": "Each client has a dashboard that pulls all campaigns and results from Salesforge, the sending tool, and gets a detailed report each Friday, for example at 2 pm CT, covering the past week's launched campaigns and results. He values this reporting layer because clients can easily see what is happening. [05:21, 05:46, 06:12]",
+     "quote": "Each client has a dashboard that pulls all campaigns and results from Salesforge, the sending tool. [05:21, 05:46]",
+     "where": "Client reporting dashboard, line 57",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {
@@ -18183,10 +18398,22 @@
       "quote": "Next step after publishing: track the versus campaign.",
       "where": "Tracking and improving, line 74"
      }
+    ],
+    "ai assistants in outbound": [
+     {
+      "source": "i_c2163FBtU",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "marketing analytics",
+      "reason": "Claude Code is given the API key and builds the client reporting setup.",
+      "quote": "Setup: give Claude Code the API key, let it work out the rest, then pick a dashboard format. [06:12]",
+      "where": "Client reporting dashboard, line 61"
+     }
     ]
    },
    "sources": [
-    "paF4J941uqg"
+    "paF4J941uqg",
+    "i_c2163FBtU"
    ]
   },
   "outbound system architecture": {
@@ -21084,6 +21311,56 @@
      "quote": "Charlie: keep AI for what if-then logic cannot solve and for things not possible before. [24:14]",
      "where": "Enrichment and agents, line 136",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "An integrations folder holds Python scripts and data for the integrations and tools used daily, including Serper, Instantly (sending), Typeform (creating onboarding forms), HubSpot (CRM integration), and the OpenAI client and Anthropic client (deep research through the API account). [06:12, 06:39, 07:06]",
+     "quote": "It holds Python scripts and data for the integrations and tools used daily. [06:12, 06:39, 07:06]",
+     "where": "Integrations folder, line 64",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "tool",
+     "interest": "Clay",
+     "text": "Clay is one of the tools in the agency's integrations folder. It is named in the video and carries his affiliate link in the description. [06:39]",
+     "quote": "| Clay | | [06:39] |",
+     "where": "Integrations folder, line 68",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "tool",
+     "interest": "Prospeo",
+     "text": "Prospeo is in the agency's integrations folder as a database. It is named in the video and carries his affiliate link in the description. [06:39]",
+     "quote": "| Prospeo | Database | [06:39] |",
+     "where": "Integrations folder, line 71",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "tool",
+     "interest": "Salesforge",
+     "text": "Salesforge is in the agency's integrations folder as a sending tool. It is named in the video and carries his affiliate link in the description. [05:46, 06:39]",
+     "quote": "| Salesforge | Sending | [06:39] |",
+     "where": "Integrations folder, line 73",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Workflows are created with Python scripts, for example client onboarding, a GTM strategy builder and an ICP list builder. [07:06, 07:34]",
+     "quote": "Workflows are created with Python scripts. [07:06]",
+     "where": "Workflows, line 80",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Fed with each tool's capabilities, the AI picks the most suitable tool for a given client. [07:34]",
+     "quote": "Fed with each tool's capabilities, the AI picks the most suitable tool for a given client. [07:34]",
+     "where": "Workflows, line 84",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {
@@ -21182,7 +21459,8 @@
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "i_c2163FBtU"
    ]
   },
   "work logging and handoff": {
@@ -28366,6 +28644,22 @@
      "quote": "Government contractors and regulated, registered businesses appear in public databases that are legal to scrape. [40:27]",
      "where": "Public-record industries, line 237",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Firecrawl is a custom scraping tool that saves working out how to scrape a site yourself. Setup: copy the API key from the Firecrawl dashboard and give the website to scrape. [06:39, 08:02, 08:31]",
+     "quote": "| Firecrawl | Scraping | [06:39] |",
+     "where": "Integrations folder, line 69",
+     "source": "i_c2163FBtU"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Recent use case, the gated attendee list of the Shoptalk conference: Claude Code suggested \"cookie cutter\" (name not checked) to capture cookies and read the applied filters from the cookie script, Firecrawl then found and scraped the people, and they were contacted using their email addresses. [08:31, 08:57]",
+     "quote": "Recent use case: the gated attendee list of the Shoptalk conference. [08:31]",
+     "where": "Scraping a gated attendee list, line 89",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {
@@ -28443,6 +28737,17 @@
       "quote": "| html2text (open source library) | Website crawling to find keywords such as meeting booking wording | [06:14] |",
       "where": "Data tools, line 133"
      }
+    ],
+    "event based outreach": [
+     {
+      "source": "i_c2163FBtU",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "event based outreach",
+      "reason": "Firecrawl scraped the people on a conference attendee list, who were then emailed.",
+      "quote": "Firecrawl then found and scraped the people. [08:57]",
+      "where": "Scraping a gated attendee list, line 91"
+     }
     ]
    },
    "sources": [
@@ -28450,7 +28755,8 @@
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
     "qw0xdTtzK1w",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "i_c2163FBtU"
    ]
   },
   "creator and content research": {
@@ -28686,6 +28992,15 @@
      "quote": "Delivery after signing is more standardised. [11:24]",
      "where": "What it gives you, line 151",
      "source": "BUG4J-NFA9A"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Strongest Group",
+     "text": "Hlib Storchak's agency, Strongest Group, serves 14 clients with a team of three people. [00:00]",
+     "quote": "His agency, Strongest Group, serves 14 clients with a team of three people. [00:00]",
+     "where": "Position, line 11",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {
@@ -28717,7 +29032,8 @@
     "I8hLGFE2YNY",
     "CdHBkAhQHNc",
     "qw0xdTtzK1w",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "i_c2163FBtU"
    ]
   },
   "winning first clients": {
@@ -30654,11 +30970,33 @@
      "quote": "Client result: about 30 positive replies from 100 or 200 messages before Dreamforce. [01:03:14]",
      "where": "11. Event plays, line 362",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Conference outreach angle for Shoptalk: say you saw they are going to Shoptalk, you are going too, state what you do and ask to meet. [08:57]",
+     "quote": "Outreach angle: say you saw they are going to Shoptalk, you are going too, state what you do and ask to meet. [08:57]",
+     "where": "Scraping a gated attendee list, line 93",
+     "source": "i_c2163FBtU"
     }
    ],
-   "related": {},
+   "related": {
+    "web scraping tools": [
+     {
+      "source": "i_c2163FBtU",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "event based outreach",
+      "reason": "Firecrawl scraped the people on a conference attendee list, who were then emailed.",
+      "quote": "Firecrawl then found and scraped the people. [08:57]",
+      "where": "Scraping a gated attendee list, line 91"
+     }
+    ]
+   },
    "sources": [
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "i_c2163FBtU"
    ]
   },
   "company context for agents": {
@@ -31842,6 +32180,15 @@
      "quote": "The brief should state who not to target as well as the ideal customer. [10:11]",
      "where": "Step 1: client brief (crib sheet), line 37",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "When a new client signs, a deep research agent researches their industry, competitors and more, and creates and sends onboarding forms. He estimates this happens within 15 minutes of the company signing up to Slack. [03:29, 03:56]",
+     "quote": "When a new client signs, the agent researches their industry, competitors and more. [03:29]",
+     "where": "Deep research agent, line 37",
+     "source": "i_c2163FBtU"
     }
    ],
    "related": {
@@ -31855,10 +32202,22 @@
       "quote": "The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. [02:28]",
       "where": "Step 1: client brief (crib sheet), line 31"
      }
+    ],
+    "offer creation": [
+     {
+      "source": "i_c2163FBtU",
+      "type": "shapes",
+      "from": "campaign briefs",
+      "to": "offer creation",
+      "reason": "Copy and offers are drafted from the onboarding materials.",
+      "quote": "A copy and offer creation skill drafts both from the onboarding materials. [04:26]",
+      "where": "Skills and knowledge base, line 50"
+     }
     ]
    },
    "sources": [
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "i_c2163FBtU"
    ]
   },
   "cold sms outreach": {
@@ -32106,6 +32465,41 @@
    },
    "sources": [
     "HTAf1pWvUcY"
+   ]
+  },
+  "content creation": {
+   "name": "Content creation",
+   "aliases": [
+    "LinkedIn posts",
+    "YouTube video strategy",
+    "personal brand content"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "For personal brand use, Claude Code is pretty good at writing LinkedIn posts and also creates YouTube video strategy. [12:05]",
+     "quote": "Personal brand use: he says Claude Code is pretty good at writing LinkedIn posts. [12:05]",
+     "where": "Side topics, line 105",
+     "source": "i_c2163FBtU"
+    }
+   ],
+   "related": {
+    "ai assistants in outbound": [
+     {
+      "source": "i_c2163FBtU",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "content creation",
+      "reason": "He says Claude Code is used to write LinkedIn posts.",
+      "quote": "Personal brand use: he says Claude Code is pretty good at writing LinkedIn posts. [12:05]",
+      "where": "Side topics, line 105"
+     }
+    ]
+   },
+   "sources": [
+    "i_c2163FBtU"
    ]
   }
  }

@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 32
+Sources: 33
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -99,6 +99,7 @@ Also called: selling through videos
 - claim (unknown): Crissy and Charlie says: Seller interest: the channel is CS2's own, and the hosts cite CS2's client work, maturity framework and videos. [14:54, 36:02] Sells: CS2 (own-offer). [vguSh8vN00Y; Side topics, line 221]
 - claim (product): Michael Kyriakides says: He is the founder of Prospectology, which sets up outbound engines like this for clients, so he gains from the method shown. He asks viewers to book a call if they want one built for them, with the link in the description. [00:12, 00:41, 21:34] Sells: Prospectology (own-offer). [rAnJtbvq6xo; Side topics, line 192]
 - claim (method): Hoani Taylor says: He has an affiliate link for Sendivo and gets a kickback from it, and asks viewers who book a Sendivo call to say he referred them. [08:33, 11:19] Sells: Sendivo (partner). [HTAf1pWvUcY; Side topics, line 126]
+- claim (product): Hlib Storchak says: He sells what is shown: the video description offers a paid build and run of outbound systems by his agency, starting with a discovery call. [00:00] Sells: Strongest Group (own-offer). [i_c2163FBtU; Side topics, line 108]
 
 ## Speaker background
 
@@ -233,7 +234,7 @@ Also called: guest background, who is speaking
 
 ## AI assistants in outbound
 
-Sources: 25
+Sources: 26
 Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams
 
 Links:
@@ -249,6 +250,7 @@ Links:
 - is a tool for: Cold email copy. The email scripts were written with the AI script writer. [N_HAfuyMlpM; Step 3: email copy, line 125]
 - is set against: Cold email copy. Alan sets strong copy that is not AI written against AI-written copy. [EWSGECVxbCc; AI agents sending email, line 111]
 - is shaped by: Company context for agents. An agent is useless without context, so context capture comes first. [b5cY2WkqlXs; Cookbooks, line 101]
+- is a tool for: Content creation. He says Claude Code is used to write LinkedIn posts. [i_c2163FBtU; Side topics, line 105]
 - is a tool for: Data enrichment. He says Clay inside Claude gets contact details quickly. [ko1iHUuk3vA; Position, line 19]
 - comes after: Data enrichment. Emails and phones are enriched before AI research runs. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 121]
 - is a tool for: Data enrichment. Claude Code, with company tools connected, is used to run enrichment logic. [dWLu_pxswo8; Tool stack, line 134]
@@ -257,6 +259,7 @@ Links:
 - is a tool for: List building. He uses Claude Code plugged into databases to build and enrich lists. [RLHzU2_Xl5g; Position, line 14]
 - is a tool for: List building. His Claude Code skill pins down the ICP, scrapes, filters and checks leads. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 180]
 - is a tool for: List building. Grok Bot with Clay makes a list that would be hard to build without manual work fairly easy. [NjNHNa1R_OM; Campaign 2: shared interests, line 77]
+- is a tool for: Marketing analytics. Claude Code is given the API key and builds the client reporting setup. [i_c2163FBtU; Client reporting dashboard, line 61]
 - is a tool for: Outbound system architecture. Claude and Deepline built the outbound system from his whiteboard spec. [xcmKswWJSY0; How it was built, line 46]
 - is a tool for: Outbound system architecture. Agents write and run the code that builds GTM systems. [dvSdi86fa9A; Why it changes now, line 134]
 - is a tool for: Pain research. Claude turns the ideal customer into keywords, pains and subreddits. [xmaYkKmE0aM; Step 3: offer, line 60]
@@ -516,6 +519,18 @@ Items:
 - claim (method): Michael Kyriakides says: Data sources have sometimes made things up or given a wrong date, so every date or claim taken from Exa, Parallel or PredictLeads is fact-checked. Each claim needs a clickable source that supports what the copy says. [17:56, 18:25, 18:48] [rAnJtbvq6xo; Step 10: check everything, line 162]
 - claim (method): Michael Kyriakides says: Nothing is sent until the operator (Prospectology) approves it, and the client also reviews for tone and brand. On a campaign of 5,000, they try to check 20 to 30 percent by eye, one at a time. [19:03, 19:32] [rAnJtbvq6xo; Step 11: review and launch, line 170]
 - claim (method): Michael Kyriakides says: The engine sends a live review link when it finishes, showing the copy, the personas found and some of the enrichment. Each draft can be improved, rejected or edited, and approved copy is then pushed to the sending channels. [19:44, 20:05] [rAnJtbvq6xo; Step 11: review and launch, line 173]
+- claim (method): Hlib Storchak says: He counts Claude Code as one more employee, used to run the agency's go-to-market operations. [00:00] Sells: Strongest Group (own-offer). [i_c2163FBtU; Position, line 12]
+- claim (opinion): Hlib Storchak says: The Claude Code setup approach can be copied by and is useful for any company or startup founder, not only go-to-market agencies. [01:22, 01:48] [i_c2163FBtU; Position, line 13]
+- claim (opinion): Hlib Storchak says: His setup is not perfect and much still needs improving: he expects experienced coders to find mistakes and flaws, and says others on LinkedIn and X are building things well beyond his level. [02:12, 10:42, 11:12] [i_c2163FBtU; Position, line 15]
+- claim (result): Hlib Storchak says: The setup has worked really well for his team and adds leverage to operations: a couple of clicks now ships many updates and automates tasks such as client onboarding. [02:12, 11:12] Sells: Strongest Group (own-offer). [i_c2163FBtU; Position, line 16]
+- claim (opinion): Hlib Storchak says: Ignoring Claude Code in 2026 is ridiculous. [11:12, 11:37] [i_c2163FBtU; Position, line 20]
+- tool: Claude Code is an AI agent that writes code, can build a codebase from scratch, and can find and fix mistakes in existing code. Given access to your computer, it creates the folders that hold the code, materials and builds. [00:26, 00:53, 02:42, 03:00] [i_c2163FBtU; What Claude Code is, line 23]
+- tool: Claude Code installs with a single line, connects to your Claude account, and runs on desktop, in a terminal or on a phone. [00:53, 01:22] [i_c2163FBtU; What Claude Code is, line 24]
+- claim (method): Hlib Storchak says: A clients folder holds a separate folder for each of the roughly 14 clients, which makes navigation easy. The onboarding form, called the GTM intelligence form, sits as an MD file in the client's folder. [03:00, 03:29, 04:26] [i_c2163FBtU; Client folders, line 33]
+- claim (method): Hlib Storchak says: A campaign creation bot, which he says works pretty well, creates campaigns from zero: it takes the deep research and the client's filled-in onboarding form, combines them, applies his own frameworks based on the agency's best-performing strategies, copy and offers, and asks Claude Code for a new approach and new campaigns for that client. [03:56, 04:26] [i_c2163FBtU; Campaign creation agent, line 42]
+- claim (method): Hlib Storchak says: He works with Claude Code in the terminal and prefers it, and the terminal view he shows is closer to his real working setup than a demo. VS Code is an alternative. [09:25, 10:42] [i_c2163FBtU; Working from the terminal, line 96]
+- claim (explanation): Hlib Storchak says: Code hosted on GitHub can be synced so the repository updates automatically. [09:52] [i_c2163FBtU; Working from the terminal, line 99]
+- example: Asked to find the script and materials in the YouTube folder for a planned video on Claude Code in GTM, Claude Code created a folder structure and described the folders. He says he probably does not follow that structure and that this does not matter. [09:52, 10:18] [i_c2163FBtU; Working from the terminal, line 100]
 
 ## List building
 
@@ -1273,77 +1288,13 @@ Items:
 - claim (result): Eric Nowoslawski says: From April 6 to 17, with figures pulled through the Smartlead API, automatic campaigns got 20.71 replies per 1,000 against 10.71 (about 1%) for other campaigns. The automatic ones held their pace into the second week, so he does not see it as a fluke. [00:29, 00:58] [qw0xdTtzK1w; Results he reports, line 36]
 - claim (result): Aaron Shepherd says: He claims over 3,000 calls booked for clients in the past year and over 45 million in pipeline revenue for clients (currency not stated). [00:00, 03:39] Sells: GrowthFlare done-for-you cold email (own-offer). [BUG4J-NFA9A; Position, line 13]
 
-## Cold email deliverability
-
-Sources: 13
-Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
-
-Links:
-- is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
-- is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
-- is shaped by: Cold email copy. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
-- is set against: Cold SMS outreach. Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked. [HTAf1pWvUcY; Phone number data, line 72]
-- is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
-- is shaped by: Email verification. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
-- is shaped by: Email verification. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
-- is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
-- is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
-- is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
-- is shaped by: Email warm-up. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
-- is shaped by: Email warm-up. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
-- is shaped by: Follow-up strategy. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
-- is shaped by: Market segmentation. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
-- is shaped by: Offer creation. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
-- is shaped by: Personalization. Personal lines on off-fit leads cut spam reports. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 195]
-- is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
-- is shaped by: Sending infrastructure. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
-- is shaped by: Sending infrastructure. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
-- is shaped by: Sending infrastructure. He says his emails reached the inbox once he put infrastructure first. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 48]
-- is shaped by: Sending infrastructure. He says infrastructure is the other 99% of deliverability. [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
-- is shaped by: Video in outreach. A video in the first cold email causes deliverability problems. [I8hLGFE2YNY; First email or second email, line 100]
-
-Items:
-- claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
-- claim (advice): Jayden Leilua says: Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
-- claim (explanation): Jayden Leilua says: Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18] [xLgUmmygR2I; Position, line 12]
-- claim (explanation): Jayden Leilua says: Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41] [xLgUmmygR2I; Step 1: sending infrastructure, line 31]
-- claim (advice): Tim Yakubson says: Apollo's deliverability suite is reached via the settings icon bottom left, All settings, then searching "deliverability suite"; its Overview tab tracks deliverability across the account. [03:10, 03:14, 03:16, 03:22, 03:26] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 31]
-- claim (advice): Tim Yakubson says: Do not send cold email from your main domain: at 20 to 30 emails per inbox per day, a domain eventually gets flagged or blacklisted and mail lands in junk, promotions and spam, and if the main domain is flagged, mail to investors, friends, colleagues and existing customers lands in junk too. [04:07, 04:12, 04:22, 04:29, 04:32, 04:39, 04:48] [9ZgJyU9OCx0; Part 1: email deliverability, line 35]
-- claim (advice): Tim Yakubson says: Cold email signatures must have no links, attachments or images, or mail goes to spam. [09:06, 09:12, 09:16] [9ZgJyU9OCx0; Part 1: email deliverability, line 58]
-- claim (advice): Tim Yakubson says: To bulk edit signatures in Apollo, select all mailboxes, click Apply signature, then Add manually; the same bulk mailbox screen also sets sending limits and adds opt-out links. [09:26, 09:29, 09:30, 09:32, 09:34] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 59]
-- claim (advice): Tim Yakubson says: Disable open tracking on cold email, because it adds a pixel, which acts like a link or attachment and pushes mail toward promotions. [09:34, 09:38, 09:45, 09:50, 09:54] [9ZgJyU9OCx0; Part 1: email deliverability, line 61]
-- claim (advice): Tim Yakubson says: Send no more than 20 emails per day per mailbox. [10:12] [9ZgJyU9OCx0; Part 1: email deliverability, line 64]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Deliverability rule: a daily check for sharp drop-off on inboxes [00:27:50, 00:27:53] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
-- claim (advice): Alan D'Souza and Abhishek says: Only worry about major blacklists such as Spamhaus, not minor ones: a new email blacklist appears almost every other day, and email providers take very few blacklists into account. You know you are on a major blacklist because your bounce rate jumps to 90 percent. [00:17:13, 00:17:16, 00:17:20, 00:17:21, 00:17:25, 00:17:27, 00:17:33, 00:17:37, 00:17:38, 00:17:41] [EWSGECVxbCc; Position, line 15]
-- claim (explanation): Alan D'Souza and Abhishek says: Receiving-side inbox filters are AI too and learn which copy is irrelevant or overly personalised. [00:13:16, 00:13:17, 00:13:22] [EWSGECVxbCc; AI agents sending email, line 110]
-- claim (prediction): Alan D'Souza and Abhishek says: Over the next year inbox filters will get stronger. [00:15:05, 00:15:09] [EWSGECVxbCc; What comes next, line 119]
-- claim (explanation): Alan D'Souza and Abhishek says: SURBL is a minor blacklist that hits delivery to secure gateways such as Mimecast and Proofpoint; it targets patterns like main domain abc.com with sending domains such as try abc, get abc and abc hq. Its 4 signals are signal 1, similar domain names; signal 2, domains forwarding to the same location; signal 3, domains registered at the same or similar timestamps; and signal 4, domains registered at the same registrar, and when all 4 match they try to blacklist the domains and go after the practice. [00:15:37, 00:15:47, 00:15:51, 00:16:04, 00:16:08, 00:16:34, 00:16:35, 00:16:37, 00:16:39, 00:16:41, 00:16:43, 00:16:45, 00:16:48] [EWSGECVxbCc; Blacklists, line 124]
-- claim (explanation): Alan D'Souza and Abhishek says: Heatwave is a very recent blacklist that began in early September and aims at outbound practices by listing them. [00:16:56, 00:16:59, 00:17:01, 00:17:06, 00:17:08] [EWSGECVxbCc; Blacklists, line 135]
-- claim (opinion): Alan D'Souza and Abhishek says: With good practice, the right infrastructure and the right sequencer, there is nothing to worry about from blacklists. [00:17:45, 00:17:47, 00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Blacklists, line 140]
-- claim (explanation): Austin Schneider says: In 2024 Gmail and Yahoo brought in AI spam filters that spot mass campaign patterns, not only keywords, by looking at sender behaviour, engagement rates and campaign structure. Microsoft brought in the same kind of AI spam filtering in 2025. [00:29, 00:58] [h8u840Wm-BI; Why the old way stopped working, line 24]
-- claim (result): Austin Schneider says: Inbox placement for bulk senders fell 10 to 27 percent in Q1 2025 against Q1 2024. [00:58, 01:18] [h8u840Wm-BI; Why the old way stopped working, line 29]
-- claim (explanation): Austin Schneider says: Gmail and other providers now weigh engagement quality, not only sender reputation, and the engagement signals they measure are positive replies and clicks. [01:30] [h8u840Wm-BI; Why the old way stopped working, line 30]
-- claim (explanation): Austin Schneider says: Low engagement on cold emails hurts future deliverability. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 32]
-- claim (explanation): Austin Schneider says: Spray and pray cold email with only a personalized first line gets marked as spam and deleted, which costs reputation and deliverability and brings no replies. [01:49, 02:06] [h8u840Wm-BI; Why the old way stopped working, line 35]
-- claim (explanation): Jayden Leilua says: Landing in spam wipes out the value of the copy, list, targeting and offer. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 22]
-- claim (explanation): Jayden Leilua says: Subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
-- claim (advice): Jayden Leilua says: Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). Under about 80% inbox placement means the domain is probably burned; switch to batch B or buy new infrastructure. [00:14:30, 00:14:59] [hpp8e7NZsDY; Batch rotation and health checks, line 109]
-- claim (advice): Hoani Taylor says: Do not put the video in the first cold email, because it causes deliverability problems. [09:07, 09:34] [I8hLGFE2YNY; Position, line 20]
-- claim (explanation): Hoani Taylor says: Google and Microsoft dislike links sent to people never emailed before, because scams work by getting people to click links. [09:34] [I8hLGFE2YNY; First email or second email, line 101]
-- claim (result): Hoani Taylor says: A recent test of video in email one gave better results for only about six days, so Taylor says it is not worth it. [09:56] [I8hLGFE2YNY; First email or second email, line 103]
-- claim (advice): Remo Duzkale says: Send as plain text and turn off open tracking. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 157]
-- claim (method): Remo Duzkale says: Add custom sender-to-recipient provider rules, which he finds help keep his domains intact. The first campaign routes Google to Google and Google to Microsoft. The second routes Google to Google, Google to Microsoft, Microsoft to Microsoft, Microsoft to Google and Google to All. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 160]
-- claim (advice): Patrick Spychalski says: About 60% to 70% of companies the agency talks to have deliverability problems; fix deliverability before anything fancier. [44:47, 45:18] [3jIhI-joTMc; Deliverability, line 267]
-- claim (advice): Patrick Spychalski says: Split inboxes 50/50 between Google and Microsoft to use provider matching. [46:32] [3jIhI-joTMc; Deliverability, line 277]
-- claim (explanation): Aaron Shepherd says: The short email format helps keep emails out of spam. [01:39] [BUG4J-NFA9A; What the email should do, line 33]
-
 ## Offer creation
 
-Sources: 13
+Sources: 14
 
 Links:
 - is shaped by: Buying signals. Disruption in energy and manufacturing is the trigger for the offer. [CdHBkAhQHNc; Step 2: campaign plan, line 60]
+- is shaped by: Campaign briefs. Copy and offers are drafted from the onboarding materials. [i_c2163FBtU; Skills and knowledge base, line 50]
 - link not explained: Closed-lost reactivation. [J4snZzT7HzY]
 - shapes: Cold email copy. He says copy is 80 percent offer. [xmaYkKmE0aM; Step 4: copy, line 69]
 - shapes: Cold email copy. He says the offer is 80 to 90 percent of a cold email. [xLgUmmygR2I; Step 4: offer, line 57]
@@ -1425,6 +1376,72 @@ Items:
 - claim (advice): Hoani Taylor says: Make the SMS offer one short, simple ask, then ask for a call. For example, greet by first name, say someone wants to buy a plumbing company and ask if they are open to a call. [02:43, 04:11] [HTAf1pWvUcY; Offers, line 52]
 - tool: His own list of 100 B2B offers is downloadable below the video. Paste it into Claude or another AI, say what you can deliver and ask for offers in the same style. [04:11, 12:15] Sells: Hoani Taylor's 100 B2B offers list (own-offer). [HTAf1pWvUcY; Offers, line 60]
 - claim (advice): Hoani Taylor says: You will probably have some risk reversal in your offer, or an offer that carries little risk by nature. [09:27] [HTAf1pWvUcY; When someone replies, line 107]
+- claim (method): Hlib Storchak says: A copy and offer creation skill drafts both from the onboarding materials, aiming for the offers the AI judges most promising and quickest to get results. The knowledge base normally holds PDFs on how the agency writes copy and does its work. [04:26, 04:54] [i_c2163FBtU; Skills and knowledge base, line 50]
+
+## Cold email deliverability
+
+Sources: 13
+Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
+
+Links:
+- is part of: Campaign monitoring. A daily inbox drop-off check is one of the campaign monitoring rules. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- is shaped by: Cold email copy. Alan says receiving-side filters learn which copy is irrelevant or overly personalised. [EWSGECVxbCc; AI agents sending email, line 110]
+- is shaped by: Cold email copy. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
+- is set against: Cold SMS outreach. Sendivo told him carriers do not mind failed SMS sends, unlike cold email where failures get you blocked. [HTAf1pWvUcY; Phone number data, line 72]
+- is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
+- is shaped by: Email verification. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
+- is shaped by: Email verification. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
+- is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
+- is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
+- is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
+- is shaped by: Email warm-up. Warm-up builds sender reputation so mail lands in the inbox. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 55]
+- is shaped by: Email warm-up. Two weeks of warm-up before sending builds domain reputation. [hpp8e7NZsDY; Warm-up, line 101]
+- is shaped by: Follow-up strategy. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
+- is shaped by: Market segmentation. He says more specific targeting brings more replies, which lifts deliverability. [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 84]
+- is shaped by: Offer creation. An offer that gets a yes drives engagement, which drives deliverability. [h8u840Wm-BI; The offer, line 115]
+- is shaped by: Personalization. Personal lines on off-fit leads cut spam reports. [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 195]
+- is shaped by: Sending infrastructure. Look-alike domains keep the main domain's reputation safe. [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- is shaped by: Sending infrastructure. Without the right infrastructure, emails land in spam. [xLgUmmygR2I; Step 1: sending infrastructure, line 17]
+- is shaped by: Sending infrastructure. Separate look-alike sending domains lower the risk to the main inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 38]
+- is shaped by: Sending infrastructure. Alan says sending from trusted providers is one key to landing in the right inboxes. [EWSGECVxbCc; Why cheap infrastructure costs more, line 38]
+- is shaped by: Sending infrastructure. He says his emails reached the inbox once he put infrastructure first. [h8u840Wm-BI; Pillar 1: deliverability infrastructure, line 48]
+- is shaped by: Sending infrastructure. He says infrastructure is the other 99% of deliverability. [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
+- is shaped by: Video in outreach. A video in the first cold email causes deliverability problems. [I8hLGFE2YNY; First email or second email, line 100]
+
+Items:
+- claim (advice): Jayden Leilua says: Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17] [xmaYkKmE0aM; Step 1: sending infrastructure, line 31]
+- claim (advice): Jayden Leilua says: Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20] [xmaYkKmE0aM; Step 1: sending infrastructure, line 38]
+- claim (explanation): Jayden Leilua says: Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18] [xLgUmmygR2I; Position, line 12]
+- claim (explanation): Jayden Leilua says: Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41] [xLgUmmygR2I; Step 1: sending infrastructure, line 31]
+- claim (advice): Tim Yakubson says: Apollo's deliverability suite is reached via the settings icon bottom left, All settings, then searching "deliverability suite"; its Overview tab tracks deliverability across the account. [03:10, 03:14, 03:16, 03:22, 03:26] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 31]
+- claim (advice): Tim Yakubson says: Do not send cold email from your main domain: at 20 to 30 emails per inbox per day, a domain eventually gets flagged or blacklisted and mail lands in junk, promotions and spam, and if the main domain is flagged, mail to investors, friends, colleagues and existing customers lands in junk too. [04:07, 04:12, 04:22, 04:29, 04:32, 04:39, 04:48] [9ZgJyU9OCx0; Part 1: email deliverability, line 35]
+- claim (advice): Tim Yakubson says: Cold email signatures must have no links, attachments or images, or mail goes to spam. [09:06, 09:12, 09:16] [9ZgJyU9OCx0; Part 1: email deliverability, line 58]
+- claim (advice): Tim Yakubson says: To bulk edit signatures in Apollo, select all mailboxes, click Apply signature, then Add manually; the same bulk mailbox screen also sets sending limits and adds opt-out links. [09:26, 09:29, 09:30, 09:32, 09:34] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 1: email deliverability, line 59]
+- claim (advice): Tim Yakubson says: Disable open tracking on cold email, because it adds a pixel, which acts like a link or attachment and pushes mail toward promotions. [09:34, 09:38, 09:45, 09:50, 09:54] [9ZgJyU9OCx0; Part 1: email deliverability, line 61]
+- claim (advice): Tim Yakubson says: Send no more than 20 emails per day per mailbox. [10:12] [9ZgJyU9OCx0; Part 1: email deliverability, line 64]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Deliverability rule: a daily check for sharp drop-off on inboxes [00:27:50, 00:27:53] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 129]
+- claim (advice): Alan D'Souza and Abhishek says: Only worry about major blacklists such as Spamhaus, not minor ones: a new email blacklist appears almost every other day, and email providers take very few blacklists into account. You know you are on a major blacklist because your bounce rate jumps to 90 percent. [00:17:13, 00:17:16, 00:17:20, 00:17:21, 00:17:25, 00:17:27, 00:17:33, 00:17:37, 00:17:38, 00:17:41] [EWSGECVxbCc; Position, line 15]
+- claim (explanation): Alan D'Souza and Abhishek says: Receiving-side inbox filters are AI too and learn which copy is irrelevant or overly personalised. [00:13:16, 00:13:17, 00:13:22] [EWSGECVxbCc; AI agents sending email, line 110]
+- claim (prediction): Alan D'Souza and Abhishek says: Over the next year inbox filters will get stronger. [00:15:05, 00:15:09] [EWSGECVxbCc; What comes next, line 119]
+- claim (explanation): Alan D'Souza and Abhishek says: SURBL is a minor blacklist that hits delivery to secure gateways such as Mimecast and Proofpoint; it targets patterns like main domain abc.com with sending domains such as try abc, get abc and abc hq. Its 4 signals are signal 1, similar domain names; signal 2, domains forwarding to the same location; signal 3, domains registered at the same or similar timestamps; and signal 4, domains registered at the same registrar, and when all 4 match they try to blacklist the domains and go after the practice. [00:15:37, 00:15:47, 00:15:51, 00:16:04, 00:16:08, 00:16:34, 00:16:35, 00:16:37, 00:16:39, 00:16:41, 00:16:43, 00:16:45, 00:16:48] [EWSGECVxbCc; Blacklists, line 124]
+- claim (explanation): Alan D'Souza and Abhishek says: Heatwave is a very recent blacklist that began in early September and aims at outbound practices by listing them. [00:16:56, 00:16:59, 00:17:01, 00:17:06, 00:17:08] [EWSGECVxbCc; Blacklists, line 135]
+- claim (opinion): Alan D'Souza and Abhishek says: With good practice, the right infrastructure and the right sequencer, there is nothing to worry about from blacklists. [00:17:45, 00:17:47, 00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Blacklists, line 140]
+- claim (explanation): Austin Schneider says: In 2024 Gmail and Yahoo brought in AI spam filters that spot mass campaign patterns, not only keywords, by looking at sender behaviour, engagement rates and campaign structure. Microsoft brought in the same kind of AI spam filtering in 2025. [00:29, 00:58] [h8u840Wm-BI; Why the old way stopped working, line 24]
+- claim (result): Austin Schneider says: Inbox placement for bulk senders fell 10 to 27 percent in Q1 2025 against Q1 2024. [00:58, 01:18] [h8u840Wm-BI; Why the old way stopped working, line 29]
+- claim (explanation): Austin Schneider says: Gmail and other providers now weigh engagement quality, not only sender reputation, and the engagement signals they measure are positive replies and clicks. [01:30] [h8u840Wm-BI; Why the old way stopped working, line 30]
+- claim (explanation): Austin Schneider says: Low engagement on cold emails hurts future deliverability. [01:49] [h8u840Wm-BI; Why the old way stopped working, line 32]
+- claim (explanation): Austin Schneider says: Spray and pray cold email with only a personalized first line gets marked as spam and deleted, which costs reputation and deliverability and brings no replies. [01:49, 02:06] [h8u840Wm-BI; Why the old way stopped working, line 35]
+- claim (explanation): Jayden Leilua says: Landing in spam wipes out the value of the copy, list, targeting and offer. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 22]
+- claim (explanation): Jayden Leilua says: Subject lines and spam words are about 1% of deliverability; the other 99% is infrastructure. [00:01:25] [hpp8e7NZsDY; Part 1: email infrastructure, line 23]
+- claim (advice): Jayden Leilua says: Every two weeks, check primary inbox placement with MailReef or Serval (names not checked). Under about 80% inbox placement means the domain is probably burned; switch to batch B or buy new infrastructure. [00:14:30, 00:14:59] [hpp8e7NZsDY; Batch rotation and health checks, line 109]
+- claim (advice): Hoani Taylor says: Do not put the video in the first cold email, because it causes deliverability problems. [09:07, 09:34] [I8hLGFE2YNY; Position, line 20]
+- claim (explanation): Hoani Taylor says: Google and Microsoft dislike links sent to people never emailed before, because scams work by getting people to click links. [09:34] [I8hLGFE2YNY; First email or second email, line 101]
+- claim (result): Hoani Taylor says: A recent test of video in email one gave better results for only about six days, so Taylor says it is not worth it. [09:56] [I8hLGFE2YNY; First email or second email, line 103]
+- claim (advice): Remo Duzkale says: Send as plain text and turn off open tracking. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 157]
+- claim (method): Remo Duzkale says: Add custom sender-to-recipient provider rules, which he finds help keep his domains intact. The first campaign routes Google to Google and Google to Microsoft. The second routes Google to Google, Google to Microsoft, Microsoft to Microsoft, Microsoft to Google and Google to All. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 160]
+- claim (advice): Patrick Spychalski says: About 60% to 70% of companies the agency talks to have deliverability problems; fix deliverability before anything fancier. [44:47, 45:18] [3jIhI-joTMc; Deliverability, line 267]
+- claim (advice): Patrick Spychalski says: Split inboxes 50/50 between Google and Microsoft to use provider matching. [46:32] [3jIhI-joTMc; Deliverability, line 277]
+- claim (explanation): Aaron Shepherd says: The short email format helps keep emails out of spam. [01:39] [BUG4J-NFA9A; What the email should do, line 33]
 
 ## Sending infrastructure
 
@@ -1674,7 +1691,7 @@ Items:
 
 ## Workflow automation
 
-Sources: 10
+Sources: 11
 Also called: workflows, tool integrations, Zapier
 
 Links:
@@ -1720,43 +1737,16 @@ Items:
 - claim (advice): Crissy and Charlie says: Do not replace deterministic automation (marketing automation, Salesforce) with a non-deterministic system, which would be worse and probably costlier. [13:02] [vguSh8vN00Y; Context, line 87]
 - claim (prediction): Crissy and Charlie says: Much of the value will come from level three, where processes run automatically and can be added to. Level three work may later become level four, which raises the platform choice again. [18:07, 18:37] [vguSh8vN00Y; Which to use, line 112]
 - claim (advice): Crissy and Charlie says: Keep AI for what if-then logic cannot solve and for things not possible before, and afterwards refactor anything that runs AI but would work without it. The same applies to Clay and Claude Code, and CS2 has Claude Code builds that run fixed scripts for analysis. [24:14, 24:42] [vguSh8vN00Y; Enrichment and agents, line 136]
-
-## Email verification
-
-Sources: 9
-Also called: list verification, email checks
-
-Links:
-- comes before: Cold email copy. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
-- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
-- shapes: Cold email deliverability. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
-- shapes: Cold email deliverability. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
-- comes before: Email sequencers. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
-- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
-- link not explained: List building. [hpp8e7NZsDY]
-- comes after: List building. In the multi-tool order, companies and contacts are found first and then validated. [J04_XStLzP0; Method 2: several tools combined, line 98]
-- shapes: Sending infrastructure. A high bounce rate wrecks the infrastructure, so emails must be validated. [hpp8e7NZsDY; Scraping and verifying, line 153]
-
-Items:
-- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
-- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
-- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
-- claim (advice): Jayden Leilua says: Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 153]
-- tool: He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18] [hpp8e7NZsDY; Scraping and verifying, line 150]
-- example: Of his example list only about 5,000 emails were valid. [00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 155]
-- tool: Upload the Apollo export to ListMint, his validation tool of choice, then download the validated list. [21:18] [J04_XStLzP0; ListMint: validate, line 137]
-- claim (product): Matt Lucero says: Get Leads appears to do email validation itself. [21:18] Sells: Get Leads (partner). [J04_XStLzP0; ListMint: validate, line 138]
-- claim (advice): Remo Duzkale says: An email that is already found and verified does not need a second verification pass. [06:57] [CdHBkAhQHNc; Step 5: fixes during the build, line 109]
-- claim (method): Remo Duzkale says: Rule in the pipeline: only verified contacts get copy. [09:54, 10:24] [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
-- claim (advice): Eric Nowoslawski says: No email goes into Smartlead unless MillionVerifier has approved it. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- claim (advice): Patrick Spychalski says: Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 225]
-- claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
-- claim (method): Michael Kyriakides says: Every address is validated with BounceBan or a catch-all verification tool, because bounces damage sending domains and deliverability is getting harder, especially with enterprise targets. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 103]
+- tool: An integrations folder holds Python scripts and data for the integrations and tools used daily, including Serper, Instantly (sending), Typeform (creating onboarding forms), HubSpot (CRM integration), and the OpenAI client and Anthropic client (deep research through the API account). [06:12, 06:39, 07:06] [i_c2163FBtU; Integrations folder, line 64]
+- tool: Clay is one of the tools in the agency's integrations folder. It is named in the video and carries his affiliate link in the description. [06:39] Sells: Clay (partner). [i_c2163FBtU; Integrations folder, line 68]
+- tool: Prospeo is in the agency's integrations folder as a database. It is named in the video and carries his affiliate link in the description. [06:39] Sells: Prospeo (partner). [i_c2163FBtU; Integrations folder, line 71]
+- tool: Salesforge is in the agency's integrations folder as a sending tool. It is named in the video and carries his affiliate link in the description. [05:46, 06:39] Sells: Salesforge (partner). [i_c2163FBtU; Integrations folder, line 73]
+- claim (method): Hlib Storchak says: Workflows are created with Python scripts, for example client onboarding, a GTM strategy builder and an ICP list builder. [07:06, 07:34] [i_c2163FBtU; Workflows, line 80]
+- claim (explanation): Hlib Storchak says: Fed with each tool's capabilities, the AI picks the most suitable tool for a given client. [07:34] [i_c2163FBtU; Workflows, line 84]
 
 ## GTM engineering
 
-Sources: 9
+Sources: 10
 Also called: go-to-market engineering, GTM engineer, personalized audit pages, custom outreach pages, Custom audits
 
 Links:
@@ -1901,6 +1891,40 @@ Items:
 - claim (advice): Auré and an unnamed Cargo host says: Smaller organizations can take on bigger chunks of this build, and larger ones smaller chunks. [44:28] [b5cY2WkqlXs; Actions and next steps, line 28]
 - claim (explanation): Auré and an unnamed Cargo host says: GTM has five autonomy levels, like self-driving cars. 1: you click through UIs to build workflows, send emails and work in the CRM, as for about 20 years. 2: you describe the job and a coding agent builds workflows and sequences, which began a bit over a year ago. 3: a runtime plus declarative files let the agent know what was done before. 4: the agent iterates and suggests improvements and fixes based on initiatives. 5: a fully autonomous engine works toward company goals and initiatives, though here you still approve its suggestions. [08:48, 09:15, 09:43, 10:10, 10:40, 11:38, 13:01, 13:27, 13:55] Sells: Cargo (own-offer). [b5cY2WkqlXs; Five levels of autonomy, line 62]
 - claim (prediction): Auré and an unnamed Cargo host says: GTM suits autonomy and it is a matter of time, though current organization structures make it harder. Old-style GTM engineering needs to evolve to match. [43:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; Where this is going, line 183]
+- claim (method): Hlib Storchak says: He says he is not a coder, and builds systems as a go-to-market engineer without writing code himself. [01:48] [i_c2163FBtU; Position, line 14]
+
+## Email verification
+
+Sources: 9
+Also called: list verification, email checks
+
+Links:
+- comes before: Cold email copy. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
+- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
+- shapes: Cold email deliverability. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
+- shapes: Cold email deliverability. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
+- comes before: Email sequencers. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
+- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- link not explained: List building. [hpp8e7NZsDY]
+- comes after: List building. In the multi-tool order, companies and contacts are found first and then validated. [J04_XStLzP0; Method 2: several tools combined, line 98]
+- shapes: Sending infrastructure. A high bounce rate wrecks the infrastructure, so emails must be validated. [hpp8e7NZsDY; Scraping and verifying, line 153]
+
+Items:
+- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
+- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
+- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- claim (advice): Jayden Leilua says: Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 153]
+- tool: He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18] [hpp8e7NZsDY; Scraping and verifying, line 150]
+- example: Of his example list only about 5,000 emails were valid. [00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 155]
+- tool: Upload the Apollo export to ListMint, his validation tool of choice, then download the validated list. [21:18] [J04_XStLzP0; ListMint: validate, line 137]
+- claim (product): Matt Lucero says: Get Leads appears to do email validation itself. [21:18] Sells: Get Leads (partner). [J04_XStLzP0; ListMint: validate, line 138]
+- claim (advice): Remo Duzkale says: An email that is already found and verified does not need a second verification pass. [06:57] [CdHBkAhQHNc; Step 5: fixes during the build, line 109]
+- claim (method): Remo Duzkale says: Rule in the pipeline: only verified contacts get copy. [09:54, 10:24] [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
+- claim (advice): Eric Nowoslawski says: No email goes into Smartlead unless MillionVerifier has approved it. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- claim (advice): Patrick Spychalski says: Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 225]
+- claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
+- claim (method): Michael Kyriakides says: Every address is validated with BounceBan or a catch-all verification tool, because bounces damage sending domains and deliverability is getting harder, especially with enterprise targets. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 103]
 
 ## Offer testing
 
@@ -2593,6 +2617,67 @@ Items:
 - tool: Apollo is a top tool besides Clay, needed for list building, including through Apollo actors. [01:00:16] [JV1rc3lbUZ4; Top tools besides Clay, line 275]
 - tool: Apollo is the most common database; it has limits now, but its filters and keywords matter. [01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 286]
 
+## Service business models
+
+Sources: 6
+Also called: agency model, consulting, pilot pricing, productised service, retainers
+
+Links:
+- link not explained: GTM engineering. [pudUuhy5BgQ]
+- link not explained: Hiring and job search. [pudUuhy5BgQ]
+
+Items:
+- claim (method): Michael Saruggia says: Consulting is his own business and the route he rates best and picks: a few high-ticket clients, a 90-day pilot then a retainer, embedded with the team, at a 10,000 a month retainer per client. The pilot is usually 25,000 dollars over 90 days with set KPIs and deliverables; after it he sells a retainer, selling a retainer directly happens far less often, and his pitch is working one to one with the team as an embedded operator. [00:08:40, 00:09:08, 00:10:07] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Three ways to earn, line 75]
+- claim (explanation): Michael Saruggia says: A productised service or agency charges pay per meeting, pay per lead or a small retainer, for example a 2K service across 50 clients. [00:09:08, 00:09:38, 00:10:07] [pudUuhy5BgQ; Three ways to earn, line 76]
+- claim (explanation): Michael Saruggia says: An agency has lower margin and profit because of costs and a pricier tech stack, while as a consultant he does not pay for the tech stack. [00:10:07] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Three ways to earn, line 84]
+- claim (product): Hoani Taylor says: Taylor invites B2B companies that want to scale outbound to book a call with his team. [12:05] Sells: Taylor's outbound service (own-offer). [I8hLGFE2YNY; Side topics, line 130]
+- claim (advice): Remo Duzkale says: Place yourself in the middle of a market disruption as the deal flow operator. [03:23, 04:44] Sells: Remo Duzkale's outbound and deal flow business (own-offer). [CdHBkAhQHNc; Position, line 17]
+- claim (opinion): Remo Duzkale says: Selling SEO to random companies is beginner work. [04:44] [CdHBkAhQHNc; Position, line 18]
+- claim (method): Remo Duzkale says: He leaves the fee structure out of the build to work on it separately. [03:23, 03:48] [CdHBkAhQHNc; Step 2: campaign plan, line 65]
+- claim (product): Remo Duzkale says: He sells a partnership call for B2B companies, linked below the video. He gains from the method shown, since outbound and deal flow are his own business. [02:24, 16:20] Sells: Remo Duzkale's outbound and deal flow business (own-offer). [CdHBkAhQHNc; Side topics, line 189]
+- claim (product): Remo Duzkale says: He sells the system without building it yourself, by application at seqnced.com, offers the "AI team" that runs his outbound at archive.seqnced.com, and offers a review of your systems at seqnced.com. Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Side topics, line 190]
+- claim (prediction): Eric Nowoslawski says: Claude Code plus Andrej Karpathy's idea will wipe out every lead generation agency within 12 months, including Eric Nowoslawski's own. [00:00] [qw0xdTtzK1w; Decisions and current position, line 11]
+- claim (explanation): Aaron Shepherd says: Targeting companies like your best clients makes delivery after signing more standardised and success expectations clearer, because you have done it before. [11:24] [BUG4J-NFA9A; What it gives you, line 151]
+- claim (result): Hlib Storchak says: Hlib Storchak's agency, Strongest Group, serves 14 clients with a team of three people. [00:00] Sells: Strongest Group (own-offer). [i_c2163FBtU; Position, line 11]
+
+## Web scraping tools
+
+Sources: 6
+Also called: Apify, Apify actors, scrapers
+
+Links:
+- is a tool for: Creator and content research. Apify is used for creator and brand research on Instagram, TikTok and YouTube. [Ouq5ayjDmmI; Position, line 19]
+- is a tool for: Data enrichment. A website crawling library is used to find keywords such as meeting booking wording. [qw0xdTtzK1w; Data tools, line 133]
+- is a tool for: Event-based outreach. Firecrawl scraped the people on a conference attendee list, who were then emailed. [i_c2163FBtU; Scraping a gated attendee list, line 91]
+- link not explained: GTM tool spend. [Ouq5ayjDmmI]
+- is a tool for: List building. Apify is used to pull local business leads from Google Maps and B2B leads from LinkedIn. [Ouq5ayjDmmI; Position, line 19]
+- is a tool for: List building. Serper is picked for local lead building. [JV1rc3lbUZ4; Top tools besides Clay, line 288]
+- is a tool for: Market and competitor monitoring. He says Apify makes competitor research stop taking hours. [Ouq5ayjDmmI; Position, line 17]
+- is part of: Workflow automation. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+
+Items:
+- claim (product): Alex Vacca says: Apify pulls data from almost any website automatically, and any data that exists on a platform can be extracted. [00:00:00, 00:00:08] [Ouq5ayjDmmI; Position, line 11]
+- claim (product): Alex Vacca says: Apify covers Google Maps, LinkedIn, Instagram, TikTok and YouTube, and returns data such as names, emails, phone numbers, websites, follower counts and engagement figures. Each actor targets one platform; LinkedIn has many, and there are hundreds more beyond these five. [00:00:08, 00:01:06] [Ouq5ayjDmmI; Position, line 12]
+- claim (method): Alex Vacca says: Every Apify actor follows the same flow, so learning it once covers the whole platform: open the Apify store and pick the actor for the platform, fill the required fields in the Input tab (usually keywords, URLs, locations or search settings), click Start, wait for the run to end (30 seconds to several minutes depending on data volume), open the Dataset tab to view the rows of results, filter, and export as CSV, Excel or JSON. [00:00:08, 00:01:38, 00:02:07, 00:12:52] [Ouq5ayjDmmI; Position, line 13]
+- claim (product): Alex Vacca says: Apify returns hundreds or thousands of results in minutes, replacing one-by-one copy and paste. [00:00:08] [Ouq5ayjDmmI; Position, line 14]
+- claim (product): Alex Vacca says: Apify has three use cases: local businesses from Google Maps, B2B leads from LinkedIn, and creator and brand research from Instagram, TikTok and YouTube. [00:00:37] [Ouq5ayjDmmI; Position, line 19]
+- claim (advice): Alex Vacca says: Choose the Apify use case that fits your agency and begin testing. [00:12:52] [Ouq5ayjDmmI; Position, line 22]
+- claim (explanation): Alex Vacca says: Apify is a platform of ready-made scrapers called actors, and its store works like an app store for scrapers. An actor is the scraper, built for one platform or task; a run is one execution of an actor, one extraction job; the dataset is the results table; the input is what the actor is told to look for (keywords, URLs, location, filters, settings); the output is the data the actor returns from the inputs. [00:01:06, 00:02:32, 00:02:58] [Ouq5ayjDmmI; How Apify works, line 25]
+- claim (product): Alex Vacca says: No coding is needed for any Apify actor. [00:01:28] [Ouq5ayjDmmI; How Apify works, line 30]
+- claim (advice): Alex Vacca says: The Apify store often has several actors per platform (three Google Maps and five LinkedIn scrapers shown on screen), and actor quality varies a lot in speed and reliability. Before any run, spend about two minutes checking reviews and ratings (more and higher usually means more reliable), number of users (high usage usually means it works and is maintained), documentation (confirms the inputs needed and data returned) and pricing (per result or per run, matched to volume), to save time and credits. [00:02:58, 00:03:19, 00:03:48, 00:12:07] [Ouq5ayjDmmI; Choosing between actors, line 52]
+- claim (advice): Alex Vacca says: Some Apify actors, including some LinkedIn scrapers, need session cookies pasted from the platform while others need no login; read the actor description first, as the docs say which and explain how, and he says it is not hard. [00:03:19, 00:03:48, 00:07:02, 00:07:32, 00:11:37, 00:11:43] [Ouq5ayjDmmI; Choosing between actors, line 59]
+- claim (advice): Alex Vacca says: Platforms may briefly block requests when scraping is too heavy or too fast, so start small and scale slowly. [00:11:43] [Ouq5ayjDmmI; Limits, line 170]
+- claim (explanation): Alex Vacca says: Only public data can be scraped; private LinkedIn or Instagram profiles are out of reach. [00:11:43, 00:12:07] [Ouq5ayjDmmI; Limits, line 171]
+- claim (method): Tim Yakubson says: A GTM engineer may scrape or crawl web data that no single data source has. [00:15:41, 00:16:05] [JV1rc3lbUZ4; Scope beyond outbound, line 87]
+- claim (advice): Tim Yakubson says: Udemy courses on automation such as Selenium help you build your own scrapers. [00:35:41] [JV1rc3lbUZ4; Courses and learning sources, line 157]
+- tool: Apify has scrapers for Google, Facebook ads, LinkedIn jobs, Indeed and more (name not checked). [01:05:21, 01:05:51] [JV1rc3lbUZ4; Top tools besides Clay, line 287]
+- tool: Serper is used for local lead building and for news, launches and fundraises (name not checked). [01:05:51, 01:06:15] [JV1rc3lbUZ4; Top tools besides Clay, line 288]
+- tool: html2text, an open source library, is used for website crawling to find keywords such as meeting booking wording. [06:14] [qw0xdTtzK1w; Data tools, line 133]
+- tool: Apify MCP is used for ads data and similar. [06:14] [qw0xdTtzK1w; Data tools, line 135]
+- claim (advice): Patrick Spychalski says: Government contractors and regulated, registered businesses appear in public databases that are legal to scrape: have Claude code a Python scraper, pull down the database or build one with Octoparse. Vendors sell the same data for more, so hire someone to scrape rather than pay about $50,000. [40:27, 40:49] [3jIhI-joTMc; Public-record industries, line 237]
+- tool: Firecrawl is a custom scraping tool that saves working out how to scrape a site yourself. Setup: copy the API key from the Firecrawl dashboard and give the website to scrape. [06:39, 08:02, 08:31] [i_c2163FBtU; Integrations folder, line 69]
+- example: Recent use case, the gated attendee list of the Shoptalk conference: Claude Code suggested "cookie cutter" (name not checked) to capture cookies and read the applied filters from the cookie script, Firecrawl then found and scraped the people, and they were contacted using their email addresses. [08:31, 08:57] [i_c2163FBtU; Scraping a gated attendee list, line 89]
+
 ## AI adoption
 
 Sources: 5
@@ -2747,63 +2832,6 @@ Items:
 - claim (opinion): Crissy and Charlie says: The one case she sees for a level four agent is owning the whole research-to-salesperson process, though she is not saying it should go that way. It would research, summarise, find key contacts and missing data points, verify people on LinkedIn, then ask the salesperson to approve the sequence or email strategy. [20:32, 21:01, 21:27] [vguSh8vN00Y; Enrichment and agents, line 124]
 - claim (advice): Crissy and Charlie says: The reasoning agent belongs on top of all the inputs to make sense of them. In a client example, Actively AI (name not checked) reasons over the inputs, picks which accounts go to sales and when, gives the rep context for prospecting the account and writes the rep's emails. [22:53] [vguSh8vN00Y; Enrichment and agents, line 130]
 - claim (advice): Crissy and Charlie says: Data and enrichment run by automation, while the agent reasons and serves results to the rep. It could act like an SDR who researches and strategises with the rep, as in weekly target account calls. [23:22, 23:48] [vguSh8vN00Y; Enrichment and agents, line 134]
-
-## Service business models
-
-Sources: 5
-Also called: agency model, consulting, pilot pricing, productised service, retainers
-
-Links:
-- link not explained: GTM engineering. [pudUuhy5BgQ]
-- link not explained: Hiring and job search. [pudUuhy5BgQ]
-
-Items:
-- claim (method): Michael Saruggia says: Consulting is his own business and the route he rates best and picks: a few high-ticket clients, a 90-day pilot then a retainer, embedded with the team, at a 10,000 a month retainer per client. The pilot is usually 25,000 dollars over 90 days with set KPIs and deliverables; after it he sells a retainer, selling a retainer directly happens far less often, and his pitch is working one to one with the team as an embedded operator. [00:08:40, 00:09:08, 00:10:07] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Three ways to earn, line 75]
-- claim (explanation): Michael Saruggia says: A productised service or agency charges pay per meeting, pay per lead or a small retainer, for example a 2K service across 50 clients. [00:09:08, 00:09:38, 00:10:07] [pudUuhy5BgQ; Three ways to earn, line 76]
-- claim (explanation): Michael Saruggia says: An agency has lower margin and profit because of costs and a pricier tech stack, while as a consultant he does not pay for the tech stack. [00:10:07] Sells: GTM engineering consulting and implementations (own-offer). [pudUuhy5BgQ; Three ways to earn, line 84]
-- claim (product): Hoani Taylor says: Taylor invites B2B companies that want to scale outbound to book a call with his team. [12:05] Sells: Taylor's outbound service (own-offer). [I8hLGFE2YNY; Side topics, line 130]
-- claim (advice): Remo Duzkale says: Place yourself in the middle of a market disruption as the deal flow operator. [03:23, 04:44] Sells: Remo Duzkale's outbound and deal flow business (own-offer). [CdHBkAhQHNc; Position, line 17]
-- claim (opinion): Remo Duzkale says: Selling SEO to random companies is beginner work. [04:44] [CdHBkAhQHNc; Position, line 18]
-- claim (method): Remo Duzkale says: He leaves the fee structure out of the build to work on it separately. [03:23, 03:48] [CdHBkAhQHNc; Step 2: campaign plan, line 65]
-- claim (product): Remo Duzkale says: He sells a partnership call for B2B companies, linked below the video. He gains from the method shown, since outbound and deal flow are his own business. [02:24, 16:20] Sells: Remo Duzkale's outbound and deal flow business (own-offer). [CdHBkAhQHNc; Side topics, line 189]
-- claim (product): Remo Duzkale says: He sells the system without building it yourself, by application at seqnced.com, offers the "AI team" that runs his outbound at archive.seqnced.com, and offers a review of your systems at seqnced.com. Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Side topics, line 190]
-- claim (prediction): Eric Nowoslawski says: Claude Code plus Andrej Karpathy's idea will wipe out every lead generation agency within 12 months, including Eric Nowoslawski's own. [00:00] [qw0xdTtzK1w; Decisions and current position, line 11]
-- claim (explanation): Aaron Shepherd says: Targeting companies like your best clients makes delivery after signing more standardised and success expectations clearer, because you have done it before. [11:24] [BUG4J-NFA9A; What it gives you, line 151]
-
-## Web scraping tools
-
-Sources: 5
-Also called: Apify, Apify actors, scrapers
-
-Links:
-- is a tool for: Creator and content research. Apify is used for creator and brand research on Instagram, TikTok and YouTube. [Ouq5ayjDmmI; Position, line 19]
-- is a tool for: Data enrichment. A website crawling library is used to find keywords such as meeting booking wording. [qw0xdTtzK1w; Data tools, line 133]
-- link not explained: GTM tool spend. [Ouq5ayjDmmI]
-- is a tool for: List building. Apify is used to pull local business leads from Google Maps and B2B leads from LinkedIn. [Ouq5ayjDmmI; Position, line 19]
-- is a tool for: List building. Serper is picked for local lead building. [JV1rc3lbUZ4; Top tools besides Clay, line 288]
-- is a tool for: Market and competitor monitoring. He says Apify makes competitor research stop taking hours. [Ouq5ayjDmmI; Position, line 17]
-- is part of: Workflow automation. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
-
-Items:
-- claim (product): Alex Vacca says: Apify pulls data from almost any website automatically, and any data that exists on a platform can be extracted. [00:00:00, 00:00:08] [Ouq5ayjDmmI; Position, line 11]
-- claim (product): Alex Vacca says: Apify covers Google Maps, LinkedIn, Instagram, TikTok and YouTube, and returns data such as names, emails, phone numbers, websites, follower counts and engagement figures. Each actor targets one platform; LinkedIn has many, and there are hundreds more beyond these five. [00:00:08, 00:01:06] [Ouq5ayjDmmI; Position, line 12]
-- claim (method): Alex Vacca says: Every Apify actor follows the same flow, so learning it once covers the whole platform: open the Apify store and pick the actor for the platform, fill the required fields in the Input tab (usually keywords, URLs, locations or search settings), click Start, wait for the run to end (30 seconds to several minutes depending on data volume), open the Dataset tab to view the rows of results, filter, and export as CSV, Excel or JSON. [00:00:08, 00:01:38, 00:02:07, 00:12:52] [Ouq5ayjDmmI; Position, line 13]
-- claim (product): Alex Vacca says: Apify returns hundreds or thousands of results in minutes, replacing one-by-one copy and paste. [00:00:08] [Ouq5ayjDmmI; Position, line 14]
-- claim (product): Alex Vacca says: Apify has three use cases: local businesses from Google Maps, B2B leads from LinkedIn, and creator and brand research from Instagram, TikTok and YouTube. [00:00:37] [Ouq5ayjDmmI; Position, line 19]
-- claim (advice): Alex Vacca says: Choose the Apify use case that fits your agency and begin testing. [00:12:52] [Ouq5ayjDmmI; Position, line 22]
-- claim (explanation): Alex Vacca says: Apify is a platform of ready-made scrapers called actors, and its store works like an app store for scrapers. An actor is the scraper, built for one platform or task; a run is one execution of an actor, one extraction job; the dataset is the results table; the input is what the actor is told to look for (keywords, URLs, location, filters, settings); the output is the data the actor returns from the inputs. [00:01:06, 00:02:32, 00:02:58] [Ouq5ayjDmmI; How Apify works, line 25]
-- claim (product): Alex Vacca says: No coding is needed for any Apify actor. [00:01:28] [Ouq5ayjDmmI; How Apify works, line 30]
-- claim (advice): Alex Vacca says: The Apify store often has several actors per platform (three Google Maps and five LinkedIn scrapers shown on screen), and actor quality varies a lot in speed and reliability. Before any run, spend about two minutes checking reviews and ratings (more and higher usually means more reliable), number of users (high usage usually means it works and is maintained), documentation (confirms the inputs needed and data returned) and pricing (per result or per run, matched to volume), to save time and credits. [00:02:58, 00:03:19, 00:03:48, 00:12:07] [Ouq5ayjDmmI; Choosing between actors, line 52]
-- claim (advice): Alex Vacca says: Some Apify actors, including some LinkedIn scrapers, need session cookies pasted from the platform while others need no login; read the actor description first, as the docs say which and explain how, and he says it is not hard. [00:03:19, 00:03:48, 00:07:02, 00:07:32, 00:11:37, 00:11:43] [Ouq5ayjDmmI; Choosing between actors, line 59]
-- claim (advice): Alex Vacca says: Platforms may briefly block requests when scraping is too heavy or too fast, so start small and scale slowly. [00:11:43] [Ouq5ayjDmmI; Limits, line 170]
-- claim (explanation): Alex Vacca says: Only public data can be scraped; private LinkedIn or Instagram profiles are out of reach. [00:11:43, 00:12:07] [Ouq5ayjDmmI; Limits, line 171]
-- claim (method): Tim Yakubson says: A GTM engineer may scrape or crawl web data that no single data source has. [00:15:41, 00:16:05] [JV1rc3lbUZ4; Scope beyond outbound, line 87]
-- claim (advice): Tim Yakubson says: Udemy courses on automation such as Selenium help you build your own scrapers. [00:35:41] [JV1rc3lbUZ4; Courses and learning sources, line 157]
-- tool: Apify has scrapers for Google, Facebook ads, LinkedIn jobs, Indeed and more (name not checked). [01:05:21, 01:05:51] [JV1rc3lbUZ4; Top tools besides Clay, line 287]
-- tool: Serper is used for local lead building and for news, launches and fundraises (name not checked). [01:05:51, 01:06:15] [JV1rc3lbUZ4; Top tools besides Clay, line 288]
-- tool: html2text, an open source library, is used for website crawling to find keywords such as meeting booking wording. [06:14] [qw0xdTtzK1w; Data tools, line 133]
-- tool: Apify MCP is used for ads data and similar. [06:14] [qw0xdTtzK1w; Data tools, line 135]
-- claim (advice): Patrick Spychalski says: Government contractors and regulated, registered businesses appear in public databases that are legal to scrape: have Claude code a Python scraper, pull down the database or build one with Octoparse. Vendors sell the same data for more, so hire someone to scrape rather than pay about $50,000. [40:27, 40:49] [3jIhI-joTMc; Public-record industries, line 237]
 
 ## Campaign monitoring
 
@@ -3272,6 +3300,25 @@ Items:
 - claim (method): Mike Molinet (guest), Sophie (host) says: His agents answer support tickets at 2 a.m. while he sleeps. [00:09:35] [SIXvzGXWwPk; What the most AI-pilled teams do, line 90]
 - claim (method): Mike Molinet (guest), Sophie (host) says: His agent sends check-in emails to users doing well, very well or poorly. [00:13:50] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 121]
 
+## Campaign briefs
+
+Sources: 2
+Also called: client brief, client onboarding form, crib sheet
+
+Links:
+- shapes: AI assistants in outbound. The crib sheet is fed to Claude Code as the context for the whole campaign. [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 31]
+- shapes: Offer creation. Copy and offers are drafted from the onboarding materials. [i_c2163FBtU; Skills and knowledge base, line 50]
+
+Items:
+- claim (method): Michael Kyriakides says: Each client gets a crib sheet, started from an onboarding form that asks what the client sells today, for outcomes rather than features, for social proof and for some of the existing client base. [01:49] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 21]
+- claim (advice): Michael Kyriakides says: Ask the client for AI notetaker call recordings to draw out current clients' pain points, and collect sales collateral for the engine to analyse. The aim is to pick up the client's tone and stay on brand. [02:12, 02:28] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 26]
+- claim (advice): Michael Kyriakides says: Ask for a list of current clients, exclude all of them through a suppression list, and use the same list to generate lookalikes. [02:28, 04:37, 09:17] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 29]
+- tool: The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. He recommends a dictation tool such as Superwhisper or Wispr Flow because it makes briefing much easier. [02:28, 02:56] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 31]
+- claim (method): Michael Kyriakides says: The brief names the industries, segments and job titles to target, along with company size, company traits and the vertical. [02:56] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 33]
+- claim (method): Michael Kyriakides says: Every campaign decision is written into the crib sheet, which is the campaign's foundation. [06:36, 07:02] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 36]
+- claim (advice): Michael Kyriakides says: The brief should state who not to target as well as the ideal customer. Real client briefs set out fit and non-fit in more detail than the demo. [10:11] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 37]
+- claim (method): Hlib Storchak says: When a new client signs, a deep research agent researches their industry, competitors and more, and creates and sends onboarding forms. He estimates this happens within 15 minutes of the company signing up to Slack. [03:29, 03:56] [i_c2163FBtU; Deep research agent, line 37]
+
 ## Cold email workload
 
 Sources: 2
@@ -3359,6 +3406,21 @@ Also called: internal benchmarks, tool adoption
 - claim (opinion): Patrick Spychalski says: AI SDRs sound ideal because they test campaigns, messaging and audiences and do the outreach, but in practice the tools fall far short of expectations. [09:48, 10:14, 10:43] [3jIhI-joTMc; Tenet 5: revenue, line 63]
 - claim (advice): Patrick Spychalski says: Check where an AI SDR tool's data comes from, since a weak provider rules it out, and whether its messages are AI slop, reflect the product and have the right language nuance. [10:14, 10:43] [3jIhI-joTMc; Tenet 5: revenue, line 65]
 
+## Event-based outreach
+
+Sources: 2
+Also called: conference outreach, event plays
+
+Links:
+- is done with: Web scraping tools. Firecrawl scraped the people on a conference attendee list, who were then emailed. [i_c2163FBtU; Scraping a gated attendee list, line 91]
+
+Items:
+- claim (result): Patrick Spychalski says: Event plays are among the highest-converting and are often overlooked. [01:01:27] [3jIhI-joTMc; 11. Event plays, line 355]
+- claim (method): Patrick Spychalski says: Virtual events get the basics: follow-up emails, LinkedIn connections and a tailored campaign. [01:01:51] [3jIhI-joTMc; 11. Event plays, line 356]
+- claim (method): Patrick Spychalski says: For in-person events such as Dreamforce: step 1, scrape every LinkedIn post mentioning the event; step 2, filter with Claude for posters actually attending; step 3, qualify them in Clay; step 4, message that you are both going and would like to compare notes. Illustration: 10,000 posts, 5,000 attendees, perhaps 500 qualified. [01:01:51, 01:02:16, 01:02:44] [3jIhI-joTMc; 11. Event plays, line 357]
+- claim (result): Patrick Spychalski says: A client got about 30 positive replies from 100 or 200 messages before Dreamforce, had more meetings than it could attend and got a lot of closed-won revenue from the play. [01:03:14] [3jIhI-joTMc; 11. Event plays, line 362]
+- claim (method): Hlib Storchak says: Conference outreach angle for Shoptalk: say you saw they are going to Shoptalk, you are going too, state what you do and ask to meet. [08:57] [i_c2163FBtU; Scraping a gated attendee list, line 93]
+
 ## Growing a software company
 
 Sources: 2
@@ -3396,6 +3458,29 @@ Items:
 - example: Krista had a bot watch Amplitude's last launch and asked for a rundown of Decagon's latest launch video [00:11:19, 00:11:28, 00:11:35] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 75]
 - claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan and Eric want GTM talk to move to X from LinkedIn [00:21:44, 00:21:51] [DtiKujg-gfc; Side topics, line 266]
 - claim (product): Alex Vacca says: With Apify, competitor research stops taking hours. [00:00:08, 00:00:37] [Ouq5ayjDmmI; Position, line 17]
+
+## Marketing analytics
+
+Sources: 2
+Also called: dashboards, Search Console tracking
+
+Links:
+- is done with: AI assistants in outbound. Claude Code is given the API key and builds the client reporting setup. [i_c2163FBtU; Client reporting dashboard, line 61]
+- comes after: SEO content. Tracking comes after the post is published. [paF4J941uqg; Tracking and improving, line 74]
+
+Items:
+- claim (advice): Cody Schneider says: After publishing, the next step is to track the versus keyword campaign [10:23, 10:25] [paF4J941uqg; Tracking and improving, line 74]
+- claim (method): Cody Schneider says: In Graphed, Cody Schneider picks the Google Search Console data source and asks for a dashboard, and Graphed builds a line chart from the Search Console data [10:27, 10:29, 10:33, 10:34] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 75]
+- claim (product): Cody Schneider says: The Graphed dashboard filters by day, week or month and can be shared with the team by link [11:08, 11:10, 11:11] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 77]
+- example: Dashboard prompts: add a scorecard of impressions for blog URLs containing "versus", add clicks to the chart, then move clicks to the right Y axis because they are much lower, keeping impressions on the left [11:13, 11:16, 11:18, 11:31, 11:34, 11:57, 12:00, 12:04] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 79]
+- example: Claude Code prompt: through the Graphed MCP, pull the top five versus pages from Google Search Console, find their related keywords and suggest optimisations; the shorter version Cody Schneider sends asks for the top five versus articles, their Search Console keywords via the Graphed MCP, and optimisation insights from that data [10:43, 10:45, 10:50, 10:55, 11:01, 11:35, 11:38, 11:43, 11:49, 11:51] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 82]
+- claim (product): Cody Schneider says: Cody Schneider says Claude Code returns improvement advice from his live data [13:03, 13:05, 13:08, 13:12] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 84]
+- claim (product): Cody Schneider says: Cody Schneider says the publish, track and optimise loop allows continuous improvement and reporting on go-to-market work [12:15, 12:16, 12:21] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 85]
+- tool: Cody Schneider pitches Graphed as an AI data analyst for go-to-market teams that unifies data, analyses it and builds reports and live dashboards [01:14, 01:17, 01:19, 01:22] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 89]
+- claim (product): Cody Schneider says: Cody Schneider says Graphed connects to Claude Code by MCP [01:26] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 90]
+- claim (product): Cody Schneider says: Cody Schneider says everything he showed in the video can be done in Graphed [12:34, 12:36] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 92]
+- claim (method): Hlib Storchak says: To set up the client reporting integrations, give Claude Code the API key, let it work out the rest (it reads API documentation in seconds and integrations are built by connecting API keys), then pick a dashboard format. [04:54, 05:21, 06:12] [i_c2163FBtU; Client reporting dashboard, line 55]
+- claim (method): Hlib Storchak says: Each client has a dashboard that pulls all campaigns and results from Salesforge, the sending tool, and gets a detailed report each Friday, for example at 2 pm CT, covering the past week's launched campaigns and results. He values this reporting layer because clients can easily see what is happening. [05:21, 05:46, 06:12] Sells: Salesforge (partner). [i_c2163FBtU; Client reporting dashboard, line 57]
 
 ## Sales and marketing alignment
 
@@ -3486,23 +3571,6 @@ Also called: AI product stickiness, Anthropic, OpenAI
 - tool: Google's AI Mode on google.com is very good and preferable. Sherry (name not checked), described as at the forefront, said AI Mode was underrated. [33:10, 34:06] [eIO90LOus90; AI product stickiness, line 162]
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Replit, Lovable and Bolt watch each other but mostly leave Cursor alone. Only far bigger, better capitalized firms such as Anthropic and OpenAI are comfortable competing with Cursor. [37:21] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 178]
 
-## Campaign briefs
-
-Sources: 1
-Also called: client brief, client onboarding form, crib sheet
-
-Links:
-- shapes: AI assistants in outbound. The crib sheet is fed to Claude Code as the context for the whole campaign. [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 31]
-
-Items:
-- claim (method): Michael Kyriakides says: Each client gets a crib sheet, started from an onboarding form that asks what the client sells today, for outcomes rather than features, for social proof and for some of the existing client base. [01:49] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 21]
-- claim (advice): Michael Kyriakides says: Ask the client for AI notetaker call recordings to draw out current clients' pain points, and collect sales collateral for the engine to analyse. The aim is to pick up the client's tone and stay on brand. [02:12, 02:28] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 26]
-- claim (advice): Michael Kyriakides says: Ask for a list of current clients, exclude all of them through a suppression list, and use the same list to generate lookalikes. [02:28, 04:37, 09:17] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 29]
-- tool: The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. He recommends a dictation tool such as Superwhisper or Wispr Flow because it makes briefing much easier. [02:28, 02:56] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 31]
-- claim (method): Michael Kyriakides says: The brief names the industries, segments and job titles to target, along with company size, company traits and the vertical. [02:56] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 33]
-- claim (method): Michael Kyriakides says: Every campaign decision is written into the crib sheet, which is the campaign's foundation. [06:36, 07:02] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 36]
-- claim (advice): Michael Kyriakides says: The brief should state who not to target as well as the ideal customer. Real client briefs set out fit and non-fit in more detail than the demo. [10:11] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 37]
-
 ## Closed-lost reactivation
 
 Sources: 1
@@ -3568,6 +3636,17 @@ Items:
 - claim (advice): Hoani Taylor says: Talk to Sendivo, judge whether it suits you and weigh your own risk tolerance. [11:19] Sells: Sendivo (partner). [HTAf1pWvUcY; Key learnings, line 123]
 - claim (advice): Hoani Taylor says: He suggests asking Jimmy or TJ (names not checked) your technical and legal questions about cold SMS, and calls them very knowledgeable on the subject. [08:33] [HTAf1pWvUcY; Side topics, line 128]
 
+## Content creation
+
+Sources: 1
+Also called: LinkedIn posts, YouTube video strategy, personal brand content
+
+Links:
+- is done with: AI assistants in outbound. He says Claude Code is used to write LinkedIn posts. [i_c2163FBtU; Side topics, line 105]
+
+Items:
+- claim (product): Hlib Storchak says: For personal brand use, Claude Code is pretty good at writing LinkedIn posts and also creates YouTube video strategy. [12:05] [i_c2163FBtU; Side topics, line 105]
+
 ## Creator and content research
 
 Sources: 1
@@ -3601,16 +3680,6 @@ Links:
 Items:
 - claim (explanation): Jayden Leilua says: Demand capture targets people actively looking now (shopping for shampoo now; looking for lead gen now); your job is to be the most credible option, with low volume and high conversion. Demand generation targets people with the problem who do not know they need you (has a dry scalp; needs leads, not yet sold on a service); your job is to shift belief and show the problem first, with high volume and low conversion. [00:43:21, 00:43:50, 00:44:19] [hpp8e7NZsDY; Demand capture and demand generation, line 237]
 - claim (advice): Jayden Leilua says: Copy for demand capture is a direct problem and solution, short; copy for demand generation is education first, a pain question then the offer, longer. [00:44:19, 00:44:48] [hpp8e7NZsDY; Demand capture and demand generation, line 242]
-
-## Event-based outreach
-
-Sources: 1
-Also called: conference outreach, event plays
-
-- claim (result): Patrick Spychalski says: Event plays are among the highest-converting and are often overlooked. [01:01:27] [3jIhI-joTMc; 11. Event plays, line 355]
-- claim (method): Patrick Spychalski says: Virtual events get the basics: follow-up emails, LinkedIn connections and a tailored campaign. [01:01:51] [3jIhI-joTMc; 11. Event plays, line 356]
-- claim (method): Patrick Spychalski says: For in-person events such as Dreamforce: step 1, scrape every LinkedIn post mentioning the event; step 2, filter with Claude for posters actually attending; step 3, qualify them in Clay; step 4, message that you are both going and would like to compare notes. Illustration: 10,000 posts, 5,000 attendees, perhaps 500 qualified. [01:01:51, 01:02:16, 01:02:44] [3jIhI-joTMc; 11. Event plays, line 357]
-- claim (result): Patrick Spychalski says: A client got about 30 positive replies from 100 or 200 messages before Dreamforce, had more meetings than it could attend and got a lot of closed-won revenue from the play. [01:03:14] [3jIhI-joTMc; 11. Event plays, line 362]
 
 ## Gifting
 
@@ -3670,26 +3739,6 @@ Also called: product launches, launch marketing, marketable moments, use case co
 - claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: When nothing is launching, make something, such as a deck, video and article on 15 little-known ways to use Clay. [24:44, 24:50, 24:53] [Wnwr4UOdpjQ; Launches and marketable moments, line 110]
 - example: Product marketing can drive momentum for the company: Drift held one launch every month, always on the first Tuesday, fixed on the calendar for a year, chosen early in the month to stack momentum based on its sales cycle. Its marketers sat with the product team and reviewed product plans for January to June; product gave three items, February, April and a large June launch, and Drift filled the remaining three monthly slots with marketing-driven moments, so the product-marketing-run calendar gave the company a constant narrative without always needing new product. [25:08, 25:12, 25:16, 25:20, 25:22, 25:27, 25:29, 25:34, 25:39, 25:44, 25:48, 25:53, 25:57, 26:00] [Wnwr4UOdpjQ; Launches and marketable moments, line 111]
 - claim (advice): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Repetition and frequency matter, so repeat core messages in new formats instead of always needing something new, as Marc Benioff and Salesforce repeat the same three or four messages at dinners, road shows, events and on the website. [26:04, 26:16, 26:21, 26:25, 26:29, 26:32] [Wnwr4UOdpjQ; Launches and marketable moments, line 121]
-
-## Marketing analytics
-
-Sources: 1
-Also called: dashboards, Search Console tracking
-
-Links:
-- comes after: SEO content. Tracking comes after the post is published. [paF4J941uqg; Tracking and improving, line 74]
-
-Items:
-- claim (advice): Cody Schneider says: After publishing, the next step is to track the versus keyword campaign [10:23, 10:25] [paF4J941uqg; Tracking and improving, line 74]
-- claim (method): Cody Schneider says: In Graphed, Cody Schneider picks the Google Search Console data source and asks for a dashboard, and Graphed builds a line chart from the Search Console data [10:27, 10:29, 10:33, 10:34] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 75]
-- claim (product): Cody Schneider says: The Graphed dashboard filters by day, week or month and can be shared with the team by link [11:08, 11:10, 11:11] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 77]
-- example: Dashboard prompts: add a scorecard of impressions for blog URLs containing "versus", add clicks to the chart, then move clicks to the right Y axis because they are much lower, keeping impressions on the left [11:13, 11:16, 11:18, 11:31, 11:34, 11:57, 12:00, 12:04] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 79]
-- example: Claude Code prompt: through the Graphed MCP, pull the top five versus pages from Google Search Console, find their related keywords and suggest optimisations; the shorter version Cody Schneider sends asks for the top five versus articles, their Search Console keywords via the Graphed MCP, and optimisation insights from that data [10:43, 10:45, 10:50, 10:55, 11:01, 11:35, 11:38, 11:43, 11:49, 11:51] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 82]
-- claim (product): Cody Schneider says: Cody Schneider says Claude Code returns improvement advice from his live data [13:03, 13:05, 13:08, 13:12] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 84]
-- claim (product): Cody Schneider says: Cody Schneider says the publish, track and optimise loop allows continuous improvement and reporting on go-to-market work [12:15, 12:16, 12:21] Sells: Graphed (own-offer). [paF4J941uqg; Tracking and improving, line 85]
-- tool: Cody Schneider pitches Graphed as an AI data analyst for go-to-market teams that unifies data, analyses it and builds reports and live dashboards [01:14, 01:17, 01:19, 01:22] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 89]
-- claim (product): Cody Schneider says: Cody Schneider says Graphed connects to Claude Code by MCP [01:26] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 90]
-- claim (product): Cody Schneider says: Cody Schneider says everything he showed in the video can be done in Graphed [12:34, 12:36] Sells: Graphed (own-offer). [paF4J941uqg; Side topics, line 92]
 
 ## Mergers and acquisitions
 
@@ -4008,6 +4057,7 @@ Items:
 - eIO90LOus90: $250M CEO - These 6 Charts PREDICT 2026, Sam Jacobs, Asad Zaman, AJ Bruno. https://www.youtube.com/watch?v=eIO90LOus90
 - h8u840Wm-BI: The New Way of Cold Emailing in 2026, Austin Schneider. https://www.youtube.com/watch?v=h8u840Wm-BI
 - hpp8e7NZsDY: The Cold Outreach Blueprint That Prints Leads (1+ hours), Jayden Leilua. https://www.youtube.com/watch?v=hpp8e7NZsDY
+- i_c2163FBtU: I Built a GTM Operating System with Claude Code (Learn HOW), Hlib Storchak. https://www.youtube.com/watch?v=i_c2163FBtU
 - ko1iHUuk3vA: You Can Now Use Clay INSIDE Claude (Full Demo), Hlib Storchak. https://www.youtube.com/watch?v=ko1iHUuk3vA
 - paF4J941uqg: GTM Engineering with Claude Code Crash Course, Cody Schneider. https://www.youtube.com/watch?v=paF4J941uqg
 - pudUuhy5BgQ: If I Started as a GTM Engineer in 2026, I'd Do This, Michael Saruggia. https://www.youtube.com/watch?v=pudUuhy5BgQ
