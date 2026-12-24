@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 30
+Sources: 31
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -97,10 +97,11 @@ Also called: selling through videos
 - claim (product): Sam Jacobs, Asad Zaman, AJ Bruno says: Mentions QuotaPath's coming AI product. [25:58] Sells: QuotaPath (own-offer). [eIO90LOus90; Side topics, line 215]
 - example: CS2 has an earlier podcast video on its AI pipeline analysis. [36:02] Sells: CS2 (own-offer). [vguSh8vN00Y; Side topics, line 220]
 - claim (unknown): Crissy and Charlie says: Seller interest: the channel is CS2's own, and the hosts cite CS2's client work, maturity framework and videos. [14:54, 36:02] Sells: CS2 (own-offer). [vguSh8vN00Y; Side topics, line 221]
+- claim (product): Michael Kyriakides says: He is the founder of Prospectology, which sets up outbound engines like this for clients, so he gains from the method shown. He asks viewers to book a call if they want one built for them, with the link in the description. [00:12, 00:41, 21:34] Sells: Prospectology (own-offer). [rAnJtbvq6xo; Side topics, line 192]
 
 ## Speaker background
 
-Sources: 27
+Sources: 28
 Also called: guest background, who is speaking
 
 - claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
@@ -226,10 +227,12 @@ Also called: guest background, who is speaking
 - example: Sam read one book over the break instead of 15: Slough House by Mick Herron, from the series behind Slow Horses. [01:26, 01:50] [eIO90LOus90; Side topics, line 219]
 - claim (opinion): Crissy and Charlie says: She will attend the San Francisco event of Winning by Design, which she calls a great agency, the following week, and they hope to go to Demand and Expand (name not checked) the week after. [00:00, 00:26, 01:20] [vguSh8vN00Y; Side topics, line 216]
 - claim (product): Crissy and Charlie says: A discount code is mentioned for CMOs or CROs in San Francisco (event not clear). [01:49] Sells: San Francisco event with discount code (event not clear) (partner). [vguSh8vN00Y; Side topics, line 218]
+- claim (unknown): Michael Kyriakides says: The video is aimed at marketing leaders, sales leaders and founders. [01:16] [rAnJtbvq6xo; Position, line 18]
+- claim (unknown): Michael Kyriakides says: He mentions a recent post on the 20 copywriting rules and an earlier video that covered the copy structure. [15:28, 17:56] [rAnJtbvq6xo; Side topics, line 195]
 
 ## AI assistants in outbound
 
-Sources: 24
+Sources: 25
 Also called: Claude for outbound, Claude Code, Claude Code setup, agent workspace, AI agent workflow, specialist bots, multi-agent setup, bot orchestration, bot templates, AI agent teams
 
 Links:
@@ -238,6 +241,7 @@ Links:
 - is a tool for: Automated experimentation. Claude Code runs the auto research loop repeatedly on its own. [RLHzU2_Xl5g; Use 4: auto research, line 90]
 - is a tool for: Build versus buy. Claude Code is what the team used to build its own lead system instead of buying one. [Vo9VUnzYqpw; How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4]
 - link not explained: Build versus buy. [hpp8e7NZsDY]
+- is shaped by: Campaign briefs. The crib sheet is fed to Claude Code as the context for the whole campaign. [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 31]
 - includes: Choosing an AI model for writing. Choosing the model is one step of working with Claude. [xmaYkKmE0aM; Step 4: copy, line 71]
 - includes: Choosing an AI model for writing. Choosing among Claude's models is part of using it. [t2G1N1pS_dY; Step 4: write the copy, line 39]
 - is a tool for: Cold email copy. Claude was used to build the copy grader by predicting campaign success from copy. [RLHzU2_Xl5g; His repository: cold outbound skills, line 51]
@@ -505,10 +509,16 @@ Items:
 - claim (explanation): Auré and an unnamed Cargo host says: A coding agent calls APIs, MCPs and CLIs, then loses it all when the session closes, including enrichment results and logic deployed into workflow or orchestration tools. The next session must pull the same data again, which makes a systematic, autonomous engine very hard to build. [05:58, 06:25, 06:54, 07:23] Sells: Cargo (own-offer). [b5cY2WkqlXs; The problem, line 39]
 - tool: The agentic engagement cookbook engages people directly from the TAM, running a new agent on every person you want to contact. The agent sends emails, listens to email events and replies, aiming to book a demo meeting. In the Cargo UI, the "Engager" agent (name not checked) uses a send-email action on the mailbox to book meetings. [30:08, 30:36, 31:15, 31:44, 35:56, 36:26] Sells: Cargo (own-offer). [b5cY2WkqlXs; 3. Agentic engagement, line 123]
 - claim (advice): Auré and an unnamed Cargo host says: Some people write a spec with one agent harness and review it with another, which works well, and the same cross-review works for code. It can be built into how you set up your repo. [02:36, 02:59] [b5cY2WkqlXs; Side topics, line 189]
+- claim (method): Michael Kyriakides says: His agency runs its own and its clients' outbound inside Claude Code in the terminal. [00:46] Sells: Prospectology (own-offer). [rAnJtbvq6xo; Position, line 11]
+- claim (method): Michael Kyriakides says: Every campaign runs through Claude Code and follows a rule book, an MD file and a client brief he calls a crib sheet. [01:16, 01:49] [rAnJtbvq6xo; Position, line 17]
+- claim (method): Michael Kyriakides says: Every campaign is also audited against the engine's past mistakes, and each new mistake is fed back into the engine so it does not recur. [18:25] [rAnJtbvq6xo; Step 10: check everything, line 164]
+- claim (method): Michael Kyriakides says: Data sources have sometimes made things up or given a wrong date, so every date or claim taken from Exa, Parallel or PredictLeads is fact-checked. Each claim needs a clickable source that supports what the copy says. [17:56, 18:25, 18:48] [rAnJtbvq6xo; Step 10: check everything, line 162]
+- claim (method): Michael Kyriakides says: Nothing is sent until the operator (Prospectology) approves it, and the client also reviews for tone and brand. On a campaign of 5,000, they try to check 20 to 30 percent by eye, one at a time. [19:03, 19:32] [rAnJtbvq6xo; Step 11: review and launch, line 170]
+- claim (method): Michael Kyriakides says: The engine sends a live review link when it finishes, showing the copy, the personas found and some of the enrichment. Each draft can be improved, rejected or edited, and approved copy is then pushed to the sending channels. [19:44, 20:05] [rAnJtbvq6xo; Step 11: review and launch, line 173]
 
 ## List building
 
-Sources: 23
+Sources: 24
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -549,6 +559,7 @@ Links:
 - is done with: Sales intelligence platforms. ZoomInfo or Apollo connected to Claude Code are used to pull lead lists. [dWLu_pxswo8; Tool stack, line 135]
 - is done with: Sales intelligence platforms. The filtered Apollo search URL is what gets scraped into the lead list. [hpp8e7NZsDY; Scraping and verifying, line 147]
 - is done with: Sales intelligence platforms. Apollo is said to be needed for list building. [JV1rc3lbUZ4; Top tools besides Clay, line 275]
+- is shaped by: Stakeholder mapping. The multi-persona hypothesis decides which people are picked. [rAnJtbvq6xo; Step 5: pick people and clean data, line 90]
 - is done with: Web scraping tools. Apify is used to pull local business leads from Google Maps and B2B leads from LinkedIn. [Ouq5ayjDmmI; Position, line 19]
 - is done with: Web scraping tools. Serper is picked for local lead building. [JV1rc3lbUZ4; Top tools besides Clay, line 288]
 
@@ -733,10 +744,12 @@ Items:
 - claim (product): Aaron Shepherd says: Ocean.io has everything the other tools have, plus matching on best-client domains. [08:37] [BUG4J-NFA9A; Setup in Ocean.io, line 118]
 - example: If your best client results are with agencies that offer ads as a service, an Apollo search for agencies plus ad keywords pulls bad fits such as print, merch and billboard shops instead of, say, Meta ad agencies. The lookalike search returned over 10,000 companies, with the top results all listing advertising as their first service (shown on screen). The target could be narrower, but he keeps it simple for the example. [08:37, 09:06, 09:16, 09:46] [BUG4J-NFA9A; Worked example: agencies selling ads, line 121]
 - claim (product): Aaron Shepherd says: Ocean.io gives a full view of the total addressable market and catches companies outside the overlaps of standard databases, which Apollo, Sales Navigator and similar do not. For each new client, his team wants to know how many companies exist in their universe and how many are relevant to contact. [10:55, 11:24] [BUG4J-NFA9A; What it gives you, line 146]
+- tool: AI Ark is the first data source, and he says it has the strongest LinkedIn data. Prospeo is added to widen coverage and fill gaps, and lookalike search filters are used too. [08:55, 09:17, 09:35] [rAnJtbvq6xo; Step 3: build the list, line 79]
+- tool: Supabase stores all leads and every fact found about them, so the same lead is never paid for twice. [09:35, 09:54, 12:55] [rAnJtbvq6xo; Step 3: build the list, line 83]
 
 ## Data enrichment
 
-Sources: 19
+Sources: 20
 Also called: email finding, phone number finding, Contact enrichment, enrichment providers, contact coverage, fill rate, data providers
 
 Links:
@@ -840,74 +853,11 @@ Items:
 - claim (explanation): Crissy and Charlie says: Easy enrichment means fields such as industry and job title, while richer enrichment structures unstructured web data to find data points no database has yet. [18:37, 19:06] [vguSh8vN00Y; Enrichment and agents, line 116]
 - claim (advice): Crissy and Charlie says: Core enrichment, even complex agent-based research on unstructured data, should run the same way each time, so level three is enough; the freedom of a level four agent, which can decide to do things differently, might suit the edges, not the chosen core data points. A client example, finding job descriptions showing a change in how legal contracts are handled and pushing that to Salesforce, has little agency, and he questions whether it needs Claude Code at all. [19:06, 19:34, 20:02] [vguSh8vN00Y; Enrichment and agents, line 118]
 - claim (advice): Crissy and Charlie says: Plain contact finding and CRM refresh needs no AI or tokens, only enrichment vendors; in a client example a Clay process finds and refreshes CRM contacts for new accounts and accounts that meet thresholds. AI is needed to structure unstructured data such as job descriptions. [21:56, 22:27, 24:14] [vguSh8vN00Y; Enrichment and agents, line 127]
-
-## Email sequencers
-
-Sources: 18
-Also called: sending tools, sales engagement platform, SEP
-
-Links:
-- is a tool for: Automated experimentation. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
-- is a tool for: Campaign monitoring. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
-- link not explained: Cold email workload. [N_HAfuyMlpM]
-- comes after: Email verification. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- link not explained: Email warm-up. [xmaYkKmE0aM]
-- is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is part of: GTM engineering. Sending providers are one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 36]
-- link not explained: LinkedIn outreach. [DoPx2vGYkoA]
-- comes after: List building. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
-- comes after: List building. His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly. [Ouq5ayjDmmI; Which actors fit which agency, line 74]
-- is a tool for: Personalization. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- comes after: Sending infrastructure. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
-- link not explained: Sending infrastructure. [hpp8e7NZsDY]
-
-Items:
-- tool: Email sequencers: Email Bison for advanced users, Plus 5 for beginners; Smartlead and Instantly also named. [05:29, 05:35] [xmaYkKmE0aM; Step 1: sending infrastructure, line 41]
-- claim (product): Jayden Leilua says: A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03] [xLgUmmygR2I; Step 2: warm-up, line 35]
-- tool: Email Bison is for very high volume; Plus 5, Smartlead or Instantly for starting out. [04:26, 04:30] [xLgUmmygR2I; Step 2: warm-up, line 36]
-- tool: He used Plus 5 before moving to Email Bison and recommends it. [04:33] [xLgUmmygR2I; Step 2: warm-up, line 37]
-- tool: Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11] [xLgUmmygR2I; Step 5: launch, line 67]
-- example: A campaign named Coaches was created in the campaigns tab [06:49, 06:52, 06:54] [N_HAfuyMlpM; Step 3: email copy, line 97]
-- example: Email 2 goes out 3 days later if there is no answer [09:20] [N_HAfuyMlpM; Step 3: email copy, line 122]
-- example: To launch, all inboxes are selected, then review and publish, then launch; the launch review covers campaign name, lead source, audience, scripts and inboxes, and clicking publish makes the campaign live [10:03, 10:07, 10:09, 12:44, 12:46, 12:57, 13:02] [N_HAfuyMlpM; Step 4: launch, line 128]
-- claim (product): Christian Bonnier, Daniel says: Christian says there are no extra steps beyond selecting inboxes and publishing [10:12, 10:14] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 129]
-- claim (product): Christian Bonnier, Daniel says: Christian says there is no need to download the CSV, as import from order history pulls the list into the campaign [11:40, 11:43, 11:46] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 132]
-- claim (method): Christian Bonnier, Daniel says: Christian's own campaign settings are preset: sending volume, gap between emails and time of day [12:48, 12:50, 12:52] [N_HAfuyMlpM; Step 4: launch, line 135]
-- claim (opinion): Christian Bonnier, Daniel says: Daniel says the campaign setup process was simple [13:05] [N_HAfuyMlpM; Step 4: launch, line 137]
-- claim (product): Tim Yakubson says: Apollo's engagement area covers sequences, templates and analytics. [01:49, 01:53] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 26]
-- claim (advice): Tim Yakubson says: Create an Apollo sequence via Engage, Sequences, Create sequence, and start it from scratch. [25:30, 25:33, 25:37] [9ZgJyU9OCx0; Part 5: sequences, line 138]
-- claim (method): Tim Yakubson says: Step 1 of a sequence is usually an automatic email with subject and body or a pasted template. [25:48, 25:52, 25:56] [9ZgJyU9OCx0; Part 5: sequences, line 140]
-- claim (product): Tim Yakubson says: Apollo sequence step types include automatic emails, phone calls, LinkedIn messages and connection requests; an example sequence mimicking manual work is automatic email, connection request, then manual email. [27:12, 27:16, 27:18, 27:26, 27:30, 27:33] [9ZgJyU9OCx0; Part 5: sequences, line 145]
-- claim (advice): Tim Yakubson says: Save the sequence, then add contacts from a CSV, a people or company search, or an existing list. [27:39, 27:43, 27:45, 27:51] [9ZgJyU9OCx0; Part 5: sequences, line 147]
-- claim (product): Mark Bedard, Matt O'Connell, Matt Volm says: Many SEPs use email as the only unique ID, so a record that already exists or has no email is not added and never reaches a sequence; some use a Salesforce or HubSpot ID, which Bedard prefers. [00:18:45, 00:18:50, 00:18:57, 00:19:07, 00:19:21] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 84]
-- claim (product): Alan D'Souza and Abhishek says: A reliable sequencer such as Smartlead is extremely important when scaling sends. [00:08:58, 00:09:00, 00:09:03] Sells: Smartlead (own-offer). [EWSGECVxbCc; Scaling sending, line 79]
-- claim (advice): Alan D'Souza and Abhishek says: Abhishek, the Smartlead host, stresses using the right sequencer. [00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 157]
-- claim (product): Austin Schneider says: To launch in Instantly, go to campaigns and create a campaign, then select leads from your list and move them to the campaign. [12:42] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 143]
-- claim (method): Austin Schneider says: In Instantly, write the sequence using variables, including the AI column, and preview each lead to check the email reads right. Then add a follow-up after a set number of days and save the two emails. [13:05, 13:34, 13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 145]
-- claim (advice): Austin Schneider says: In Instantly's campaign options, select the warmed accounts you trust, then click launch to start the campaign. [13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 148]
-- tool: He is considering moving all sending to Email Bison because of per-lead billing. He names Smartlead and Email Bison alongside Instantly and says he likes Email Bison [12:37] [Vo9VUnzYqpw; Plans in progress (his), line 23]
-- tool: Their Friday Analytics tool automatically cleans out Instantly workspaces because Instantly bills by leads loaded, deleting leads from campaigns and loading the correct lead list into campaigns [12:08, 12:37] [Vo9VUnzYqpw; Tool 5: Friday Analytics, line 121]
-- claim (method): Taylor Haren says: Auto refill deletes old leads from Instantly and uploads new ones when a client runs low, which avoids paying to store leads not being emailed and cuts the Instantly bill [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 136]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The speaker recommends Salesforge to run this system; his team uses it because it scales both email and LinkedIn volume. [00:03:02] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 71]
-- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: GTM engineers should have their own email sequence. The rest of the point falls in a caption gap. [00:03:02, 00:03:31] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 73]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The Salesforge sequence branches on whether something is accepted, likely a LinkedIn connection request (captions unclear), as shown on screen. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 74]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In Salesforge the sequence steps come prebuilt; you only add your copy. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 75]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The captions say Salesforge allows a "limited number" of users and of LinkedIn accounts; the meaning is unclear and may be the reverse. [00:04:30] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 76]
-- claim (advice): Michael Saruggia says: Layer 2 of the tech stack, sending providers, covers email, LinkedIn DM and cold calling, with Smartlead, HeyReach and Salesfinity. Learn these three senders, since any other need is a mix of them; sending tools have many variants, such as Instantly or EmailBison in place of Smartlead, with the same interface and features. [00:03:03, 00:03:30, 00:03:54] [pudUuhy5BgQ; Tech stack, line 36]
-- tool: He uses Plus Vibe as his sequencer, with Smartlead and Instantly as options. One of his Plus Vibe workspaces holds 1,293 accounts on 153 domains. [00:08:57, 00:09:26, 00:09:30, 00:12:14] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Buying inboxes, line 82]
-- tool: A sending tool is a top pick: Smartlead, Instantly or Email Bison; there are many options (name not checked). [01:00:45] [JV1rc3lbUZ4; Top tools besides Clay, line 276]
-- tool: Smartlead or Instantly for sending infrastructure; the speaker prefers Smartlead. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 279]
-- tool: Smartlead has a robust API that lets agencies build dashboards, and mastering it carries to other sequencers. [01:04:54, 01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 285]
-- tool: Use an email sequencer, for the speaker personally Instantly, and learn every feature and setting. [01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 291]
-- claim (method): Remo Duzkale says: In Instantly the schedule is 9 a.m. to 6:30 p.m., and each campaign is saved, launched and published. [12:37, 13:37, 14:05, 14:36, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 151]
-- claim (method): Remo Duzkale says: On a setting shown on screen, he enters 1,500 for now for one campaign (number not checked) and 500 for the second campaign. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 156]
-- tool: Smartlead and Instantly, which he calls the best email sequencers, handle automated outbound: email infrastructure, out-of-office, replies, warm-up and provider matching. [43:04, 46:32, 01:12:37] [3jIhI-joTMc; 5. Fully automated outbound, line 254]
-- tool: Large sales teams running GTM copilots often use Outreach, Salesloft or Apollo as the sequencer; his tool list names Outreach. [49:05, 01:12:37] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 294]
-- tool: lemlist is probably the favorite multichannel sequencer, though multichannel sequencing risks a LinkedIn ban since LinkedIn hates automation. [01:12:37] [3jIhI-joTMc; Other tools, line 423]
+- tool: The email finding waterfall runs AI Ark first, which has BounceBan built in for its emails at no extra cost, then Prospeo, which fills most of the gaps, then BetterContact. [11:31] [rAnJtbvq6xo; Step 6: find and verify emails, line 99]
 
 ## Cold email copy
 
-Sources: 17
+Sources: 18
 Also called: copywriting
 
 Links:
@@ -1015,15 +965,86 @@ Items:
 - claim (explanation): Aaron Shepherd says: Asking for a small commitment first leaves the prospect more invested and open when watching the pitch. [01:39, 02:08] [BUG4J-NFA9A; What the email should do, line 34]
 - example: Example flow: send the first name, say you made a short video about the thing you are building, with its three parts, and ask whether they want it sent. When they reply, send the video, lightly suggest a chat if they want those outcomes, and let the video sell. It reads as human, very short and value-focused, and he claims it gets many replies because replying takes so little effort. [02:08, 02:38] [BUG4J-NFA9A; Example flow, line 37]
 - claim (method): Aaron Shepherd says: He has been using the short video-offer email as email two, a second low-friction try for interest, and says it also works unchanged as email one. [02:08] [BUG4J-NFA9A; Example flow, line 43]
+- example: The demo brief asks for three emails per persona, each with a different angle. Email 1 offers the case study, email 2 offers free enrichment of up to 200 to 500 leads in any sector they choose, and email 3 asks for a 20-minute call. [04:37, 05:05] [rAnJtbvq6xo; The demo brief, line 51]
+- claim (advice): Michael Kyriakides says: Tie every observation back to the offer, in the demo to how the agency can build them pipeline with an outbound engine. A common B2B mistake is an observation with no link to the offer, such as noticing a liked post, followed by product features and then a request for 20 minutes. [06:06, 15:47] [rAnJtbvq6xo; The demo brief, line 60]
+- claim (method): Michael Kyriakides says: Email structure: open with an observation (new or long role tenure, latest news or hiring), connect it to the offer, add the cost of inaction if possible though not always needed, add social proof from a similar company or vertical if there is any, and end with a soft call to action. Replies and meetings are still possible without social proof. [15:28, 15:47, 16:11, 16:40] [rAnJtbvq6xo; Step 9: write the copy, line 139]
+- claim (advice): Michael Kyriakides says: Keep every email to 80 words or fewer. Shorter is better for attention, at 70, 60 or 50 words. [17:14] [rAnJtbvq6xo; Step 9: write the copy, line 151]
+- claim (method): Michael Kyriakides says: The AI copywriter must follow all of the "20 commandments", 20 rules shown on screen, and breaks are flagged and corrected. Every campaign passes these hard rules. [17:56, 18:25] [rAnJtbvq6xo; Step 10: check everything, line 160]
+- example: The finished demo email observes 12 open roles including a senior data engineer, reads this as a focus on delivery over outbound, ties the offer to it, adds social proof and softly asks to share the case study, in about 64 words. A later step offers free leads and the last offers a 20-minute call. [00:00, 00:12, 20:47, 21:08] [rAnJtbvq6xo; The finished demo campaign, line 183]
+
+## Email sequencers
+
+Sources: 18
+Also called: sending tools, sales engagement platform, SEP
+
+Links:
+- is a tool for: Automated experimentation. Auto research connects to the sending tool to run its experiments. [RLHzU2_Xl5g; Use 4: auto research, line 96]
+- is a tool for: Campaign monitoring. The bot pulls Smartlead data daily to review domains and replies. [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 138]
+- link not explained: Cold email workload. [N_HAfuyMlpM]
+- comes after: Email verification. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- link not explained: Email warm-up. [xmaYkKmE0aM]
+- is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is part of: GTM engineering. Sending providers are one layer of the GTM engineering stack. [pudUuhy5BgQ; Tech stack, line 36]
+- link not explained: LinkedIn outreach. [DoPx2vGYkoA]
+- comes after: List building. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
+- comes after: List building. His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly. [Ouq5ayjDmmI; Which actors fit which agency, line 74]
+- is a tool for: Personalization. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- comes after: Sending infrastructure. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
+- link not explained: Sending infrastructure. [hpp8e7NZsDY]
+
+Items:
+- tool: Email sequencers: Email Bison for advanced users, Plus 5 for beginners; Smartlead and Instantly also named. [05:29, 05:35] [xmaYkKmE0aM; Step 1: sending infrastructure, line 41]
+- claim (product): Jayden Leilua says: A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03] [xLgUmmygR2I; Step 2: warm-up, line 35]
+- tool: Email Bison is for very high volume; Plus 5, Smartlead or Instantly for starting out. [04:26, 04:30] [xLgUmmygR2I; Step 2: warm-up, line 36]
+- tool: He used Plus 5 before moving to Email Bison and recommends it. [04:33] [xLgUmmygR2I; Step 2: warm-up, line 37]
+- tool: Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11] [xLgUmmygR2I; Step 5: launch, line 67]
+- example: A campaign named Coaches was created in the campaigns tab [06:49, 06:52, 06:54] [N_HAfuyMlpM; Step 3: email copy, line 97]
+- example: Email 2 goes out 3 days later if there is no answer [09:20] [N_HAfuyMlpM; Step 3: email copy, line 122]
+- example: To launch, all inboxes are selected, then review and publish, then launch; the launch review covers campaign name, lead source, audience, scripts and inboxes, and clicking publish makes the campaign live [10:03, 10:07, 10:09, 12:44, 12:46, 12:57, 13:02] [N_HAfuyMlpM; Step 4: launch, line 128]
+- claim (product): Christian Bonnier, Daniel says: Christian says there are no extra steps beyond selecting inboxes and publishing [10:12, 10:14] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 129]
+- claim (product): Christian Bonnier, Daniel says: Christian says there is no need to download the CSV, as import from order history pulls the list into the campaign [11:40, 11:43, 11:46] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 132]
+- claim (method): Christian Bonnier, Daniel says: Christian's own campaign settings are preset: sending volume, gap between emails and time of day [12:48, 12:50, 12:52] [N_HAfuyMlpM; Step 4: launch, line 135]
+- claim (opinion): Christian Bonnier, Daniel says: Daniel says the campaign setup process was simple [13:05] [N_HAfuyMlpM; Step 4: launch, line 137]
+- claim (product): Tim Yakubson says: Apollo's engagement area covers sequences, templates and analytics. [01:49, 01:53] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 26]
+- claim (advice): Tim Yakubson says: Create an Apollo sequence via Engage, Sequences, Create sequence, and start it from scratch. [25:30, 25:33, 25:37] [9ZgJyU9OCx0; Part 5: sequences, line 138]
+- claim (method): Tim Yakubson says: Step 1 of a sequence is usually an automatic email with subject and body or a pasted template. [25:48, 25:52, 25:56] [9ZgJyU9OCx0; Part 5: sequences, line 140]
+- claim (product): Tim Yakubson says: Apollo sequence step types include automatic emails, phone calls, LinkedIn messages and connection requests; an example sequence mimicking manual work is automatic email, connection request, then manual email. [27:12, 27:16, 27:18, 27:26, 27:30, 27:33] [9ZgJyU9OCx0; Part 5: sequences, line 145]
+- claim (advice): Tim Yakubson says: Save the sequence, then add contacts from a CSV, a people or company search, or an existing list. [27:39, 27:43, 27:45, 27:51] [9ZgJyU9OCx0; Part 5: sequences, line 147]
+- claim (product): Mark Bedard, Matt O'Connell, Matt Volm says: Many SEPs use email as the only unique ID, so a record that already exists or has no email is not added and never reaches a sequence; some use a Salesforce or HubSpot ID, which Bedard prefers. [00:18:45, 00:18:50, 00:18:57, 00:19:07, 00:19:21] [F1U-YNM3zoA; Capturing: getting records into a workable state, line 84]
+- claim (product): Alan D'Souza and Abhishek says: A reliable sequencer such as Smartlead is extremely important when scaling sends. [00:08:58, 00:09:00, 00:09:03] Sells: Smartlead (own-offer). [EWSGECVxbCc; Scaling sending, line 79]
+- claim (advice): Alan D'Souza and Abhishek says: Abhishek, the Smartlead host, stresses using the right sequencer. [00:17:49] Sells: Smartlead (own-offer). [EWSGECVxbCc; Side topics, line 157]
+- claim (product): Austin Schneider says: To launch in Instantly, go to campaigns and create a campaign, then select leads from your list and move them to the campaign. [12:42] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 143]
+- claim (method): Austin Schneider says: In Instantly, write the sequence using variables, including the AI column, and preview each lead to check the email reads right. Then add a follow-up after a set number of days and save the two emails. [13:05, 13:34, 13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 145]
+- claim (advice): Austin Schneider says: In Instantly's campaign options, select the warmed accounts you trust, then click launch to start the campaign. [13:37] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 148]
+- tool: He is considering moving all sending to Email Bison because of per-lead billing. He names Smartlead and Email Bison alongside Instantly and says he likes Email Bison [12:37] [Vo9VUnzYqpw; Plans in progress (his), line 23]
+- tool: Their Friday Analytics tool automatically cleans out Instantly workspaces because Instantly bills by leads loaded, deleting leads from campaigns and loading the correct lead list into campaigns [12:08, 12:37] [Vo9VUnzYqpw; Tool 5: Friday Analytics, line 121]
+- claim (method): Taylor Haren says: Auto refill deletes old leads from Instantly and uploads new ones when a client runs low, which avoids paying to store leads not being emailed and cuts the Instantly bill [13:41] [Vo9VUnzYqpw; Tool 6: private lead database, line 136]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The speaker recommends Salesforge to run this system; his team uses it because it scales both email and LinkedIn volume. [00:03:02] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 71]
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: GTM engineers should have their own email sequence. The rest of the point falls in a caption gap. [00:03:02, 00:03:31] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 73]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The Salesforge sequence branches on whether something is accepted, likely a LinkedIn connection request (captions unclear), as shown on screen. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 74]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In Salesforge the sequence steps come prebuilt; you only add your copy. [00:04:01] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 75]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The captions say Salesforge allows a "limited number" of users and of LinkedIn accounts; the meaning is unclear and may be the reverse. [00:04:30] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 76]
+- claim (advice): Michael Saruggia says: Layer 2 of the tech stack, sending providers, covers email, LinkedIn DM and cold calling, with Smartlead, HeyReach and Salesfinity. Learn these three senders, since any other need is a mix of them; sending tools have many variants, such as Instantly or EmailBison in place of Smartlead, with the same interface and features. [00:03:03, 00:03:30, 00:03:54] [pudUuhy5BgQ; Tech stack, line 36]
+- tool: He uses Plus Vibe as his sequencer, with Smartlead and Instantly as options. One of his Plus Vibe workspaces holds 1,293 accounts on 153 domains. [00:08:57, 00:09:26, 00:09:30, 00:12:14] Sells: Plus Vibe (partner). [hpp8e7NZsDY; Buying inboxes, line 82]
+- tool: A sending tool is a top pick: Smartlead, Instantly or Email Bison; there are many options (name not checked). [01:00:45] [JV1rc3lbUZ4; Top tools besides Clay, line 276]
+- tool: Smartlead or Instantly for sending infrastructure; the speaker prefers Smartlead. [01:01:15] [JV1rc3lbUZ4; Top tools besides Clay, line 279]
+- tool: Smartlead has a robust API that lets agencies build dashboards, and mastering it carries to other sequencers. [01:04:54, 01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 285]
+- tool: Use an email sequencer, for the speaker personally Instantly, and learn every feature and setting. [01:06:58] [JV1rc3lbUZ4; Top tools besides Clay, line 291]
+- claim (method): Remo Duzkale says: In Instantly the schedule is 9 a.m. to 6:30 p.m., and each campaign is saved, launched and published. [12:37, 13:37, 14:05, 14:36, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 151]
+- claim (method): Remo Duzkale says: On a setting shown on screen, he enters 1,500 for now for one campaign (number not checked) and 500 for the second campaign. [13:37, 15:05] [CdHBkAhQHNc; Step 7: Instantly campaigns, line 156]
+- tool: Smartlead and Instantly, which he calls the best email sequencers, handle automated outbound: email infrastructure, out-of-office, replies, warm-up and provider matching. [43:04, 46:32, 01:12:37] [3jIhI-joTMc; 5. Fully automated outbound, line 254]
+- tool: Large sales teams running GTM copilots often use Outreach, Salesloft or Apollo as the sequencer; his tool list names Outreach. [49:05, 01:12:37] [3jIhI-joTMc; 6. Human-in-the-loop outbound (GTM copilots), line 294]
+- tool: lemlist is probably the favorite multichannel sequencer, though multichannel sequencing risks a LinkedIn ban since LinkedIn hates automation. [01:12:37] [3jIhI-joTMc; Other tools, line 423]
 
 ## Personalization
 
-Sources: 17
+Sources: 18
 Also called: custom fields
 
 Links:
 - is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
 - comes after: Account research. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- is done with: Account research. Researched facts are used so that no copy is generic. [rAnJtbvq6xo; Step 7: research and signals, line 118]
 - is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
 - is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
 - is done with: AI assistants in outbound. Claude researched each account and wrote the brief behind each personalized podcast. [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 201]
@@ -1094,10 +1115,13 @@ Items:
 - claim (advice): Tim Yakubson says: PredictLeads crawls company websites for the main customers named there; in cold email, name the prospect's key customers in the opening line or subject line. His reasoning is that a founder or executive who sees big customers named will likely think the email is legitimate. [01:29, 01:57] Sells: PredictLeads (partner). [53XfM3wM7HI; Step 3: what it can find, line 40]
 - claim (explanation): Aaron Shepherd says: A few years ago, hand-researched prospects, relevant first lines and tailored pitches were hard to do at scale, so the few who did it well stood out. AI tools have made mass personalisation available to nearly everyone, so it is now the baseline and no longer an edge, yet most senders have not noticed and keep reusing templates that do not work. [00:26, 00:43, 01:12] [BUG4J-NFA9A; Why personalisation stopped working, line 21]
 - claim (opinion): Aaron Shepherd says: The harder an email tries to look human and personal, the more it reads as an outbound campaign. People who get dozens of these a week ignore them faster than ever. [00:43] [BUG4J-NFA9A; Why personalisation stopped working, line 24]
+- claim (method): Michael Kyriakides says: The aim of the research is no generic copy, with every message hyper-personalised. [12:55] [rAnJtbvq6xo; Step 7: research and signals, line 118]
+- claim (method): Michael Kyriakides says: For each company or persona, signals are ranked by relevance and the engine works down until it finds a publicly observable one worth using. Fallback 1 is a role pain point for the persona from job adverts or industry knowledge and fallback 2 is a predicted industry pain point, so there is always something to lead with. [13:18, 13:40, 14:10] [rAnJtbvq6xo; Step 8: observation waterfall, line 121]
+- tool: Spintax in Instantly makes each message slightly different. [20:20] [rAnJtbvq6xo; The finished demo campaign, line 182]
 
 ## Buying signals
 
-Sources: 14
+Sources: 15
 Also called: intent signals
 
 Links:
@@ -1108,6 +1132,7 @@ Links:
 - shapes: Account scoring. A strong cluster of signals can lift an account into a higher tier of outreach. [3jIhI-joTMc; 2. Account scoring, line 125]
 - is set against: Account scoring. Charlie says to rethink outbound with AI and signals instead of refining scoring and MQLs. [vguSh8vN00Y; Three audience groups (Charlie), line 194]
 - is part of: Ideal customer profile. Which signals count is one of the core ICP rule questions. [dvSdi86fa9A; Problem: logic spread across tools, line 51]
+- shapes: LinkedIn outreach. Only contacts with strong signals get LinkedIn as well as email. [rAnJtbvq6xo; Channel routing, line 134]
 - shapes: List building. Ad library scrapes target companies running ads, which he treats as warmer leads. [Vo9VUnzYqpw; Tool 3: ad library scrapers, line 107]
 - shapes: List building. The lead categories let you reach warm leads first instead of fully cold contacts. [DoPx2vGYkoA; Step 1: data, line 61]
 - shapes: List building. Job postings are used as a trigger when filtering leads for a staffing client. [hpp8e7NZsDY; Apollo filtering, line 144]
@@ -1183,6 +1208,9 @@ Items:
 - claim (advice): Crissy and Charlie says: Step six: keep automating more of the path from signal to action so it carries all the way through. [37:31] [vguSh8vN00Y; From signal to action (Charlie), line 202]
 - claim (explanation): Crissy and Charlie says: Signal programmes fail when companies treat signals as a box to tick: the signal is dull, no extra data is extracted, and sales only gets an alert and has to do all the work. [37:03, 37:31] [vguSh8vN00Y; Why signal programmes fail, line 205]
 - claim (opinion): Crissy and Charlie says: Done properly, signal work does succeed, and at minimum you reach people you would not have talked to before. The aim is to save rep time for signal work. [38:01] [vguSh8vN00Y; Why signal programmes fail, line 209]
+- example: The demo's signals are hiring project managers or client delivery roles (read as investment in delivery over outbound), relevant latest news, being new or long in role, and naming some current clients shown on their website. If naming their clients, offer to get them more clients like those. [05:05, 05:37] [rAnJtbvq6xo; The demo brief, line 55]
+- tool: PredictLeads, used for the last three to four months and highly recommended by him, supplies signals including job adverts, latest news, funding and technographics (tools in use). [12:25, 12:55] [rAnJtbvq6xo; Step 7: research and signals, line 115]
+- claim (explanation): Michael Kyriakides says: Enterprise and mid-market companies are more likely to have a signal than SMBs. [13:40] [rAnJtbvq6xo; Step 8: observation waterfall, line 122]
 
 ## Cold email results
 
@@ -1369,7 +1397,7 @@ Items:
 
 ## Cold email deliverability
 
-Sources: 11
+Sources: 12
 Also called: inbox placement, spam folder, blocklists, spam blacklists, Blacklists
 
 Links:
@@ -1378,6 +1406,7 @@ Links:
 - is shaped by: Cold email copy. He claims the short format helps keep emails out of spam. [BUG4J-NFA9A; What the email should do, line 33]
 - is shaped by: Email verification. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
 - is shaped by: Email verification. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
+- is shaped by: Email verification. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
 - is shaped by: Email warm-up. Two weeks of warm-up builds the domain's reputation. [xmaYkKmE0aM; Step 1: sending infrastructure, line 40]
 - is shaped by: Email warm-up. Skipping warm-up leads to spam. [xLgUmmygR2I; Step 2: warm-up, line 34]
 - is shaped by: Email warm-up. Warm-up trains mail providers to move mail from spam into the inbox. [9ZgJyU9OCx0; Part 1: email deliverability, line 51]
@@ -1432,7 +1461,7 @@ Items:
 
 ## Market segmentation
 
-Sources: 11
+Sources: 12
 Also called: niching a campaign
 
 Links:
@@ -1477,10 +1506,11 @@ Items:
 - claim (advice): Matt Lucero says: The more specific the wording and the types of people within the ICP, the better, so ideally build lists at segment level and probably run campaigns on segments, where language and targeting can be most specific. His agency never scrapes everyone and sends one blanket email, since an email that is not specific gets no replies. [04:12, 04:51, 07:37] [J04_XStLzP0; Terms, line 35]
 - claim (method): Tim Yakubson says: List everyone in the client's market who could be emailed, then segment them. [00:10:33] [JV1rc3lbUZ4; Day to day, line 62]
 - example: The example campaign targets executives at oil and gas energy companies, with leads grouped by region. The key hubs are the US, Canada, Norway, UK, Brazil and Australia, and the Middle East is excluded because of current events. [01:06, 02:24] [CdHBkAhQHNc; Step 2: campaign plan, line 39]
+- example: The demo targets UK custom cloud and software engineering consultancies, with a size sweet spot of 20 to 500 staff. The reasons are heavy reliance on referrals, nobody owning outbound or the pipeline number, founder-led selling and attention going to client delivery over sales. [04:23, 04:37] [rAnJtbvq6xo; The demo brief, line 44]
 
 ## Offer creation
 
-Sources: 11
+Sources: 12
 
 Links:
 - is shaped by: Buying signals. Disruption in energy and manufacturing is the trigger for the offer. [CdHBkAhQHNc; Step 2: campaign plan, line 60]
@@ -1558,10 +1588,13 @@ Items:
 - claim (explanation): Aaron Shepherd says: A free first part of the service shows authority and skill, eases the suspicion that you are a scammer, and gets the prospect into your ecosystem, where you can upsell. [06:36] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 85]
 - claim (result): Aaron Shepherd says: People who take a front-end offer usually move to the full offer far more often than people who jump straight in and kick tyres. [06:36] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 88]
 - claim (advice): Aaron Shepherd says: You can set many eligibility requirements for the free offer, sending the offer message to every prospect but giving the free thing only to top-tier fits. [06:36, 07:05] [BUG4J-NFA9A; Offer 2: free first part of the service (run for a client), line 89]
+- example: The demo campaign sells Prospectology's done-for-you B2B outbound service, covering list building, enrichment, copy and automated multi-channel sending. [03:25, 03:54] Sells: Prospectology (own-offer). [rAnJtbvq6xo; The demo brief, line 41]
+- example: The demo's lead proof is the one id (name not checked) case study, with 85 qualified leads in four months and booked calls with OpenAI, Bending Spoons, MoonPay and Betfred. [03:54] Sells: Prospectology (own-offer). [rAnJtbvq6xo; The demo brief, line 42]
+- claim (method): Michael Kyriakides says: In the hand-raising method, offer something of value and ask if they want to see it, such as a white paper or a seven-step process behind booking 20 calls in a month. Pairing this with a cold or warm call raises conversions. [16:40, 17:09] [rAnJtbvq6xo; Step 9: write the copy, line 148]
 
 ## Account scoring
 
-Sources: 10
+Sources: 11
 Also called: account tiering, account triage, account qualification, MQLs, lead scoring
 
 Links:
@@ -1624,6 +1657,7 @@ Items:
 - claim (result): Crissy and Charlie says: This pattern of broken lead scoring shows up across CS2's work, though advice varies by client. [38:31] Sells: CS2 (own-offer). [vguSh8vN00Y; The MQL problem, line 159]
 - claim (advice): Crissy and Charlie says: Rethink outbound with AI instead of refining scoring and MQLs. [33:33] [vguSh8vN00Y; Three audience groups (Charlie), line 194]
 - claim (result): Crissy and Charlie says: In data CS2 has looked at, even some bad outbound converts as well as MQLs, so the bar to beat is low. [38:01] Sells: CS2 (own-offer). [vguSh8vN00Y; Why signal programmes fail, line 210]
+- claim (method): Michael Kyriakides says: Claude orchestrates qualification and applies the ideal customer fit criteria, with Supabase. [09:54] [rAnJtbvq6xo; Step 4: qualify, line 87]
 
 ## Workflow automation
 
@@ -1673,6 +1707,39 @@ Items:
 - claim (advice): Crissy and Charlie says: Do not replace deterministic automation (marketing automation, Salesforce) with a non-deterministic system, which would be worse and probably costlier. [13:02] [vguSh8vN00Y; Context, line 87]
 - claim (prediction): Crissy and Charlie says: Much of the value will come from level three, where processes run automatically and can be added to. Level three work may later become level four, which raises the platform choice again. [18:07, 18:37] [vguSh8vN00Y; Which to use, line 112]
 - claim (advice): Crissy and Charlie says: Keep AI for what if-then logic cannot solve and for things not possible before, and afterwards refactor anything that runs AI but would work without it. The same applies to Clay and Claude Code, and CS2 has Claude Code builds that run fixed scripts for analysis. [24:14, 24:42] [vguSh8vN00Y; Enrichment and agents, line 136]
+
+## Email verification
+
+Sources: 9
+Also called: list verification, email checks
+
+Links:
+- comes before: Cold email copy. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
+- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
+- shapes: Cold email deliverability. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
+- shapes: Cold email deliverability. Addresses are validated because bounces damage sending domains. [rAnJtbvq6xo; Step 6: find and verify emails, line 104]
+- comes before: Email sequencers. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
+- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- link not explained: List building. [hpp8e7NZsDY]
+- comes after: List building. In the multi-tool order, companies and contacts are found first and then validated. [J04_XStLzP0; Method 2: several tools combined, line 98]
+- shapes: Sending infrastructure. A high bounce rate wrecks the infrastructure, so emails must be validated. [hpp8e7NZsDY; Scraping and verifying, line 153]
+
+Items:
+- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
+- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
+- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+- claim (advice): Jayden Leilua says: Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 153]
+- tool: He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18] [hpp8e7NZsDY; Scraping and verifying, line 150]
+- example: Of his example list only about 5,000 emails were valid. [00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 155]
+- tool: Upload the Apollo export to ListMint, his validation tool of choice, then download the validated list. [21:18] [J04_XStLzP0; ListMint: validate, line 137]
+- claim (product): Matt Lucero says: Get Leads appears to do email validation itself. [21:18] Sells: Get Leads (partner). [J04_XStLzP0; ListMint: validate, line 138]
+- claim (advice): Remo Duzkale says: An email that is already found and verified does not need a second verification pass. [06:57] [CdHBkAhQHNc; Step 5: fixes during the build, line 109]
+- claim (method): Remo Duzkale says: Rule in the pipeline: only verified contacts get copy. [09:54, 10:24] [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
+- claim (advice): Eric Nowoslawski says: No email goes into Smartlead unless MillionVerifier has approved it. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 172]
+- claim (advice): Patrick Spychalski says: Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 225]
+- claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
+- claim (method): Michael Kyriakides says: Every address is validated with BounceBan or a catch-all verification tool, because bounces damage sending domains and deliverability is getting harder, especially with enterprise targets. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 103]
 
 ## GTM engineering
 
@@ -1954,37 +2021,6 @@ Items:
 - tool: Cargo has five cookbooks today and plans to add more. Install one into the repo, open Claude Code and tell it what was installed; it then uses the skills to adapt the cookbook to your workspace, which takes a while. [24:27, 24:53, 26:01] Sells: Cargo (own-offer). [b5cY2WkqlXs; Cookbooks, line 102]
 - claim (product): Auré and an unnamed Cargo host says: Installing the call capture cookbook defines the Cargo workspace as code, so the agent knows what exists and can change and deploy it. [24:53, 25:31] Sells: Cargo (own-offer). [b5cY2WkqlXs; 1. Call capture, line 109]
 
-## Email verification
-
-Sources: 8
-Also called: list verification, email checks
-
-Links:
-- comes before: Cold email copy. Only verified contacts get copy written. [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
-- shapes: Cold email deliverability. Verifying the email is given as the way it reaches the inbox. [h8u840Wm-BI; Building the list in Instantly, line 100]
-- shapes: Cold email deliverability. Scraped emails are validated to protect deliverability. [3jIhI-joTMc; Local businesses, line 225]
-- comes before: Email sequencers. No email goes into Smartlead unless MillionVerifier has approved it. [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- comes after: List building. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
-- is part of: List building. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
-- link not explained: List building. [hpp8e7NZsDY]
-- comes after: List building. In the multi-tool order, companies and contacts are found first and then validated. [J04_XStLzP0; Method 2: several tools combined, line 98]
-- shapes: Sending infrastructure. A high bounce rate wrecks the infrastructure, so emails must be validated. [hpp8e7NZsDY; Scraping and verifying, line 153]
-
-Items:
-- claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
-- claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
-- claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
-- claim (advice): Jayden Leilua says: Always validate emails, because a high bounce rate wrecks the infrastructure. [00:23:18, 00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 153]
-- tool: He verifies with MillionVerifier, which takes about 15 minutes and, he says, gives better results and costs less. They used to use ZeroBounce inside Clay; it got too expensive and needed a higher Clay plan. [00:22:49, 00:23:18] [hpp8e7NZsDY; Scraping and verifying, line 150]
-- example: Of his example list only about 5,000 emails were valid. [00:23:48] [hpp8e7NZsDY; Scraping and verifying, line 155]
-- tool: Upload the Apollo export to ListMint, his validation tool of choice, then download the validated list. [21:18] [J04_XStLzP0; ListMint: validate, line 137]
-- claim (product): Matt Lucero says: Get Leads appears to do email validation itself. [21:18] Sells: Get Leads (partner). [J04_XStLzP0; ListMint: validate, line 138]
-- claim (advice): Remo Duzkale says: An email that is already found and verified does not need a second verification pass. [06:57] [CdHBkAhQHNc; Step 5: fixes during the build, line 109]
-- claim (method): Remo Duzkale says: Rule in the pipeline: only verified contacts get copy. [09:54, 10:24] [CdHBkAhQHNc; Step 5: fixes during the build, line 127]
-- claim (advice): Eric Nowoslawski says: No email goes into Smartlead unless MillionVerifier has approved it. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 172]
-- claim (advice): Patrick Spychalski says: Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34] [3jIhI-joTMc; Local businesses, line 225]
-- claim (advice): Patrick Spychalski says: For emails and phones, validate first and waterfall only the failures: of 100 accounts, only the 50 or so emails that fail validation go to the waterfall. [01:06:24, 01:06:49] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 385]
-
 ## Email warm-up
 
 Sources: 8
@@ -2067,6 +2103,36 @@ Items:
 - example: The demo showed the spread of customers by company size and by geography, and performance by channel. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 125]
 - example: The demo gave targeting recommendations and what each function should do to improve. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 128]
 - example: The demo estimated that following the plan adds about 100 thousand (captions unclear on the measure) and cuts churn by 45 thousand. [25:46] [-dwof7n7ELE; Worked example: an ICP analyst agent, line 130]
+
+## Account research
+
+Sources: 7
+Also called: target account research, trigger events
+
+Links:
+- is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
+- shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
+- comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
+- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
+- is done with: Managing AI agents. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
+- shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- is a tool for: Personalization. Researched facts are used so that no copy is generic. [rAnJtbvq6xo; Step 7: research and signals, line 118]
+- comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+
+Items:
+- claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
+- example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
+- claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
+- example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
+- claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
+- claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
+- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
+- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
+- claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
+- example: Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24] [-dwof7n7ELE; Results to show, line 151]
+- tool: Exa reads each company website for offer and positioning, and also picks up open roles, the company's sector and some of its case studies. He highly recommends Exa for doing this at scale, and Parallel fills gaps it leaves. [12:16, 12:25] [rAnJtbvq6xo; Step 7: research and signals, line 109]
 
 ## AI and jobs
 
@@ -2246,33 +2312,105 @@ Items:
 - example: A former founder-CEO wound down, joined a much bigger company and is now interviewing at QuotaPath. That person's sales, customer-facing and product skills fit QuotaPath's AI product launch. [25:34, 25:58] [eIO90LOus90; Founder soft landings, line 121]
 - claim (opinion): Crissy and Charlie says: Events are now worth attending for AI content and networking. [01:20] [vguSh8vN00Y; Side topics, line 219]
 
-## Account research
+## Stakeholder mapping
 
-Sources: 6
-Also called: target account research, trigger events
+Sources: 7
+Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
 
 Links:
-- is done with: AI assistants in outbound. He says Clay inside Claude does account research quickly. [ko1iHUuk3vA; Position, line 19]
-- shapes: Cold calling. The account research agent's output is used to make better cold call pitches. [dWLu_pxswo8; First build: account research agent, line 127]
-- comes before: Cold email copy. The press release use case drafts email copy after the account is researched. [ko1iHUuk3vA; Use cases from Clay's press release, line 36]
-- shapes: Cold email copy. Triggers give the prospect a reason to open the message. [DoPx2vGYkoA; Step 2: triggers, line 68]
-- is done with: Managing AI agents. Every team can have an agent that prepares research and surfaces signals. [-dwof7n7ELE; Results to show, line 154]
-- shapes: Personalization. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
-- comes before: Personalization. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- comes before: Stakeholder mapping. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+- link not explained: Account-based marketing. [J4snZzT7HzY]
+- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
+- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- shapes: List building. The multi-persona hypothesis decides which people are picked. [rAnJtbvq6xo; Step 5: pick people and clean data, line 90]
+- shapes: Sales enablement. Sales got a guide per stakeholder built from the persona mapping. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 133]
 
 Items:
-- claim (product): Hlib Storchak says: Clay in Claude can research a target account in depth: what they do, their challenges and trends, heavy hiring or staff cuts [01:49, 01:54, 02:00, 02:06] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 35]
-- example: Demo prompt: use Clay to find the 10 most recent hires at the company, with Strongest Group, where he says he works, as the target company. [03:03, 03:05, 03:09, 03:12, 03:14] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 41]
-- claim (product): Hlib Storchak says: The recent hires request returned a list of people with joining dates; some results were wrong, as people listed as joining in January had moved into a new role instead, while others were right, such as people who joined recently. He rates the recent hires list from Clay in Claude as okay. [03:44, 03:47, 03:50, 03:53, 03:55, 04:00, 04:02, 04:05, 04:08, 04:12] [ko1iHUuk3vA; Demo: from research to email, line 44]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot then watches prospects' YouTube videos and listens to podcasts, which Krista has no time for [00:13:39, 00:13:43] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 83]
-- example: A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05] [dWLu_pxswo8; First build: account research agent, line 123]
-- claim (explanation): Hlib Storchak says: The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05] [dWLu_pxswo8; First build: account research agent, line 127]
-- claim (prediction): Hlib Storchak says: He estimates the account research agent takes about one hour to build. [10:05] [dWLu_pxswo8; First build: account research agent, line 128]
-- claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Every piece of the system runs on active triggers. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 64]
-- claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Triggers such as a new marketing director, a product launch, or company spending or funding news (captions unclear) give the prospect a reason to open the message. [00:02:33] [DoPx2vGYkoA; Step 2: triggers, line 65]
-- claim (method): Tim Yakubson says: The first task on a project is understanding the product and researching the ICP and product-market fit. [00:14:59, 00:15:12] [JV1rc3lbUZ4; Scope beyond outbound, line 83]
-- example: Example agent jobs are preparing account research, detecting churn risk and listening to calls to check the playbook is followed. Every team can have an agent that prepares research and surfaces signals. [31:24] [-dwof7n7ELE; Results to show, line 151]
+- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
+- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
+- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
+- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
+- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
+- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
+- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
+- claim (method): Taylor Haren says: His team targets three leads per company from the Maps scrape [08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 87]
+- claim (method): Taylor Haren says: Their AI lead finder always tries to find three more contacts per company [09:01] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 94]
+- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 124]
+- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 183]
+- example: He left personas out of the first prompt and adds them afterwards. Demo persona 1 is MDs, founders and CEOs; demo persona 2 is sales leaders such as a chief revenue officer or director of business development; and demo persona 3 is marketing leaders such as a CMO or head of marketing. [06:36, 08:26, 08:55] [rAnJtbvq6xo; The demo brief, line 61]
+- claim (method): Michael Kyriakides says: His method, the multi-persona hypothesis, maps the buying group because purchases, especially in mid-market and enterprise, involve more than one buyer persona, and sometimes all three or all five need targeting. He built it because many clients did not know which role to target, especially in a new sector. [07:02, 07:30] [rAnJtbvq6xo; Step 2: who to target (multi-persona hypothesis), line 64]
+- claim (method): Michael Kyriakides says: Evidence from data, competitor case studies, job adverts and the client's own call recordings produces a matrix of the most relevant personas. Job adverts also show each persona's pain points and what they are measured on. [07:57] [rAnJtbvq6xo; Step 2: who to target (multi-persona hypothesis), line 68]
+- claim (advice): Michael Kyriakides says: The multi-persona hypothesis decides which people are picked. Cap personas at two to three per company; bigger companies get more personas, and most campaigns target two to three decision makers. [02:56, 03:25, 10:37, 10:44] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 35]
+- claim (advice): Michael Kyriakides says: Avoid assistants, investors and board-only roles when picking contacts: they may reply but are not the ones who take the call. [10:44] [rAnJtbvq6xo; Step 5: pick people and clean data, line 93]
+
+## Build versus buy
+
+Sources: 6
+Also called: building your own tools, in-house tools, replacing Clay, Clay versus Claude Code
+
+Links:
+- shapes: AI and jobs. A home-built tool might save salespeople but require more ops people. [vguSh8vN00Y; Expectations and choosing use cases, line 72]
+- is done with: AI assistants in outbound. Claude Code is what the team used to build its own lead system instead of buying one. [Vo9VUnzYqpw; How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4]
+- link not explained: AI assistants in outbound. [hpp8e7NZsDY]
+- link not explained: GTM tool spend. [hpp8e7NZsDY]
+
+Items:
+- claim (result): Taylor Haren says: Last week his team ran 5 million leads through their own system, built with Claude Code [00:00] [Vo9VUnzYqpw; Position, line 11]
+- claim (result): Taylor Haren says: James learned Claude Code only three weeks before building the lead system, and built the whole core lead system in a week while new to all the tools [00:00, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 48]
+- claim (method): Taylor Haren says: His team is about to remove Clay from their stack entirely [00:00] [Vo9VUnzYqpw; Position, line 14]
+- claim (result): Taylor Haren says: At one point his team was Clay's largest user, at 17.3 million hits a week [00:29] [Vo9VUnzYqpw; Position, line 17]
+- claim (opinion): Taylor Haren says: He still likes Clay and says everyone should use it, but it could not keep up with their scale. One client, Fyxer AI, alone needed 9 million leads a month at peak [00:29, 01:25] [Vo9VUnzYqpw; Position, line 18]
+- tool: Clay limits tables to 50,000 rows and workspaces to 12.5 million rows, and deleted Clay tables take a few days to clear [01:25] [Vo9VUnzYqpw; Why they built their own, line 32]
+- claim (explanation): Taylor Haren says: At millions of leads, Clay meant clicking run thousands of times and waiting days. In Clay, 1 million leads takes 27 hours at best, and errors force reruns [01:55, 06:09] [Vo9VUnzYqpw; Why they built their own, line 34]
+- claim (explanation): Taylor Haren says: Clay began testing charges per custom HTTP row and custom columns, so his team moved before it hurt [01:55, 02:13] [Vo9VUnzYqpw; Why they built their own, line 35]
+- claim (explanation): Taylor Haren says: A tool built for one team is faster because it only needs tuning for that team and can be fixed when it breaks [04:23] [Vo9VUnzYqpw; Why they built their own, line 37]
+- claim (explanation): Taylor Haren says: A 1% error rate at Clay affects hundreds of thousands of users, so Clay and an in-house tool are built for different needs [04:23] [Vo9VUnzYqpw; Why they built their own, line 38]
+- claim (advice): Taylor Haren says: Building your own lead tools needs no developer skills, he says, giving himself as proof, though it can still be a lot [14:10, 14:26] [Vo9VUnzYqpw; Building your own (his advice), line 141]
+- claim (advice): Taylor Haren says: When building your own tools, start with one pain point, not everything at once, and pick the task that slows you down most as the first thing to build [14:45] [Vo9VUnzYqpw; Building your own (his advice), line 145]
+- claim (method): Taylor Haren says: His team's first build tackled processing speed and rate limits [14:45, 15:28] [Vo9VUnzYqpw; Building your own (his advice), line 147]
+- claim (result): Taylor Haren says: High-volume lead prep used to take a month and now takes a few days [14:45, 15:11] [Vo9VUnzYqpw; Building your own (his advice), line 148]
+- claim (advice): Taylor Haren says: After solving one problem with your own tool, move to the next [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 149]
+- claim (advice): Taylor Haren says: To build your own tools, ask good questions and be willing to learn [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 151]
+- claim (opinion): Taylor Haren says: Building your own still takes time and the tools are imperfect, but effort up front buys time back through automation [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 152]
+- claim (opinion): Taylor Haren says: What matters when building with AI is knowing the goal, not understanding the code [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 153]
+- claim (advice): Taylor Haren says: There are two paths: build your own lead system one piece at a time, or hire his agency [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Building your own (his advice), line 155]
+- claim (product): Jayden Leilua says: Claude Code replaces Clay for a fraction of the cost and gives better results; in Clay the same work needs AI columns, costs a lot and some outputs are wrong. [00:28:35, 00:29:30, 00:34:56] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 172]
+- claim (result): Jayden Leilua says: Manual Clay work takes hours; his Claude Code run took 10 to 15 minutes. [00:37:30] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 204]
+- claim (product): Remo Duzkale says: Claude at about $100 a month is an alternative to Clay, and the $100 Max plan gives enough Claude Code use. Setup starts by upgrading to Claude Pro or Max. [00:28, 00:53] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Position, line 14]
+- claim (opinion): Remo Duzkale says: People who are neither engineers nor go-to-market agencies need a cost-efficient option. [00:00] [CdHBkAhQHNc; Position, line 16]
+- claim (result): Remo Duzkale says: The campaign was built and run with Claude in place of Clay. The system covers choosing which sources to use and creating the APIs and endpoints, and automates his whole outbound. [15:33, 16:02, 16:20] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Result, line 179]
+- claim (opinion): Patrick Spychalski says: Claude Code will not completely replace Clay: Clay's moat is its data-provider marketplace, which he doubts Anthropic (worth probably nearly half a trillion dollars, with many other priorities) will try to copy, and Clay has strong platform engineering and a compliant interface large enterprises need. [01:15:21, 01:15:47, 01:16:14] [3jIhI-joTMc; Will Claude Code replace Clay?, line 449]
+- claim (opinion): Patrick Spychalski says: Claude Code has the most powerful models, is very flexible and is far cheaper than Clay for certain workflows; it connects to tools and data providers, and Supabase or Google Sheets can mimic Clay's interface. [01:16:14, 01:16:43] [3jIhI-joTMc; Will Claude Code replace Clay?, line 454]
+- claim (opinion): Patrick Spychalski says: Claude with Blitz API or Deepline can often replace Clay's data, though some providers remain a Clay moat, such as HG Insights for tech stack. Claygent's native models cannot be bought off the shelf, but Claude is probably enough for many cases. [01:17:13, 01:17:41] [3jIhI-joTMc; Will Claude Code replace Clay?, line 460]
+- claim (opinion): Patrick Spychalski says: Clay is probably still best for CRM cases, while lists and campaigns are easy to build in Claude. For example, Eric Nowoslawski (name not checked), his friend whom he praises, uses Claude Code to send millions of emails a day for clients. [01:17:41, 01:18:11] [3jIhI-joTMc; Will Claude Code replace Clay?, line 463]
+- claim (opinion): Crissy and Charlie says: Clay and Claude Code are not an either-or choice, and most value comes from having both. [16:18, 26:40] [vguSh8vN00Y; Position, line 12]
+- claim (advice): Crissy and Charlie says: A company should have both Clay and Claude Code. [26:40] [vguSh8vN00Y; Position, line 13]
+- claim (method): Crissy and Charlie says: They have both Clay and Claude Code themselves. [26:40] [vguSh8vN00Y; Position, line 14]
+- claim (explanation): Crissy and Charlie says: A vibe-coded or custom-built tool needs much more babysitting than a bought one. It brings maintenance, implementation and user training, makes you the support team, puts hosting and security on you, requires every agentic build to be monitored, improved and built on, and means managing token cost. [04:09, 04:37, 08:43] [vguSh8vN00Y; Cost of building your own tool, line 41]
+- claim (advice): Crissy and Charlie says: Do not replace Salesforce with a vibe-coded CRM: Salesforce has thousands of people maintaining it, and a home-built one would need at least one hire to maintain it and train people as the company grows. CRMs backed by billions of dollars still draw complaints, so a home-built one is unlikely to be better or keep pace over three years. [05:37, 10:38, 11:03] [vguSh8vN00Y; Cost of building your own tool, line 46]
+- claim (explanation): Crissy and Charlie says: Gong's CEO and co-founder posted that building is 10% and running and supporting is the other 90% (she notes he runs a tech company). His checklist: who is on call at 3 a.m. for production, who watches the uptime SLA, who catches bugs, security and compliance, maintenance of every integration including when an API breaks, performance cost such as tokens, docs and support, and what happens when the builder leaves. [06:32, 07:00, 07:28] [vguSh8vN00Y; Cost of building your own tool, line 53]
+- claim (explanation): Crissy and Charlie says: Operators tend to understand the upkeep because keeping systems and processes working like products is a big part of their job. The problem comes when a job or tool is seen as simply running itself. [07:51, 08:13] [vguSh8vN00Y; Expectations and choosing use cases, line 66]
+- claim (explanation): Crissy and Charlie says: Businesses have long expected a bought tool to do far more with far less, while someone still had to look after it. [08:13] [vguSh8vN00Y; Expectations and choosing use cases, line 68]
+- claim (explanation): Crissy and Charlie says: Support and similar costs are part of why tech companies struggle to become profitable. [08:43] [vguSh8vN00Y; Expectations and choosing use cases, line 70]
+- claim (opinion): Crissy and Charlie says: Clay recently announced an MCP connection to Claude, around the time of or just after its Functions release (name not checked), and she finds the tie-up very interesting. [11:32] [vguSh8vN00Y; Context, line 81]
+- claim (opinion): Crissy and Charlie says: Her concern is that people ask whether they need Clay without thinking how the switch would work in practice. [12:02] [vguSh8vN00Y; Context, line 83]
+- claim (opinion): Crissy and Charlie says: Build versus buy is being called the biggest RevOps debate, per a LinkedIn post he saw. [12:02, 12:33] [vguSh8vN00Y; Context, line 84]
+- claim (opinion): Crissy and Charlie says: Clay has the edge for an always-on flow of new account, research, enrichment waterfalls, standardised data and push to CRM. For most companies needing automated AI enrichment and data transformation he does not see Claude Code replacing Clay now, though he may change his mind, nor them rebuilding Clay in it and maintaining it, or using it as the automation layer wired into their systems and enrichment vendors. [13:02, 13:33, 14:01] [vguSh8vN00Y; Which to use, line 93]
+- claim (opinion): Crissy and Charlie says: Choose Clay for signals, AI, enrichment and transformation connected to GTM tools with governance. Its enterprise features include governance, visibility of how flows are built, token-use reporting and security, and scale-ups and enterprises that CS2 deals with require a mature product for these workflows. [15:21, 15:49] [vguSh8vN00Y; Which to use, line 96]
+- claim (opinion): Crissy and Charlie says: A small startup might be fine without Clay, but security and guardrail needs give Clay the edge. [16:18] [vguSh8vN00Y; Which to use, line 105]
+- claim (advice): Crissy and Charlie says: The main dividing question between the tools is whether the job must be automated or is one-off. [16:18] [vguSh8vN00Y; Which to use, line 106]
+- claim (opinion): Crissy and Charlie says: Large automated processes benefit from a platform with governance and visibility. [16:46] [vguSh8vN00Y; Which to use, line 107]
+- claim (explanation): Crissy and Charlie says: A bought platform comes with a team that looks into problems. [17:37] [vguSh8vN00Y; Which to use, line 110]
+- claim (advice): Crissy and Charlie says: With Claude Code, be clear on guardrails, safety and what access it gets, and weigh what could be risked or lost by moving Clay's core use cases to it. [25:12, 25:42] [vguSh8vN00Y; Risk and cost, line 141]
+- claim (explanation): Crissy and Charlie says: Moving off good-value Clay means a more complex setup where you build guardrails and enterprise security yourself, work that a vendor with millions of dollars of funding does for you. [26:11, 26:40] [vguSh8vN00Y; Risk and cost, line 146]
+- claim (method): Michael Kyriakides says: His agency stopped paying for Clay about six or seven months ago, because running campaigns inside Clay became very difficult around the 10th client. He grants that Clay has improved a lot, but says their own engine fits their approach better. [00:46, 01:16] Sells: Prospectology (own-offer). [rAnJtbvq6xo; Position, line 12]
+- claim (opinion): Michael Kyriakides says: Qualification, which could get technical and complicated in Clay, is very simple in Claude Code if the brief is clear. [09:54, 10:11] [rAnJtbvq6xo; Position, line 15]
+- claim (opinion): Michael Kyriakides says: Data cleanup is much more efficient in Claude Code than in a Clay table, and this is his agency's preference. [11:13] [rAnJtbvq6xo; Position, line 16]
 
 ## GTM tool spend
 
@@ -2397,36 +2535,6 @@ Items:
 - tool: Apollo is a top tool besides Clay, needed for list building, including through Apollo actors. [01:00:16] [JV1rc3lbUZ4; Top tools besides Clay, line 275]
 - tool: Apollo is the most common database; it has limits now, but its filters and keywords matter. [01:05:21] [JV1rc3lbUZ4; Top tools besides Clay, line 286]
 
-## Stakeholder mapping
-
-Sources: 6
-Also called: decision maker search, buying centers, multi-threading, depth against spread, contacts per account
-
-Links:
-- link not explained: Account-based marketing. [J4snZzT7HzY]
-- comes after: Account research. After researching the company's hires, his next step is to find the decision makers. [ko1iHUuk3vA; Demo: from research to email, line 48]
-- comes after: Account scoring. After the bot picks top accounts it picks five contacts per account. [DtiKujg-gfc; Krista: GTM use cases, line 81]
-- shapes: Sales enablement. Sales got a guide per stakeholder built from the persona mapping. [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 133]
-
-Items:
-- claim (product): Hlib Storchak says: Clay in Claude is not perfect: he had to run the decision maker request a second time, and the second run worked, fairly quickly. [04:50, 04:53, 04:55, 05:00] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 50]
-- claim (product): Hlib Storchak says: Clay in Claude can map buying centers in target accounts: the buyer, technical evaluators and users [02:21, 02:27] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 37]
-- claim (explanation): Hlib Storchak says: Multi-threading means mapping every C-suite decision maker in one company, then messaging and calling each one to raise the odds of closing [02:34, 02:40, 02:43, 02:46, 02:49] Sells: Clay (partner). [ko1iHUuk3vA; Use cases from Clay's press release, line 38]
-- claim (method): Hlib Storchak says: After researching recent hires, his next step is to find contact details for the decision makers [04:15, 04:19, 04:22] [ko1iHUuk3vA; Demo: from research to email, line 48]
-- example: Demo prompt: find two decision makers at the company, looking for the CEO [04:27, 04:30, 04:35] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 49]
-- claim (product): Hlib Storchak says: The decision maker search returned Toni Heiskanen with his LinkedIn profile and Tommy, named as the CEO, also a good match, but missed the chief growth officer and co-founder, Tomi Tolonen; he rates the Clay in Claude decision maker search as a great job overall. He later refers to Toni as the CEO, which does not match the earlier result naming Tommy as CEO. [05:00, 05:03, 05:06, 05:08, 05:10, 05:13, 05:16, 06:57] Sells: Clay (partner). [ko1iHUuk3vA; Demo: from research to email, line 52]
-- claim (explanation): Tim Yakubson says: The time in current role filter finds new hires, or longer-tenured staff more likely to hold decision power. [13:12, 13:18, 13:23] [9ZgJyU9OCx0; Part 2: people and company lists, line 83]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The bot picks five contacts per account, steered to leadership or the warmest contacts [00:13:00, 00:13:04] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 81]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: The workflow also finds other contacts at the company to decide whether to ask for a referral [00:29:05, 00:29:08] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 136]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Measure contacts per account for each rep, because every rep sourcing 50 a day can hide why 2 reps out of 20 struggle. [00:09:15, 00:09:20, 00:10:23] [F1U-YNM3zoA; Call out: depth against spread, line 51]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Depth means multithreading to find several buyers in the buying panel; spread means taking the first five people at an account and moving on. [00:09:42, 00:09:52] [F1U-YNM3zoA; Call out: depth against spread, line 52]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The right mix of depth and spread depends on wanting more logos or deeper accounts, and on a strategic or transactional sale, so Bedard does not prescribe whether to go for depth or spread. [00:10:03, 00:10:07, 00:10:13] [F1U-YNM3zoA; Call out: depth against spread, line 53]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Hitting one account too hard in a short time wastes time and can get you blacklisted, as at a previous company where a rep met activity benchmarks but sourced and worked 70 contacts at one large bank. [00:10:35, 00:10:46, 00:10:48, 00:11:02, 00:11:05] [F1U-YNM3zoA; Call out: depth against spread, line 56]
-- claim (method): Taylor Haren says: His team targets three leads per company from the Maps scrape [08:04] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 87]
-- claim (method): Taylor Haren says: Their AI lead finder always tries to find three more contacts per company [09:01] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 94]
-- claim (advice): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Go deep on persona, not industry, and target the buying committee. At Recurly that was the CFO as economic buyer, the VP of growth as champion (a new persona for Recurly), the CTO as gatekeeper who often vetoes a full migration, and the product lead as influencer. [00:30:45, 00:31:14] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 124]
-- claim (explanation): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: He targeted the C-level even though they are hard to reach because decisions end there. Gifts went to every C-level member so that if one noticed, it would likely reach the others and department heads on the buying committee; at worst they would find it annoying but clever and mention Lendio to each other, and five minutes of C-level attention was the goal. [00:39:35] [J4snZzT7HzY; Play 4: Shawn White, Lendio, ungated personalized gifts, line 183]
-
 ## AI adoption
 
 Sources: 5
@@ -2514,67 +2622,6 @@ Items:
 - claim (method): Eric Nowoslawski says: Internally his team has the system create and send campaigns automatically. He will not release or promise that automatic sending, though he expects you could prompt for it. [08:45] [qw0xdTtzK1w; Step 5: launch and weekly loop, line 162]
 - claim (advice): Eric Nowoslawski says: Keep the call to action locked, which he calls the most important part: a meeting-booking goal stays on booking meetings and a lead magnet offer stays on that lead magnet, while the wording may vary. The reason is a fear that a generated campaign might give a customer's software away free. [08:45, 09:11] [qw0xdTtzK1w; Guardrails he says to keep, line 166]
 - claim (explanation): Eric Nowoslawski says: He had shown customer company and TAM files stored in Supabase, but your copy runs locally from a CSV file, so no cloud setup is needed. [09:35] [qw0xdTtzK1w; Guardrails he says to keep, line 174]
-
-## Build versus buy
-
-Sources: 5
-Also called: building your own tools, in-house tools, replacing Clay, Clay versus Claude Code
-
-Links:
-- shapes: AI and jobs. A home-built tool might save salespeople but require more ops people. [vguSh8vN00Y; Expectations and choosing use cases, line 72]
-- is done with: AI assistants in outbound. Claude Code is what the team used to build its own lead system instead of buying one. [Vo9VUnzYqpw; How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4]
-- link not explained: AI assistants in outbound. [hpp8e7NZsDY]
-- link not explained: GTM tool spend. [hpp8e7NZsDY]
-
-Items:
-- claim (result): Taylor Haren says: Last week his team ran 5 million leads through their own system, built with Claude Code [00:00] [Vo9VUnzYqpw; Position, line 11]
-- claim (result): Taylor Haren says: James learned Claude Code only three weeks before building the lead system, and built the whole core lead system in a week while new to all the tools [00:00, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 48]
-- claim (method): Taylor Haren says: His team is about to remove Clay from their stack entirely [00:00] [Vo9VUnzYqpw; Position, line 14]
-- claim (result): Taylor Haren says: At one point his team was Clay's largest user, at 17.3 million hits a week [00:29] [Vo9VUnzYqpw; Position, line 17]
-- claim (opinion): Taylor Haren says: He still likes Clay and says everyone should use it, but it could not keep up with their scale. One client, Fyxer AI, alone needed 9 million leads a month at peak [00:29, 01:25] [Vo9VUnzYqpw; Position, line 18]
-- tool: Clay limits tables to 50,000 rows and workspaces to 12.5 million rows, and deleted Clay tables take a few days to clear [01:25] [Vo9VUnzYqpw; Why they built their own, line 32]
-- claim (explanation): Taylor Haren says: At millions of leads, Clay meant clicking run thousands of times and waiting days. In Clay, 1 million leads takes 27 hours at best, and errors force reruns [01:55, 06:09] [Vo9VUnzYqpw; Why they built their own, line 34]
-- claim (explanation): Taylor Haren says: Clay began testing charges per custom HTTP row and custom columns, so his team moved before it hurt [01:55, 02:13] [Vo9VUnzYqpw; Why they built their own, line 35]
-- claim (explanation): Taylor Haren says: A tool built for one team is faster because it only needs tuning for that team and can be fixed when it breaks [04:23] [Vo9VUnzYqpw; Why they built their own, line 37]
-- claim (explanation): Taylor Haren says: A 1% error rate at Clay affects hundreds of thousands of users, so Clay and an in-house tool are built for different needs [04:23] [Vo9VUnzYqpw; Why they built their own, line 38]
-- claim (advice): Taylor Haren says: Building your own lead tools needs no developer skills, he says, giving himself as proof, though it can still be a lot [14:10, 14:26] [Vo9VUnzYqpw; Building your own (his advice), line 141]
-- claim (advice): Taylor Haren says: When building your own tools, start with one pain point, not everything at once, and pick the task that slows you down most as the first thing to build [14:45] [Vo9VUnzYqpw; Building your own (his advice), line 145]
-- claim (method): Taylor Haren says: His team's first build tackled processing speed and rate limits [14:45, 15:28] [Vo9VUnzYqpw; Building your own (his advice), line 147]
-- claim (result): Taylor Haren says: High-volume lead prep used to take a month and now takes a few days [14:45, 15:11] [Vo9VUnzYqpw; Building your own (his advice), line 148]
-- claim (advice): Taylor Haren says: After solving one problem with your own tool, move to the next [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 149]
-- claim (advice): Taylor Haren says: To build your own tools, ask good questions and be willing to learn [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 151]
-- claim (opinion): Taylor Haren says: Building your own still takes time and the tools are imperfect, but effort up front buys time back through automation [15:28] [Vo9VUnzYqpw; Building your own (his advice), line 152]
-- claim (opinion): Taylor Haren says: What matters when building with AI is knowing the goal, not understanding the code [15:57] [Vo9VUnzYqpw; Building your own (his advice), line 153]
-- claim (advice): Taylor Haren says: There are two paths: build your own lead system one piece at a time, or hire his agency [16:26] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Building your own (his advice), line 155]
-- claim (product): Jayden Leilua says: Claude Code replaces Clay for a fraction of the cost and gives better results; in Clay the same work needs AI columns, costs a lot and some outputs are wrong. [00:28:35, 00:29:30, 00:34:56] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 172]
-- claim (result): Jayden Leilua says: Manual Clay work takes hours; his Claude Code run took 10 to 15 minutes. [00:37:30] [hpp8e7NZsDY; Part 3: Claude Code instead of Clay, line 204]
-- claim (product): Remo Duzkale says: Claude at about $100 a month is an alternative to Clay, and the $100 Max plan gives enough Claude Code use. Setup starts by upgrading to Claude Pro or Max. [00:28, 00:53] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Position, line 14]
-- claim (opinion): Remo Duzkale says: People who are neither engineers nor go-to-market agencies need a cost-efficient option. [00:00] [CdHBkAhQHNc; Position, line 16]
-- claim (result): Remo Duzkale says: The campaign was built and run with Claude in place of Clay. The system covers choosing which sources to use and creating the APIs and endpoints, and automates his whole outbound. [15:33, 16:02, 16:20] Sells: Seqnced services (own-offer). [CdHBkAhQHNc; Result, line 179]
-- claim (opinion): Patrick Spychalski says: Claude Code will not completely replace Clay: Clay's moat is its data-provider marketplace, which he doubts Anthropic (worth probably nearly half a trillion dollars, with many other priorities) will try to copy, and Clay has strong platform engineering and a compliant interface large enterprises need. [01:15:21, 01:15:47, 01:16:14] [3jIhI-joTMc; Will Claude Code replace Clay?, line 449]
-- claim (opinion): Patrick Spychalski says: Claude Code has the most powerful models, is very flexible and is far cheaper than Clay for certain workflows; it connects to tools and data providers, and Supabase or Google Sheets can mimic Clay's interface. [01:16:14, 01:16:43] [3jIhI-joTMc; Will Claude Code replace Clay?, line 454]
-- claim (opinion): Patrick Spychalski says: Claude with Blitz API or Deepline can often replace Clay's data, though some providers remain a Clay moat, such as HG Insights for tech stack. Claygent's native models cannot be bought off the shelf, but Claude is probably enough for many cases. [01:17:13, 01:17:41] [3jIhI-joTMc; Will Claude Code replace Clay?, line 460]
-- claim (opinion): Patrick Spychalski says: Clay is probably still best for CRM cases, while lists and campaigns are easy to build in Claude. For example, Eric Nowoslawski (name not checked), his friend whom he praises, uses Claude Code to send millions of emails a day for clients. [01:17:41, 01:18:11] [3jIhI-joTMc; Will Claude Code replace Clay?, line 463]
-- claim (opinion): Crissy and Charlie says: Clay and Claude Code are not an either-or choice, and most value comes from having both. [16:18, 26:40] [vguSh8vN00Y; Position, line 12]
-- claim (advice): Crissy and Charlie says: A company should have both Clay and Claude Code. [26:40] [vguSh8vN00Y; Position, line 13]
-- claim (method): Crissy and Charlie says: They have both Clay and Claude Code themselves. [26:40] [vguSh8vN00Y; Position, line 14]
-- claim (explanation): Crissy and Charlie says: A vibe-coded or custom-built tool needs much more babysitting than a bought one. It brings maintenance, implementation and user training, makes you the support team, puts hosting and security on you, requires every agentic build to be monitored, improved and built on, and means managing token cost. [04:09, 04:37, 08:43] [vguSh8vN00Y; Cost of building your own tool, line 41]
-- claim (advice): Crissy and Charlie says: Do not replace Salesforce with a vibe-coded CRM: Salesforce has thousands of people maintaining it, and a home-built one would need at least one hire to maintain it and train people as the company grows. CRMs backed by billions of dollars still draw complaints, so a home-built one is unlikely to be better or keep pace over three years. [05:37, 10:38, 11:03] [vguSh8vN00Y; Cost of building your own tool, line 46]
-- claim (explanation): Crissy and Charlie says: Gong's CEO and co-founder posted that building is 10% and running and supporting is the other 90% (she notes he runs a tech company). His checklist: who is on call at 3 a.m. for production, who watches the uptime SLA, who catches bugs, security and compliance, maintenance of every integration including when an API breaks, performance cost such as tokens, docs and support, and what happens when the builder leaves. [06:32, 07:00, 07:28] [vguSh8vN00Y; Cost of building your own tool, line 53]
-- claim (explanation): Crissy and Charlie says: Operators tend to understand the upkeep because keeping systems and processes working like products is a big part of their job. The problem comes when a job or tool is seen as simply running itself. [07:51, 08:13] [vguSh8vN00Y; Expectations and choosing use cases, line 66]
-- claim (explanation): Crissy and Charlie says: Businesses have long expected a bought tool to do far more with far less, while someone still had to look after it. [08:13] [vguSh8vN00Y; Expectations and choosing use cases, line 68]
-- claim (explanation): Crissy and Charlie says: Support and similar costs are part of why tech companies struggle to become profitable. [08:43] [vguSh8vN00Y; Expectations and choosing use cases, line 70]
-- claim (opinion): Crissy and Charlie says: Clay recently announced an MCP connection to Claude, around the time of or just after its Functions release (name not checked), and she finds the tie-up very interesting. [11:32] [vguSh8vN00Y; Context, line 81]
-- claim (opinion): Crissy and Charlie says: Her concern is that people ask whether they need Clay without thinking how the switch would work in practice. [12:02] [vguSh8vN00Y; Context, line 83]
-- claim (opinion): Crissy and Charlie says: Build versus buy is being called the biggest RevOps debate, per a LinkedIn post he saw. [12:02, 12:33] [vguSh8vN00Y; Context, line 84]
-- claim (opinion): Crissy and Charlie says: Clay has the edge for an always-on flow of new account, research, enrichment waterfalls, standardised data and push to CRM. For most companies needing automated AI enrichment and data transformation he does not see Claude Code replacing Clay now, though he may change his mind, nor them rebuilding Clay in it and maintaining it, or using it as the automation layer wired into their systems and enrichment vendors. [13:02, 13:33, 14:01] [vguSh8vN00Y; Which to use, line 93]
-- claim (opinion): Crissy and Charlie says: Choose Clay for signals, AI, enrichment and transformation connected to GTM tools with governance. Its enterprise features include governance, visibility of how flows are built, token-use reporting and security, and scale-ups and enterprises that CS2 deals with require a mature product for these workflows. [15:21, 15:49] [vguSh8vN00Y; Which to use, line 96]
-- claim (opinion): Crissy and Charlie says: A small startup might be fine without Clay, but security and guardrail needs give Clay the edge. [16:18] [vguSh8vN00Y; Which to use, line 105]
-- claim (advice): Crissy and Charlie says: The main dividing question between the tools is whether the job must be automated or is one-off. [16:18] [vguSh8vN00Y; Which to use, line 106]
-- claim (opinion): Crissy and Charlie says: Large automated processes benefit from a platform with governance and visibility. [16:46] [vguSh8vN00Y; Which to use, line 107]
-- claim (explanation): Crissy and Charlie says: A bought platform comes with a team that looks into problems. [17:37] [vguSh8vN00Y; Which to use, line 110]
-- claim (advice): Crissy and Charlie says: With Claude Code, be clear on guardrails, safety and what access it gets, and weigh what could be risked or lost by moving Clay's core use cases to it. [25:12, 25:42] [vguSh8vN00Y; Risk and cost, line 141]
-- claim (explanation): Crissy and Charlie says: Moving off good-value Clay means a more complex setup where you build guardrails and enterprise security yourself, work that a vendor with millions of dollars of funding does for you. [26:11, 26:40] [vguSh8vN00Y; Risk and cost, line 146]
 
 ## Choosing an AI model for writing
 
@@ -2815,6 +2862,39 @@ Items:
 - claim (opinion): Jayden Leilua says: Cold outreach is not magic; it runs on a proven system. [00:00:00] Sells: Velocityflow (own-offer). [hpp8e7NZsDY; Position, line 12]
 - claim (opinion): Jayden Leilua says: Cold outreach is simple once the parts fit, but not easy. [00:00:00] [hpp8e7NZsDY; Position, line 13]
 
+## LinkedIn outreach
+
+Sources: 4
+Also called: LinkedIn connection requests, LinkedIn limits
+
+Links:
+- is shaped by: Buying signals. Only contacts with strong signals get LinkedIn as well as email. [rAnJtbvq6xo; Channel routing, line 134]
+- link not explained: Email sequencers. [DoPx2vGYkoA]
+- is done with: Sales intelligence platforms. Sales Navigator is built into Aimfox for finding LinkedIn targets. [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
+- link not explained: Workflow automation. [hpp8e7NZsDY]
+
+Items:
+- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: One LinkedIn profile is limited to about 10 to 20 connection requests a day; the workaround is to scale out across several profiles. [00:04:55] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 77]
+- claim (opinion): Jayden Leilua says: Manual LinkedIn connection requests and copied DMs no longer work in 2026. [01:00:27] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 348]
+- claim (opinion): Jayden Leilua says: Few people know the automated LinkedIn tool yet, so the lane is wide open. [01:00:27] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 349]
+- claim (result): Jayden Leilua says: LinkedIn has brought hundreds of meetings for their agency. [01:00:27, 01:00:57] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 350]
+- claim (opinion): Jayden Leilua says: B2B sellers not using LinkedIn leave thousands of dollars behind. [01:00:57] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 351]
+- tool: Aimfox has Sales Navigator built in, so there is no copying URLs between tools. Lead sources: LinkedIn search, event attendees, a CSV of LinkedIn profiles, post engagers, group members, Sales Navigator, and sequencer imports such as Smartlead. [01:00:57, 01:01:26] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
+- claim (advice): Jayden Leilua says: Add the LinkedIn account to Aimfox through the Chrome extension (existing LinkedIn session, cookies) or email and password, both of which he calls safe; then select location and connect. [01:01:56, 01:02:25] [hpp8e7NZsDY; Account setup, line 356]
+- claim (advice): Jayden Leilua says: In Aimfox account settings, set weekly interaction limits and turn on warm-up for a new account. His weekly limits are 200 connection requests, 150 messages and 150 InMails; adjust them to how warmed up the account already is. [01:02:25, 01:02:54] [hpp8e7NZsDY; Account setup, line 358]
+- claim (advice): Jayden Leilua says: Create an Aimfox campaign under Campaigns: choose outbound (2nd and 3rd degree) or inbound (existing connections, such as a blast to them); name it, pick the LinkedIn account and choose email or connection outreach (he picks connect); max targets default shows 250, he thinks it is 199 without Sales Navigator and 299 with, and he uses 199; exclusions: previously targeted off, no profile photo on. [01:03:21, 01:03:50, 01:04:10, 01:04:31, 01:05:00] [hpp8e7NZsDY; Campaign setup, line 369]
+- claim (method): Jayden Leilua says: After creating the campaign, set Sales Navigator filters. His filters: founders and co-founders, staffing and recruiting, 1 to 10 employees, HQ in United States, English profile, and 'posted on LinkedIn' turned on, since inactive users are likely poor fits. Other filters: past company, company type, function, seniority, past title, years in company and role, geography, names, experience, groups, school, following your company, connections, past colleagues, shared experiences, job changes, plus workflows such as lead lists and saved leads. Preparing targets takes about 5 to 10 minutes; at 50% his list had about 960 leads. [01:05:13, 01:05:34, 01:05:44, 01:06:13, 01:06:25, 01:06:44, 01:07:13, 01:07:26, 01:07:46, 01:07:59] [hpp8e7NZsDY; Campaign setup, line 373]
+- claim (product): Jayden Leilua says: Free LinkedIn accounts get only five connection notes a month; notes need Premium. [01:08:39] [hpp8e7NZsDY; Sequence, line 382]
+- claim (method): Jayden Leilua says: Aimfox connection flows can be split tested; he uses connection flow A. Options are auto-translate to the prospect's language, view profile before connecting, and a connection note. He turns on reacting to a post two hours after the request, withdraws requests not accepted within seven days, and his example campaign sends connection requests only, no note. [01:08:23, 01:08:39, 01:09:09, 01:09:38, 01:10:07, 01:11:57] [hpp8e7NZsDY; Sequence, line 383]
+- claim (product): Jayden Leilua says: After acceptance, an Aimfox message sequence can follow; templates include re-engaging old leads and AI peer-to-peer questions, and voice notes are possible, he believes. [01:09:38, 01:10:07] [hpp8e7NZsDY; Sequence, line 386]
+- claim (product): Jayden Leilua says: Aimfox InMail templates use built-in ChatGPT, such as an event invite or a free lead magnet. Custom templates take a name, subject line, files, first name tags and an AI prompt, such as congratulating an achievement from their profile. [01:10:36, 01:11:06, 01:11:18, 01:11:47, 01:11:57] [hpp8e7NZsDY; Sequence, line 389]
+- claim (method): Jayden Leilua says: He usually turns off Sunday and sends from 9 a.m. to 7 p.m. in the prospect's time zone, with working hours as an option. Review the flow, then start; then you just reply to incoming leads and book them. [01:12:26, 01:12:56, 01:13:25, 01:13:44] [hpp8e7NZsDY; Schedule and launch, line 394]
+- claim (product): Jayden Leilua says: Aimfox costs about $50 a month per account, he believes, with a seven-day full trial he recommends. [01:13:44] [hpp8e7NZsDY; Schedule and launch, line 398]
+- claim (method): Tim Yakubson says: Then build LinkedIn sequences and fix what fails, in a repeating daily cycle. [00:13:25] [JV1rc3lbUZ4; Day to day, line 74]
+- claim (method): Michael Kyriakides says: An email found plus a solid observation tied to the offer gets email and LinkedIn; an email with only a fallback pain point gets email only; no email found (seen in the demo output) gets a LinkedIn message only. Signals cost credits, so the strong ones get more channels for return on spend. [14:20, 14:50, 20:20] [rAnJtbvq6xo; Channel routing, line 130]
+- claim (advice): Michael Kyriakides says: LinkedIn limits daily connections and messages before it throttles an account, so LinkedIn targets need the best copy the waterfall can produce. [15:09] [rAnJtbvq6xo; Channel routing, line 135]
+- example: The demo run produced about 18 personas. A contact with a good signal and an email gets a three-step email sequence and a two-step LinkedIn sequence. [20:05, 20:20] [rAnJtbvq6xo; The finished demo campaign, line 179]
+
 ## Pain research
 
 Sources: 4
@@ -2884,34 +2964,64 @@ Items:
 - claim (opinion): Jayden Leilua says: Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08] Sells: His cold email service (own-offer). [xLgUmmygR2I; Position, line 11]
 - claim (opinion): Alan D'Souza and Abhishek says: Email has delivered the best outcomes for the longest time, and he has never seen a channel beat it at scale. [00:14:43, 00:14:55, 00:15:01] [EWSGECVxbCc; What comes next, line 118]
 
-## LinkedIn outreach
+## Contact data quality
 
 Sources: 3
-Also called: LinkedIn connection requests, LinkedIn limits
+Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment
 
 Links:
-- link not explained: Email sequencers. [DoPx2vGYkoA]
-- is done with: Sales intelligence platforms. Sales Navigator is built into Aimfox for finding LinkedIn targets. [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
-- link not explained: Workflow automation. [hpp8e7NZsDY]
+- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
+- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
 
 Items:
-- claim (advice): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: One LinkedIn profile is limited to about 10 to 20 connection requests a day; the workaround is to scale out across several profiles. [00:04:55] [DoPx2vGYkoA; Step 3: sequences in Salesforge, line 77]
-- claim (opinion): Jayden Leilua says: Manual LinkedIn connection requests and copied DMs no longer work in 2026. [01:00:27] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 348]
-- claim (opinion): Jayden Leilua says: Few people know the automated LinkedIn tool yet, so the lane is wide open. [01:00:27] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 349]
-- claim (result): Jayden Leilua says: LinkedIn has brought hundreds of meetings for their agency. [01:00:27, 01:00:57] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 350]
-- claim (opinion): Jayden Leilua says: B2B sellers not using LinkedIn leave thousands of dollars behind. [01:00:57] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 351]
-- tool: Aimfox has Sales Navigator built in, so there is no copying URLs between tools. Lead sources: LinkedIn search, event attendees, a CSV of LinkedIn profiles, post engagers, group members, Sales Navigator, and sequencer imports such as Smartlead. [01:00:57, 01:01:26] [hpp8e7NZsDY; Part 6: LinkedIn with Aimfox, line 352]
-- claim (advice): Jayden Leilua says: Add the LinkedIn account to Aimfox through the Chrome extension (existing LinkedIn session, cookies) or email and password, both of which he calls safe; then select location and connect. [01:01:56, 01:02:25] [hpp8e7NZsDY; Account setup, line 356]
-- claim (advice): Jayden Leilua says: In Aimfox account settings, set weekly interaction limits and turn on warm-up for a new account. His weekly limits are 200 connection requests, 150 messages and 150 InMails; adjust them to how warmed up the account already is. [01:02:25, 01:02:54] [hpp8e7NZsDY; Account setup, line 358]
-- claim (advice): Jayden Leilua says: Create an Aimfox campaign under Campaigns: choose outbound (2nd and 3rd degree) or inbound (existing connections, such as a blast to them); name it, pick the LinkedIn account and choose email or connection outreach (he picks connect); max targets default shows 250, he thinks it is 199 without Sales Navigator and 299 with, and he uses 199; exclusions: previously targeted off, no profile photo on. [01:03:21, 01:03:50, 01:04:10, 01:04:31, 01:05:00] [hpp8e7NZsDY; Campaign setup, line 369]
-- claim (method): Jayden Leilua says: After creating the campaign, set Sales Navigator filters. His filters: founders and co-founders, staffing and recruiting, 1 to 10 employees, HQ in United States, English profile, and 'posted on LinkedIn' turned on, since inactive users are likely poor fits. Other filters: past company, company type, function, seniority, past title, years in company and role, geography, names, experience, groups, school, following your company, connections, past colleagues, shared experiences, job changes, plus workflows such as lead lists and saved leads. Preparing targets takes about 5 to 10 minutes; at 50% his list had about 960 leads. [01:05:13, 01:05:34, 01:05:44, 01:06:13, 01:06:25, 01:06:44, 01:07:13, 01:07:26, 01:07:46, 01:07:59] [hpp8e7NZsDY; Campaign setup, line 373]
-- claim (product): Jayden Leilua says: Free LinkedIn accounts get only five connection notes a month; notes need Premium. [01:08:39] [hpp8e7NZsDY; Sequence, line 382]
-- claim (method): Jayden Leilua says: Aimfox connection flows can be split tested; he uses connection flow A. Options are auto-translate to the prospect's language, view profile before connecting, and a connection note. He turns on reacting to a post two hours after the request, withdraws requests not accepted within seven days, and his example campaign sends connection requests only, no note. [01:08:23, 01:08:39, 01:09:09, 01:09:38, 01:10:07, 01:11:57] [hpp8e7NZsDY; Sequence, line 383]
-- claim (product): Jayden Leilua says: After acceptance, an Aimfox message sequence can follow; templates include re-engaging old leads and AI peer-to-peer questions, and voice notes are possible, he believes. [01:09:38, 01:10:07] [hpp8e7NZsDY; Sequence, line 386]
-- claim (product): Jayden Leilua says: Aimfox InMail templates use built-in ChatGPT, such as an event invite or a free lead magnet. Custom templates take a name, subject line, files, first name tags and an AI prompt, such as congratulating an achievement from their profile. [01:10:36, 01:11:06, 01:11:18, 01:11:47, 01:11:57] [hpp8e7NZsDY; Sequence, line 389]
-- claim (method): Jayden Leilua says: He usually turns off Sunday and sends from 9 a.m. to 7 p.m. in the prospect's time zone, with working hours as an option. Review the flow, then start; then you just reply to incoming leads and book them. [01:12:26, 01:12:56, 01:13:25, 01:13:44] [hpp8e7NZsDY; Schedule and launch, line 394]
-- claim (product): Jayden Leilua says: Aimfox costs about $50 a month per account, he believes, with a seven-day full trial he recommends. [01:13:44] [hpp8e7NZsDY; Schedule and launch, line 398]
-- claim (method): Tim Yakubson says: Then build LinkedIn sequences and fix what fails, in a repeating daily cycle. [00:13:25] [JV1rc3lbUZ4; Day to day, line 74]
+- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
+- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
+- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
+- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
+- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
+- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
+- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
+- claim (opinion): Patrick Spychalski says: CRM hygiene and enrichment is arguably the most important use case. It is a major problem for mid-market and enterprise, and growing startups will hit it too, as years of old rules, hierarchy problems and stale data pile up. [01:03:38, 01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 367]
+- claim (advice): Patrick Spychalski says: A one-time CRM cleanup goes stale within a year, while a continuously updating system can solve this for good. [01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 370]
+- claim (explanation): Patrick Spychalski says: CRM data problems are stale (found years ago, e.g. 2015, probably wrong now), incorrect (entry errors or wrong provider data such as industry or revenue from ZoomInfo or Apollo), empty (missing email, headcount or location) and unstructured (mixed formats, such as headcount with and without a year, which hinders analysis). [01:04:00, 01:04:30, 01:04:59, 01:05:29] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 375]
+- claim (advice): Patrick Spychalski says: CRM enrichment is simple in theory but hard in CRMs with millions of records, such as at multi-billion-dollar firms, and fragile around hierarchy, deduplication, parent-child rules and workflow errors. Start by importing a low-stakes list into a tool like Clay. [01:05:29, 01:05:56, 01:06:24] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 380]
+- claim (advice): Patrick Spychalski says: Normalize data first so variants such as "fintech" and "financial technology" are not flagged as different. An agent comparison can treat them as the same; rigid matching causes false updates. [01:07:18, 01:07:46] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 383]
+- claim (product): Patrick Spychalski says: A well set up Clay flow keeps enriching new records from imported list views and only needs changes if the enrichment data changes in a major way. [01:08:09, 01:08:37] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 390]
+- claim (method): Michael Kyriakides says: Claude Code merges fields, fixes scraped personal names such as ones written fully in capitals, and cleans company names before they are used in copy. [10:44, 11:13] [rAnJtbvq6xo; Step 5: pick people and clean data, line 94]
+- tool: Exa gives a quick check through LinkedIn that the person still works at the company. [11:49] [rAnJtbvq6xo; Step 6: find and verify emails, line 106]
+
+## Follow-up strategy
+
+Sources: 3
+Also called: follow-up count, number of follow-ups, sequence length, two touch rule
+
+Links:
+- shapes: Cold email deliverability. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
+
+Items:
+- claim (advice): Austin Schneider says: Two touch rule: send one first email, one follow-up, then move on. [09:10] [h8u840Wm-BI; Pillar 3: the two touch rule, line 129]
+- claim (result): Austin Schneider says: He calls himself data driven in answering the usual many-follow-ups advice: the first follow-up matters most and lifts replies by 49 (unit not stated, likely percent), a third email now gets 20 fewer responses (unit not stated) against a 9 percent lift in 2023, and response rates fall 55 percent by the fourth follow-up. [09:10, 09:35] [h8u840Wm-BI; Pillar 3: the two touch rule, line 130]
+- claim (explanation): Austin Schneider says: The old seven-step sequence now hurts senders: more follow-up emails teach spam filters you are a bulk sender, hurting deliverability and setup, and long sequences leave you with a poor view of your email service and providers. [09:35, 09:55] [h8u840Wm-BI; Pillar 3: the two touch rule, line 134]
+- claim (explanation): Austin Schneider says: No reply after email two or three means the prospect is not interested. [09:55, 10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 137]
+- claim (explanation): Austin Schneider says: The first email creates interest; the follow-up only bumps it. [10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 138]
+- claim (advice): Austin Schneider says: Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32] [h8u840Wm-BI; Pillar 3: the two touch rule, line 139]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90]
+- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 139]
+- claim (advice): Michael Kyriakides says: Do not send "following up" or "checking in" emails, which waste words. Emails 2 and 3 each bring a new angle or observation and still offer value. [17:14, 17:44] [rAnJtbvq6xo; Step 9: write the copy, line 153]
+- claim (advice): Michael Kyriakides says: Do not ask for a call in email 1, and he also tries to keep the ask out of email 2. A direct 20-minute call ask belongs in email 3 or 4. [17:44, 17:56] [rAnJtbvq6xo; Step 9: write the copy, line 155]
 
 ## Positioning and differentiation
 
@@ -3208,43 +3318,6 @@ Items:
 - claim (advice): Guillaume Jacquet and Matthew Volm says: You can keep your CRM platform and add the semantic layer he described to get what the CRM lacks. [29:39] Sells: Vasco (own-offer). [-dwof7n7ELE; Jobs and the future of RevOps, line 143]
 - claim (advice): Guillaume Jacquet and Matthew Volm says: Much unseen groundwork comes first, such as writing job descriptions nobody enjoys writing, and he would rather do the hard work up front. Without it, months later the demos and slides still have not reached production. [35:37, 36:20, 36:58] [-dwof7n7ELE; The trap and the cost of waiting, line 176]
 
-## Contact data quality
-
-Sources: 2
-Also called: data freshness, data correctness, bad data, data decay, data refresh, just-in-time enrichment
-
-Links:
-- is set against: Data enrichment. Bedard sets coverage (quantity) against correctness (quality). [F1U-YNM3zoA; Connecting: correctness, line 162]
-- shapes: Outbound metrics. Wrong numbers inflate the call-to-connect rate. [F1U-YNM3zoA; Connecting: correctness, line 161]
-
-Items:
-- tool: Bedard runs Upcell and pitches it: it shows customers where each step of the record flow breaks down, and refreshes records just in time, at the moment of engagement, which stops calls to prior jobs or wrong titles, though correctness can still fail. [00:20:06, 00:20:12, 00:33:45, 00:33:51, 00:49:03, 00:49:10, 00:49:23] Sells: Upcell (own-offer). [F1U-YNM3zoA; Keeping data current, line 130]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Every export is a snapshot; people change jobs and emails, and phone numbers less often. [00:30:28, 00:30:33, 00:30:35] [F1U-YNM3zoA; Keeping data current, line 115]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing contact data costs more the more contacts you hold. [00:30:20] [F1U-YNM3zoA; Keeping data current, line 116]
-- claim (method): Mark Bedard, Matt O'Connell, Matt Volm says: Each record at Upwind carries a creation date and a unique identifier; Upwind does not refresh records created in the last 90 days, refreshes high priority records, set by tagging and scoring, quarterly, and refreshes all other records every other quarter. [00:30:49, 00:30:53, 00:30:58, 00:31:04, 00:31:14] [F1U-YNM3zoA; Keeping data current, line 117]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Refreshing records costs enrichment credits but is worth it. [00:31:09, 00:31:13] [F1U-YNM3zoA; Keeping data current, line 125]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh trade-off is wasted rep effort and low connect rates against credit cost. [00:31:32, 00:31:47, 00:31:54] [F1U-YNM3zoA; Keeping data current, line 126]
-- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The refresh cycle will change as the company and outbound motion grow. [00:32:31, 00:32:37] [F1U-YNM3zoA; Keeping data current, line 127]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Contrarian view: data must be current at the point of engagement, and the CRM is not that point; in 15 years Bedard has never seen a clean CRM, and stale records sitting in the CRM no longer worry him. [00:33:05, 00:33:07, 00:33:16, 00:33:19, 00:33:58] [F1U-YNM3zoA; Keeping data current, line 128]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: A quarterly refresh is fine if affordable, but it only pays off when sales engages the record. [00:34:11, 00:34:22, 00:34:26] [F1U-YNM3zoA; Keeping data current, line 132]
-- claim (opinion): Mark Bedard, Matt O'Connell, Matt Volm says: Volm backs just-in-time data freshness. [00:34:30] [F1U-YNM3zoA; Keeping data current, line 133]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Contacting is coverage or quantity; connecting is correctness or quality, which is much harder to measure, since a listed phone number may be wrong, dead, a dial tone, spoofed, or never answered. [00:42:55, 00:43:09, 00:43:11, 00:43:30, 00:43:34] [F1U-YNM3zoA; Connecting: correctness, line 162]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Sort every bad data complaint into two buckets, correctness and freshness, because they need different solutions. [00:44:38, 00:46:19] [F1U-YNM3zoA; Connecting: correctness, line 165]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Correctness problems are wrong phones or emails, hard bounces or reaching someone else, fixed by switching to a provider with higher correctness. [00:44:46, 00:44:53, 00:45:15] [F1U-YNM3zoA; Connecting: correctness, line 169]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Freshness problems are people who left, moved, were promoted or changed title, and need a different fix such as just-in-time refresh. [00:45:29, 00:45:40, 00:45:55, 00:46:10, 00:49:03] [F1U-YNM3zoA; Connecting: correctness, line 170]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The data problem poll offered correctness, freshness, or no data problems. [00:46:34, 00:46:39, 00:46:41] [F1U-YNM3zoA; Poll: correctness or freshness, line 175]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: In the poll, 91% picked freshness as their data problem and no one picked no data problems. [00:48:08, 00:48:32] [F1U-YNM3zoA; Poll: correctness or freshness, line 179]
-- claim (prediction): Mark Bedard, Matt O'Connell, Matt Volm says: The audience is likely RevOps; Bedard expects sellers would mostly say correctness. [00:48:17, 00:48:23] [F1U-YNM3zoA; Poll: correctness or freshness, line 180]
-- claim (advice): Mark Bedard, Matt O'Connell, Matt Volm says: Both data problems are solvable: keep data clean at the point of entry and fresh at the point of engagement. [00:48:43, 00:48:49, 00:48:54] [F1U-YNM3zoA; Poll: correctness or freshness, line 181]
-- claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
-- claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
-- claim (opinion): Patrick Spychalski says: CRM hygiene and enrichment is arguably the most important use case. It is a major problem for mid-market and enterprise, and growing startups will hit it too, as years of old rules, hierarchy problems and stale data pile up. [01:03:38, 01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 367]
-- claim (advice): Patrick Spychalski says: A one-time CRM cleanup goes stale within a year, while a continuously updating system can solve this for good. [01:04:00] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 370]
-- claim (explanation): Patrick Spychalski says: CRM data problems are stale (found years ago, e.g. 2015, probably wrong now), incorrect (entry errors or wrong provider data such as industry or revenue from ZoomInfo or Apollo), empty (missing email, headcount or location) and unstructured (mixed formats, such as headcount with and without a year, which hinders analysis). [01:04:00, 01:04:30, 01:04:59, 01:05:29] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 375]
-- claim (advice): Patrick Spychalski says: CRM enrichment is simple in theory but hard in CRMs with millions of records, such as at multi-billion-dollar firms, and fragile around hierarchy, deduplication, parent-child rules and workflow errors. Start by importing a low-stakes list into a tool like Clay. [01:05:29, 01:05:56, 01:06:24] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 380]
-- claim (advice): Patrick Spychalski says: Normalize data first so variants such as "fintech" and "financial technology" are not flagged as different. An agent comparison can treat them as the same; rigid matching causes false updates. [01:07:18, 01:07:46] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 383]
-- claim (product): Patrick Spychalski says: A well set up Clay flow keeps enriching new records from imported list views and only needs changes if the enrichment data changes in a major way. [01:08:09, 01:08:37] [3jIhI-joTMc; 12. CRM hygiene and enrichment, line 390]
-
 ## Evaluating AI tools
 
 Sources: 2
@@ -3262,24 +3335,6 @@ Also called: internal benchmarks, tool adoption
 - claim (advice): Patrick Spychalski says: Every system should have a direct line to more closed-won deals; the fun builds are not always the ones that create pipeline and closed deals. With thousands of new AI GTM tools yearly, judge hard whether each really leads to revenue. [08:52, 09:20, 09:48] [3jIhI-joTMc; Five tenets, line 28]
 - claim (opinion): Patrick Spychalski says: AI SDRs sound ideal because they test campaigns, messaging and audiences and do the outreach, but in practice the tools fall far short of expectations. [09:48, 10:14, 10:43] [3jIhI-joTMc; Tenet 5: revenue, line 63]
 - claim (advice): Patrick Spychalski says: Check where an AI SDR tool's data comes from, since a weak provider rules it out, and whether its messages are AI slop, reflect the product and have the right language nuance. [10:14, 10:43] [3jIhI-joTMc; Tenet 5: revenue, line 65]
-
-## Follow-up strategy
-
-Sources: 2
-Also called: follow-up count, number of follow-ups, sequence length, two touch rule
-
-Links:
-- shapes: Cold email deliverability. He says more emails teach spam filters you are a bulk sender. [h8u840Wm-BI; Pillar 3: the two touch rule, line 135]
-
-Items:
-- claim (advice): Austin Schneider says: Two touch rule: send one first email, one follow-up, then move on. [09:10] [h8u840Wm-BI; Pillar 3: the two touch rule, line 129]
-- claim (result): Austin Schneider says: He calls himself data driven in answering the usual many-follow-ups advice: the first follow-up matters most and lifts replies by 49 (unit not stated, likely percent), a third email now gets 20 fewer responses (unit not stated) against a 9 percent lift in 2023, and response rates fall 55 percent by the fourth follow-up. [09:10, 09:35] [h8u840Wm-BI; Pillar 3: the two touch rule, line 130]
-- claim (explanation): Austin Schneider says: The old seven-step sequence now hurts senders: more follow-up emails teach spam filters you are a bulk sender, hurting deliverability and setup, and long sequences leave you with a poor view of your email service and providers. [09:35, 09:55] [h8u840Wm-BI; Pillar 3: the two touch rule, line 134]
-- claim (explanation): Austin Schneider says: No reply after email two or three means the prospect is not interested. [09:55, 10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 137]
-- claim (explanation): Austin Schneider says: The first email creates interest; the follow-up only bumps it. [10:12] [h8u840Wm-BI; Pillar 3: the two touch rule, line 138]
-- claim (advice): Austin Schneider says: Do not delete non-responders; reuse them in a new opener campaign. For example, instead of offering 100 leads again and again, move non-responders to a new campaign with a new opening angle. [10:12, 10:32] [h8u840Wm-BI; Pillar 3: the two touch rule, line 139]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: Sometimes do nothing: the relationship told him when to ease off and when to push. When the contact went quiet he sent no chasers, accepting that buyers ignore people until the time is right. [00:23:52, 00:26:06] [J4snZzT7HzY; Play 2: Jordan Voskuil, Amsive, one-to-one ABM with no plan, line 90]
-- claim (method): Dave Gerhardt, Dasha, Joicee Lu, Jordan Voskuil, Jen Leaver, Shawn White (Exit Five live session) says: SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07] [J4snZzT7HzY; Play 3: Jen Leaver, Recurly, "wake the dead", line 139]
 
 ## Growing a software company
 
@@ -3407,6 +3462,23 @@ Also called: AI product stickiness, Anthropic, OpenAI
 - claim (explanation): Sam Jacobs, Asad Zaman, AJ Bruno says: Alphabet builds AI into its other products, such as one-click tightening and beautifying in Google Slides, which OpenAI lacks. This is AI showing up inside other products, like electricity. [32:41, 33:10] [eIO90LOus90; AI product stickiness, line 160]
 - tool: Google's AI Mode on google.com is very good and preferable. Sherry (name not checked), described as at the forefront, said AI Mode was underrated. [33:10, 34:06] [eIO90LOus90; AI product stickiness, line 162]
 - claim (opinion): Sam Jacobs, Asad Zaman, AJ Bruno says: Replit, Lovable and Bolt watch each other but mostly leave Cursor alone. Only far bigger, better capitalized firms such as Anthropic and OpenAI are comfortable competing with Cursor. [37:21] [eIO90LOus90; Chart: concentration in venture capital (Asad), line 178]
+
+## Campaign briefs
+
+Sources: 1
+Also called: client brief, client onboarding form, crib sheet
+
+Links:
+- shapes: AI assistants in outbound. The crib sheet is fed to Claude Code as the context for the whole campaign. [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 31]
+
+Items:
+- claim (method): Michael Kyriakides says: Each client gets a crib sheet, started from an onboarding form that asks what the client sells today, for outcomes rather than features, for social proof and for some of the existing client base. [01:49] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 21]
+- claim (advice): Michael Kyriakides says: Ask the client for AI notetaker call recordings to draw out current clients' pain points, and collect sales collateral for the engine to analyse. The aim is to pick up the client's tone and stay on brand. [02:12, 02:28] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 26]
+- claim (advice): Michael Kyriakides says: Ask for a list of current clients, exclude all of them through a suppression list, and use the same list to generate lookalikes. [02:28, 04:37, 09:17] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 29]
+- tool: The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. He recommends a dictation tool such as Superwhisper or Wispr Flow because it makes briefing much easier. [02:28, 02:56] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 31]
+- claim (method): Michael Kyriakides says: The brief names the industries, segments and job titles to target, along with company size, company traits and the vertical. [02:56] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 33]
+- claim (method): Michael Kyriakides says: Every campaign decision is written into the crib sheet, which is the campaign's foundation. [06:36, 07:02] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 36]
+- claim (advice): Michael Kyriakides says: The brief should state who not to target as well as the ideal customer. Real client briefs set out fit and non-fit in more detail than the demo. [10:11] [rAnJtbvq6xo; Step 1: client brief (crib sheet), line 37]
 
 ## Closed-lost reactivation
 
@@ -3875,6 +3947,7 @@ Items:
 - paF4J941uqg: GTM Engineering with Claude Code Crash Course, Cody Schneider. https://www.youtube.com/watch?v=paF4J941uqg
 - pudUuhy5BgQ: If I Started as a GTM Engineer in 2026, I'd Do This, Michael Saruggia. https://www.youtube.com/watch?v=pudUuhy5BgQ
 - qw0xdTtzK1w: Claude Code + Karpathy Destroys Every Lead Gen Agency, Eric Nowoslawski. https://www.youtube.com/watch?v=qw0xdTtzK1w
+- rAnJtbvq6xo: Claude Code for Cold Email: Our Full Campaign Build, Michael Kyriakides. https://www.youtube.com/watch?v=rAnJtbvq6xo
 - t2G1N1pS_dY: How To Write Copy So Good it Feels Illegal (with claude code), Jayden Leilua. https://www.youtube.com/watch?v=t2G1N1pS_dY
 - vguSh8vN00Y: Can AI Really do More with Less Time?, Clay v. Claude Code, Replace Scoring with Signals?, Crissy and Charlie. https://www.youtube.com/watch?v=vguSh8vN00Y
 - xLgUmmygR2I: How To Send 1,000 Cold Emails/day So You Never Have to Cold Call Again, Jayden Leilua. https://www.youtube.com/watch?v=xLgUmmygR2I

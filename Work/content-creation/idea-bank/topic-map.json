@@ -812,6 +812,19 @@
      "where": "Side topics, line 218"
     }
    }
+  },
+  "rAnJtbvq6xo": {
+   "title": "Claude Code for Cold Email: Our Full Campaign Build",
+   "speaker": "Michael Kyriakides",
+   "file": "Work/condensed/claude-code-for-cold-email-our-full-campaign.md",
+   "link": "https://www.youtube.com/watch?v=rAnJtbvq6xo",
+   "interests": {
+    "Prospectology": {
+     "kind": "own-offer",
+     "seen_in": "rAnJtbvq6xo",
+     "where": "Side topics, line 192"
+    }
+   }
   }
  },
  "topics": {
@@ -3587,6 +3600,15 @@
       "reason": "Scraped emails are validated to protect deliverability.",
       "quote": "Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34]",
       "where": "Local businesses, line 225"
+     },
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "shapes",
+      "from": "email verification",
+      "to": "cold email deliverability",
+      "reason": "Addresses are validated because bounces damage sending domains.",
+      "quote": "Reason: bounces damage sending domains. [11:49]",
+      "where": "Step 6: find and verify emails, line 104"
      }
     ],
     "offer creation": [
@@ -3645,7 +3667,8 @@
     "I8hLGFE2YNY",
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "rAnJtbvq6xo"
    ]
   },
   "email warm up": {
@@ -6024,6 +6047,22 @@
      "quote": "A full view of the total addressable market. [10:55]",
      "where": "What it gives you, line 146",
      "source": "BUG4J-NFA9A"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "AI Ark is the first data source, and he says it has the strongest LinkedIn data. Prospeo is added to widen coverage and fill gaps, and lookalike search filters are used too. [08:55, 09:17, 09:35]",
+     "quote": "AI Ark is the first data source. [08:55]",
+     "where": "Step 3: build the list, line 79",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Supabase stores all leads and every fact found about them, so the same lead is never paid for twice. [09:35, 09:54, 12:55]",
+     "quote": "Supabase stores all leads. [09:35]",
+     "where": "Step 3: build the list, line 83",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -6411,6 +6450,17 @@
       "quote": "Claim: a lookalike list is far more relevant than a filtered one, and relevance is what gets replies. [08:08]",
       "where": "Method, line 107"
      }
+    ],
+    "stakeholder mapping": [
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "shapes",
+      "from": "stakeholder mapping",
+      "to": "list building",
+      "reason": "The multi-persona hypothesis decides which people are picked.",
+      "quote": "The multi-persona hypothesis decides which people are picked. [10:37]",
+      "where": "Step 5: pick people and clean data, line 90"
+     }
     ]
    },
    "sources": [
@@ -6436,7 +6486,8 @@
     "3jIhI-joTMc",
     "53XfM3wM7HI",
     "b5cY2WkqlXs",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "rAnJtbvq6xo"
    ]
   },
   "market segmentation": {
@@ -6676,6 +6727,14 @@
      "quote": "Example target: oil and gas energy leads, grouped by region. [01:06]",
      "where": "Step 2: campaign plan, line 39",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo targets UK custom cloud and software engineering consultancies, with a size sweet spot of 20 to 500 staff. The reasons are heavy reliance on referrals, nobody owning outbound or the pipeline number, founder-led selling and attention going to client delivery over sales. [04:23, 04:37]",
+     "quote": "Target: UK custom cloud and software engineering consultancies. [04:23]",
+     "where": "The demo brief, line 44",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -6824,7 +6883,8 @@
     "hpp8e7NZsDY",
     "J04_XStLzP0",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "rAnJtbvq6xo"
    ]
   },
   "ai assistants in outbound": {
@@ -8914,6 +8974,60 @@
      "quote": "Host: some people write a spec with one agent harness and review it with another, and it works well. [02:36, 02:59]",
      "where": "Side topics, line 189",
      "source": "b5cY2WkqlXs"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Prospectology",
+     "text": "His agency runs its own and its clients' outbound inside Claude Code in the terminal. [00:46]",
+     "quote": "His agency runs its own and its clients' outbound inside Claude Code in the terminal. [00:46]",
+     "where": "Position, line 11",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Every campaign runs through Claude Code and follows a rule book, an MD file and a client brief he calls a crib sheet. [01:16, 01:49]",
+     "quote": "Every campaign runs through Claude Code and follows a rule book, an MD file and a client brief he calls a crib sheet. [01:16, 01:49]",
+     "where": "Position, line 17",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Every campaign is also audited against the engine's past mistakes, and each new mistake is fed back into the engine so it does not recur. [18:25]",
+     "quote": "Every campaign is also audited against the engine's past mistakes. [18:25]",
+     "where": "Step 10: check everything, line 164",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Data sources have sometimes made things up or given a wrong date, so every date or claim taken from Exa, Parallel or PredictLeads is fact-checked. Each claim needs a clickable source that supports what the copy says. [17:56, 18:25, 18:48]",
+     "quote": "Reason for checks: data sources have sometimes made things up or given a wrong date. [17:56]",
+     "where": "Step 10: check everything, line 162",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Nothing is sent until the operator (Prospectology) approves it, and the client also reviews for tone and brand. On a campaign of 5,000, they try to check 20 to 30 percent by eye, one at a time. [19:03, 19:32]",
+     "quote": "Nothing is sent until the operator (Prospectology) approves it. [19:03]",
+     "where": "Step 11: review and launch, line 170",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The engine sends a live review link when it finishes, showing the copy, the personas found and some of the enrichment. Each draft can be improved, rejected or edited, and approved copy is then pushed to the sending channels. [19:44, 20:05]",
+     "quote": "The engine sends a live review link when it finishes. [19:44, 20:05]",
+     "where": "Step 11: review and launch, line 173",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -9267,6 +9381,17 @@
       "quote": "Auré: an agent is useless without context, so context capture comes first. [23:27]",
       "where": "Cookbooks, line 101"
      }
+    ],
+    "campaign briefs": [
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "shapes",
+      "from": "campaign briefs",
+      "to": "ai assistants in outbound",
+      "reason": "The crib sheet is fed to Claude Code as the context for the whole campaign.",
+      "quote": "The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. [02:28]",
+      "where": "Step 1: client brief (crib sheet), line 31"
+     }
     ]
    },
    "sources": [
@@ -9293,7 +9418,8 @@
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
     "53XfM3wM7HI",
-    "b5cY2WkqlXs"
+    "b5cY2WkqlXs",
+    "rAnJtbvq6xo"
    ]
   },
   "pain research": {
@@ -10172,6 +10298,58 @@
      "quote": "He has been using it as email two, a second low-friction try for interest. [02:08]",
      "where": "Example flow, line 43",
      "source": "BUG4J-NFA9A"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo brief asks for three emails per persona, each with a different angle. Email 1 offers the case study, email 2 offers free enrichment of up to 200 to 500 leads in any sector they choose, and email 3 asks for a 20-minute call. [04:37, 05:05]",
+     "quote": "Write three emails per persona, each with a different angle. [04:37, 05:05]",
+     "where": "The demo brief, line 51",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Tie every observation back to the offer, in the demo to how the agency can build them pipeline with an outbound engine. A common B2B mistake is an observation with no link to the offer, such as noticing a liked post, followed by product features and then a request for 20 minutes. [06:06, 15:47]",
+     "quote": "Tie every observation back to how the agency can build them pipeline with an outbound engine. [06:06]",
+     "where": "The demo brief, line 60",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Email structure: open with an observation (new or long role tenure, latest news or hiring), connect it to the offer, add the cost of inaction if possible though not always needed, add social proof from a similar company or vertical if there is any, and end with a soft call to action. Replies and meetings are still possible without social proof. [15:28, 15:47, 16:11, 16:40]",
+     "quote": "Open with an observation, such as new or long role tenure, latest news or hiring. [15:28, 15:47]",
+     "where": "Step 9: write the copy, line 139",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Keep every email to 80 words or fewer. Shorter is better for attention, at 70, 60 or 50 words. [17:14]",
+     "quote": "Keep every email to 80 words or fewer. [17:14]",
+     "where": "Step 9: write the copy, line 151",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The AI copywriter must follow all of the \"20 commandments\", 20 rules shown on screen, and breaks are flagged and corrected. Every campaign passes these hard rules. [17:56, 18:25]",
+     "quote": "The AI copywriter must follow all of the \"20 commandments\", and breaks are flagged and corrected. [17:56]",
+     "where": "Step 10: check everything, line 160",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The finished demo email observes 12 open roles including a senior data engineer, reads this as a focus on delivery over outbound, ties the offer to it, adds social proof and softly asks to share the case study, in about 64 words. A later step offers free leads and the last offers a 20-minute call. [00:00, 00:12, 20:47, 21:08]",
+     "quote": "Example observation: 12 open roles including a senior data engineer, read as a focus on delivery over outbound. [00:00, 20:47]",
+     "where": "The finished demo campaign, line 183",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -10522,7 +10700,8 @@
     "qw0xdTtzK1w",
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "rAnJtbvq6xo"
    ]
   },
   "offer creation": {
@@ -11013,6 +11192,31 @@
      "quote": "You can set many eligibility requirements for the free thing. [06:36]",
      "where": "Offer 2: free first part of the service (run for a client), line 89",
      "source": "BUG4J-NFA9A"
+    },
+    {
+     "type": "example",
+     "interest": "Prospectology",
+     "text": "The demo campaign sells Prospectology's done-for-you B2B outbound service, covering list building, enrichment, copy and automated multi-channel sending. [03:25, 03:54]",
+     "quote": "Offer: done-for-you B2B outbound covering list building, enrichment, copy and automated multi-channel sending. [03:25, 03:54]",
+     "where": "The demo brief, line 41",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "example",
+     "interest": "Prospectology",
+     "text": "The demo's lead proof is the one id (name not checked) case study, with 85 qualified leads in four months and booked calls with OpenAI, Bending Spoons, MoonPay and Betfred. [03:54]",
+     "quote": "Lead proof: the one id (name not checked) case study, with 85 qualified leads in four months. [03:54]",
+     "where": "The demo brief, line 42",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "In the hand-raising method, offer something of value and ask if they want to see it, such as a white paper or a seven-step process behind booking 20 calls in a month. Pairing this with a cold or warm call raises conversions. [16:40, 17:09]",
+     "quote": "Hand-raising method: offer something of value and ask if they want to see it. [16:40]",
+     "where": "Step 9: write the copy, line 148",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -11208,7 +11412,8 @@
     "I8hLGFE2YNY",
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "rAnJtbvq6xo"
    ]
   },
   "choosing an ai model for writing": {
@@ -12108,6 +12313,15 @@
      "quote": "Seller interest: the channel is CS2's own, and the hosts cite CS2's client work, maturity framework and videos. [14:54, 36:02]",
      "where": "Side topics, line 221",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Prospectology",
+     "text": "He is the founder of Prospectology, which sets up outbound engines like this for clients, so he gains from the method shown. He asks viewers to book a call if they want one built for them, with the link in the description. [00:12, 00:41, 21:34]",
+     "quote": "He is the founder of Prospectology, which sets up outbound engines like this for clients, so he gains from the method shown. [00:12, 00:41]",
+     "where": "Side topics, line 192",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {},
@@ -12141,7 +12355,8 @@
     "53XfM3wM7HI",
     "BUG4J-NFA9A",
     "eIO90LOus90",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "rAnJtbvq6xo"
    ]
   },
   "personalization": {
@@ -12621,6 +12836,32 @@
      "quote": "Claim: the harder an email tries to look human and personal, the more it reads as an outbound campaign. [00:43]",
      "where": "Why personalisation stopped working, line 24",
      "source": "BUG4J-NFA9A"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The aim of the research is no generic copy, with every message hyper-personalised. [12:55]",
+     "quote": "Aim: no generic copy, with every message hyper-personalised. [12:55]",
+     "where": "Step 7: research and signals, line 118",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "For each company or persona, signals are ranked by relevance and the engine works down until it finds a publicly observable one worth using. Fallback 1 is a role pain point for the persona from job adverts or industry knowledge and fallback 2 is a predicted industry pain point, so there is always something to lead with. [13:18, 13:40, 14:10]",
+     "quote": "For each company or persona, signals are ranked by relevance, and the engine works down until it finds a publicly observable one worth using. [13:18, 13:40]",
+     "where": "Step 8: observation waterfall, line 121",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Spintax in Instantly makes each message slightly different. [20:20]",
+     "quote": "Spintax in Instantly makes each message slightly different. [20:20]",
+     "where": "The finished demo campaign, line 182",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -12731,6 +12972,15 @@
       "reason": "The bot researches the person's X feed and videos, then personalises from that.",
       "quote": "to reach Brendan she would have the bot scan his X feed and watch his YouTube videos, then personalise from that",
       "where": "Krista: GTM use cases, line 77"
+     },
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "tool-for",
+      "from": "account research",
+      "to": "personalization",
+      "reason": "Researched facts are used so that no copy is generic.",
+      "quote": "Aim: no generic copy, with every message hyper-personalised. [12:55]",
+      "where": "Step 7: research and signals, line 118"
      }
     ],
     "reply handling": [
@@ -12804,7 +13054,8 @@
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
     "53XfM3wM7HI",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "rAnJtbvq6xo"
    ]
   },
   "automated experimentation": {
@@ -14332,6 +14583,24 @@
      "quote": "A speaker: a discount code is mentioned for CMOs or CROs in San Francisco (event not clear). [01:49]",
      "where": "Side topics, line 218",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "The video is aimed at marketing leaders, sales leaders and founders. [01:16]",
+     "quote": "The video is aimed at marketing leaders, sales leaders and founders. [01:16]",
+     "where": "Position, line 18",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "He mentions a recent post on the 20 copywriting rules and an earlier video that covered the copy structure. [15:28, 17:56]",
+     "quote": "He mentions a recent post on the 20 copywriting rules. [17:56]",
+     "where": "Side topics, line 195",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {},
@@ -14362,7 +14631,8 @@
     "BUG4J-NFA9A",
     "-dwof7n7ELE",
     "eIO90LOus90",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "rAnJtbvq6xo"
    ]
   },
   "data enrichment": {
@@ -15040,6 +15310,14 @@
      "quote": "Charlie: plain contact finding and CRM refresh needs no AI or tokens, only enrichment vendors. [21:56, 22:27]",
      "where": "Enrichment and agents, line 127",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The email finding waterfall runs AI Ark first, which has BounceBan built in for its emails at no extra cost, then Prospeo, which fills most of the gaps, then BetterContact. [11:31]",
+     "quote": "Waterfall order: AI Ark first. [11:31]",
+     "where": "Step 6: find and verify emails, line 99",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -15287,7 +15565,8 @@
     "qw0xdTtzK1w",
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "rAnJtbvq6xo"
    ]
   },
   "account research": {
@@ -15392,6 +15671,14 @@
      "quote": "Jacquet's agent example: preparing account research. [31:24]",
      "where": "Results to show, line 151",
      "source": "-dwof7n7ELE"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Exa reads each company website for offer and positioning, and also picks up open roles, the company's sector and some of its case studies. He highly recommends Exa for doing this at scale, and Parallel fills gaps it leaves. [12:16, 12:25]",
+     "quote": "Exa reads each company website for offer and positioning. [12:16, 12:25]",
+     "where": "Step 7: research and signals, line 109",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -15455,6 +15742,15 @@
       "reason": "The bot researches the person's X feed and videos, then personalises from that.",
       "quote": "to reach Brendan she would have the bot scan his X feed and watch his YouTube videos, then personalise from that",
       "where": "Krista: GTM use cases, line 77"
+     },
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "tool-for",
+      "from": "account research",
+      "to": "personalization",
+      "reason": "Researched facts are used so that no copy is generic.",
+      "quote": "Aim: no generic copy, with every message hyper-personalised. [12:55]",
+      "where": "Step 7: research and signals, line 118"
      }
     ],
     "cold calling": [
@@ -15486,7 +15782,8 @@
     "dWLu_pxswo8",
     "DoPx2vGYkoA",
     "JV1rc3lbUZ4",
-    "-dwof7n7ELE"
+    "-dwof7n7ELE",
+    "rAnJtbvq6xo"
    ]
   },
   "stakeholder mapping": {
@@ -15650,6 +15947,50 @@
      "quote": "Decisions end at the C-level. [00:39:35]",
      "where": "Play 4: Shawn White, Lendio, ungated personalized gifts, line 183",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "He left personas out of the first prompt and adds them afterwards. Demo persona 1 is MDs, founders and CEOs; demo persona 2 is sales leaders such as a chief revenue officer or director of business development; and demo persona 3 is marketing leaders such as a CMO or head of marketing. [06:36, 08:26, 08:55]",
+     "quote": "He left personas out of the first prompt and adds them afterwards. [06:36, 08:26]",
+     "where": "The demo brief, line 61",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His method, the multi-persona hypothesis, maps the buying group because purchases, especially in mid-market and enterprise, involve more than one buyer persona, and sometimes all three or all five need targeting. He built it because many clients did not know which role to target, especially in a new sector. [07:02, 07:30]",
+     "quote": "The method maps the buying group. [07:02]",
+     "where": "Step 2: who to target (multi-persona hypothesis), line 64",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Evidence from data, competitor case studies, job adverts and the client's own call recordings produces a matrix of the most relevant personas. Job adverts also show each persona's pain points and what they are measured on. [07:57]",
+     "quote": "Evidence source: data. [07:57]",
+     "where": "Step 2: who to target (multi-persona hypothesis), line 68",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The multi-persona hypothesis decides which people are picked. Cap personas at two to three per company; bigger companies get more personas, and most campaigns target two to three decision makers. [02:56, 03:25, 10:37, 10:44]",
+     "quote": "Cap personas at two to three per company. [02:56, 03:25]",
+     "where": "Step 1: client brief (crib sheet), line 35",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Avoid assistants, investors and board-only roles when picking contacts: they may reply but are not the ones who take the call. [10:44]",
+     "quote": "Avoid assistants, investors and board-only roles: they may reply but are not the ones who take the call. [10:44]",
+     "where": "Step 5: pick people and clean data, line 93",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -15696,6 +16037,17 @@
       "quote": "Sales got a prescriptive guide per stakeholder: what drives them, why they matter to the deal, and the re-entry hook for each role. [00:31:29, 00:31:50]",
       "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 133"
      }
+    ],
+    "list building": [
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "shapes",
+      "from": "stakeholder mapping",
+      "to": "list building",
+      "reason": "The multi-persona hypothesis decides which people are picked.",
+      "quote": "The multi-persona hypothesis decides which people are picked. [10:37]",
+      "where": "Step 5: pick people and clean data, line 90"
+     }
     ]
    },
    "sources": [
@@ -15704,7 +16056,8 @@
     "DtiKujg-gfc",
     "F1U-YNM3zoA",
     "Vo9VUnzYqpw",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "rAnJtbvq6xo"
    ]
   },
   "cold email workload": {
@@ -15934,6 +16287,15 @@
      "quote": "For emails and phones, validate first, then waterfall only the failures. [01:06:24, 01:06:49]",
      "where": "12. CRM hygiene and enrichment, line 385",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Every address is validated with BounceBan or a catch-all verification tool, because bounces damage sending domains and deliverability is getting harder, especially with enterprise targets. [11:49]",
+     "quote": "Every address is validated with BounceBan or a catch-all verification tool. [11:49]",
+     "where": "Step 6: find and verify emails, line 103",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -15993,6 +16355,15 @@
       "reason": "Scraped emails are validated to protect deliverability.",
       "quote": "Validate scraped emails (ZeroBounce) to protect deliverability. [38:14, 38:34]",
       "where": "Local businesses, line 225"
+     },
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "shapes",
+      "from": "email verification",
+      "to": "cold email deliverability",
+      "reason": "Addresses are validated because bounces damage sending domains.",
+      "quote": "Reason: bounces damage sending domains. [11:49]",
+      "where": "Step 6: find and verify emails, line 104"
      }
     ],
     "sending infrastructure": [
@@ -16037,7 +16408,8 @@
     "J04_XStLzP0",
     "CdHBkAhQHNc",
     "qw0xdTtzK1w",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "rAnJtbvq6xo"
    ]
   },
   "gtm engineering": {
@@ -18778,6 +19150,15 @@
      "quote": "Charlie: in data CS2 has looked at, even some bad outbound converts as well as MQLs, so the bar to beat is low. [38:01]",
      "where": "Why signal programmes fail, line 210",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Claude orchestrates qualification and applies the ideal customer fit criteria, with Supabase. [09:54]",
+     "quote": "Claude orchestrates and applies the ideal customer fit criteria, with Supabase. [09:54]",
+     "where": "Step 4: qualify, line 87",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -18954,7 +19335,8 @@
     "hpp8e7NZsDY",
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "rAnJtbvq6xo"
    ]
   },
   "buying signals": {
@@ -19568,6 +19950,31 @@
      "quote": "Charlie: done properly, signal work does succeed. [38:01]",
      "where": "Why signal programmes fail, line 209",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo's signals are hiring project managers or client delivery roles (read as investment in delivery over outbound), relevant latest news, being new or long in role, and naming some current clients shown on their website. If naming their clients, offer to get them more clients like those. [05:05, 05:37]",
+     "quote": "Signal to lead with: hiring project managers or client delivery roles, read as investment in delivery over outbound. [05:05, 05:37]",
+     "where": "The demo brief, line 55",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "PredictLeads, used for the last three to four months and highly recommended by him, supplies signals including job adverts, latest news, funding and technographics (tools in use). [12:25, 12:55]",
+     "quote": "PredictLeads, used for the last three to four months, supplies signals, and he highly recommends it. [12:25]",
+     "where": "Step 7: research and signals, line 115",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Enterprise and mid-market companies are more likely to have a signal than SMBs. [13:40]",
+     "quote": "Enterprise and mid-market companies are more likely to have a signal than SMBs. [13:40]",
+     "where": "Step 8: observation waterfall, line 122",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -19686,6 +20093,17 @@
       "quote": "Trigger for the offer: disruption in energy and manufacturing. [03:23]",
       "where": "Step 2: campaign plan, line 60"
      }
+    ],
+    "linkedin outreach": [
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "linkedin outreach",
+      "reason": "Only contacts with strong signals get LinkedIn as well as email.",
+      "quote": "Reason for routing: signals cost credits, so the strong ones get more channels for return on spend. [14:50]",
+      "where": "Channel routing, line 134"
+     }
     ]
    },
    "sources": [
@@ -19702,7 +20120,8 @@
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
     "53XfM3wM7HI",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "rAnJtbvq6xo"
    ]
   },
   "sales intelligence platforms": {
@@ -24170,6 +24589,23 @@
      "quote": "A well set up Clay flow keeps enriching new records from imported list views. [01:08:09, 01:08:37]",
      "where": "12. CRM hygiene and enrichment, line 390",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Claude Code merges fields, fixes scraped personal names such as ones written fully in capitals, and cleans company names before they are used in copy. [10:44, 11:13]",
+     "quote": "Claude Code merges fields. [10:44, 11:13]",
+     "where": "Step 5: pick people and clean data, line 94",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Exa gives a quick check through LinkedIn that the person still works at the company. [11:49]",
+     "quote": "Exa gives a quick check through LinkedIn that the person still works at the company. [11:49]",
+     "where": "Step 6: find and verify emails, line 106",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -24198,7 +24634,8 @@
    },
    "sources": [
     "F1U-YNM3zoA",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "rAnJtbvq6xo"
    ]
   },
   "growing a software company": {
@@ -24420,6 +24857,24 @@
      "quote": "SDRs and AEs followed up with messaging per persona, such as CFO versus VP of growth. [00:33:07]",
      "where": "Play 3: Jen Leaver, Recurly, \"wake the dead\", line 139",
      "source": "J4snZzT7HzY"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not send \"following up\" or \"checking in\" emails, which waste words. Emails 2 and 3 each bring a new angle or observation and still offer value. [17:14, 17:44]",
+     "quote": "Do not send \"following up\" or \"checking in\" emails, which waste words. [17:14]",
+     "where": "Step 9: write the copy, line 153",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Do not ask for a call in email 1, and he also tries to keep the ask out of email 2. A direct 20-minute call ask belongs in email 3 or 4. [17:44, 17:56]",
+     "quote": "Do not ask for a call in email 1. [17:44]",
+     "where": "Step 9: write the copy, line 155",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -24437,7 +24892,8 @@
    },
    "sources": [
     "h8u840Wm-BI",
-    "J4snZzT7HzY"
+    "J4snZzT7HzY",
+    "rAnJtbvq6xo"
    ]
   },
   "career development": {
@@ -26387,6 +26843,33 @@
      "quote": "Charlie: moving off good-value Clay means a more complex setup where you build guardrails and enterprise security yourself. [26:11]",
      "where": "Risk and cost, line 146",
      "source": "vguSh8vN00Y"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Prospectology",
+     "text": "His agency stopped paying for Clay about six or seven months ago, because running campaigns inside Clay became very difficult around the 10th client. He grants that Clay has improved a lot, but says their own engine fits their approach better. [00:46, 01:16]",
+     "quote": "They stopped paying for Clay about six or seven months ago. [00:46]",
+     "where": "Position, line 12",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Qualification, which could get technical and complicated in Clay, is very simple in Claude Code if the brief is clear. [09:54, 10:11]",
+     "quote": "He finds qualification, which could get technical and complicated in Clay, very simple in Claude Code if the brief is clear. [09:54, 10:11]",
+     "where": "Position, line 15",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Data cleanup is much more efficient in Claude Code than in a Clay table, and this is his agency's preference. [11:13]",
+     "quote": "He finds data cleanup much more efficient in Claude Code than in a Clay table, and calls this their preference. [11:13]",
+     "where": "Position, line 16",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -26438,7 +26921,8 @@
     "hpp8e7NZsDY",
     "CdHBkAhQHNc",
     "3jIhI-joTMc",
-    "vguSh8vN00Y"
+    "vguSh8vN00Y",
+    "rAnJtbvq6xo"
    ]
   },
   "coding agents versus business agents": {
@@ -27384,6 +27868,32 @@
      "quote": "A speaker: then builds LinkedIn sequences and fixes what fails, in a repeating daily cycle. [00:13:25]",
      "where": "Day to day, line 74",
      "source": "JV1rc3lbUZ4"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "An email found plus a solid observation tied to the offer gets email and LinkedIn; an email with only a fallback pain point gets email only; no email found (seen in the demo output) gets a LinkedIn message only. Signals cost credits, so the strong ones get more channels for return on spend. [14:20, 14:50, 20:20]",
+     "quote": "| Email found plus a solid observation that ties to the offer | Email and LinkedIn | [14:20] |",
+     "where": "Channel routing, line 130",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "LinkedIn limits daily connections and messages before it throttles an account, so LinkedIn targets need the best copy the waterfall can produce. [15:09]",
+     "quote": "LinkedIn limits daily connections and messages before it throttles an account. [15:09]",
+     "where": "Channel routing, line 135",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The demo run produced about 18 personas. A contact with a good signal and an email gets a three-step email sequence and a two-step LinkedIn sequence. [20:05, 20:20]",
+     "quote": "The run produced about 18 personas. [20:05, 20:20]",
+     "where": "The finished demo campaign, line 179",
+     "source": "rAnJtbvq6xo"
     }
    ],
    "related": {
@@ -27419,12 +27929,24 @@
       "quote": null,
       "where": null
      }
+    ],
+    "buying signals": [
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "linkedin outreach",
+      "reason": "Only contacts with strong signals get LinkedIn as well as email.",
+      "quote": "Reason for routing: signals cost credits, so the strong ones get more channels for return on spend. [14:50]",
+      "where": "Channel routing, line 134"
+     }
     ]
    },
    "sources": [
     "DoPx2vGYkoA",
     "hpp8e7NZsDY",
-    "JV1rc3lbUZ4"
+    "JV1rc3lbUZ4",
+    "rAnJtbvq6xo"
    ]
   },
   "web scraping tools": {
@@ -31006,6 +31528,94 @@
    "related": {},
    "sources": [
     "eIO90LOus90"
+   ]
+  },
+  "campaign briefs": {
+   "name": "Campaign briefs",
+   "aliases": [
+    "client brief",
+    "client onboarding form",
+    "crib sheet"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Each client gets a crib sheet, started from an onboarding form that asks what the client sells today, for outcomes rather than features, for social proof and for some of the existing client base. [01:49]",
+     "quote": "Each client gets a crib sheet, started from an onboarding form. [01:49]",
+     "where": "Step 1: client brief (crib sheet), line 21",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask the client for AI notetaker call recordings to draw out current clients' pain points, and collect sales collateral for the engine to analyse. The aim is to pick up the client's tone and stay on brand. [02:12, 02:28]",
+     "quote": "Ask for AI notetaker call recordings, to draw out current clients' pain points. [02:12]",
+     "where": "Step 1: client brief (crib sheet), line 26",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask for a list of current clients, exclude all of them through a suppression list, and use the same list to generate lookalikes. [02:28, 04:37, 09:17]",
+     "quote": "Ask for a list of current clients to suppress. [02:28]",
+     "where": "Step 1: client brief (crib sheet), line 29",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. He recommends a dictation tool such as Superwhisper or Wispr Flow because it makes briefing much easier. [02:28, 02:56]",
+     "quote": "The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. [02:28]",
+     "where": "Step 1: client brief (crib sheet), line 31",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The brief names the industries, segments and job titles to target, along with company size, company traits and the vertical. [02:56]",
+     "quote": "The brief names the industries, segments and job titles to target. [02:56]",
+     "where": "Step 1: client brief (crib sheet), line 33",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Every campaign decision is written into the crib sheet, which is the campaign's foundation. [06:36, 07:02]",
+     "quote": "Every campaign decision is written into the crib sheet, which is the campaign's foundation. [06:36, 07:02]",
+     "where": "Step 1: client brief (crib sheet), line 36",
+     "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The brief should state who not to target as well as the ideal customer. Real client briefs set out fit and non-fit in more detail than the demo. [10:11]",
+     "quote": "The brief should state who not to target as well as the ideal customer. [10:11]",
+     "where": "Step 1: client brief (crib sheet), line 37",
+     "source": "rAnJtbvq6xo"
+    }
+   ],
+   "related": {
+    "ai assistants in outbound": [
+     {
+      "source": "rAnJtbvq6xo",
+      "type": "shapes",
+      "from": "campaign briefs",
+      "to": "ai assistants in outbound",
+      "reason": "The crib sheet is fed to Claude Code as the context for the whole campaign.",
+      "quote": "The crib sheet is dictated by voice and fed to Claude Code as the context for the whole campaign. [02:28]",
+      "where": "Step 1: client brief (crib sheet), line 31"
+     }
+    ]
+   },
+   "sources": [
+    "rAnJtbvq6xo"
    ]
   }
  }
