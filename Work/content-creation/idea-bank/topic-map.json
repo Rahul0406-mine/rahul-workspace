@@ -653,6 +653,29 @@
      "where": "Side topics, line 182"
     }
    }
+  },
+  "NjNHNa1R_OM": {
+   "title": "Grok Bot + Clay Just Broke B2B Lead Gen",
+   "speaker": "Michael Gardiner",
+   "file": "Work/condensed/grok-bot-clay-just-broke-b2b-lead-gen.md",
+   "link": "https://www.youtube.com/watch?v=NjNHNa1R_OM",
+   "interests": {
+    "Clay": {
+     "kind": "partner",
+     "seen_in": "NjNHNa1R_OM",
+     "where": "Side topics, line 118"
+    },
+    "dfymeetings.com": {
+     "kind": "own-offer",
+     "seen_in": "NjNHNa1R_OM",
+     "where": "Side topics, line 119"
+    },
+    "growb2b.io": {
+     "kind": "own-offer",
+     "seen_in": "NjNHNa1R_OM",
+     "where": "Side topics, line 120"
+    }
+   }
   }
  },
  "topics": {
@@ -5400,6 +5423,94 @@
      "quote": "A saying he cites: the list is the message. [06:54]",
      "where": "Step 3: experiments, line 141",
      "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "In the job post campaign, get contact details for whoever posted the job. If that is not possible, get the details of the owner or a director. [02:18]",
+     "quote": "Contact step: get contact details for whoever posted the job. [02:18]",
+     "where": "Campaign 1: active job posts, line 35",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "As a list cleanup step, shorten long names to simple ones (the captions say site names). [02:46]",
+     "quote": "Cleanup step: shorten long names to simple ones (the captions say site names). [02:46]",
+     "where": "Campaign 1: active job posts, line 38",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "The job post list holds company name, domain, website, LinkedIn, size and location (where available). Clay supplied all the information in the spreadsheet. [03:05, 03:34]",
+     "quote": "List fields: company name, domain, website, LinkedIn, size and location (where available). [03:05]",
+     "where": "Campaign 1: active job posts, line 41",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "His shared interest is skateboarding, which he grew up doing. The target is founders and similar leaders at B2B companies who skate or used to, including heads of business development, heads of sales and COOs. [05:59]",
+     "quote": "His example interest is skateboarding, which he grew up doing. [05:59]",
+     "where": "Campaign 2: shared interests, line 59",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Prompt: find 10 CEOs of B2B companies who skate or used to. The table fields are name, company, website and a link proving the skateboarding. [06:41, 07:10]",
+     "quote": "Prompt: find 10 CEOs of B2B companies who skate or used to. [06:41, 07:10]",
+     "where": "Campaign 2: shared interests, line 68",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "Prompt: find 10 CEOs, directors or sales managers at B2B companies who volunteer or volunteered at the Special Olympics, use Clay to get their email addresses and put them in a spreadsheet. The results include their details, their role at the Special Olympics and the source showing they volunteered. [08:49, 09:18, 09:36]",
+     "quote": "Prompt: find 10 CEOs, directors or sales managers at B2B companies who volunteer or volunteered there. [08:49, 09:18]",
+     "where": "Campaign 3: shared experience, line 84",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "Prompt: use Clay to find 10 B2B company owners with the full name Michael Gardiner. A variant finds 10 B2B company owners who share only the surname. [10:15]",
+     "quote": "Prompt: use Clay to find 10 B2B company owners with the full name Michael Gardiner. [10:15]",
+     "where": "Campaign 4: same name, line 95",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "example",
+     "interest": "Clay",
+     "text": "Many people spell the surname Gardner, without the \"i\" he uses, but Clay and Grok Bot still managed the search. The results held many Michael Gardiners and a list of people with the surname. [10:42, 10:53]",
+     "quote": "Snag: many people spell the surname Gardner, without the \"i\" he uses. [10:42]",
+     "where": "Campaign 4: same name, line 97",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He has run the podcast guest campaign for about five years, first with virtual assistants, then AI, now Grok Bot. [10:53]",
+     "quote": "History: he has run it for about five years, first with virtual assistants, then AI, now Grok Bot. [10:53]",
+     "where": "Campaign 5: podcast guests, line 106",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He found the podcast by searching Google himself, though Grok Bot might have done it. The prompt lists 20 guests of the podcast, giving its website link, b2bplaybook.com (name not checked), with each guest's name and episode in the sheet. [11:53]",
+     "quote": "He found the podcast by searching Google himself, though Grok Bot might have done it. [11:53]",
+     "where": "Campaign 5: podcast guests, line 108",
+     "source": "NjNHNa1R_OM"
     }
    ],
    "related": {
@@ -5439,6 +5550,15 @@
       "reason": "His Claude Code skill pins down the ICP, scrapes, filters and checks leads.",
       "quote": "His lead gen pipeline skill moves through five steps: it pins down the ICP, scrapes leads, filters them, checks the email addresses, asks how to personalize, and then runs the whole sequence. [00:30:57]",
       "where": "Part 3: Claude Code instead of Clay, line 180"
+     },
+     {
+      "source": "NjNHNa1R_OM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "list building",
+      "reason": "Grok Bot with Clay makes a list that would be hard to build without manual work fairly easy.",
+      "quote": "He says this would be hard without manual work, but is fairly easy with Clay and Grok Bot. [08:35]",
+      "where": "Campaign 2: shared interests, line 77"
      }
     ],
     "market segmentation": [
@@ -5758,7 +5878,8 @@
     "J04_XStLzP0",
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
-    "qw0xdTtzK1w"
+    "qw0xdTtzK1w",
+    "NjNHNa1R_OM"
    ]
   },
   "market segmentation": {
@@ -8094,6 +8215,69 @@
      "quote": "Always check the work Claude and other AI tools produce. [11:13]",
      "where": "Step 5: fixes during the build, line 130",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "Clay",
+     "text": "Grok Bot with Clay is perhaps the strongest tool pairing available now for B2B lead generation. After about a month with Grok Bot and then a few weeks with Clay connected, he says it produced some of the most personalised campaigns his team has run at scale. [00:00]",
+     "quote": "Main claim: Grok Bot with Clay is perhaps the strongest tool pairing available now for B2B lead generation. [00:00]",
+     "where": "Position, line 11",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "Besides an email sequencing tool, the five campaigns offered for viewers to copy into their own business need only Grok Bot and Clay. The reason given is that Clay has many features and Grok Bot can do almost everything, so few other tools are needed. [00:22]",
+     "quote": "Besides an email sequencing tool, these five campaigns need only Grok Bot and Clay. [00:22]",
+     "where": "Position, line 14",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "Setup in order: step 1, open the plugins in Grok Bot and add Clay; step 2, ask in the chat to confirm the Clay connection; step 3, add the Google Drive plugin so spreadsheets have a place to be stored; step 4, authenticate Google Drive; step 5, ask in the chat to check that it is installed. Connecting Clay takes under 2 minutes and both plugins take 2 to 4 minutes in total; he also mentions adding shared material to a Google Drive page, but the captions do not say clearly what it is. [00:52, 01:19, 01:49]",
+     "quote": "| 1 | Open the plugins in Grok Bot and add Clay | [00:52] |",
+     "where": "Setup, line 22",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "He says he built the job post list without leaving the chat, using only a few very simple messages, where it could otherwise take many different tools and a long time of research and list building. He calls the campaign very simple and made practical by the integration. [02:46, 03:05, 04:52]",
+     "quote": "He says he never left the chat and sent only a few very simple messages. [02:46]",
+     "where": "Campaign 1: active job posts, line 39",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "He says the skateboarder list was almost impossible to build before without a virtual assistant or manual work, but is fairly easy with Clay and Grok Bot. He never even visited Clay's website to do it. [05:59, 06:41, 08:35]",
+     "quote": "He says this list was almost impossible to build before without a virtual assistant. [05:59]",
+     "where": "Campaign 2: shared interests, line 62",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "One message to a new, untrained bot was enough to build the Special Olympics volunteer list. [09:18]",
+     "quote": "He says one message to a new, untrained bot was enough. [09:18]",
+     "where": "Campaign 3: shared experience, line 86",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Clay",
+     "text": "He says a few messages got podcast guest data that would otherwise need several tools. [12:41]",
+     "quote": "He says a few messages got data that would otherwise need several tools. [12:41]",
+     "where": "Campaign 5: podcast guests, line 115",
+     "source": "NjNHNa1R_OM"
     }
    ],
    "related": {
@@ -8133,6 +8317,15 @@
       "reason": "His Claude Code skill pins down the ICP, scrapes, filters and checks leads.",
       "quote": "His lead gen pipeline skill moves through five steps: it pins down the ICP, scrapes leads, filters them, checks the email addresses, asks how to personalize, and then runs the whole sequence. [00:30:57]",
       "where": "Part 3: Claude Code instead of Clay, line 180"
+     },
+     {
+      "source": "NjNHNa1R_OM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "list building",
+      "reason": "Grok Bot with Clay makes a list that would be hard to build without manual work fairly easy.",
+      "quote": "He says this would be hard without manual work, but is fairly easy with Clay and Grok Bot. [08:35]",
+      "where": "Campaign 2: shared interests, line 77"
      }
     ],
     "pain research": [
@@ -8438,7 +8631,8 @@
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "NjNHNa1R_OM"
    ]
   },
   "pain research": {
@@ -9221,6 +9415,31 @@
      "quote": "After approval it suggests an email based on the experiment and context. [07:14, 07:26]",
      "where": "Step 4: copy, line 147",
      "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "He uses the job post scenario in a campaign to win clients, tied to CMO or CRO roles. The subject line is his company name and the prospect's company name; the email body is shown on screen and lost in the captions. [03:43, 04:12]",
+     "quote": "His own use: a campaign to win clients, tied to CMO or CRO roles, using this scenario. [03:43]",
+     "where": "Campaign 1: active job posts, line 44",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Shared interest email: the subject line is skateboarding plus the prospect's company. Greet by name, say how you came across them (filled in from the research), say you have skated all your life so their story struck you as cool, then move on to the other topic of the email. [06:27, 06:41]",
+     "quote": "Subject line: skateboarding plus the prospect's company. [06:27]",
+     "where": "Campaign 2: shared interests, line 63",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Ask for the cold emails to be drafted, with context on how you know the prospects skate. [07:10]",
+     "quote": "Next step: ask for the cold emails to be drafted, with context on how you know they skate. [07:10]",
+     "where": "Campaign 2: shared interests, line 71",
+     "source": "NjNHNa1R_OM"
     }
    ],
    "related": {
@@ -9548,7 +9767,8 @@
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
-    "qw0xdTtzK1w"
+    "qw0xdTtzK1w",
+    "NjNHNa1R_OM"
    ]
   },
   "offer creation": {
@@ -10883,6 +11103,32 @@
      "quote": "He sells lead generation: his company offers a free first campaign, with an application link in the description. [10:46]",
      "where": "Side topics, line 178",
      "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "tool",
+     "interest": "Clay",
+     "text": "The description's Clay sign-up link offers a 2-week trial and 2,000 credits; its tracking tag suggests an affiliate link.",
+     "quote": "The description's Clay sign-up link offers a 2-week trial and 2,000 credits; its tracking tag suggests an affiliate link. [description]",
+     "where": "Side topics, line 118",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "dfymeetings.com",
+     "text": "He sells done-for-you cold email campaigns through dfymeetings.com.",
+     "quote": "He sells done-for-you cold email campaigns through dfymeetings.com. [description]",
+     "where": "Side topics, line 119",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "growb2b.io",
+     "text": "He sells help growing B2B lead gen agencies through growb2b.io.",
+     "quote": "He sells help growing B2B lead gen agencies through growb2b.io. [description]",
+     "where": "Side topics, line 120",
+     "source": "NjNHNa1R_OM"
     }
    ],
    "related": {},
@@ -10911,7 +11157,8 @@
     "hpp8e7NZsDY",
     "J04_XStLzP0",
     "JV1rc3lbUZ4",
-    "qw0xdTtzK1w"
+    "qw0xdTtzK1w",
+    "NjNHNa1R_OM"
    ]
   },
   "personalization": {
@@ -11258,6 +11505,86 @@
      "quote": "Add the personalisation fields before sending; his first preview lacked them. [11:43, 12:07]",
      "where": "Step 6: copy, line 142",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Add a spreadsheet column, taken from each company's website, explaining that company's ideal customer. The website details help show who each company works with. [02:18, 03:34]",
+     "quote": "Research step: add a spreadsheet column, taken from each company's website, explaining that company's ideal customer. [02:18]",
+     "where": "Campaign 1: active job posts, line 37",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Find prospects who share a personal interest with the sender, such as having a dog, a tactic his team has long used. The common ground earns a bit more attention, especially if it touches their work, and gives a way to start a conversation. [04:52, 05:21, 05:50]",
+     "quote": "Method: find prospects who share a personal interest with the sender. [04:52]",
+     "where": "Campaign 2: shared interests, line 54",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "As a quality check, review the proof of skateboarding for each person. The context can be found by searching for the word \"skateboard\". [07:52]",
+     "quote": "Quality check: review the proof of skateboarding for each person. [07:52]",
+     "where": "Campaign 2: shared interests, line 72",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Example proofs are a New York University piece saying the person writes daily and skates hard, and a ProRider profile of a professional skateboarder since 1995 who owns Woodchuck (names not checked). He says the ProRider example is not ideal for personalisation, only very basic. [08:14]",
+     "quote": "Example proof: a New York University piece saying the person writes daily and skates hard (name not checked). [08:14]",
+     "where": "Campaign 2: shared interests, line 74",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Find ideal customers who share an experience with you, such as volunteering for the Special Olympics as he did. The email tells the prospect you both volunteered there, then leads from that into your pitch (captions unclear). [08:49]",
+     "quote": "Method: find ideal customers who share an experience with you, here volunteering. [08:49]",
+     "where": "Campaign 3: shared experience, line 80",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Email people who have the same name as you, for example greeting Michael and saying you are Michael Gardiner too. He admits it is odd, not very sophisticated and perhaps one of the most outlandish campaigns you will hear of, but says it works. [09:36, 10:03]",
+     "quote": "Method: email people who have the same name as you. [09:36]",
+     "where": "Campaign 4: same name, line 91",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "dfymeetings.com",
+     "text": "He has emailed all the same-name prospects found and calls it a fairly successful campaign for him. His team has also run it for a few clients. [10:53]",
+     "quote": "He has emailed all of them. [10:53]",
+     "where": "Campaign 4: same name, line 100",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Target people who have appeared on podcasts and thank them in the email for the advice they gave on the podcast. [10:53, 11:53]",
+     "quote": "Method: target people who have appeared on podcasts. [10:53]",
+     "where": "Campaign 5: podcast guests, line 105",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Add two columns for the next email: the compliment or advice, and the podcast name. The results hold the episode number, episode link, the usual contact details and a personalised line about the advice or a compliment for each guest. [12:22, 12:41]",
+     "quote": "Add two columns for the next email: the compliment or advice, and the podcast name. [12:22]",
+     "where": "Campaign 5: podcast guests, line 112",
+     "source": "NjNHNa1R_OM"
     }
    ],
    "related": {
@@ -11401,6 +11728,15 @@
       "reason": "A formula column turns the enriched top client or service into a line for the email.",
       "quote": "A formula column converts that into text you can drop into an email, such as a line saying the prospects want help with cyber security and data protection. [00:27:21]",
       "where": "Clay enrichment, line 166"
+     },
+     {
+      "source": "NjNHNa1R_OM",
+      "type": "shapes",
+      "from": "data enrichment",
+      "to": "personalization",
+      "reason": "Extra company details are gathered to personalise the emails with.",
+      "quote": "Method: pull active job postings, then gather extra company details to personalise with. [01:19]",
+      "where": "Campaign 1: active job posts, line 33"
      }
     ],
     "video in outreach": [
@@ -11428,7 +11764,8 @@
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "NjNHNa1R_OM"
    ]
   },
   "automated experimentation": {
@@ -13320,6 +13657,24 @@
      "quote": "To pick a provider, tell Claude Code which data you want and ask who supplies it, or search Google. [06:43]",
      "where": "Data tools, line 137",
      "source": "qw0xdTtzK1w"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "After finding the skateboarding prospects, have Clay add email addresses and LinkedIn profiles where available. [07:10]",
+     "quote": "Next step: have Clay add email addresses and LinkedIn profiles where available. [07:10]",
+     "where": "Campaign 2: shared interests, line 70",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Use each podcast guest's name to find their contact details, including email and LinkedIn. [11:53]",
+     "quote": "Next step: use the name to find their contact details, including email and LinkedIn. [11:53]",
+     "where": "Campaign 5: podcast guests, line 111",
+     "source": "NjNHNa1R_OM"
     }
    ],
    "related": {
@@ -13503,6 +13858,15 @@
       "reason": "A formula column turns the enriched top client or service into a line for the email.",
       "quote": "A formula column converts that into text you can drop into an email, such as a line saying the prospects want help with cyber security and data protection. [00:27:21]",
       "where": "Clay enrichment, line 166"
+     },
+     {
+      "source": "NjNHNa1R_OM",
+      "type": "shapes",
+      "from": "data enrichment",
+      "to": "personalization",
+      "reason": "Extra company details are gathered to personalise the emails with.",
+      "quote": "Method: pull active job postings, then gather extra company details to personalise with. [01:19]",
+      "where": "Campaign 1: active job posts, line 33"
      }
     ],
     "automated experimentation": [
@@ -13544,7 +13908,8 @@
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
-    "qw0xdTtzK1w"
+    "qw0xdTtzK1w",
+    "NjNHNa1R_OM"
    ]
   },
   "account research": {
@@ -16821,6 +17186,24 @@
      "quote": "He questioned why LinkedIn Jobs was in the source list. [06:57]",
      "where": "Step 5: fixes during the build, line 110",
      "source": "CdHBkAhQHNc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Clay",
+     "text": "Job post campaign: pull active job postings, then gather extra company details to personalise with. Clay returned the first results after a few minutes. [01:19, 02:18]",
+     "quote": "Method: pull active job postings, then gather extra company details to personalise with. [01:19]",
+     "where": "Campaign 1: active job posts, line 33",
+     "source": "NjNHNa1R_OM"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "dfymeetings.com",
+     "text": "He recommends running the job post campaign. His team actively runs it for itself and for a number of clients, and he expects it to do very well. [04:52]",
+     "quote": "His team actively runs this campaign and expects it to do very well. [04:52]",
+     "where": "Campaign 1: active job posts, line 49",
+     "source": "NjNHNa1R_OM"
     }
    ],
    "related": {
@@ -16924,7 +17307,8 @@
     "J4snZzT7HzY",
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
-    "CdHBkAhQHNc"
+    "CdHBkAhQHNc",
+    "NjNHNa1R_OM"
    ]
   },
   "sales intelligence platforms": {
