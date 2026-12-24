@@ -1,0 +1,4133 @@
+[
+ {
+  "name": "Christian Plascencia (coldemailchris, Pipeline.tech)",
+  "handle": "@coldemailchris",
+  "url": "https://www.youtube.com/@coldemailchris",
+  "type": "agency-owner",
+  "followers": 2570,
+  "followers_text": "2.57K",
+  "total_posts": 74,
+  "posts_last_30d": 4,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-19 (shown as 3d ago)",
+  "main_topics": [
+   "cold email at volume (942K emails/month)",
+   "Claude Code for booking meetings",
+   "deliverability & infrastructure",
+   "list building",
+   "offers & messaging",
+   "niche case studies"
+  ],
+  "formats": [
+   "long-form (7-44 min)",
+   "full free course (Lessons 0-5)",
+   "masterclass (1h53)",
+   "shorts",
+   "Courses tab"
+  ],
+  "depth_note": "Very practical with real numbers: 942,627 emails/month breakdown, 10M-email scripts, full 6-lesson outbound course (strategy, infra, lists, offers, conversion), live Claude Code campaign builds, niche case studies.",
+  "engagement_note": "Typical 300-1.1K views on 2.57K subs (~15-40%, strong ratio).",
+  "typical_views": 550,
+  "gtm_relevant_count_est": 70,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@coldemailchris/videos (browser) + channel search",
+  "seed": false,
+  "notes": "The list paired 'Christian Krause / coldemailchris'; @coldemailchris is actually Christian Plascencia (Pipeline.tech). A separate Christian Krause channel exists (@christian_krause, 2.98K subs, sales-productivity advisor for CROs) - not opened. Small, dense catalog: ideal for full transcript mining.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 5,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": 0.95,
+  "score": 4.58
+ },
+ {
+  "name": "Hlib Storchak",
+  "handle": "@hlibstorchak",
+  "url": "https://www.youtube.com/@hlibstorchak",
+  "type": "agency-owner",
+  "followers": 641,
+  "followers_text": "641",
+  "total_posts": 119,
+  "posts_last_30d": 5,
+  "cadence": "~1-2/week",
+  "latest_post_date": "2026-12-21 (shown as 19h ago)",
+  "main_topics": [
+   "B2B outbound system design",
+   "cold email predictions/offers",
+   "Claude Code for sales / GTM OS in Claude Code",
+   "Clay vs Claude Code",
+   "signal-based outreach",
+   "GTM engineer career/day structure",
+   "LinkedIn lead gen",
+   "AI SDR evaluation"
+  ],
+  "formats": [
+   "long-form (8-17 min)",
+   "occasional 45-85 min deep dives"
+  ],
+  "depth_note": "Operator-level (agency doing ~1,500 sales calls/month): GTM OS folder structure in Claude Code, signal campaigns, mailbox setup, offer taxonomy; low hype.",
+  "engagement_note": "Last ~10 uploads 58-760 views, median ~120 on 641 subs (~20%); outlier 17K (how to become a GTM engineer).",
+  "typical_views": 150,
+  "gtm_relevant_count_est": 110,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@hlibstorchak/videos (Latest tab, browser)",
+  "notes": "Small but very on-topic for Rahul's 'one-person GTM system in Claude Code' theme; collab with Salesforge. Earlier video 'I Built a GTM Operating System with Claude Code' (1.9K views).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "outbound-search",
+   "search",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 641,
+   "posts_last_30d": 5,
+   "typical_views": 200,
+   "gtm_relevant_count_est": 110
+  },
+  "depth_score": 5,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": 0.92,
+  "score": 4.56
+ },
+ {
+  "name": "Sabo Nagy",
+  "platform": "youtube",
+  "handle": "@sabonagy",
+  "url": "https://www.youtube.com/@sabonagy",
+  "type": "practitioner",
+  "followers": 2200,
+  "followers_text": "2.2K",
+  "total_posts": 384,
+  "posts_last_30d": 7,
+  "cadence": "~2/week",
+  "latest_post_date": "2026-12-21 (shown as 23h ago)",
+  "main_topics": [
+   "sending infrastructure (Gmail, Outlook, private SMTP)",
+   "deliverability and blacklists",
+   "offers",
+   "cost per booked call",
+   "list sourcing and verification"
+  ],
+  "formats": [
+   "long-form (8-20 min)",
+   "shorts",
+   "live"
+  ],
+  "depth_note": "Narrow and technical: inbox matching, private SMTP, blacklist repair, inbox math, verification tools. The most infrastructure-focused person in this slice; sells infrastructure.",
+  "engagement_note": "Mostly 0.2K-1.3K views on 2.2K subs (~10-60%); outliers 4.1K and 6.3K.",
+  "typical_views": 600,
+  "gtm_relevant_count_est": 350,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@sabonagy/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Says he sends 1M+ cold emails a day (his claim).",
+  "found_by": [
+   "outbound-search",
+   "search"
+  ],
+  "alt_reading": {
+   "followers": 2200,
+   "posts_last_30d": null,
+   "typical_views": null,
+   "gtm_relevant_count_est": null
+  },
+  "depth_score": 5,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": 0.91,
+  "score": 4.54
+ },
+ {
+  "name": "Eric Nowoslawski (Growth Engine X)",
+  "handle": "@ericnowoslawski",
+  "url": "https://www.youtube.com/@ericnowoslawski",
+  "type": "agency-owner",
+  "followers": 17800,
+  "followers_text": "17.8K",
+  "total_posts": 312,
+  "posts_last_30d": 5,
+  "cadence": "~1-2/week (with a 2.5-month gap Sep-Nov)",
+  "latest_post_date": "2026-12-17 (shown as 5d ago)",
+  "main_topics": [
+   "cold email copy & subject lines",
+   "lead list building with AI",
+   "Claude Code / Claude skills for lead gen",
+   "Clay",
+   "buying/hiring signals",
+   "deliverability at volume",
+   "agency business"
+  ],
+  "formats": [
+   "long-form (8-25 min)",
+   "shorts"
+  ],
+  "depth_note": "Real methods with numbers: signal tests in Clay, AI scoring 10M companies for $147, subject lines for 8M emails/month, client case builds; titles are hooky but content is operator-level.",
+  "engagement_note": "Last 10 uploads 1.7K-46K views on 17.8K subs; recent 5 at 1.7K-5.5K (~10-30%), Grok/Claude Code videos broke out to 23K-46K.",
+  "typical_views": 5000,
+  "gtm_relevant_count_est": 280,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@ericnowoslawski/videos (Latest tab, browser)",
+  "seed": true,
+  "notes": "@growthenginetv does not exist (404). Company Growth Engine X has no separate main channel found; clips channel @workwithcoldoutbound (Cold Outbound Clips, 634 subs).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 5,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": 0.9,
+  "score": 4.52
+ },
+ {
+  "name": "Matt Lucero",
+  "handle": "@matthewlucero",
+  "url": "https://www.youtube.com/@matthewlucero",
+  "type": "agency-owner",
+  "followers": 20000,
+  "followers_text": "20K",
+  "total_posts": 212,
+  "posts_last_30d": 5,
+  "cadence": "~1-2/week",
+  "latest_post_date": "2026-12-21 (shown as 21h ago)",
+  "main_topics": [
+   "cold email setup & infrastructure",
+   "scaling cold email campaigns",
+   "Clay beginner guide",
+   "Apollo / Smartlead full tutorials",
+   "lead scraping with AI",
+   "cold calling",
+   "agency client acquisition"
+  ],
+  "formats": [
+   "long-form (10-45 min)",
+   "full courses (1-3h)",
+   "live teardown/fix sessions"
+  ],
+  "depth_note": "Real method: 45-min setup builds, 1h Clay guide, 3h Smartlead course, live campaign fixes with numbers; some income-flex titles ($229K/m) but content is operational.",
+  "engagement_note": "Last ~10 uploads 1.2K-20K views, median ~8K on 20K subs (~40%), strong ratio; outlier 90K (AI lead scraping).",
+  "typical_views": 8000,
+  "gtm_relevant_count_est": 190,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@matthewlucero/videos (Latest tab, browser)",
+  "notes": "Founder of anevo.com (cold email agency, 1M+ emails/month); runs Skool cold email community. Very high views/subs ratio.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "outbound-search",
+   "search"
+  ],
+  "alt_reading": {
+   "followers": 20000,
+   "posts_last_30d": 5,
+   "typical_views": 6000,
+   "gtm_relevant_count_est": 190
+  },
+  "depth_score": 5,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": 0.9,
+  "score": 4.52
+ },
+ {
+  "name": "Alex Zartarian",
+  "handle": "@Alexzartarian",
+  "url": "https://www.youtube.com/@Alexzartarian",
+  "type": "agency-owner",
+  "followers": 1270,
+  "followers_text": "1.27K",
+  "total_posts": 92,
+  "posts_last_30d": 3,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-13 (shown as 9d ago)",
+  "main_topics": [
+   "cold email deliverability & infrastructure",
+   "cold email scripts/copy",
+   "campaign diagnosis/fixes",
+   "cold email case studies",
+   "enterprise outbound",
+   "cold calling"
+  ],
+  "formats": [
+   "long-form (25-75 min)",
+   "podcast/interviews (Cold Email Podcast)",
+   "full courses (1-2h)"
+  ],
+  "depth_note": "High depth: hour-long operator interviews (Smartlead founder, Nick Abraham, Matt Lucero, Richard Illingworth, Scaled Mail, Aerosend) plus full infra and script courses with metrics.",
+  "engagement_note": "Last ~10 uploads 250-3.2K views, median ~650 on 1.27K subs (~50%); collab episodes get 2-3K.",
+  "typical_views": 650,
+  "gtm_relevant_count_est": 85,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@Alexzartarian/videos (Latest tab, browser)",
+  "notes": "Runs Sparklead (B2B cold email agency). Cold Email Podcast format is a dense source of practitioner interviews; small channel but excellent for transcript mining.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "outbound-search",
+   "search"
+  ],
+  "alt_reading": {
+   "followers": 1270,
+   "posts_last_30d": 3,
+   "typical_views": 650,
+   "gtm_relevant_count_est": 90
+  },
+  "depth_score": 5,
+  "activity_score": 3,
+  "engagement_score": 5,
+  "gtm_share": 0.92,
+  "score": 4.5
+ },
+ {
+  "name": "Tim Yakubson",
+  "handle": "@Tim-Yakubson",
+  "url": "https://www.youtube.com/@Tim-Yakubson",
+  "type": "educator",
+  "followers": 4680,
+  "followers_text": "4.68K",
+  "total_posts": 254,
+  "posts_last_30d": 4,
+  "cadence": "~1-2/week",
+  "latest_post_date": "2026-12-21 (shown as 1d ago)",
+  "main_topics": [
+   "GTM engineering career/roadmap",
+   "Clay",
+   "Claude Code / Codex for lead gen",
+   "cold email deliverability",
+   "lemlist / multichannel outbound",
+   "RevOps & CRM",
+   "cold calling"
+  ],
+  "formats": [
+   "long-form",
+   "podcast/interviews",
+   "full courses (up to 6h)"
+  ],
+  "depth_note": "Teaches real methods: full tool courses (6h Clay course, 1h lemlist, Codex lead-gen course), deliverability course, workflow builds; some community/cohort promo videos.",
+  "engagement_note": "Last ~15 uploads mostly 0.4K-3K views on 4.68K subs (~10-60%); outliers 5.8K-32K (Clay course 32K, GTM engineer roadmap 12K).",
+  "typical_views": 1100,
+  "gtm_relevant_count_est": 220,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@Tim-Yakubson/videos (Latest tab, read in browser)",
+  "seed": true,
+  "notes": "Main channel; second channel @TimYakubsonUnfiltered (tool tutorials); third retired channel @Tim-Yakubson-old (90 subs, says go to main). Runs Unlock GTME community (unlockgtme.com). Collabs with lemlist and Clay.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 5,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": 0.87,
+  "score": 4.48
+ },
+ {
+  "name": "Patrick Spychalski (The Kiln)",
+  "handle": "@Patrick-TheKiln",
+  "url": "https://www.youtube.com/@Patrick-TheKiln",
+  "type": "agency-owner",
+  "followers": 680,
+  "followers_text": "680",
+  "total_posts": 4,
+  "posts_last_30d": 1,
+  "cadence": "rare (4 videos over ~1 year)",
+  "latest_post_date": "2026-12-20 (shown as 2d ago)",
+  "main_topics": [
+   "GTM engineering complete walkthrough",
+   "Clay tutorial",
+   "Claude Code + Google Sheets lead lists",
+   "cold email mistakes"
+  ],
+  "formats": [
+   "long-form (20 min - 1h22)"
+  ],
+  "depth_note": "Few but deep: 1h22 'GTM Engineering in 2026 - complete walkthrough' (15K views), 1h Clay tutorial, Claude Code lead-list build.",
+  "engagement_note": "289-15K views on 680 subs (very high per-video reach for long tutorials).",
+  "typical_views": 4800,
+  "gtm_relevant_count_est": 4,
+  "estimate_fields": [
+   "typical_views"
+  ],
+  "source": "youtube.com/@Patrick-TheKiln/videos (browser) + channel search",
+  "seed": false,
+  "notes": "The Kiln (thekiln.com) founder. Mine all 4 videos; also guest on GTM Engineer School E6. Found Clay University channel (@ClayUniversity, 1.1K subs) in the same search - Clay's tutorial content lives there.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 5,
+  "activity_score": 2,
+  "engagement_score": 5,
+  "gtm_share": 1,
+  "score": 4.4
+ },
+ {
+  "name": "Nathan Lippi - Bootprint + GTM Engineering",
+  "handle": "@nathanlippi",
+  "url": "https://www.youtube.com/@nathanlippi",
+  "type": "media/podcast",
+  "followers": 1380,
+  "followers_text": "1.38K",
+  "total_posts": 11,
+  "posts_last_30d": 1,
+  "cadence": "irregular: 1 new episode Dec 2026 after ~1 year gap",
+  "latest_post_date": "2026-12-17 (shown as 5d ago)",
+  "main_topics": [
+   "GTM engineering interviews",
+   "Clay practitioners",
+   "AI GTM systems in teams",
+   "offer/what you sell"
+  ],
+  "formats": [
+   "podcast (33-56 min)"
+  ],
+  "depth_note": "High-signal long interviews with top GTM engineers (Everett Berry of Clay/Anthropic, Joe Rhew, Yash Tekriwal, Eric Nowoslawski, Patrick Spychalski).",
+  "engagement_note": "Episodes 350-1.8K views on 1.38K subs; outlier 12K (Joe Rhew GTM engineering secrets).",
+  "typical_views": 1100,
+  "gtm_relevant_count_est": 11,
+  "estimate_fields": [
+   "typical_views",
+   "cadence"
+  ],
+  "source": "youtube.com/@nathanlippi/videos (browser)",
+  "notes": "QUIET but tiny, very dense archive (11 episodes) - mine all of it. Bootprint (joinbootprint.com). Guests overlap with already-covered creators (Eric Nowoslawski, The Kiln, Alex Lindahl).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 1380,
+   "posts_last_30d": 1,
+   "typical_views": 1100,
+   "gtm_relevant_count_est": 6
+  },
+  "depth_score": 5,
+  "activity_score": 2,
+  "engagement_score": 5,
+  "gtm_share": 1,
+  "score": 4.4
+ },
+ {
+  "name": "The Signal (Brendan Short)",
+  "handle": "@TheSignal-club",
+  "url": "https://www.youtube.com/@TheSignal-club",
+  "type": "media/podcast",
+  "followers": 374,
+  "followers_text": "374",
+  "total_posts": 106,
+  "posts_last_30d": 9,
+  "cadence": "weekly show + cut-down guest segments (~2/week)",
+  "latest_post_date": "2026-12-16 (shown as 6d ago)",
+  "main_topics": [
+   "AI x GTM news & takes",
+   "GTM data quality",
+   "RevOps vs GTM engineering",
+   "AI GTM systems (centralized vs decentralized)",
+   "outbound",
+   "sales-tech funding/M&A (Lavender acquired by ZoomInfo)"
+  ],
+  "formats": [
+   "weekly live show (1.5-2h)",
+   "guest segment cuts (15-45 min)",
+   "startup demo clips (2-4 min)"
+  ],
+  "depth_note": "Operator-heavy guest roster (Sumble CEO on GTM data, Jeff Ignacio on RevOps vs GTM engineering, Kyle Norton on AI GTM systems, Eric Nowoslawski on Grok for GTM) with strategic and some tactical depth.",
+  "engagement_note": "Typically 7-470 views on 374 subs; outlier 13K (Grok Bot for GTM with Eric Nowoslawski).",
+  "typical_views": 120,
+  "gtm_relevant_count_est": 100,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@TheSignal-club/videos (browser) + channel search",
+  "seed": false,
+  "notes": "Channel links to TheSignal.club Substack; assumed to be Brendan Short's show (not stated on the page). Covers Lavender/Will Allred via interview (6d ago). Small reach but high-signal guests.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 4,
+  "activity_score": 5,
+  "engagement_score": 4,
+  "gtm_share": 0.94,
+  "score": 4.38
+ },
+ {
+  "name": "Aaron Shepherd (GrowthFlare)",
+  "platform": "youtube",
+  "handle": "@AaronxShepherd",
+  "url": "https://www.youtube.com/@AaronxShepherd",
+  "type": "agency-owner",
+  "followers": 6050,
+  "followers_text": "6.05K",
+  "total_posts": 88,
+  "posts_last_30d": 6,
+  "cadence": "~1-2/week",
+  "latest_post_date": "2026-12-21 (shown as 1d ago)",
+  "main_topics": [
+   "cold email at volume",
+   "scripts and offers",
+   "Google Maps scraping",
+   "AI agents for outbound",
+   "multichannel outbound playbook",
+   "client case studies"
+  ],
+  "formats": [
+   "long-form (9-28 min)",
+   "full course (1h53)"
+  ],
+  "depth_note": "Good depth: 2h masterclass, script breakdowns from 4.5M emails, client case studies with reply counts; some sponsored 'begging you to use X tool' videos.",
+  "engagement_note": "Last 30 uploads mostly 1.4K-10K views on 6.05K subs (~25-160%); outlier 92K (tool video).",
+  "typical_views": 3500,
+  "gtm_relevant_count_est": 85,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@AaronxShepherd/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Affiliate links to inbox tools, so read tool verdicts with care.",
+  "found_by": [
+   "outbound-search"
+  ],
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 5,
+  "gtm_share": 0.97,
+  "score": 4.36
+ },
+ {
+  "name": "Michel Lieben (ColdIQ)",
+  "handle": "@MichLieben",
+  "url": "https://www.youtube.com/@MichLieben",
+  "type": "agency-owner",
+  "followers": 3600,
+  "followers_text": "3.6K",
+  "total_posts": 292,
+  "posts_last_30d": 4,
+  "cadence": "~1-2/week",
+  "latest_post_date": "~2026-12-08 (shown as 2w ago)",
+  "main_topics": [
+   "Claude Code for cold email",
+   "live cold email system builds",
+   "buying signals tier list",
+   "live strategy consults",
+   "LinkedIn content growth",
+   "Grok bot lead scraping"
+  ],
+  "formats": [
+   "long-form live builds/consults (45-82 min)",
+   "tutorials (9-35 min)",
+   "shorts"
+  ],
+  "depth_note": "Very deep: full live builds of cold email systems in Claude Code ($7M ad agency, founder campaigns), live consult teardowns of real businesses, signal tier lists, templates that booked 1,500+ meetings.",
+  "engagement_note": "Typical 400-1K views on 3.6K subs (~15-25%); Grok bot videos 4.2-5.8K.",
+  "typical_views": 600,
+  "gtm_relevant_count_est": 250,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@MichLieben/videos (browser)",
+  "seed": false,
+  "notes": "ColdIQ has no channel at @coldiq (404); ColdIQ content lives on the two founders' channels (Michel Lieben, Alex Vacca). Top transcript-mining pick: long live builds give full workflows.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 3600,
+   "posts_last_30d": 4,
+   "typical_views": 700,
+   "gtm_relevant_count_est": 230
+  },
+  "depth_score": 5,
+  "activity_score": 4,
+  "engagement_score": 3,
+  "gtm_share": 0.86,
+  "score": 4.32
+ },
+ {
+  "name": "Taylor Haren",
+  "handle": "@TaylorAHaren",
+  "url": "https://www.youtube.com/@TaylorAHaren",
+  "type": "agency-owner",
+  "followers": 6480,
+  "followers_text": "6.48K",
+  "total_posts": 144,
+  "posts_last_30d": 1,
+  "cadence": "~2-3/month",
+  "latest_post_date": "~2026-11-24 (shown as 4w ago)",
+  "main_topics": [
+   "cold email offers",
+   "cold email copy (12.2M email analysis)",
+   "Claude Code for lead sourcing & cold email automation",
+   "cold email for SaaS",
+   "split testing",
+   "lead gen strategy"
+  ],
+  "formats": [
+   "long-form (10-22 min)"
+  ],
+  "depth_note": "Real operator method from a $200K/mo outbound agency (salesautomation.systems): offer design, copy analysis at scale, Claude Code lead-sourcing workflows, split-test breakdowns; income-claim titles.",
+  "engagement_note": "Last ~10 uploads 3.1K-25K views, median ~8K on 6.48K subs (>100%) - strongest views/subs ratio found; outlier 97K (Claude Code leads).",
+  "typical_views": 8000,
+  "gtm_relevant_count_est": 135,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@TaylorAHaren/videos (Latest tab, browser)",
+  "notes": "Runs Sales Automation Systems agency. Videos travel far beyond subscriber base - good signal for hook/title analysis. Slightly slower last month (1 upload in 30d).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "outbound-search",
+   "search"
+  ],
+  "alt_reading": {
+   "followers": 6480,
+   "posts_last_30d": 1,
+   "typical_views": 5200,
+   "gtm_relevant_count_est": 125
+  },
+  "depth_score": 5,
+  "activity_score": 2,
+  "engagement_score": 5,
+  "gtm_share": 0.94,
+  "score": 4.32
+ },
+ {
+  "name": "Atishay Jain - Hyperke Growth Partners",
+  "handle": "@atishay-jain-hyperke",
+  "url": "https://www.youtube.com/@atishay-jain-hyperke",
+  "type": "agency-owner",
+  "followers": 1140,
+  "followers_text": "1.14K",
+  "total_posts": 324,
+  "posts_last_30d": 3,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-20 (shown as 2d ago)",
+  "main_topics": [
+   "cold email systems & case studies",
+   "signal-based outbound for SaaS",
+   "Clay workflows + audiences",
+   "Claude Code / Codex skills for cold email",
+   "list building beyond Apollo/ZoomInfo",
+   "deliverability at 7M sends/month",
+   "cold email copy mistakes"
+  ],
+  "formats": [
+   "long-form (6-41 min)"
+  ],
+  "depth_note": "Deep operator content from an agency booking ~2,000 meetings/month: real numbers from 100+ clients, reply analysis, complete Claude Code cold email system (41 min), Clay workflow builds.",
+  "engagement_note": "Last ~10 uploads 150-1K views, median ~350 on 1.14K subs (~30%); latest 2.3K (business models).",
+  "typical_views": 350,
+  "gtm_relevant_count_est": 280,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@atishay-jain-hyperke/videos (Latest tab, browser)",
+  "notes": "India-based founder (Hyperke Growth Partners, Eagle Info Services). Strong numbers-driven archive; good for both cold email and Claude Code GTM topics.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 5,
+  "activity_score": 3,
+  "engagement_score": 4,
+  "gtm_share": 0.86,
+  "score": 4.28
+ },
+ {
+  "name": "Deepline (Jai Toor)",
+  "platform": "youtube",
+  "handle": "@deepline-gtm",
+  "url": "https://www.youtube.com/@deepline-gtm",
+  "type": "vendor",
+  "followers": 687,
+  "followers_text": "687",
+  "total_posts": 67,
+  "posts_last_30d": 1,
+  "cadence": "~1-7/month, monthly office hours",
+  "latest_post_date": "~2026-11-24 (shown as 4w ago)",
+  "main_topics": [
+   "GTM systems in code",
+   "Claude Code / Codex for GTM",
+   "how Ramp, Notion, Vercel, Modal, WorkOS build GTM tools",
+   "data waterfalls",
+   "signal scoring and account monitors"
+  ],
+  "formats": [
+   "practitioner interviews (9-18 min)",
+   "office hours (50-70 min)",
+   "tutorials",
+   "event recordings"
+  ],
+  "depth_note": "Probably the deepest library in this slice: named GTM engineers show their real internal systems, plus long office hours on routing, suppression, human review and buying committees. Vendor, but mostly method.",
+  "engagement_note": "Recent uploads 50-590 views on 687 subs (~8-85%); breakouts 13K (GTM engineering is about to change), 2.3K (Claude Code for GTM engineers).",
+  "typical_views": 210,
+  "gtm_relevant_count_est": 65,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@deepline-gtm/videos (Latest tab, read in browser)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Low views but high signal, a top pick for a full pull.",
+  "found_by": [
+   "tools-search"
+  ],
+  "depth_score": 5,
+  "activity_score": 2,
+  "engagement_score": 4,
+  "gtm_share": 0.97,
+  "score": 4.21
+ },
+ {
+  "name": "David Walker-Dobson | GTM Engineer",
+  "handle": "@DavidWalkerDobson",
+  "url": "https://www.youtube.com/@DavidWalkerDobson",
+  "type": "agency-owner",
+  "followers": 1280,
+  "followers_text": "1.28K",
+  "total_posts": 43,
+  "posts_last_30d": 7,
+  "cadence": "~1-2/week (picked up recently)",
+  "latest_post_date": "2026-12-18 (shown as 4d ago)",
+  "main_topics": [
+   "GTM engineering systems & course",
+   "AI agents for GTM",
+   "data APIs / GitHub repos for lead gen",
+   "cold email concepts",
+   "buying signals",
+   "premium lead gen psychology",
+   "client GTM implementation case studies"
+  ],
+  "formats": [
+   "long-form (12-28 min)",
+   "GTM engineering course videos"
+  ],
+  "depth_note": "Builder content: GTM engineering systems with AI agents, data-API stacks, client implementation walk-throughs, a structured GTM engineering course; some hype titles.",
+  "engagement_note": "Last ~10 uploads 110-875 views, median ~400 on 1.28K subs (~30%); outlier 18K (Claude + Treg vs paid lead gen).",
+  "typical_views": 400,
+  "gtm_relevant_count_est": 40,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@DavidWalkerDobson/videos (Latest tab, browser)",
+  "notes": "Runs Tentt (growth systems agency) and Tentt Academy Skool for GTM engineers. Small archive (43 videos) so cheap to mine fully.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 1280,
+   "posts_last_30d": 7,
+   "typical_views": 475,
+   "gtm_relevant_count_est": 40
+  },
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": 0.93,
+  "score": 4.16
+ },
+ {
+  "name": "Jayden Leilua (Velocityflow)",
+  "platform": "youtube",
+  "handle": "@JaydenLeilua1",
+  "url": "https://www.youtube.com/@JaydenLeilua1",
+  "type": "agency-owner",
+  "followers": 839,
+  "followers_text": "839",
+  "total_posts": 163,
+  "posts_last_30d": 3,
+  "cadence": "~1/week",
+  "latest_post_date": "~2026-12-08 (shown as 2w ago)",
+  "main_topics": [
+   "cold email raw results",
+   "offers",
+   "lead magnets",
+   "Claude Code for lists and copy",
+   "sending infrastructure",
+   "show rates"
+  ],
+  "formats": [
+   "long-form (8-25 min)",
+   "shorts"
+  ],
+  "depth_note": "Practical experiments with results (62,000 emails in a week, 100,000 in a week), offer frameworks and infrastructure walkthroughs; early-stage agency.",
+  "engagement_note": "Mostly 0.2K-2.1K views on 839 subs (~25-250%); outliers 6.4K and 10K.",
+  "typical_views": 700,
+  "gtm_relevant_count_est": 150,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@JaydenLeilua1/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "",
+  "found_by": [
+   "outbound-search"
+  ],
+  "depth_score": 4,
+  "activity_score": 3,
+  "engagement_score": 5,
+  "gtm_share": 0.92,
+  "score": 4.1
+ },
+ {
+  "name": "Michael Saruggia",
+  "handle": "@michaelsaruggia",
+  "url": "https://www.youtube.com/@michaelsaruggia",
+  "type": "agency-owner",
+  "followers": 3820,
+  "followers_text": "3.82K",
+  "total_posts": 107,
+  "posts_last_30d": 3,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-22 (shown as 2h ago)",
+  "main_topics": [
+   "GTM engineering career/roadmap",
+   "Claude / Claude Code for lead gen and GTM agents",
+   "Clay review",
+   "cold email copywriting & launch",
+   "Smartlead workflows",
+   "agency outbound strategy"
+  ],
+  "formats": [
+   "long-form (7-25 min)",
+   "full course (1h26 GTM engineering with Claude)"
+  ],
+  "depth_note": "Mostly practical builds (Claude Code GTM team with agents+skills, Smartlead 50K/month guide, cost breakdowns) with a strong GTM-engineer career angle; some clickbait titles (GTME 1M/year job).",
+  "engagement_note": "Last ~10 uploads 330-5.1K views, median ~900 on 3.82K subs (~25%); GTM-engineer career videos outperform (4.8-7.8K).",
+  "typical_views": 900,
+  "gtm_relevant_count_est": 100,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@michaelsaruggia/videos (Latest tab, browser)",
+  "notes": "Sells a GTM Engineer training program and outbound/GTME implementations; collabs with Smartlead. Directly overlaps Rahul's 'Claude Code for GTM' angle.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 3820,
+   "posts_last_30d": 3,
+   "typical_views": 650,
+   "gtm_relevant_count_est": 95
+  },
+  "depth_score": 4,
+  "activity_score": 3,
+  "engagement_score": 4,
+  "gtm_share": 0.93,
+  "score": 3.97
+ },
+ {
+  "name": "Cargo | GTM Engineering",
+  "handle": "@cargohq",
+  "url": "https://www.youtube.com/@cargohq",
+  "type": "vendor",
+  "followers": 396,
+  "followers_text": "396",
+  "total_posts": 65,
+  "posts_last_30d": 2,
+  "cadence": "bursts; ~2-6/month",
+  "latest_post_date": "~2026-12-08 (shown as 2w ago)",
+  "main_topics": [
+   "GTM in git / GTM as code (interviews with Rippling, Plain, TRA operators)",
+   "account scoring, new-hire detection, social listening cookbooks",
+   "MCP server for GTM",
+   "CRM hygiene (dedupe, job title normalization)",
+   "GTM engineering stack"
+  ],
+  "formats": [
+   "short cookbooks (2-6 min)",
+   "interviews (11-20 min)",
+   "webinars (45-66 min)"
+  ],
+  "depth_note": "Technical, builder-grade: GTM-as-code interviews, CRM hygiene series, MCP server builds; product-led but generic lessons are reusable.",
+  "engagement_note": "Recent uploads 14-450 views on 396 subs; best older webinar 1.6K (GTM engineering stack).",
+  "typical_views": 80,
+  "gtm_relevant_count_est": 60,
+  "estimate_fields": [
+   "typical_views",
+   "posts_last_30d",
+   "cadence"
+  ],
+  "source": "youtube.com/@cargohq/videos (Latest tab, browser)",
+  "notes": "Vendor (getcargo.ai). 'GTM in git' series maps closely to Rahul's repo-based GTM system idea; low views so not a format signal, but a strong topic source.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 396,
+   "posts_last_30d": 1,
+   "typical_views": 90,
+   "gtm_relevant_count_est": 60
+  },
+  "depth_score": 4,
+  "activity_score": 3,
+  "engagement_score": 4,
+  "gtm_share": 0.92,
+  "score": 3.95
+ },
+ {
+  "name": "Jordan Crawford (Blueprint GTM)",
+  "handle": "@BlueprintGTM",
+  "url": "https://www.youtube.com/@BlueprintGTM",
+  "type": "practitioner",
+  "followers": 4690,
+  "followers_text": "4.69K",
+  "total_posts": 415,
+  "posts_last_30d": 4,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-21 (shown as 1d ago)",
+  "main_topics": [
+   "AI-native GTM / agentic business of one",
+   "customer dossiers & data-driven messaging",
+   "why AI-written outbound fails",
+   "GTM engineer positioning",
+   "list building from public data",
+   "Claude / vibe coding for GTM"
+  ],
+  "formats": [
+   "long-form (6-15 min talking-head essays)",
+   "live talks/case-study builds (1h)",
+   "live streams"
+  ],
+  "depth_note": "Mostly opinion/framework essays (messaging, data moats, AI writing) with some real builds (96,853 franchise-owner list for $0, customer dossiers, live Claude case-study build); idea-dense but less step-by-step.",
+  "engagement_note": "Last 10 uploads 130-2.7K views on 4.69K subs (typically ~10%); best recent 2.7K-2.8K.",
+  "typical_views": 550,
+  "gtm_relevant_count_est": 350,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@BlueprintGTM/videos (Latest tab, browser)",
+  "seed": true,
+  "notes": "Strong for idea-bank framing (PQS/PVP-style messaging philosophy, data-led GTM); also appears as guest on Maja Voje, Topline, GTMnow.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 3,
+  "gtm_share": 0.84,
+  "score": 3.9
+ },
+ {
+  "name": "Mitchell Keller",
+  "platform": "youtube",
+  "handle": "@MitchellKeller_",
+  "url": "https://www.youtube.com/@MitchellKeller_",
+  "type": "agency-owner",
+  "followers": 2720,
+  "followers_text": "2.72K",
+  "total_posts": 98,
+  "posts_last_30d": 0,
+  "cadence": "~2-4/month until Nov 2026, nothing in the last 30 days",
+  "latest_post_date": "shown as 1mo ago (relative)",
+  "main_topics": [
+   "Claude Code for GTM",
+   "building GTM signals",
+   "B2B data tool tests",
+   "cold email offers and copy",
+   "outbound strategy live builds"
+  ],
+  "formats": [
+   "long-form",
+   "live builds (26-55 min)",
+   "full course (2h50)",
+   "podcast",
+   "shorts"
+  ],
+  "depth_note": "Among the deepest in this slice: 2h50 Claude Code course for GTM engineers, live builds of an autonomous lead gen system, 3 data tools tested on 8,999 companies, 47 GTM tools ranked.",
+  "engagement_note": "Recent uploads mostly 1K-2.5K views on 2.72K subs (~40-90%); breakouts 19K (data broker), 11K (Claude Code course), 8.6K.",
+  "typical_views": 1700,
+  "gtm_relevant_count_est": 90,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@MitchellKeller_/videos (Latest tab, read in browser)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Very high views-to-subs ratio. Has an 11-lesson 'Claude Code For GTM' playlist. Latest upload is over 30 days old, so check he is still posting.",
+  "found_by": [
+   "tools-search"
+  ],
+  "depth_score": 5,
+  "activity_score": 0,
+  "engagement_score": 5,
+  "gtm_share": 0.92,
+  "score": 3.9
+ },
+ {
+  "name": "Tim Yakubson Unfiltered",
+  "handle": "@TimYakubsonUnfiltered",
+  "url": "https://www.youtube.com/@TimYakubsonUnfiltered",
+  "type": "educator",
+  "followers": 857,
+  "followers_text": "857",
+  "total_posts": 23,
+  "posts_last_30d": 4,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-18 (shown as 4d ago)",
+  "main_topics": [
+   "GTM data tools tutorials (Exa, PredictLeads, Cornersight)",
+   "signals/triggers",
+   "lead lists",
+   "Claude"
+  ],
+  "formats": [
+   "long-form (8-16 min tool tutorials)"
+  ],
+  "depth_note": "Short practical tool walkthroughs (how to use X data provider for lead lists/signals); hands-on but tool-review style.",
+  "engagement_note": "Recent 4 uploads 93-214 views; older ones 0.4K-5.6K on 857 subs.",
+  "typical_views": 300,
+  "gtm_relevant_count_est": 23,
+  "estimate_fields": [
+   "typical_views",
+   "cadence"
+  ],
+  "source": "youtube.com/@TimYakubsonUnfiltered/videos (browser)",
+  "seed": true,
+  "notes": "Tim Yakubson's second channel. Smaller; mostly tool-review tutorials.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": 1,
+  "score": 3.85
+ },
+ {
+  "name": "GTM Engineering & AI",
+  "handle": "@gtm_engineering_ai",
+  "url": "https://www.youtube.com/@gtm_engineering_ai",
+  "type": "media/podcast",
+  "followers": 488,
+  "followers_text": "488",
+  "total_posts": 7,
+  "posts_last_30d": 1,
+  "cadence": "~1/month",
+  "latest_post_date": "~2026-12-01 (shown as 3w ago)",
+  "main_topics": [
+   "AI agents in GTM at real companies (Monday.com, Lovable)",
+   "Clay + Codex builds",
+   "vibe-coding GTM teams",
+   "forward deployed engineer role"
+  ],
+  "formats": [
+   "long-form show (12-48 min)"
+  ],
+  "depth_note": "Company case studies and builds (Monday.com GTM agents, Clay + Codex); medium-high depth, sponsored by Clay.",
+  "engagement_note": "Episodes 70-1K views on 488 subs; outlier 9.6K (FDE explainer).",
+  "typical_views": 550,
+  "gtm_relevant_count_est": 6,
+  "estimate_fields": [
+   "typical_views",
+   "cadence"
+  ],
+  "source": "youtube.com/@gtm_engineering_ai/videos (browser)",
+  "notes": "Show by Clay + The GTM Engineering Newsletter (newsletter.gtmengineering.ai). Tiny archive; may overlap with Clay coverage - flag as Clay-affiliated.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "named",
+   "search",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 488,
+   "posts_last_30d": null,
+   "typical_views": null,
+   "gtm_relevant_count_est": null
+  },
+  "depth_score": 4,
+  "activity_score": 2,
+  "engagement_score": 5,
+  "gtm_share": 0.86,
+  "score": 3.82
+ },
+ {
+  "name": "Nishkarsh Agarwal",
+  "handle": "@NishkarshAgarwal",
+  "url": "https://www.youtube.com/@NishkarshAgarwal",
+  "type": "agency-owner",
+  "followers": 1320,
+  "followers_text": "1.32K",
+  "total_posts": 85,
+  "posts_last_30d": 1,
+  "cadence": "~2-3/month",
+  "latest_post_date": "~2026-11-22 (shown as 1mo ago)",
+  "main_topics": [
+   "GTM engineer career roadmap & portfolio projects",
+   "Claude Code for outbound automation",
+   "cold email campaigns without Clay (Prospeo + Claude Code)",
+   "cold email copywriting with Claude Code",
+   "GTM tech stack",
+   "deliverability"
+  ],
+  "formats": [
+   "long-form (12-54 min)",
+   "masterclasses"
+  ],
+  "depth_note": "Hands-on builds (2 campaigns / 5,000 contacts in 30 min, Claude Code copy masterclass) plus GTM-engineer career videos; runs cold outbound for 5 retainer clients.",
+  "engagement_note": "Recent uploads 150-1.4K views on 1.32K subs; career videos break out (11K, 18K, 19K).",
+  "typical_views": 600,
+  "gtm_relevant_count_est": 80,
+  "estimate_fields": [
+   "typical_views",
+   "posts_last_30d",
+   "latest_post_date",
+   "cadence"
+  ],
+  "source": "youtube.com/@NishkarshAgarwal/videos (Latest tab, browser)",
+  "notes": "Skool community 'GTME Launchpad'. 'How to become a GTM engineer' videos are among the strongest-performing GTM-engineer career content found - directly relevant to Rahul's job-search angle.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 4,
+  "activity_score": 2,
+  "engagement_score": 4,
+  "gtm_share": 0.94,
+  "score": 3.78
+ },
+ {
+  "name": "Alex Vacca (ColdIQ co-founder)",
+  "handle": "@AlexVacca",
+  "url": "https://www.youtube.com/@AlexVacca",
+  "type": "agency-owner",
+  "followers": 2330,
+  "followers_text": "2.33K",
+  "total_posts": 78,
+  "posts_last_30d": 3,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-19 (shown as 3d ago)",
+  "main_topics": [
+   "Claude / Claude Code for lead gen & cold outreach",
+   "Apify scraping",
+   "Clay + Claude lead systems",
+   "AI B2B marketing",
+   "agency business",
+   "tech business commentary"
+  ],
+  "formats": [
+   "long-form (6-21 min)",
+   "shorts"
+  ],
+  "depth_note": "Practical Claude/Apify/Clay workflow tutorials with real use cases, mixed with recent general tech-business commentary (Zuckerberg, Nvidia deals) that is off-topic.",
+  "engagement_note": "Typical 300-1.8K on 2.33K subs; outliers 11K-16K (Claude outreach, Apify, Claude Code + Apify).",
+  "typical_views": 700,
+  "gtm_relevant_count_est": 60,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@AlexVacca/videos (browser)",
+  "seed": false,
+  "notes": "Channel links to frontal.so. Recent drift toward commentary; the GTM tutorials are mostly 3-10 months old.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 4,
+  "activity_score": 3,
+  "engagement_score": 4,
+  "gtm_share": 0.77,
+  "score": 3.76
+ },
+ {
+  "name": "Christian Bonnier",
+  "handle": "@Cbwritescopy",
+  "url": "https://www.youtube.com/@Cbwritescopy",
+  "type": "practitioner",
+  "followers": 8920,
+  "followers_text": "8.92K",
+  "total_posts": 124,
+  "posts_last_30d": 3,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-18 (shown as 4d ago)",
+  "main_topics": [
+   "cold email copywriting & scripts",
+   "cold email offers",
+   "Loom video outreach",
+   "cold email system builds/teardowns",
+   "Claude skills for cold email sequences",
+   "list building (ListKit)"
+  ],
+  "formats": [
+   "long-form (6-25 min)",
+   "teardowns (3-6 min)"
+  ],
+  "depth_note": "Copy-focused real method: script breakdowns, offer frameworks, live system builds for strangers, email teardowns; titles use $ claims but content is concrete copy work.",
+  "engagement_note": "Last ~10 uploads 450-6.2K views, median ~1.3K on 8.92K subs (~15%); Loom strategy videos outperform (4.7K, 11K).",
+  "typical_views": 1300,
+  "gtm_relevant_count_est": 110,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@Cbwritescopy/videos (Latest tab, browser)",
+  "notes": "Cold email copywriter; also on X as @cbwritescopy. Best source in this list for cold email copy/offer patterns.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 4,
+  "activity_score": 3,
+  "engagement_score": 3,
+  "gtm_share": 0.89,
+  "score": 3.76
+ },
+ {
+  "name": "HeyReach",
+  "platform": "youtube",
+  "handle": "@heyreach",
+  "url": "https://www.youtube.com/@heyreach",
+  "type": "vendor",
+  "followers": 4020,
+  "followers_text": "4.02K",
+  "total_posts": 288,
+  "posts_last_30d": 4,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-18 (shown as 4d ago)",
+  "main_topics": [
+   "LinkedIn outreach",
+   "message formulas",
+   "Claude/agents with LinkedIn",
+   "Clay + HeyReach pipelines",
+   "CRM automation"
+  ],
+  "formats": [
+   "long-form (9-39 min)",
+   "shorts"
+  ],
+  "depth_note": "Vendor but the main LinkedIn-outbound channel found: 2,400-message test results, copyable message sets, step-by-step Clay integration, often hosted by practitioners (Tim Yakubson, Nenad Pavlov, Stan Stojanovic).",
+  "engagement_note": "Mostly 0.1K-2.8K views on 4.02K subs (~3-70%); recent four at 107-324.",
+  "typical_views": 600,
+  "gtm_relevant_count_est": 200,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@heyreach/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Collab hosts to note: GTM wiki by Nenad Pavlov, Stan Stojanovic (frontBrick).",
+  "found_by": [
+   "outbound-search"
+  ],
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 3,
+  "gtm_share": 0.69,
+  "score": 3.72
+ },
+ {
+  "name": "Xavier Caffrey GTM",
+  "platform": "youtube",
+  "handle": "@XaviercaffreyGTM",
+  "url": "https://www.youtube.com/@XaviercaffreyGTM",
+  "type": "agency-owner",
+  "followers": 1470,
+  "followers_text": "1.47K",
+  "total_posts": 81,
+  "posts_last_30d": 4,
+  "cadence": "~1/week, after a 5-month gap Apr-Sep 2026",
+  "latest_post_date": "2026-12-22 (shown as 2 min ago)",
+  "main_topics": [
+   "Clay tutorials",
+   "cold email system series for 2027",
+   "Claude Code for agency work",
+   "AI agents (Grok bots) for outbound",
+   "AEO"
+  ],
+  "formats": [
+   "long-form (8-28 min)",
+   "shorts"
+  ],
+  "depth_note": "Runs the agency oneaway.io and shows full setups (Clay beginner course, 7-step cold email system, list building, Apify MCP in Claude Code); topics drift into AEO and video editing.",
+  "engagement_note": "Recent uploads 120-480 views on 1.47K subs (~8-33%); older breakouts 48K (39-min Clay tutorial) and 14K (Claude Code LinkedIn posts).",
+  "typical_views": 280,
+  "gtm_relevant_count_est": 55,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@XaviercaffreyGTM/videos (Latest tab, read in browser)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "New numbered cold email series (Ep 0-3) started ~3 weeks ago.",
+  "found_by": [
+   "outbound-search",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 1470,
+   "posts_last_30d": 4,
+   "typical_views": 250,
+   "gtm_relevant_count_est": 50
+  },
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 3,
+  "gtm_share": 0.68,
+  "score": 3.7
+ },
+ {
+  "name": "Instantly",
+  "handle": "@InstantlyAI",
+  "url": "https://www.youtube.com/@InstantlyAI",
+  "type": "vendor",
+  "followers": 82800,
+  "followers_text": "82.8K",
+  "total_posts": 1600,
+  "posts_last_30d": 8,
+  "cadence": "~2/week",
+  "latest_post_date": "2026-12-21 (shown as 1d ago)",
+  "main_topics": [
+   "cold email campaigns & fixes",
+   "lead scraping with AI agents",
+   "Instantly tutorials",
+   "lead generation advice",
+   "agency growth"
+  ],
+  "formats": [
+   "long-form (21-34 min)",
+   "live campaign teardowns",
+   "shorts"
+  ],
+  "depth_note": "Practical: live campaign teardowns (50,000 cold emails, 0 customers fixed live), AI-agent lead scraping walkthroughs, full tool tutorials; some borrowed-authority content (Hormozi clips).",
+  "engagement_note": "Recent 0.6K-3.4K views on 82.8K subs (~1-4%).",
+  "typical_views": 1800,
+  "gtm_relevant_count_est": 1200,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@instantlyai/videos (browser; filtered snapshot)",
+  "seed": false,
+  "notes": "Handle displays as @InstantlyAI. Good volume of cold-email teardown content.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named",
+   "outbound-search"
+  ],
+  "alt_reading": {
+   "followers": 82800,
+   "posts_last_30d": 8,
+   "typical_views": 3400,
+   "gtm_relevant_count_est": 900
+  },
+  "depth_score": 4,
+  "activity_score": 5,
+  "engagement_score": 1,
+  "gtm_share": 0.75,
+  "score": 3.69
+ },
+ {
+  "name": "Hoani Taylor",
+  "handle": "@HoaniCtaylor",
+  "url": "https://www.youtube.com/@HoaniCtaylor",
+  "type": "agency-owner",
+  "followers": 6560,
+  "followers_text": "6.56K",
+  "total_posts": 224,
+  "posts_last_30d": 4,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-19 (shown as 3d ago)",
+  "main_topics": [
+   "cold email for B2B / agencies",
+   "booking sales calls with cold email",
+   "cold email predictions/what works in 2027",
+   "B2B client acquisition systems"
+  ],
+  "formats": [
+   "long-form (8-18 min)",
+   "podcast tab"
+  ],
+  "depth_note": "Practitioner breakdowns from his own campaigns (1,800 hours of cold emailing, 59 calls in 8 days) with systems-thinking angle; some income-claim titles.",
+  "engagement_note": "Latest 5 uploads 1.1K-2.4K views on 6.56K subs (~17-35%).",
+  "typical_views": 1200,
+  "gtm_relevant_count_est": 150,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "posts_last_30d",
+   "cadence"
+  ],
+  "source": "youtube.com/@HoaniCtaylor/videos (header via screenshot, first 5 videos via snapshot)",
+  "notes": "Brand: Carrots Not Sticks (carrotsnotsticks.com). Only the first 5 videos were read; older ones not checked.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "outbound-search",
+   "search"
+  ],
+  "alt_reading": {
+   "followers": 6560,
+   "posts_last_30d": 4,
+   "typical_views": 1700,
+   "gtm_relevant_count_est": 190
+  },
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 3,
+  "gtm_share": 0.67,
+  "score": 3.69
+ },
+ {
+  "name": "Neeraj Kumar",
+  "handle": "@say2neeraj",
+  "url": "https://www.youtube.com/@say2neeraj",
+  "type": "practitioner",
+  "followers": 217,
+  "followers_text": "217",
+  "total_posts": 8,
+  "posts_last_30d": 0,
+  "cadence": "inactive (last long-form ~8 months ago)",
+  "latest_post_date": "~2026-04 (shown as 8mo ago)",
+  "main_topics": [
+   "Clay outbound",
+   "GTM system building",
+   "lead scraping (PhantomBuster, Instant Data Scraper)"
+  ],
+  "formats": [
+   "long-form masterclass (1h17)",
+   "short tutorials",
+   "shorts"
+  ],
+  "depth_note": "Small but hands-on: 77-min step-by-step Clay outbound masterclass plus scraping tutorials.",
+  "engagement_note": "0.3K-2.4K views on 217 subs (masterclass 2.4K = 11x subs).",
+  "typical_views": 800,
+  "gtm_relevant_count_est": 8,
+  "estimate_fields": [
+   "typical_views"
+  ],
+  "source": "youtube.com/@say2neeraj/videos (browser)",
+  "seed": false,
+  "notes": "Channel titled 'Neeraj Kumar | GTM Engineer'. Only 5 long-form videos; worth mining the Clay masterclass only.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 4,
+  "activity_score": 0,
+  "engagement_score": 5,
+  "gtm_share": 1,
+  "score": 3.6
+ },
+ {
+  "name": "Nick Abraham",
+  "handle": "@nickabraham12",
+  "url": "https://www.youtube.com/@nickabraham12",
+  "type": "agency-owner",
+  "followers": 4760,
+  "followers_text": "4.76K",
+  "total_posts": 92,
+  "posts_last_30d": 0,
+  "cadence": "was ~1/week until mid-2026; inactive ~5 months",
+  "latest_post_date": "~2026-07 (shown as 5mo ago)",
+  "main_topics": [
+   "cold email offers & reply rates",
+   "deliverability / inbox placement",
+   "outbound channel comparison",
+   "job-signal outbound",
+   "Claude Code for cold email agencies",
+   "LinkedIn InMail & scraping",
+   "visitor identification"
+  ],
+  "formats": [
+   "long-form (6-25 min)",
+   "older podcast interviews (~1h)"
+  ],
+  "depth_note": "Real method from an agency running 1,000+ B2B clients (send-volume math, offer framework, 4-campaign structure, signal plays); short, dense tactical videos.",
+  "engagement_note": "Recent uploads 330-3.3K views, median ~700 on 4.76K subs (~15%).",
+  "typical_views": 700,
+  "gtm_relevant_count_est": 85,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "latest_post_date"
+  ],
+  "source": "youtube.com/@nickabraham12/videos (Latest tab, browser)",
+  "notes": "QUIET: no uploads in last ~5 months. Founder of Leadgen.io (formerly Leadbird). Still a strong archive for transcript mining; appears as guest on Alex Zartarian's podcast (Nov 2026).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 5,
+  "activity_score": 0,
+  "engagement_score": 3,
+  "gtm_share": 0.92,
+  "score": 3.6
+ },
+ {
+  "name": "Richard Illingworth",
+  "handle": "@RichardCIllingworth",
+  "url": "https://www.youtube.com/@RichardCIllingworth",
+  "type": "vendor",
+  "followers": 233,
+  "followers_text": "233",
+  "total_posts": 14,
+  "posts_last_30d": 0,
+  "cadence": "was ~2-4/month; inactive ~5 months",
+  "latest_post_date": "~2026-07 (shown as 5mo ago)",
+  "main_topics": [
+   "cold email infrastructure at scale (250K inboxes)",
+   "deliverability",
+   "Claude Code / Claude Cowork for cold email leads and copy",
+   "sending volume without spam"
+  ],
+  "formats": [
+   "long-form (7-16 min)"
+  ],
+  "depth_note": "Infrastructure-specialist method (co-founder of Premium Inboxes): inbox setup, volume rules, deliverability; plus Claude Code lead workflows.",
+  "engagement_note": "Uploads 180-23K views, median ~10K on 233 subs (40x subs) - videos travel via search/recommendation, not subscribers.",
+  "typical_views": 10000,
+  "gtm_relevant_count_est": 14,
+  "estimate_fields": [
+   "typical_views",
+   "latest_post_date"
+  ],
+  "source": "youtube.com/@RichardCIllingworth/videos (browser)",
+  "notes": "QUIET (no uploads ~5 months). Tiny 14-video archive with huge views/subs ratio - good outlier sample for hook/title analysis. Also guest on Alex Zartarian's podcast.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 4,
+  "activity_score": 0,
+  "engagement_score": 5,
+  "gtm_share": 1,
+  "score": 3.6
+ },
+ {
+  "name": "GTMENA (by iskala LLC)",
+  "handle": "@gtmena.by.iskalallc",
+  "url": "https://www.youtube.com/@gtmena.by.iskalallc",
+  "type": "media/podcast",
+  "followers": 38,
+  "followers_text": "38",
+  "total_posts": 132,
+  "posts_last_30d": 1,
+  "cadence": "occasional long webinars; mostly shorts",
+  "latest_post_date": "2026-12-21 (shown as 1d ago)",
+  "main_topics": [
+   "Clay outbound engine (Arabic/English)",
+   "GTM community MENA"
+  ],
+  "formats": [
+   "long webinars (1h40)",
+   "shorts"
+  ],
+  "depth_note": "One long Clay outbound-engine webinar on the Videos tab (Arabic/English); rest are shorts.",
+  "engagement_note": "118 views on latest webinar; 38 subs.",
+  "typical_views": 120,
+  "gtm_relevant_count_est": 130,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@gtmena.by.iskalallc/videos (browser)",
+  "seed": false,
+  "notes": "'1st Go-To-Market Community in the MENA'. Language mix may limit transcript use.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 2,
+  "engagement_score": 5,
+  "gtm_share": 0.98,
+  "score": 3.58
+ },
+ {
+  "name": "Exit Five",
+  "handle": "@exitfivemedia",
+  "url": "https://www.youtube.com/@exitfivemedia",
+  "type": "media/podcast",
+  "followers": 2980,
+  "followers_text": "2.98K",
+  "total_posts": 589,
+  "posts_last_30d": 25,
+  "cadence": "~daily",
+  "latest_post_date": "2026-12-21 (shown as 15h ago)",
+  "main_topics": [
+   "B2B marketing strategy",
+   "pricing & product pages, landing pages",
+   "AI for pipeline (intent, buying groups, lead scoring)",
+   "ABM + AI for outbound",
+   "attribution / incrementality",
+   "B2B content, SEO, video, events"
+  ],
+  "formats": [
+   "podcast/interviews (20-58 min)",
+   "shorts"
+  ],
+  "depth_note": "Practitioner interviews with B2B CMOs/VPs (Emily Kramer, Rob Sobers, ElevenLabs growth); solid frameworks on positioning, pricing pages and pipeline, but marketing-side rather than outbound/GTM engineering.",
+  "engagement_note": "Last ~10 uploads 35-250 views, median ~165 on 2.98K subs (~5%); outlier 61K (Seth Godin).",
+  "typical_views": 165,
+  "gtm_relevant_count_est": 300,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "posts_last_30d"
+  ],
+  "source": "youtube.com/@exitfivemedia/videos (Latest tab, browser)",
+  "notes": "Dave Gerhardt's B2B marketing community/podcast. Second channel @ExitFiveCommunity (2.57K, not read). Use for the positioning/product-marketing slice of the idea bank; filter heavily (paid ads/events episodes are off-scope).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 4,
+  "activity_score": 5,
+  "engagement_score": 2,
+  "gtm_share": 0.51,
+  "score": 3.54
+ },
+ {
+  "name": "Josh Dueck (JKD Agency)",
+  "platform": "youtube",
+  "handle": "@JoshDueckBiz",
+  "url": "https://www.youtube.com/@JoshDueckBiz",
+  "type": "agency-owner",
+  "followers": 3700,
+  "followers_text": "3.7K",
+  "total_posts": 434,
+  "posts_last_30d": 8,
+  "cadence": "~2/week",
+  "latest_post_date": "2026-12-21 (shown as 1d ago)",
+  "main_topics": [
+   "cold email offers",
+   "enterprise outbound",
+   "LinkedIn outreach",
+   "AI outbound funnel",
+   "agency scaling"
+  ],
+  "formats": [
+   "long-form (15-35 min)",
+   "full courses (4-6h)",
+   "podcast/interviews",
+   "vlogs",
+   "shorts"
+  ],
+  "depth_note": "Mixed: useful offer interview with Eric Nowoslawski, 5h47 cold email course, Hormozi strategy critique; about a third is founder vlog and income content.",
+  "engagement_note": "Recent uploads 0.3K-5.7K views on 3.7K subs (~10-150%); best recent 9.4K (offers, with Eric Nowoslawski).",
+  "typical_views": 1000,
+  "gtm_relevant_count_est": 250,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@JoshDueckBiz/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "",
+  "found_by": [
+   "outbound-search"
+  ],
+  "depth_score": 3,
+  "activity_score": 5,
+  "engagement_score": 4,
+  "gtm_share": 0.58,
+  "score": 3.52
+ },
+ {
+  "name": "Lead Gen Jay",
+  "handle": "@leadgenjay",
+  "url": "https://www.youtube.com/@leadgenjay",
+  "type": "agency-owner",
+  "followers": 92600,
+  "followers_text": "92.6K",
+  "total_posts": 1000,
+  "posts_last_30d": 7,
+  "cadence": "~1-2/week",
+  "latest_post_date": "2026-12-21 (shown as 1d ago)",
+  "main_topics": [
+   "cold email deliverability",
+   "cold email tech stack",
+   "Instantly tutorials",
+   "Apollo alternatives / lead lists",
+   "Claude Code for lead gen & agency ops",
+   "cold email agency model",
+   "AI agents"
+  ],
+  "formats": [
+   "long-form (15-47 min)",
+   "shorts"
+  ],
+  "depth_note": "Real method on cold email infrastructure (deliverability tests, Google ban wave breakdown, full Instantly buildout, tech stack comparisons); mixed with off-topic AI/tool clickbait (Grok bot, uncensored LLM, GoHighLevel).",
+  "engagement_note": "Last ~10 uploads 1.7K-16K views, median ~5.5K on 92.6K subs (~6%); outliers 45K (Apollo alternative), 34K (Grok).",
+  "typical_views": 5500,
+  "gtm_relevant_count_est": 600,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence",
+   "total_posts (shown as 1K)"
+  ],
+  "source": "youtube.com/@leadgenjay/videos (Latest tab, browser)",
+  "notes": "Jay Feldman; runs a free Skool lead-gen community; strong on cold email infra news (Dec 2026 Google mailbox bans). Roughly 60% of uploads GTM-relevant.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "outbound-search",
+   "search"
+  ],
+  "alt_reading": {
+   "followers": 92600,
+   "posts_last_30d": 5,
+   "typical_views": 6000,
+   "gtm_relevant_count_est": 600
+  },
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 2,
+  "gtm_share": 0.6,
+  "score": 3.45
+ },
+ {
+  "name": "Smartlead",
+  "handle": "@smartleadai",
+  "url": "https://www.youtube.com/@smartleadai",
+  "type": "vendor",
+  "followers": 34800,
+  "followers_text": "34.8K",
+  "total_posts": 630,
+  "posts_last_30d": 6,
+  "cadence": "~1.5/week (tutorials + 'Cold To Close' podcast S2)",
+  "latest_post_date": "2026-12-16 (shown as 6d ago)",
+  "main_topics": [
+   "cold email strategy & deliverability",
+   "Claude / Claude Code for cold email and lead gen",
+   "email infrastructure",
+   "GTM engineering (podcast guests)",
+   "agency operations"
+  ],
+  "formats": [
+   "long-form tutorials (9-18 min)",
+   "podcast 'Cold To Close' (13-20 min cuts)",
+   "full courses (2h21 cold email copywriting course with Tim Yakubson)",
+   "shorts",
+   "live"
+  ],
+  "depth_note": "Mixed: practical tutorials with volume numbers (20K emails with Claude Code, 1M emails in 90 days, 100K setup) plus practitioner podcast (Kellen Casebeer, Wesley Hoang, Matt Lucero, Jatin Gupta); some generic '2027 rules' videos.",
+  "engagement_note": "Last 10 uploads 260-1.1K views on 34.8K subs (~1-3%); GTM engineering episode 3.2K. Low views vs subs (older audience).",
+  "typical_views": 420,
+  "gtm_relevant_count_est": 450,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@smartleadai/videos (browser)",
+  "seed": false,
+  "notes": "@smartlead (second handle) not checked separately. Hosts Tim Yakubson's 2h21 cold email copywriting course.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named",
+   "outbound-search"
+  ],
+  "alt_reading": {
+   "followers": 34800,
+   "posts_last_30d": 6,
+   "typical_views": 480,
+   "gtm_relevant_count_est": 450
+  },
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 1,
+  "gtm_share": 0.71,
+  "score": 3.44
+ },
+ {
+  "name": "SCULPT by Clay",
+  "platform": "youtube",
+  "handle": "@SCULPTbyClay",
+  "url": "https://www.youtube.com/@SCULPTbyClay",
+  "type": "vendor",
+  "followers": 869,
+  "followers_text": "869",
+  "total_posts": 17,
+  "posts_last_30d": 0,
+  "cadence": "event based: batches after conferences",
+  "latest_post_date": "shown as 2mo ago (relative)",
+  "main_topics": [
+   "how OpenAI, Anthropic, Cursor, Canva, Vanta run GTM",
+   "signals",
+   "AI in revenue teams",
+   "Clay keynotes"
+  ],
+  "formats": [
+   "conference talks (15-42 min)"
+  ],
+  "depth_note": "Real operator case studies from named companies; no beginner how-to, but strong foundation and proof material.",
+  "engagement_note": "Talks 77-2.3K views on 869 subs (typically ~40-130%).",
+  "typical_views": 410,
+  "gtm_relevant_count_est": 16,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@SCULPTbyClay/videos (Latest tab, read in browser)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Not an active uploader, but only 17 videos and nearly all useful, so pull once in full.",
+  "found_by": [
+   "tools-search"
+  ],
+  "depth_score": 4,
+  "activity_score": 0,
+  "engagement_score": 4,
+  "gtm_share": 0.94,
+  "score": 3.38
+ },
+ {
+  "name": "RevOps Co-op",
+  "handle": "@revopscoop",
+  "url": "https://www.youtube.com/@revopscoop",
+  "type": "media/podcast",
+  "followers": 1070,
+  "followers_text": "1.07K",
+  "total_posts": 407,
+  "posts_last_30d": 4,
+  "cadence": null,
+  "latest_post_date": "3 days ago (relative, read 2026-12-22)",
+  "main_topics": [
+   "RevOps",
+   "forecasting",
+   "CRM / Salesforce",
+   "GTM planning"
+  ],
+  "formats": [
+   "podcast",
+   "webinars"
+  ],
+  "depth_note": "RevOpsAF podcast and webinars with RevOps leaders (forecasting, CRM, strategy to execution); practitioner talk, no screen builds.",
+  "engagement_note": "last ~11 uploads 21-152 views on 1.07K subs (~5%)",
+  "typical_views": 55,
+  "gtm_relevant_count_est": 350,
+  "estimate_fields": [
+   "gtm_relevant_count_est",
+   "typical_views"
+  ],
+  "source": "youtube.com/@revopscoop/videos (browser, main session)",
+  "notes": "UNVERIFIED LEAD. RevOps practitioner community. Also seen: RevOps with HubSpot (@revopswithhubspot458, 1.52K) - official HubSpot RevOps community recordings.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 3,
+  "activity_score": 4,
+  "engagement_score": 2,
+  "gtm_share": 0.86,
+  "score": 3.37
+ },
+ {
+  "name": "30 Minutes to President's Club",
+  "handle": "@30MPC",
+  "url": "https://www.youtube.com/@30MPC",
+  "type": "media/podcast",
+  "followers": 24400,
+  "followers_text": "24.4K",
+  "total_posts": 1000,
+  "posts_last_30d": 7,
+  "cadence": "~2/week",
+  "latest_post_date": "2026-12-18 (shown as 4d ago)",
+  "main_topics": [
+   "sales training",
+   "cold calling talk tracks",
+   "SDR leadership & outbound playbooks",
+   "closing/discovery",
+   "sales enablement"
+  ],
+  "formats": [
+   "podcast episodes (15-30 min cuts)",
+   "live cold calls/roleplays",
+   "shorts",
+   "live"
+  ],
+  "depth_note": "Tactical sales methods (word-for-word talk tracks, SDR team playbooks from $300M companies, closing frameworks); more sales than GTM engineering.",
+  "engagement_note": "Recent uploads 0.7K-1.7K views on 24.4K subs (~3-7%).",
+  "typical_views": 1000,
+  "gtm_relevant_count_est": 600,
+  "estimate_fields": [
+   "posts_last_30d",
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@30MPC/videos (browser; page loaded partially, 6 upload dates read: 4d, 6d, 11d, 13d, 2w, 3w)",
+  "seed": false,
+  "notes": "Hosted by Armand Farrokh & Nick Cegelski. Good for outbound/cold-call mining, less for Clay/AI tooling.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named",
+   "outbound-search"
+  ],
+  "alt_reading": {
+   "followers": 24400,
+   "posts_last_30d": 6,
+   "typical_views": 1900,
+   "gtm_relevant_count_est": 450
+  },
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 1,
+  "gtm_share": 0.6,
+  "score": 3.3
+ },
+ {
+  "name": "Maja Voje (GTM Strategist)",
+  "handle": "@gtmstrategist",
+  "url": "https://www.youtube.com/@gtmstrategist",
+  "type": "educator",
+  "followers": 1000,
+  "followers_text": "1K",
+  "total_posts": 72,
+  "posts_last_30d": 1,
+  "cadence": "~1/month (irregular)",
+  "latest_post_date": "~2026-12-01 (shown as 3w ago)",
+  "main_topics": [
+   "GTM strategy",
+   "LinkedIn-led growth",
+   "GTM tool walkthroughs (Attio, Clay, ZoomInfo, Swan, Hunter)",
+   "RevOps with AI agents",
+   "partnerships",
+   "cold email (guest Jordan Crawford)"
+  ],
+  "formats": [
+   "long-form hands-on sessions (40-55 min)",
+   "short tool demos (3-10 min)",
+   "podcast",
+   "shorts"
+  ],
+  "depth_note": "Mix of 'Hands On' workshops with guests (RevOps agent workflows, cold email with Jordan Crawford) and short sponsored-style tool demos; the strategy depth lives in her newsletter/book rather than YouTube.",
+  "engagement_note": "Typical 100-600 views on 1K subs; one outlier 272K (Swan AI agent, likely promoted); Hands On sessions 0.5-1.6K.",
+  "typical_views": 350,
+  "gtm_relevant_count_est": 60,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@gtmstrategist/videos (browser)",
+  "seed": true,
+  "notes": "Has Podcasts tab (GTM Strategist Podcast). Her main depth is in gtmstrategist.com newsletter (38K+ readers) and the GTM Checklist Notion; YouTube is secondary.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 2,
+  "engagement_score": 4,
+  "gtm_share": 0.83,
+  "score": 3.24
+ },
+ {
+  "name": "Topline (podcast)",
+  "handle": "@TOPLINE-Media",
+  "url": "https://www.youtube.com/@TOPLINE-Media",
+  "type": "media/podcast",
+  "followers": 1280,
+  "followers_text": "1.28K",
+  "total_posts": null,
+  "posts_last_30d": 4,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-20 (shown as 2d ago)",
+  "main_topics": [
+   "GTM operators scaling in the AI era",
+   "sales AI & context (ZoomInfo CEO)",
+   "revenue leadership"
+  ],
+  "formats": [
+   "podcast episodes (~1h)"
+  ],
+  "depth_note": "Operator/executive interviews co-produced with Pavilion; strategic GTM takes (has featured Jordan Crawford as 'the #1 GTM engineer').",
+  "engagement_note": "Recent 525-693 views on 1.28K subs (~40-55%).",
+  "typical_views": 600,
+  "gtm_relevant_count_est": 150,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@TOPLINE-Media/videos (browser; filtered snapshot) + channel search",
+  "seed": false,
+  "notes": "Episodes credited 'TOPLINE and Pavilion'. Total video count not read.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 4,
+  "engagement_score": 4,
+  "gtm_share": null,
+  "score": 3.23
+ },
+ {
+  "name": "Salesforge",
+  "handle": "@salesforge",
+  "url": "https://www.youtube.com/@salesforge",
+  "type": "vendor",
+  "followers": 4300,
+  "followers_text": "4.3K",
+  "total_posts": 1000,
+  "posts_last_30d": 13,
+  "cadence": "~3/week",
+  "latest_post_date": "2026-12-18 (shown as 4d ago)",
+  "main_topics": [
+   "cold outreach fundamentals",
+   "cold email at scale / deliverability",
+   "tool rankings (cold email tools, AI SDRs, LinkedIn automation, alternatives)",
+   "Claude Code skills for cold outreach",
+   "lead scraping",
+   "SDR vs GTM engineer"
+  ],
+  "formats": [
+   "short tutorials & rankings (3-8 min)",
+   "long-form guides (20-40 min)"
+  ],
+  "depth_note": "High-volume vendor content: many SEO-style 'alternatives ranked' videos (shallow) plus some useful long guides (1M emails without spam, 6 Claude Code skills for outreach).",
+  "engagement_note": "Last ~10 uploads 56-700 views, median ~75 on 4.3K subs (~2%) - weak; outliers ~900 (Muse AI).",
+  "typical_views": 80,
+  "gtm_relevant_count_est": 700,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "posts_last_30d",
+   "total_posts (shown as 1K)"
+  ],
+  "source": "youtube.com/@salesforge/videos (Latest tab, browser)",
+  "notes": "Vendor (salesforge.ai). Mine selectively: only the long guides; skip the 'alternatives ranked' series. Collabs with Hlib Storchak.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 3,
+  "activity_score": 5,
+  "engagement_score": 1,
+  "gtm_share": 0.7,
+  "score": 3.23
+ },
+ {
+  "name": "Glencoco",
+  "platform": "youtube",
+  "handle": "@goglencoco",
+  "url": "https://www.youtube.com/@goglencoco",
+  "type": "vendor",
+  "followers": 34900,
+  "followers_text": "34.9K",
+  "total_posts": 304,
+  "posts_last_30d": 1,
+  "cadence": "~1-2/month",
+  "latest_post_date": "~2026-11-24 (shown as 4w ago)",
+  "main_topics": [
+   "live cold calling",
+   "cold call scripts and openers",
+   "cold calling course",
+   "AI for cold calling"
+  ],
+  "formats": [
+   "long-form (6-60 min)",
+   "live call sessions (2-5h)",
+   "shorts",
+   "live"
+  ],
+  "depth_note": "Shows actual live calls on camera plus openers tested (185 openers) and a full course; income-challenge framing.",
+  "engagement_note": "Recent uploads 5.7K-38K views on 34.9K subs (~16-110%); older hits 125K-498K.",
+  "typical_views": 15000,
+  "gtm_relevant_count_est": 150,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@goglencoco/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Company sells outsourced cold calling. Best emotional/story format in the slice; slow cadence.",
+  "found_by": [
+   "outbound-search"
+  ],
+  "depth_score": 4,
+  "activity_score": 2,
+  "engagement_score": 4,
+  "gtm_share": 0.49,
+  "score": 3.22
+ },
+ {
+  "name": "Chris Bussing",
+  "platform": "youtube",
+  "handle": "@chris.bussing",
+  "url": "https://www.youtube.com/@chris.bussing",
+  "type": "practitioner",
+  "followers": 8450,
+  "followers_text": "8.45K",
+  "total_posts": 1700,
+  "posts_last_30d": 10,
+  "cadence": "~2/week",
+  "latest_post_date": "2026-12-21 (shown as 18h ago)",
+  "main_topics": [
+   "live cold calls",
+   "cold call scripts and objections",
+   "cold email copy",
+   "AI in sales",
+   "sales leadership interviews"
+  ],
+  "formats": [
+   "long-form (10-57 min)",
+   "live calls",
+   "podcast",
+   "shorts"
+  ],
+  "depth_note": "Real cold calls shown live, including failed ones, with line-by-line breakdowns by a former Google seller; interviews with sales leaders vary in relevance.",
+  "engagement_note": "Mostly 0.1K-1.4K views on 8.45K subs (~1-17%); best recent 3.1K-3.2K.",
+  "typical_views": 450,
+  "gtm_relevant_count_est": 400,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@chris.bussing/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Total shown as 1.7K, which likely includes many shorts.",
+  "found_by": [
+   "outbound-search"
+  ],
+  "depth_score": 4,
+  "activity_score": 5,
+  "engagement_score": 2,
+  "gtm_share": 0.24,
+  "score": 3.19
+ },
+ {
+  "name": "Michael Gardiner - B2B Strategies",
+  "platform": "youtube",
+  "handle": "@MichaelGardinerB2B",
+  "url": "https://www.youtube.com/@MichaelGardinerB2B",
+  "type": "agency-owner",
+  "followers": 5650,
+  "followers_text": "5.65K",
+  "total_posts": 213,
+  "posts_last_30d": 3,
+  "cadence": "~2-3/month",
+  "latest_post_date": "~2026-12-08 (shown as 2w ago)",
+  "main_topics": [
+   "sending tool tutorials (Plusvibe, Smartlead, Leadsforge)",
+   "Clay for lead gen",
+   "direct mail outreach",
+   "agency offers",
+   "GTM engineer career"
+  ],
+  "formats": [
+   "long-form (10-40 min)",
+   "interviews",
+   "shorts"
+  ],
+  "depth_note": "Practical tool walkthroughs and rare topics such as direct mail for meetings; some side-hustle titles and sponsored tool videos.",
+  "engagement_note": "Recent uploads 0.15K-1.3K views on 5.65K subs (~3-23%), low for the size.",
+  "typical_views": 430,
+  "gtm_relevant_count_est": 180,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@MichaelGardinerB2B/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Overlaps with the tool-tutorial slice.",
+  "found_by": [
+   "outbound-search"
+  ],
+  "depth_score": 3,
+  "activity_score": 3,
+  "engagement_score": 2,
+  "gtm_share": 0.85,
+  "score": 3.16
+ },
+ {
+  "name": "Wiza",
+  "platform": "youtube",
+  "handle": "@wizacom",
+  "url": "https://www.youtube.com/@wizacom",
+  "type": "vendor",
+  "followers": 3710,
+  "followers_text": "3.71K",
+  "total_posts": 121,
+  "posts_last_30d": 3,
+  "cadence": "~2-4/month",
+  "latest_post_date": "2026-12-11 (shown as 11d ago)",
+  "main_topics": [
+   "data enrichment tools compared",
+   "Apollo / ZoomInfo / Clay alternatives",
+   "Claude for outreach",
+   "buying signals",
+   "HubSpot basics"
+  ],
+  "formats": [
+   "long-form (5-14 min)",
+   "shorts"
+  ],
+  "depth_note": "Vendor explainers and comparison videos made for search; useful for tool landscape and definitions (waterfall, intent, enrichment API), light on original method and biased to Wiza.",
+  "engagement_note": "Recent uploads 80-430 views on 3.71K subs (~2-12%); better ones 1.8K-4.3K. One 140K launch clip looks promoted.",
+  "typical_views": 285,
+  "gtm_relevant_count_est": 100,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@wizacom/videos (Latest tab, read in browser)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Low priority for transcripts.",
+  "found_by": [
+   "search",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": null,
+   "posts_last_30d": null,
+   "typical_views": null,
+   "gtm_relevant_count_est": null
+  },
+  "depth_score": 3,
+  "activity_score": 3,
+  "engagement_score": 2,
+  "gtm_share": 0.83,
+  "score": 3.13
+ },
+ {
+  "name": "GTM With Deepika (Deepika K)",
+  "platform": "youtube",
+  "handle": "@GTMwithDeepika",
+  "url": "https://www.youtube.com/@GTMwithDeepika",
+  "type": "educator",
+  "followers": 456,
+  "followers_text": "456",
+  "total_posts": 152,
+  "posts_last_30d": 4,
+  "cadence": "~1/week",
+  "latest_post_date": "6 days ago (relative, read 2026-12-22)",
+  "main_topics": [
+   "GTM engineer career Q&A",
+   "GTM roadmap from scratch",
+   "GTM jobs and clients"
+  ],
+  "formats": [
+   "long-form",
+   "shorts"
+  ],
+  "depth_note": "Beginner GTM-engineer career and roadmap videos (Q&A, 18-min roadmap); useful for audience questions, light on method.",
+  "engagement_note": "views not read",
+  "typical_views": null,
+  "gtm_relevant_count_est": 100,
+  "estimate_fields": [
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@GTMwithDeepika/videos (browser, main session)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "India-based beginner audience: same audience Rahul could serve.",
+  "found_by": [
+   "lead-check"
+  ],
+  "depth_score": 3,
+  "activity_score": 4,
+  "engagement_score": null,
+  "gtm_share": 0.66,
+  "score": 3.12
+ },
+ {
+  "name": "Clay (official)",
+  "handle": "@GrowWithClay",
+  "url": "https://www.youtube.com/@GrowWithClay",
+  "type": "vendor",
+  "followers": 17700,
+  "followers_text": "17.7K",
+  "total_posts": 10,
+  "posts_last_30d": 1,
+  "cadence": "rare (~1 per quarter on Videos tab)",
+  "latest_post_date": "2026-12-16 (shown as 6d ago)",
+  "main_topics": [
+   "Clay product",
+   "cold email at scale",
+   "customer sales playbooks (Figma)",
+   "company news"
+  ],
+  "formats": [
+   "short promos/explainers",
+   "occasional long-form (21 min)",
+   "live",
+   "playlists"
+  ],
+  "depth_note": "Main channel is thin (10 visible videos); one deep outlier 'I sent 10,000,000 cold emails and learned this' (207K views); Clay's deep education lives in Clay University / community, not this channel.",
+  "engagement_note": "Recent upload 313 views on 17.7K subs; legacy hits 64K-207K.",
+  "typical_views": 300,
+  "gtm_relevant_count_est": 10,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@GrowWithClay/videos (browser)",
+  "seed": false,
+  "notes": "Also found @SCULPTbyClay (869 subs, Clay-related). Live and Playlists tabs not counted; check Clay University separately for tutorial depth.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named",
+   "tools-search"
+  ],
+  "alt_reading": {
+   "followers": 17700,
+   "posts_last_30d": 1,
+   "typical_views": 2000,
+   "gtm_relevant_count_est": 15
+  },
+  "depth_score": 3,
+  "activity_score": 2,
+  "engagement_score": 1,
+  "gtm_share": 1,
+  "score": 3.0
+ },
+ {
+  "name": "Connor Murray (Higher Levels)",
+  "platform": "youtube",
+  "handle": "@Connor-Murray",
+  "url": "https://www.youtube.com/@Connor-Murray",
+  "type": "practitioner",
+  "followers": 27200,
+  "followers_text": "27.2K",
+  "total_posts": 599,
+  "posts_last_30d": 5,
+  "cadence": "~1-2/week",
+  "latest_post_date": "2026-12-17 (shown as 5d ago)",
+  "main_topics": [
+   "cold calling scripts",
+   "SDR/AE career",
+   "discovery calls",
+   "cold email system",
+   "social selling"
+  ],
+  "formats": [
+   "long-form (10-50 min)",
+   "shorts"
+  ],
+  "depth_note": "Structured how-tos from an enterprise software seller (cold call step-by-step, scripts, discovery openings); roughly half is tech-sales career and interviews.",
+  "engagement_note": "Recent uploads 1.3K-7.9K views on 27.2K subs (~5-30%); outlier 15K.",
+  "typical_views": 3800,
+  "gtm_relevant_count_est": 250,
+  "estimate_fields": [
+   "posts_last_30d",
+   "cadence",
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@Connor-Murray/videos (Latest tab, read in browser). Depth judged from titles, lengths and channel text; no videos watched.",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Second channel @techsales-higherlevels (Tech Sales With Higher Levels, 49.3K subs) seen in search, not opened.",
+  "found_by": [
+   "outbound-search"
+  ],
+  "depth_score": 3,
+  "activity_score": 4,
+  "engagement_score": 3,
+  "gtm_share": 0.42,
+  "score": 2.97
+ },
+ {
+  "name": "Jason Bay (Outbound Squad)",
+  "handle": "@jasondbay",
+  "url": "https://www.youtube.com/@jasondbay",
+  "type": "educator",
+  "followers": 5560,
+  "followers_text": "5.56K",
+  "total_posts": null,
+  "posts_last_30d": 5,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-21 (shown as 21h ago)",
+  "main_topics": [
+   "outbound prospecting",
+   "SDR/AE pipeline self-sourcing",
+   "SDR vs AI automation",
+   "sales development leadership"
+  ],
+  "formats": [
+   "podcast interviews (~1h)",
+   "short takes (5-6 min)"
+  ],
+  "depth_note": "Practitioner interviews with sales-development leaders (Amex GBT, Brian LaManna) and short opinion takes; solid outbound/SDR tactics, little GTM tooling.",
+  "engagement_note": "Recent 49-772 views on 5.56K subs (~1-14%).",
+  "typical_views": 400,
+  "gtm_relevant_count_est": 200,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@jasondbay/videos (browser) + channel search",
+  "seed": false,
+  "notes": "@outboundsquad exists but is empty (5 subs); real channel is @jasondbay. Total video count not read.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 4,
+  "engagement_score": 2,
+  "gtm_share": null,
+  "score": 2.92
+ },
+ {
+  "name": "Unify",
+  "handle": "@Unifygtm",
+  "url": "https://www.youtube.com/@Unifygtm",
+  "type": "vendor",
+  "followers": 483,
+  "followers_text": "483",
+  "total_posts": 193,
+  "posts_last_30d": 0,
+  "cadence": "sparse (last long-form ~2 months ago)",
+  "latest_post_date": "~2026-10 (shown as 2mo ago)",
+  "main_topics": [
+   "cold email deliverability",
+   "signal-based outbound",
+   "Unify product"
+  ],
+  "formats": [
+   "webinar recordings (~30 min)",
+   "short clips"
+  ],
+  "depth_note": "Occasional practitioner webinars (e.g., deliverability infrastructure) with real substance; mostly low-volume.",
+  "engagement_note": "Recent 110-564 views on 483 subs.",
+  "typical_views": 250,
+  "gtm_relevant_count_est": 150,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@unifygtm/videos (browser; filtered snapshot)",
+  "seed": false,
+  "notes": "Founder Austin Hughes also appears on focal podcast.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 0,
+  "engagement_score": 5,
+  "gtm_share": 0.78,
+  "score": 2.92
+ },
+ {
+  "name": "Cody Schneider",
+  "platform": "youtube",
+  "handle": "@codyschneiderx",
+  "url": "https://www.youtube.com/@codyschneiderx",
+  "type": "practitioner",
+  "followers": 32400,
+  "followers_text": "32.4K",
+  "total_posts": 488,
+  "posts_last_30d": 6,
+  "cadence": "~2/week in Dec 2026, uneven before (gap Apr-Aug)",
+  "latest_post_date": "2026-12-21 (shown as 15h ago)",
+  "main_topics": [
+   "Claude Code for marketing",
+   "AI agents for ads (Meta, Google, LinkedIn)",
+   "GTM engineering with Claude Code",
+   "LinkedIn lead gen",
+   "sales and marketing ops in code"
+  ],
+  "formats": [
+   "long-form (8-30 min)",
+   "live classes (~1 h)",
+   "interviews",
+   "shorts"
+  ],
+  "depth_note": "Hands-on builder (runs graphed.com) who screen-shares full builds; strong on inbound, ads and marketing engineering, less on outbound. Promotes his own product.",
+  "engagement_note": "Recent uploads 1.9K-7.3K views on 32.4K subs (~6-22%); breakouts 32K (GTM engineering crash course) and 27K (marketing engineering).",
+  "typical_views": 2900,
+  "gtm_relevant_count_est": 60,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@codyschneiderx/videos (Latest tab, read in browser)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Covers the paid/inbound side that most GTM engineering channels skip. Older videos are general business ideas, so filter by title.",
+  "found_by": [
+   "tools-search"
+  ],
+  "depth_score": 4,
+  "activity_score": 4,
+  "engagement_score": 2,
+  "gtm_share": 0.12,
+  "score": 2.85
+ },
+ {
+  "name": "Common Room (by Zoom)",
+  "handle": "@CommonRoomHQ",
+  "url": "https://www.youtube.com/@CommonRoomHQ",
+  "type": "vendor",
+  "followers": 1010,
+  "followers_text": "1.01K",
+  "total_posts": 213,
+  "posts_last_30d": 1,
+  "cadence": "~1/month or less",
+  "latest_post_date": "~2026-11-24 (shown as 4w ago)",
+  "main_topics": [
+   "signal-based selling",
+   "revenue workflows on unified context",
+   "Common Room product"
+  ],
+  "formats": [
+   "webinars (~19 min cuts)",
+   "product videos"
+  ],
+  "depth_note": "Vendor webinars on signals and revenue workflows; conceptual with product framing.",
+  "engagement_note": "Latest 32 views on 1.01K subs; very low reach.",
+  "typical_views": 100,
+  "gtm_relevant_count_est": 150,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@commonroomhq/videos (browser; filtered snapshot)",
+  "seed": false,
+  "notes": "@commonroom is 404; channel now titled 'Common Room by Zoom'. Low priority.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 2,
+  "engagement_score": 2,
+  "gtm_share": 0.7,
+  "score": 2.78
+ },
+ {
+  "name": "GTMnow (GTMfund podcast)",
+  "handle": "@GTM_now",
+  "url": "https://www.youtube.com/@GTM_now",
+  "type": "media/podcast",
+  "followers": 18600,
+  "followers_text": "18.6K",
+  "total_posts": 1700,
+  "posts_last_30d": 2,
+  "cadence": "~2-3/month recently",
+  "latest_post_date": "2026-12-10 (shown as 12d ago)",
+  "main_topics": [
+   "scaling GTM at fast-growing startups",
+   "CRO/CMO playbooks",
+   "AI-native companies",
+   "enterprise sales",
+   "VC perspective"
+  ],
+  "formats": [
+   "podcast interviews (13-67 min)",
+   "shorts",
+   "live"
+  ],
+  "depth_note": "Executive interviews (CROs/CMOs at Sierra, Legora, Deel, Samsara) with strategy-level GTM lessons and some numbers; little hands-on GTM engineering.",
+  "engagement_note": "Recent 0.3K-5.7K views on 18.6K subs (~2-15%); outliers 9.5K-28K.",
+  "typical_views": 1100,
+  "gtm_relevant_count_est": 900,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@GTM_now/videos (browser) + channel search",
+  "seed": false,
+  "notes": "@gtmnow is 404; correct handle @GTM_now. Host Sophie Buonassisi (GTMfund). Good for strategic/positioning ideas, not tool workflows.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 3,
+  "engagement_score": 2,
+  "gtm_share": 0.53,
+  "score": 2.76
+ },
+ {
+  "name": "GTM Engineer School",
+  "handle": "@gtm-engineer-school",
+  "url": "https://www.youtube.com/@gtm-engineer-school",
+  "type": "educator",
+  "followers": 693,
+  "followers_text": "693",
+  "total_posts": 200,
+  "posts_last_30d": 0,
+  "cadence": "was ~2-4/month; no long-form upload in last ~3 months",
+  "latest_post_date": "~2026-09 (shown as 3mo ago, Videos tab)",
+  "main_topics": [
+   "GTM engineering careers",
+   "Clay tables vs workflows",
+   "lead scoring",
+   "AI-native GTM orgs",
+   "Claude rollout in GTM",
+   "messaging/message-market fit",
+   "n8n automation",
+   "AI search"
+  ],
+  "formats": [
+   "podcast interviews (30-60 min, S1-S2)",
+   "webinars/cohort lessons",
+   "shorts"
+  ],
+  "depth_note": "Practitioner interviews and live workshops (lead scoring builds, Clay inbound automation, message-market-fit testing) with known GTM engineers (Yash Tekriwal, Guillaume Cabane, Patrick Spychalski, Brendan Short); high signal per episode.",
+  "engagement_note": "Mostly 50-300 views on 693 subs; outliers 1.5-1.6K (Swan AI-native GTM, Benjamin Douablin).",
+  "typical_views": 160,
+  "gtm_relevant_count_est": 60,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@gtm-engineer-school/videos (browser)",
+  "seed": false,
+  "notes": "Not on the given list; found while searching for Noemie Jacquemin. Total 200 includes shorts/podcast items; Videos tab shows ~33 long-form. Good guest roster for transcript mining despite low views.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named",
+   "search"
+  ],
+  "alt_reading": {
+   "followers": 693,
+   "posts_last_30d": null,
+   "typical_views": null,
+   "gtm_relevant_count_est": null
+  },
+  "depth_score": 4,
+  "activity_score": 0,
+  "engagement_score": 4,
+  "gtm_share": 0.3,
+  "score": 2.58
+ },
+ {
+  "name": "Shivam Gupta - Cold Email & B2B Strategy",
+  "handle": "@shivamguptab2b",
+  "url": "https://www.youtube.com/@shivamguptab2b",
+  "type": "agency-owner",
+  "followers": 5280,
+  "followers_text": "5.28K",
+  "total_posts": 239,
+  "posts_last_30d": 5,
+  "cadence": "~1-2/week",
+  "latest_post_date": "2026-12-22 (shown as 6 min ago)",
+  "main_topics": [
+   "cold email infrastructure (Google vs Microsoft inboxes, SPF/DKIM/DMARC)",
+   "lead scraping (Apollo, LinkedIn, Instagram)",
+   "Claude / Claude Cowork for personalization and agency ops",
+   "agency client acquisition"
+  ],
+  "formats": [
+   "short long-form (3-12 min tool tutorials)"
+  ],
+  "depth_note": "Short, practical tool how-tos for agency owners; shallow-to-medium depth, some off-topic AI tool tutorials (thumbnails, voice cloning).",
+  "engagement_note": "Last ~10 uploads 90-350 views, median ~150 on 5.28K subs (~3%) - weak engagement; occasional 2-3.7K outliers.",
+  "typical_views": 150,
+  "gtm_relevant_count_est": 150,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@shivamguptab2b/videos (Latest tab, browser)",
+  "notes": "India-based agency owner (Instagram @theshivamguptaco). Lower priority for deep mining; useful as an India-market comparison.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 2,
+  "activity_score": 4,
+  "engagement_score": 1,
+  "gtm_share": 0.63,
+  "score": 2.53
+ },
+ {
+  "name": "Nick Saraev",
+  "handle": "@nicksaraev",
+  "url": "https://www.youtube.com/@nicksaraev",
+  "type": "educator",
+  "followers": 687000,
+  "followers_text": "687K",
+  "total_posts": 379,
+  "posts_last_30d": 8,
+  "cadence": "~2/week",
+  "latest_post_date": "2026-12-13 (shown as 9d ago)",
+  "main_topics": [
+   "AI models news/reviews",
+   "Claude Code / Codex / n8n",
+   "AI business & careers",
+   "AI video",
+   "(older) lead gen and cold email automation"
+  ],
+  "formats": [
+   "long-form (5-57 min)",
+   "courses",
+   "shorts",
+   "live"
+  ],
+  "depth_note": "Now a general AI-tools/commentary channel; GTM-relevant depth is limited to older automation/lead-gen builds and Claude Code tutorials, recent uploads are model news and AI-economy takes.",
+  "engagement_note": "Recent uploads 36K-551K views on 687K subs (~10-40%); top 1M-2.1M.",
+  "typical_views": 150000,
+  "gtm_relevant_count_est": 25,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@nicksaraev/videos (browser)",
+  "seed": false,
+  "notes": "Useful for hook/format study (high views), weak for GTM idea-bank depth. Runs Maker School on Skool.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 2,
+  "activity_score": 5,
+  "engagement_score": 4,
+  "gtm_share": 0.07,
+  "score": 2.48
+ },
+ {
+  "name": "CS2 - GTM Ops",
+  "platform": "youtube",
+  "handle": "@cs2-gtmops",
+  "url": "https://www.youtube.com/@cs2-gtmops",
+  "type": "agency-owner",
+  "followers": 1170,
+  "followers_text": "1.17K",
+  "total_posts": 648,
+  "posts_last_30d": 0,
+  "cadence": "paused (Videos tab)",
+  "latest_post_date": "5 months ago (relative, read 2026-12-22)",
+  "main_topics": [
+   "GTM ops / RevOps news",
+   "Clay",
+   "HubSpot",
+   "Marketo"
+  ],
+  "formats": [
+   "podcast-style long-form"
+  ],
+  "depth_note": "Weekly GTM-ops news talk show (Clay, ZoomInfo, HubSpot); commentary more than builds.",
+  "engagement_note": "recent 33-637 views on 1.17K subs",
+  "typical_views": 100,
+  "gtm_relevant_count_est": 500,
+  "estimate_fields": [
+   "gtm_relevant_count_est",
+   "typical_views"
+  ],
+  "source": "youtube.com/@cs2-gtmops/videos (browser, main session)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "RevOps lead passed on by the tools search; Videos tab quiet for 5 months, other tabs not checked.",
+  "found_by": [
+   "lead-check"
+  ],
+  "depth_score": 3,
+  "activity_score": 0,
+  "engagement_score": 2,
+  "gtm_share": 0.77,
+  "score": 2.46
+ },
+ {
+  "name": "Josh Braun",
+  "handle": "@joshbraunsales",
+  "url": "https://www.youtube.com/@joshbraunsales",
+  "type": "educator",
+  "followers": 13400,
+  "followers_text": "13.4K",
+  "total_posts": 478,
+  "posts_last_30d": 0,
+  "cadence": "sporadic (last long-form ~3 months ago)",
+  "latest_post_date": "~2026-09 (shown as 3mo ago)",
+  "main_topics": [
+   "cold calling",
+   "objection handling",
+   "non-pushy selling / detachment",
+   "cold outreach messaging"
+  ],
+  "formats": [
+   "short clips (1-2 min)",
+   "occasional long trainings (1h11)",
+   "shorts",
+   "podcast"
+  ],
+  "depth_note": "Short, principle-driven sales lessons (objection responses, cold call openers) with clear frameworks but little tooling or numbers.",
+  "engagement_note": "Typical 300-1.7K views on 13.4K subs (~3-10%).",
+  "typical_views": 650,
+  "gtm_relevant_count_est": 400,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@joshbraunsales/videos (browser)",
+  "seed": false,
+  "notes": "Inactive on YouTube lately; his main output is LinkedIn/newsletter. Useful for messaging-philosophy ideas, not GTM engineering.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 0,
+  "engagement_score": 1,
+  "gtm_share": 0.84,
+  "score": 2.4
+ },
+ {
+  "name": "Jordan Platten",
+  "handle": "@JordanPlatten",
+  "url": "https://www.youtube.com/@JordanPlatten",
+  "type": "agency-owner",
+  "followers": 400000,
+  "followers_text": "400K",
+  "total_posts": 1200,
+  "posts_last_30d": 2,
+  "cadence": "~1/week to 1 per 2 weeks",
+  "latest_post_date": "2026-12-12 (shown as 10d ago)",
+  "main_topics": [
+   "AI-native agency building",
+   "client acquisition / cold outreach",
+   "Instantly cold email setup",
+   "AI lead gen niches",
+   "business systems"
+  ],
+  "formats": [
+   "long-form (14-40 min)",
+   "full courses (1-7h)",
+   "live builds (1-2h)",
+   "shorts",
+   "live"
+  ],
+  "depth_note": "Agency-owner content with some real builds (3,000 cold emails/day Instantly setup, 2h20 client-acquisition engine build, Claude lead gen), but much is agency-business/motivation.",
+  "engagement_note": "Recent 2.7K-16K views on 400K subs (~1-4%); older AI-agency videos 20-60K.",
+  "typical_views": 10000,
+  "gtm_relevant_count_est": 300,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@JordanPlatten/videos (browser)",
+  "seed": false,
+  "notes": "Verified; runs Agency Accession. Audience is agency owners/SMMA, broader than B2B GTM.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 3,
+  "engagement_score": 1,
+  "gtm_share": 0.25,
+  "score": 2.26
+ },
+ {
+  "name": "Xgrid",
+  "handle": "@xgrid",
+  "url": "https://www.youtube.com/@xgrid",
+  "type": "vendor",
+  "followers": 1290,
+  "followers_text": "1.29K",
+  "total_posts": 1200,
+  "posts_last_30d": 5,
+  "cadence": "bursty; 5 clips in last 30 days, then months-long gaps",
+  "latest_post_date": "2026-12-16 (shown as 6d ago)",
+  "main_topics": [
+   "GTM engineering explained",
+   "Clay usage by top GTM teams",
+   "signals",
+   "modern GTM stack",
+   "marketing ops automation"
+  ],
+  "formats": [
+   "short clips (1-5 min) cut from masterclasses",
+   "long-form masterclass/webinar (40-47 min)",
+   "shorts"
+  ],
+  "depth_note": "Mostly short clips of a few masterclasses with Clay's Head of GTM Engineering and Everett Berry; the full 47-min GTM Engineering Masterclass (4.8K views) is the only deep asset; 1.2K total videos are largely non-GTM IT-services content.",
+  "engagement_note": "Recent clips 3-54 views on 1.29K subs (<5%); masterclass 4.8K.",
+  "typical_views": 30,
+  "gtm_relevant_count_est": 35,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@xgrid/videos (browser)",
+  "seed": false,
+  "notes": "Software services firm; GTM content is a side series. Mine only the full masterclass videos.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 4,
+  "engagement_score": 1,
+  "gtm_share": 0.03,
+  "score": 2.19
+ },
+ {
+  "name": "Nate Herk | AI Automation",
+  "handle": "@nateherk",
+  "url": "https://www.youtube.com/@nateherk",
+  "type": "educator",
+  "followers": 1190000,
+  "followers_text": "1.19M",
+  "total_posts": 675,
+  "posts_last_30d": 30,
+  "cadence": "~daily",
+  "latest_post_date": "2026-12-22 (shown as 10h ago)",
+  "main_topics": [
+   "Claude / Claude Code features",
+   "AI model tests",
+   "n8n / AI agents",
+   "AI business ideas",
+   "AI video"
+  ],
+  "formats": [
+   "long-form (5-41 min)",
+   "podcast/interviews",
+   "shorts"
+  ],
+  "depth_note": "High-volume AI-tool tutorials and model reviews; almost no GTM/outbound-specific content in recent uploads.",
+  "engagement_note": "Last 30 uploads 24K-728K views on 1.19M subs (~5-30%).",
+  "typical_views": 110000,
+  "gtm_relevant_count_est": 15,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@nateherk/videos (browser)",
+  "seed": false,
+  "notes": "Verified channel; runs AI Automation Society on Skool. Off-topic for the GTM idea bank except as packaging/hook reference.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 2,
+  "activity_score": 5,
+  "engagement_score": 2,
+  "gtm_share": 0.02,
+  "score": 2.13
+ },
+ {
+  "name": "Alex Berman",
+  "handle": "@AlexBerman",
+  "url": "https://www.youtube.com/@AlexBerman",
+  "type": "agency-owner",
+  "followers": 174000,
+  "followers_text": "174K",
+  "total_posts": 1400,
+  "posts_last_30d": 1,
+  "cadence": "was ~3/week in Oct-Nov; 1 upload in last 30 days",
+  "latest_post_date": "~2026-11-24 (shown as 4w ago)",
+  "main_topics": [
+   "lead list scraping",
+   "data enrichment & email finding tools",
+   "cold email",
+   "AI SDR tools",
+   "sales process"
+  ],
+  "formats": [
+   "short tool demos (1-3 min)",
+   "occasional long-form (4-6 min)",
+   "shorts",
+   "live"
+  ],
+  "depth_note": "Recent uploads are very short tool-promo demos (scrapers, lookup tools, validators) with little method; deeper cold email teaching sits in the older 1.4K-video back catalog.",
+  "engagement_note": "Recent 0.5K-5.4K views on 174K subs (<1-3%).",
+  "typical_views": 700,
+  "gtm_relevant_count_est": 800,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@AlexBerman/videos (browser)",
+  "seed": false,
+  "notes": "Verified. Big back catalog on cold email for agencies; current output low-value. Mine selectively from older popular videos only.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 2,
+  "activity_score": 2,
+  "engagement_score": 1,
+  "gtm_share": 0.57,
+  "score": 2.06
+ },
+ {
+  "name": "Automate with Marc (Marconi Darmawan)",
+  "platform": "youtube",
+  "handle": "@Automatewithmarc",
+  "url": "https://www.youtube.com/@Automatewithmarc",
+  "type": "educator",
+  "followers": 11800,
+  "followers_text": "11.8K",
+  "total_posts": 225,
+  "posts_last_30d": 0,
+  "cadence": "~3-4/month until Nov 2026, nothing in the last 30 days",
+  "latest_post_date": "shown as 1mo ago (relative)",
+  "main_topics": [
+   "Claude Cowork / Claude Code for sales",
+   "Apollo + Clay + lemlist + HubSpot automation",
+   "AI agents",
+   "general AI tool tutorials"
+  ],
+  "formats": [
+   "long-form (10-25 min)",
+   "full tutorial (55 min)",
+   "shorts"
+  ],
+  "depth_note": "Clear no-code walkthroughs of full sales stacks; beginner level. About a quarter of recent uploads are GTM, the rest general AI news and tools.",
+  "engagement_note": "Recent uploads 0.3K-5K views on 11.8K subs (~3-40%); GTM breakouts 51K (Claude lead gen system) and 12K (Cowork for sales).",
+  "typical_views": 2500,
+  "gtm_relevant_count_est": 45,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@Automatewithmarc/videos (Latest tab, read in browser)",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "notes": "Pull only the sales videos. GTM count is a guess from the latest 30 (8 of 30).",
+  "found_by": [
+   "tools-search"
+  ],
+  "depth_score": 3,
+  "activity_score": 0,
+  "engagement_score": 4,
+  "gtm_share": 0.2,
+  "score": 2.05
+ },
+ {
+  "name": "focal (focal podcast)",
+  "handle": "@focalvc",
+  "url": "https://www.youtube.com/@focalvc",
+  "type": "media/podcast",
+  "followers": 589,
+  "followers_text": "589",
+  "total_posts": 33,
+  "posts_last_30d": 0,
+  "cadence": "dormant (podcast episodes ~1 year old; one promo 1 month ago)",
+  "latest_post_date": "~2026-11 promo (shown as 1mo ago); last episode ~1y ago",
+  "main_topics": [
+   "GTM engineering frameworks (Clay)",
+   "founder-led sales",
+   "startup GTM playbooks",
+   "positioning",
+   "sales hiring"
+  ],
+  "formats": [
+   "podcast (45-85 min)",
+   "shorts/promos"
+  ],
+  "depth_note": "VC-run founder podcast; two standout GTM engineering episodes (Yash Tekriwal, Clay's first GTM engineer, 19K views; Osman Sheikhnureldin, Clay's Head of GTM Engineering, 3.7K) are deep, the rest are general founder interviews.",
+  "engagement_note": "Most episodes 50-550 views on 589 subs; Yash Tekriwal episode 19K, Happy Robot 7.6K.",
+  "typical_views": 200,
+  "gtm_relevant_count_est": 6,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@focalvc/videos (browser)",
+  "seed": false,
+  "notes": "Mine only the 2 Clay GTM-engineering episodes (+ Unify's Austin Hughes episode).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 3,
+  "activity_score": 0,
+  "engagement_score": 4,
+  "gtm_share": 0.18,
+  "score": 2.03
+ },
+ {
+  "name": "lemlist",
+  "handle": "@lemlist",
+  "url": "https://www.youtube.com/@lemlist",
+  "type": "vendor",
+  "followers": 19500,
+  "followers_text": "19.5K",
+  "total_posts": 466,
+  "posts_last_30d": 0,
+  "cadence": "bursty; ~8 short clips about 1 month ago, then gaps of months",
+  "latest_post_date": "~2026-11 (shown as 1mo ago)",
+  "main_topics": [
+   "lemlist product (MCP, multichannel)",
+   "customer stories (signals, multichannel outbound)",
+   "outbound in French and English"
+  ],
+  "formats": [
+   "short customer clips (0.5-6 min)",
+   "long-form/webinars in back catalog",
+   "live (not counted)"
+  ],
+  "depth_note": "Recent Videos tab is short customer-story and feature clips; deeper outbound playbooks appear in older webinars and collabs (Tim Yakubson course, Michel Lieben interview).",
+  "engagement_note": "Recent clips 57-441 views on 19.5K subs (<3%).",
+  "typical_views": 150,
+  "gtm_relevant_count_est": 400,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence",
+   "posts_last_30d"
+  ],
+  "source": "youtube.com/@lemlist/videos (browser; dates read via filtered snapshot)",
+  "seed": false,
+  "notes": "Mine only older long webinars/collabs; current output is promo clips.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 2,
+  "activity_score": 0,
+  "engagement_score": 1,
+  "gtm_share": 0.86,
+  "score": 2.02
+ },
+ {
+  "name": "Apollo.io",
+  "handle": "@apolloio",
+  "url": "https://www.youtube.com/@apolloio",
+  "type": "vendor",
+  "followers": 36300,
+  "followers_text": "36.3K",
+  "total_posts": 384,
+  "posts_last_30d": 0,
+  "cadence": "rare (batch of how-tos ~3 months ago, then sparse)",
+  "latest_post_date": "~2026-09 (shown as 3mo ago)",
+  "main_topics": [
+   "Apollo product how-tos (search, intent, enrichment, lists)",
+   "prospecting basics"
+  ],
+  "formats": [
+   "short product tutorials (1-3 min)",
+   "older webinars/long-form"
+  ],
+  "depth_note": "Short product how-to clips; little strategy or original method.",
+  "engagement_note": "Recent 0.6K-1.7K views on 36.3K subs (~2-5%).",
+  "typical_views": 1000,
+  "gtm_relevant_count_est": 300,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est",
+   "cadence"
+  ],
+  "source": "youtube.com/@apolloio/videos (browser; filtered snapshot)",
+  "seed": false,
+  "notes": "Low priority for idea mining; tool-reference only.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 2,
+  "activity_score": 0,
+  "engagement_score": 1,
+  "gtm_share": 0.78,
+  "score": 1.93
+ },
+ {
+  "name": "Patrick Dang",
+  "handle": "@patrickdang",
+  "url": "https://www.youtube.com/@patrickdang",
+  "type": "commentator",
+  "followers": 443000,
+  "followers_text": "443K",
+  "total_posts": 721,
+  "posts_last_30d": 4,
+  "cadence": "~1/week",
+  "latest_post_date": "2026-12-15 (shown as 7d ago)",
+  "main_topics": [
+   "Claude/AI side hustles",
+   "one-person AI business",
+   "making money with AI"
+  ],
+  "formats": [
+   "long-form (18-38 min)",
+   "shorts"
+  ],
+  "depth_note": "Pivoted from B2B sales training to AI side-hustle/make-money content; hype-leaning and not GTM-specific now.",
+  "engagement_note": "Recent 8K-376K views on 443K subs; typical ~35-90K.",
+  "typical_views": 50000,
+  "gtm_relevant_count_est": 150,
+  "estimate_fields": [
+   "typical_views",
+   "gtm_relevant_count_est"
+  ],
+  "source": "youtube.com/@patrickdang/videos (browser)",
+  "seed": false,
+  "notes": "Older catalog (pre-2026) has many sales/cold outreach videos; recent uploads off-topic. Low priority for mining.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 1,
+  "activity_score": 4,
+  "engagement_score": 3,
+  "gtm_share": 0.21,
+  "score": 1.91
+ },
+ {
+  "name": "AVRAGE",
+  "handle": "@avrageyt",
+  "url": "https://www.youtube.com/@avrageyt",
+  "type": "commentator",
+  "followers": 24,
+  "followers_text": "24",
+  "total_posts": 5,
+  "posts_last_30d": 0,
+  "cadence": "new channel (~5 videos about 1 month ago)",
+  "latest_post_date": "~2026-11 (shown as 1mo ago)",
+  "main_topics": [
+   "tech-onomics of SaaS/AI companies",
+   "GTM engineers (one video)"
+  ],
+  "formats": [
+   "long-form video essays (22-27 min)"
+  ],
+  "depth_note": "Video-essay commentary on tech companies; one GTM-engineer explainer ('How this Tech Startup Created GTM Engineers', 896 views).",
+  "engagement_note": "462-5.5K views on only 24 subs (algorithm-driven reach).",
+  "typical_views": 900,
+  "gtm_relevant_count_est": 1,
+  "estimate_fields": [
+   "typical_views"
+  ],
+  "source": "youtube.com/@avrageyt/videos (browser)",
+  "seed": false,
+  "notes": "Mostly off-topic; useful only for the single GTM-engineering explainer and as a packaging/storytelling reference.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 2,
+  "activity_score": 0,
+  "engagement_score": 5,
+  "gtm_share": 0.2,
+  "score": 1.8
+ },
+ {
+  "name": "Saurav Gupta (SalesRobot; The GTM Engineer Podcast / Outbound Wizards)",
+  "handle": "@_sauravgupta",
+  "url": "https://www.youtube.com/@_sauravgupta",
+  "type": "vendor",
+  "followers": 3150,
+  "followers_text": "3.15K",
+  "total_posts": null,
+  "posts_last_30d": 0,
+  "cadence": "Videos tab inactive (~1 year since last upload)",
+  "latest_post_date": "~2025-12 (shown as 1y ago)",
+  "main_topics": [
+   "cold email & LinkedIn outreach",
+   "SalesRobot customer case studies (reply rates)"
+  ],
+  "formats": [
+   "long-form customer-of-the-week videos (~10 min)",
+   "podcast (not checked on YouTube)"
+  ],
+  "depth_note": "Older customer case-study videos with reply-rate numbers; the GTM Engineer Podcast (renamed from Outbound Wizards) runs on podcast platforms and was not found on this channel's Videos tab.",
+  "engagement_note": "150-555 views on 3.15K subs.",
+  "typical_views": 250,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [
+   "typical_views"
+  ],
+  "source": "youtube.com/@_sauravgupta/videos (browser; filtered snapshot) + channel search 'SalesRobot'",
+  "seed": false,
+  "notes": "Podcasts/Shorts tabs not checked; podcast episodes (guests incl. Louis Van Wyk, Alex Fine) may be on Apple/Transistor only.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": 2,
+  "activity_score": 0,
+  "engagement_score": 2,
+  "gtm_share": null,
+  "score": 1.73
+ },
+ {
+  "name": "RevPartners - RevOps + GTM Engineering on HubSpot",
+  "handle": "@revpartners",
+  "url": "https://www.youtube.com/@revpartners",
+  "type": "vendor",
+  "followers": 1160,
+  "followers_text": "1.16K",
+  "total_posts": null,
+  "posts_last_30d": 0,
+  "cadence": null,
+  "latest_post_date": "~2 months ago (relative, read 2026-12-22)",
+  "main_topics": [
+   "RevOps",
+   "HubSpot",
+   "Clay + HubSpot GTM engineering"
+  ],
+  "formats": [],
+  "depth_note": "Recent uploads are short AI-readiness and KPI class videos (4-15 min), not hands-on RevOps or GTM builds.",
+  "engagement_note": "Not read.",
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [
+   "followers (from search helper)"
+  ],
+  "source": "youtube.com/@revpartners/videos (browser, main session)",
+  "notes": "UNVERIFIED LEAD. HubSpot + Clay partner agency - the strongest RevOps-on-YouTube candidate found; RevOps on YouTube is thin overall (all channels <2K subs).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": 2,
+  "activity_score": 0,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": 1.73
+ },
+ {
+  "name": "Noemie Jacquemin",
+  "handle": null,
+  "url": null,
+  "type": "educator",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Noemie Jacquemin' (browser) + web search",
+  "seed": true,
+  "notes": "no YouTube channel found (personal). Appears as guest on others' podcasts/webinars (La Growth Machine webinar, Guestroom); teaches on Maven. Possibly connected to GTM Engineer School (separate row) but not confirmed.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Louis Van Wyk",
+  "handle": null,
+  "url": null,
+  "type": "practitioner",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Louis Van Wyk' and 'Louis Van Wyk GTM' (browser) + web search",
+  "seed": true,
+  "notes": "no YouTube channel found. Web results tie him to ColdIQ (Maven course 'Cold Email: How to Write Like a Human') and guest spots on Outbound Wizards by SalesRobot / The GTM Engineer Podcast; his video content likely sits on ColdIQ's channel.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Alex Fine",
+  "handle": null,
+  "url": null,
+  "type": "practitioner",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Alex Fine cold email' (browser) + web search",
+  "seed": true,
+  "notes": "no YouTube channel found. Listed as a Clay expert (clay.com/experts/alex-fine); guest on Exit Five (Dave Gerhardt) on cold email + paid ads and The GTM Engineer Podcast.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Tim Yakubson (old/retired channel)",
+  "handle": "@Tim-Yakubson-old",
+  "url": "https://www.youtube.com/@Tim-Yakubson-old",
+  "type": "educator",
+  "followers": 90,
+  "followers_text": "90",
+  "total_posts": null,
+  "posts_last_30d": 0,
+  "cadence": "retired",
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": "Retired channel; points viewers to the main @Tim-Yakubson channel.",
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "figures from the earlier Tim Yakubson read on 2026-12-22 (main-row notes); not re-opened",
+  "seed": true,
+  "notes": "Skip for mining; content lives on @Tim-Yakubson.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": 0,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Kevin Dorsey (KD)",
+  "handle": null,
+  "url": null,
+  "type": "educator",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Kevin KD Dorsey sales' (browser) + web search",
+  "seed": false,
+  "notes": "no YouTube channel found. Content lives in his podcast (Live Better, Sell Better) and guest spots (30MPC, SaaSy Talk).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Florin Tatulea",
+  "handle": "@FlorinTatulea",
+  "url": "https://www.youtube.com/@FlorinTatulea",
+  "type": "practitioner",
+  "followers": 4,
+  "followers_text": "4",
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": "inactive",
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": "4 subscribers; effectively no YouTube presence.",
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Florin Tatulea' (browser)",
+  "seed": false,
+  "notes": "Channel exists but is essentially empty; not opened. Treat as no usable YouTube channel (active on LinkedIn/podcast guesting instead).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Guillaume Cabane",
+  "handle": "@GuillaumeCabane",
+  "url": "https://www.youtube.com/@GuillaumeCabane",
+  "type": "practitioner",
+  "followers": 36,
+  "followers_text": "36",
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": "inactive",
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": "36 subscribers (another handle @guillaumecabane6252 has 8); no meaningful YouTube presence.",
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Guillaume Cabane' (browser)",
+  "seed": false,
+  "notes": "Not opened. His talks appear on other channels (e.g., GTM Engineer School S2E7). Treat as no usable channel.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Kyle Poyar (Growth Unhinged)",
+  "handle": null,
+  "url": null,
+  "type": "commentator",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Kyle Poyar Growth Unhinged' (browser)",
+  "seed": false,
+  "notes": "no YouTube channel found. Output is the Growth Unhinged newsletter; appears as podcast guest elsewhere.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "April Dunford",
+  "handle": "@aprildunford",
+  "url": "https://www.youtube.com/@aprildunford",
+  "type": "educator",
+  "followers": 3,
+  "followers_text": "3",
+  "total_posts": 0,
+  "posts_last_30d": 0,
+  "cadence": "no content",
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": "Handle exists with 3 subscribers and no content.",
+  "typical_views": null,
+  "gtm_relevant_count_est": 0,
+  "estimate_fields": [],
+  "source": "youtube.com/@aprildunford/videos (browser)",
+  "seed": false,
+  "notes": "no active YouTube channel found (handle may not even be hers). Her positioning talks live on conference/podcast channels.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": 0,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Michael Kyriakides (Prospectology)",
+  "handle": "@michaelkyriakidesprospectology",
+  "url": "https://www.youtube.com/@michaelkyriakidesprospectology",
+  "type": "practitioner",
+  "followers": 79,
+  "followers_text": "79",
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [
+   "prospecting (per channel description)"
+  ],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": "79 subscribers.",
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Michael Kyriakides' (browser); channel not opened",
+  "seed": false,
+  "notes": "Small Prospectology channel; his notable content is the podcast with Tim Yakubson (on Tim's channel). Low priority.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Jesse Ouellette (LeadMagic)",
+  "handle": null,
+  "url": null,
+  "type": "vendor",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'LeadMagic Jesse Ouellette' (browser)",
+  "seed": false,
+  "notes": "no YouTube channel found (only unrelated personal channels with <25 subs; no LeadMagic brand channel in top results).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Jacob Breton / Will Breton",
+  "handle": null,
+  "url": null,
+  "type": "practitioner",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Jacob Breton cold email' (browser)",
+  "seed": false,
+  "notes": "no YouTube channel found (search returned unrelated channels only). 'Will Breton' not searched separately.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Pavilion",
+  "handle": "@JoinPavilion",
+  "url": "https://www.youtube.com/@JoinPavilion",
+  "type": "media/podcast",
+  "followers": 2260,
+  "followers_text": "2.26K",
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [
+   "B2B GTM leadership community"
+  ],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search result (browser); videos page not opened",
+  "seed": false,
+  "notes": "Subscriber count from search card only. Pavilion co-produces Topline episodes (see Topline row), so its newest long-form likely overlaps.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "HubSpot for Startups",
+  "handle": null,
+  "url": null,
+  "type": "vendor",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "not checked",
+  "seed": false,
+  "notes": "Skipped (marked optional 'only if GTM-relevant'); not looked up due to time budget. Low expected relevance.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Lavender / Will Allred",
+  "handle": null,
+  "url": null,
+  "type": "vendor",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "not separately searched; seen as guest on The Signal (@TheSignal-club)",
+  "seed": false,
+  "notes": "Own channel not looked up. The Signal posted 'Lavender Is Acquired by ZoomInfo with co-founder Will Allred' (2026-12-16), so Lavender is now part of ZoomInfo; a standalone channel is likely low-activity.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Brandon Charleston",
+  "handle": null,
+  "url": null,
+  "type": "practitioner",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [],
+  "formats": [],
+  "depth_note": null,
+  "engagement_note": null,
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [],
+  "source": "YouTube channel search 'Brandon Charleston' (browser)",
+  "seed": false,
+  "notes": "no YouTube channel found (only personal channels with 3-6 subs).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "found_by": [
+   "named"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Kidous Mahteme - Inframail Cold Email Inboxes",
+  "handle": "@kidousandaman",
+  "url": "https://www.youtube.com/@kidousandaman",
+  "type": "vendor",
+  "followers": 1730,
+  "followers_text": "1.73K",
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [
+   "cold email basics",
+   "inbox infrastructure"
+  ],
+  "formats": [],
+  "depth_note": "Not read.",
+  "engagement_note": "Not read.",
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [
+   "all - only subscriber count from search card"
+  ],
+  "source": "YouTube channel search card for 'cold email' (channel page not opened)",
+  "notes": "UNVERIFIED LEAD. Founder of Inframail (inbox vendor).",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Remo Duzkale",
+  "handle": "@RemoDuzkale",
+  "url": "https://www.youtube.com/@RemoDuzkale",
+  "type": "agency-owner",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": "has a video from ~2026-10 (shown as 2mo ago in search)",
+  "main_topics": [
+   "Claude running outbound / full GTM system"
+  ],
+  "formats": [],
+  "depth_note": "Not read; one search hit 'Claude runs my entire outbound (Here's the Full GTM System)' (469 views).",
+  "engagement_note": "Not read.",
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [
+   "all"
+  ],
+  "source": "YouTube video search 'claude code GTM outbound' (channel page not opened)",
+  "notes": "UNVERIFIED LEAD. Agency seqnced.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "SalesCaptain",
+  "handle": "@SalesCaptain",
+  "url": "https://www.youtube.com/@SalesCaptain",
+  "type": "agency-owner",
+  "followers": null,
+  "followers_text": null,
+  "total_posts": null,
+  "posts_last_30d": null,
+  "cadence": null,
+  "latest_post_date": null,
+  "main_topics": [
+   "Claude Code vs Clay",
+   "AI outbound GTM stack"
+  ],
+  "formats": [
+   "webinar/office hours"
+  ],
+  "depth_note": "Not read; search hit 'Is Claude Code Replacing Clay?' 1h session with CEO Bill Stathopoulos (Smartlead office hours).",
+  "engagement_note": "Not read.",
+  "typical_views": null,
+  "gtm_relevant_count_est": null,
+  "estimate_fields": [
+   "all"
+  ],
+  "source": "YouTube video search 'claude code GTM outbound' (channel page not opened)",
+  "notes": "UNVERIFIED LEAD.",
+  "platform": "youtube",
+  "read_on": "2026-12-22",
+  "seed": false,
+  "found_by": [
+   "search"
+  ],
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "@GetArtisanAI",
+  "platform": "youtube",
+  "handle": "@GetArtisanAI",
+  "url": "",
+  "type": "unverified",
+  "followers": null,
+  "depth_note": "Not read.",
+  "notes": "UNVERIFIED LEAD passed on by the outbound search; not opened.",
+  "found_by": [
+   "lead-unchecked"
+  ],
+  "read_on": "2026-12-22",
+  "seed": false,
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Nenad Pavlov (GTM wiki)",
+  "platform": "youtube",
+  "handle": "",
+  "url": "",
+  "type": "unverified",
+  "followers": null,
+  "depth_note": "Not read.",
+  "notes": "UNVERIFIED LEAD passed on by the outbound search; not opened.",
+  "found_by": [
+   "lead-unchecked"
+  ],
+  "read_on": "2026-12-22",
+  "seed": false,
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ },
+ {
+  "name": "Stan Stojanovic",
+  "platform": "youtube",
+  "handle": "",
+  "url": "",
+  "type": "unverified",
+  "followers": null,
+  "depth_note": "Not read.",
+  "notes": "UNVERIFIED LEAD passed on by the outbound search; not opened.",
+  "found_by": [
+   "lead-unchecked"
+  ],
+  "read_on": "2026-12-22",
+  "seed": false,
+  "depth_score": null,
+  "activity_score": null,
+  "engagement_score": null,
+  "gtm_share": null,
+  "score": null
+ }
+]
