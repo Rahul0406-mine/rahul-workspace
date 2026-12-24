@@ -153,7 +153,7 @@ None yet.
 - First campaign sender accounts: ScaledMail Microsoft. [13:08]
 - First campaign sender accounts: Zapmail. [13:08]
 - First campaign sender accounts: "Meet Mill" (name not checked). [13:08]
-- He enters a value of 1,500 for now, on a setting shown on screen. [13:37]
+- He enters a value of 1,500 for now, on a setting shown on screen. (number not checked) [13:37]
 - Send as plain text. [13:37]
 - Turn off open tracking. [13:37, 15:05]
 - Use reply rate as the winning metric. [13:37]
