@@ -881,6 +881,19 @@
      "where": "Side topics, line 111"
     }
    }
+  },
+  "KBOk_ePE9Fk": {
+   "title": "$7M Founder: How I Use Claude for Cold Outreach (B2B sales)",
+   "speaker": "Alex Vacca",
+   "file": "Work/condensed/7m-founder-how-i-use-claude-for-cold.md",
+   "link": "https://www.youtube.com/watch?v=KBOk_ePE9Fk",
+   "interests": {
+    "Frontal": {
+     "kind": "own-offer",
+     "seen_in": "KBOk_ePE9Fk",
+     "where": "Side topics, line 108"
+    }
+   }
   }
  },
  "topics": {
@@ -1273,6 +1286,14 @@
      "quote": "Result claimed: over 3,000 calls booked for clients in the past year. [00:00, 03:39]",
      "where": "Position, line 13",
      "source": "BUG4J-NFA9A"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "One campaign built with a signal-based lead source and a tiering system had 830 leads and a 5.5% reply rate. [00:00]",
+     "quote": "Result cited: one campaign built this way had 830 leads and a 5.5% reply rate. [00:00]",
+     "where": "Position, line 16",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -1444,7 +1465,8 @@
     "hpp8e7NZsDY",
     "J04_XStLzP0",
     "qw0xdTtzK1w",
-    "BUG4J-NFA9A"
+    "BUG4J-NFA9A",
+    "KBOk_ePE9Fk"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -4447,6 +4469,14 @@
      "quote": "| lemlist | Probably the favorite multichannel sequencer | [01:12:37] |",
      "where": "Other tools, line 423",
      "source": "3jIhI-joTMc"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Origami stores the lead data and runs enrichment and sending. The whole team can open its lists in an interface, and its built-in sequencer sends emails from where the data lives. [02:26]",
+     "quote": "| Origami | Stores the lead data and runs enrichment and sending | 02:26 |",
+     "where": "Step 3: tools, line 45",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -4606,7 +4636,8 @@
     "JV1rc3lbUZ4",
     "CdHBkAhQHNc",
     "qw0xdTtzK1w",
-    "3jIhI-joTMc"
+    "3jIhI-joTMc",
+    "KBOk_ePE9Fk"
    ]
   },
   "list building": {
@@ -6245,6 +6276,24 @@
      "quote": "Save the free lists to Google Drive for later use. [12:15]",
      "where": "Phone number data, line 80",
      "source": "HTAf1pWvUcY"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most tutorials miss 2 pieces that turn random names into qualified leads: missing piece 1 is a data source that carries buying signals, and missing piece 2 is a tiering system that filters and sorts leads. With both pieces, an outreach system beats most others. [00:00, 00:29, 01:27, 01:56]",
+     "quote": "Main claim: most tutorials miss two pieces that turn random names into qualified leads. [00:00]",
+     "where": "Position, line 11",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most outreach systems rely on a single lead source. Common sources are Apollo and AP5 (name not checked), which can be great. [00:29]",
+     "quote": "Most outreach systems rely on a single lead source. [00:29]",
+     "where": "Step 1: signal-based lead source, line 20",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -6538,6 +6587,15 @@
       "reason": "The search filters the company list by technology and open roles alongside employee count.",
       "quote": "The search combines what he calls people search with employee count, technology and open role filters. [05:44]",
       "where": "Step 5: run a search, line 68"
+     },
+     {
+      "source": "KBOk_ePE9Fk",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "A data source that carries buying signals is named as one of the pieces that turns random names into qualified leads.",
+      "quote": "Missing piece 1 is a data source that carries buying signals. [00:29]",
+      "where": "Position, line 13"
      }
     ],
     "outbound system architecture": [
@@ -6681,7 +6739,8 @@
     "b5cY2WkqlXs",
     "BUG4J-NFA9A",
     "rAnJtbvq6xo",
-    "HTAf1pWvUcY"
+    "HTAf1pWvUcY",
+    "KBOk_ePE9Fk"
    ]
   },
   "market segmentation": {
@@ -9327,6 +9386,32 @@
      "quote": "Example request: find the script and materials in the YouTube folder for a planned video on Claude Code in GTM. [09:52, 10:18]",
      "where": "Working from the terminal, line 100",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Claude qualifies and sorts leads and drafts a personal message for each. It is connected to other tools to scrape LinkedIn (the captions say it \"can\" on its own; the context suggests \"cannot\"). [01:56]",
+     "quote": "| Claude | Qualifies and sorts leads, drafts a personal message for each | 01:56 |",
+     "where": "Step 3: tools, line 43",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Claude, including Claude Code, can drive Origami through its API, so work can continue in the Origami interface or in Claude Code and clicking in the interface is optional. [02:55, 05:21]",
+     "quote": "Claude can drive Origami through its API, so clicking in the interface is optional. [02:55]",
+     "where": "Step 3: tools, line 54",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "To set up, start a fresh Claude Code session, get one API key each for Apify and Origami, save both keys in a file Claude can read, and install the Origami skill so Claude knows how to use it. [03:24]",
+     "quote": "Start with a fresh Claude Code session. [03:24]",
+     "where": "Step 4: setup, line 57",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -9604,6 +9689,15 @@
       "reason": "A custom AI prompt sorts prospects into ICP or bad fit.",
       "quote": "Qualify prompt: ideal prospects are associates at consulting firms",
       "where": "Part 4: AI enrichment and research, line 132"
+     },
+     {
+      "source": "KBOk_ePE9Fk",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "account scoring",
+      "reason": "Claude is used to qualify and sort leads.",
+      "quote": "| Claude | Qualifies and sorts leads, drafts a personal message for each | 01:56 |",
+      "where": "Step 3: tools, line 43"
      }
     ],
     "work logging and handoff": [
@@ -9741,7 +9835,8 @@
     "53XfM3wM7HI",
     "b5cY2WkqlXs",
     "rAnJtbvq6xo",
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "KBOk_ePE9Fk"
    ]
   },
   "pain research": {
@@ -11574,6 +11669,24 @@
      "quote": "A copy and offer creation skill drafts both from the onboarding materials. [04:26]",
      "where": "Skills and knowledge base, line 50",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For tier 1 leads, consider changing the offer. [06:46]",
+     "quote": "For tier 1, consider changing the offer. [06:46]",
+     "where": "Step 7: work each tier differently, line 102",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For tier 1 leads, consider doing free work to get a foot in the door. [06:46]",
+     "quote": "For tier 1, consider free work to get a foot in the door. [06:46]",
+     "where": "Step 7: work each tier differently, line 103",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -11794,7 +11907,8 @@
     "BUG4J-NFA9A",
     "rAnJtbvq6xo",
     "HTAf1pWvUcY",
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "KBOk_ePE9Fk"
    ]
   },
   "choosing an ai model for writing": {
@@ -15002,6 +15116,24 @@
      "quote": "He mentions a recent post on the 20 copywriting rules. [17:56]",
      "where": "Side topics, line 195",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Frontal",
+     "text": "Alex Vacca uses Claude to generate LinkedIn leads for his own business and for clients. He runs the agency Frontal and has worked with more than 250 B2B companies. [00:00]",
+     "quote": "Alex uses Claude to generate LinkedIn leads for his own business and for clients. [00:00]",
+     "where": "Position, line 12",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Frontal",
+     "text": "Alex's own agency, Frontal, sells a single B2B pipeline system that joins RevOps, content, ads and outbound. He offers a free 30-minute Frontal call, linked in the description. [02:55, 03:24]",
+     "quote": "Alex's own agency, Frontal, sells a single B2B pipeline system that joins RevOps, content, ads and outbound. [02:55]",
+     "where": "Side topics, line 107",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {},
@@ -15033,7 +15165,8 @@
     "-dwof7n7ELE",
     "eIO90LOus90",
     "vguSh8vN00Y",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "KBOk_ePE9Fk"
    ]
   },
   "data enrichment": {
@@ -15719,6 +15852,15 @@
      "quote": "Waterfall order: AI Ark first. [11:31]",
      "where": "Step 6: find and verify emails, line 99",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Origami's own AI agent finds each lead's company, role and verified email. [02:26]",
+     "quote": "Origami's own AI agent finds each lead's company, role and verified email. [02:26]",
+     "where": "Step 3: tools, line 51",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -15967,7 +16109,8 @@
     "NjNHNa1R_OM",
     "3jIhI-joTMc",
     "vguSh8vN00Y",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "KBOk_ePE9Fk"
    ]
   },
   "account research": {
@@ -17914,6 +18057,15 @@
      "quote": "He says he is not a coder, and builds systems as a go-to-market engineer without writing code himself. [01:48]",
      "where": "Position, line 14",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Origami resembles Clay, with a table holding the data, but is much easier than Clay because you chat and agents do the actions. This removes the need to do the go-to-market engineering yourself. [04:22]",
+     "quote": "Origami resembles Clay, with a table holding the data. [04:22]",
+     "where": "Step 5: scrape and tier (live build), line 74",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -18118,7 +18270,8 @@
     "JV1rc3lbUZ4",
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "KBOk_ePE9Fk"
    ]
   },
   "seo content": {
@@ -19600,6 +19753,78 @@
      "quote": "Claude orchestrates and applies the ideal customer fit criteria, with Supabase. [09:54]",
      "where": "Step 4: qualify, line 87",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "An email address or a comment does not make someone a fit. Some people comment out of real interest in the product, while others comment only to farm engagement for their own content. [00:58, 01:27]",
+     "quote": "An email address or a comment does not make someone a fit. [00:58]",
+     "where": "Step 2: tiering filter, line 30",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "An unfiltered list holds hundreds of leads who will never buy. This wastes a sales team's time on the wrong people, and wastes an AI automation's tokens on people who would not buy. [01:27]",
+     "quote": "An unfiltered list holds hundreds of leads who will never buy. [01:27]",
+     "where": "Step 2: tiering filter, line 33",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The filter removes poor fits, then puts the remaining leads into three tiers, each with its own workflow. [01:27, 06:19]",
+     "quote": "The filter removes poor fits, then puts the rest into three tiers. [01:27]",
+     "where": "Step 2: tiering filter, line 36",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Ask Claude to tier the list, which it builds directly in Origami. Origami creates the columns, including employee count, researches whether each company is VC backed, checks whether each person is an agency or freelancer, then assigns the tier. The example shown is a lead flagged as running an agency, consultancy, freelance or solo coaching business. [03:53, 04:22, 04:52, 05:21]",
+     "quote": "Ask Claude to tier the list, which it builds directly in Origami. [03:53, 04:22]",
+     "where": "Step 5: scrape and tier (live build), line 65",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Tier 1 is head of sales, VP sales, CRO, founder or CEO at B2B companies with at least 20 employees. Tier 2 is go-to-market roles at B2B VC-backed companies. Tier 3 is everyone else. All agency owners and freelancers are excluded. [03:53, 04:22, 04:52]",
+     "quote": "| 1 | Head of sales, VP sales, CRO, founder or CEO at B2B companies with at least 20 employees | 03:53, 04:52 |",
+     "where": "Step 5: scrape and tier (live build), line 69",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Go all in on tier 1 leads, potentially multichannel with cold calls, email and LinkedIn. The simple LinkedIn campaign shown is only an example; dream accounts get much more than one message. [06:19, 06:46]",
+     "quote": "| 1 | All in, potentially multichannel with cold calls, email and LinkedIn | 06:19, 06:46 |",
+     "where": "Step 7: work each tier differently, line 98",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For tier 2 leads, account executives reach out by hand. [06:46]",
+     "quote": "| 2 | Account executives reach out by hand | 06:46 |",
+     "where": "Step 7: work each tier differently, line 99",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Work tier 3 leads with a fully automated cold email campaign. [06:46]",
+     "quote": "| 3 | Fully automated cold email campaign | 06:46 |",
+     "where": "Step 7: work each tier differently, line 100",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -19719,6 +19944,15 @@
       "reason": "A custom AI prompt sorts prospects into ICP or bad fit.",
       "quote": "Qualify prompt: ideal prospects are associates at consulting firms",
       "where": "Part 4: AI enrichment and research, line 132"
+     },
+     {
+      "source": "KBOk_ePE9Fk",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "account scoring",
+      "reason": "Claude is used to qualify and sort leads.",
+      "quote": "| Claude | Qualifies and sorts leads, drafts a personal message for each | 01:56 |",
+      "where": "Step 3: tools, line 43"
      }
     ],
     "stakeholder mapping": [
@@ -19764,6 +19998,17 @@
       "quote": null,
       "where": null
      }
+    ],
+    "linkedin outreach": [
+     {
+      "source": "KBOk_ePE9Fk",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "linkedin outreach",
+      "reason": "Each lead tier gets its own workflow, and tier 1 may include LinkedIn among several channels.",
+      "quote": "| 1 | All in, potentially multichannel with cold calls, email and LinkedIn | 06:19, 06:46 |",
+      "where": "Step 7: work each tier differently, line 98"
+     }
     ]
    },
    "sources": [
@@ -19777,7 +20022,8 @@
     "3jIhI-joTMc",
     "b5cY2WkqlXs",
     "vguSh8vN00Y",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "KBOk_ePE9Fk"
    ]
   },
   "buying signals": {
@@ -20416,6 +20662,42 @@
      "quote": "Enterprise and mid-market companies are more likely to have a signal than SMBs. [13:40]",
      "where": "Step 8: observation waterfall, line 122",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A signal is a data point suggesting someone may be in the market for your offer. LinkedIn engagement is one of the strongest signals to track, because engagers already know what you offer and can do for them. [00:29, 00:58]",
+     "quote": "A signal is a data point suggesting someone may be in the market for your offer. [00:29]",
+     "where": "Step 1: signal-based lead source, line 22",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Engagement on your own posts is the best lead source. With a small following, track the audience on competitors' posts instead. [00:29, 00:58]",
+     "quote": "Engagement on your own posts is the best source. [00:58]",
+     "where": "Step 1: signal-based lead source, line 25",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Tracking several profiles gives a bigger and better lead list. [00:58]",
+     "quote": "Tracking several profiles gives a bigger and better lead list. [00:58]",
+     "where": "Step 1: signal-based lead source, line 27",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Pick your recent posts (Alex uses three of his own) and ask Claude to scrape their engagement into a CSV with each person's LinkedIn profile. [03:24, 03:53]",
+     "quote": "Pick your recent posts; Alex uses three of his own. [03:24, 03:53]",
+     "where": "Step 5: scrape and tier (live build), line 63",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -20522,6 +20804,15 @@
       "reason": "The search filters the company list by technology and open roles alongside employee count.",
       "quote": "The search combines what he calls people search with employee count, technology and open role filters. [05:44]",
       "where": "Step 5: run a search, line 68"
+     },
+     {
+      "source": "KBOk_ePE9Fk",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "A data source that carries buying signals is named as one of the pieces that turns random names into qualified leads.",
+      "quote": "Missing piece 1 is a data source that carries buying signals. [00:29]",
+      "where": "Position, line 13"
      }
     ],
     "offer creation": [
@@ -20545,6 +20836,17 @@
       "quote": "Reason for routing: signals cost credits, so the strong ones get more channels for return on spend. [14:50]",
       "where": "Channel routing, line 134"
      }
+    ],
+    "web scraping tools": [
+     {
+      "source": "KBOk_ePE9Fk",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "buying signals",
+      "reason": "Post engagement is scraped into a CSV with each person's LinkedIn profile, using Apify as the scraper.",
+      "quote": "| Apify | Scrapes data, used here for LinkedIn | 01:56, 02:26 |",
+      "where": "Step 3: tools, line 44"
+     }
     ]
    },
    "sources": [
@@ -20562,7 +20864,8 @@
     "3jIhI-joTMc",
     "53XfM3wM7HI",
     "vguSh8vN00Y",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "KBOk_ePE9Fk"
    ]
   },
   "sales intelligence platforms": {
@@ -28415,6 +28718,31 @@
      "quote": "The run produced about 18 personas. [20:05, 20:20]",
      "where": "The finished demo campaign, line 179",
      "source": "rAnJtbvq6xo"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Asked for 10 tier 1 profiles and a LinkedIn campaign idea for his own profile, the agent returned a shortlist of four tier 1 profiles, not 10. [05:21, 05:50]",
+     "quote": "Ask for 10 tier 1 profiles and a LinkedIn campaign idea for your own profile. [05:21]",
+     "where": "Step 6: campaign, line 84",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The campaign angle was that prospects need experienced execution to turn revenue targets into pipeline, not another strategy. [05:21, 05:50]",
+     "quote": "Campaign angle: prospects need experienced execution to turn revenue targets into pipeline, not another strategy. [05:21, 05:50]",
+     "where": "Step 6: campaign, line 86",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Ask for a LinkedIn sequence with copy written from the template. The result has three steps: a connection request, a first message (copy shown on screen), and, with no reply, another message six days later from his LinkedIn profile. Then set the campaign settings and launch straight from Origami. [05:50, 06:19]",
+     "quote": "Then ask for a LinkedIn sequence, with copy written from the template. [05:50]",
+     "where": "Step 6: campaign, line 87",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -28461,13 +28789,25 @@
       "quote": "Reason for routing: signals cost credits, so the strong ones get more channels for return on spend. [14:50]",
       "where": "Channel routing, line 134"
      }
+    ],
+    "account scoring": [
+     {
+      "source": "KBOk_ePE9Fk",
+      "type": "shapes",
+      "from": "account scoring",
+      "to": "linkedin outreach",
+      "reason": "Each lead tier gets its own workflow, and tier 1 may include LinkedIn among several channels.",
+      "quote": "| 1 | All in, potentially multichannel with cold calls, email and LinkedIn | 06:19, 06:46 |",
+      "where": "Step 7: work each tier differently, line 98"
+     }
     ]
    },
    "sources": [
     "DoPx2vGYkoA",
     "hpp8e7NZsDY",
     "JV1rc3lbUZ4",
-    "rAnJtbvq6xo"
+    "rAnJtbvq6xo",
+    "KBOk_ePE9Fk"
    ]
   },
   "web scraping tools": {
@@ -28660,6 +29000,23 @@
      "quote": "Recent use case: the gated attendee list of the Shoptalk conference. [08:31]",
      "where": "Scraping a gated attendee list, line 89",
      "source": "i_c2163FBtU"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Apify scrapes data, used here for LinkedIn. It works like an app store of scrapers, which it calls actors, and also has actors for sources such as Instagram, YouTube and Google Maps. [01:56, 02:26]",
+     "quote": "| Apify | Scrapes data, used here for LinkedIn | 01:56, 02:26 |",
+     "where": "Step 3: tools, line 44",
+     "source": "KBOk_ePE9Fk"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "The reason to use Apify over Apollo is that it is free to start (the captions also appear to say pay as you go). [02:26]",
+     "quote": "Reason for Apify over Apollo: free to start (the captions also appear to say pay as you go). [02:26]",
+     "where": "Step 3: tools, line 50",
+     "source": "KBOk_ePE9Fk"
     }
    ],
    "related": {
@@ -28748,6 +29105,17 @@
       "quote": "Firecrawl then found and scraped the people. [08:57]",
       "where": "Scraping a gated attendee list, line 91"
      }
+    ],
+    "buying signals": [
+     {
+      "source": "KBOk_ePE9Fk",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "buying signals",
+      "reason": "Post engagement is scraped into a CSV with each person's LinkedIn profile, using Apify as the scraper.",
+      "quote": "| Apify | Scrapes data, used here for LinkedIn | 01:56, 02:26 |",
+      "where": "Step 3: tools, line 44"
+     }
     ]
    },
    "sources": [
@@ -28756,7 +29124,8 @@
     "CdHBkAhQHNc",
     "qw0xdTtzK1w",
     "3jIhI-joTMc",
-    "i_c2163FBtU"
+    "i_c2163FBtU",
+    "KBOk_ePE9Fk"
    ]
   },
   "creator and content research": {
