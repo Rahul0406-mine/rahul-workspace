@@ -1,0 +1,126 @@
+[
+ {
+  "Name": "Leonardo da Vinci notebooks",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Pages by the Italian artist and engineer (1452 to 1519), where drawings and tight notes explain how things work.",
+  "How to spot it": "Color: Brown ink #5A3E26 on aged cream #E6D5B0, some red chalk<br />Type: Small slanted hand-writing around the drawing; pair with Homemade Apple<br />Light: Fine parallel lines for shade, no color<br />Shape: Several views of one thing on one page, circles and measuring lines, notes in the gaps",
+  "In a GTM post or video": "Your outreach system drawn as a machine on old paper, with small notes next to each gear.",
+  "Works well in": "Making an explanation look like real thinking.",
+  "Effort": 3,
+  "Recipe": "Draw with a brown fineliner on cream paper, or in Excalidraw with a thin brown line, then set it on a CC0 old paper texture with Multiply.",
+  "Prompt": "old notebook page with ink drawings of a machine seen from three sides, fine parallel shading lines, brown ink on aged cream paper, small slanted hand-written notes around each part, measuring circles and lines, slight stains",
+  "Watch out": "Fake unreadable writing. Write real short notes, people will zoom in.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Da_Vinci_Vitruve_Luc_Viatour.jpg/960px-Da_Vinci_Vitruve_Luc_Viatour.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Leonardo_da_Vinci_-_Clark%2C_19152-19151_verso.jpg/960px-Leonardo_da_Vinci_-_Clark%2C_19152-19151_verso.jpg"
+  ],
+  "Source and license": "Vitruvian Man, Leonardo da Vinci, Public domain, https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg; Notebook sheet (Clark 19152 and 19151, back), Leonardo da Vinci, Public domain, https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Clark,_19152-19151_verso.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+  "Style id": "leonardo-notebooks",
+  "Order": 194
+ },
+ {
+  "Name": "Edvard Munch",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Norwegian painter (1863 to 1944) who bent the whole world to match a feeling.",
+  "How to spot it": "Color: Blood orange sky #D8572A, dark blue, sick green, pale faces<br />Type: Thin uneven brush letters; pair with Amatic SC<br />Light: Evening glow, faces lit like masks<br />Shape: Long wavy lines run through sky, land and people; hollow simple faces",
+  "In a GTM post or video": "A line of pale people with laptops walking toward you under an orange sky, for a post about end of quarter pressure.",
+  "Works well in": "Fear, stress and loneliness.",
+  "Effort": 3,
+  "Recipe": "Sketch wavy guide lines across the full page in Krita first, then paint sky, ground and people along the same lines with a long soft brush.",
+  "Prompt": "crowd of pale worried faces walking toward the viewer on a road, dark clothes, wavy orange and red sky, dark blue water, long flowing brush lines running through everything, thin oil paint, evening",
+  "Watch out": "Copying the screaming face. It is a joke by now; use the sky and the lines with your own scene.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg/960px-Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg"
+  ],
+  "Source and license": "Anxiety, Edvard Munch, Public domain, https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Edvard_Munch",
+  "Style id": "munch",
+  "Order": 195
+ },
+ {
+  "Name": "Egon Schiele",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Austrian artist (1890 to 1918) of sharp, nervous line drawings of people.",
+  "How to spot it": "Color: Bare paper cream #EADFC8, brown, rust red, dull green on skin<br />Type: Narrow uneven hand capitals; pair with Bahiana<br />Light: No real light, odd color patches on skin<br />Shape: Broken angular outline, twisted poses, bony hands, empty background",
+  "In a GTM post or video": "A tired sales rep drawn with a sharp broken line on empty paper, only the hands and face in color.",
+  "Works well in": "Honest, uncomfortable portraits.",
+  "Effort": 4,
+  "Recipe": "Trace a photo with a hard pencil brush in Krita without lifting it much, exaggerate each corner, then color only face and hands.",
+  "Prompt": "half figure of a young man looking sideways, sharp broken black outline, bony expressive hands, patches of rust, dull green and brown on the skin, empty cream paper background, gouache and black chalk, tense twisted pose",
+  "Watch out": "Round soft lines. Every bend here is a corner. Skip his nudes for work posts.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg/960px-Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+  ],
+  "Source and license": "Self-Portrait with Physalis, Egon Schiele, Public domain, https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Egon_Schiele",
+  "Style id": "schiele",
+  "Order": 196
+ },
+ {
+  "Name": "Amedeo Modigliani",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Italian painter (1884 to 1920) of calm people with long necks and almond eyes.",
+  "How to spot it": "Color: Terracotta #B5603C, warm brown, dull blue green<br />Type: Slim soft serif; pair with Cormorant<br />Light: Soft and even, almost none<br />Shape: Long oval face, long neck, thin nose, eyes sometimes without pupils",
+  "In a GTM post or video": "Your team page as four long-necked portraits, same pose, one background color each.",
+  "Works well in": "Elegant portraits that are simple and easy to remember.",
+  "Effort": 3,
+  "Recipe": "In Photopea stretch a front portrait to 125 percent height, liquify the neck longer, then paint it flat in Krita with five colors.",
+  "Prompt": "portrait of a seated woman with a very long neck and oval face, almond eyes, thin long nose, small mouth, terracotta and dull blue green background, thin dark outline, soft warm skin, oil paint on rough canvas",
+  "Watch out": "Stretching a photo and stopping there. It must be painted flat or it looks like an error.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Amedeo_Modigliani_-_Portrait_of_Jeanne_H%C3%A9buterne_%28Portrait_de_Jeanne_H%C3%A9buterne%29_-_BF422_-_Barnes_Foundation.jpg/960px-Amedeo_Modigliani_-_Portrait_of_Jeanne_H%C3%A9buterne_%28Portrait_de_Jeanne_H%C3%A9buterne%29_-_BF422_-_Barnes_Foundation.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Amedeo_Modigliani_-_Alice%2C_ca._1918.jpg/960px-Amedeo_Modigliani_-_Alice%2C_ca._1918.jpg"
+  ],
+  "Source and license": "Portrait of Jeanne Hebuterne, Amedeo Modigliani, Public domain, https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Portrait_of_Jeanne_H%C3%A9buterne_(Portrait_de_Jeanne_H%C3%A9buterne)_-_BF422_-_Barnes_Foundation.jpg; Alice, Amedeo Modigliani, Public domain, https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Alice,_ca._1918.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Amedeo_Modigliani",
+  "Style id": "modigliani",
+  "Order": 197
+ },
+ {
+  "Name": "Piet Mondrian",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Dutch painter (1872 to 1944) who reduced pictures to black lines, white space and three colors.",
+  "How to spot it": "Color: White #F4F1EA, black, red #D4281C, blue #1F4C9A, yellow #F2C81B<br />Type: Plain bold sans in capitals; pair with Archivo Black<br />Light: None<br />Shape: Only straight lines at right angles, uneven boxes, most of them white",
+  "In a GTM post or video": "A weekly pipeline post as an uneven grid: the biggest red box holds the one number that matters.",
+  "Works well in": "Clear order on a page. It works as a layout, not only a painting.",
+  "Effort": 1,
+  "Recipe": "In Figma draw five black bars 14 to 22 px thick. Fill at most three boxes. Move the lines until no two boxes are the same size.",
+  "Prompt": "abstract grid of thick black horizontal and vertical lines on off white, uneven rectangles, one large red block, one small blue block, one small yellow block, most areas empty, flat oil paint, square canvas",
+  "Watch out": "Filling every box with color, or an even grid. At least two thirds stays white.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg/960px-Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tableau_I%2C_by_Piet_Mondriaan.jpg/960px-Tableau_I%2C_by_Piet_Mondriaan.jpg"
+  ],
+  "Source and license": "Composition II in Red, Blue, and Yellow, Piet Mondrian, Public domain, https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg; Tableau I, Piet Mondrian, Public domain, https://commons.wikimedia.org/wiki/File:Tableau_I,_by_Piet_Mondriaan.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Piet_Mondrian",
+  "Style id": "mondrian",
+  "Order": 198
+ },
+ {
+  "Name": "Wassily Kandinsky",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Russian painter (1866 to 1944) who arranged circles, lines and triangles like music.",
+  "How to spot it": "Color: Cream #EDE6D3 with bright small parts: blue, yellow, red, violet, black<br />Type: Geometric sans; pair with Jost<br />Light: None, some soft color glows around circles<br />Shape: Circles inside circles, thin crossing lines, checker pieces, diagonal movement",
+  "In a GTM post or video": "Your buying signals as circles of different size, crossing where a deal starts.",
+  "Works well in": "Showing many forces at the same time without a chart.",
+  "Effort": 2,
+  "Recipe": "In Figma place one large circle off center, then add ten thin lines at two angles and small shapes where they cross. Remove a third at the end.",
+  "Prompt": "abstract composition of circles, half circles, triangles, thin diagonal lines and a small checker grid on cream, one large dark circle with a violet center at upper left, blue, yellow, red and black accents, precise edges, oil on canvas",
+  "Watch out": "Shapes spread evenly over the page. There must be one heavy corner and one light corner.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Vassily_Kandinsky%2C_1923_-_Composition_8%2C_huile_sur_toile%2C_140_cm_x_201_cm%2C_Mus%C3%A9e_Guggenheim%2C_New_York.jpg/960px-Vassily_Kandinsky%2C_1923_-_Composition_8%2C_huile_sur_toile%2C_140_cm_x_201_cm%2C_Mus%C3%A9e_Guggenheim%2C_New_York.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/9/98/Vassily_Kandinsky%2C_1913_-_Color_Study%2C_Squares_with_Concentric_Circles.jpg"
+  ],
+  "Source and license": "Composition 8, Wassily Kandinsky, Public domain, https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg; Color Study, Squares with Concentric Circles, Wassily Kandinsky, Public domain, https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1913_-_Color_Study,_Squares_with_Concentric_Circles.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+  "Style id": "kandinsky",
+  "Order": 199
+ }
+]

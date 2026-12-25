@@ -1,0 +1,120 @@
+[
+ {
+  "Name": "Keith Haring",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "American artist (1958 to 1990) who drew simple moving people with one thick line in subways and on walls.",
+  "How to spot it": "Color: Black line on one flat bright color: red #E4312B, yellow, blue<br />Type: Thick round marker capitals; pair with Bowlby One SC<br />Light: None<br />Shape: One even thick line, no faces, short lines around people to show movement, page filled edge to edge",
+  "In a GTM post or video": "Thick line people passing a phone from hand to hand, short motion lines around the one who answers.",
+  "Works well in": "Messages that must be understood in one second by anyone.",
+  "Effort": 2,
+  "Recipe": "Draw with a chisel marker or a 26 px round stroke in Figma. Give each person one clear action and fill the gaps with short lines.",
+  "Prompt": "crowd of simple faceless people drawn with one even thick black line, short movement lines around them, passing a phone from hand to hand, flat bright yellow background, page filled edge to edge, marker drawing",
+  "Watch out": "His dancing figures, crawling baby and barking dog are protected. Draw your own people with other proportions, or it is a copy.",
+  "Pictures": [],
+  "Source and license": "No picture stored. Still in copyright. His foundation shows his art online.",
+  "See more": "https://www.haring.com/",
+  "Style id": "haring",
+  "Order": 212
+ },
+ {
+  "Name": "Yayoi Kusama (dots without end)",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Japanese artist born in 1929 who covers rooms, objects and canvases with dots and nets.",
+  "How to spot it": "Color: Two loud colors, such as yellow #F5C518 and black, or red and white<br />Type: Heavy round sans; pair with Dela Gothic One<br />Light: None, or mirrors that repeat the light<br />Shape: Dots of changing size wrap around a form and continue behind it",
+  "In a GTM post or video": "A whole card of dots where one single dot has another color: the lead that is ready now.",
+  "Works well in": "Making one simple thing feel endless.",
+  "Effort": 1,
+  "Recipe": "In Figma make one dot row that goes from large to small to large, repeat it, and change the scale where the object bends.",
+  "Prompt": "simple round vase and the wall behind it covered in one continuous pattern of dots, dot size changing to show the curve, two colors only, teal and cream, flat even light, crisp edges",
+  "Watch out": "Her yellow dotted pumpkin and mirror rooms are hers. Use dots on your own object, in your own colors.",
+  "Pictures": [
+   "https://raw.githubusercontent.com/Rahul0406-mine/rahul-workspace/ebc27d3af556a8f1ef1d5e7a10c9ba76e407ae54/Work/content-creation/style-library/images/art/kusama-made.jpg"
+  ],
+  "Source and license": "Dots over a simple shape (our own picture), Style library, Made for this library",
+  "See more": "https://www.tate.org.uk/art/artists/yayoi-kusama-8094",
+  "Style id": "kusama",
+  "Order": 213
+ },
+ {
+  "Name": "Raja Ravi Varma",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Indian painter (1848 to 1906) who showed Indian stories and people with European oil technique. His color prints reached many homes.",
+  "How to spot it": "Color: Rich red #9C2A2A, gold, warm skin, green forest<br />Type: Elegant serif with a Devanagari partner; pair with Rozha One<br />Light: Soft warm stage light on the main person<br />Shape: Realistic people, heavy saris and jewelry, a clear gesture that tells the story",
+  "In a GTM post or video": "A founder in the pose of looking back over the shoulder at the old way of working, warm oil light.",
+  "Works well in": "Storytelling that Indian viewers know at once.",
+  "Effort": 4,
+  "Recipe": "Stage it as a photo with real clothes and one clear gesture. Grade it warm in Darktable and soften the background in Photopea.",
+  "Prompt": "woman in a red and gold sari pausing on a forest path and looking back over her shoulder, two friends beside her, soft warm light, rich fabric folds, realistic oil painting, late 1800s Indian academic style",
+  "Watch out": "Using his gods and goddesses to sell software. These pictures are used in worship, so keep religious ones out of business posts.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Raja_Ravi_Varma_-_Mahabharata_-_Shakuntala.jpg/960px-Raja_Ravi_Varma_-_Mahabharata_-_Shakuntala.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Raja_Ravi_Varma%2C_There_Comes_Papa_%281893%29.jpg/960px-Raja_Ravi_Varma%2C_There_Comes_Papa_%281893%29.jpg"
+  ],
+  "Source and license": "Shakuntala, Raja Ravi Varma, Public domain, https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Mahabharata_-_Shakuntala.jpg; There Comes Papa, Raja Ravi Varma, Public domain, https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_There_Comes_Papa_(1893).jpg",
+  "See more": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+  "Style id": "raja-ravi-varma",
+  "Order": 214
+ },
+ {
+  "Name": "Amrita Sher-Gil",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Hungarian-Indian painter (1913 to 1941) who joined French painting with the calm color of Indian wall art.",
+  "How to spot it": "Color: Earth red #A5472F, olive, mustard, deep brown<br />Type: Quiet modern serif; pair with Yatra One used small<br />Light: Soft, low, almost flat<br />Shape: Few people sitting still, large simple shapes, eyes that look away",
+  "In a GTM post or video": "Three people waiting with their phones face down, for a post about buyers who do not reply.",
+  "Works well in": "Quiet dignity. People who wait and think.",
+  "Effort": 3,
+  "Recipe": "Simplify a photo to eight flat shapes in Krita. Pick four earth colors and mix all others from them.",
+  "Prompt": "three seated young women in plain red, green and mustard clothes looking away in silence, large simple shapes, earth colors, soft flat light, plain brown wall, oil painting with calm visible strokes, 1930s India",
+  "Watch out": "Turning poverty into decoration. Show people with respect and with names where you can.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Amrita_Sher-Gil_Group_of_Three_Girls.jpg/960px-Amrita_Sher-Gil_Group_of_Three_Girls.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Amrita_Sher-Gil_Ancient_Story_Teller_1940_Saraya.jpg/960px-Amrita_Sher-Gil_Ancient_Story_Teller_1940_Saraya.jpg"
+  ],
+  "Source and license": "Group of Three Girls, Amrita Sher-Gil, Public domain, https://commons.wikimedia.org/wiki/File:Amrita_Sher-Gil_Group_of_Three_Girls.jpg; Ancient Story Teller, Amrita Sher-Gil, Public domain, https://commons.wikimedia.org/wiki/File:Amrita_Sher-Gil_Ancient_Story_Teller_1940_Saraya.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+  "Style id": "amrita-sher-gil",
+  "Order": 215
+ },
+ {
+  "Name": "Jamini Roy",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Indian painter (1887 to 1972) who built a modern style from Bengal folk painting: big eyes and thick lines.",
+  "How to spot it": "Color: Brick red #A83A24, yellow ochre, dull green, lamp black, white<br />Type: Thick soft Bengali style brush letters; pair with Galada<br />Light: None<br />Shape: Long almond eyes, thick curved outline, flat body, simple border",
+  "In a GTM post or video": "One big-eyed buyer and one big-eyed seller facing each other, three flat colors.",
+  "Works well in": "Friendly, strong pictures that work very small.",
+  "Effort": 2,
+  "Recipe": "In Inkscape draw with a 16 px brush stroke that gets thin at both ends. Use five earth colors and one plain border.",
+  "Prompt": "seated person with very large almond eyes in side view, thick curved black outline, flat brick red, ochre and white, simple leaf border, earth pigments on cloth, no shading, no background detail",
+  "Watch out": "His pictures are still protected in India. Learn the line, draw your own people, and credit Bengal folk painting when you use it.",
+  "Pictures": [],
+  "Source and license": "No picture stored. Still in copyright in India. Google Arts and Culture shows his paintings; the Kalighat entry has free pictures of the folk style he started from.",
+  "See more": "https://artsandculture.google.com/asset/bengali-woman-jamini-roy-1887-1972/UQGUdYgAuolQgQ",
+  "Style id": "jamini-roy",
+  "Order": 216
+ },
+ {
+  "Name": "Stick figures",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "People drawn with a circle and five lines, so only the action and the idea are left.",
+  "How to spot it": "Color: One black marker #1A1A1A on white, one accent color<br />Type: Your own handwriting; pair with Gochi Hand or Architects Daughter<br />Light: None<br />Shape: Circle head, single line body, big clear arm and leg angles, one prop per person",
+  "In a GTM post or video": "Two stick people: one throws 100 papers in the air, the other hands over a single envelope. No other detail needed.",
+  "Works well in": "Explaining a process quickly. The comic xkcd and the blog Wait But Why prove it can carry long, smart ideas.",
+  "Effort": 1,
+  "Recipe": "Draw in Excalidraw or on paper with a thick marker. Decide the action first, then the angles of arms and legs. Give each person one prop.",
+  "Prompt": "three stick figures with round heads and single line bodies, one throwing many papers into the air, one handing over a single envelope, one waving, thick black marker lines with a slight wobble, white background, one orange accent, hand-written labels",
+  "Watch out": "Faces, clothes and shading. Each extra detail makes it look like a failed drawing in place of a simple one.",
+  "Pictures": [
+   "https://raw.githubusercontent.com/Rahul0406-mine/rahul-workspace/ebc27d3af556a8f1ef1d5e7a10c9ba76e407ae54/Work/content-creation/style-library/images/art/stick-figures-made.jpg"
+  ],
+  "Source and license": "One hundred papers or one letter, Style library, Made for this library",
+  "See more": "https://en.wikipedia.org/wiki/Stick_figure",
+  "Style id": "stick-figures",
+  "Order": 217
+ }
+]

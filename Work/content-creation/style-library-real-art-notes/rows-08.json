@@ -1,0 +1,125 @@
+[
+ {
+  "Name": "Ink line with color wash",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "A quick pen drawing with light watercolor on top, the classic travel sketch look.",
+  "How to spot it": "Color: Pale blue, pink and sand under a brown or black line<br />Type: Loose handwriting; pair with Reenie Beanie<br />Light: White paper is the light, a few soft shadows<br />Shape: Wobbly lively line, color that misses the edges a little",
+  "In a GTM post or video": "A sketch of your desk with every tool named by hand, light color only on the ones you use daily.",
+  "Works well in": "City sketches, funny street scenes and friendly how-to guides.",
+  "Effort": 2,
+  "Recipe": "Trace a photo with a waterproof fineliner, then add three pale colors with a water brush. Leave a third of the page white.",
+  "Prompt": "busy old street scene with many small people, quick brown pen lines, light watercolor in pale blue, pink and sand, color slightly missing the lines, plenty of white paper, humorous 1800s sketch",
+  "Watch out": "Coloring everything up to the line. The gaps give it life.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Street_scene_%284786104%29.jpg/960px-Street_scene_%284786104%29.jpg"
+  ],
+  "Source and license": "Street scene, Thomas Rowlandson, Public domain, https://commons.wikimedia.org/wiki/File:Street_scene_(4786104).jpg",
+  "See more": "https://en.wikipedia.org/wiki/Thomas_Rowlandson",
+  "Style id": "line-and-wash",
+  "Order": 224
+ },
+ {
+  "Name": "Soft pastel",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Powdery color sticks rubbed on rough paper, halfway between drawing and painting.",
+  "How to spot it": "Color: Turquoise #3FA7A3, orange, violet, all a little dusty<br />Type: Soft rounded serif; pair with Fraunces<br />Light: Glowing, colors laid next to each other<br />Shape: Visible strokes, paper showing through, blurred parts beside sharp ones",
+  "In a GTM post or video": "A backstage view of a demo call: people getting ready, in glowing blue and orange.",
+  "Works well in": "Dance, theater and warm portraits.",
+  "Effort": 3,
+  "Recipe": "In Krita use a chalk brush on a rough paper texture. Put two colors side by side, do not blend them with a smudge tool more than once.",
+  "Prompt": "group of dancers seen from above adjusting their dresses, soft pastel on rough paper, layered strokes of turquoise, violet and orange, paper grain showing, glowing stage light, cropped close",
+  "Watch out": "Rubbing it all smooth. Keep the top layer of strokes.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Edgar_Degas_-_Blue_Dancers_%281898_Pushkin_Museum%29.jpg/960px-Edgar_Degas_-_Blue_Dancers_%281898_Pushkin_Museum%29.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Edgar_Degas_-_Two_Dancers%2C_c._1905_-_Google_Art_Project.jpg/960px-Edgar_Degas_-_Two_Dancers%2C_c._1905_-_Google_Art_Project.jpg"
+  ],
+  "Source and license": "Blue Dancers, Edgar Degas, Public domain, https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Blue_Dancers_(1898_Pushkin_Museum).jpg; Two Dancers, Edgar Degas, Public domain, https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Two_Dancers,_c._1905_-_Google_Art_Project.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Pastel",
+  "Style id": "soft-pastel",
+  "Order": 225
+ },
+ {
+  "Name": "Red chalk drawing",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Drawing with one stick of natural red earth, used for studies of heads and hands.",
+  "How to spot it": "Color: Rust red #A34A2E on cream paper<br />Type: Classic italic; pair with EB Garamond Italic<br />Light: Soft shading with the side of the stick, paper left bare for light<br />Shape: Careful outline, fine parallel lines, unfinished edges that fade out",
+  "In a GTM post or video": "A head study of a guest beside their best quote, all in one red.",
+  "Works well in": "Portraits that feel human and close.",
+  "Effort": 3,
+  "Recipe": "Turn a portrait to grey in Photopea, map black to #A34A2E and white to #F1E6D2, then draw over it with a chalk brush in Krita.",
+  "Prompt": "study of a head looking down, red chalk on cream paper, fine parallel shading lines, soft tone on the cheek, neck and shoulders fading into bare paper, Italian Renaissance drawing",
+  "Watch out": "Filling the whole page. The fading edge is what makes it a study.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/7/7e/Michelangelo_Buonarroti_-_Study_of_a_Head_-_WGA15522.jpg"
+  ],
+  "Source and license": "Study of a Head, Michelangelo, Public domain, https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_-_Study_of_a_Head_-_WGA15522.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Red_chalk",
+  "Style id": "red-chalk",
+  "Order": 226
+ },
+ {
+  "Name": "Colored pencil",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Slow layers of wax pencil that build soft, exact color.",
+  "How to spot it": "Color: Gentle mixed color, white paper sparkling through<br />Type: Rounded handwriting; pair with Nunito or Patrick Hand<br />Light: Soft and even<br />Shape: Fine strokes in one direction, light pressure, clear but gentle edges",
+  "In a GTM post or video": "A soft pencil drawing of your workspace as a calm intro card.",
+  "Works well in": "Children's books, animals, food and building sketches.",
+  "Effort": 3,
+  "Recipe": "Work light to dark in five thin layers. On screen, use a pencil brush at 20 percent with paper grain turned on in Krita.",
+  "Prompt": "cat sitting and looking at the viewer, colored pencil drawing on white paper, fine strokes following the fur, layered browns and greys, white paper showing through, soft even light",
+  "Watch out": "Pressing hard from the start. The wax gets shiny and takes no more color.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/3/3b/George_Top%C3%AErceanu_-_Colored_pencil_drawing_of_a_cat.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Colored_pencil_rendering_of_the_Soulard_Branch_of_St._Louis_Public_Library_by_Louis_C._Spiering%2C_ca._1909.jpg/960px-Colored_pencil_rendering_of_the_Soulard_Branch_of_St._Louis_Public_Library_by_Louis_C._Spiering%2C_ca._1909.jpg"
+  ],
+  "Source and license": "Colored pencil drawing of a cat, George Topirceanu, Public domain, https://commons.wikimedia.org/wiki/File:George_Top%C3%AErceanu_-_Colored_pencil_drawing_of_a_cat.jpg; Soulard Branch, St. Louis Public Library, Louis C. Spiering, Public domain, https://commons.wikimedia.org/wiki/File:Colored_pencil_rendering_of_the_Soulard_Branch_of_St._Louis_Public_Library_by_Louis_C._Spiering,_ca._1909.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Colored_pencil",
+  "Style id": "colored-pencil",
+  "Order": 227
+ },
+ {
+  "Name": "Ballpoint pen drawing",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Rich shading made with a normal office pen.",
+  "How to spot it": "Color: Pen blue #1F3FA8 or black on white or lined paper<br />Type: Ballpoint handwriting; pair with Nanum Pen Script<br />Light: Many light layers build deep shine<br />Shape: Tiny crossed strokes, shiny dark parts, sometimes a loose unfinished edge",
+  "In a GTM post or video": "A blue pen portrait on lined notebook paper: what a rep draws during a bad discovery call.",
+  "Works well in": "Showing skill with the cheapest tool there is.",
+  "Effort": 4,
+  "Recipe": "Shade with light circles and build up in layers. Or draw rough on lined paper and photograph it with the pen lying in the frame.",
+  "Prompt": "horse and rider at full speed, black ballpoint pen drawing on white paper, thousands of tiny crossed strokes, deep shiny darks, loose energetic lines at the edges, no background",
+  "Watch out": "Blots of ink. Wipe the tip often.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/0/0e/Polo_Pony%2C_ballpoint_biro_drawing.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/McQueen_ballpoint_biro_drawing_art.jpg/960px-McQueen_ballpoint_biro_drawing_art.jpg"
+  ],
+  "Source and license": "Polo Pony, ballpoint drawing, James Mylne, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Polo_Pony,_ballpoint_biro_drawing.jpg; McQueen, ballpoint drawing, James Mylne, CC BY 3.0, https://commons.wikimedia.org/wiki/File:McQueen_ballpoint_biro_drawing_art.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Ballpoint_pen_artwork",
+  "Style id": "ballpoint-pen",
+  "Order": 228
+ },
+ {
+  "Name": "Marker sketch",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "The fast product drawing look: clear outline, streaky marker tone, one strong shadow.",
+  "How to spot it": "Color: Cool greys, one product color such as orange #F0702A, black line<br />Type: Light engineering capitals; pair with Barlow Condensed<br />Light: One light from the upper side, clear step from light to dark<br />Shape: Lines run past the corners, streaks in one direction, a flat color block behind",
+  "In a GTM post or video": "Your workflow drawn as a small machine with arrows and three notes, as if on day one.",
+  "Works well in": "Product and car design, and anything that should feel like an early idea.",
+  "Effort": 3,
+  "Recipe": "Draw the box with a fineliner in perspective. Fill each side with one marker pass, then a second pass on the dark side. Add a color block behind.",
+  "Prompt": "product sketch of a small box shaped machine with a slot and a dial, black pen outline running past the corners, grey and orange marker strokes with visible streaks, hard shadow under it, flat teal block behind, arrows and short notes, white paper",
+  "Watch out": "Perfect clean fills. The streaks and the lines past the corner say it is a sketch.",
+  "Pictures": [
+   "https://raw.githubusercontent.com/Rahul0406-mine/rahul-workspace/ebc27d3af556a8f1ef1d5e7a10c9ba76e407ae54/Work/content-creation/style-library/images/art/marker-sketch-made.jpg"
+  ],
+  "Source and license": "A small machine that sorts leads, Style library, Made for this library",
+  "See more": "https://en.wikipedia.org/wiki/Marker_pen",
+  "Style id": "marker-sketch",
+  "Order": 229
+ }
+]

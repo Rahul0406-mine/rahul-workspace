@@ -1,0 +1,123 @@
+[
+ {
+  "Name": "One-line drawing",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "A whole picture made with one line that never leaves the paper.",
+  "How to spot it": "Color: Black line on warm white, or white on one flat color<br />Type: Thin sans or a joined script; pair with Raleway Light<br />Light: None, the empty space shows the form<br />Shape: The line crosses itself, long loops join separate things, even thickness",
+  "In a GTM post or video": "One line that starts as a face, becomes a phone line and ends as a handshake.",
+  "Works well in": "Showing that things are connected. Common in logos, tattoos and packaging.",
+  "Effort": 3,
+  "Recipe": "In Figma trace a photo with the pen tool as one open path, 7 px, round ends. If you must jump, make the jump a loop.",
+  "Prompt": "face in side view and an open hand holding a phone drawn with one single continuous black line, even thin line, long loop connecting both, warm white background, large empty space, no shading",
+  "Watch out": "Many short lines passed off as one. People follow it with their eyes and notice.",
+  "Pictures": [
+   "https://raw.githubusercontent.com/Rahul0406-mine/rahul-workspace/ebc27d3af556a8f1ef1d5e7a10c9ba76e407ae54/Work/content-creation/style-library/images/art/single-line-drawing-made.jpg"
+  ],
+  "Source and license": "One line from a face to a speech bubble, Style library, Made for this library",
+  "See more": "https://en.wikipedia.org/wiki/Line_art",
+  "Style id": "single-line-drawing",
+  "Order": 218
+ },
+ {
+  "Name": "Pen and ink with hatching",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Drawing with a metal nib, where rows of lines make all the shadow.",
+  "How to spot it": "Color: Black ink #14110F on cream<br />Type: Old magazine serif; pair with Old Standard TT<br />Light: More lines mean darker, bare paper is the light<br />Shape: Lines swell from thin to thick, rows of strokes follow the form",
+  "In a GTM post or video": "A calm office scene in fine ink lines at the top of a long article.",
+  "Works well in": "Magazine pictures from about 1900, still good for articles that want class.",
+  "Effort": 4,
+  "Recipe": "In Krita use an ink brush with pressure, sketch from a photo, then shade with parallel strokes in one direction per surface.",
+  "Prompt": "four people sitting on a beach seen from the front, pen and ink drawing, lines swelling from thin to thick, rows of parallel strokes for shadow, no grey, cream paper, elegant 1900s magazine illustration",
+  "Watch out": "Hatching in every direction. It turns grey and dirty.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/f/fb/Gibson_Girls_seaside_-cropped-_by_Charles_Dana_Gibson.jpg"
+  ],
+  "Source and license": "Gibson Girls at the seaside, Charles Dana Gibson, Public domain, https://commons.wikimedia.org/wiki/File:Gibson_Girls_seaside_-cropped-_by_Charles_Dana_Gibson.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Hatching",
+  "Style id": "pen-ink-line",
+  "Order": 219
+ },
+ {
+  "Name": "Thick oil paint (impasto)",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Oil paint put on so thick that the strokes stand up from the canvas.",
+  "How to spot it": "Color: Strong unmixed colors, streaks of two colors in one stroke<br />Type: Very plain bold sans so the paint can be loud; pair with Archivo Black<br />Light: Real light catches the ridges of paint<br />Shape: Visible knife and brush marks, thick edges, no small detail",
+  "In a GTM post or video": "A close-up of thick paint as the background of a one-line cover.",
+  "Works well in": "Making a picture feel handmade and physical.",
+  "Effort": 2,
+  "Recipe": "Put thick acrylic with gel on a board using an old card. Photograph it with a lamp from the side. That photo is your texture for months.",
+  "Prompt": "extreme close up of thick oil paint, ridges and knife marks, deep blue streaked with white and orange, side light catching each ridge, glossy surface, strong texture",
+  "Watch out": "A digital filter with the same bump everywhere. Real paint is thick in some places and thin in others.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Impasto_detail.jpg/960px-Impasto_detail.jpg"
+  ],
+  "Source and license": "Impasto detail, TheGoodEndedHappily, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Impasto_detail.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Impasto",
+  "Style id": "oil-impasto",
+  "Order": 220
+ },
+ {
+  "Name": "Smooth oil glazing",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Many thin see-through layers of oil paint that give deep, clean, glowing color.",
+  "How to spot it": "Color: Deep ruby #7A1420, black, warm skin<br />Type: Thin elegant serif; pair with Cormorant<br />Light: Light seems to come from inside the color<br />Shape: No brush marks, very fine detail, crisp edges next to soft ones",
+  "In a GTM post or video": "A slow close-up of a deep red folded cloth with the price of a bad hire in small gold type.",
+  "Works well in": "Luxury, trust and old quality.",
+  "Effort": 5,
+  "Recipe": "Start from a sharp photo with one soft light. In Krita add thin color layers on Multiply at 10 percent until the color gets deep.",
+  "Prompt": "portrait of a man in a large folded deep red headcloth on a black background, smooth oil glazing, no visible brush marks, very fine detail in skin and cloth, soft light from the left, glowing deep color, 1400s Flemish",
+  "Watch out": "Strong contrast plus sharpening. It should glow, not crunch.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29.jpg/960px-Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29.jpg"
+  ],
+  "Source and license": "Portrait of a Man in a Turban, Jan van Eyck, Public domain, https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_in_a_Turban_(Jan_van_Eyck).jpg",
+  "See more": "https://en.wikipedia.org/wiki/Glaze_(painting_technique)",
+  "Style id": "oil-glaze",
+  "Order": 221
+ },
+ {
+  "Name": "Acrylic painting",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Fast drying plastic paint: flat, bright, and easy to paint over.",
+  "How to spot it": "Color: Clean strong colors, such as teal #1C8C8C, orange, pink<br />Type: Bold friendly sans; pair with Baloo 2<br />Light: Simple, in two or three steps<br />Shape: Hard edges between areas, visible wide brush strokes, layers on top of layers",
+  "In a GTM post or video": "Bright painted shapes behind a cut-out photo of you for a video cover.",
+  "Works well in": "Murals, posters and modern illustration.",
+  "Effort": 2,
+  "Recipe": "Paint wide shapes on paper with a 5 cm brush, let it dry 20 minutes, add a second color on top, photograph in daylight.",
+  "Prompt": "abstract landscape with a sun made of wide flat brush strokes, bright orange, teal and pink acrylic paint, hard edges, layers painted over each other, matte surface, large canvas",
+  "Watch out": "Trying to blend it softly like oil. It dries too fast; use steps of color.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%27Abstract_landscape_with_sun%27_-_large_acrylic_painting_on_canvas%2C_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek%2C_free_image_of_art_in_high_resolutions.jpg/960px-%27Abstract_landscape_with_sun%27_-_large_acrylic_painting_on_canvas%2C_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek%2C_free_image_of_art_in_high_resolutions.jpg"
+  ],
+  "Source and license": "Abstract landscape with sun, Fons Heijnsbroek, CC0, https://commons.wikimedia.org/wiki/File:'Abstract_landscape_with_sun'_-_large_acrylic_painting_on_canvas,_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek,_free_image_of_art_in_high_resolutions.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Acrylic_paint",
+  "Style id": "acrylic",
+  "Order": 222
+ },
+ {
+  "Name": "Ink wash",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Ink thinned with water and brushed on, so one bottle gives every tone.",
+  "How to spot it": "Color: Brown #6A4B32 or black, down to almost nothing<br />Type: Soft italic serif; pair with Libre Caslon Text Italic<br />Light: Pale far away, dark close by<br />Shape: Wet edges, simple masses, very little line",
+  "In a GTM post or video": "Four small wash sketches as the storyboard of your next video.",
+  "Works well in": "Fast mood sketches, storyboards and landscapes.",
+  "Effort": 2,
+  "Recipe": "Mix three cups of ink: light, middle, dark. Paint the light areas first and let each layer dry. Scan or photograph flat.",
+  "Prompt": "river landscape with large dark trees in front and pale hills far away, brown ink wash on cream paper, wet soft edges, three tones only, few pen lines, bright empty sky",
+  "Watch out": "Going back into a half dry area. It leaves blotches.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Claude_Lorrain%2C_Landscape_with_a_Bridge%2C_c._1630-1635%2C_NGA_60898.jpg/960px-Claude_Lorrain%2C_Landscape_with_a_Bridge%2C_c._1630-1635%2C_NGA_60898.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Claude_Lorrain%2C_River_Landscape%2C_c._1635-1638%2C_NGA_53103.jpg/960px-Claude_Lorrain%2C_River_Landscape%2C_c._1635-1638%2C_NGA_53103.jpg"
+  ],
+  "Source and license": "Landscape with a Bridge, Claude Lorrain, CC0, https://commons.wikimedia.org/wiki/File:Claude_Lorrain,_Landscape_with_a_Bridge,_c._1630-1635,_NGA_60898.jpg; River Landscape, Claude Lorrain, CC0, https://commons.wikimedia.org/wiki/File:Claude_Lorrain,_River_Landscape,_c._1635-1638,_NGA_53103.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Ink_wash_painting",
+  "Style id": "ink-wash",
+  "Order": 223
+ }
+]

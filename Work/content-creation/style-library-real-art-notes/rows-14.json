@@ -1,0 +1,124 @@
+[
+ {
+  "Name": "Arabic calligraphy",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Writing as the highest art: letters that stretch, stack and turn into a picture.",
+  "How to spot it": "Color: Black or gold ink on cream, blue and gold borders<br />Type: The writing is the art; for small Latin text pair with Amiri<br />Light: None<br />Shape: Long sweeping curves, thick and thin from a cut reed pen, letters stacked in one shape",
+  "In a GTM post or video": "Your name written by a calligrapher as a signature stamp for articles.",
+  "Works well in": "Names, titles and signatures with real weight.",
+  "Effort": 5,
+  "Recipe": "Commission a calligrapher, or set real text in the free Amiri font and give it space. Always have a reader check it.",
+  "Prompt": "abstract sweeping reed pen strokes, thick and thin curves stacked into one balanced shape, black ink on cream paper, gold speckles, narrow blue and gold border, no readable words",
+  "Watch out": "AI pictures write nonsense letters, and wrong or holy text can offend. Never use a verse as decoration.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Page_of_Calligraphy_MET_DP-14016-001.jpg/960px-Page_of_Calligraphy_MET_DP-14016-001.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Tughra_Suleiman.jpg/960px-Tughra_Suleiman.jpg"
+  ],
+  "Source and license": "Page of Calligraphy, Sultan Muhammad Nur, CC0, https://commons.wikimedia.org/wiki/File:Page_of_Calligraphy_MET_DP-14016-001.jpg; Tughra of Suleiman the Magnificent, Ottoman court workshop, scan by Thadswanek, Public domain, https://commons.wikimedia.org/wiki/File:Tughra_Suleiman.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Islamic_calligraphy",
+  "Style id": "arabic-calligraphy",
+  "Order": 260
+ },
+ {
+  "Name": "Azulejo tiles",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Portuguese and Spanish painted tiles, often blue on white, covering whole walls.",
+  "How to spot it": "Color: Cobalt #27489B on white, sometimes yellow<br />Type: Curved old Iberian serif; pair with Playfair Display SC<br />Light: Glossy tile, small light reflections<br />Shape: Picture runs across a square tile grid, thin tile lines, rich frame",
+  "In a GTM post or video": "Nine posts that form one blue tile picture on your Instagram grid.",
+  "Works well in": "Turning a wall, or a profile grid, into one big picture.",
+  "Effort": 2,
+  "Recipe": "Turn a drawing to one blue in Photopea, cut it with a square grid, change each tile brightness by 3 percent and add a thin grey gap.",
+  "Prompt": "large scene with people and trees painted in cobalt blue on a grid of white square tiles, ornate painted frame, thin gaps between tiles, glossy glaze, some tiles slightly different in tone",
+  "Watch out": "A pattern with no tile lines. The grid is half of the look.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Azulejo_panels_at_Igreja_do_Carmo_-_Apr_2008.jpg/960px-Azulejo_panels_at_Igreja_do_Carmo_-_Apr_2008.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Azulejo_-_Igreja_de_S%C3%A3o_Bento_-_Ribeira_Brava.jpg/960px-Azulejo_-_Igreja_de_S%C3%A3o_Bento_-_Ribeira_Brava.jpg"
+  ],
+  "Source and license": "Azulejo wall, Igreja do Carmo, Porto, Ken and Nyetta (photo), CC BY 2.0, https://commons.wikimedia.org/wiki/File:Azulejo_panels_at_Igreja_do_Carmo_-_Apr_2008.jpg; Azulejo, Igreja de Sao Bento, Ribeira Brava, H. Zell (photo), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Azulejo_-_Igreja_de_S%C3%A3o_Bento_-_Ribeira_Brava.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Azulejo",
+  "Style id": "azulejo",
+  "Order": 261
+ },
+ {
+  "Name": "Celtic knotwork",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Bands that weave over and under without end, from old Irish and British books and stones.",
+  "How to spot it": "Color: Dark green, ochre #C99A3B, red, purple on calfskin cream<br />Type: Uncial letters; pair with Uncial Antiqua<br />Light: None<br />Shape: Endless woven band, over then under, animals biting their own tails, huge first letter",
+  "In a GTM post or video": "A knot frame around one quote about long customer relationships.",
+  "Works well in": "Bonds, long time and patience.",
+  "Effort": 3,
+  "Recipe": "Use a free Celtic knot generator or font, bring it into Inkscape, and color the band in three tones.",
+  "Prompt": "large decorated first letters filled with endless woven bands, spirals and small animals, ochre, green, red and purple on cream calfskin, very fine detail, medieval Irish manuscript page",
+  "Watch out": "A crossing where both bands are on top. Also check symbols first, a few Celtic crosses are misused by hate groups.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/8/8e/KellsFol292rIncipJohn.jpg"
+  ],
+  "Source and license": "Book of Kells, opening of John (folio 292r), Unknown monks, Public domain, https://commons.wikimedia.org/wiki/File:KellsFol292rIncipJohn.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Celtic_knot",
+  "Style id": "celtic-knot",
+  "Order": 262
+ },
+ {
+  "Name": "Batik",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Cloth patterned with hot wax before dyeing. Java in Indonesia is its most famous home.",
+  "How to spot it": "Color: Soga brown #7B4A22, indigo, cream<br />Type: Soft curved serif; pair with Gloock<br />Light: None<br />Shape: Fine dots and lines, repeated fields, thin crackle where wax broke",
+  "In a GTM post or video": "A brown and indigo strip along the edge of your slides, credited as Javanese batik.",
+  "Works well in": "Warm, rich backgrounds with a story.",
+  "Effort": 2,
+  "Recipe": "Draw one motif with dotted lines in Inkscape, repeat it on the diagonal, and multiply a CC0 crackle texture in brown.",
+  "Prompt": "cotton cloth with diagonal rows of curved motifs, soga brown and indigo on cream, fine dotted lines, thin dye crackle, handmade wax resist, flat view",
+  "Watch out": "Some court patterns had rules about who may wear them. Buy or license from Indonesian makers and name the pattern. Batik is on the UNESCO heritage list.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/e/e7/Batik_Indonesia.jpg"
+  ],
+  "Source and license": "Batik from Indonesia, MartijnL (photo), CC BY-SA 3.0 nl, https://commons.wikimedia.org/wiki/File:Batik_Indonesia.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Batik",
+  "Style id": "batik",
+  "Order": 263
+ },
+ {
+  "Name": "Aboriginal dot painting",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Paintings by Aboriginal artists of the Australian desert. Dots and signs carry stories of land and law.",
+  "How to spot it": "Color: Ochre #B5652B, white, black, deep red<br />Type: Keep text off the art; use a plain sans beside it<br />Light: None<br />Shape: Fields of dots, circles joined by lines, seen as if from above",
+  "In a GTM post or video": "Do not make your own version. Feature and pay an artist, with their name first, if a project really fits.",
+  "Works well in": "Learning about country, story and place. Best seen, bought and credited, not copied.",
+  "Effort": 5,
+  "Recipe": "Buy or license from an artist or a community art center and follow their terms. For a plain dot texture, use halftone or pointillism in place of this.",
+  "Prompt": "abstract field of small round dots in slowly changing size and color, seen from above, sand, rust and white, soft waves, no symbols, no circles joined by lines, generic dot texture that does not copy any Indigenous art",
+  "Watch out": "The symbols belong to families and can be sacred. Copying them, or making \"Aboriginal style\" images, is a known harm in Australia. The prompt here asks only for a neutral dot texture.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Coolamon_with_dot-painting.JPG/960px-Coolamon_with_dot-painting.JPG"
+  ],
+  "Source and license": "Coolamon (carrying dish) with dot painting, Schomynv (photo), Public domain, https://commons.wikimedia.org/wiki/File:Coolamon_with_dot-painting.JPG",
+  "See more": "https://en.wikipedia.org/wiki/Contemporary_Indigenous_Australian_art",
+  "Style id": "aboriginal-dot",
+  "Order": 264
+ },
+ {
+  "Name": "African wax print",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Bright printed cotton worn across West and Central Africa, with large symbols and names people give to each pattern.",
+  "How to spot it": "Color: Strong contrast: blue #1B4FA0, orange, yellow, green<br />Type: Heavy friendly sans; pair with Bowlby One<br />Light: None<br />Shape: Large repeated object, thick outline, fine crackle lines, second color a little off",
+  "In a GTM post or video": "A print with your own object, such as an envelope or a phone, as slide background.",
+  "Works well in": "Bold patterns that speak. Some prints carry a message.",
+  "Effort": 1,
+  "Recipe": "In Figma draw one object with a 12 px outline, set it in a half-drop repeat, shift the second color by 4 px, and add thin crackle lines.",
+  "Prompt": "repeating pattern of large round shapes and birds, thick outlines, orange, deep blue and yellow, thin crackle lines, second color slightly out of place, cotton cloth, flat view",
+  "Watch out": "Calling it one \"African style\". Prints have names and home regions, and the industry has a Dutch and Javanese past. Credit the cloth or designer you use.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Waxprints_in_a_West_African_Shop.jpg/960px-Waxprints_in_a_West_African_Shop.jpg"
+  ],
+  "Source and license": "Wax prints in a West African shop, Alexander Sarlay, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Waxprints_in_a_West_African_Shop.jpg",
+  "See more": "https://en.wikipedia.org/wiki/African_wax_prints",
+  "Style id": "african-wax-print",
+  "Order": 265
+ }
+]

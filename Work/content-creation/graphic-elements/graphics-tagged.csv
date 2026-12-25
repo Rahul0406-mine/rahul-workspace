@@ -1,0 +1,1059 @@
+id,source,creator,name,still_or_moving,elements_seen,status
+Lni01,long,Nick Saraev,Price comparison cards,moving,Strike-through; Outline box round a detail; Card with a heading and text; Title with a smaller line; Price tag; Card grid,counted
+Lni02,long,Nick Saraev,Count-up stat with donut,moving,Straight line; Ring; Card with a heading and text; Title with a smaller line; Big number with a label; Counter; Progress ring; Donut chart,counted
+Lni03,long,Nick Saraev,Five step process row,moving,Straight line; Straight arrow; Small label text; Card with a heading and text; Flow box; Title with a smaller line; Flow with arrows,counted
+Lni04,long,Nick Saraev,Headline only with blur wipe,moving,Headline text; Blurred ground; Card with a heading and text,counted
+Lni05,long,Nick Saraev,Setting slider,moving,Empty track behind a bar; Dot; Small label text; Card with a heading and text; Title with a smaller line; Slider; Scale with a marker,counted
+Lni06,long,Nick Saraev,Typing prompt card,moving,Dashed box; Cursor; Small label text; Code-style text; Card with a heading and text; Pill label; Counter; Prompt being typed,counted
+Lni07,long,Nick Saraev,Filtering funnel,moving,Dot; Trapezoid; Card with a heading and text; Title with a smaller line; Big number with a label; Counter; Funnel,counted
+Lni08,long,Nick Saraev,Hero stat,moving,"Straight line; Card with a heading and text; Status chip; Big number with a label; Counter; Bar row: name, bar, value; One big number",counted
+Lni09,long,Nick Saraev,Ranked bars,moving,"Bar; Card with a heading and text; Title with a smaller line; Counter; Bar row: name, bar, value; Horizontal bar chart",counted
+Lni10,long,Nick Saraev,Self drawing line chart,moving,Dashed line; Chart line; Chart grid lines; Dot; Filled area under a line; Small label text; Card with a heading and text; Title with a smaller line; Big number with a label; Axes with labels; Line chart,counted
+Lni11,long,Nick Saraev,Before and after,moving,Straight arrow; Small label text; Card with a heading and text; Status chip; Title with a smaller line; From and to pair; Big number with a label; Before and after,counted
+Lni12,long,Nick Saraev,Pipeline token,moving,Dot; Glow; Card with a heading and text; Flow box; Big number with a label; Counter; Stage track,counted
+Lni13,long,Nick Saraev,Ticking checklist,moving,Strike-through; Check mark; Card with a heading and text; Check row; Counter; Checklist,counted
+Lni14,long,Nick Saraev,Chat thread,moving,Dot; Round person picture; Card with a heading and text; Prompt box; Speech or chat bubble; Chat thread,counted
+Lni15,long,Nick Saraev,Terminal run,moving,Cursor; Code-style text; Card with a heading and text; App window; Terminal window; Terminal session,counted
+Lni16,long,Nick Saraev,Delegation tree,moving,Straight line; Card with a heading and text; Flow box; Title with a smaller line; One splits into many; Split into branches; Team chart,counted
+Lni17,long,Nick Saraev,"One task, four agents",moving,Card with a heading and text; Flow box; Title with a smaller line; Progress bar; One splits into many; Many join into one; Split into branches; Many into one,counted
+Lni18,long,Nick Saraev,Serif headline on horizon glow,still,Headline text; One word in the accent colour; Slanted serif text; Glow; Face camera box; Quote or statement card,counted
+Lni19,long,Nick Saraev,Pyramid,still,Triangle; Small label text; Title with a smaller line; Pyramid,counted
+Lni20,long,Nick Saraev,Social post card,still,Name line with a picture; Social post card; Social post as a picture,counted
+Lni21,long,Nick Saraev,Article card,still,Headline text; Photo or picture; Card with a heading and text; Document page; Page to read,counted
+Lni22,long,Nick Saraev,Retro OS news card,still,Code-style text; Pixel lettering; Caption; App window; Title card,counted
+Lni23,long,Nick Saraev,Screen share on sage with face cam,still,App window; Face camera box; Board with a face box,counted
+Ldi01,long,Diandra Escobar,Teal grid with face cam,moving,Grid or dot ground; Pill label; Face camera box; Board with a face box,counted
+Ldi02,long,Diandra Escobar,Numbered post reveal,moving,Small label text; Number; Social post card,counted
+Ldi03,long,Diandra Escobar,Cyan caps lower third,moving,Caption; Caption with one stressed word,counted
+Ldi04,long,Diandra Escobar,Glass card stack,moving,Card with a heading and text; Stack of cards; Title with a smaller line,counted
+Ldi05,long,Diandra Escobar,Viral white title,still,Headline text; One word in the accent colour,counted
+Ldi06,long,Diandra Escobar,Perspective row of post cards,still,Grid or dot ground; Big number with a label; Social post card; Wall of screens or cards,counted
+Ldi07,long,Diandra Escobar,Profile screenshot with numbered circle,still,Outline box round a detail; Blurred ground; Number badge; Social post card,counted
+Ldi08,long,Diandra Escobar,Message with coloured annotation boxes,still,Outline box round a detail; Tag; Speech or chat bubble; Marked-up example,counted
+Ldi09,long,Diandra Escobar,Chat bubbles,moving,Highlight block behind words; Speech or chat bubble; Chat thread,counted
+Ldi10,long,Diandra Escobar,Glowing intent ladder,moving,Star or sparkle; Small label text; Number; Drawn object; Glow; Title with a smaller line; Ladder,counted
+Ldi11,long,Diandra Escobar,Glowing chess pieces,moving,Headline text; Drawn object; 3D object; Glow; Grid or dot ground,counted
+Ldi12,long,Diandra Escobar,"You with News, Brand and Person arrows",moving,Curved arrow; Small label text; Stick figure; Card with a heading and text; Many into one,counted
+Ldi13,long,Diandra Escobar,Teal keyboard of round keys,still,Circle; Drawn object; Caption; Row or grid of icons,counted
+Ldi14,long,Diandra Escobar,Laptop and blackboard with circle face cam,still,Triangle; Small label text; Handwritten text; Laptop frame; Round face camera; Funnel,counted
+Ldi15,long,Diandra Escobar,Light grey three post cards,still,Social post card; Wall of screens or cards,counted
+Ldi16,long,Diandra Escobar,Level stairs,moving,Step or slab with depth; Small label text; Glow; Speech or chat bubble; Stacked layers; Stairs,counted
+Ldi17,long,Diandra Escobar,Glowing sparkle bullets,moving,Star or sparkle; Small label text; Icon row; Numbered list,counted
+Ldi18,long,Diandra Escobar,Stat chart card with number bullets,moving,Straight arrow; Chart line; Marker swipe; One word in the accent colour; Card with a heading and text; Bullet line; Big number with a label; Axes with labels; Line chart,counted
+Ldi19,long,Diandra Escobar,Five fields node diagram,moving,Curved line; Underline; Glow; Card with a heading and text; Pill label; Title with a smaller line; One splits into many; Split into branches,counted
+Ldi20,long,Diandra Escobar,Compass and crowd,moving,Hand-drawn circle; Small label text; Round person picture; Drawn object; Drawn world with labels,counted
+Ldi21,long,Diandra Escobar,Alarm clock caption,moving,Icon; Drawn object; Caption; Caption with one stressed word,counted
+Ldi22,long,Diandra Escobar,Outro URL over changing page card,moving,Small label text; One word in the accent colour; Glow; App window,counted
+Ldi23,long,Diandra Escobar,Floating words row,moving,Straight line; Glow; Caption with one stressed word,counted
+Lha01,long,Harry Long,Glow typed headline,moving,Cursor; Headline text; Glow; Title card,counted
+Lha02,long,Harry Long,Step card,moving,Headline text; Small label text; Title card,counted
+Lha03,long,Harry Long,Label tag over article card,moving,Card with a heading and text; Tag; Round face camera; Document page,counted
+Lha04,long,Harry Long,Lower third offer card,moving,Headline text; One word in the accent colour; Glow; Icon tile,counted
+Lha05,long,Harry Long,Pale cyan flash wipe,moving,,only a move or scene change
+Lha06,long,Harry Long,Brand card with glow,moving,Small label text; Logo; Glow; Title card,counted
+Lha07,long,Harry Long,White article card beside face cam,still,Headline text; Card with a heading and text; Face camera box; Document page; Board with a face box,counted
+Lha08,long,Harry Long,Circle face cam on screen share,still,App window; Round face camera; Board with a face box,counted
+Lha09,long,Harry Long,Chat popup cards,moving,Card with a heading and text; Speech or chat bubble; Chat thread,counted
+Lha10,long,Harry Long,Crowd with glowing logos,still,Logo; Drawn object; Glow; Icon tile,counted
+Lha11,long,Harry Long,Logo with glow headline,still,Headline text; Logo; Glow; Title card,counted
+Lha12,long,Harry Long,Highlight label with list text,still,Headline text; Small label text; Tag,counted
+Lha13,long,Harry Long,Prompt tag bottom right,still,Tag; App window,counted
+Lha14,long,Harry Long,"Typed ""5 Step Process"" title",moving,Cursor; Headline text; Glow; Title card,counted
+Lha15,long,Harry Long,Bold caption,still,Glow; Caption,counted
+Lha16,long,Harry Long,Golden hour timer,moving,Ring; Headline text; Counter; Progress ring,counted
+Lha17,long,Harry Long,Tip title card,moving,Headline text; Small label text; Progress dots; Title card,counted
+Lha18,long,Harry Long,Floating comment pills,moving,Round person picture; Pill label; Speech or chat bubble; Wall of screens or cards,counted
+Lha19,long,Harry Long,Numbered checklist,moving,Number; Title with a smaller line; Numbered row; Numbered list,counted
+Lha20,long,Harry Long,Big stat with bars,moving,Small label text; One word in the accent colour; Logo; Big number with a label; Set of columns; One big number,counted
+Lha21,long,Harry Long,Highlight word caption,still,Caption; Caption with one stressed word,counted
+Lna01,long,Nate Herk,Pixel mascot terminal boot,moving,Cursor; Pixel lettering; Mascot; Terminal window,counted
+Lna02,long,Nate Herk,Four level title grid,moving,Number; Mascot; Card with a heading and text; Pill label; Title with a smaller line; Numbered row; Side-by-side columns,counted
+Lna03,long,Nate Herk,Face cam pill callouts,moving,Dot; Pill label; Full face with a caption,counted
+Lna04,long,Nate Herk,Dim versus bright number cards,moving,Dimmed rest; Card with a heading and text; Big number with a label; Counter; Two sides,counted
+Lna05,long,Nate Herk,Never versus ask cards,moving,Check mark; Cross; One word in the accent colour; Card with a heading and text; Title with a smaller line; Two sides,counted
+Lna06,long,Nate Herk,Terminal with orange highlight box,moving,Outline box round a detail; Terminal window,counted
+Lna07,long,Nate Herk,Terminal window typing prompt,moving,Outline box round a detail; Cursor; App window; Terminal window; Terminal session,counted
+Lna08,long,Nate Herk,Cream docs page with yellow highlight,moving,Highlight block behind words; Document page; Page to read,counted
+Lna09,long,Nate Herk,Tweet card with close button,moving,Button; Name line with a picture; Social post card; Social post as a picture,counted
+Lna10,long,Nate Herk,Mode flow diagram,moving,Straight arrow; One word in the accent colour; Flow box; Title with a smaller line; Flow with arrows,counted
+Lna11,long,Nate Herk,Two bar chart,moving,Title with a smaller line; Counter; Set of columns; Column chart,counted
+Lna12,long,Nate Herk,Row of numbered mascots,moving,Number; Mascot; Title with a smaller line; Caption; Row or grid of icons,counted
+Lna13,long,Nate Herk,Centred headline with one coral phrase,moving,Headline text; One word in the accent colour,counted
+Lna14,long,Nate Herk,Donut share,moving,Ring; Big number with a label; Counter; Progress ring; Donut chart,counted
+Lna15,long,Nate Herk,Before and after percentages,moving,Card with a heading and text; Title with a smaller line; Big number with a label; Two sides; Before and after,counted
+Lna16,long,Nate Herk,Five fixes index,moving,Number; Dimmed rest; Card with a heading and text; Title with a smaller line; Card grid,counted
+Lna17,long,Nate Herk,Big numbered tile,moving,Number; Slanted serif text; Icon; Dimmed rest; Card with a heading and text,counted
+Lna18,long,Nate Herk,Cost bar pair,moving,Empty track behind a bar; Pill label; Title with a smaller line; Big number with a label; Set of columns; Column chart,counted
+Lna19,long,Nate Herk,Cache comparison cards,moving,Card with a heading and text; Pill label; VS badge; Title with a smaller line; Two sides,counted
+Lna20,long,Nate Herk,CLAUDE.md code card,moving,Code-style text; Title with a smaller line; App window; Terminal window,counted
+Lna21,long,Nate Herk,Notification toast,moving,Icon; Notification,counted
+Lna22,long,Nate Herk,Usage meter card,moving,Empty track behind a bar; Small label text; Logo; Big number with a label; Progress bar; Share bar,counted
+Lgr01,long,Greg Isenberg,Podcast bumper,moving,Headline text; Drawn object; Face camera box; Title card,counted
+Lgr02,long,Greg Isenberg,Corner caption on face cam,moving,Caption; Full face with a caption,counted
+Lgr03,long,Greg Isenberg,Whiteboard with face cam inset,moving,Straight arrow; Flow box; Face camera box; Board panel on a ground; Board with a face box,counted
+Lgr04,long,Greg Isenberg,Notes table page,moving,Table grid; Face camera box; Document page; Table; Board with a face box,counted
+Lgr05,long,Greg Isenberg,Bookshelf face cam,still,Full face with a caption,counted
+Lgr06,long,Greg Isenberg,RULE #2 title,moving,Headline text; Number; Slanted serif text,counted
+Lgr07,long,Greg Isenberg,Brex logo card,still,Logo,counted
+Lgr08,long,Greg Isenberg,Brex screenshot with face cam,moving,Colour fade; App window; Face camera box; Board with a face box,counted
+Lgr09,long,Greg Isenberg,6 Core Skills tiles,moving,Icon; Colour fade; Card with a heading and text; Title with a smaller line; Row or grid of icons,counted
+Lgr10,long,Greg Isenberg,Glow bullets,moving,Dot; Glow; Colour fade; Bullet line; Numbered list,counted
+Lgr11,long,Greg Isenberg,Caption with dimmed last word,moving,Dimmed rest; Caption,counted
+Lgr12,long,Greg Isenberg,Excalidraw board,moving,Grid or dot ground; Flow box; Face camera box; Board panel on a ground; Board with a face box,counted
+Lgr13,long,Greg Isenberg,Dotted grid float,moving,Logo; Grid or dot ground; Card with a heading and text; App window; Wall of screens or cards,counted
+Lgr14,long,Greg Isenberg,Stock B-roll,still,Photo or picture; Full footage with text,counted
+Lgr15,long,Greg Isenberg,Bumper stage 2 orange,moving,Headline text; Drawn object; Title card,counted
+Lgr16,long,Greg Isenberg,Bumper stage 3 lime,moving,Headline text; Face camera box; Title card,counted
+Lgr17,long,Greg Isenberg,Dark slide with file tree,moving,Outline box round a detail; Headline text; Bullet line; Face camera box; Folder,counted
+Sni001,short,Nick Saraev,Short phrase caption pill,moving,Caption,counted
+Sni002,short,Nick Saraev,Grid background with faint burst,still,Burst or star; Grid or dot ground,counted
+Sni003,short,Nick Saraev,"Graphic on top, head popping out of face card",moving,"Cut-out person; Face camera box; Graphic above, face below",counted
+Sni004,short,Nick Saraev,Full frame talking head with low caption,still,Caption; Full face with a caption,counted
+Sni005,short,Nick Saraev,Roaming pixel mascot sticker,moving,Mascot,counted
+Sni006,short,Nick Saraev,Bold title plus handwritten underlined line,moving,Underline; Handwritten text; Title with a smaller line,counted
+Sni007,short,Nick Saraev,Comment keyword call to action,moving,Marker swipe; Handwritten text; Comment-this-word strip; Full face with a caption,counted
+Sni008,short,Nick Saraev,Browser card scrolling with scan bar,moving,Bar; Photo or picture; App window; Full app screen,counted
+Sni009,short,Nick Saraev,Tilted branded title card,moving,Drawn object; Card with a heading and text,counted
+Sni010,short,Nick Saraev,Card torn in two,moving,Drawn object; Card with a heading and text,counted
+Sni011,short,Nick Saraev,Data table filling row by row,moving,"Coloured heading strip; Check row; Bar row: name, bar, value; Table grid; Table",counted
+Sni012,short,Nick Saraev,Fanned document stack with app badge,moving,"Selection box with handles; Icon tile; Stack of cards; Title with a smaller line; Bar row: name, bar, value; Cursor click; Horizontal bar chart",counted
+Sni013,short,Nick Saraev,Comparison grid with check icons,moving,Circle; Check mark; Table grid; Check matrix,counted
+Sni014,short,Nick Saraev,Map card with dropping pins,moving,Map pin; Map shape; Pill label; Map with pins,counted
+Sni015,short,Nick Saraev,Two app tiles with checks,moving,Check mark; Logo; Icon tile,counted
+Sni016,short,Nick Saraev,Cursor highlights values on a page,moving,Highlight block behind words; Price tag; App window; Cursor click; Full app screen,counted
+Sni017,short,Nick Saraev,Label card dropped over blurred page,moving,Blurred ground; Dimmed rest; Card with a heading and text; Icon tile,counted
+Sni018,short,Nick Saraev,Generated key toast,moving,Check mark; Code-style text; Notification,counted
+Sni019,short,Nick Saraev,Card rising out of folder,moving,Underline; Logo; Card with a heading and text; Folder,counted
+Sni020,short,Nick Saraev,Dark code panel typing under page,moving,Code-style text; Coloured heading strip; Terminal window,counted
+Sni021,short,Nick Saraev,Root to children connector tree,moving,Elbow line; Icon; Icon tile; One splits into many; Split into branches,counted
+Sni022,short,Nick Saraev,"Wipe to a new layout, same data",moving,Card with a heading and text; Price tag,counted
+Sni023,short,Nick Saraev,"Graphic only, no face",still,Photo or picture,counted
+Sni024,short,Nick Saraev,Three film strips wall,moving,Photo or picture; Drawn object; Wall of screens or cards,counted
+Sni025,short,Nick Saraev,Sideways film reel band,moving,Photo or picture; Full footage with text,counted
+Sni026,short,Nick Saraev,Bracket focus zoom,moving,Corner brackets; Dimmed rest; App window,counted
+Sni027,short,Nick Saraev,Viewfinder corners with record dot,moving,Corner brackets; Dot; Photo or picture,counted
+Sni028,short,Nick Saraev,Maze path trace,moving,Curved line; Dot; Drawn object; One picture that stands for the idea,counted
+Sni029,short,Nick Saraev,Labelled thumbnail tiles,moving,Handwritten text; Photo or picture; Row or grid of icons,counted
+Sni030,short,Nick Saraev,Search with zero found,moving,Small label text; Search bar; Prompt box,counted
+Sni031,short,Nick Saraev,Clip with magnified crop,moving,Corner brackets; Photo or picture,counted
+Sni032,short,Nick Saraev,Two stacked clips,still,Photo or picture; Before and after,counted
+Sni033,short,Nick Saraev,Edit timeline filling,moving,Straight line; Tick marks; Photo or picture; Sound wave; Editing timeline,counted
+Sni034,short,Nick Saraev,Prompt selected then replaced,moving,Highlight block behind words; Selection box with handles; Prompt box; Prompt being typed,counted
+Sni035,short,Nick Saraev,Name plus boxed claim hook,moving,Selection box with handles; Handwritten text; Photo or picture; Title with a smaller line; Title card,counted
+Sni036,short,Nick Saraev,Label pill with app icon,moving,Logo; Pill label,counted
+Sni037,short,Nick Saraev,Pixel mascot sticker,moving,Mascot,counted
+Sni038,short,Nick Saraev,Fake cursor with click ring,moving,Ring; Cursor click,counted
+Sni039,short,Nick Saraev,Laptop and phone mockup,moving,Button; Phone frame; Laptop frame; Cursor click,counted
+Sni040,short,Nick Saraev,Fanned clip cards,moving,Photo or picture; Stack of cards,counted
+Sni041,short,Nick Saraev,Framed demo on blurred backdrop,still,Photo or picture; Blurred ground; Pill label; Full footage with text,counted
+Sni042,short,Nick Saraev,Phone mockup acting out a voice command,moving,Curved line; Dot; Map shape; Button; Icon row; Phone frame; Notification; Phone screen,counted
+Sni043,short,Nick Saraev,Payment countdown with cancel,moving,Drawn object; Card with a heading and text; Button; Counter; Progress ring; Cursor click,counted
+Sni044,short,Nick Saraev,Key icon with masked key field,moving,Check mark; Small label text; Drawn object; Prompt box,counted
+Sni045,short,Nick Saraev,Provider chips pop in,moving,Logo; Pill label,counted
+Sni046,short,Nick Saraev,Marker highlight sweep on page text,moving,Highlight block behind words; App window; Page to read,counted
+Sni047,short,Nick Saraev,Full frame face punch in,still,Caption; Full face with a caption,counted
+Sni048,short,Nick Saraev,"Problem question, then ""this one isn't"" answer",moving,Highlight block behind words; Selection box with handles; Handwritten text; Photo or picture; Title with a smaller line; Title card,counted
+Sni049,short,Nick Saraev,Punch-in to full-frame face,still,Caption; Full face with a caption,counted
+Sni050,short,Nick Saraev,Backer strip under the demo card,moving,Logo; Footer strip,counted
+Sni051,short,Nick Saraev,Two-row speed race sliders,moving,Outline box round a detail; Check mark; Logo; Slider; Scale with a marker,counted
+Sni052,short,Nick Saraev,"Dim the page, keep one item lit and boxed",moving,Outline box round a detail; Dimmed rest,counted
+Sni053,short,Nick Saraev,Corner-dot box that moves to the spoken item,moving,Outline box round a detail; Dot; Selection box with handles,counted
+Sni054,short,Nick Saraev,Terminal start-up stopwatch,moving,Outline box round a detail; Big number with a label; Counter; Progress bar; Terminal window; Terminal session,counted
+Sni055,short,Nick Saraev,Side-by-side start timers,moving,Outline box round a detail; Counter; Progress bar; Terminal window; Two sides,counted
+Sni056,short,Nick Saraev,Windows stack up while a memory meter fills,moving,Card with a heading and text; Big number with a label; Meter made of blocks; App window,counted
+Sni057,short,Nick Saraev,Two memory bars with a huge payoff number,moving,"Empty track behind a bar; Handwritten text; Logo; Big number with a label; Bar row: name, bar, value; Horizontal bar chart",counted
+Sni058,short,Nick Saraev,Claim quote card under live footage,moving,Outline box round a detail; Quote card,counted
+Sni059,short,Nick Saraev,Coordinator spawns named helpers and tracks tasks,moving,Dot; Status chip; App list row; Counter; Meter made of blocks; Terminal window; Terminal session,counted
+Sni060,short,Nick Saraev,"Copy the line, paste it, installed",moving,Outline box round a detail; Code-style text; Card with a heading and text; Progress bar; Terminal window; Cursor click,counted
+Sni061,short,Nick Saraev,Login list that connects providers one by one,moving,Outline box round a detail; Logo; Status chip; App list row; Terminal window,counted
+Sha001,short,Harry Long,Series day banner,moving,Handwritten text; Logo; Card with a heading and text,counted
+Sha002,short,Harry Long,Calendar door reveal,moving,Drawn object; Card with a heading and text; Calendar strip,counted
+Sha003,short,Harry Long,Tip banner with gold pill,moving,Handwritten text; Card with a heading and text; Pill label,counted
+Sha004,short,Harry Long,Slide card with circle cam,still,"Highlight block behind words; Card with a heading and text; Pill label; Name line with a picture; Round face camera; Graphic above, face below",counted
+Sha005,short,Harry Long,Post mock with hook outline,moving,Outline box round a detail; Pill label; Name line with a picture; Social post card; Social post as a picture,counted
+Sha006,short,Harry Long,Cursor clicks see more,moving,Social post card; Cursor click,counted
+Sha007,short,Harry Long,Donut count up,moving,Ring; Pill label; Big number with a label; Progress ring; Donut chart,counted
+Sha008,short,Harry Long,Colour tagged example list,moving,Card with a heading and text; Pill label; Tag; Numbered row,counted
+Sha009,short,Harry Long,Speech bubble and winner highlight,moving,Outline box round a detail; Check mark; Dimmed rest; Pill label; Tag; Speech or chat bubble,counted
+Sha010,short,Harry Long,Takeaway title card,moving,Headline text; Small label text; Card with a heading and text,counted
+Sha011,short,Harry Long,Advent desk scene,still,Photo or picture; Drawn object; Full face with a caption,counted
+Sha012,short,Harry Long,Advent day banner,moving,Handwritten text; Logo; Card with a heading and text,counted
+Sha013,short,Harry Long,Snow tip banner,moving,Handwritten text; Card with a heading and text; Pill label,counted
+Sha014,short,Harry Long,Navy two-line box,moving,Headline text; Small label text; Card with a heading and text,counted
+Sha015,short,Harry Long,Post slide with circle face cam,moving,"Highlight block behind words; Card with a heading and text; Pill label; Name line with a picture; Social post card; Round face camera; Graphic above, face below",counted
+Sha016,short,Harry Long,Mock post fail build,moving,Cross; Pill label; Social post card,counted
+Sha017,short,Harry Long,Boxed hard stop and question,moving,Dashed line; Outline box round a detail; Pill label; Social post card,counted
+Sha018,short,Harry Long,Cross and tick question rows,moving,Circle; Question mark; Pill label; Check row; Cross row,counted
+Sha019,short,Harry Long,Numbered cause chain,moving,Straight arrow; Pill label; Number badge; Numbered row; Numbered steps,counted
+Sna001,short,Nate Herk,Word-build caption with blur-in,moving,Blurred ground; Caption; Caption with one stressed word,counted
+Sna002,short,Nate Herk,Blue selection box on key word,moving,Selection box with handles,counted
+Sna003,short,Nate Herk,Night road 3D world,moving,Straight line; 3D object; Glow; Drawn world with labels,counted
+Sna004,short,Nate Herk,Recreated social posts on a phone,moving,Source line; Phone frame; Social post card,counted
+Sna005,short,Nate Herk,Tracked caps label painted on the road,moving,Headline text,counted
+Sna006,short,Nate Herk,Leader-line object label,moving,Callout with a leader line,counted
+Sna007,short,Nate Herk,Source footnote and Illustration tag,moving,Source line,counted
+Sna008,short,Nate Herk,Source document card standing on the road,moving,Document page,counted
+Sna009,short,Nate Herk,Big year above the document,moving,Big number with a label; Document page,counted
+Sna010,short,Nate Herk,Blue highlight sweeps the quoted line,moving,Highlight block behind words; Document page,counted
+Sna011,short,Nate Herk,Chain of chips with round counter,moving,3D object; Glow; Counter; Flow with arrows,counted
+Sna012,short,Nate Herk,Road billboard flips UNSOLVED to PROVED,moving,Check mark; Drawn object; Card with a heading and text; Status chip,counted
+Sna013,short,Nate Herk,Mono year ticker to elapsed span,moving,Code-style text; Counter,counted
+Sna014,short,Nate Herk,Two labelled dots race to a checkered line,moving,Straight line; Small square or cell; Dot; Callout with a leader line; Race to a line,counted
+Sna015,short,Nate Herk,Scrolling code sheet with line counter,moving,Bar; Code-style text; Counter; Document page,counted
+Sna016,short,Nate Herk,Paper stack rising beside a building,moving,3D object; Callout with a leader line; Source line; Column chart,counted
+Sna017,short,Nate Herk,Giant padlock cracked by wired chips,moving,Curved line; 3D object; Callout with a leader line; Many into one,counted
+Sna018,short,Nate Herk,Loop ring of chips with missing link,moving,Dashed box; 3D object; Callout with a leader line; Arrow back to the start; Loop,counted
+Sna019,short,Nate Herk,Doubling gold bars on the road,moving,Small label text; 3D object; Glow; Set of columns; Column chart,counted
+Sna020,short,Nate Herk,Road sign the camera passes,moving,Drawn object,counted
+Sna021,short,Nate Herk,Year span measured on the road line,moving,Straight line; Tick marks; Glow; Callout with a leader line; Big number with a label; Timeline,counted
+Sna022,short,Nate Herk,Chip lid lifts to a lit grid and question mark,moving,Small square or cell; Question mark; 3D object; Glow,counted
+Sna023,short,Nate Herk,End card: phone follow and share mock,moving,Round person picture; Button; Phone frame; Cursor click,counted
+Sna024,short,Nate Herk,Document card with italic serif caption,moving,Slanted serif text; Caption; Document page,counted
+Sna025,short,Nate Herk,"Card on top, caption, face below",still,"Card with a heading and text; Caption; Face camera box; Graphic above, face below",counted
+Sna026,short,Nate Herk,Scrolling job posting grid with coral outline,moving,Outline box round a detail; Card with a heading and text; Price tag; Card grid,counted
+Sna027,short,Nate Herk,"Terminal playing the client, checks stacking",moving,Dot; One word in the accent colour; Mascot; Glow; Light running round a border; Terminal window; Terminal session,counted
+Sna028,short,Nate Herk,Full face punch-in with word caption and corner mark,moving,Caption with one stressed word; Full face with a caption,counted
+Sna029,short,Nate Herk,Blur push-in on a document card,moving,Blurred ground; Document page,counted
+Sna030,short,Nate Herk,Large coral serif figure above a card,moving,Slanted serif text; Card with a heading and text; Big number with a label,counted
+Sna031,short,Nate Herk,Client quote card with paid or not paid stamp,moving,Logo; Status chip; Tilted stamp; Quote card,counted
+Sna032,short,Nate Herk,App icon tile with coral price,moving,Slanted serif text; Icon tile; Big number with a label,counted
+Sna033,short,Nate Herk,Proof card on dark with blue edge glow,moving,Photo or picture; Glow; Light running round a border,counted
+Sna034,short,Nate Herk,Blue text-selection sweep on the key line,moving,Highlight block behind words; Quote card,counted
+Sna035,short,Nate Herk,Coral ring drawn round a detail,moving,Outline box round a detail,counted
+Sna036,short,Nate Herk,Paid rate by price band bars,moving,"Empty track behind a bar; Dot; Bar row: name, bar, value; App window; Horizontal bar chart",counted
+Sna037,short,Nate Herk,100 tile pass or fail grid filling,moving,Small square or cell; Counter; Grid of squares or dots,counted
+Sna038,short,Nate Herk,Money count-up over dimmed grid,moving,Glow; Dimmed rest; Big number with a label,counted
+Sna039,short,Nate Herk,Cost receipt in a terminal window,moving,One word in the accent colour; Mascot; Table grid; Terminal window,counted
+Sna040,short,Nate Herk,Numbered checklist rows stacking in,moving,Card with a heading and text; Number badge; Numbered row; Numbered steps,counted
+Sna041,short,Nate Herk,Italic serif caps caption,moving,Slanted serif text; Caption with one stressed word,counted
+Sna042,short,Nate Herk,Ghost word over bold word caption,moving,Slanted serif text; Caption with one stressed word; Comment-this-word strip,counted
+Sna043,short,Nate Herk,Story card with year heat grid,moving,Small square or cell; Card with a heading and text; Big number with a label; Heat grid,counted
+Sna044,short,Nate Herk,Percentile card with dot field,moving,Dot; Card with a heading and text; Big number with a label; Grid of squares or dots,counted
+Sna045,short,Nate Herk,Rolling tool count with bars,moving,"Big number with a label; Counter; Bar row: name, bar, value; Horizontal bar chart",counted
+Sna046,short,Nate Herk,"White split: card, caption, rounded cam",moving,"Circle; Card with a heading and text; Caption; Face camera box; Graphic above, face below",counted
+Sna047,short,Nate Herk,First-prompt card with typed terminal,moving,Dot; Code-style text; Card with a heading and text; Terminal window,counted
+Sna048,short,Nate Herk,Guess quiz with answer reveal,moving,Ring; Burst or star; Check mark; Card with a heading and text; Button,counted
+Sna049,short,Nate Herk,Count-up stat card in white split,moving,Circle; Card with a heading and text; Big number with a label,counted
+Sna050,short,Nate Herk,Giant name reveal card,moving,Burst or star; Headline text; Card with a heading and text,counted
+Sna051,short,Nate Herk,Ranked list filling row by row,moving,Card with a heading and text; Numbered row; Numbered list,counted
+Sna052,short,Nate Herk,Four stat tiles drop in,moving,Card with a heading and text; Big number with a label; Card grid,counted
+Sna053,short,Nate Herk,Full-face punch-in with corner mark,moving,Caption with one stressed word; Full face with a caption,counted
+Sna054,short,Nate Herk,Identity reveal with letter badges,moving,Colour fade; Card with a heading and text; Button,counted
+Sna055,short,Nate Herk,Zoomed line with selection highlight,moving,Highlight block behind words; Code-style text,counted
+Sna056,short,Nate Herk,Share card with colour swatches,moving,Circle; Glow; Card with a heading and text; Button; Cursor click,counted
+Sna057,short,Nate Herk,White caption with grey upcoming words,moving,Caption with one stressed word,counted
+Sna058,short,Nate Herk,Full face with white card on lower third,moving,Card with a heading and text; Face camera box; Board with a face box,counted
+Sna059,short,Nate Herk,Headline with blue highlighted serif phrase,moving,Highlight block behind words; Slanted serif text; Title with a smaller line,counted
+Sna060,short,Nate Herk,Struck prompt box then running steps,moving,Straight line; Strike-through; Flow box; Progress bar; Prompt box; Stage track,counted
+Sna061,short,Nate Herk,Document stack with red pain tag,moving,Tag; Stack of cards; Document page,counted
+Sna062,short,Nate Herk,Dashed slots filling with approvers,moving,Dashed box; Status chip; Name line with a picture; Document page,counted
+Sna063,short,Nate Herk,Weekday tracker with missed row,moving,Dot; Status chip; App window; Calendar strip,counted
+Sna064,short,Nate Herk,Broken hand-off with red X,moving,Straight line; Check mark; Cross; Flow box; Flow with arrows,counted
+Sna065,short,Nate Herk,Screen recording in window frame with label,moving,Photo or picture; Tag; App window,counted
+Sna066,short,Nate Herk,Folder to agent to stakeholders routing,moving,Curved line; Icon tile; App list row; One splits into many; App window; Folder; Split into branches,counted
+Sna067,short,Nate Herk,Chat message card with Approve click,moving,Button; App window; Speech or chat bubble; Cursor click; Chat thread,counted
+Sna068,short,Nate Herk,Approval sequence stepper,moving,Straight line; Check mark; Pill label; Number badge; Numbered steps,counted
+Sna069,short,Nate Herk,Deadline day boxes with reminder banner,moving,Flag; Tag; Notification; Calendar strip,counted
+Sna070,short,Nate Herk,Escalate to backup along a curve,moving,Curved line; Circle; Card with a heading and text; Status chip; Document page; Split into branches,counted
+Sna071,short,Nate Herk,Live tracking table with status chips,moving,Check mark; Round person picture; Status chip; Table grid; App window; Table,counted
+Sna072,short,Nate Herk,Struck headline replaced by highlight word,moving,Strike-through; Highlight block behind words; Status chip; Struck word with its replacement,counted
+Sna073,short,Nate Herk,Comment keyword with typed reply box,moving,Comment-this-word strip; Prompt box; Cursor click,counted
+Sna074,short,Nate Herk,White hook card with italic block phrase,moving,Highlight block behind words; Slanted serif text; Card with a heading and text,counted
+Sna075,short,Nate Herk,"Mini app windows pile up, then taped together",moving,App window; Tape strip; Wall of screens or cards,counted
+Sna076,short,Nate Herk,Channel window with time-of-day tabs,moving,App window; Tabs,counted
+Sna077,short,Nate Herk,Card washes over with closing line,moving,Underline; Highlight block behind words; Card with a heading and text,counted
+Sna078,short,Nate Herk,Offer card with typed link and description card,moving,Straight arrow; Card with a heading and text; Search bar; Document page,counted
+Sna079,short,Nate Herk,Sent counter card over rounded face window,moving,Check mark; Round person picture; Card with a heading and text; Status chip; App list row; Progress bar,counted
+Sna080,short,Nate Herk,Map search with dropping pins,moving,Map pin; Map shape; Search bar; Map with pins,counted
+Sna081,short,Nate Herk,Dark inbox with IGNORED stamp,moving,Dimmed rest; Tilted stamp; App list row; Email or inbox,counted
+Sna082,short,Nate Herk,Dark agent run log,moving,Dot; Mascot; Terminal window; Terminal session,counted
+Sna083,short,Nate Herk,Data table filling owner and email cells,moving,Check mark; Status chip; Table grid; Table,counted
+Sna084,short,Nate Herk,"Live signals card, rows light up",moving,Card with a heading and text; Status chip; Icon tile; Icon row,counted
+Sna085,short,Nate Herk,Example email with selected line,moving,Highlight block behind words; Tag; Document page; Email or inbox,counted
+Sna086,short,Nate Herk,"Job post card, circle and arrow to email",moving,Curved arrow; Underline; Hand-drawn circle; Card with a heading and text; Status chip; Document page,counted
+Sna087,short,Nate Herk,Phone lock screen with reply notification,moving,Status chip; Phone frame; Notification; Phone screen,counted
+Sna088,short,Nate Herk,Web page window with circled title,moving,Underline; Hand-drawn circle; App window; Full app screen,counted
+Sna089,short,Nate Herk,Command pill and batch progress rows,moving,Check mark; Card with a heading and text; Pill label; Icon tile; Icon row; Progress bar,counted
+Sna090,short,Nate Herk,Comment keyword call to action,moving,Glow; Icon tile; Comment-this-word strip; Full face with a caption,counted
+Sna091,short,Nate Herk,Source card over face window,moving,"Card with a heading and text; Caption; Face camera box; Graphic above, face below",counted
+Sna092,short,Nate Herk,Condensed italic serif caption,moving,Slanted serif text; Caption with one stressed word,counted
+Sna093,short,Nate Herk,Full face with white phrase caption,moving,Glow; Caption with one stressed word; Full face with a caption,counted
+Sna094,short,Nate Herk,Numbered days list lighting up,moving,Card with a heading and text; Number badge; Numbered row; Numbered list,counted
+Sna095,short,Nate Herk,Glow outline document card on dark,moving,Highlight block behind words; Glow; Light running round a border; Document page,counted
+Sna096,short,Nate Herk,Headline highlight sweep,moving,Highlight block behind words; Document page,counted
+Sna097,short,Nate Herk,Giant serif count up over document,moving,Slanted serif text; Glow; Light running round a border; Big number with a label; Document page,counted
+Sna098,short,Nate Herk,Stat box over dimmed document,moving,Dimmed rest; Card with a heading and text; Big number with a label; Document page,counted
+Sna099,short,Nate Herk,Red stamp over document,moving,Tilted stamp; Document page,counted
+Sna100,short,Nate Herk,Two pill hook title,moving,Slanted serif text; Pill label; Title with a smaller line,counted
+Sna101,short,Nate Herk,Caps bar caption with keyword,moving,Caption; Caption with one stressed word,counted
+Sna102,short,Nate Herk,Slammed red stamp,moving,Tilted stamp,counted
+Sna103,short,Nate Herk,Labelled domino chain,moving,Drawn object; Falling dominoes,counted
+Sna104,short,Nate Herk,Card above windowed face,still,"Card with a heading and text; Caption; Face camera box; Graphic above, face below",counted
+Sna105,short,Nate Herk,Icon swap with serif lines,moving,Headline text; Slanted serif text; Icon tile,counted
+Sna106,short,Nate Herk,News strip with serif money counter,moving,Straight arrow; Slanted serif text; Card with a heading and text; Source line; Big number with a label; Document page,counted
+Sna107,short,Nate Herk,Rows with falling red percentages,moving,Glow; Card with a heading and text; Source line; Big number with a label; Table grid,counted
+Sna108,short,Nate Herk,Outline box drawn round a phrase,moving,Outline box round a detail,counted
+Sna109,short,Nate Herk,Share bar with serif readout,moving,Empty track behind a bar; Small label text; Card with a heading and text; Source line; Progress bar; Share bar,counted
+Sna110,short,Nate Herk,Pills converging on one box,moving,Curved line; Glow; Flow box; Many join into one; Many into one,counted
+Sna111,short,Nate Herk,Screenshot with count pill,moving,Pill label; Source line; Counter; App window,counted
+Sna112,short,Nate Herk,Fallback swap diagram,moving,Straight arrow; Check mark; Cross; Drawn object; Falling dominoes,counted
+Sna113,short,Nate Herk,Serif comment plus huge keyword,moving,Slanted serif text; Comment-this-word strip; Full face with a caption,counted
+Sna114,short,Nate Herk,Meme card hook over face window,moving,"Card with a heading and text; Caption with one stressed word; Face camera box; Graphic above, face below",counted
+Sna115,short,Nate Herk,"Card on top, face in rounded window",still,"Caption; Terminal window; Face camera box; Graphic above, face below",counted
+Sna116,short,Nate Herk,Full face phrase caption,moving,Caption; Full face with a caption,counted
+Sna117,short,Nate Herk,Stacked small serif over big coral word,moving,Slanted serif text; Caption with one stressed word,counted
+Sna118,short,Nate Herk,Numbered tile interstitial,moving,Slanted serif text; Mascot; Icon tile; Title card,counted
+Sna119,short,Nate Herk,Card with blue glowing border,moving,Glow; Light running round a border; Terminal window,counted
+Sna120,short,Nate Herk,Coral outline draws round target,moving,Outline box round a detail,counted
+Sna121,short,Nate Herk,Usage bars with giant count-up,moving,"Empty track behind a bar; Slanted serif text; Big number with a label; Bar row: name, bar, value; App window; Horizontal bar chart",counted
+Sna122,short,Nate Herk,Own cost bar chart card,moving,"Hand-drawn circle; Card with a heading and text; Bar row: name, bar, value; Horizontal bar chart",counted
+Sna123,short,Nate Herk,Text selection sweep on a page card,moving,Highlight block behind words; App window; Page to read,counted
+Sna124,short,Nate Herk,"Top visual, face bottom split",still,"Photo or picture; Face camera box; Graphic above, face below",counted
+Sna125,short,Nate Herk,Blurred fill band,still,Photo or picture; Blurred ground; Full footage with text,counted
+Sna126,short,Nate Herk,Sans caps with lowercase serif accent,moving,Slanted serif text; Caption with one stressed word,counted
+Sna127,short,Nate Herk,Dark pill caption,moving,Caption,counted
+Sna128,short,Nate Herk,"Red bad, green good edge glow",moving,Glow,counted
+Sna129,short,Nate Herk,Word chips stacking,moving,Pill label,counted
+Sna130,short,Nate Herk,Result card slides up over chat bar,moving,Outline box round a detail; Card with a heading and text; Prompt box; Chat thread,counted
+Sna131,short,Nate Herk,Mascot orb shrinks to wordmark,moving,Circle; Logo; Drawn object,counted
+Sna132,short,Nate Herk,Single file icon card,still,Drawn object; App list row,counted
+Sna133,short,Nate Herk,Upload progress card,moving,Small label text; Card with a heading and text; Progress bar,counted
+Sna134,short,Nate Herk,Italic serif word-build caption,moving,Slanted serif text; Caption with one stressed word,counted
+Sna135,short,Nate Herk,Hook title stack over tilted app shot,moving,Highlight block behind words; Slanted serif text; Glow; Grid or dot ground; Title with a smaller line; App window; Title card,counted
+Sna136,short,Nate Herk,Screenshot card over rounded face window,moving,"Caption; App window; Face camera box; Graphic above, face below",counted
+Sna137,short,Nate Herk,Circle mark and check pills on screenshot,moving,Outline box round a detail; Pill label; Check row,counted
+Sna138,short,Nate Herk,Two labelled screenshot cards,moving,Pill label; App window; Before and after,counted
+Sna139,short,Nate Herk,App card grid then red crosses,moving,Cross; Card with a heading and text; Icon tile; Card grid,counted
+Sna140,short,Nate Herk,"Search typing, strike-through and stamp",moving,Strike-through; Tilted stamp; Search bar,counted
+Sna141,short,Nate Herk,Dark typing card with running blue light,moving,Code-style text; Light running round a border; Grid or dot ground; Card with a heading and text; Pill label,counted
+Sna142,short,Nate Herk,Agent thread window with spinners,moving,Outline box round a detail; App list row; Progress ring; App window,counted
+Sna143,short,Nate Herk,Test results turning to Passed,moving,Check mark; Status chip; App list row; App window,counted
+Sna144,short,Nate Herk,Spinner page with tilted red stamp,moving,Cursor; Tilted stamp; App window,counted
+Sna145,short,Nate Herk,Outline box and status pill on screenshot,moving,Outline box round a detail; Status chip,counted
+Sna146,short,Nate Herk,Prompt box typing with label pill,moving,Light running round a border; Pill label; Prompt box; Prompt being typed,counted
+Sna147,short,Nate Herk,Code diff window with accept click,moving,Bar; Code-style text; Button; App window; Cursor click; Terminal session,counted
+Sna148,short,Nate Herk,"Description box, arrow, app builds",moving,Straight arrow; App window; Prompt box; Flow with arrows,counted
+Sna149,short,Nate Herk,Icon tiles struck out,moving,Strike-through; Icon tile,counted
+Sna150,short,Nate Herk,Download pill dropping over face,moving,Logo; Pill label,counted
+Sna151,short,Nate Herk,Full-face tight punch-in,moving,Caption; Full face with a caption,counted
+Sna152,short,Nate Herk,"Seam chip caption, caps and serif swap",moving,Slanted serif text; Caption,counted
+Sna153,short,Nate Herk,Rocket to enterprise hook,moving,Ring; Drawn object; Pill label; Drawn world with labels,counted
+Sna154,short,Nate Herk,"Shield card, OPTIONAL struck to REQUIRED",moving,Ring; Drawn object; Glow; Pill label; Struck word with its replacement,counted
+Sna155,short,Nate Herk,Procurement request card typing,moving,Small label text; Icon; Card with a heading and text,counted
+Sna156,short,Nate Herk,Stalled deal pipeline bar,moving,Warning mark; Small label text; Icon; Card with a heading and text; Status chip; Progress bar; Stage track,counted
+Sna157,short,Nate Herk,Orbit question mark reveals the brand,moving,Dot; Ring; Question mark; Glow; Orbit,counted
+Sna158,short,Nate Herk,Rank tile with light burst,moving,Burst or star; Glow; Icon tile; Big number with a label,counted
+Sna159,short,Nate Herk,Framework badges with check corners,moving,Check mark; Logo; Icon tile,counted
+Sna160,short,Nate Herk,Engineer pulled from product to audit prep,moving,Curved arrow; Icon; Card with a heading and text; Two sides,counted
+Sna161,short,Nate Herk,Manual evidence file pile,moving,Glow; Pill label; App list row; Document page,counted
+Sna162,short,Nate Herk,Audit-ready progress with tile,moving,Small label text; Logo; Glow; Progress bar,counted
+Sna163,short,Nate Herk,Startup to enterprise steps,moving,Small label text; Icon; Set of columns; Column chart; Stairs,counted
+Sna164,short,Nate Herk,CLOSED WON or LOST toggle,moving,Check mark; Icon; Glow; Button,counted
+Sna165,short,Nate Herk,DM sent notification with shine,moving,Logo; Notification,counted
+Sna166,short,Nate Herk,Black sans caption with teal serif keyword,moving,Slanted serif text; Caption with one stressed word,counted
+Sna167,short,Nate Herk,Small sponsor line top centre,still,Source line,counted
+Sna168,short,Nate Herk,Full-bleed render with serif caps caption,moving,Caption with one stressed word; Full footage with text,counted
+Sna169,short,Nate Herk,"Source clip over render clip, labelled",moving,Photo or picture; Tag; Before and after,counted
+Sna170,short,Nate Herk,Mono project label over a render on dark,moving,Small label text; Code-style text; Photo or picture; Full footage with text,counted
+Sna171,short,Nate Herk,Count tag in clip corner,still,Photo or picture; Tag,counted
+Sna172,short,Nate Herk,Editor timeline with moving playhead,moving,Straight line; Bar; Code-style text; Photo or picture; Sound wave; Editing timeline,counted
+Sgr001,short,Greg Isenberg,Icon tally rows,moving,Icon; Row or grid of icons,counted
+Sgr002,short,Greg Isenberg,Slide wipe with carried object,moving,,only a move or scene change
+Sgr003,short,Greg Isenberg,Place with label and status icon,moving,Small label text; Stick figure; Icon; Drawn object,counted
+Sgr004,short,Greg Isenberg,Split one versus many,moving,Dashed line; Headline text; Drawn object; Two sides,counted
+Sgr005,short,Greg Isenberg,Coin looping along an arrow,moving,Curved arrow; Stick figure; Drawn object; Coin; Flow with arrows,counted
+Sgr006,short,Greg Isenberg,Speech bubble on a disguised figure,moving,Stick figure; Speech or chat bubble,counted
+Sgr007,short,Greg Isenberg,Clipboard scorecard ticking,moving,Check row; Document page; Checklist,counted
+Sgr008,short,Greg Isenberg,Price tag drop,moving,Price tag,counted
+Sgr009,short,Greg Isenberg,Month strip with ticks,moving,Check mark; Calendar strip,counted
+Sgr010,short,Greg Isenberg,"Old price struck, new price coin",moving,Marker swipe; Coin; Struck word with its replacement; Price tag,counted
+Sgr011,short,Greg Isenberg,Mascot calling locations,moving,Sound arcs; Mascot; Icon; Drawn object,counted
+Sgr012,short,Greg Isenberg,Three small tag chips,moving,Pill label,counted
+Sgr013,short,Greg Isenberg,Icon grows into report panel,moving,Icon; Card with a heading and text,counted
+Sgr014,short,Greg Isenberg,Report card filling row by row,moving,Stick figure; Card with a heading and text; App list row,counted
+Sgr015,short,Greg Isenberg,Card shrinks to summary lines,moving,Bar; Card with a heading and text,counted
+Sgr016,short,Greg Isenberg,Growth arrow behind card,moving,Curved line; Curved arrow; Mascot; Card with a heading and text,counted
+Sgr017,short,Greg Isenberg,Three icon tiles pop in,moving,Icon tile; Row or grid of icons,counted
+Sgr018,short,Greg Isenberg,Typed one-line message card,moving,Marker swipe; Handwritten text; Card with a heading and text,counted
+Sgr019,short,Greg Isenberg,Price pill with growing coin stack,moving,Coin; Stack of cards; Price tag,counted
+Sgr020,short,Greg Isenberg,Leaking pipe patched,moving,Small label text; Drawn object,counted
+Sgr021,short,Greg Isenberg,Headset mascot pop-in,moving,Mascot,counted
+Sgr022,short,Greg Isenberg,Card with icons popping one by one,moving,Small label text; Icon; Card with a heading and text,counted
+Sgr023,short,Greg Isenberg,Icon chain with drawn arrow,moving,Straight arrow; Small label text; Icon; From and to pair; Flow with arrows,counted
+Sgr024,short,Greg Isenberg,Carry-over scene change,moving,,only a move or scene change
+Sgr025,short,Greg Isenberg,Quoted script box,moving,Handwritten text; Quote card,counted
+Sgr026,short,Greg Isenberg,Arrow to call-number card,moving,Straight arrow; Card with a heading and text,counted
+Sgr027,short,Greg Isenberg,Checklist panel with ticks,moving,Card with a heading and text; Check row; Checklist,counted
+Sgr028,short,Greg Isenberg,Call in progress with sound arcs,moving,Sound arcs; Check mark; Stick figure; Mascot; Status chip; Speech or chat bubble,counted
+Sgr029,short,Greg Isenberg,Side-by-side tall rule cards,moving,Check mark; Cross; Stick figure; Card with a heading and text; Two sides,counted
+Sgr030,short,Greg Isenberg,Verdict pill with tick,moving,Check mark; Status chip,counted
+Sgr031,short,Greg Isenberg,Coin stack comparison,moving,Greater or less than sign; Coin; Card with a heading and text; Two sides,counted
+Sgr032,short,Greg Isenberg,Report card that fills with ranked rows,moving,Straight arrow; Stick figure; Card with a heading and text; Numbered row; Calendar strip,counted
+Sgr033,short,Greg Isenberg,Year chain with ticks,moving,Straight arrow; Check mark; Small label text; Card with a heading and text; Flow with arrows,counted
+Sgr034,short,Greg Isenberg,Doodle explainer frame,still,Paper ground; Title with a smaller line; Name line with a picture; Footer strip; Face camera box; Board with a face box,counted
+Sgr035,short,Greg Isenberg,Typed words with highlighter swipe,moving,Marker swipe; Caption with one stressed word,counted
+Sgr036,short,Greg Isenberg,Search bar types URL then docks,moving,App window; Search bar,counted
+Sgr037,short,Greg Isenberg,Check badges popping down,moving,Circle; Check mark,counted
+Sgr038,short,Greg Isenberg,Banknotes and coins drop,moving,Drawn object; Coin,counted
+Sgr039,short,Greg Isenberg,Page-push slide,moving,,only a move or scene change
+Sgr040,short,Greg Isenberg,List rows fly in from side,moving,Icon row; App list row,counted
+Sgr041,short,Greg Isenberg,Spinning clock with sunrise,moving,Icon; Drawn object,counted
+Sgr042,short,Greg Isenberg,Magnifier sweep and zoom-through,moving,Icon row; Magnifier,counted
+Sgr043,short,Greg Isenberg,Name tag on mascot,moving,Tag; Speech or chat bubble,counted
+Sgr044,short,Greg Isenberg,Source cards collapse into tabs,moving,Logo; Card with a heading and text; Stack of cards; Tabs,counted
+Sgr045,short,Greg Isenberg,Magnifier circle wipe,moving,Magnifier,counted
+Sgr046,short,Greg Isenberg,Circular upload ring,moving,Straight arrow; Progress ring,counted
+Sgr047,short,Greg Isenberg,Focus isolate by fading others,moving,Dimmed rest,counted
+Sgr048,short,Greg Isenberg,Zoom out into card grid,moving,Card with a heading and text; Icon tile; Card grid,counted
+Sgr049,short,Greg Isenberg,Big count chip with red circle and sticky note,moving,Hand-drawn circle; Sticky note; Big number with a label,counted
+Sgr050,short,Greg Isenberg,Screenshot shrinks into card stack,moving,Card with a heading and text; Stack of cards,counted
+Sgr051,short,Greg Isenberg,Two labelled arrows to the stack,moving,Curved arrow; Small label text; Stick figure; Pill label; Stack of cards,counted
+Sgr052,short,Greg Isenberg,Card becomes envelope handover,moving,Stick figure; Mascot; Drawn object; Drawn world with labels,counted
+Sgr053,short,Greg Isenberg,Audience ring around envelope,moving,Dashed line; Stick figure; Drawn object; Hub and spokes,counted
+Sgr054,short,Greg Isenberg,Mascot delivery ring with clock,moving,Curved arrow; Stick figure; Mascot; Icon; Drawn object; Hub and spokes,counted
+Sgr055,short,Greg Isenberg,Ad slot filled by advertiser,moving,Dashed box; Stick figure; Coin; Tag; App window,counted
+Sgr056,short,Greg Isenberg,Social profile phone cards,moving,Stick figure; Button; Name line with a picture; Phone frame; Cursor click,counted
+Sgr057,short,Greg Isenberg,Clock shrinks into coin burst,moving,Burst or star; Icon; Coin,counted
+Sgr058,short,Greg Isenberg,Fixed headline with expert face box,moving,Marker swipe; One word in the accent colour; Title with a smaller line; Name line with a picture; Face camera box; Board with a face box,counted
+Sgr059,short,Greg Isenberg,Feel behind? You are ahead hook,moving,Marker swipe; Stick figure; Pill label; Title with a smaller line; Board with a face box,counted
+Sgr060,short,Greg Isenberg,Weekly badge pile-up,moving,Warning mark; Logo; Pill label; Stack of cards; Calendar strip,counted
+Sgr061,short,Greg Isenberg,Mini app windows typed then crossed out,moving,Strike-through; Cross; Icon; App window,counted
+Sgr062,short,Greg Isenberg,Logo row with category label,moving,Small label text; Logo,counted
+Sgr063,short,Greg Isenberg,Wireframe sketch becomes real app,moving,Curved arrow; App window; Phone frame; Before and after,counted
+Sgr064,short,Greg Isenberg,Code window filling with coloured lines,moving,Bar; Cursor; App window,counted
+Sgr065,short,Greg Isenberg,Branded cursor flies with trail,moving,Curved line; Cursor,counted
+Sgr066,short,Greg Isenberg,Prompt box with crumpled paper pile,moving,Stick figure; Drawn object; Prompt box; Cursor click; Prompt being typed,counted
+Sgr067,short,Greg Isenberg,Speech bubble with typed line,moving,Speech or chat bubble,counted
+Sgr068,short,Greg Isenberg,Red keyword with burst ticks,moving,Burst or star; One word in the accent colour,counted
+Sgr069,short,Greg Isenberg,Live language toggle on phone,moving,Straight arrow; Toggle switch; Phone frame,counted
+Sgr070,short,Greg Isenberg,Red hand-drawn circle on a problem,moving,Hand-drawn circle,counted
+Sgr071,short,Greg Isenberg,Before and after window with check,moving,Straight arrow; Check mark; Button; App window; Before and after,counted
+Sgr072,short,Greg Isenberg,Command bubble then element stretches,moving,Straight arrow; Button; Speech or chat bubble,counted
+Sgr073,short,Greg Isenberg,Red takeaway line,moving,One word in the accent colour; Handwritten text,counted
+Sgr074,short,Greg Isenberg,Corrective advice hook,moving,One word in the accent colour; Title with a smaller line,counted
+Sgr075,short,Greg Isenberg,Winner card vs crossed card,moving,Cross; Greater or less than sign; Card with a heading and text; Two sides,counted
+Sgr076,short,Greg Isenberg,Arrows to three small cards,moving,Straight arrow; Card with a heading and text; Icon tile; Split into branches,counted
+Sgr077,short,Greg Isenberg,Stick figure analogy scene,moving,Straight line; Stick figure; Drawn object; Drawn world with labels,counted
+Sgr078,short,Greg Isenberg,Struck-through command bubbles,moving,Strike-through; Cross; Speech or chat bubble,counted
+Sgr079,short,Greg Isenberg,Numbered question stack,moving,Numbered row; Numbered list,counted
+Sgr080,short,Greg Isenberg,Seesaw weighing two words,moving,Drawn object; Pill label; Balance,counted
+Sgr081,short,Greg Isenberg,Bar ranking with crown,moving,Small label text; Icon; Set of columns; Column chart,counted
+Sgr082,short,Greg Isenberg,Question cards under an illustration,moving,Question mark; Drawn object; Card with a heading and text; Pill label,counted
+Sgr083,short,Greg Isenberg,"Command struck, question below",moving,Straight arrow; Card with a heading and text; Struck word with its replacement,counted
+Sgr084,short,Greg Isenberg,Ten-year slider,moving,Card with a heading and text; Slider; Scale with a marker,counted
+Sgr085,short,Greg Isenberg,Random DM story hook,moving,One word in the accent colour; Stick figure; Card with a heading and text,counted
+Sgr086,short,Greg Isenberg,New message notification card,moving,Dot; Icon; Notification,counted
+Sgr087,short,Greg Isenberg,Arrow-linked story cards,moving,Straight arrow; Stick figure; Drawn object; Card with a heading and text; Tag; Flow with arrows,counted
+Sgr088,short,Greg Isenberg,Wide summary card,moving,Marker swipe; Small label text; Card with a heading and text,counted
+Sgr089,short,Greg Isenberg,Board swipe with a carried object,moving,,only a move or scene change
+Sgr090,short,Greg Isenberg,Option 1 vs Option 2 cards,moving,Straight arrow; Drawn object; Card with a heading and text; VS badge; One splits into many; Two sides,counted
+Sgr091,short,Greg Isenberg,Mini app window card,still,Card with a heading and text; Status chip; App window,counted
+Sgr092,short,Greg Isenberg,Big price block,moving,Card with a heading and text; Price tag,counted
+Sgr093,short,Greg Isenberg,Disclaimer warning card,still,Warning mark; Notification,counted
+Sgr094,short,Greg Isenberg,Big card vs narrow card,moving,Drawn object; Card with a heading and text; Tag; Price tag; Two sides,counted
+Sgr095,short,Greg Isenberg,Belief card with padlock,moving,Drawn object; Card with a heading and text; Tag,counted
+Sgr096,short,Greg Isenberg,Source-badged quote cards,moving,Logo; Stack of cards; Quote card,counted
+Sgr097,short,Greg Isenberg,One house vs a grid of tiny apps,moving,Straight arrow; Card with a heading and text; App window; Card grid; Two sides,counted
+Sgr098,short,Greg Isenberg,Three stacked screens scrolling,moving,Stack of cards; App window; Wall of screens or cards,counted
+Sgr099,short,Greg Isenberg,Wall of app screens zoom out,moving,App window; Phone frame; Wall of screens or cards,counted
+Sgr100,short,Greg Isenberg,Icon tile pipeline,moving,Dashed line; Icon tile; Flow with arrows,counted
+Sgr101,short,Greg Isenberg,Zoom into tile wipe,moving,,only a move or scene change
+Sgr102,short,Greg Isenberg,Prompt card typing,moving,Prompt box; Prompt being typed,counted
+Sgr103,short,Greg Isenberg,Push in with slanted highlight bar,moving,Marker swipe; Prompt box,counted
+Sgr104,short,Greg Isenberg,App demo with ticking checklist,moving,Check row; Sound wave; Phone frame; Cursor click; Phone screen,counted
+Sgr105,short,Greg Isenberg,Stair step serif caption,moving,Caption with one stressed word,counted
+Sgr106,short,Greg Isenberg,Giant faded logo behind scrolling answer,moving,Logo; Quote card,counted
+Sgr107,short,Greg Isenberg,App icon tiles choose one,moving,Logo; Icon tile,counted
+Sgr108,short,Greg Isenberg,Image grid with green tinted picks,moving,Photo or picture; Search bar; Wall of screens or cards,counted
+Sgr109,short,Greg Isenberg,Pixel blocks build a logo,moving,Small square or cell; Logo,counted
+Sgr110,short,Greg Isenberg,Model dropdown pick,moving,Pill label; Drop-down menu,counted
+Sgr111,short,Greg Isenberg,Node canvas prompt to output,moving,Dashed line; Photo or picture; Many join into one; App window; Flow with arrows,counted
+Sgr112,short,Greg Isenberg,UI parts linked to source,moving,Dashed line; Card with a heading and text; Button; Callout with a leader line; Sound wave,counted
+Sgr113,short,Greg Isenberg,Icon grid with missing logo,moving,Question mark; Icon tile; Phone frame; Row or grid of icons,counted
+Sgr114,short,Greg Isenberg,Negative prompt list highlight,moving,Highlight block behind words; App window; Prompt being typed,counted
+Sgr115,short,Greg Isenberg,Output card generates result,moving,Dashed line; Photo or picture; App window,counted
+Sgr116,short,Greg Isenberg,Finished product end card,moving,Burst or star; Button; Phone frame; Phone screen,counted
+Sgr117,short,Greg Isenberg,Speaker inside a retro media player,moving,App window; Face camera box; Board with a face box,counted
+Sgr118,short,Greg Isenberg,Glowing pixel title card,moving,Pixel lettering; Glow; Title card,counted
+Sgr119,short,Greg Isenberg,Pull back to a retro computer,moving,Circle; 3D object,counted
+Sgr120,short,Greg Isenberg,Wall of ads with running timer,moving,Photo or picture; Counter; Wall of screens or cards,counted
+Sgr121,short,Greg Isenberg,Single step word on blank page,still,Headline text; Slanted serif text,counted
+Sgr122,short,Greg Isenberg,Logo pops then drifts up,moving,Logo,counted
+Sgr123,short,Greg Isenberg,Brief card feeds code engine,moving,Dashed line; Card with a heading and text; Terminal window; Flow with arrows,counted
+Sgr124,short,Greg Isenberg,App window over model bar,moving,Straight arrow; Small label text; Flow box; App window; Flow with arrows,counted
+Sgr125,short,Greg Isenberg,Drawn chat window,moving,Photo or picture; Progress bar; App window; Speech or chat bubble; Chat thread,counted
+Sgr126,short,Greg Isenberg,Scan line background removal,moving,Straight line; Check mark; Photo or picture,counted
+Sgr127,short,Greg Isenberg,Struck verdict pill,moving,Strike-through; Icon; Status chip,counted
+Sgr128,short,Greg Isenberg,Mascot pointing with screenshot card,moving,Cursor; Mascot; App window,counted
+Sgr129,short,Greg Isenberg,Starburst power-up,moving,Burst or star; Mascot,counted
+Sgr130,short,Greg Isenberg,Today vs test side by side,moving,Curved arrow; App window; Before and after,counted
+Sgr131,short,Greg Isenberg,Two sources converge on one site,moving,Curved arrow; Many join into one; App window; Search bar; Many into one,counted
+Sgr132,short,Greg Isenberg,Business idea title card,moving,Underline; Drawn object; Card with a heading and text; Title card,counted
+Sgr133,short,Greg Isenberg,Orange box caption,still,Caption,counted
+Sgr134,short,Greg Isenberg,Caption blur pop,moving,Blurred ground; Caption,counted
+Sgr135,short,Greg Isenberg,Glowing laptop pixel title hook,moving,Pixel lettering; Glow; Laptop frame; Title card,counted
+Sgr136,short,Greg Isenberg,Squares morph into magic wand,moving,Box; Drawn object; Glow,counted
+Sgr137,short,Greg Isenberg,Zoom into orb match cut,moving,,only a move or scene change
+Sgr138,short,Greg Isenberg,Terminal card types prompt then punches in,moving,Pixel lettering; Terminal window; Terminal session,counted
+Sgr139,short,Greg Isenberg,Meme card over blurred screen,moving,Photo or picture; Blurred ground; Card with a heading and text,counted
+Sgr140,short,Greg Isenberg,Step number with typed tool pill,moving,Number; Pill label,counted
+Sgr141,short,Greg Isenberg,Cursor context menu pastes prompt,moving,Terminal window; Drop-down menu; Cursor click,counted
+Sgr142,short,Greg Isenberg,Spinning burst working indicator,moving,Burst or star; Small label text; Quote card,counted
+Sgr143,short,Greg Isenberg,Tabbed folder checklist cards,moving,Check row; Document page; Folder; Checklist,counted
+Sgr144,short,Greg Isenberg,Funnel shape stretch transition,moving,Triangle,counted
+Sgr145,short,Greg Isenberg,Red cross over the wrong prompt,moving,Cross; Terminal window,counted
+Sgr146,short,Greg Isenberg,Input bar breaks into feature tiles,moving,Icon tile; Prompt box,counted
+Sgr147,short,Greg Isenberg,Build and check each tile,moving,Check mark; Icon tile; Terminal window,counted
+Sgr148,short,Greg Isenberg,Sideways push with smear,moving,,only a move or scene change
+Sgr149,short,Greg Isenberg,Slash command chip and typed output,moving,Status chip; Terminal window,counted
+Sgr150,short,Greg Isenberg,Robot mascot forgets windows,moving,Mascot; App window,counted
+Sgr151,short,Greg Isenberg,Context meter with mascot knob,moving,Hand-drawn circle; Small label text; Mascot; Slider; Scale with a marker,counted
+Sgr152,short,Greg Isenberg,File chips stack then drop into input,moving,App list row; Terminal window; Prompt box,counted
+Sgr153,short,Greg Isenberg,Serif stacked caption,moving,Caption with one stressed word,counted
+Sgr154,short,Greg Isenberg,Blur push into document,moving,,no picture
+Sgr155,short,Greg Isenberg,One-line typed caption under object,moving,Caption,counted
+Sgr156,short,Greg Isenberg,Avatar grid,moving,Round person picture; Row or grid of icons,counted
+Sgr157,short,Greg Isenberg,Object with teal label chip,moving,Drawn object; Pill label,counted
+Sgr158,short,Greg Isenberg,Flying dashboard card collage,moving,Card with a heading and text; Dashboard; Wall of screens or cards,counted
+Sgr159,short,Greg Isenberg,Cursor clicks a button,moving,Small square or cell; Button; Cursor click,counted
+Sgr160,short,Greg Isenberg,Phone mockup under headline,moving,Headline text; Phone frame; Phone screen,counted
+Sgr161,short,Greg Isenberg,Stacked metric chips,moving,Pill label,counted
+Sgr162,short,Greg Isenberg,Chips collapse into logo badge,moving,Logo; Pill label,counted
+Sgr163,short,Greg Isenberg,Main logo badge with smaller row,moving,Circle; Logo,counted
+Sgr164,short,Greg Isenberg,Cut-out person shrinks to circle headshot,moving,Cut-out person,counted
+Sgr165,short,Greg Isenberg,Circle headshot with typed quote,moving,One word in the accent colour; Round person picture; Quote card,counted
+Sgr166,short,Greg Isenberg,Dashed definition box,moving,Dashed box; Small label text; Icon tile,counted
+Sgr167,short,Greg Isenberg,Three icon tiles rise in,moving,Icon tile; Row or grid of icons,counted
+Sgr168,short,Greg Isenberg,"Dim scene, icon on top",moving,Dimmed rest; Icon tile,counted
+Sgr169,short,Greg Isenberg,Dashed connector to user,moving,Dashed line; Round person picture; Flow box,counted
+Sgr170,short,Greg Isenberg,Versus title hook,still,Title with a smaller line,counted
+Sgr171,short,Greg Isenberg,Voice listening blob,moving,Drawn object; Status chip; Sound wave,counted
+Sgr172,short,Greg Isenberg,Two labelled windows side by side,moving,Cursor; App window; Calendar strip; Two sides,counted
+Sgr173,short,Greg Isenberg,"Scene slides out, next slides in",moving,,only a move or scene change
+Sgr174,short,Greg Isenberg,"Prop shrinks away, new prop pops in",moving,,only a move or scene change
+Sgr175,short,Greg Isenberg,Drawn verdict marks,moving,Check mark; Cross,counted
+Sgr176,short,Greg Isenberg,Sheet rows fill and stacked bar grows,moving,Set of columns; Axes with labels; Table grid; Laptop frame; Stacked bar chart; Table,counted
+Sgr177,short,Greg Isenberg,Voice wave with chart speech bubble,moving,Stick figure; Mascot; Set of columns; Sound wave; Speech or chat bubble,counted
+Sgr178,short,Greg Isenberg,Business idea title card,moving,Underline; Drawn object; Card with a heading and text; Title card,counted
+Sgr179,short,Greg Isenberg,Source chart card slides under caption,moving,Card with a heading and text; Source line; Legend; Pie chart,counted
+Sgr180,short,Greg Isenberg,Product screen recording card,moving,Cursor; App window,counted
+Sgr181,short,Greg Isenberg,App badges orbit a mascot,moving,Dot; Ring; Mascot; Icon tile; Orbit,counted
+Sgr182,short,Greg Isenberg,One-word caption in a dark pill,moving,Caption,counted
+Sgr183,short,Greg Isenberg,Sign-up screen with cursor,moving,Button; App window; Prompt box; Cursor click; Full app screen,counted
+Sgr184,short,Greg Isenberg,3D app logos slide and scatter,moving,Logo; 3D object; Grid or dot ground,counted
+Sgr185,short,Greg Isenberg,Face cam pushed down by a top panel,moving,"Face camera box; Graphic above, face below",counted
+Sgr186,short,Greg Isenberg,iMessage bubbles slide in,moving,Speech or chat bubble; Chat thread,counted
+Sgr187,short,Greg Isenberg,Phone chat thread mockup,moving,Phone frame; Speech or chat bubble; Phone screen,counted
+Sgr188,short,Greg Isenberg,Context chips pile up,moving,Icon; Pill label; Sound wave; Wall of screens or cards,counted
+Sgr189,short,Greg Isenberg,Stock b-roll with UI overlay,moving,"Photo or picture; Sound wave; Notification; Graphic above, face below",counted
+Sgr190,short,Greg Isenberg,Stacked call tiles,moving,Small label text; Photo or picture; Stack of cards,counted
+Sgr191,short,Greg Isenberg,Pulse rings around a tile,moving,Ring; Card with a heading and text,counted
+Sgr192,short,Greg Isenberg,Task list card builds,moving,Card with a heading and text; Pill label; Numbered list,counted
+Sgr193,short,Greg Isenberg,Rows handed to the mascot,moving,Card with a heading and text; Pill label,counted
+Sgr194,short,Greg Isenberg,Word cards rise out of a 3D folder,moving,Card with a heading and text; Folder,counted
+Sgr195,short,Greg Isenberg,Folder flips into a glowing logo tile,moving,Glow; Icon tile,counted
+Sgr196,short,Greg Isenberg,Word cards around a glowing logo,moving,Dashed line; Logo; Glow; Card with a heading and text; Hub and spokes,counted
+Sgr197,short,Greg Isenberg,App feature cards stack then fall,moving,Card with a heading and text; Stack of cards,counted
+Sgr198,short,Greg Isenberg,App icon over a note list window,moving,Icon tile; App list row; App window; Numbered list,counted
+Sgr199,short,Greg Isenberg,Terminal window with a command,moving,Terminal window; Terminal session,counted
+Sgr200,short,Greg Isenberg,Dot web blooms between two captions,moving,Straight line; Dot; Network of dots,counted
+Sgr201,short,Greg Isenberg,Line draws to two command chips,moving,Curved line; Pill label,counted
+Sgr202,short,Greg Isenberg,Claude Code window types a command,moving,Pixel lettering; Terminal window; Terminal session,counted
+Sgr203,short,Greg Isenberg,Context cards feed into the window,moving,Card with a heading and text; Stack of cards; Icon row; Terminal window,counted
+Sgr204,short,Greg Isenberg,Code graph pulls back to a disc,moving,Straight line; Dot; Small label text; Network of dots,counted
+Sgr205,short,Greg Isenberg,Payoff words around a dot,moving,Circle; Caption with one stressed word,counted
+Sgr206,short,Greg Isenberg,Note chips linked by a dashed line,moving,Dashed line; Icon; Pill label,counted
+B01,board,Greg Isenberg,83fW_00m32s_dark_cold-open-master-canvas-scroll-a,still,Straight arrow; Oval; Highlight block behind words; Number; Card with a heading and text; Titled frame round other boxes; Bullet line; Face camera box; Board panel on a ground; Flow with arrows; Stairs,counted
+B02,board,Greg Isenberg,83fW_01m02s_dark_unit-economics-crush-card,still,"Straight line; Headline text; Code-style text; Bar row: name, bar, value; Table grid; Face camera box; Board panel on a ground; Horizontal bar chart; Table",counted
+B03,board,Greg Isenberg,83fW_01m12s_dark_cold-open-master-canvas-scroll-b,still,Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Bullet line; Face camera box; Board panel on a ground; Card grid,counted
+B04,board,Greg Isenberg,83fW_02m15s_dark_building-agents-is-the-new-saas,still,Straight arrow; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B05,board,Greg Isenberg,83fW_02m40s_dark_founder-sized-wedges,still,Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Bullet line; Face camera box; Board panel on a ground; Card grid,counted
+B06,board,Greg Isenberg,83fW_06m05s_dark_pick-a-workflow-with-a-paycheck,still,Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Bullet line; Face camera box; Board panel on a ground; Card grid,counted
+B07,board,Greg Isenberg,83fW_09m05s_dark_shadow-the-human-before-you-build,still,Straight arrow; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B08,board,Greg Isenberg,83fW_11m25s_dark_build-the-smallest-useful-agent,still,Straight arrow; Highlight block behind words; Number; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Bullet line; Face camera box; Board panel on a ground; Flow with arrows; Stairs,counted
+B09,board,Greg Isenberg,83fW_15m05s_dark_the-wrapper-makes-it-saas,still,Straight arrow; Oval; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B10,board,Greg Isenberg,83fW_18m25s_dark_sell-the-pilot-like-labor-then-productize,still,Straight arrow; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B11,board,Greg Isenberg,83fW_20m25s_dark_own-the-workflow,still,Straight arrow; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B12,board,Greg Isenberg,DvKZ_00m00s_light_3x3-founder-money-rules-map-clean,still,Straight arrow; Curved arrow; Diamond; Headline text; Flow box; Titled frame round other boxes; One splits into many; Many join into one; Decision flow,counted
+B13,board,Greg Isenberg,DvKZ_01m44s_light_3x3-founder-money-rules-map-in-browser,still,Straight arrow; Curved arrow; Diamond; Headline text; Flow box; Titled frame round other boxes; One splits into many; Many join into one; App window; Face camera box; Decision flow,counted
+B14,board,Greg Isenberg,DvKZ_02m32s_light_daily-weekly-monthly-rhythm,still,Straight line; Dashed line; Straight arrow; Emoji; Flow box; Face camera box; Flow with arrows,counted
+B15,board,Greg Isenberg,DvKZ_03m54s_light_rule1-13-week-cash-flow-system,still,Dashed line; Straight arrow; Headline text; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows,counted
+B16,board,Greg Isenberg,DvKZ_07m37s_light_rule2-cash-vs-accrual-bridge,still,Dashed line; Straight arrow; Headline text; Small label text; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows; Rows of steps in frames,counted
+B17,board,Greg Isenberg,DvKZ_09m17s_light_rule3-zoom-bear-case,still,Straight arrow; Cross; Headline text; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows,counted
+B18,board,Greg Isenberg,DvKZ_09m30s_light_rule3-zoom-base-case,still,Straight arrow; Headline text; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows,counted
+B19,board,Greg Isenberg,DvKZ_10m42s_light_rule3-three-scenarios-decision-framework,still,Straight arrow; Curved arrow; Diamond; Check mark; Cross; Headline text; Small label text; Flow box; Titled frame round other boxes; One splits into many; Many join into one; Face camera box; Decision flow,counted
+B20,board,Greg Isenberg,DvKZ_16m10s_light_rule5-cards-credit-policy-over-convenience,still,Dashed line; Straight arrow; Headline text; Small label text; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows; Rows of steps in frames; Before and after,counted
+B21,board,Greg Isenberg,DvKZ_17m05s_light_rule5-cards-credit-policy-variant,still,Dashed line; Straight arrow; Headline text; Small label text; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows; Rows of steps in frames; Before and after,counted
+B22,board,Greg Isenberg,DvKZ_18m42s_light_rule6-weekly-metrics-dashboard,still,Dashed line; Straight arrow; Headline text; Emoji; Flow box; Titled frame round other boxes; Big number with a label; Many join into one; Face camera box; One big number; Flow with arrows; Many into one,counted
+B23,board,Greg Isenberg,DvKZ_20m21s_light_rule7-monthly-one-pager-structure,still,Curved arrow; Headline text; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows,counted
+B24,board,Greg Isenberg,DvKZ_20m26s_light_rule7-zoom-middle-third-budget-variance,still,Curved arrow; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows,counted
+B25,board,Greg Isenberg,DvKZ_20m46s_light_rule7-small-vertical-sketch,still,Curved arrow; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows,counted
+B26,board,Greg Isenberg,DvKZ_22m09s_light_rule8-section1-approvals-and-requests,still,Headline text; Handwritten text; Bullet line; Face camera box; Page to read,counted
+B27,board,Greg Isenberg,DvKZ_23m03s_light_rule8-section2-purchase-orders,still,Headline text; Handwritten text; Face camera box; Page to read,counted
+B28,board,Greg Isenberg,DvKZ_23m31s_light_rule8-section3-receipt-capture,still,Headline text; Handwritten text; Face camera box; Page to read,counted
+B29,board,Greg Isenberg,DvKZ_24m00s_light_rule8-section4-monthly-close-checklist,still,Headline text; Handwritten text; Numbered row; Face camera box; Numbered list,counted
+B30,board,Greg Isenberg,DvKZ_24m46s_light_rule8-section5-chart-of-accounts,still,Headline text; Handwritten text; Face camera box; Page to read,counted
+B31,board,Greg Isenberg,DvKZ_26m38s_light_rule9-dilution-vs-runway-vertical,still,Straight arrow; Headline text; Emoji; Flow box; Titled frame round other boxes; Face camera box; Flow with arrows,counted
+B32,board,Greg Isenberg,DvKZ_27m55s_light_rule9-decision-tree-detailed,still,Straight arrow; Curved arrow; Diamond; Headline text; Small label text; Flow box; Titled frame round other boxes; One splits into many; Face camera box; Decision flow,counted
+B33,board,Greg Isenberg,jEUH_00m17s_light_phase-1-3-manual-labor-to-package-clean,still,Straight arrow; Curved arrow; Flow box; One splits into many; Face camera box; Split into branches,counted
+B34,board,Greg Isenberg,jEUH_02m16s_light_phase-1-3-manual-labor-to-package-in-browser,still,Straight arrow; Curved arrow; Flow box; One splits into many; App window; Face camera box; Split into branches,counted
+B35,board,Greg Isenberg,jEUH_03m14s_light_find-boring-pain-flowchart-top,still,Straight arrow; Flow box; App window; Face camera box; Flow with arrows,counted
+B36,board,Greg Isenberg,jEUH_04m01s_light_find-boring-pain-flowchart-bottom,still,Straight arrow; Flow box; App window; Face camera box; Flow with arrows,counted
+B37,board,Greg Isenberg,jEUH_06m40s_light_boring-pain-paperwork-fan-diagram,still,Straight arrow; Curved arrow; Flow box; One splits into many; Many join into one; App window; Face camera box; Split into branches; Many into one,counted
+B38,board,Greg Isenberg,jEUH_07m36s_light_leveraged-agency-vs-vc-startup,still,Straight arrow; Flow box; Titled frame round other boxes; App window; Face camera box; Flow with arrows; Two sides,counted
+B39,board,Greg Isenberg,jEUH_08m33s_light_month-human-hybrid-automated-timeline,still,Straight arrow; Flow box; App window; Face camera box; Flow with arrows; Timeline,counted
+B40,board,Greg Isenberg,jEUH_10m53s_light_show-smart-process-funnel,still,Straight arrow; Flow box; Arrow back to the start; App window; Face camera box; Flow with arrows; Loop,counted
+B41,board,Greg Isenberg,jEUH_12m08s_light_orchestrates-everything-diagram,still,Straight arrow; Curved arrow; Flow box; One splits into many; Many join into one; App window; Face camera box; Split into branches; Many into one,counted
+B42,board,Greg Isenberg,jEUH_12m57s_light_some-backend-system-tiers,still,Straight arrow; Curved arrow; Flow box; One splits into many; Many join into one; App window; Face camera box; Split into branches; Many into one,counted
+B43,board,Greg Isenberg,jEUH_15m08s_light_friends-raising-seed-rounds-diagram,still,Straight arrow; Curved arrow; Flow box; One splits into many; Many join into one; App window; Face camera box; Split into branches; Many into one,counted
+B44,board,Greg Isenberg,jJIO_00m42s_dark_cold-open-master-canvas-scroll,still,Straight line; Straight arrow; Diamond; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Bullet line; Round face camera; Flow with arrows; Triangle of three,counted
+B45,board,Greg Isenberg,jJIO_03m05s_dark_1-set-up-agents-properly-run-local-ai,still,Straight arrow; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Status chip; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B46,board,Greg Isenberg,jJIO_06m30s_dark_2-marketers-who-know-how-to-build-distribution,still,Straight arrow; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B47,board,Greg Isenberg,jJIO_12m05s_dark_3-robotics-engineers-hardware-ai-manufacturing,still,Straight line; Diamond; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Bullet line; Face camera box; Board panel on a ground; Triangle of three,counted
+B48,board,Greg Isenberg,jJIO_17m20s_dark_4-curators-who-can-yap-short-form-video,still,Straight arrow; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B49,board,Greg Isenberg,jJIO_21m18s_dark_5-the-builder-distributor,still,Straight arrow; Oval; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Bullet line; Arrow back to the start; Face camera box; Board panel on a ground; Loop,counted
+B50,board,Greg Isenberg,jJIO_24m42s_dark_6-irl-community-builders,still,Straight arrow; Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Closing strip with the takeaway; Bullet line; Face camera box; Board panel on a ground; Flow with arrows,counted
+B51,board,Greg Isenberg,jJIO_29m25s_dark_the-compounding-skill-stack,still,Highlight block behind words; Card with a heading and text; Titled frame round other boxes; Face camera box; Board panel on a ground; Card grid,counted
+B52,board,Greg Isenberg,pYsK_02m51s_light_voice-ai-flow-internal-tenant-call,still,Straight arrow; Curved arrow; Diamond; Headline text; Small label text; Flow box; One splits into many; Many join into one; App window; Face camera box; Decision flow,counted
+B53,board,Greg Isenberg,pYsK_03m08s_light_property-manager-voice-line-sequence-diagram,still,Dashed line; Straight arrow; Headline text; Small label text; Number; Flow box; App window; Face camera box; Message sequence,counted
+B54,board,Greg Isenberg,pYsK_04m15s_light_what-are-voice-ai-agents-text-board-top,still,Headline text; Handwritten text; Emoji; Flow box; Numbered row; App window; Face camera box; Page to read,counted
+B55,board,Greg Isenberg,pYsK_08m38s_light_voice-ai-text-board-key-components-industry-apps,still,Headline text; Table grid; App window; Face camera box; Table,counted
+B56,board,Greg Isenberg,pYsK_09m31s_light_purple-green-flowchart,still,Straight arrow; Curved arrow; Diamond; Emoji; Flow box; Arrow back to the start; App window; Face camera box; Decision flow,counted
+B57,board,Greg Isenberg,pYsK_13m43s_light_ai-patient-intake-sequence-diagram,still,Dashed line; Straight arrow; Headline text; Small label text; Number; Flow box; App window; Face camera box; Message sequence,counted
+B58,board,Greg Isenberg,pYsK_19m26s_light_sequence-diagram-plus-flow,still,Dashed line; Straight arrow; Headline text; Small label text; Number; Flow box; App window; Face camera box; Message sequence,counted
+B59,board,Greg Isenberg,pYsK_23m11s_light_two-diagrams-with-toolbar-open,still,Dashed line; Straight arrow; Dashed box; Diamond; Headline text; Small label text; Number; Flow box; App window; Face camera box; Decision flow; Message sequence,counted
+B60,board,Greg Isenberg,pYsK_25m31s_light_decision-flow-with-notes,still,Straight arrow; Curved arrow; Diamond; Small label text; Emoji; Flow box; One splits into many; App window; Face camera box; Decision flow,counted
+B61,board,Greg Isenberg,pYsK_27m06s_light_decision-flow-with-notes-detail,still,Straight arrow; Curved arrow; Diamond; Small label text; Emoji; Flow box; Titled frame round other boxes; One splits into many; App window; Face camera box; Decision flow,counted
+B62,board,Greg Isenberg,pYsK_27m55s_light_flow-plus-sequence-pan,still,Dashed line; Straight arrow; Curved arrow; Diamond; Headline text; Small label text; Number; Flow box; One splits into many; Many join into one; App window; Face camera box; Decision flow; Message sequence,counted
+G001,gtm,Tobi Oluwole,Kajabi sent me a plaque for hitting $1 million in revenue wi,still,,only a photo
+G002,gtm,Shubham D.,"I GOT A JOB 💌   4 months back, I was still applying every si",still,,only a photo
+G003,gtm,Justin Welsh,You don't need to make millions to live an awesome life.  In,still,Name line with a picture; Social post card; Social post as a picture,counted
+G004,gtm,Eric Partaker,71% of senior managers say their meetings are unproductive. ,still,Straight line; Drawn object; Number badge; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Hub and spokes,counted
+G005,gtm,Eric Partaker,Judy Faulkner owns billions in Epic stock. She has never cas,still,Highlight block behind words; Photo or picture; Caption; Quote or statement card,counted
+G006,gtm,Eric Partaker,Most companies are bleeding cash in 4 spots.  (And don't eve,still,One word in the accent colour; Icon; Card with a heading and text; VS badge; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Side-by-side columns,counted
+G007,gtm,Junmoni Kalita,9 HR formulas every company should track. Numbers only help ,still,Straight line; Card with a heading and text; Pill label; Tag; Number badge; Title with a smaller line; Formula line; Big number with a label; Card grid,counted
+G008,gtm,Justin Welsh,A lot of people with a small audience will never launch a pr,still,Name line with a picture; Social post card; Social post as a picture,counted
+G009,gtm,Lara Acosta,I've made 10+ accounts go viral in the last 30 days.  Here's,still,Straight arrow; Bar; Trapezoid; Highlight block behind words; Coloured heading strip; Number badge; Title with a smaller line; Check row; Name line with a picture; Footer strip; Tabs; Funnel; Card grid; Checklist,counted
+G010,gtm,Chris Donnelly,Awareness is the cheapest part of the funnel to build.   You,still,Straight line; Straight arrow; Step or slab with depth; Highlight block behind words; Small label text; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Funnel,counted
+G011,gtm,Eric Partaker,Imagine it’s a year from now. Your biggest project has faile,still,Dot; Card with a heading and text; Flow box; Icon tile; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Axes with labels; Two-by-two frame; Table grid; One splits into many; Decision flow; Four-box matrix; Card grid,counted
+G012,gtm,Eric Partaker,"\""I'm struggling with sales. I can't get this working for me",still,Photo or picture; Card with a heading and text; Title with a smaller line; Name line with a picture; Footer strip; Wall of screens or cards,counted
+G013,gtm,Eric Partaker,You’ve heard of OKRs. You’ve tracked KPIs.  But do you know ,still,Curved line; Circle; Icon; Card with a heading and text; VS badge; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Row of linked circles; Side-by-side columns,counted
+G014,gtm,Jordan Murphy 🧠🦍,Why does the most helpful person on your team look like the ,still,Caption with one stressed word; Full face with a caption,counted
+G015,gtm,Melissa Grabiner,There are so many amazing and talented people looking for wo,still,Handwritten text; Drawn object; One picture that stands for the idea,counted
+G016,gtm,Shreya Pattar,"Hi, I'm Shreya.  And LinkedIn changed my life.  In 2017, I d",still,,only a photo
+G017,gtm,Jon Brosio,Hold up for a sec  You need to ask yourself this:  Think abo,still,Name line with a picture; Social post card; Social post as a picture,counted
+G018,gtm,Jordan Murphy 🧠🦍,How long has your biggest deal been dead?  Your contact migh,still,Caption with one stressed word; Full face with a caption,counted
+G019,gtm,Lara Acosta,In case you needed a reason to go all in on LinkedIn:  → Hon,still,Name line with a picture; Social post card; Social post as a picture,counted
+G020,gtm,Lara Acosta,This is my 4-step AI workflow I use to engineer the marketin,still,App window; Full app screen,counted
+G021,gtm,Eric Partaker,I thought I was ready to be a CEO. (I wasn't even close.)  T,still,Underline; Numbered row; Document page; Numbered list,counted
+G022,gtm,Heather Monahan,Most sales leaders think their team has a pipeline problem. ,still,,only a photo
+G023,gtm,Alex Vacca ,The GTM career most people get sold is linear: SDR → AE → ma,still,Straight arrow; Flag; Handwritten text; Stick figure; Drawn object; Card with a heading and text; Tag; Stairs; Before and after,counted
+G024,gtm,Eric Partaker,The wrong investor costs more than their investment.  I coac,still,Icon; Card with a heading and text; VS badge; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Side-by-side columns,counted
+G025,gtm,Eric Partaker,Harvard Business Review studied Fortune 100-size companies o,still,Dashed line; Straight arrow; Pill label; Title with a smaller line; Name line with a picture; Footer strip; Ring band; Rings inside rings,counted
+G026,gtm,Josh Sanders,1 good idea can carry your entire week of content.  You just,still,Highlight block behind words; Photo or picture; Card with a heading and text; Tag; Number badge; Title with a smaller line; Check row; Name line with a picture; Footer strip; Card grid,counted
+G027,gtm,Wolfgang Boecking,"By the time you pick up the signal, it’s too late.  Intent d",still,Straight line; One word in the accent colour; Number badge; Title with a smaller line; Footer strip; Numbered steps; Timeline,counted
+G028,gtm,Wolfgang Boecking,Your sales intelligence helps you capture deals. It doesn’t ,still,One word in the accent colour; Card with a heading and text; Title with a smaller line; Bullet line; Footer strip; Two sides,counted
+G029,gtm,Anthony Kolodziej,"Two years ago, pitching terrified me so much I used to sit i",still,Caption with one stressed word; Full face with a caption,counted
+G030,gtm,Wolfgang Boecking,Your growth target went up this year. Did your deal flow?  E,still,Dashed box; One word in the accent colour; Card with a heading and text; Title with a smaller line; Footer strip; Two sides,counted
+G031,gtm,Dennis Berry,Ray Kroc was selling burgers and going broke.  The fortune w,still,Headline text; One word in the accent colour; Caption; Full face with a caption,counted
+G032,gtm,Amelia Sordell,This is Randy and Tim.  The story of how I met them is prett,still,,only a photo
+G033,gtm,Jyoti Motwani,A founder showed me his 200 comments like he had won an Osca,still,,only a photo
+G034,gtm,Jan Rasmussen,A modern GTM team has 9 roles. (most companies only hire 3 o,still,Small label text; Stick figure; Logo; Drawn object; Title with a smaller line; Name line with a picture; Drawn world with labels,counted
+G035,gtm,Josh Sanders,You've got 3 of the most powerful AI tools on the planet.   ,still,Highlight block behind words; Icon; Logo; Drawn object; Card with a heading and text; Title with a smaller line; Name line with a picture; Footer strip; Side-by-side columns; Table,counted
+G036,gtm,Pim Morree,I’ve finally cracked employee engagement.  Bought a ping-pon,still,Curved arrow; Wedge; Small label text; One word in the accent colour; Drawn object; 3D object; Title with a smaller line; Pie chart,counted
+G037,gtm,Tyler Denk 🐝,"ok wow, so I just went down the rabbit hole of every company",still,Flag; Headline text,counted
+G038,gtm,Chanderkant Sharma,"WE'RE HIRING. AND NO, YOU DON'T HAVE TO BE A CAR PERSON. Alt",still,,only a photo
+G039,gtm,Eric Partaker,I sat on launching my CEO program for years. The reason was ,still,Small label text; Logo; Card with a heading and text; Coloured heading strip; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Two-by-two frame; Four-box matrix,counted
+G040,gtm,Christian Heining,You are still exporting ERP data to Excel. Just to draft a s,still,Headline text; Card with a heading and text; Icon tile; Full app screen,counted
+G041,gtm,Heather Monahan,"AI saved your company time. But somehow, you’re working more",still,,only a photo
+G042,gtm,Eric Partaker,For years I was the first person in the room with an answer.,still,Wedge; Number; Icon; Title with a smaller line; Name line with a picture; Footer strip; Text along a curve; Wheel of wedges,counted
+G043,gtm,Maddy Faulkner,"I spoke to the boss (me), and we agreed that the team (you g",still,,only a photo
+G044,gtm,"Sean Dotson, PE","Well, CAD is cooked. (It's in the oven at least)  Just found",still,3D object; App window; Full app screen,counted
+G045,gtm,Nick van Genugten,"I spoke to a customer yesterday, a COO, who was frustrated w",still,Handwritten text; Drawn object; Speech or chat bubble,counted
+G046,gtm,Kyle Poyar,"It's here: What's working right now in B2B GTM, built on dat",still,Handwritten text; Side note with an arrow; Footer strip; Source line; Legend; Table grid; Coloured table cell; Table,counted
+G047,gtm,Chris Donnelly,This Claude x LinkedIn outreach prompt is insane.  It's 1 of,still,Highlight block behind words; Logo; Title with a smaller line; Footer strip; Document page; Page to read,counted
+G048,gtm,Robert Smith,I'm giving away our complete 2027 CSO Handbook for free.  14,still,Button; Comment-this-word strip; App window; Folder; Row or grid of icons,counted
+G049,gtm,Chris Donnelly,I turned Claude into world-class LinkedIn profile auditor.  ,still,Straight line; Outline box round a detail; Highlight block behind words; Logo; Card with a heading and text; Pill label; Icon tile; Title with a smaller line; Numbered row; Comment-this-word strip; App window; Numbered steps,counted
+G050,gtm,Chris Donnelly,"I've been posting for 5 years on LinkedIn, growing to 1.2m f",still,"Highlight block behind words; Round person picture; Card with a heading and text; Flow box; Status chip; Number badge; Title with a smaller line; From and to pair; Footer strip; Bar row: name, bar, value; Table grid; Horizontal bar chart; Network of dots; Card grid; Table",counted
+G051,gtm,Josh Sanders,I've grown to 180K+ followers in 3 years of posting consiste,still,Dot; Highlight block behind words; Small label text; Paper ground; Tag; Title with a smaller line; Name line with a picture; Footer strip; Axes with labels; Four-box matrix,counted
+G052,gtm,Amelia Sordell ,I've got 2 f*cking brilliant businesses I want to start with,still,Highlight block behind words; Photo or picture; Caption,counted
+G053,gtm,Chris Donnelly,"I've sent or reviewed at least 5,000 cold DMs on LinkedIn.  ",still,Highlight block behind words; Icon; Card with a heading and text; Number badge; Title with a smaller line; Footer strip; Prompt box; Card grid,counted
+G054,gtm,Wolfgang Boecking,The most expensive question in enterprise sales gets asked e,still,One word in the accent colour; Title with a smaller line; Footer strip; Big number with a label; One big number,counted
+G055,gtm,Wolfgang Boecking,Your best proof is hiding from your own sellers.  A global c,still,One word in the accent colour; Card with a heading and text; Title with a smaller line; Name line with a picture; Footer strip; Two sides,counted
+G056,gtm,Heather Monahan,The president of one of the largest speaking bureaus in the ,still,,only a photo
+G057,gtm,Robert Smith,I built a complete A-Z Map for Sustainability Reporting And ,still,Curved line; Circle; One word in the accent colour; Card with a heading and text; Pill label; Title with a smaller line; Check row; Comment-this-word strip; Tabs; Many into one; Metro map,counted
+G058,gtm,Chris Donnelly,Don't spend another penny on an AI search guide.  Start with,still,Straight line; One word in the accent colour; Icon; Logo; Title with a smaller line; Icon row; Resource list,counted
+G059,gtm,Josh Sanders,The fastest way to kill LinkedIn growth:  Sell the wrong thi,still,Wedge; Highlight block behind words; Card with a heading and text; Tag; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Axes with labels; Arrow back to the start; Column chart; Pie chart; Loop; Funnel; Card grid,counted
+G060,gtm,Chris Donnelly,"I turned Claude into an entire, complete LinkedIn sales team",still,Dashed line; Dot; Highlight block behind words; Icon; Logo; Pill label; Title with a smaller line; Comment-this-word strip; Hub and spokes,counted
+G061,gtm,Michel Lieben 🧠,These 24 GTM software companies are worth ~$230B. ⠀ Here's h,still,Map pin; Small label text; One word in the accent colour; Logo; Map shape; Title with a smaller line; Name line with a picture; Map with pins,counted
+G062,gtm,Wolfgang Boecking,A lead is a name and a title.  Then the real work starts.  I,still,One word in the accent colour; Icon; Icon tile; Title with a smaller line; Footer strip; Big number with a label; Card grid,counted
+G063,gtm,Chidinma (Dinma) Aniugbo,I was invited to LinkedIn HQ 🇬🇧 Here are 5 strategies for yo,still,,only a photo
+G064,gtm,Audrey Chia,I applied for 100 marketing jobs on LinkedIn. Every single o,still,Small label text; Photo or picture; Before and after,counted
+G065,gtm,Wolfgang Boecking,You can’t grow an account you can’t see inside.  Open any ac,still,One word in the accent colour; Card with a heading and text; Title with a smaller line; Bullet line; Footer strip; Two sides,counted
+G066,gtm,Wolfgang Boecking,How many opportunities do you need to hit your number this y,still,Question mark; One word in the accent colour; Card with a heading and text; Title with a smaller line; Footer strip; Table grid; Table,counted
+G067,gtm,Matt Gray,"I audit my calendar every 90 days at a $20,000 an hour rate.",still,Straight arrow; Hand-drawn circle; Small label text; Handwritten text; Paper ground; Flow box; Decision flow,counted
+G068,gtm,Amelia Sordell,There are two types of people who will engage with your cont,still,App window; Full app screen,counted
+G069,gtm,Anton Martyniuk,"To a vibe-coder, software is one prompt: \""Claude, build me ",still,Straight line; Circle; Highlight block behind words; Emoji; Title with a smaller line; Name line with a picture; Footer strip; Quote card; Cluster of circles; Two sides,counted
+G070,gtm,Tamara Storm,>> BFCM isn't won with a black email template. It is won mon,still,,only a photo
+G071,gtm,Greg Isenberg,I literally can't think of a better risk/reward bet right no,still,Small label text; Card with a heading and text; Set of columns; Axes with labels; Social post card; Column chart,counted
+G072,gtm,Dennis Berry,The best marketing material is often already out there.  You,still,Headline text; Photo or picture; Caption,counted
+G073,gtm,Alex Vacca,"Cold email used to be enough to fill a pipeline.   Today, yo",still,Dot; Logo; Colour fade; Tag; Callout with a leader line; Title with a smaller line; Before and after; Drawn world with labels,counted
+G074,gtm,Wolfgang Boecking,A lead is a name. A deal card is a reason to call.  Most “le,still,Outline box round a detail; One word in the accent colour; Card with a heading and text; Title with a smaller line; Name line with a picture; Footer strip; Table grid; Table,counted
+G075,gtm,Tim Hillison,We’ve all bought something at what looked like a good price.,still,,only a photo
+G076,gtm,Olly Topping,I built an entire HR department with 20 Claude AI agents.\r ,still,Dashed line; Curved line; Circle; Dot; One word in the accent colour; Icon; Logo; Title with a smaller line; Comment-this-word strip; Hub and spokes,counted
+G077,gtm,Matt Gray,Don't start your next company until you've written this list,still,Underline; Handwritten text; Numbered row; Page to read,counted
+G078,gtm,Salim Elhila,Credentials get you noticed.  Results get you paid.  I train,still,Photo or picture; Caption; Quote or statement card,counted
+G079,gtm,Jan Rasmussen,AI in GTM has 5 levels. (the gap is huge) Here’s what every ,still,Stick figure; Logo; Drawn object; Pill label; Number badge; Callout with a leader line; Title with a smaller line; Name line with a picture; Meter made of blocks; Pyramid; Drawn world with labels,counted
+G080,gtm,Muskan Agarwal,"I answered every client email within a day last month, acros",still,Photo or picture; Notification,counted
+G081,gtm,Chris Donnelly,I built an entire marketing department inside Claude.  And I,still,Straight line; Logo; Card with a heading and text; Icon tile; Title with a smaller line; App list row; From and to pair; Comment-this-word strip; Folder; Flow with arrows; Team chart,counted
+G082,gtm,Jade Bonacolta,"If your business gives you more time with loved ones,  you’r",still,Highlight block behind words; Handwritten text; Paper ground; Document page; Quote or statement card,counted
+G083,gtm,Alejandro Bauer,"Most DESIGN.md files I see are a polite request.  \""Use the ",still,Photo or picture; Caption; Meme,counted
+G084,gtm,Eric Partaker,An AI startup founder in my CEO Accelerator was working ever,still,Small label text; Icon; Card with a heading and text; Title with a smaller line; Name line with a picture; Footer strip; Tape strip; Card grid; Acronym cards,counted
+G085,gtm,Hanna Larsson,Passive aggressive emails are designed to pull you into the ,still,Highlight block behind words; Title with a smaller line; Numbered row; Numbered list,counted
+G086,gtm,Peter Walker,"\""Founders, avoid $5K checks from angels like the plague\""..",still,Speech or chat bubble; Social post card; Social post as a picture,counted
+G087,gtm,Yurii Veremchuk,99% of cold emails are spinach.  Here's what actually work i,still,Small label text; Photo or picture; Meme,counted
+G088,gtm,Chris Donnelly,I built a complete LinkedIn lead gen team inside Claude.  An,still,Logo; Card with a heading and text; Button; Title with a smaller line; Comment-this-word strip; Table grid; App window; Cursor click; Folder; Page to read,counted
+G089,gtm,Florian Palatini,⚡ Cordless Rebar Bending   Rebar Bender = power and precisio,still,,only a photo
+G090,gtm,Petar Ivanov,"If you want to master databases, start with these 9 concepts",still,Number; Code-style text; Card with a heading and text; Status chip; Title with a smaller line; Name line with a picture; Legend; Card grid,counted
+G091,gtm,Jared Robin,Salesforce's Agentforce is at more than $1.5 billion in ARR.,still,Headline text; Photo or picture; Document page; Page to read,counted
+G092,gtm,Matt Gray ,21 habits that will pay you forever + a free system to build,still,Headline text; Numbered row; Numbered list,counted
+G093,gtm,Josh Sanders,Building an audience and building a business are 2 very diff,still,Cut-out person; Icon; Card with a heading and text; Coloured heading strip; Tag; Title with a smaller line; Name line with a picture; Footer strip; Two sides; Side-by-side columns,counted
+G094,gtm,Liam Darmody,"Over 40 years ago, a paper company paid for this. The man wh",still,Headline text; Photo or picture; Document page; Page to read,counted
+G095,gtm,Chris Donnelly,"6 years ago, my agency, Verb, was struggling for leads.  I d",still,Curved arrow; Cut-out person; Logo; Tag; Caption; Video cover,counted
+G096,gtm,Alper Ozel,Your company has an Operational Excellence program. But how ,still,"Many-sided shape; Icon; Coloured heading strip; Name line with a picture; Progress bar; Bar row: name, bar, value; Set of columns; Axes with labels; Legend; Target or limit line; Table grid; Column chart; Horizontal bar chart; Heat grid; Radar chart; Dashboard",counted
+G097,gtm,Dennis Berry,The best ads barely mention the product.  They just need to ,still,Photo or picture; Caption; Meme,counted
+G098,gtm,Jyoti Motwani,"Your silence on LinkedIn has a price, and you can calculate ",still,,only a photo
+G099,gtm,Anton Martyniuk,𝗔𝘀 𝗮 𝗧𝗲𝗰𝗵 𝗟𝗲𝗮𝗱 𝗜 𝗳𝗮𝗶𝗹𝗲𝗱 𝘁𝗵𝗲 𝗽𝗿𝗼𝗷𝗲𝗰𝘁'𝘀 𝗱𝗲𝗮𝗱𝗹𝗶𝗻𝗲  The whole te,still,,only a photo
+G100,gtm,Kalash Jain,Anthropic's own marketing team uses Claude for Meta Ads.  Mo,still,Logo; Comment-this-word strip; App window,counted
+G101,gtm,Jyoti Motwani,"LinkedIn showed one of my posts to 20,000 people in 12 hours",still,,only a photo
+G102,gtm,Charlotte Lloyd,Your buyer was ready to say YES 10 minutes ago.  You're stil,still,Photo or picture; Caption; Meme,counted
+G103,gtm,Maddy Faulkner,"I've been posting on LinkedIn since April, and now I'm in th",still,Flag; Cut-out person; Icon; Logo; Card with a heading and text; Big number with a label; One big number,counted
+G104,gtm,Maddy Faulkner,"In May, I got 556 new followers. Last month, I got 4,725.  P",still,,only a photo
+G105,gtm,Yurii Veremchuk,99% of Cold Emails suck. Only 1% get it right.  5 things I d,still,Straight line; Small label text; Photo or picture; Two sides; Meme,counted
+G106,gtm,Nil Rasmussen,Hiring a GTM Engineer? Hand them this. (a pipeline from firs,still,Straight line; Elbow line; Dot; Logo; Card with a heading and text; Flow box; Title with a smaller line; Name line with a picture; One splits into many; Many join into one; Decision flow; Stage track,counted
+G107,gtm,Josh Sanders,Forget hiring a 10-person marketing team.  Steal the one we ,still,Straight line; Highlight block behind words; Icon; Logo; Card with a heading and text; Flow box; Coloured heading strip; Button; Title with a smaller line; Team chart,counted
+G108,gtm,Andrea Petrone,"I watched a CEO speak for 10 minutes, say \""synergy\"" 4 time",still,Headline text; One word in the accent colour; Name line with a picture; Quote or statement card,counted
+G109,gtm,Maddy Faulkner,"LinkedIn used to give me the ick, but it’s changed my life i",still,,only a photo
+G110,gtm,Jon Brosio,Quick question for you  It's a thousand percent worth your t,still,Name line with a picture; Social post card; Social post as a picture,counted
+G111,gtm,Josh Sanders,You could have 5x the followers as someone else.  And still ,still,Straight arrow; Dashed box; Trapezoid; Highlight block behind words; Icon; Card with a heading and text; Flow box; Number badge; Title with a smaller line; Name line with a picture; Footer strip; Hub and spokes,counted
+G112,gtm,Yurii Veremchuk,Someone built Google Translate but for LinkedIn and it’s hil,still,App window; Full app screen,counted
+G113,gtm,Chris Donnelly,Stop using Claude as a glorified Google replacement.  It can,still,Straight line; Straight arrow; Highlight block behind words; Logo; Title with a smaller line; Footer strip; Numbered list; Resource list,counted
+G114,gtm,Josh Sanders,"Our lead magnets have generated 50,000+ leads in the last 6 ",still,Highlight block behind words; Icon; Drawn object; Card with a heading and text; Number badge; Title with a smaller line; Check row; Cross row; Name line with a picture; Footer strip; Before and after; One picture that stands for the idea,counted
+G115,gtm,Mirko Minenza,15 podcasts for game developers:  1. Game Maker's Notebook: ,still,Headline text; Coloured heading strip; Table grid; Table,counted
+G116,gtm,Alex Vacca ,"ElevenLabs is worth $22B, and it sells AI agents.  In Europe",still,Small label text; One word in the accent colour; Logo; Card with a heading and text; Flow box; Title with a smaller line; Name line with a picture; Footer strip; Big number with a label; Progress bar; Stage track; Card grid,counted
+G117,gtm,Jan Rasmussen,Every B2B company needs a GTM Engineer. (most don’t know wha,still,Dashed line; Elbow line; Logo; Card with a heading and text; Flow box; Title with a smaller line; Check row; Name line with a picture; Table grid; Dashboard; Decision flow; Card grid,counted
+G118,gtm,Esco Obong,"We're giving it away for free.  It costs $15,000 to build an",still,,only a photo
+G119,gtm,Kyle Poyar,"I've been posting on LinkedIn for 10+ years, and have hand-w",still,Card with a heading and text; Name line with a picture; Full app screen,counted
+G120,gtm,Samantha McKenna,Want to help feed kiddos as we approach the holidays while u,still,Headline text; Logo,counted
+G121,gtm,Matt Gray,10 unsexy habits that make me serious money:  1. One voice m,still,Handwritten text; Numbered row; Numbered list,counted
+G122,gtm,Josh Sanders,Getting likes on LinkedIn is level 1. Getting clients is lev,still,Elbow line; Straight arrow; Highlight block behind words; Icon; Drawn object; 3D object; Number badge; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Stairs,counted
+G123,gtm,Matt Gray,Every big decision in my business goes through a board.  Non,still,Straight arrow; Hand-drawn circle; Marker swipe; Handwritten text; Stick figure; Icon; Number badge; Hub and spokes; Stairs; Page to read,counted
+G124,gtm,Heather Monahan,MISSING: my client.   Last seen: ignoring my emails.   As a ,still,Headline text; Photo or picture; Drawn object,counted
+G125,gtm,Anish Karan,The obvious is missing.  So we built Sol - hellosol.app  Sol,still,,only a photo
+G126,gtm,Matt Gray,7 steps to build a $1 million per month organic content funn,still,Straight arrow; Circle; Oval; Highlight block behind words; Number; Paper ground; Title with a smaller line; One splits into many; Decision flow; Split into branches,counted
+G127,gtm,Matt Gray,Your business gets easier to run when everyone knows the num,still,Straight arrow; Headline text; Handwritten text,counted
+G128,gtm,Sakshi Darpan,50 people joined us LIVE for our first LinkedIn workshop and,still,Highlight block behind words; Photo or picture; Caption,counted
+G129,gtm,Diandra Escobar,"A $20,000-a-month client first found me  (through a section ",still,Caption; Full face with a caption,counted
+G130,gtm,Joshua Weitz,Positive news on oversight to make sure NSF works as Congres,still,Highlight block behind words; Document page; Page to read,counted
+G131,gtm,Chris Donnelly,ANYONE can turn LinkedIn into a revenue-generating machine. ,still,Cut-out person; Logo; Card with a heading and text; Button; Title with a smaller line; Video cover,counted
+G132,gtm,Josh Sanders,Cold DMs get around 2.5% replies. Warm DMs can hit up to 30%,still,Highlight block behind words; Icon; Card with a heading and text; Coloured heading strip; Title with a smaller line; Check row; Cross row; Name line with a picture; Footer strip; Two sides; Side-by-side columns,counted
+G133,gtm,Tobi Oluwole,I coach a handful of founders 1-on-1 that are doing $500k to,still,,only a photo
+G134,gtm,Kyle Poyar,"I'm excited to introduce the 2026 GTM channel scorecard, jus",still,Straight arrow; Dot; Small label text; Handwritten text; Tag; Footer strip; Axes with labels; Two-by-two frame; Scatter chart; Four-box matrix,counted
+G135,gtm,Alper Ozel,5S Is Not Housekeeping : It’s the Foundation How Your Whole ,still,Chart line; Circle; Many-sided shape; Small label text; Big number with a label; Axes with labels; Target or limit line; Table grid; Line chart; Heat grid; Radar chart; Dashboard,counted
+G136,gtm,Courtney Johnson 📣 Social Media,"In 2020, I sold all the clothes in my closet and all of my f",still,Photo or picture; Tag; Caption; Before and after,counted
+G137,gtm,Jan Rasmussen,GTM Engineer is the hottest role in B2B. (nobody teaches it ,still,Round person picture; Logo; Card with a heading and text; Flow box; Title with a smaller line; Numbered row; From and to pair; Name line with a picture; Table grid; Numbered steps; Card grid,counted
+G138,gtm,Dan Rosenthal,"I’ve used HubSpot, Salesforce, Attio, and custom CRMs.  They",still,Elbow line; Small label text; Logo; Card with a heading and text; Flow box; Title with a smaller line; From and to pair; Name line with a picture; Tabs; Card grid,counted
+G139,gtm,"Juliana Chan, PhD","\""LinkedIn is so corny, why would anyone want to use it? I d",still,Photo or picture; Name line with a picture; Quote card,counted
+G140,gtm,Maddy Faulkner,"I’ve had 3M impressions on LinkedIn since April, and I've go",still,Underline; Headline text; Card with a heading and text; Big number with a label; App window; One big number,counted
+G141,gtm,shahd-waez-3067533ba,Because true data analysis is not just about displaying numb,still,Photo or picture; App window; Full app screen,counted
+G142,gtm,Michel Lieben 🧠,My favorite Gen Z hire left my company to create his own. ⠀ ,still,Stick figure; Logo; Drawn object; 3D object; Card with a heading and text; Number badge; Callout with a leader line; Title with a smaller line; Name line with a picture; Drawn world with labels,counted
+G143,gtm,Amelia Sordell ,Most founders building their personal brands are spending al,still,Headline text; Name line with a picture; Quote or statement card,counted
+G144,gtm,Josh Sanders,A lot of cold DMs are trash (mine used to be trash too).   F,still,Check mark; Cross; Highlight block behind words; Drawn object; Card with a heading and text; Number badge; Button; Title with a smaller line; Name line with a picture; Footer strip; Table grid; Phone frame; Prompt box; Speech or chat bubble; Card grid,counted
+G145,gtm,Katy Poon,"A translation guide for technical founders.  \""I'll do marke",still,,only a photo
+G146,gtm,Michel Lieben 🧠,How to use Grok Bot like the top 0.1%. ⠀ (my Senior GTM engi,still,Stick figure; Logo; Drawn object; Card with a heading and text; Number badge; Callout with a leader line; Title with a smaller line; Comment-this-word strip; Name line with a picture; Drawn world with labels,counted
+G147,gtm,Josh Sanders,"We’ve generated 23,000+ leads from LinkedIn in 30 days.  And",still,Dashed line; Highlight block behind words; Icon; Logo; Tag; Title with a smaller line; Numbered row; Comment-this-word strip; App window; Numbered steps,counted
+G148,gtm,Charles Tenot,"9:00 → voicemail 9:02 → voicemail 9:03 → \""The person you ar",still,Speech or chat bubble; Social post card,counted
+G149,gtm,Lucy Stott,LinkedIn just started shadow banning AI generated content.  ,still,,only a photo
+G150,gtm,Burhan-Safa Sherdel,Most people at a networking event stare at their phone and p,still,Small label text; Photo or picture; Logo; Drawn object; Meme,counted
+G151,gtm,Vishakha Tomar,Started a business but can’t afford a personal branding agen,still,,only a photo
+G152,gtm,Ulrika Kjellgren,"𝗧𝗵𝗲 𝗣𝗿𝗶𝗰𝗲 𝗼𝗳 𝗚𝗿𝗼𝘄𝘁𝗵 𝗶𝗻 𝗕𝗶𝗼𝘁𝗲𝗰𝗵...  In biotech, every financi",still,Curved arrow; Bar; Highlight block behind words; Card with a heading and text; Title with a smaller line; Bullet line; Footer strip; Axes with labels; Legend; Table grid; Stacked bar chart; Table,counted
+G153,gtm,Alex L.,The most efficiently run meetings I attended at Netflix had ,still,Drawn object,counted
+G154,gtm,Maddy Faulkner,Things I don’t need AI to do for me:    → Write my LinkedIn ,still,,only a photo
+G155,gtm,Maheen Chaudhry,I emailed 200 founders asking for a job.  195 of them never ,still,,only a photo
+G156,gtm,Callum Carver,"Last year I became a millionaire at 22.  But to be honest, t",still,,only a photo
+G157,gtm,Ashish Barnwal,"₹3.6 LPA is about ₹25,000 a month. My first stipend was ₹13,",still,Name line with a picture; Social post card; Social post as a picture,counted
+G158,gtm,Molly Miller,"\""Hi Molly - we're looking for Brazilian engineers.  What's ",still,,only a photo
+G159,gtm,Mirko Minenza,🍳 9 Upcoming Game Jams:   🎮 Comfy Jam: Autumn 🎃 (417 partici,still,Photo or picture; Caption; Meme,counted
+G160,gtm,Lukasz Jerzmanowski,One of our golden rules in stand design is simple: don’t loo,still,,only a photo
+G161,gtm,Rajvii Chandnaa,Can I be a little unpopular about personal branding? 😅  I've,still,Photo or picture; Caption,counted
+G162,gtm,"Christina Muller, LCSW",The tool arrived. The playbook never did. I interviewed 40 C,still,,only a photo
+G163,gtm,Olly Topping,I built a complete Client Acquisition Department inside Clau,still,Logo; Coloured heading strip; Pill label; Title with a smaller line; Numbered row; Comment-this-word strip; App window; Folder; Resource list,counted
+G164,gtm,Payal Sandhu Khurana,"Last Wednesday in Munich, Dr. Reen Salleh and I asked a room",still,,only a photo
+G165,gtm,Shivani Dhawan,Your personalization engine knows what to offer me.  Can it ,still,,only a photo
+G166,gtm,Ajay Misra,"Today we’re launching video tools inside o11.   For years, e",still,,only a photo
+G167,gtm,Katheleen Eva,Some big personal news 😅 I am thrilled to announce that I ha,still,Drawn object,counted
+G168,gtm,Nil Rasmussen,GTM Engineer: Your First 90 Days. (I've been one since the r,still,Elbow line; Chart grid lines; Check mark; Small label text; Logo; Status chip; Title with a smaller line; Numbered row; Name line with a picture; Progress bar; Toggle switch; Axes with labels; Gantt plan,counted
+G169,gtm,Bartłomiej Płotka,This is huge. Probably the biggest realization for #opensour,still,"Empty track behind a bar; Card with a heading and text; Title with a smaller line; Source line; Big number with a label; Bar row: name, bar, value; Horizontal bar chart",counted
+G170,gtm,Molly Miller,No one hiring in tech is talking about this country. But (tr,still,Photo or picture; Map shape; Map with pins,counted
+G171,gtm,samantha-stewart-a3b10a1b9,Here’s a LinkedIn-ready post for the AI Sales Training artic,still,Circle; Headline text; Cut-out person; Mascot; Icon; Speech or chat bubble; Video cover,counted
+G172,gtm,Shubham D.,Databricks Data Engineer interview Experience  Compensation:,still,,only a photo
+G173,gtm,Ishan Singh,"This is the sales team behind OpenAI, which is reportedly ap",still,Straight line; Small label text; Round person picture; Title with a smaller line; Source line; One splits into many; Team chart,counted
+G174,gtm,Jamie Kroll,Most businesses are facing the same problem right now: they ,still,,only a photo
+G175,gtm,Jon Moger,🚀 Big news: Today marks the official launch of Jon Moger Con,still,Logo,counted
+G176,gtm,Felix Stanley O.,"If you own a roofing business, put this in place before 2027",still,Headline text; Small label text; Number; Drawn object; Row or grid of icons,counted
+G177,gtm,Olly Topping,I Built an Entire Marketing Team Inside GPT-6 Astra.\r Free ,still,Straight line; Curved line; Circle; Dot; Wedge; Small label text; One word in the accent colour; Icon; Logo; Title with a smaller line; Comment-this-word strip; Metro map; Wheel of wedges,counted
+G178,gtm,David DeGenova,**EXACTLY HOW TO LAND A JOB AT A STARTUP**   A student I wor,still,App window; Email or inbox,counted
+G179,gtm,Lorcan O' Rourke,JEV + Clay Audiences just changed Account Prioritization For,still,App window; Social post card; Full app screen,counted
+G180,gtm,chee-lum-77753697,Just wrapped up our US National Sales Meeting and had a few ,still,,only a photo
+G181,gtm,Olly Topping,I Built A Complete A-Z Map For Client Acquisition\r And I’m ,still,Curved line; Circle; One word in the accent colour; Card with a heading and text; Pill label; Title with a smaller line; Check row; Comment-this-word strip; Tabs; Many into one; Metro map,counted
+G182,gtm,Rajeev Yadav,🛡️ Microsoft Purview | Evergreen guidance   A DLP policy can,still,Dashed line; Straight arrow; Diamond; Icon; Card with a heading and text; Number badge; Icon tile; Title with a smaller line; Footer strip; Arrow back to the start; Flow with arrows; Numbered steps,counted
+G183,gtm,Olivia Porter,Salesforce has crossed a stunning $46.5 Billion in ARR It's ,still,,only a photo
+G184,gtm,Tejaswini Holani,"\""I don't want to become a LinkedIn influencer.\""    Then do",still,,only a photo
+G185,gtm,Maddy Faulkner,Last week I had 22 enquiries in one day...  So I needed to m,still,,only a photo
+G186,gtm,Maheen Chaudhry,I write LinkedIn posts for 10+ founders.  Here are 7 people ,still,Circle; Wedge; Headline text; Round person picture; Callout with a leader line; Text along a curve; Wheel of wedges,counted
+G187,gtm,Harvey Le 🐦🔥,Excited to announce I’m joining Instantly.ai as a Senior GTM,still,Drawn object,counted
+G188,gtm,João Moura,Today we launch CrewAI's Agent Control Plane! Between the fi,still,Small square or cell; Logo; Card with a heading and text; Flow box; Title with a smaller line; Toggle switch; App window; Dashboard,counted
+G189,gtm,Adaira Joy,Sometimes one sentence can change everything.   I once revie,still,,only a photo
+G190,gtm,Sacha Martinot,"Paper ($38.5M) vs Figma ($9.5B) Figma has a HUGE problem, he",still,Curved line; Logo; Colour fade; Card with a heading and text; Icon tile; VS badge; Title with a smaller line; Name line with a picture; Two-sided mind map,counted
+G191,gtm,Laura Lalonde,"Life events that changed my life, in no particular order  Wh",still,,only a photo
+G192,gtm,Justin Miller,We bought a single pane of glass. Then we bought another one,still,Drawn object,counted
+G193,gtm,Sergey Mun,I built the Complete Claude Guide for User Acquisition. And ,still,Straight line; Icon; Logo; Title with a smaller line; Icon row; Comment-this-word strip; App window; Page to read,counted
+G194,gtm,Adaira Joy,Not every LinkedIn post should try to do everything   Some p,still,,only a photo
+G195,gtm,"Christina Muller, LCSW",Your CEO will ask where the AI time went. You don't need a n,still,,only a photo
+G196,gtm,Salim Elhila,This chart makes cash look like the loser.  But it leaves ou,still,Chart line; Dot; Headline text; Small label text; Axes with labels; Line chart,counted
+G197,gtm,Greg Willis,"As I speak to more customers, the topic of attribution conti",still,Caption with one stressed word; Full face with a caption,counted
+G198,gtm,Laura Gorczyca,"Do one thing at a time.  I tried doing everything, and it di",still,,only a photo
+G199,gtm,Marco Milone,Proud to have received the IEEE OJPEL Prize Paper Award 2024,still,,only a photo
+G200,gtm,Chelsea Linge,"I became financially independent in my early 30s, but it too",still,,only a photo
+G201,gtm,Will Tschaikowsky,"This camera setup cost over £8,000. It's also the least impo",still,,only a photo
+G202,gtm,Ethan Maruscak,Plot twist: I’m joining the founding team at Othello. 🥇  In ,still,,only a photo
+G203,gtm,Moizuddin Mohammed,"Before British American Tobacco awarded us a contract, they ",still,,only a photo
+G204,gtm,Maddy Faulkner,How you’ll stand out on LinkedIn in 2027:    Stop copying bi,still,Underline; Headline text; Icon; Name line with a picture; Quote card; Card grid,counted
+G205,gtm,Sidd Panda,"2,450 combinations took a full engineering team at Interio b",still,Underline; Highlight block behind words; Photo or picture; Caption; Video cover,counted
+G206,gtm,Conor Coade,"We started building an AI startup in Ireland, and now we're ",still,,only a photo
+G207,gtm,ine-sadiki-2bb5482yass36,A dashboard should do more than display numbers. It should h,still,"Ring; Card with a heading and text; Big number with a label; Bar row: name, bar, value; Set of columns; Axes with labels; Table grid; Column chart; Horizontal bar chart; Donut chart; Waterfall chart; Dashboard",counted
+G208,gtm,Justyna Waciega,Spoke to a B2B founder who wanted clients via LinkedIn. He b,still,Small label text; Drawn object; Title with a smaller line; Name line with a picture; Footer strip; Stacked layers; One picture that stands for the idea,counted
+G209,gtm,Cara Benecke,CSMs need to be more strategic.  CSMs need to be more strate,still,,only a photo
+G210,gtm,Ayushi Dixit,"I’m done gatekeeping this, finally releasing my ENTIRE Claud",still,Chart line; One word in the accent colour; Mascot; Card with a heading and text; Status chip; Title with a smaller line; Comment-this-word strip; Big number with a label; Set of columns; Gauge; Dashboard; Card grid; Drawn world with labels,counted
+G211,gtm,Brian Truax,"I'm looking for my next role, and I'd be grateful for your h",still,,only a photo
+G212,gtm,Andrew Cao,"28 impressions.  Not 28,000. Twenty-eight.  That's how many ",still,Hand-drawn circle; Big number with a label; Full app screen,counted
+G213,gtm,Laura Lalonde,"You can now Prompt The World for videos, the same way you ca",still,,only a photo
+G214,gtm,Akash Kushwaha 🧲,I'm giving away our complete Fable 5 GTM & Marketing System ,still,Button; Comment-this-word strip; App window; Folder; Row or grid of icons,counted
+G215,gtm,Maddy Faulkner,You don’t need to be “good at AI” to use AI.  I talk to a lo,still,Photo or picture; App window; Speech or chat bubble,counted
+G216,gtm,"Tan Gera, CFA","Spending €3,000 when you're broke feels reckless.  But stayi",still,Highlight block behind words; Headline text; Cut-out person; Name line with a picture; Quote or statement card,counted
+G217,gtm,Lucy Stott,Lara Acosta built multiple million-pound businesses on Linke,still,,only a photo
+G218,gtm,williamhellawell,The LinkedIn To-Do List  If you want to turn LinkedIn into y,still,Bar; Logo; Card with a heading and text; Title with a smaller line; Check row; From and to pair; Name line with a picture; Arrow back to the start; Tabs; Calendar strip; Stacked bar chart; Card grid; Checklist,counted
+G219,gtm,João Moura,A while ago I was trying to sell CrewAI to a huge bank.  The,still,,only a photo
+G220,gtm,Kerim Gulec,"Founders, agency owners, and consultants 👑  What if the syst",still,Burst or star; Headline text; Drawn object; Glow; Button; Big number with a label; Video cover,counted
+G221,gtm,Lukasz Jerzmanowski,Anyone else get this?  I walk into a hall at a trade show an,still,,only a photo
+G222,gtm,Pavel Gvay,"20 VC funds that invest without traction. No \""Come back wit",still,Flag; Colour fade; Card with a heading and text; Title with a smaller line; Source line; Table grid; Table; Resource list,counted
+G223,gtm,Maryam Sediqi,"I was offline for 16 months. 1 month back, LinkedIn Data thi",still,,only a photo
+G224,gtm,Manas Raj,🚀 Day 14/50 — Frontend Interview Series 👨💼 Interviewer: “Hi ,still,Straight arrow; Icon; Card with a heading and text; Number badge; Title with a smaller line; Check row; Cross row; From and to pair; Legend; Table grid; Flow with arrows; Side-by-side columns; Table,counted
+G225,gtm,Kerim Gulec,"Founders, agency owners, and consultants: what would you bui",still,,only a photo
+G226,gtm,Alex Kozenko,🇬🇪 Gamarjoba! Today was our football night and we're in Geor,still,,only a photo
+V001,viral-broad,Murat Aydin,The years in between were not lost.  Ke Huy Quan arrived in ,still,One word in the accent colour; Photo or picture; Caption; Full face with a caption,counted
+V002,viral-broad,Lara Acosta,"I feel uncomfortable posting this.  This is me in 2022, the ",still,Small label text; Photo or picture; Before and after,counted
+V003,viral-broad,Harshit Srivastava ,We hired a Senior Director with zero years of experience.  T,still,Name line with a picture; Social post card; Social post as a picture,counted
+V004,viral-broad,Justin Welsh,A pattern I've noticed in the most successful people I know:,still,Name line with a picture; Social post card; Social post as a picture,counted
+V005,viral-broad,Lara Acosta,This is where it all started 4.5 years ago.   My childhood r,still,,only a photo
+V006,viral-broad,Justin Welsh,The first 7 years of my career post-college were a copy of m,still,Name line with a picture; Social post card; Social post as a picture,counted
+V007,viral-broad,Justin Welsh,The problem with loyalty to a company is that it often doesn,still,,same picture as V006
+V008,viral-broad,Justin Welsh,"I escaped the corporate rat race on August 1st, 2019.  My bi",still,Name line with a picture; Social post card; Social post as a picture,counted
+V009,viral-broad,Alexis Bertholf ✨,"Today, I hit 100,000 followers on LinkedIn.  Which is crazy,",still,,only a photo
+V010,viral-broad,Ankur Warikoo,Compounding isn't limited to money.  This is the power of co,still,Headline text; Paper ground; Document page; Quote or statement card,counted
+V011,viral-broad,Justin Welsh,"Back in 2020, I booked my calendar totally full and nearly b",still,Name line with a picture; Social post card; Social post as a picture,counted
+V012,viral-broad,Shan Hanif,"I was on £26,000 salary when I left my job 10 years ago.   I",still,Small label text; Photo or picture; Before and after,counted
+V013,viral-broad,Justin Welsh,The traditional linear career path and even linear business ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V014,viral-broad,Justin Welsh,Become the easiest person to work with.  (It's how you prote,still,Name line with a picture; Social post card; Social post as a picture,counted
+V015,viral-broad,Tobi Oluwole,I bought my mom a car a few years ago.  It was the proudest ,still,,only a photo
+V016,viral-broad,Justin Welsh,My career got off to a really bad start.  I got fired 3x in ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V017,viral-broad,Jen Allen-Knuth,"Tomorrow, I turn 45. And, I'm feeling really proud to have j",still,,only a photo
+V018,viral-broad,Jasmin Alić,I woke up on a global magazine cover!  First copy: Sent to m,still,,only a photo
+V019,viral-broad,Justin Welsh,The worst thing in the world is getting fired without a back,still,Name line with a picture; Social post card; Social post as a picture,counted
+V020,viral-broad,Justin Welsh,I was a total and utter failure at everything I tried until ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V021,viral-broad,Justin Welsh,"If you want to be great at something, surround yourself with",still,Name line with a picture; Social post card; Social post as a picture,counted
+V022,viral-broad,Brigette Hyacinth,You can never forget the boss who continues to cheer you on ,still,Headline text; Photo or picture; Quote or statement card,counted
+V023,viral-broad,Eric Partaker,I went through four operations leaders in four years.  Every,still,Highlight block behind words; Numbered row; Document page; Numbered list,counted
+V024,viral-broad,Brigette Hyacinth,Insecure leaders need to be the smartest person in the room.,still,One word in the accent colour; Photo or picture; Quote or statement card,counted
+V025,viral-broad,Brigette Hyacinth,What will truly remain when your career is over and the year,still,Headline text; Photo or picture; Quote or statement card,counted
+V026,viral-broad,Eric Partaker,"Harvard tracked 60,000 CEO hours. The brutal truth is…  They",still,Card with a heading and text; Title with a smaller line; Numbered row; Name line with a picture; Footer strip; Card grid,counted
+V027,viral-broad,Alex Hormozi,10 simple rules to win in business:   1. Sell to the rich. T,still,Caption; Full face with a caption,counted
+V028,viral-broad,Justin Welsh,A lot of founders are addicted to looking important.  A big ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V029,viral-broad,Eric Partaker,"When I coach CEOs on growth, I start with one formula:  Beca",still,Dashed line; Dashed box; Triangle; Tag; Number badge; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Pyramid,counted
+V030,viral-broad,Anton Martyniuk,"Dear recruiters, if you're looking for a .NET developer who ",still,,same picture as V029
+V031,viral-broad,Brigette Hyacinth,"Some leaders watch you build. Others hand you the tools, sho",still,Highlight block behind words; Paper ground; Quote or statement card,counted
+V032,viral-broad,Andrea Petrone,"A leader once told me he wanted his team to \""own more decis",still,Headline text; Name line with a picture; Quote or statement card,counted
+V033,viral-broad,Roshan Gupta,Nobody tells you that the hardest part of product management,still,Photo or picture; Caption; Speech or chat bubble; Meme,counted
+V034,viral-broad,Eric Partaker,I once kept a toxic person because he was great at his job. ,still,Highlight block behind words; Numbered row; Document page; Numbered list,counted
+V035,viral-broad,Brigette Hyacinth,"Shoutout to the leaders whose kindness isn’t a strategy, but",still,Headline text; Photo or picture; Quote or statement card,counted
+V036,viral-broad,Justin Welsh,"If you want to build an incredible life, hang around incredi",still,Name line with a picture; Social post card; Social post as a picture,counted
+V037,viral-broad,Eric Partaker,"I was frustrated with someone on my team, and I almost said ",still,Cut-out person; Coloured heading strip; Number badge; Title with a smaller line; Numbered row; Name line with a picture; Footer strip; Two sides,counted
+V038,viral-broad,Justin Welsh,"100% of successful business people are lucky.  The catch is,",still,Name line with a picture; Social post card; Social post as a picture,counted
+V039,viral-broad,Justin Welsh,Our lives are a direct result of all the little actions we d,still,,same picture as V038
+V040,viral-broad,Ronnie Kinsey,Your finest managers earned trust at the desk first. Then th,still,Photo or picture; Caption; Full face with a caption,counted
+V041,viral-broad,Eric Partaker,Stop wasting energy on the wrong people.  Focus on the ones ,still,Dashed line; Emoji; Card with a heading and text; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Axes with labels; Two-by-two frame; Four-box matrix,counted
+V042,viral-broad,Justin Welsh,The most important skill heading into 2027 will be the abili,still,Name line with a picture; Social post card; Social post as a picture,counted
+V043,viral-broad,Brigette Hyacinth,People don’t quit jobs. They quit toxic cultures. Retention ,still,Handwritten text; Photo or picture; Quote or statement card,counted
+V044,viral-broad,Alex Hormozi,13 business books that every leader should consider reading.,still,Caption with one stressed word; Full face with a caption,counted
+V045,viral-broad,Justin Welsh,"A business that requires you all day, every day, is my perso",still,,same picture as V044
+V046,viral-broad,Brigette Hyacinth,How much of your career are you willing to spend feeling uns,still,Headline text; Photo or picture; Quote or statement card,counted
+V047,viral-broad,Alex Hormozi,Beating 99% of people is simple but not easy. 1. Show up ear,still,,only a photo
+V048,viral-broad,Justin Welsh,"Back in August of 2019, I quit my executive job and started ",still,Name line with a picture; Social post card; Social post as a picture,counted
+V049,viral-broad,Justin Welsh,Every post on my LinkedIn feed is someone saying they were l,still,Name line with a picture; Social post card; Social post as a picture,counted
+V050,viral-broad,Justin Welsh,Imagine walking into work tomorrow knowing you don't need yo,still,Name line with a picture; Social post card; Social post as a picture,counted
+V051,viral-broad,Justin Welsh,A terrible financial decision is building an expensive lifes,still,Name line with a picture; Social post card; Social post as a picture,counted
+V052,viral-broad,Justin Welsh,"At the end of my startup career, I was making lots of money ",still,Name line with a picture; Social post card; Social post as a picture,counted
+V053,viral-broad,Justin Welsh,"People look at my LinkedIn account with ~900,000 followers a",still,Name line with a picture; Social post card; Social post as a picture,counted
+V054,viral-broad,Justin Welsh,I thought getting promoted to CRO meant I finally got to cal,still,Name line with a picture; Social post card; Social post as a picture,counted
+V055,viral-broad,Justin Welsh,Your 20s are probably the worst time to optimize for comfort,still,Name line with a picture; Social post card; Social post as a picture,counted
+V056,viral-broad,Josh Braun,I was reading this breakdown of Canva’s layoff package.   Si,still,Headline text; Photo or picture; Document page,counted
+V057,viral-broad,Tobi Oluwole,Bad CEOs: We're laying you off. Leave your laptops. Good luc,still,,same picture as V056
+V058,viral-broad,Justin Welsh,One of the hardest decisions you'll ever make is leaving a g,still,Name line with a picture; Social post card; Social post as a picture,counted
+V059,viral-broad,Justin Welsh,"At 35, I was running sales at a healthcare startup doing mor",still,Name line with a picture; Social post card; Social post as a picture,counted
+V060,viral-broad,Justin Welsh,It took me almost 9 months to quit my job even though I had ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V061,viral-broad,Justin Welsh,"Over the last two years, I've intentionally shut down 90% of",still,Name line with a picture; Social post card; Social post as a picture,counted
+V062,viral-broad,Melissa Grabiner,I pray you land an amazing job soon. 🧡   I know how heavy th,still,Headline text; Name line with a picture; Quote or statement card,counted
+V063,viral-broad,Justin Welsh,I was fired 3x from my first three jobs before I even turned,still,,same picture as V062
+V064,viral-broad,Melissa Grabiner,I have a gap on my resume from leaving a toxic work environm,still,Headline text; Drawn object; Meme,counted
+V065,viral-broad,Justin Welsh,"In late 2018, my executive career looked amazing on paper.  ",still,Name line with a picture; Social post card; Social post as a picture,counted
+V066,viral-broad,Justin Welsh,"My wife and I are considering leaving where we live, even th",still,Name line with a picture; Social post card; Social post as a picture,counted
+V067,viral-broad,Justin Welsh,"I have 880,000+ followers on LinkedIn.  But I only spend ~30",still,,same picture as V066
+V068,viral-broad,Ankur Warikoo,"7 lessons for your career:  1. If people can't trust you, it",still,Photo or picture; Caption; Before and after; Meme,counted
+V069,viral-broad,Tobi Oluwole,I met a rep that consistently hit over 150% of his quota for,still,Name line with a picture; Social post card; Social post as a picture,counted
+V070,viral-broad,Fabio Moioli,The most interesting thing about this chart isnt the number ,still,Chart line; Filled area under a line; Headline text; Small label text; Source line; Axes with labels; Bell curve,counted
+V071,viral-broad,Jenny Stojkovic,"When she joined NVIDIA in 2013, the company made $4.13 billi",still,Headline text; Cut-out person; Colour fade; Quote or statement card,counted
+V072,viral-broad,Harish kumar,🚨 Your AI agent is MORE than just an LLM.  5 building blocks,still,Headline text; Drawn object; Card with a heading and text; Bullet line; Numbered list; One picture that stands for the idea,counted
+V073,viral-broad,Paweł Huryn,Cursor's first PM just shared how to become an AI PM in 2027,still,Step or slab with depth; Headline text; Number; Callout with a leader line; Name line with a picture; Pyramid; Stacked layers,counted
+V074,viral-broad,Sundar Pichai ,"Following Carbon + Argon, Gemini 4 Hydrogen brings cutting-e",still,Headline text; Logo; 3D object; Colour fade,counted
+V075,viral-broad,Chris Donnelly,"IKEA replaced 8,500 customer service roles with AI.  And the",still,One word in the accent colour; Photo or picture; Caption,counted
+V076,viral-broad,Harish kumar,"🚨 If I had to find a job in 2026, I'd stop doing these 6 thi",still,Straight arrow; Highlight block behind words; Logo; Card with a heading and text; Coloured heading strip; Status chip; Number badge; Title with a smaller line; Footer strip; Two sides; Side-by-side columns,counted
+V077,viral-broad,Jess Ramos⚡️,THESE are the 3 data projects I’d put in my portfolio if I s,still,Photo or picture; Caption,counted
+V078,viral-broad,Iman Gadzhi,"I’ve been keeping this a secret for a while, but earlier thi",still,,only a photo
+V079,viral-broad,Daniel Murray,I think we're about to see a massive separation between mark,still,Name line with a picture; Social post card; Social post as a picture,counted
+V080,viral-broad,Satya Nadella,Our ambition with everything we are announcing at Ignite tod,still,App window; Full app screen,counted
+V081,viral-broad,Jenny Stojkovic,"This 69 year old was raised by a single mom on food stamps, ",still,Headline text; Cut-out person; Colour fade; Quote or statement card,counted
+V082,viral-broad,Satya Nadella,Just wrapped our earnings call. It was a fast start to our f,still,Dashed line; Chart grid lines; Dot; Headline text; Small label text; One word in the accent colour; Source line; Axes with labels; Legend; Two-by-two frame; Scatter chart,counted
+V083,viral-broad,Alex Wang,The fastest way to make an AI project expensive is to start ,still,Drawn object; Glow; Card with a heading and text; Number badge; Title with a smaller line; Bullet line; Numbered list; One picture that stands for the idea,counted
+V084,viral-broad,Jenny Stojkovic,"She arrived in Houston on a diving scholarship, at just 18 y",still,Headline text; Cut-out person; Colour fade; Quote or statement card,counted
+V085,viral-broad,Justin Welsh,I no longer believe advanced education leads to more job opp,still,Name line with a picture; Social post card; Social post as a picture,counted
+V086,viral-broad,Melissa Grabiner,There are so many amazing and talented people looking for wo,still,,same picture as G015
+V087,viral-broad,Justin Welsh,I think a lot of people are building businesses they actuall,still,Name line with a picture; Social post card; Social post as a picture,counted
+V088,viral-broad,Justin Welsh,I built a business to $15M in profit by refusing to build a ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V089,viral-broad,Justin Welsh,My life before my little one-person business:  - Anxiety  - ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V090,viral-broad,Justin Welsh,"When I quit my job in 2019 to start a tiny business, most pe",still,Name line with a picture; Social post card; Social post as a picture,counted
+V091,viral-broad,Justin Welsh,"1 year ago today, I decided to shut down most of my business",still,Name line with a picture; Social post card; Social post as a picture,counted
+V092,viral-broad,Justin Welsh,My biggest advantage in business building is that I don't ca,still,Name line with a picture; Social post card; Social post as a picture,counted
+V093,viral-broad,Justin Welsh,People will give a career they hate 10 years and a business ,still,,same picture as V092
+V094,viral-broad,Justin Welsh,"Underrated advice: Build a business where you work less, ear",still,Name line with a picture; Social post card; Social post as a picture,counted
+V095,viral-broad,Justin Welsh,I know some folks who treat other people's wins like a perso,still,Name line with a picture; Social post card; Social post as a picture,counted
+V096,viral-broad,Justin Welsh,An insanely impressive life usually starts with nailing the ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V097,viral-broad,Justin Welsh,Nobody gets to approve how I spend my days.  That's the rule,still,Name line with a picture; Social post card; Social post as a picture,counted
+V098,viral-broad,Justin Welsh,I'm embarrassingly bad at sitting around and doing nothing. ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V099,viral-broad,Justin Welsh,"When I was a 24-year-old pharma rep, a coworker showed me hi",still,Name line with a picture; Social post card; Social post as a picture,counted
+V100,viral-broad,Justin Welsh,"I once put a sticky note on my computer that said \""$14,400\",still,Name line with a picture; Social post card; Social post as a picture,counted
+V101,viral-broad,Justin Welsh,"When I started consulting back in 2019, I had no idea how to",still,Name line with a picture; Social post card; Social post as a picture,counted
+V102,viral-broad,Jasmin Alić,Getting active on LinkedIn changed my life.  You have about ,still,,only a photo
+V103,viral-broad,Sandiip Porwal,Is your pricing strategy costing you in every negotiation? H,still,One word in the accent colour; Photo or picture; Caption,counted
+V104,viral-broad,Justin Welsh,"If you chase after money, it has a funny way of avoiding you",still,Name line with a picture; Social post card; Social post as a picture,counted
+V105,viral-broad,Dan Go,My client hadn't felt like himself in years. He was overweig,still,Name line with a picture; Social post card; Social post as a picture,counted
+V106,viral-broad,Justin Welsh,Successful people work on things that bring them joy and kee,still,Name line with a picture; Social post card; Social post as a picture,counted
+V107,viral-broad,Justin Welsh,"At 45, I'm more interested in creating free time than I am i",still,Name line with a picture; Social post card; Social post as a picture,counted
+V108,viral-broad,Murat Aydin,"🔊🚦 \""Honk More, Wait More.\""  When education and fines didn'",still,Photo or picture; Caption; Meme,counted
+V109,viral-broad,Daniel Poll,A lesson from Aussie on how sweating the small stuff can rea,still,Hand-drawn circle; Photo or picture,counted
+V110,viral-broad,Justin Welsh,Nearly all of the best things in life take a lot of painful ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V111,viral-broad,Justin Welsh,Make enough money to stop thinking about money all the time.,still,Name line with a picture; Social post card; Social post as a picture,counted
+V112,viral-broad,Justin Welsh,"Back in the day, I treated hard work like it was the cure fo",still,Name line with a picture; Social post card; Social post as a picture,counted
+V113,viral-broad,Justin Welsh,You don't need to be some billionaire to live a top 1% life.,still,Name line with a picture; Social post card; Social post as a picture,counted
+V114,viral-broad,Justin Welsh,People get weird when you tell them your calendar is mostly ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V115,viral-broad,Justin Welsh,I haven't set a single goal for my business in over five yea,still,Name line with a picture; Social post card; Social post as a picture,counted
+V116,viral-broad,Ankur Warikoo,"Humans are wired to think short-term, and this holds us back",still,Highlight block behind words; Paper ground; Document page; Quote or statement card,counted
+V117,viral-broad,Justin Welsh,"In my 20s and 30s, I thought hard work solved every problem.",still,Name line with a picture; Social post card; Social post as a picture,counted
+V118,viral-broad,Justin Welsh,The happiest people I know all have something a little odd i,still,Name line with a picture; Social post card; Social post as a picture,counted
+V119,viral-broad,Justin Welsh,"When my business hit $10M, my wife and I drove a Subaru and ",still,Name line with a picture; Social post card; Social post as a picture,counted
+V120,viral-broad,Justin Welsh,"In 2020, I wrote down a few rules for my business:  No emplo",still,Name line with a picture; Social post card; Social post as a picture,counted
+V121,viral-broad,Melissa Grabiner,Candidate ghosting has gotten out of control.  In just the p,still,Headline text; Name line with a picture; Quote or statement card,counted
+V122,viral-broad,Nick Valiotti,Hiring your first data analyst won't fix your data.  It just,still,Photo or picture; Caption; Meme,counted
+V123,viral-broad,Brigette Hyacinth,What ultimately makes top talent want to stay?  Salary attra,still,Underline; Headline text; Quote or statement card,counted
+V124,viral-broad,Tobi Oluwole,"A few years ago, I hired a young woman who had no experience",still,Name line with a picture; Social post card; Social post as a picture,counted
+V125,viral-broad,Melissa Grabiner,"As a recruiter, I'm happy to announce what I don't care abou",still,Drawn object,counted
+V126,viral-broad,Melissa Grabiner,This is my wish for everyone searching for their next opport,still,Headline text; Paper ground; Quote or statement card,counted
+V127,viral-broad,Melissa Grabiner,Corporate culture that needs to be cancelled:  Job Search ed,still,Headline text; Bullet line; Before and after,counted
+V128,viral-broad,Anton Martyniuk,10 more books I can't recommend enough:  On your way to Soft,still,,only a photo
+V129,viral-broad,Jasmin Alić,"My \""LinkedIn laws\"" I firmly believe in:  (I've spoken abou",still,,only a photo
+V130,viral-broad,Tobi Oluwole,"June 18th, 2021 was one of the best days of my life.   My pa",still,,only a photo
+V131,viral-broad,Ankur Warikoo,Neeraj Chopra didn't become an Olympic gold winner overnight,still,Highlight block behind words; Paper ground; Quote or statement card,counted
+V132,viral-broad,Alex Hormozi,Most friends don't change.  Most coworkers don't change.  Mo,still,,only a photo
+V133,viral-broad,Justin Welsh,"For most of my adult life, my job basically picked the city ",still,Name line with a picture; Social post card; Social post as a picture,counted
+V134,viral-broad,Jasmin Alić,"5 years ago, I had zero social presence.  This week, I'm in ",still,,only a photo
+V135,viral-broad,Rachel Mitchell,Some people will doubt you. Others will try to block you. Bu,still,Headline text; Photo or picture; Quote or statement card,counted
+V136,viral-broad,Justin Welsh,"On Thanksgiving in 2017, I checked my email 30+ times before",still,Name line with a picture; Social post card; Social post as a picture,counted
+V137,viral-broad,Eric Partaker,Danaher has run the same improvement loop for nearly 40 year,still,Dashed line; Thick arrow piece; Card with a heading and text; Number badge; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Figure-eight loop,counted
+V138,viral-broad,Ankur Warikoo,"\""I cannot focus. My mind works for 30-35 minutes, but then ",still,Paper ground; Document page; Quote or statement card,counted
+V139,viral-broad,Justin Welsh,My 25-year-old self would think my current lifestyle is supe,still,Name line with a picture; Social post card; Social post as a picture,counted
+V140,viral-broad,Paweł Huryn,"Be careful. Most \""products\"" are, in fact, projects. With A",still,Headline text; Small label text; Drawn object; Name line with a picture; Row or grid of icons,counted
+V141,viral-broad,Ankur Warikoo,"30 min of reading, every day.  For 15 years.  45 min workout",still,,only a photo
+V142,viral-broad,Justin Welsh,"At my old exec job, I was excellent at being available to ev",still,Name line with a picture; Social post card; Social post as a picture,counted
+V143,viral-broad,Amelia Sordell ,I dissolved my first business at 24. I sent the wrong email ,still,,only a photo
+V144,viral-broad,Justin Welsh,A business that owns your calendar ultimately owns you.  Thi,still,Name line with a picture; Social post card; Social post as a picture,counted
+V145,viral-broad,Ronnie Kinsey,No one makes it to the top alone. As a rising leader I learn,still,Photo or picture; Caption; Meme,counted
+V146,viral-broad,Justin Welsh,"A few weeks ago, I spent two nights in the hospital because ",still,Name line with a picture; Social post card; Social post as a picture,counted
+V147,viral-broad,Jasmin Alić,"Most people dislike my LinkedIn playbook.  Because it's \""to",still,,only a photo
+V148,viral-broad,Justin Welsh,I escaped the startup game with so many skills.  What I didn,still,Name line with a picture; Social post card; Social post as a picture,counted
+V149,viral-broad,Hanna Larsson,Remote work changed my life.  If you're looking for a remote,still,Flag; Highlight block behind words; Logo; Numbered row; Name line with a picture; Numbered list,counted
+V150,viral-broad,Satya Nadella,"Today marks a new chapter for Windows, as we bring unmetered",still,3D object; Card with a heading and text; Card grid; Wall of screens or cards,counted
+V151,viral-broad,Gavin Mooney,Renewables offer most countries something that fossil fuels ,still,One word in the accent colour; Map shape; Title with a smaller line; Source line; Big number with a label; Colour scale; Shaded map,counted
+V152,viral-broad,Esco Obong,A look into the future of security from saed ‎  ‎Senior Secu,still,Small label text; Drawn object; Card with a heading and text; Meme,counted
+V153,viral-broad,Ankur Warikoo,No one's handing out medals for burnout. We were never meant,still,Headline text; Slanted serif text; Icon; Icon row; Numbered list,counted
+V154,viral-broad,Dan Go,"The other day I felt like garbage by 2 pm. I was tired, slug",still,Name line with a picture; Social post card; Social post as a picture,counted
+V155,viral-broad,Ankur Warikoo,The surprisingly simple formula for a happy life: Keep your ,still,Highlight block behind words; Paper ground; Document page; Quote or statement card,counted
+V156,viral-broad,Jasmin Alić,I believe in 3 things about LinkedIn:  1. Reach is irrelevan,still,,only a photo
+V157,viral-broad,Jasmin Alić,"I do my \""LinkedIn Masterclass\"" once a year.  The time of y",still,Big number with a label,counted
+V158,viral-broad,Jasmin Alić,"A year ago, I wrote an open letter to LinkedIn.  Today, they",still,,only a photo
+V159,viral-broad,Jasmin Alić,"Confession: When I first started posting on LinkedIn, it too",still,,only a photo
+V160,viral-broad,Jasmin Alić,The last 365 days have been surreal.  1. Received a diplomat,still,,only a photo
+V161,viral-broad,Jasmin Alić,"I gained 85,000 \""new\"" followers this year.  So let me say ",still,,only a photo
+V162,viral-broad,Jasmin Alić,"I'm lucky enough to work with Pakistanis. Also, Italians. In",still,,only a photo
+V163,viral-broad,Jasmin Alić,"I just crossed 380,000 LinkedIn followers.  If I had to rebu",still,,only a photo
+V164,viral-broad,Jasmin Alić,"My LinkedIn strategy hasn't changed in 5 years.  It's the \""",still,,only a photo
+V165,viral-broad,Jasmin Alić,My country gave me a diplomatic passport.  All I had to do w,still,,only a photo
+V166,viral-broad,Jasmin Alić,I don't have LinkedIn on my phone. And yet...  I fell in lov,still,,only a photo
+V167,viral-broad,Jasmin Alić,LinkedIn has its ups and downs with reach.  I'm not immune t,still,,only a photo
+V168,viral-broad,Anton Martyniuk,Repeat with me: I am not a .NET developer I am not a Java de,still,Name line with a picture; Social post card; Social post as a picture,counted
+V169,viral-broad,Ankur Warikoo,The most useful thing failure ever taught me is this -  Most,still,Straight line; Headline text; Small label text; Stick figure; Drawn object; One picture that stands for the idea,counted
+V170,viral-broad,Eric Partaker,Harvard studied why strategy execution fails.  Only 50% of m,still,,same picture as G013
+V171,viral-broad,Rtn.Girish R,Power of team work for success in life  THE POWER OF TEAMWOR,still,,only a photo
+V172,viral-broad,Jenny Stojkovic,"She cashed out her retirement account and paid $70,000 in ta",still,Headline text; Cut-out person; Colour fade; Quote or statement card,counted
+V173,viral-broad,Kenneth Karl Parkja,"It's been a hard secret to keep, but I'm excited to share th",still,,only a photo
+V174,viral-broad,Jasmin Alić,Best Company of the Year! Wow. 🏆  Another trophy for my Link,still,,only a photo
+V175,viral-broad,Anton Martyniuk,"𝗔 𝗴𝗼𝗼𝗱 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝘀𝘁𝗶𝗹𝗹 𝘄𝗿𝗶𝘁𝗲𝘀 𝗰𝗼𝗱𝗲  Even when Claude, Codex,",still,Name line with a picture; Social post card; Social post as a picture,counted
+V176,viral-broad,Scott Duncan,I used Claude Code to build a Skill that converts P&IDs into,still,Dashed line; Elbow line; Straight arrow; Circle; Small label text; Drawn object; Card with a heading and text; Table grid; Labelled technical drawing,counted
+V177,viral-broad,Eric Partaker,"\""I was verifying and verifying.\""  That's how a CEO in my a",still,Photo or picture; Card with a heading and text; Title with a smaller line; Name line with a picture; Footer strip; Wall of screens or cards,counted
+V178,viral-broad,Sundar Pichai ,Q3 is in the books! We’re now on a half-trillion dollar annu,still,Straight line; Logo; Card with a heading and text; Big number with a label; One big number; Card grid,counted
+V179,viral-broad,Eric Partaker,"MIT researchers asked 1,000s of managers to list their compa",still,Dashed line; Straight arrow; Flow box; Coloured heading strip; Title with a smaller line; Bullet line; Name line with a picture; Footer strip; Arrow back to the start; Flow with arrows; Rows of steps in frames; Loop; Two sides; Side-by-side columns,counted
+V180,viral-broad,Chris Dando,You can ask people for ideas. You can’t expect them to keep ,still,Trapezoid; One word in the accent colour; Handwritten text; Drawn object; Title with a smaller line; Funnel,counted
+V181,viral-broad,Steven Bartlett,"13,000 employees became 3 in the space of one week.  It’s qu",still,Caption; Full face with a caption,counted
+V182,viral-broad,Ankur Warikoo,Class 6.  Papa had lost his job. We were in debt.  He starte,still,,only a photo
+V183,viral-broad,Kevin L. Brown,Culture rots when clarity is missing.   And beneath this sar,still,,only a photo
+V184,viral-broad,Ron Mueller,My new dog George comes to work with me.   (I have no idea w,still,,only a photo
+V185,viral-broad,Jasmin Alić,"I haven't stopped thinking about 1 comment...  \""Your posts ",still,,only a photo
+V186,viral-broad,Jasmin Alić,I'm VERY opinionated about LinkedIn.  So allow me to share w,still,,only a photo
+V187,viral-broad,Raj Shamani,"For three years, his job was to stay closer to the President",still,,only a photo
+V188,viral-broad,Murat Aydin,✨ What if education wasn’t about preparing children for scho,still,Photo or picture; Caption,counted
+V189,viral-broad,Ankur Warikoo,How do you teach resilience to someone who's never had to st,still,,only a photo
+V190,viral-broad,Justin Welsh,The most successful people I know brainwash themselves with ,still,Name line with a picture; Social post card; Social post as a picture,counted
+V191,viral-broad,Murat Aydin,"In every journey - career, leadership, personal growth - thi",still,Photo or picture; Caption,counted
+V192,viral-broad,Satya Nadella,We're redefining the SDLC for the agentic era.   Lots of Git,still,Headline text; Mascot; App window; Wall of screens or cards,counted
+V193,viral-broad,Anton Martyniuk,"If I restarted my career today, I'd read these 7 books first",still,,only a photo
+V194,viral-broad,Lukas Ziegler,"Robotics at University of Michigan is on 🔥!  Plus, it's comp",still,Logo,counted
+V195,viral-broad,Anton Martyniuk,10 books I can't recommend enough:  On your way to Software ,still,,only a photo
+V196,viral-broad,Michael Grollmus,My first TIA love is retiring. 💔  Siemens Industry has annou,still,Headline text; Photo or picture,counted
+V197,viral-broad,Jenny Stojkovic,She was told by her guidance counselor to become a cosmetolo,still,Headline text; Cut-out person; Colour fade; Quote or statement card,counted
+V198,viral-broad,Anton Martyniuk,𝗔 𝗴𝗼𝗼𝗱 𝘀𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗮𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁 𝘄𝗿𝗶𝘁𝗲𝘀 𝗰𝗼𝗱𝗲  There is nothing wors,still,Name line with a picture; Social post card; Social post as a picture,counted
+V199,viral-broad,Dharmesh Shah,"Notes From the HubSpot Refounding, Day 1:  Yesterday (Novemb",still,,only a photo
+V200,viral-broad,Tyler Denk 🐝,A brief history of what happens when you get acquired by Ben,still,Logo; Drawn object; Tag; Timeline; One picture that stands for the idea,counted
+V201,viral-broad,Dharmesh Shah,"20 years ago, my friend Brian and I founded HubSpot.  We wer",still,Headline text; Photo or picture; Card with a heading and text,counted
+V202,viral-broad,Nicolas Schmitz,🔬 Latest pharma industry updates 👇  🩸 AbbVie andGenmab's bis,still,Headline text; Photo or picture; Caption,counted
+V203,viral-broad,Ankur Warikoo,Ruchi (my wife) and I had a long-distance relationship for 2,still,,only a photo
+V204,viral-broad,Jasmin Alić,Singapore just raised the bar for everyone! I came for an ev,still,,only a photo
+V205,viral-broad,Florian Palatini,Visual Management meets torque control 🔧⚡  Visual Management,still,Photo or picture; Tag,counted
+V206,viral-broad,Justin Welsh,A shocking number of hyper-intelligent people are wasting pr,still,Name line with a picture; Social post card; Social post as a picture,counted
