@@ -1,0 +1,20 @@
+<section id="weak" data-transition="fade" style="background:#F5F3EC; color:#16202B; font-family:'IBM Plex Sans', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:32px">
+<p style="font-size:24px; font-weight:600; letter-spacing:4px; text-transform:uppercase; color:#8A5A00">Where to trust it less</p>
+<h2 style="font-size:60px; font-weight:600; line-height:1.1">The docs and the code disagree in places</h2>
+<div style="display:flex; flex-direction:row; gap:32px">
+<div style="flex:1; display:flex; flex-direction:column; gap:16px; background:#FCFBF7; border:1px solid #DDD8CB; border-radius:16px; padding:36px">
+<p style="font-size:24px; font-weight:600; letter-spacing:3px; text-transform:uppercase; color:#1F6F63">Checked on disk</p>
+<p style="font-size:26px; line-height:1.35"><b>Two different scores.</b> SCORING_MODEL.md describes tech adoption, seniority and company size. scoring-config.json scores email quality, named contacts, founders and MX records.</p>
+<p style="font-size:26px; line-height:1.35"><b>Two tier cutoffs.</b> account-scorer.ts uses 70 and 40. The signals overview API uses 70, 50 and 30.</p>
+<p style="font-size:26px; line-height:1.35"><b>One claim holds.</b> The prompt-injection guard the README lists is in draft-reply.ts.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:16px; background:#FCFBF7; border:1px solid #DDD8CB; border-radius:16px; padding:36px">
+<p style="font-size:24px; font-weight:600; letter-spacing:3px; text-transform:uppercase; color:#8A5A00">Repo's own claim, unchecked</p>
+<p style="font-size:26px; line-height:1.35"><b>Anonymized data.</b> The README says weights and names are illustrative. routing-rules.yaml still lists named reps with company emails.</p>
+<p style="font-size:26px; line-height:1.35"><b>Backtested weights.</b> The README says so. I have not looked for the backtest.</p>
+<p style="font-size:26px; line-height:1.35"><b>Vendor lock.</b> Built around Deepline enrichment and its gateway, which is a paid product.</p>
+</div>
+</div>
+<p style="position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; color:#5F6B76">Compared: docs/SCORING_MODEL.md, lib/scoring/scoring-config.json, account-scorer.ts, app/api/signals/overview/route.ts · 7 / 10</p>
+<aside>This is the evidence tier split. Left column I verified by opening the files. Right column is the repo's own words, not verified. The practical lesson: treat the code as the truth and the docs as intent. Copy the architecture, not the scoring weights.</aside>
+</section>

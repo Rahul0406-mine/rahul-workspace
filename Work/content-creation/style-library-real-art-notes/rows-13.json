@@ -1,0 +1,126 @@
+[
+ {
+  "Name": "Stained glass",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Windows of colored glass held by dark lead lines, lit from behind.",
+  "How to spot it": "Color: Ruby #B3202C, cobalt #1C3FA0, gold, with black lines<br />Type: Blackletter or tall gothic capitals; pair with UnifrakturCook used large<br />Light: Light comes through the color, dark all around<br />Shape: Thick black lines, pieces of one flat color, round or pointed frame",
+  "In a GTM post or video": "A round window with twelve parts, one lesson from each month of the year.",
+  "Works well in": "Big moments, respect and wonder.",
+  "Effort": 2,
+  "Recipe": "In Figma draw shapes with a 12 px black stroke, fill with a light center gradient, and put a soft color blur behind everything.",
+  "Prompt": "round window with petals of colored glass, deep blue, ruby and gold, thick dark lead lines, light shining through from behind, dark stone around, tiny color changes inside each piece, gothic cathedral",
+  "Watch out": "Thin lines or pastel colors. It then looks like a coloring book.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/North_rose_window_of_Notre-Dame_de_Paris%2C_Aug_2010.jpg/960px-North_rose_window_of_Notre-Dame_de_Paris%2C_Aug_2010.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/960px-Sainte_Chapelle_-_Upper_level_1.jpg"
+  ],
+  "Source and license": "North rose window, Notre-Dame de Paris, Julie Anne Workman (photo), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:North_rose_window_of_Notre-Dame_de_Paris,_Aug_2010.jpg; Sainte-Chapelle, upper level, Didier B, Sam67fr (photo), CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Stained_glass",
+  "Style id": "stained-glass",
+  "Order": 254
+ },
+ {
+  "Name": "Fresco and wall painting",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Painting on plaster walls, with soft chalky color and small cracks from age.",
+  "How to spot it": "Color: Chalky pink, ochre #C08A4A, pale green, sky grey<br />Type: Wide roman capitals, slightly worn; pair with Cormorant SC<br />Light: Soft and even, matte, never shiny<br />Shape: Large figures, simple gestures, plaster cracks and missing spots",
+  "In a GTM post or video": "A worn wall painting of two hands passing a laptop instead of a scroll.",
+  "Works well in": "Old and important stories, timeless feeling.",
+  "Effort": 3,
+  "Recipe": "Paint soft flat forms in Krita, lower the contrast, multiply a CC0 cracked plaster photo and erase a few spots.",
+  "Prompt": "two reaching hands on pale cracked plaster, wall painting, chalky matte color, soft pink and ochre, fine cracks and small missing spots, large simple shapes, even light",
+  "Watch out": "Shiny color and perfect condition. The matte surface makes it a wall.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/960px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bodhisattva_Padmapani%2C_cave_1%2C_Ajanta%2C_India.jpg/960px-Bodhisattva_Padmapani%2C_cave_1%2C_Ajanta%2C_India.jpg"
+  ],
+  "Source and license": "The Creation of Adam, Sistine Chapel, Michelangelo, Public domain, https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg; Bodhisattva Padmapani, Ajanta cave 1, Unknown artist, Public domain, https://commons.wikimedia.org/wiki/File:Bodhisattva_Padmapani,_cave_1,_Ajanta,_India.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Fresco",
+  "Style id": "fresco",
+  "Order": 255
+ },
+ {
+  "Name": "Greek vase painting",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Black figures on orange clay, or the other way around, in bands around a pot.",
+  "How to spot it": "Color: Clay orange #C8642F and black<br />Type: Greek style angular capitals; pair with Caesar Dressing or Cinzel<br />Light: None<br />Shape: Side-view figures, thin scratched detail lines, key pattern border",
+  "In a GTM post or video": "Your sales team as heroes rowing a ship on a round plate, a dolphin for each closed deal.",
+  "Works well in": "Heroes, contests and simple action scenes.",
+  "Effort": 2,
+  "Recipe": "In Figma draw black silhouettes on #C8642F and add thin orange lines inside for eyes, hair and cloth. Finish with a key border.",
+  "Prompt": "man resting in a sailing ship surrounded by dolphins, black figures on orange clay inside a round cup, side view, thin scratched detail lines, grape vines above, key pattern border, ancient Greek pottery",
+  "Watch out": "Three-quarter views and shading. Everything stays side-on and flat.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Exekias_Dionysos_Staatliche_Antikensammlungen_2044_n2.jpg/960px-Exekias_Dionysos_Staatliche_Antikensammlungen_2044_n2.jpg"
+  ],
+  "Source and license": "Dionysus Cup, Exekias, Public domain, https://commons.wikimedia.org/wiki/File:Exekias_Dionysos_Staatliche_Antikensammlungen_2044_n2.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Black-figure_pottery",
+  "Style id": "greek-vase",
+  "Order": 256
+ },
+ {
+  "Name": "Ancient Egyptian painting",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Tomb paintings with people in the famous side view, set in neat rows with picture writing.",
+  "How to spot it": "Color: Red brown #9A4A2C, blue green, yellow ochre, white, black<br />Type: Tall plain capitals; pair with Federo<br />Light: None<br />Shape: Head and legs from the side, eye and shoulders from the front, rows on a ground line, important people bigger",
+  "In a GTM post or video": "A process in three rows, with the decision maker drawn twice as big.",
+  "Works well in": "Showing steps in order and who matters most.",
+  "Effort": 2,
+  "Recipe": "In Figma draw one figure by the rules, copy it and change arms and props. Put them on straight lines, bigger means more important.",
+  "Prompt": "row of musicians and dancers, heads and legs from the side, shoulders from the front, flat red brown, white and blue green, black outlines, ground line, column of small picture signs above, aged plaster wall",
+  "Watch out": "Random hieroglyphs. They are a real language, so use real words with a source or plain icons.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Musicians_and_dancers_on_fresco_at_Tomb_of_Nebamun.jpg/960px-Musicians_and_dancers_on_fresco_at_Tomb_of_Nebamun.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/3/3d/Tomb_of_Nakht_%282%29.jpg"
+  ],
+  "Source and license": "Musicians and dancers, Tomb of Nebamun, Unknown artist, Public domain, https://commons.wikimedia.org/wiki/File:Musicians_and_dancers_on_fresco_at_Tomb_of_Nebamun.jpg; Three musicians, Tomb of Nakht, Norman and Nina de Garis Davies (exact copy of the wall), Public domain, https://commons.wikimedia.org/wiki/File:Tomb_of_Nakht_(2).jpg",
+  "See more": "https://en.wikipedia.org/wiki/Art_of_ancient_Egypt",
+  "Style id": "egyptian-wall-painting",
+  "Order": 257
+ },
+ {
+  "Name": "Icon painting",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Holy pictures of the Orthodox churches: calm long faces on gold.",
+  "How to spot it": "Color: Gold #D0A848, deep blue, wine red, olive<br />Type: Slim old Greek or Slavic style capitals; pair with Forum<br />Light: Gold light from everywhere, thin light lines on cloth<br />Shape: Long faces, large eyes, strict poses, lines that open toward the viewer",
+  "In a GTM post or video": "Study the calm layout: three people around one table, equal size, one shared shape. Use it for a photo of founders.",
+  "Works well in": "Deep respect and stillness.",
+  "Effort": 4,
+  "Recipe": "Use the layout more than the look: gold background, equal figures, circle composition. Build it with a photo in Photopea.",
+  "Prompt": "three calm figures seated around a small table, equal size, heads tilted, long simple faces, deep blue, wine red and olive robes with thin light fold lines, plain gold background, tempera on wood, slight cracks",
+  "Watch out": "Icons are used in prayer by millions today. Do not put a halo on a founder, a product or yourself.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Angelsatmamre-trinity-rublev-1410.jpg/960px-Angelsatmamre-trinity-rublev-1410.jpg"
+  ],
+  "Source and license": "Trinity, Andrei Rublev, Public domain, https://commons.wikimedia.org/wiki/File:Angelsatmamre-trinity-rublev-1410.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Icon",
+  "Style id": "byzantine-icon",
+  "Order": 258
+ },
+ {
+  "Name": "Islamic geometric pattern",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Star and polygon patterns from a circle and a ruler, seen on walls and tiles from Spain to India.",
+  "How to spot it": "Color: Turquoise #1F8A8C, cobalt, white, sand<br />Type: Wide clean sans; pair with Reem Kufi<br />Light: None in tile, deep shadow in carved stone<br />Shape: Stars with 6, 8, 10 or 12 points, lines that weave, repeats without end",
+  "In a GTM post or video": "An eight-point star grid where one star lights up for each account that replied.",
+  "Works well in": "Order, trust and depth with no picture of a person.",
+  "Effort": 2,
+  "Recipe": "In Figma draw a circle, two squares turned by 45 degrees, extend the lines to the tile edge, delete the guides, and repeat the tile.",
+  "Prompt": "eight and ten pointed stars with interlacing white bands on turquoise and cobalt tiles, exact geometric repeat, glazed ceramic, small natural differences between tiles, even light",
+  "Watch out": "Lines that do not meet at the edge. Avoid patterns with holy writing in business posts, and name the place your pattern comes from.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tassellatura_alhambra.jpg/960px-Tassellatura_alhambra.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Roof_hafez_tomb.jpg/960px-Roof_hafez_tomb.jpg"
+  ],
+  "Source and license": "Tile pattern, Alhambra, gruban (photo), CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Tassellatura_alhambra.jpg; Ceiling, tomb of Hafez, Shiraz, Pentocelo (photo), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Roof_hafez_tomb.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Islamic_geometric_patterns",
+  "Style id": "islamic-geometric",
+  "Order": 259
+ }
+]

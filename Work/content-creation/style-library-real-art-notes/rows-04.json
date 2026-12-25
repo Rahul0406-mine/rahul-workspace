@@ -1,0 +1,127 @@
+[
+ {
+  "Name": "Paul Klee",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Swiss-born German artist (1879 to 1940) who mixed childlike signs with careful blocks of color.",
+  "How to spot it": "Color: Steps of one color, from dark wine #5B2333 to pale rose, or earthy greens<br />Type: Small thin hand letters; pair with Patrick Hand<br />Light: A glow made by stepping from dark to light<br />Shape: Small overlapping blocks, simple signs such as arrows, eyes and moons",
+  "In a GTM post or video": "Growth as see-through blocks stepping from dark to light, each step one month.",
+  "Works well in": "Playful ideas that still feel thoughtful.",
+  "Effort": 2,
+  "Recipe": "In Figma stack rectangles of one color at 15 percent opacity, each a little smaller and shifted. Add a CC0 watercolor paper texture.",
+  "Prompt": "abstract crystal of overlapping transparent rectangles stepping from almost black to pale rose, watercolor on paper, soft uneven edges, glowing center, small scale, quiet mood",
+  "Watch out": "Too many colors. One color in many steps is what makes it glow.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kristall-Stufung%2C_1921_-_Paul_Klee.jpg/960px-Kristall-Stufung%2C_1921_-_Paul_Klee.jpg"
+  ],
+  "Source and license": "Crystal Gradation, Paul Klee, Public domain, https://commons.wikimedia.org/wiki/File:Kristall-Stufung,_1921_-_Paul_Klee.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Paul_Klee",
+  "Style id": "klee",
+  "Order": 200
+ },
+ {
+  "Name": "Hilma af Klint",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Swedish painter (1862 to 1944) of huge, gentle abstract pictures with spirals, petals and letters.",
+  "How to spot it": "Color: Soft orange #E9A15B, lilac, pale blue, pink, yellow<br />Type: Looping hand script mixed into the shapes; pair with Sacramento<br />Light: None, soft flat color<br />Shape: Big circles and petals, spirals, thin curling lines, plenty of balance left and right",
+  "In a GTM post or video": "The stages of a customer relationship as ten soft shapes growing from one seed.",
+  "Works well in": "Big ideas about growth and life that should feel kind, not technical.",
+  "Effort": 2,
+  "Recipe": "In Figma draw with the pen tool using only circles and spirals. Use four pastel fills and one 3 px dark line, then add a paper texture.",
+  "Prompt": "very large abstract painting with soft orange background, big pale blue and yellow circles, spirals, petal shapes and thin looping lines, a few hand-written letters, gentle balance, tempera on paper, matte color",
+  "Watch out": "Perfect computer circles. Let the edges wobble a little.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Hilma_af_Klint_-_The_Ten_Largest_No._3_-_Youth_-_1907.jpg/960px-Hilma_af_Klint_-_The_Ten_Largest_No._3_-_Youth_-_1907.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hilma_af_Klint_-_The_Ten_Largest_no._10_-_Old_Age_-_1907.jpg"
+  ],
+  "Source and license": "The Ten Largest, No. 3, Youth, Hilma af Klint, Public domain, https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_-_The_Ten_Largest_No._3_-_Youth_-_1907.jpg; The Ten Largest, No. 10, Old Age, Hilma af Klint, Public domain, https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_-_The_Ten_Largest_no._10_-_Old_Age_-_1907.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Hilma_af_Klint",
+  "Style id": "hilma-af-klint",
+  "Order": 201
+ },
+ {
+  "Name": "Aubrey Beardsley",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "English illustrator (1872 to 1898) who used only solid black, white and one long elegant line.",
+  "How to spot it": "Color: Black #000000 and white<br />Type: Tall narrow Art Nouveau capitals; pair with Limelight<br />Light: None, black areas act as shadow<br />Shape: Huge flat black shapes, hair-thin curves, tiny dots in lace and feathers",
+  "In a GTM post or video": "A long black cloak that fills half the card, with your headline in the white half.",
+  "Works well in": "Dark elegance, book covers, a touch of the wicked.",
+  "Effort": 4,
+  "Recipe": "In Inkscape draw closed black shapes first, then add 1.5 px curves with the pen tool. No grey anywhere.",
+  "Prompt": "elegant standing figure in a huge black cloak with peacock feather pattern, pure black and white, large solid black areas against empty white, hair-thin flowing lines, tiny dots, 1890s ink illustration",
+  "Watch out": "Even line and fill everywhere. It needs one very heavy black area and one empty one. Check his picture before you share it, some are rude.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Beardsley-peacockskirt.PNG/960px-Beardsley-peacockskirt.PNG",
+   "https://upload.wikimedia.org/wikipedia/commons/3/3c/Aubrey_Beardsley_-_The_Climax.jpg"
+  ],
+  "Source and license": "The Peacock Skirt, Aubrey Beardsley, Public domain, https://commons.wikimedia.org/wiki/File:Beardsley-peacockskirt.PNG; The Climax, Aubrey Beardsley, Public domain, https://commons.wikimedia.org/wiki/File:Aubrey_Beardsley_-_The_Climax.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Aubrey_Beardsley",
+  "Style id": "beardsley",
+  "Order": 202
+ },
+ {
+  "Name": "Henri Rousseau",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "French self-taught painter (1844 to 1910) of still, dreamlike jungles.",
+  "How to spot it": "Color: Many greens #2F5D3A to #8DB255, one warm spot of orange or red<br />Type: Round friendly serif; pair with Gloock<br />Light: Flat and even, sometimes a full moon<br />Shape: Big clean leaves in layers, each one drawn on its own, a hidden animal",
+  "In a GTM post or video": "A tiger in tall leaves watching a small laptop: the competitor you did not see.",
+  "Works well in": "Mystery and charm without perfect drawing.",
+  "Effort": 3,
+  "Recipe": "Draw six leaf shapes in Inkscape and repeat them in five greens, darkest at the back. Put one warm animal in the middle layer.",
+  "Prompt": "dense jungle of large clean leaves in many greens, each leaf sharply painted, tiger half hidden, driving rain as thin pale lines, flat even light, simple naive drawing, oil on canvas",
+  "Watch out": "Making the plants realistic. They are neat, stiff and a bit too big.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Surprised-Rousseau.jpg/960px-Surprised-Rousseau.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Henri_Rousseau_010.jpg/960px-Henri_Rousseau_010.jpg"
+  ],
+  "Source and license": "Tiger in a Tropical Storm (Surprised!), Henri Rousseau, Public domain, https://commons.wikimedia.org/wiki/File:Surprised-Rousseau.jpg; The Sleeping Gypsy, Henri Rousseau, Public domain, https://commons.wikimedia.org/wiki/File:Henri_Rousseau_010.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Henri_Rousseau",
+  "Style id": "rousseau",
+  "Order": 203
+ },
+ {
+  "Name": "Pieter Bruegel the Elder",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Flemish painter (about 1525 to 1569) of wide scenes packed with small people doing things.",
+  "How to spot it": "Color: Earth brown #7A5A3A, moss green, dull red, snow grey<br />Type: Old Dutch style serif; pair with IM Fell DW Pica<br />Light: Flat grey daylight<br />Shape: View from above, dozens of tiny busy people, each group a small story",
+  "In a GTM post or video": "A whole village where each group shows one bad outreach habit, and readers find their own.",
+  "Works well in": "Rewarding people who look for a long time.",
+  "Effort": 5,
+  "Recipe": "Draw ten small scenes in Krita on separate layers and place them on one large ground. For a post, crop into single scenes across slides.",
+  "Prompt": "wide village square seen from above, dozens of small villagers each doing a different foolish task, brown roofs, dull red and green clothes, flat grey daylight, many small stories, detailed oil painting on wood, 1500s Flemish scene",
+  "Watch out": "Shrinking it to phone size. Use a slow zoom in video, or crop slide by slide.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg/960px-Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/960px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg"
+  ],
+  "Source and license": "Netherlandish Proverbs, Pieter Bruegel the Elder, Public domain, https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg; Hunters in the Snow, Pieter Bruegel the Elder, Public domain, https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+  "Style id": "bruegel",
+  "Order": 204
+ },
+ {
+  "Name": "Giuseppe Arcimboldo",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Italian painter (about 1526 to 1593) who built faces out of books, fruit and vegetables.",
+  "How to spot it": "Color: Dark background, natural colors of the objects<br />Type: Formal roman capitals; pair with Cinzel<br />Light: One soft side light on every object<br />Shape: From far a portrait, from near only objects",
+  "In a GTM post or video": "A salesperson's portrait built only from tabs, sticky notes and headsets.",
+  "Works well in": "A visual joke that explains itself: you are what you use.",
+  "Effort": 4,
+  "Recipe": "In Photopea collect 20 CC0 cut-outs of one kind of object. Lay them over a faded face photo at 30 percent, then remove the photo.",
+  "Prompt": "portrait bust made entirely of stacked books, open book as hair, book ribbons as an ear, dark plain background, soft side light, realistic oil painting, from far away it reads as a man",
+  "Watch out": "Mixing unrelated objects. One family of objects per face.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Arcimboldo_Librarian_Stokholm.jpg/960px-Arcimboldo_Librarian_Stokholm.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.tiff/lossy-page1-960px-Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.tiff.jpg"
+  ],
+  "Source and license": "The Librarian, Giuseppe Arcimboldo, Public domain, https://commons.wikimedia.org/wiki/File:Arcimboldo_Librarian_Stokholm.jpg; Vertumnus, Giuseppe Arcimboldo, Public domain, https://commons.wikimedia.org/wiki/File:Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.tiff",
+  "See more": "https://en.wikipedia.org/wiki/Giuseppe_Arcimboldo",
+  "Style id": "arcimboldo",
+  "Order": 205
+ }
+]

@@ -1,0 +1,1114 @@
+[
+ {
+  "id": "conte",
+  "style": "Pencil and charcoal",
+  "source_picture": "The walking man (Georges seurat en marche022300)",
+  "artist": "Georges Seurat",
+  "link": "https://commons.wikimedia.org/wiki/File:Georges_seurat_en_marche022300).jpg",
+  "license": "Public domain",
+  "picture_file": "pencil-charcoal-2.jpg",
+  "picture_size": "776x1000",
+  "patch_box": [
+   34,
+   604,
+   130,
+   380
+  ],
+  "extracted": "crayon grain on ribbed paper, as a map of where ink sits at every darkness",
+  "method": "extracted tile",
+  "suits": [
+   "Lines",
+   "Marks and signs",
+   "Shapes",
+   "Pictures and figures"
+  ],
+  "tile": "conte_tile.png",
+  "tile_size": 416,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "conte_thr.npy",
+  "palette": [
+   {
+    "hex": "#AB9F85",
+    "share": 0.24
+   },
+   {
+    "hex": "#C5B99F",
+    "share": 0.2
+   },
+   {
+    "hex": "#8F836A",
+    "share": 0.19
+   },
+   {
+    "hex": "#71664E",
+    "share": 0.16
+   },
+   {
+    "hex": "#524730",
+    "share": 0.13
+   },
+   {
+    "hex": "#302513",
+    "share": 0.09
+   }
+  ]
+ },
+ {
+  "id": "litho",
+  "style": "Belle Epoque poster",
+  "source_picture": "Divan Japonais, 1893",
+  "artist": "Henri de Toulouse-Lautrec",
+  "link": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_Divan_Japonais_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "picture_file": "belle-epoque-poster-1.jpg",
+  "picture_size": "766x1000",
+  "patch_box": [
+   232,
+   684,
+   140,
+   64
+  ],
+  "extracted": "grey litho crayon spatter",
+  "method": "extracted tile",
+  "suits": [
+   "Screens and devices",
+   "Text groups",
+   "Surface effects"
+  ],
+  "tile": "litho_tile.png",
+  "tile_size": 416,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "litho_thr.npy",
+  "palette": [
+   {
+    "hex": "#AD9F85",
+    "share": 0.27
+   },
+   {
+    "hex": "#A5977D",
+    "share": 0.25
+   },
+   {
+    "hex": "#B5A78D",
+    "share": 0.2
+   },
+   {
+    "hex": "#9B8E73",
+    "share": 0.16
+   },
+   {
+    "hex": "#C0B197",
+    "share": 0.08
+   },
+   {
+    "hex": "#8D7F65",
+    "share": 0.04
+   }
+  ]
+ },
+ {
+  "id": "signac",
+  "style": "Pointillism",
+  "source_picture": "The Port of Saint-Tropez, 1901",
+  "artist": "Paul Signac",
+  "link": "https://commons.wikimedia.org/wiki/File:Paul_Signac_-_The_Port_of_Saint-Tropez_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "picture_file": "pointillism-2.jpg",
+  "picture_size": "960x764",
+  "patch_box": [
+   15,
+   10,
+   560,
+   120
+  ],
+  "extracted": "sky dabs in pink, aqua and cream",
+  "method": "extracted tile",
+  "suits": [
+   "Shapes",
+   "Surface effects",
+   "Chart pieces"
+  ],
+  "tile": "signac_tile.png",
+  "tile_size": 400,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "signac_thr.npy",
+  "palette": [
+   {
+    "hex": "#C1D5C9",
+    "share": 0.24
+   },
+   {
+    "hex": "#A8BEB8",
+    "share": 0.22
+   },
+   {
+    "hex": "#E7D1C7",
+    "share": 0.17
+   },
+   {
+    "hex": "#DEEDE1",
+    "share": 0.16
+   },
+   {
+    "hex": "#CAB0A8",
+    "share": 0.12
+   },
+   {
+    "hex": "#8CA29F",
+    "share": 0.1
+   }
+  ]
+ },
+ {
+  "id": "signac_water",
+  "style": "Pointillism",
+  "source_picture": "The Port of Saint-Tropez, 1901",
+  "artist": "Paul Signac",
+  "link": "https://commons.wikimedia.org/wiki/File:Paul_Signac_-_The_Port_of_Saint-Tropez_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "picture_file": "pointillism-2.jpg",
+  "picture_size": "960x764",
+  "patch_box": [
+   235,
+   445,
+   320,
+   132
+  ],
+  "extracted": "evening light on water, pink, gold and blue dabs",
+  "method": "extracted tile",
+  "suits": [
+   "Shapes",
+   "Chart pieces"
+  ],
+  "tile": "signac_water_tile.png",
+  "tile_size": 400,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "signac_water_thr.npy",
+  "palette": [
+   {
+    "hex": "#EBDBCF",
+    "share": 0.3
+   },
+   {
+    "hex": "#BBBBB9",
+    "share": 0.19
+   },
+   {
+    "hex": "#DFC6A6",
+    "share": 0.18
+   },
+   {
+    "hex": "#D0A7A2",
+    "share": 0.17
+   },
+   {
+    "hex": "#C3926B",
+    "share": 0.1
+   },
+   {
+    "hex": "#84869B",
+    "share": 0.07
+   }
+  ]
+ },
+ {
+  "id": "munch",
+  "style": "Edvard Munch",
+  "source_picture": "The Scream, 1893",
+  "artist": "Edvard Munch",
+  "link": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+  "license": "Public domain",
+  "picture_file": "expressionism-2.jpg",
+  "picture_size": "806x1000",
+  "patch_box": [
+   180,
+   30,
+   440,
+   210
+  ],
+  "extracted": "long dry paint streaks of the sky",
+  "method": "extracted tile",
+  "suits": [
+   "Surface effects",
+   "Shapes"
+  ],
+  "tile": "munch_tile.png",
+  "tile_size": 400,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "munch_thr.npy",
+  "palette": [
+   {
+    "hex": "#A86045",
+    "share": 0.25
+   },
+   {
+    "hex": "#B07653",
+    "share": 0.24
+   },
+   {
+    "hex": "#A57C5C",
+    "share": 0.2
+   },
+   {
+    "hex": "#A34B35",
+    "share": 0.19
+   },
+   {
+    "hex": "#B47A3D",
+    "share": 0.08
+   },
+   {
+    "hex": "#7C7665",
+    "share": 0.05
+   }
+  ]
+ },
+ {
+  "id": "vangogh",
+  "style": "Post-Impressionism",
+  "source_picture": "The Starry Night, 1889",
+  "artist": "Vincent van Gogh",
+  "link": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "picture_file": "post-impressionism-1.jpg",
+  "picture_size": "960x760",
+  "patch_box": [
+   400,
+   150,
+   270,
+   220
+  ],
+  "extracted": "thick separate strokes of the swirl",
+  "method": "extracted tile",
+  "suits": [
+   "Shapes",
+   "Surface effects"
+  ],
+  "tile": "vangogh_tile.png",
+  "tile_size": 390,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "vangogh_thr.npy",
+  "palette": [
+   {
+    "hex": "#536E9C",
+    "share": 0.28
+   },
+   {
+    "hex": "#859BB7",
+    "share": 0.2
+   },
+   {
+    "hex": "#5A6F83",
+    "share": 0.17
+   },
+   {
+    "hex": "#354C88",
+    "share": 0.16
+   },
+   {
+    "hex": "#22335B",
+    "share": 0.11
+   },
+   {
+    "hex": "#8A9891",
+    "share": 0.09
+   }
+  ]
+ },
+ {
+  "id": "canvas",
+  "style": "Suprematism",
+  "source_picture": "Supremus 55, 1916",
+  "artist": "Kazimir Malevich",
+  "link": "https://commons.wikimedia.org/wiki/File:Supremus_55_(Malevich,_1916).jpg",
+  "license": "Public domain",
+  "picture_file": "suprematism-2.jpg",
+  "picture_size": "500x500",
+  "patch_box": [
+   8,
+   395,
+   80,
+   100
+  ],
+  "extracted": "aged cream canvas, weave and stains",
+  "method": "extracted tile",
+  "suits": [
+   "Surface effects",
+   "Boxes and labels"
+  ],
+  "tile": "canvas_tile.png",
+  "tile_size": 400,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "canvas_thr.npy",
+  "palette": [
+   {
+    "hex": "#DDCA86",
+    "share": 0.27
+   },
+   {
+    "hex": "#D6C27F",
+    "share": 0.2
+   },
+   {
+    "hex": "#E6D28F",
+    "share": 0.16
+   },
+   {
+    "hex": "#DDC98D",
+    "share": 0.14
+   },
+   {
+    "hex": "#D9C67B",
+    "share": 0.14
+   },
+   {
+    "hex": "#CEBA74",
+    "share": 0.09
+   }
+  ]
+ },
+ {
+  "id": "redon_dark",
+  "style": "Surrealism (an 1882 print)",
+  "source_picture": "The Eye, Like a Strange Balloon, 1882",
+  "artist": "Odilon Redon",
+  "link": "https://commons.wikimedia.org/wiki/File:To_Edgar_Poe_(The_Eye,_Like_a_Strange_Balloon,_Mounts_toward_Infinity)_(A_Edgar_Poe_(L%27oeil,_comme_un_ballon_bizarre_se_dirige_vers_l%27infini))_LACMA_AC1997.14.1.1.jpg",
+  "license": "Public domain",
+  "picture_file": "surrealism-2.jpg",
+  "picture_size": "766x1000",
+  "patch_box": [
+   360,
+   714,
+   210,
+   80
+  ],
+  "extracted": "black crayon ground with small light scratches",
+  "method": "extracted tile",
+  "suits": [
+   "Surface effects",
+   "Screens and devices",
+   "Text"
+  ],
+  "tile": "redon_dark_tile.png",
+  "tile_size": 416,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "redon_dark_thr.npy",
+  "palette": [
+   {
+    "hex": "#201D17",
+    "share": 0.34
+   },
+   {
+    "hex": "#17140E",
+    "share": 0.25
+   },
+   {
+    "hex": "#2B2822",
+    "share": 0.24
+   },
+   {
+    "hex": "#3C3932",
+    "share": 0.12
+   },
+   {
+    "hex": "#58544E",
+    "share": 0.04
+   },
+   {
+    "hex": "#908C85",
+    "share": 0.01
+   }
+  ]
+ },
+ {
+  "id": "redon_pale",
+  "style": "Surrealism (an 1882 print)",
+  "source_picture": "The Eye, Like a Strange Balloon, 1882",
+  "artist": "Odilon Redon",
+  "link": "https://commons.wikimedia.org/wiki/File:To_Edgar_Poe_(The_Eye,_Like_a_Strange_Balloon,_Mounts_toward_Infinity)_(A_Edgar_Poe_(L%27oeil,_comme_un_ballon_bizarre_se_dirige_vers_l%27infini))_LACMA_AC1997.14.1.1.jpg",
+  "license": "Public domain",
+  "picture_file": "surrealism-2.jpg",
+  "picture_size": "766x1000",
+  "patch_box": [
+   90,
+   90,
+   150,
+   140
+  ],
+  "extracted": "soft crayon tone on pale paper",
+  "method": "extracted tile",
+  "suits": [
+   "Surface effects"
+  ],
+  "tile": "redon_pale_tile.png",
+  "tile_size": 406,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "redon_pale_thr.npy",
+  "palette": [
+   {
+    "hex": "#F1EEDF",
+    "share": 0.29
+   },
+   {
+    "hex": "#F0ECE0",
+    "share": 0.28
+   },
+   {
+    "hex": "#EBE8D9",
+    "share": 0.26
+   },
+   {
+    "hex": "#E3E0D0",
+    "share": 0.12
+   },
+   {
+    "hex": "#D5D2C2",
+    "share": 0.04
+   },
+   {
+    "hex": "#B6B3A3",
+    "share": 0.01
+   }
+  ]
+ },
+ {
+  "id": "redon_sky",
+  "style": "Surrealism (an 1882 print)",
+  "source_picture": "The Eye, Like a Strange Balloon, 1882",
+  "artist": "Odilon Redon",
+  "link": "https://commons.wikimedia.org/wiki/File:To_Edgar_Poe_(The_Eye,_Like_a_Strange_Balloon,_Mounts_toward_Infinity)_(A_Edgar_Poe_(L%27oeil,_comme_un_ballon_bizarre_se_dirige_vers_l%27infini))_LACMA_AC1997.14.1.1.jpg",
+  "license": "Public domain",
+  "picture_file": "surrealism-2.jpg",
+  "picture_size": "766x1000",
+  "patch_box": [
+   70,
+   592,
+   620,
+   96
+  ],
+  "extracted": "crayon tone of the sky, as a map of where ink sits at every darkness",
+  "method": "extracted tile",
+  "suits": [
+   "Shapes",
+   "Pictures and figures",
+   "Chart pieces",
+   "Surface effects"
+  ],
+  "tile": "redon_sky_tile.png",
+  "tile_size": 400,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "redon_sky_thr.npy",
+  "palette": [
+   {
+    "hex": "#B8B3A2",
+    "share": 0.24
+   },
+   {
+    "hex": "#CEC9B8",
+    "share": 0.24
+   },
+   {
+    "hex": "#A19C8C",
+    "share": 0.18
+   },
+   {
+    "hex": "#E5E0CF",
+    "share": 0.18
+   },
+   {
+    "hex": "#878171",
+    "share": 0.12
+   },
+   {
+    "hex": "#635D4E",
+    "share": 0.05
+   }
+  ]
+ },
+ {
+  "id": "redon_scratch",
+  "style": "Surrealism (an 1882 print)",
+  "source_picture": "The Eye, Like a Strange Balloon, 1882",
+  "artist": "Odilon Redon",
+  "link": "https://commons.wikimedia.org/wiki/File:To_Edgar_Poe_(The_Eye,_Like_a_Strange_Balloon,_Mounts_toward_Infinity)_(A_Edgar_Poe_(L%27oeil,_comme_un_ballon_bizarre_se_dirige_vers_l%27infini))_LACMA_AC1997.14.1.1.jpg",
+  "license": "Public domain",
+  "picture_file": "surrealism-2.jpg",
+  "picture_size": "766x1000",
+  "patch_box": [
+   395,
+   851,
+   290,
+   62
+  ],
+  "extracted": "loose dark scratches over light",
+  "method": "extracted tile",
+  "suits": [
+   "Surface effects",
+   "Screens and devices"
+  ],
+  "tile": "redon_scratch_tile.png",
+  "tile_size": 420,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "redon_scratch_thr.npy",
+  "palette": [
+   {
+    "hex": "#A9A492",
+    "share": 0.23
+   },
+   {
+    "hex": "#C7C1AF",
+    "share": 0.23
+   },
+   {
+    "hex": "#8B8674",
+    "share": 0.19
+   },
+   {
+    "hex": "#E5E0CE",
+    "share": 0.17
+   },
+   {
+    "hex": "#6B6556",
+    "share": 0.13
+   },
+   {
+    "hex": "#443E30",
+    "share": 0.06
+   }
+  ]
+ },
+ {
+  "id": "blockprint",
+  "style": "Ukiyo-e",
+  "source_picture": "The Great Wave, about 1830",
+  "artist": "Katsushika Hokusai",
+  "link": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+  "license": "Public domain",
+  "picture_file": "ukiyo-e-1.jpg",
+  "picture_size": "960x645",
+  "patch_box": [
+   610,
+   30,
+   250,
+   110
+  ],
+  "extracted": "printed paper: fibre and wood grain of the pale sky",
+  "method": "extracted tile",
+  "suits": [
+   "Boxes and labels",
+   "Chart pieces"
+  ],
+  "tile": "blockprint_tile.png",
+  "tile_size": 396,
+  "scale": "1 picture pixel = 1 pixel in a 1080 wide post",
+  "threshold_map": "blockprint_thr.npy",
+  "palette": [
+   {
+    "hex": "#FDF9E6",
+    "share": 0.22
+   },
+   {
+    "hex": "#F7E7C5",
+    "share": 0.19
+   },
+   {
+    "hex": "#FDF2D0",
+    "share": 0.19
+   },
+   {
+    "hex": "#F9E9C3",
+    "share": 0.15
+   },
+   {
+    "hex": "#F6EFDB",
+    "share": 0.15
+   },
+   {
+    "hex": "#EDDAB8",
+    "share": 0.1
+   }
+  ]
+ },
+ {
+  "id": "derain",
+  "style": "Fauvism",
+  "source_picture": "Charing Cross Bridge, 1906",
+  "artist": "Andre Derain",
+  "link": "https://commons.wikimedia.org/wiki/File:Derain_CharingCrossBridge.png",
+  "license": "Public domain",
+  "picture_file": "fauvism-1.jpg",
+  "picture_size": "960x776",
+  "patch_box": [
+   560,
+   480,
+   390,
+   290
+  ],
+  "extracted": "single paint dabs cut out one by one",
+  "method": "extracted sprites",
+  "suits": [
+   "Marks and signs",
+   "Numbers and progress",
+   "Lines"
+  ],
+  "sprites": 26,
+  "sprite_folder": "derain",
+  "typical_size": [
+   20,
+   11
+  ],
+  "palette": [
+   {
+    "hex": "#E1B236",
+    "share": 0.32
+   },
+   {
+    "hex": "#E0C581",
+    "share": 0.2
+   },
+   {
+    "hex": "#CE8065",
+    "share": 0.18
+   },
+   {
+    "hex": "#5265AD",
+    "share": 0.15
+   },
+   {
+    "hex": "#A5BC7C",
+    "share": 0.14
+   }
+  ]
+ },
+ {
+  "id": "monet",
+  "style": "Impressionism",
+  "source_picture": "Impression, Sunrise, 1872",
+  "artist": "Claude Monet",
+  "link": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+  "license": "Public domain",
+  "picture_file": "impressionism-1.jpg",
+  "picture_size": "960x745",
+  "patch_box": [
+   480,
+   420,
+   440,
+   300
+  ],
+  "extracted": "single water strokes in teal and orange",
+  "method": "extracted sprites",
+  "suits": [
+   "Marks and signs",
+   "Lines"
+  ],
+  "sprites": 21,
+  "sprite_folder": "monet",
+  "typical_size": [
+   20,
+   7
+  ],
+  "palette": [
+   {
+    "hex": "#8B4F38",
+    "share": 0.32
+   },
+   {
+    "hex": "#67482D",
+    "share": 0.28
+   },
+   {
+    "hex": "#35503C",
+    "share": 0.19
+   },
+   {
+    "hex": "#AB7964",
+    "share": 0.11
+   },
+   {
+    "hex": "#676D5D",
+    "share": 0.09
+   }
+  ]
+ },
+ {
+  "id": "foam",
+  "style": "Ukiyo-e",
+  "source_picture": "The Great Wave, about 1830",
+  "artist": "Katsushika Hokusai",
+  "link": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+  "license": "Public domain",
+  "picture_file": "ukiyo-e-1.jpg",
+  "picture_size": "960x645",
+  "patch_box": [
+   180,
+   130,
+   200,
+   280
+  ],
+  "extracted": "white foam dots on the dark blue",
+  "method": "extracted sprites",
+  "suits": [
+   "Shapes",
+   "Numbers and progress"
+  ],
+  "sprites": 34,
+  "sprite_folder": "foam",
+  "typical_size": [
+   6,
+   5
+  ],
+  "palette": [
+   {
+    "hex": "#F8F4E0",
+    "share": 0.52
+   },
+   {
+    "hex": "#F5FAF7",
+    "share": 0.22
+   },
+   {
+    "hex": "#CCDAD0",
+    "share": 0.11
+   },
+   {
+    "hex": "#DFF1F6",
+    "share": 0.1
+   },
+   {
+    "hex": "#B7C8D3",
+    "share": 0.06
+   }
+  ]
+ },
+ {
+  "id": "rain",
+  "style": "Ukiyo-e",
+  "source_picture": "Sudden Shower over Shin-Ohashi Bridge, 1857",
+  "artist": "Utagawa Hiroshige",
+  "link": "https://commons.wikimedia.org/wiki/File:Hiroshige_Atake_sous_une_averse_soudaine.jpg",
+  "license": "Public domain",
+  "picture_file": "ukiyo-e-2.jpg",
+  "picture_size": "640x1000",
+  "patch_box": [
+   50,
+   70,
+   540,
+   330
+  ],
+  "extracted": "thin ruled rain lines, cut as a mask and measured",
+  "method": "extracted mask and measurements",
+  "suits": [
+   "Connectors",
+   "Surface effects"
+  ],
+  "mask": "rain_mask.png",
+  "measured": {
+   "line_gap_px": 9.0,
+   "line_width_px": 1.6
+  },
+  "palette": [
+   {
+    "hex": "#94968F",
+    "share": 0.46
+   },
+   {
+    "hex": "#74756E",
+    "share": 0.36
+   },
+   {
+    "hex": "#43423C",
+    "share": 0.11
+   },
+   {
+    "hex": "#B7A66B",
+    "share": 0.04
+   },
+   {
+    "hex": "#954425",
+    "share": 0.03
+   }
+  ]
+ },
+ {
+  "id": "banknote",
+  "style": "Engraving",
+  "source_picture": "US five dollar note, series 2003A",
+  "artist": "Bureau of Engraving and Printing",
+  "link": "https://commons.wikimedia.org/wiki/File:US_$5_series_2003A_obverse.jpg",
+  "license": "Public domain",
+  "picture_file": "engraving-2.jpg",
+  "picture_size": "960x411",
+  "patch_box": [
+   372,
+   92,
+   170,
+   190
+  ],
+  "extracted": "line spacing, line weight at each tone, colours",
+  "method": "measured, then drawn",
+  "suits": [
+   "Lines",
+   "Pictures and figures",
+   "Boxes and labels",
+   "Numbers and progress",
+   "Chart pieces"
+  ],
+  "measured": {
+   "background_line_gap_px": 2.05,
+   "forehead_line_gap_px": 2.78,
+   "peak": 29.2,
+   "paper": 0.88,
+   "ink": 0.1,
+   "ink_share_forehead": 0.25,
+   "ink_share_background": 0.32,
+   "ink_share_cheek_shadow": 0.45,
+   "note": "lines are only 2 to 3 pixels apart in this file, too fine to cut out, so gap and weight are measured and the lines are drawn"
+  },
+  "palette": [
+   {
+    "hex": "#D7D3B1",
+    "share": 0.5
+   },
+   {
+    "hex": "#ABAB95",
+    "share": 0.13
+   },
+   {
+    "hex": "#777967",
+    "share": 0.13
+   },
+   {
+    "hex": "#46493B",
+    "share": 0.1
+   },
+   {
+    "hex": "#EDEDE5",
+    "share": 0.07
+   },
+   {
+    "hex": "#1A1C13",
+    "share": 0.07
+   }
+  ]
+ },
+ {
+  "id": "raphael",
+  "style": "Renaissance",
+  "source_picture": "The School of Athens, 1511",
+  "artist": "Raphael",
+  "link": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+  "license": "Public domain",
+  "picture_file": "renaissance-1.jpg",
+  "picture_size": "960x745",
+  "patch_box": [
+   240,
+   186,
+   480,
+   372
+  ],
+  "extracted": "colours only",
+  "method": "sampled palette",
+  "suits": [
+   "Colour for a whole set"
+  ],
+  "palette": [
+   {
+    "hex": "#8D7E63",
+    "share": 0.19
+   },
+   {
+    "hex": "#E0D6B8",
+    "share": 0.19
+   },
+   {
+    "hex": "#B9A57C",
+    "share": 0.13
+   },
+   {
+    "hex": "#665742",
+    "share": 0.13
+   },
+   {
+    "hex": "#A9A191",
+    "share": 0.13
+   },
+   {
+    "hex": "#492F18",
+    "share": 0.09
+   },
+   {
+    "hex": "#7F542A",
+    "share": 0.08
+   },
+   {
+    "hex": "#130A05",
+    "share": 0.05
+   }
+  ]
+ },
+ {
+  "id": "vaneyck",
+  "style": "Renaissance",
+  "source_picture": "The Arnolfini Portrait, 1434",
+  "artist": "Jan van Eyck",
+  "link": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+  "license": "Public domain",
+  "picture_file": "renaissance-2.jpg",
+  "picture_size": "731x1000",
+  "patch_box": [
+   182,
+   250,
+   365,
+   500
+  ],
+  "extracted": "colours only",
+  "method": "sampled palette",
+  "suits": [
+   "Colour for a whole set"
+  ],
+  "palette": [
+   {
+    "hex": "#32271B",
+    "share": 0.25
+   },
+   {
+    "hex": "#1B1813",
+    "share": 0.22
+   },
+   {
+    "hex": "#292424",
+    "share": 0.13
+   },
+   {
+    "hex": "#564631",
+    "share": 0.1
+   },
+   {
+    "hex": "#4D251D",
+    "share": 0.1
+   },
+   {
+    "hex": "#2C3B09",
+    "share": 0.09
+   },
+   {
+    "hex": "#21290D",
+    "share": 0.07
+   },
+   {
+    "hex": "#8B7962",
+    "share": 0.04
+   }
+  ]
+ },
+ {
+  "id": "hokusai_pal",
+  "style": "Ukiyo-e",
+  "source_picture": "The Great Wave, about 1830",
+  "artist": "Katsushika Hokusai",
+  "link": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+  "license": "Public domain",
+  "picture_file": "ukiyo-e-1.jpg",
+  "picture_size": "960x645",
+  "patch_box": [
+   240,
+   161,
+   480,
+   322
+  ],
+  "extracted": "colours only",
+  "method": "sampled palette",
+  "suits": [
+   "Colour for a whole set"
+  ],
+  "palette": [
+   {
+    "hex": "#F6F0DB",
+    "share": 0.33
+   },
+   {
+    "hex": "#EFDEBC",
+    "share": 0.23
+   },
+   {
+    "hex": "#213D5B",
+    "share": 0.11
+   },
+   {
+    "hex": "#ECF4EF",
+    "share": 0.1
+   },
+   {
+    "hex": "#C4CCC0",
+    "share": 0.08
+   },
+   {
+    "hex": "#848884",
+    "share": 0.06
+   },
+   {
+    "hex": "#3C6788",
+    "share": 0.06
+   },
+   {
+    "hex": "#2D3539",
+    "share": 0.04
+   }
+  ]
+ },
+ {
+  "id": "lautrec_pal",
+  "style": "Belle Epoque poster",
+  "source_picture": "Divan Japonais, 1893",
+  "artist": "Henri de Toulouse-Lautrec",
+  "link": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_Divan_Japonais_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "picture_file": "belle-epoque-poster-1.jpg",
+  "picture_size": "766x1000",
+  "patch_box": [
+   191,
+   250,
+   383,
+   500
+  ],
+  "extracted": "colours only",
+  "method": "sampled palette",
+  "suits": [
+   "Colour for a whole set"
+  ],
+  "palette": [
+   {
+    "hex": "#221D20",
+    "share": 0.32
+   },
+   {
+    "hex": "#AFA187",
+    "share": 0.17
+   },
+   {
+    "hex": "#D5C9B5",
+    "share": 0.12
+   },
+   {
+    "hex": "#584F3B",
+    "share": 0.12
+   },
+   {
+    "hex": "#8F8168",
+    "share": 0.11
+   },
+   {
+    "hex": "#D7C093",
+    "share": 0.11
+   },
+   {
+    "hex": "#D1B360",
+    "share": 0.04
+   },
+   {
+    "hex": "#D48E60",
+    "share": 0.01
+   }
+  ]
+ }
+]

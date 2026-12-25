@@ -1,0 +1,79 @@
+=G
+card|Boxes and labels|Card with a heading and text|r 22 12 76 56 7 w;X 32 22 40;x 32 34 56;x 32 43 50;x 32 52 54|Holds one idea|Pops in, one after another|bx hd lb
+node|Boxes and labels|Flow box|r 28 26 64 28 4 w;t 60 44 step L|One step or actor in a flow|Pops as the arrow reaches it|bx lb
+hbx|Boxes and labels|Titled frame round other boxes|r 12 10 96 60 4;t 60 22 group L;r 20 32 24 22 3 b;r 48 32 24 22 3 b;r 76 32 24 22 3 b|Says that these boxes belong together|Not seen moving|bx lb
+hbar|Boxes and labels|Coloured heading strip|r 22 14 76 52 5 w;r 22 14 76 15 5 b;x 32 40 54;x 32 50 46|Names a column or a card|Arrives with its card|bar lb
+sum|Boxes and labels|Closing strip with the takeaway|r 10 48 100 18 5 k;x 20 55 78 w;r 14 14 26 24 3;r 47 14 26 24 3;r 80 14 26 24 3|Ends the picture on one line|Not seen moving|bx lb
+pl|Boxes and labels|Pill label|r 26 28 68 24 12 b;t 60 44 label LW|Names a thing on top of a picture|Pops, stacks or falls into a pile|pil lb
+chip|Boxes and labels|Status chip|r 32 28 56 22 11 g5;t 60 43 done L|Gives the state of a row|Changes from waiting to done|pil lb
+tag|Boxes and labels|Tag|p M28,26_H84_L98,40_L84,54_H28_Z k;t 56 44 tag LW|Marks one item as special|Drops on a corner|bx lb
+nb|Boxes and labels|Number badge|c 60 40 20 b;t 60 47 1 TW|Gives the reading order|Pops with its step|ci num
+itile|Boxes and labels|Icon tile|r 38 18 44 44 10 b;c 60 40 9 w;l 60 27 60 53 w;l 47 40 73 40 w|Turns an app or idea into one square|Pops in one by one|bx ic
+btn|Boxes and labels|Button|r 26 28 68 24 7 k;t 60 44 Send LW|Shows an action|Is pressed by a cursor|pil lb
+stamp|Boxes and labels|Tilted stamp|p M22,32_L96,20_L100,46_L26,58_Z o3;t 60 44 NO TK|Gives a loud verdict|Slams down|bx hd
+stack|Boxes and labels|Stack of cards|r 36 10 60 40 5 w;r 30 18 60 40 5 w;r 24 26 60 40 5 w;x 32 36 40;x 32 46 34|Shows that there are many|Fans out or piles up|bx
+vsb|Boxes and labels|VS badge|r 14 18 38 44 5 w;r 68 18 38 44 5 w;c 60 40 13 k;t 60 44 VS LW|Joins two sides of a comparison|Pops between two cards|ci lb
+note|Boxes and labels|Side note with an arrow|t 34 28 look_here W2;p M50,34_Q70,38_76,54;p M68,50_L77,56_L82,46|Explains one odd value|Not seen moving|hw ca
+sticky|Boxes and labels|Sticky note|p M34,14_H88_V54_L76,68_H34_Z h;x 42 28 34;x 42 38 26|Adds a late or new number|Slaps on|bx lb
+lead|Boxes and labels|Callout with a leader line|c 36 56 5 k;p M36,56_L58,28_H100;t 80 24 label S|Names one spot in a picture|Line draws, then the label shows|dot ln lb
+ttl|Text groups|Title with a smaller line|X 22 28 76;x 34 46 52|Opens the picture|Types or blurs in first|hd lb
+bul|Text groups|Bullet line|c 26 26 3 f;x 36 24 58;c 26 40 3 f;x 36 38 50;c 26 54 3 f;x 36 52 54|Packs detail under a heading|Appears line by line|dot lb
+crow|Text groups|Check row|p M20,24_L25,30_L34,18 g3;x 44 22 54;p M20,50_L25,56_L34,44 g3;x 44 48 46|Shows what is done or included|Ticks one at a time|ck lb
+xrow|Text groups|Cross row|p M20,18_L32,30 o3;p M32,18_L20,30 o3;x 44 22 54;p M20,44_L32,56 o3;p M32,44_L20,56 o3;x 44 48 46|Shows what to avoid|Crosses appear one at a time|xx lb
+nrow|Text groups|Numbered row|t 26 30 1 T;X 42 22 50;t 26 60 2 T;X 42 52 44|A step or a rank with its text|Drops in one by one|num lb
+irow|Text groups|Icon row|r 18 16 18 18 5 b;X 44 20 50;r 18 46 18 18 5 k;X 44 50 44|Lists tools, features or signs|Slides in one by one|ic lb
+frow|Text groups|App list row|c 26 24 8 m;X 42 18 40;x 42 28 54;c 26 54 8 m;X 42 48 34;x 42 58 50|Looks like an inbox or a log|Rows fill from the top|lb
+pair|Text groups|From and to pair|r 14 28 34 24 4 w;a 52 40 68 40;r 72 28 34 24 4 b|Shows a change in the smallest space|Second box lands after the arrow|bx ar
+srep|Text groups|Struck word with its replacement|t 60 30 old L;l 42 26 78 26 o3;t 60 58 new TK|Swaps an old idea for a new one|Strikes, then the new word types|st hd
+formula|Text groups|Formula line|X 26 28 60;l 22 40 90 40;X 36 48 40;t 102 44 % L|Shows how a number is worked out|Not seen moving|ln lb
+cap|Text groups|Caption|r 24 30 72 22 5 f;t 60 45 said_now LW|Shows the words being said|Swaps with the speech|lb
+kcap|Text groups|Caption with one stressed word|t 40 46 this L;t 78 47 word TK|Shows speech and what matters in it|Builds word by word|lb kw
+cta|Text groups|Comment-this-word strip|r 12 30 96 22 5 f;t 60 45 Comment_GO LW|Asks for one simple reply|Pops at the very end|bx hd
+auth|Text groups|Name line with a picture|c 30 40 13 m;X 50 32 46;x 50 44 34|Says who made or said it|Arrives with its card|av lb
+foot|Text groups|Footer strip|r 12 12 96 56 4;r 12 54 96 14 0 b;c 24 61 4 w;x 34 59 44 w|Carries the name on every post|Arrives with its card|bar lb
+src|Text groups|Source line|r 18 12 84 42 4 m;x 18 62 50|Says where the number came from|Fades in last|lb
+qcard|Text groups|Quote card|r 18 14 84 52 6 w;t 30 38 “ X;x 44 30 46;x 44 40 50;x 44 50 34|Brings in someone else's words|Slides under the footage|bx lb
+stat|Numbers and progress|Big number with a label|t 60 46 47% X;x 38 58 44|Makes one number the point|Counts up|num lb
+cnt|Numbers and progress|Counter|r 30 24 60 32 6 f;t 60 47 0128 M2|Shows a number changing|Rolls up or down|num lb
+price|Numbers and progress|Price tag|p M24,40_L40,22_H98_V58_H40_Z g5;c 42 40 4 w;t 72 46 $49 L|Gives the cost of a thing|Drops, or is struck and replaced|bx num
+pbar|Numbers and progress|Progress bar|r 14 34 92 12 6 m;r 14 34 58 12 6 b;t 60 26 63% S|Shows how far along|Fills from the left|bar trk
+ringp|Numbers and progress|Progress ring|c 60 40 24 m9;p M60,16_A24,24_0_1,1_37,47 k9;t 60 45 70 L|Time left, or a share|Fills or empties round|rg num
+meter|Numbers and progress|Meter made of blocks|r 16 30 14 20 2 b;r 34 30 14 20 2 b;r 52 30 14 20 2 b;r 70 30 14 20 2 m;r 88 30 14 20 2 m|Shows use against a limit|Blocks light one by one|sqc
+slid|Numbers and progress|Slider|r 14 37 92 6 3 m;c 72 40 9 k;t 18 60 low S;t 100 60 high S|Puts a value on a scale|Knob drops or slides|trk dot
+tog|Numbers and progress|Toggle switch|r 36 28 48 24 12 g6;c 72 40 9 w|On or off, one or the other|Flips|pil ci
+pdot|Numbers and progress|Progress dots|c 28 40 5 b;c 44 40 5 b;c 60 40 5 k;c 76 40 5 m;c 92 40 5 m|Shows the part you are on|Next dot lights|dot
+brow|Chart pieces|Bar row: name, bar, value|x 8 38 22;r 34 32 52 16 3 b;t 100 45 52 L|One line of a bar chart|Bar grows while the value counts|lb bar num
+cols|Chart pieces|Set of columns|r 24 44 14 24 1 m;r 44 34 14 34 1 m;r 64 24 14 44 1 m;r 84 12 14 56 1 k;l 16 68 106 68|Compares amounts side by side|Columns grow from the base|bar ln
+axs|Chart pieces|Axes with labels|p M22,10_V62_H108;t 12 18 9 S;t 12 40 5 S;t 40 74 a S;t 70 74 b S;t 98 74 c S|Gives a chart its scale|Fades in first|ln lb
+leg|Chart pieces|Legend|c 34 26 6 b;x 46 24 40;c 34 42 6 k;x 46 40 34;c 34 58 6 m;x 46 56 44|Says what each colour means|Arrives with its card|dot lb
+tgt|Chart pieces|Target or limit line|r 26 40 14 28 1 m;r 50 28 14 40 1 b;r 74 18 14 50 1 b;l 14 32 106 32 od;t 98 27 goal S|Shows good against not enough|Not seen moving|dl lb
+qg|Chart pieces|Two-by-two frame|r 22 8 76 62 2;l 60 8 60 70;l 22 39 98 39;t 41 27 a L;t 79 27 b L;t 41 58 c L;t 79 58 d L|Sorts things by two questions|Not seen moving|ln bx
+tbl|Chart pieces|Table grid|r 16 12 88 56 3;r 16 12 88 13 3 b;l 16 40 104 40 g;l 16 54 104 54 g;l 46 25 46 68 g;l 76 25 76 68 g|Lines facts up in rows and columns|Fills row by row or cell by cell|ln lb
+hlcell|Chart pieces|Coloured table cell|r 16 12 88 56 3;l 16 30 104 30 g;l 16 49 104 49 g;l 46 12 46 68 g;l 76 12 76 68 g;r 46 30 30 19 0 k|Shows the row or value to read|Not seen moving|bx num
+rgband|Chart pieces|Ring band|c 60 40 32 m9;c 60 40 18 b9;c 60 40 6 k|One layer of a circle picture|Not seen moving|rg lb
+cuT|Chart pieces|Text along a curve|p M20,58_A44,44_0_0,1_100,58 g;t 30 36 a L;t 45 24 b L;t 62 20 c L;t 79 25 d L;t 92 38 e L|Labels a wheel without straight lines|Not seen moving|cu lb
+cscale|Chart pieces|Colour scale|r 18 32 14 14 0 c1;r 32 32 14 14 0 c2;r 46 32 14 14 0 c3;r 60 32 14 14 0 c4;r 74 32 14 14 0 c5;t 20 58 low S;t 84 58 high S|Says what light and dark mean|Not seen moving|bx lb
+fan|Connectors|One splits into many|r 10 32 24 16 3 b;p M34,40_C50,40_50,16_70,16;p M34,40_H70;p M34,40_C50,40_50,64_70,64;r 72 9 34 14 3 w;r 72 33 34 14 3 w;r 72 57 34 14 3 w|Shows options, parts or helpers|Lines draw branch by branch|ln bx
+mrg|Connectors|Many join into one|r 86 32 24 16 3 k;p M50,16_C68,16_68,40_86,40;p M50,40_H86;p M50,64_C68,64_68,40_86,40;r 14 9 34 14 3 w;r 14 33 34 14 3 w;r 14 57 34 14 3 w|Shows inputs making one result|Dots travel in along the lines|ln bx
+loopa|Connectors|Arrow back to the start|r 16 38 26 20 3 w;a 44 48 74 48;r 78 38 26 20 3 w;p M91,36_C88,8_32,8_29,32;p M22,25_L29,34_L37,26|Shows that it repeats|Draws last and closes the loop|ca bx
+wavf|Connectors|Sound wave|r 16 34 4 12 2 b;r 24 26 4 28 2 b;r 32 18 4 44 2 b;r 40 28 4 24 2 b;r 48 34 4 12 2 b;r 56 22 4 36 2 b;r 64 12 4 56 2 b;r 72 24 4 32 2 b;r 80 32 4 16 2 b;r 88 26 4 28 2 b;r 96 34 4 12 2 b|Shows voice or audio|Bounces with the voice|bar
+win|Screens and devices|App window|r 14 12 92 56 6 w;l 14 24 106 24;c 21 18 2 k;c 27 18 2 h;c 33 18 2 g6;x 22 34 60;x 22 44 72;x 22 54 50|Makes a screenshot or mock look like software|Scrolls, zooms or fills|bx dot lb
+term|Screens and devices|Terminal window|r 14 12 92 56 6 f;c 21 18 2 k;c 27 18 2 h;c 33 18 2 g6;t 42 40 >_run MW;x 22 52 54|Shows a command and its answer|Command types, lines print|bx dot mono
+phone|Screens and devices|Phone frame|r 40 6 40 68 8 w;r 52 9 16 4 2 f;x 47 24 26;x 47 34 20;r 47 48 26 12 3 b|Shows a mobile screen|Slides up, screen changes|bx lb
+lap|Screens and devices|Laptop frame|r 26 14 68 42 4 w;p M14,60_H106_L98,68_H22_Z m;x 36 28 44;x 36 38 34|Shows a desktop screen|Zooms in or out|bx
+sbar|Screens and devices|Search bar|r 14 28 92 24 12 w;c 28 39 5;l 32 43 36 47;x 42 38 46|Shows what someone looks for|Query types in|pil ic lb
+pbox|Screens and devices|Prompt box|r 14 18 92 44 8 w;x 24 28 62;x 24 38 44;c 94 51 6 k|Shows what is asked of an AI tool|Prompt types, then sends|bx lb
+menu|Screens and devices|Drop-down menu|r 34 10 52 14 4 b;r 34 27 52 42 4 w;x 42 36 32;r 36 43 48 10 2 h;x 42 46 28;x 42 58 30|Shows a choice between options|Opens, one option lights|bx lb
+tab|Screens and devices|Tabs|r 14 22 28 14 4 b;r 44 22 28 14 4 m;r 74 22 28 14 4 m;r 14 34 92 32 0 w|Groups pages of the same thing|Active tab moves|bx lb
+toast|Screens and devices|Notification|r 14 24 92 32 9 w;r 22 32 16 16 4 k;X 46 32 44;x 46 43 50|Brings in a message or result|Slides in from an edge|bx ic lb
+bub|Screens and devices|Speech or chat bubble|p M16,14_H78_V38_H36_L26,48_V38_H16_Z w;x 24 24 44;p M42,46_H106_V66_H42_Z b;x 52 54 44 w|Turns an idea into talk|Pops, then types|bubs lb
+post|Screens and devices|Social post card|r 24 6 72 68 6 w;c 35 17 6 m;X 45 13 30;x 32 30 54;x 32 39 48;r 32 48 56 18 2 m|Shows a real or mock post|Scrolls or gets marked|bx av lb
+clk|Screens and devices|Cursor click|r 24 24 56 24 6 b;c 72 44 12 o3;p M70,42_V62_L75,58_L79,66_L83,64_L79,56_L86,55_Z f|Shows the action being taken|Moves, clicks, ring spreads|cur rg
+cam|Screens and devices|Face camera box|r 36 14 48 52 8 m;c 60 34 9 f;p M42,66_Q44,48_60,48_Q76,48_78,66_Z f|Keeps the speaker in the picture|Changes size between scenes|ph bx
+ccam|Screens and devices|Round face camera|c 60 40 28 m;c 60 33 9 f;p M42,60_Q46,46_60,46_Q74,46_78,60_Z f|Keeps the speaker small|Stays still|ph ci
+panel|Screens and devices|Board panel on a ground|r 6 6 108 68 0 m;r 22 12 90 56 8 w;x 32 24 40;r 32 36 20 16 3;r 60 36 20 16 3;r 88 36 18 16 3|Turns the screen into a whiteboard|Pans across a bigger board|bx
+doc|Screens and devices|Document page|r 34 6 52 68 3 w;X 42 14 28;x 42 26 36;x 42 34 34;x 42 42 36;x 42 50 30;x 42 58 34|Shows the source or the result|Zooms to one line|bx lb
+fold|Screens and devices|Folder|p M22,20_H50_L56,28_H98_V66_H22_Z h;l 22 34 98 34|Stands for a set of files|Opens and gives up a card|bx
+cal|Screens and devices|Calendar strip|r 14 20 92 42 4 w;r 14 20 92 10 4 k;l 32 30 32 62 g;l 50 30 50 62 g;l 68 30 68 62 g;l 86 30 86 62 g;r 52 38 14 14 2 b|Puts things on days|Days light or get ticked|sqc lb
+mag|Screens and devices|Magnifier|c 52 34 20;l 67 49 88 68 o5;x 42 32 20|Zooms on one detail or a search|Sweeps over, then grows|rg ln
+tape|Screens and devices|Tape strip|r 24 20 72 46 2 w;p M44,12_L78,16_L76,28_L42,24_Z h|Holds paper pieces together|Slaps on|bx
