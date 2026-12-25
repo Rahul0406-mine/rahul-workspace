@@ -39,7 +39,7 @@ A set of looks to choose Rahul's brand design from: art and illustration, photog
 
 Name, one line, how to recognize it (color, type, light, shape), where it is used well, how it could look in a GTM post or video, effort from 1 to 5 for one person, a prompt, a recipe with free tools, what goes wrong, close neighbors, links, and 1 or 2 examples.
 
-Most pictures are stored here. The free pictures for artists, tools and traditions are linked instead: the example has a `url` (a direct Wikimedia address) in place of a `file`. An entry with no free picture has an empty `examples` list and a `noPicture` reason.
+Most pictures are stored here, including 55 free Wikimedia pictures for artists, tools and traditions (`storedFrom` holds the address each came from). The remaining 57 free pictures, for 36 entries, are still linked: the example has a `url` (a direct Wikimedia address) in place of a `file`. An entry with no free picture has an empty `examples` list and a `noPicture` reason. `tools/store-linked.py` stores linked pictures for the entries in its list.
 
 Each example has a kind:
 - `real`: a found image, public domain or Creative Commons, with author, source link and license.
