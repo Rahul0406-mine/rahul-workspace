@@ -12,7 +12,7 @@ None yet.
 - `src/`: the code that made them. `extract.py` and `sw.sh` hold paths of the cloud machine they ran on, so change those before a new run.
 
 ## Where each texture came from
-The picture files are in `Work/content-creation/style-library/images/art/` on branch `content/style-library-real-art-2026-12-22`. License is the one recorded in the style library.
+The picture files are in `Work/content-creation/style-library/images/art/`. License is the one recorded in the style library.
 
 | Texture | Files | How | Picture | Artist | Style in the library | Picture file | License |
 | --- | --- | --- | --- | --- | --- | --- | --- |

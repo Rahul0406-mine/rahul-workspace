@@ -1,6 +1,6 @@
 # Handoff: visual style library, from vicky to the cloud
 
-Written Dec 23, 2026. Branch `content/style-library-2026-12-22`. Not merged, no pull request.
+Written Dec 23, 2026. Branch `content/style-library-2026-12-22`. Merged into main on Dec 26, 2026, no pull request.
 
 ## FIXED: Rahul's rules (only Rahul changes this section)
 
@@ -16,7 +16,7 @@ Written Dec 23, 2026. Branch `content/style-library-2026-12-22`. Not merged, no 
 
 ## Added on Dec 22 in the cloud: the real art
 
-Branch `content/style-library-real-art-2026-12-22`, based on this one. Not merged, no pull request. Work is paused on Rahul's word until ChatGPT has done its part.
+Branch `content/style-library-real-art-2026-12-22`, based on this one. Merged into main on Dec 26, 2026, no pull request. Work is paused on Rahul's word until ChatGPT has done its part.
 
 - 85 new entries: 35 artists, 20 tools and materials, 30 Japanese and world traditions. 76 have a picture, 9 are link only (still in copyright).
 - 112 pictures are linked from Wikimedia, not stored, because the cloud machine could not download them. Author and license were read from each file's Commons data. Each was looked at as a small preview, not full size. If Wikimedia renames a file, the picture breaks.
