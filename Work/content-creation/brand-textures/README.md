@@ -1,6 +1,6 @@
 # Brand textures
 
-Textures pulled with code out of real pictures in the style library, for the graphic elements. Work stopped on Dec 25, 2026: the textures are done, no elements are drawn with them yet.
+Textures pulled with code out of real pictures in the style library, for the graphic elements. This is the first set, from Dec 25, 2026. The work started again on Dec 26 with a second set, which is not in this copy.
 
 ## FIXED (only Rahul changes this section)
 None yet.
