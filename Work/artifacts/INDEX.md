@@ -9,6 +9,7 @@ None yet.
 
 | Artifact | Copied on | Folder | What is in it | What is missing or different |
 | --- | --- | --- | --- | --- |
+| [Brand textures](https://claude.ai/artifact/T7orcERZqQzzWQPo9S1yda) | 2026-12-26 | `brand-textures/` | Page and its 80 pictures | Nothing. Full size images and textures are in `Work/content-creation/brand-textures/v2/`. |
 | [GTM creators on YouTube, X and Instagram](https://claude.ai/artifact/5UH5EhiWj8ekYHuwDdEmYi) | 2026-12-26 | `gtm-creators/` | Doc as Markdown | Nothing |
 | [Secfix segmentation pilot (3 views)](https://claude.ai/artifact/GHVePJTrLy7zZkchgYqDNj) | 2026-12-26 | `secfix-segmentation-pilot/` | Full page | The page is version 2. A newer version of it is on branch `claude/project-thread-0ikpwc`, in `Work/gtm/runs/secfix/artifact/`. |
 | [Whiteboard](https://claude.ai/artifact/T1mEGmVgXQNGo4zbd5Teum) | 2026-12-26 | `whiteboard/` | Its 8 elements as JSON | No picture of the board: the tools give only its data. |

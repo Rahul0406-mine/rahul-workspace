@@ -1,0 +1,37 @@
+{
+ "id": "fresco_plaster",
+ "picture_file": "fresco-real-1.jpg",
+ "picture_size": "3840x1742",
+ "patch_box": [
+  1500,
+  330,
+  330,
+  300
+ ],
+ "tile": "fresco_plaster_tile.png",
+ "tile_size": 812,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#DCD7C5",
+   "share": 0.31
+  },
+  {
+   "hex": "#DBD6BE",
+   "share": 0.24
+  },
+  {
+   "hex": "#E6E1CC",
+   "share": 0.22
+  },
+  {
+   "hex": "#D1CCB7",
+   "share": 0.21
+  },
+  {
+   "hex": "#B2AC92",
+   "share": 0.01
+  }
+ ]
+}

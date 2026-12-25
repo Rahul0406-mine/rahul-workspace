@@ -1,0 +1,37 @@
+{
+ "id": "impasto",
+ "picture_file": "oil-impasto-real-1.jpg",
+ "picture_size": "1920x1280",
+ "patch_box": [
+  560,
+  330,
+  160,
+  430
+ ],
+ "tile": "impasto_tile.png",
+ "tile_size": 684,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#DCDBD4",
+   "share": 0.4
+  },
+  {
+   "hex": "#CAC9C6",
+   "share": 0.25
+  },
+  {
+   "hex": "#CBCABD",
+   "share": 0.19
+  },
+  {
+   "hex": "#B3B1AB",
+   "share": 0.13
+  },
+  {
+   "hex": "#8C8A7F",
+   "share": 0.03
+  }
+ ]
+}

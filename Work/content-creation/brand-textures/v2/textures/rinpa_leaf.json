@@ -1,0 +1,37 @@
+{
+ "id": "rinpa_leaf",
+ "picture_file": "rinpa-gold-screen-real-2.jpg",
+ "picture_size": "1920x852",
+ "patch_box": [
+  1010,
+  30,
+  240,
+  360
+ ],
+ "tile": "rinpa_leaf_tile.png",
+ "tile_size": 740,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.25,
+ "palette": [
+  {
+   "hex": "#F7E977",
+   "share": 0.26
+  },
+  {
+   "hex": "#ECD969",
+   "share": 0.26
+  },
+  {
+   "hex": "#FBEE71",
+   "share": 0.2
+  },
+  {
+   "hex": "#F3E269",
+   "share": 0.19
+  },
+  {
+   "hex": "#DEC95D",
+   "share": 0.09
+  }
+ ]
+}

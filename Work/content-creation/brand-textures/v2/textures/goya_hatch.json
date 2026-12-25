@@ -1,0 +1,38 @@
+{
+ "id": "goya_hatch",
+ "picture_file": "etching-aquatint-real-2.jpg",
+ "picture_size": "3840x5446",
+ "patch_box": [
+  1420,
+  3640,
+  210,
+  200
+ ],
+ "tile": "goya_hatch_tile.png",
+ "tile_size": 504,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#2E2317",
+   "share": 0.47
+  },
+  {
+   "hex": "#413526",
+   "share": 0.24
+  },
+  {
+   "hex": "#5D5242",
+   "share": 0.12
+  },
+  {
+   "hex": "#837867",
+   "share": 0.09
+  },
+  {
+   "hex": "#B2A994",
+   "share": 0.07
+  }
+ ],
+ "threshold_map": "goya_hatch_thr.npy"
+}

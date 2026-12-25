@@ -1,0 +1,38 @@
+{
+ "id": "schiele_drag",
+ "picture_file": "schiele-real-1.jpg",
+ "picture_size": "1920x1555",
+ "patch_box": [
+  760,
+  960,
+  560,
+  520
+ ],
+ "tile": "schiele_drag_tile.png",
+ "tile_size": 810,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#242A2F",
+   "share": 0.37
+  },
+  {
+   "hex": "#0D1216",
+   "share": 0.27
+  },
+  {
+   "hex": "#414649",
+   "share": 0.23
+  },
+  {
+   "hex": "#6C6F70",
+   "share": 0.1
+  },
+  {
+   "hex": "#B1B1AE",
+   "share": 0.04
+  }
+ ],
+ "threshold_map": "schiele_drag_thr.npy"
+}

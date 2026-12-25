@@ -1,0 +1,282 @@
+[
+ {
+  "id": "chalk",
+  "style": "Red chalk (gesture drawing)",
+  "signature": "One dusty red line that skips over the paper grain, pressed hard in the middle and soft at the ends.",
+  "parts": {
+   "line": "3 real strokes, straightened, bent along any path",
+   "surface": "tan paper with fibres",
+   "color": "one red, one paper"
+  },
+  "method": "extracted",
+  "files": [
+   "chalk_0.png",
+   "chalk_paper_tile.png"
+  ],
+  "source_picture": "A child held in a storm cap, red chalk study",
+  "artist": "Rembrandt van Rijn",
+  "link": "https://commons.wikimedia.org/wiki/File:Rembrandt.fallhut.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "engrave",
+  "style": "Engraving",
+  "signature": "Thin parallel lines that swell in the shadows and cross in the darkest parts. No grey anywhere.",
+  "parts": {
+   "line": "gap 2 to 3 picture pixels, weight by tone",
+   "tone": "wider lines, then crossed lines",
+   "color": "green black ink, cream paper"
+  },
+  "method": "measured, then drawn",
+  "files": [],
+  "source_picture": "US five dollar note, series 2003A",
+  "artist": "Bureau of Engraving and Printing",
+  "link": "https://commons.wikimedia.org/wiki/File:US_$5_series_2003A_obverse.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "mono",
+  "style": "Monoline line art",
+  "signature": "One line of the same width everywhere, round ends, no fill.",
+  "parts": {
+   "line": "one fixed width"
+  },
+  "method": "drawn",
+  "files": []
+ },
+ {
+  "id": "mosaic",
+  "style": "Mosaic",
+  "signature": "Small near-square tiles in rows that follow the shape, light mortar gaps, every tile a slightly different color.",
+  "parts": {
+   "shape": "482 single gold tiles, cut out one by one and laid in new rows",
+   "color": "gold, sea blue, earth red"
+  },
+  "method": "extracted",
+  "files": [
+   "tesserae"
+  ],
+  "source_picture": "Mosaics of Justinian and Theodora, San Vitale, Ravenna",
+  "artist": "photos by Petar Milosevic",
+  "link": "https://commons.wikimedia.org/wiki/File:Theodora_mosaic_-_Basilica_San_Vitale_(Ravenna).jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "id": "aqua",
+  "style": "Etching with aquatint",
+  "signature": "Grainy tone in a few hard steps, bare paper for light, scratchy lines on top in the dark.",
+  "parts": {
+   "tone": "the grain, as a map of where ink sits at each darkness",
+   "line": "hatching gap measured from a second Goya print"
+  },
+  "method": "extracted grain, measured lines",
+  "files": [
+   "goya_grain_tile.png",
+   "goya_grain_thr.npy",
+   "goya_hatch_tile.png"
+  ],
+  "source_picture": "The Sleep of Reason Produces Monsters",
+  "artist": "Francisco de Goya",
+  "link": "https://commons.wikimedia.org/wiki/File:Francisco_Jos%C3%A9_de_Goya_y_Lucientes_-_The_sleep_of_reason_produces_monsters_(No._43),_from_Los_Caprichos_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "second_picture": {
+   "title": "Of What Ill Will He Die?",
+   "artist": "Francisco de Goya",
+   "link": "https://commons.wikimedia.org/wiki/File:Capricho_40,_Of_what_ill_will_he_die,_by_Francisco_de_Goya_y_Lucientes,_1797-1798,_etching_and_aquatint_-_Museum_Berggruen_-_DSC03777.JPG",
+   "license": "Public domain"
+  }
+ },
+ {
+  "id": "signac",
+  "style": "Pointillism (Signac)",
+  "signature": "Short separate dabs of pure color that mix only in your eye.",
+  "parts": {
+   "surface": "evening light dabs as a repeating tile",
+   "color": "violet, orange, aqua, cream"
+  },
+  "method": "extracted",
+  "files": [
+   "../../textures/signac_water_tile.png",
+   "../../textures/signac_tile.png"
+  ],
+  "source_picture": "The Port of Saint-Tropez",
+  "artist": "Paul Signac",
+  "link": "https://commons.wikimedia.org/wiki/File:Paul_Signac_-_The_Port_of_Saint-Tropez_-_Google_Art_Project.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "acrylic",
+  "style": "Acrylic",
+  "signature": "One pull of a flat brush: solid color, bristle streaks, rough ends.",
+  "parts": {
+   "line": "3 real brush pulls with their streaks"
+  },
+  "method": "extracted",
+  "files": [
+   "acrylic_0.png",
+   "acrylic_1.png",
+   "acrylic_2.png"
+  ],
+  "source_picture": "Abstract landscape with sun",
+  "artist": "Fons Heijnsbroek",
+  "link": "https://commons.wikimedia.org/wiki/File:'Abstract_landscape_with_sun'_-_large_acrylic_painting_on_canvas,_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek,_free_image_of_art_in_high_resolutions.jpg",
+  "license": "CC0"
+ },
+ {
+  "id": "leaf",
+  "style": "Japanese gold leaf (Rinpa)",
+  "signature": "Flat gold with faint square seams and small worn spots.",
+  "parts": {
+   "surface": "gold leaf squares as a repeating tile"
+  },
+  "method": "extracted, gold made deeper",
+  "files": [
+   "rinpa_leaf_tile.png"
+  ],
+  "source_picture": "Wind God and Thunder God screens",
+  "artist": "Tawaraya Sotatsu",
+  "link": "https://commons.wikimedia.org/wiki/File:Fujinraijin-tawaraya.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "doodle",
+  "style": "Whiteboard doodle",
+  "signature": "Fat marker, wobbly shapes, fast zigzag fill, two or three colors.",
+  "parts": {
+   "line": "marker width and wobble"
+  },
+  "method": "drawn",
+  "files": []
+ },
+ {
+  "id": "fresco",
+  "style": "Renaissance and fresco",
+  "signature": "Pale plaster with a few long thin cracks, brown ink, roman capitals, gold only on what matters.",
+  "parts": {
+   "surface": "plaster tile, plus its real cracks as a separate mask",
+   "color": "plaster, umber, gold"
+  },
+  "method": "extracted",
+  "files": [
+   "fresco_plaster_tile.png",
+   "fresco_cracks.png"
+  ],
+  "source_picture": "The Creation of Adam",
+  "artist": "Michelangelo",
+  "link": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "oil",
+  "style": "Vermeer, cracked old oil",
+  "signature": "A fine net of cracks where each crack stops at an older one, over smooth dark paint.",
+  "parts": {
+   "surface": "the crack net alone, as a mask, and the cracked dark ground",
+   "color": "pearl, blue, ochre, near black"
+  },
+  "method": "extracted",
+  "files": [
+   "vermeer_net_tile.png",
+   "vermeer_dark_tile.png"
+  ],
+  "source_picture": "Girl with a Pearl Earring",
+  "artist": "Johannes Vermeer",
+  "link": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "stipple",
+  "style": "Stipple portrait hedcut",
+  "signature": "Only black dots in rows that follow the form. Bigger dots make shadow.",
+  "parts": {
+   "tone": "dot size by darkness"
+  },
+  "method": "drawn",
+  "files": []
+ },
+ {
+  "id": "dark",
+  "style": "Scratchboard",
+  "signature": "White lines scratched out of black.",
+  "parts": {
+   "surface": "black crayon ground from a Redon print",
+   "line": "white lines that follow the form"
+  },
+  "method": "extracted ground, drawn lines",
+  "files": [
+   "../../textures/redon_dark_tile.png",
+   "../../textures/redon_sky_thr.npy"
+  ],
+  "source_picture": "The Eye, Like a Strange Balloon",
+  "artist": "Odilon Redon",
+  "link": "https://commons.wikimedia.org/wiki/File:To_Edgar_Poe_(The_Eye,_Like_a_Strange_Balloon,_Mounts_toward_Infinity)_(A_Edgar_Poe_(L%27oeil,_comme_un_ballon_bizarre_se_dirige_vers_l%27infini))_LACMA_AC1997.14.1.1.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "print",
+  "style": "Ukiyo-e woodblock",
+  "signature": "Flat ink with a dark fade at one edge, a thin dark outline that sits slightly off, soft paper.",
+  "parts": {
+   "surface": "printed ink surface as a tile",
+   "color": "Red Fuji red and blue"
+  },
+  "method": "extracted ink, measured fade",
+  "files": [
+   "print_red_tile.png"
+  ],
+  "source_picture": "Red Fuji",
+  "artist": "Katsushika Hokusai",
+  "link": "https://commons.wikimedia.org/wiki/File:Red_Fuji_southern_wind_clear_morning.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "porcelain",
+  "style": "Blue and white porcelain",
+  "signature": "One blue on white glaze, darker where the brush leaves a pool at the edge.",
+  "parts": {
+   "color": "glaze white and cobalt from the plate",
+   "line": "darker edges, drawn"
+  },
+  "method": "measured, then drawn",
+  "files": [],
+  "source_picture": "Ming plate, Jingdezhen kilns",
+  "artist": "photo by PHGCOM",
+  "link": "https://commons.wikimedia.org/wiki/File:Ming_plate_15th_century_Jingdezhen_kilns_Jiangxi.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "leonardo",
+  "style": "Leonardo notebooks",
+  "signature": "Thin brown pen on warm speckled paper, shading in one slanted direction, notes in the margin.",
+  "parts": {
+   "surface": "the paper as a tile",
+   "color": "brown inks",
+   "line": "one-way hatching, drawn"
+  },
+  "method": "extracted paper, drawn lines",
+  "files": [
+   "leonardo_paper_tile.png"
+  ],
+  "source_picture": "Vitruvian Man",
+  "artist": "Leonardo da Vinci",
+  "link": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "seam",
+  "style": "Kintsugi",
+  "signature": "An uneven gold ridge that joins broken dark pieces.",
+  "parts": {
+   "line": "a real gold seam, straightened, bent along any path",
+   "color": "dark glaze, gold"
+  },
+  "method": "extracted",
+  "files": [
+   "seam_0.png"
+  ],
+  "source_picture": "Cup repaired with kintsugi",
+  "artist": "Chiara Lorenzetti",
+  "link": "https://commons.wikimedia.org/wiki/File:TazzaKintsugiChiaraarte.jpg",
+  "license": "CC BY-SA 4.0"
+ }
+]
