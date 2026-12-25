@@ -1,0 +1,38 @@
+{
+ "id": "klimt_flake",
+ "picture_file": "klimt-real-2.jpg",
+ "picture_size": "1920x1921",
+ "patch_box": [
+  200,
+  620,
+  400,
+  540
+ ],
+ "tile": "klimt_flake_tile.png",
+ "tile_size": 684,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#AC6A0F",
+   "share": 0.32
+  },
+  {
+   "hex": "#C07D1C",
+   "share": 0.25
+  },
+  {
+   "hex": "#975704",
+   "share": 0.22
+  },
+  {
+   "hex": "#D9962D",
+   "share": 0.15
+  },
+  {
+   "hex": "#F5B643",
+   "share": 0.07
+  }
+ ],
+ "threshold_map": "klimt_flake_thr.npy"
+}

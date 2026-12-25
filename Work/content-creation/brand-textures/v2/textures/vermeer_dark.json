@@ -1,0 +1,37 @@
+{
+ "id": "vermeer_dark",
+ "picture_file": "vermeer-real-2.jpg",
+ "picture_size": "3840x4548",
+ "patch_box": [
+  560,
+  3050,
+  760,
+  760
+ ],
+ "tile": "vermeer_dark_tile.png",
+ "tile_size": 780,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#221A0C",
+   "share": 0.43
+  },
+  {
+   "hex": "#191004",
+   "share": 0.26
+  },
+  {
+   "hex": "#2D2618",
+   "share": 0.25
+  },
+  {
+   "hex": "#453D31",
+   "share": 0.05
+  },
+  {
+   "hex": "#797067",
+   "share": 0.01
+  }
+ ]
+}

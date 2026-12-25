@@ -1,0 +1,37 @@
+{
+ "id": "leonardo_paper",
+ "picture_file": "leonardo-notebooks-real-1.jpg",
+ "picture_size": "1920x2610",
+ "patch_box": [
+  1290,
+  1010,
+  150,
+  330
+ ],
+ "tile": "leonardo_paper_tile.png",
+ "tile_size": 608,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#C7AE73",
+   "share": 0.35
+  },
+  {
+   "hex": "#BBA166",
+   "share": 0.31
+  },
+  {
+   "hex": "#D4BA81",
+   "share": 0.21
+  },
+  {
+   "hex": "#AA8F53",
+   "share": 0.1
+  },
+  {
+   "hex": "#E8CF98",
+   "share": 0.04
+  }
+ ]
+}

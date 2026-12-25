@@ -1,0 +1,37 @@
+{
+ "id": "chalk_paper",
+ "picture_file": "gesture-drawing-real-1.jpg",
+ "picture_size": "733x597",
+ "patch_box": [
+  20,
+  270,
+  210,
+  200
+ ],
+ "tile": "chalk_paper_tile.png",
+ "tile_size": 550,
+ "pixels_per_post_pixel": 1.2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#C1A074",
+   "share": 0.32
+  },
+  {
+   "hex": "#B69569",
+   "share": 0.3
+  },
+  {
+   "hex": "#CCAC81",
+   "share": 0.17
+  },
+  {
+   "hex": "#AA885C",
+   "share": 0.17
+  },
+  {
+   "hex": "#947247",
+   "share": 0.04
+  }
+ ]
+}

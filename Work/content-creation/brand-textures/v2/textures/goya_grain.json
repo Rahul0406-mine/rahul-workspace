@@ -1,0 +1,38 @@
+{
+ "id": "goya_grain",
+ "picture_file": "etching-aquatint-real-1.jpg",
+ "picture_size": "3840x5807",
+ "patch_box": [
+  260,
+  700,
+  560,
+  560
+ ],
+ "tile": "goya_grain_tile.png",
+ "tile_size": 624,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 0.62,
+ "palette": [
+  {
+   "hex": "#9C9185",
+   "share": 0.27
+  },
+  {
+   "hex": "#84796C",
+   "share": 0.23
+  },
+  {
+   "hex": "#B6ABA0",
+   "share": 0.22
+  },
+  {
+   "hex": "#D4C9BF",
+   "share": 0.18
+  },
+  {
+   "hex": "#695E51",
+   "share": 0.11
+  }
+ ],
+ "threshold_map": "goya_grain_thr.npy"
+}

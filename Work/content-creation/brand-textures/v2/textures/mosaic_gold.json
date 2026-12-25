@@ -1,0 +1,37 @@
+{
+ "id": "mosaic_gold",
+ "picture_file": "mosaic-real-2.jpg",
+ "picture_size": "3840x3649",
+ "patch_box": [
+  330,
+  760,
+  420,
+  420
+ ],
+ "tile": "mosaic_gold_tile.png",
+ "tile_size": 576,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 0.62,
+ "palette": [
+  {
+   "hex": "#F2B734",
+   "share": 0.54
+  },
+  {
+   "hex": "#CB8F29",
+   "share": 0.19
+  },
+  {
+   "hex": "#7F561E",
+   "share": 0.15
+  },
+  {
+   "hex": "#492A09",
+   "share": 0.08
+  },
+  {
+   "hex": "#DFC281",
+   "share": 0.04
+  }
+ ]
+}
