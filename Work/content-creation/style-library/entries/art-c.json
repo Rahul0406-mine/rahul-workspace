@@ -1,0 +1,1234 @@
+[
+ {
+  "id": "ukiyo-e",
+  "group": "art",
+  "family": "Historic print",
+  "name": "Ukiyo-e",
+  "oneLine": "Japanese woodblock prints of the 1600s to 1800s, with flat color inside clean dark outlines.",
+  "recognize": {
+   "color": "Prussian blue #1F3F66, cream paper #EFE3C8, one warm accent",
+   "type": "Brush lettering in a small upright box; pair with a calm serif",
+   "light": "No cast shadows, only soft bands of fading ink",
+   "shape": "Curved outlines, cropped views, large empty sky"
+  },
+  "usedWell": "Travel, weather and drama, as in Hokusai's Great Wave.",
+  "gtm": "A small boat labelled \"your email\" under a huge wave labelled \"inbox\", with the title in a red box.",
+  "effort": {
+   "score": 3,
+   "why": "Outlines need care, the palette is easy"
+  },
+  "prompt": "a small boat crossing under a towering wave, flat color areas inside even dark blue outlines, cream paper texture, soft faded band of blue in the sky, visible wood grain, small red title box in the corner",
+  "recipe": "In Figma draw shapes with a 4 px #1F3F66 outline, fill flat, add one fading sky band and a paper texture at 20 percent.",
+  "watchOut": "Random fake Japanese characters look careless.",
+  "related": [
+   "woodcut-linocut",
+   "post-impressionism"
+  ],
+  "links": [
+   {
+    "label": "Ukiyo-e, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/ukiyo-e-1.jpg",
+    "kind": "real",
+    "title": "Tsunami by hokusai 19th century",
+    "author": "Katsushika Hokusai",
+    "date": "First publication: between circa 1830 an",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Wave claws, thin blue outlines, flat blues and tiny Mount Fuji"
+   },
+   {
+    "file": "images/art/ukiyo-e-2.jpg",
+    "kind": "real",
+    "title": "Hiroshige Atake sous une averse soudaine",
+    "author": "Utagawa Hiroshige",
+    "date": "1857 date QS:P571,+1857-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hiroshige_Atake_sous_une_averse_soudaine.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Rain as thin ruled lines, bridge cutting across, fading dark sky"
+   }
+  ]
+ },
+ {
+  "id": "woodcut-linocut",
+  "group": "art",
+  "family": "Historic print",
+  "name": "Woodcut and linocut",
+  "oneLine": "Relief prints cut from wood or lino, inked on the raised parts.",
+  "recognize": {
+   "color": "Black on cream #F3EAD7, or two to four flat inks",
+   "type": "Chunky hand cut capitals; pair with Alfa Slab One",
+   "light": "Shade made by carved gouge marks, slightly patchy ink",
+   "shape": "Thick lines, simple masses, rough edges"
+  },
+  "usedWell": "Book covers, posters and strong single objects, as in Dürer's Rhinoceros.",
+  "gtm": "A carved magnifying glass over one office window, with the title in heavy black capitals.",
+  "effort": {
+   "score": 2,
+   "why": "One bold object is enough"
+  },
+  "prompt": "a hand holding a magnifying glass over an office building, bold carved relief print, thick black shapes on cream paper, tapered gouge marks for shading, patchy ink, one flat red accent, rough edges",
+  "recipe": "In Figma use black #141210 on #F3EAD7, cut white wedges into shapes, roughen edges, and offset one #C8321F layer by 4 px.",
+  "watchOut": "Thin even lines make it look like a stock icon.",
+  "related": [
+   "engraving",
+   "ukiyo-e"
+  ],
+  "links": [
+   {
+    "label": "Woodcut, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodcut"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/woodcut-linocut-1.jpg",
+    "kind": "real",
+    "title": "Ethel Spowers. Wet afternoon, 1930. Linocut",
+    "author": "Ethel Spowers",
+    "date": "1930 date QS:P571,+1930-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ethel_Spowers._Wet_afternoon,_1930._Linocut.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Curved flat shapes, few inks, repeated umbrellas and carved edges"
+   },
+   {
+    "file": "images/art/woodcut-linocut-2.jpg",
+    "kind": "real",
+    "title": "The Rhinoceros (NGA 1964.8.697) enhanced",
+    "author": "Albrecht Dürer",
+    "date": "1515 date QS:P571,+1515-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Rhinoceros_(NGA_1964.8.697)_enhanced.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Black line shading, carved plates of armor, block lettering above"
+   }
+  ]
+ },
+ {
+  "id": "engraving",
+  "group": "art",
+  "family": "Historic print",
+  "name": "Engraving and banknote hatching",
+  "oneLine": "Fine lines cut in metal, used for old prints and for money.",
+  "recognize": {
+   "color": "Black or bank green #2F5D46 on pale paper",
+   "type": "Engraved capitals with fine lines; pair with Cinzel",
+   "light": "Tone comes only from hatching that bends and crosses",
+   "shape": "Dense fine lines, crisp edges, ornamental borders"
+  },
+  "usedWell": "Money, trust and portraits, as on US banknotes.",
+  "gtm": "A sales email drawn like a banknote, with a hatched portrait of the buyer in the oval.",
+  "effort": {
+   "score": 3,
+   "why": "Filters help, clean lines take tuning"
+  },
+  "prompt": "portrait of an office worker in an oval frame, fine engraved lines, curved cross hatching for every shadow, dark green ink on pale paper, ornate looping border, crisp banknote detail, no solid grey",
+  "recipe": "In Photopea convert a high contrast portrait with a line halftone at 45 degrees, repeat at 75 degrees for shadows, and tint #2F5D46.",
+  "watchOut": "Lines too fine turn to grey mush on a phone.",
+  "related": [
+   "woodcut-linocut",
+   "patent-drawing"
+  ],
+  "links": [
+   {
+    "label": "Engraving, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Engraving"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/engraving-1.jpg",
+    "kind": "real",
+    "title": "Dürer Melancholia I",
+    "author": "Albrecht Dürer",
+    "date": "1514 date QS:P571,+1514-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Melancholia_I.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Metal, cloth and skin all shaded by fine curved lines"
+   },
+   {
+    "file": "images/art/engraving-2.jpg",
+    "kind": "real",
+    "title": "US $5 obverse",
+    "author": "Unknown",
+    "date": "",
+    "source": "https://commons.wikimedia.org/wiki/File:US_$5_series_2003A_obverse.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Hatched portrait, green ink, ornate border and engraved capitals"
+   }
+  ]
+ },
+ {
+  "id": "belle-epoque-poster",
+  "group": "art",
+  "family": "Historic print",
+  "name": "Belle Epoque lithograph poster",
+  "oneLine": "Paris street posters of the 1890s, drawn on stone with a few flat inks.",
+  "recognize": {
+   "color": "Black, mustard #E0B02E, red #D13B22 on tan paper",
+   "type": "Loose hand drawn capitals built into the picture",
+   "light": "Flat color, crayon grain and ink spatter",
+   "shape": "Cropped figures, big silhouettes, sweeping outlines"
+  },
+  "usedWell": "Events and personalities, as in Toulouse-Lautrec's posters.",
+  "gtm": "Rahul as a large black silhouette with a red scarf, holding a letter, title drawn above.",
+  "effort": {
+   "score": 3,
+   "why": "A good silhouette takes time"
+  },
+  "prompt": "performer in a wide hat and long red scarf holding a letter, huge flat black silhouette, mustard and orange background, loose hand drawn poster lettering, crayon grain and ink spatter, tan paper, cropped close",
+  "recipe": "Trace a photo in Figma into three shapes, fill #17130F, #D13B22 and #E0B02E, add grain, set the title in Chelsea Market.",
+  "watchOut": "Too many details lose the street poster punch.",
+  "related": [
+   "art-nouveau",
+   "wpa-poster"
+  ],
+  "links": [
+   {
+    "label": "Belle Époque, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Belle_%C3%89poque"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/belle-epoque-poster-1.jpg",
+    "kind": "real",
+    "title": "Henri de Toulouse-Lautrec - Divan Japonais - Google Art Project",
+    "author": "Henri de Toulouse-Lautrec",
+    "date": "1893 date QS:P571,+1893-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_Divan_Japonais_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Large black dress shape, cropped figures, yellow accents, drawn title"
+   },
+   {
+    "file": "images/art/belle-epoque-poster-2.jpg",
+    "kind": "real",
+    "title": "Lautrec ambassadeurs, aristide bruant (poster) 1892",
+    "author": "Toulouse-Lautrec, Henri de",
+    "date": "1892 date QS:P571,+1892-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lautrec_ambassadeurs,_aristide_bruant_(poster)_1892.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Black cape, red scarf, flat orange ground and hand lettering"
+   }
+  ]
+ },
+ {
+  "id": "illuminated-manuscript",
+  "group": "art",
+  "family": "Historic print",
+  "name": "Illuminated manuscript",
+  "oneLine": "Medieval hand made pages with painted scenes, borders and gold.",
+  "recognize": {
+   "color": "Lapis blue #1F47A8, gold #C9A03A, vellum #EFE2C4",
+   "type": "Blackletter or uncial with a large painted first letter",
+   "light": "Bright even color with shiny gold, little shadow",
+   "shape": "Framed scenes, dense borders, knots and vines"
+  },
+  "usedWell": "Calendars, stories and openings, as in the Très Riches Heures.",
+  "gtm": "A monk at a desk writing a cold email, with a giant gold first letter.",
+  "effort": {
+   "score": 4,
+   "why": "Borders and gold take patience"
+  },
+  "prompt": "monk at a writing desk composing a letter, medieval manuscript page, large gold initial letter, lapis blue sky, vine border, aged vellum, tiny flat figures, black gothic script, bright mineral colors",
+  "recipe": "In Canva use a #EFE2C4 page, a public domain border, a 400 px gold initial, and UnifrakturCook for the title only.",
+  "watchOut": "Long blackletter text is unreadable.",
+  "related": [
+   "scientific-plate",
+   "renaissance"
+  ],
+  "links": [
+   {
+    "label": "Illuminated manuscript, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Illuminated_manuscript"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/illuminated-manuscript-1.jpg",
+    "kind": "real",
+    "title": "Les Très Riches Heures du duc de Berry juin",
+    "author": "Limbourg brothers / Barthélemy d'Eyck / Jean Colombe",
+    "date": "between 1412 and 1416 date QS:P571,+1412",
+    "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Blue calendar arch with gold, castle and people cutting hay"
+   },
+   {
+    "file": "images/art/illuminated-manuscript-2.jpg",
+    "kind": "real",
+    "title": "KellsFol034rChiRhoMonogram",
+    "author": "Unknown",
+    "date": "",
+    "source": "https://commons.wikimedia.org/wiki/File:KellsFol034rChiRhoMonogram.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Giant decorated letters filled with knots and spirals"
+   }
+  ]
+ },
+ {
+  "id": "scientific-plate",
+  "group": "art",
+  "family": "Historic print",
+  "name": "Botanical and scientific plate",
+  "oneLine": "Teaching pictures from the 1700s to 1900s that show one specimen and its parts.",
+  "recognize": {
+   "color": "Natural greens and corals on white or cream #F6F0E0",
+   "type": "Small italic serif captions and figure numbers",
+   "light": "Soft even light, careful shading, no background",
+   "shape": "One main specimen with cut open details around it"
+  },
+  "usedWell": "Explaining parts, as in Köhler's medicinal plants.",
+  "gtm": "A \"lead\" drawn as a plant: root is the company, leaf is the signal, fruit is the reply.",
+  "effort": {
+   "score": 2,
+   "why": "Free plates can be relabelled quickly"
+  },
+  "prompt": "single flowering plant with roots, leaves and fruit, separate cut open details below, fine ink outline with soft watercolor tint, cream paper, small italic labels and figure numbers, plain background, vintage teaching plate",
+  "recipe": "In Figma place a public domain plant on #F6F0E0, add 2 px leader lines and EB Garamond Italic labels at 30 px.",
+  "watchOut": "Tiny labels vanish on a phone.",
+  "related": [
+   "patent-drawing",
+   "watercolor"
+  ],
+  "links": [
+   {
+    "label": "Botanical illustration, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Botanical_illustration"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/scientific-plate-1.jpg",
+    "kind": "real",
+    "title": "Coffea arabica - Köhler–s Medizinal-Pflanzen-189",
+    "author": "Franz Eugen Köhler",
+    "date": "between 1883 and 1914 date QS:P,+1500-00",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffea_arabica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-189.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Coffee branch in center, flower, seed and fruit details below"
+   },
+   {
+    "file": "images/art/scientific-plate-2.jpg",
+    "kind": "real",
+    "title": "Haeckel Discomedusae 8",
+    "author": "Original: Ernst Haeckel . Scan: Ragesoss . Cleanup: Ilmari Karonen .",
+    "date": "1904",
+    "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Jellyfish arranged on white with fine tentacles and clear color"
+   }
+  ]
+ },
+ {
+  "id": "patent-drawing",
+  "group": "art",
+  "family": "Historic print",
+  "name": "Patent drawing",
+  "oneLine": "Black line drawings that explain how an invention works.",
+  "recognize": {
+   "color": "Black on white or aged cream #F4EEDC",
+   "type": "Small figure numbers and signatures; pair with Old Standard TT",
+   "light": "Sparse parallel lines, no grey fill",
+   "shape": "Exact views, numbered parts, thin leader lines"
+  },
+  "usedWell": "Tools and systems, as in 1800s US patents.",
+  "gtm": "\"Figure 1: outreach machine\", with signal, check and email as numbered parts.",
+  "effort": {
+   "score": 2,
+   "why": "Simple shapes and labels do the work"
+  },
+  "prompt": "invention shown as a precise black ink patent drawing, front and side views, thin leader lines to numbered parts, sparse parallel shading, Figure 1 caption, inventor signature at the bottom, aged cream paper",
+  "recipe": "In Excalidraw or Figma use 3 px black lines on #F4EEDC, curved leader lines, and Old Standard TT numbers at 32 px.",
+  "watchOut": "Numbers without a key confuse people.",
+  "related": [
+   "engraving",
+   "scientific-plate"
+  ],
+  "links": [
+   {
+    "label": "Patent drawing, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Patent_drawing"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/patent-drawing-1.jpg",
+    "kind": "real",
+    "title": "Megaskop panoramic camera, 1845 drawing",
+    "author": "Frédéric Martens",
+    "date": "1845-06-11",
+    "source": "https://commons.wikimedia.org/wiki/File:1845_mechanical_drawing_of_the_Megaskop_Panoramic_Camera_by_Fr%C3%A9d%C3%A9ric_Martens.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "Thin ink lines on aged cream paper, letters marking the parts, patent office stamp and signature"
+   },
+   {
+    "file": "images/art/patent-drawing-2.jpg",
+    "kind": "real",
+    "title": "AndrewMuhlPatent01",
+    "author": "Matthew.muhl",
+    "date": "2016-02-06",
+    "source": "https://commons.wikimedia.org/wiki/File:AndrewMuhlPatent01.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Machine views in black line with leader marks and parallel shading"
+   }
+  ]
+ },
+ {
+  "id": "wpa-poster",
+  "group": "art",
+  "family": "Historic print",
+  "name": "WPA poster",
+  "oneLine": "US government art program posters of the 1930s and 1940s, mostly screen printed.",
+  "recognize": {
+   "color": "Three to five flat inks: blue #2464A8, brick #B6452C, cream #F2E6CC",
+   "type": "Geometric capitals; pair with League Gothic",
+   "light": "Flat color, hard edged shadow shapes",
+   "shape": "Simplified figures, diagonals, big clear blocks"
+  },
+  "usedWell": "Parks, health, work and events.",
+  "gtm": "A worker in flat blue carries a giant envelope, with one short title below.",
+  "effort": {
+   "score": 2,
+   "why": "Few shapes and few colors"
+  },
+  "prompt": "office worker carrying a giant envelope, 1930s screen printed public poster, four flat inks in blue, brick, cream and black, hard edged shadow shapes, strong diagonal, geometric capital lettering, slight paper texture",
+  "recipe": "In Figma build one figure from under 15 shapes, use the three hex colors plus black, and set League Gothic at 120 px.",
+  "watchOut": "Gradients turn it into a modern travel poster copy.",
+  "related": [
+   "belle-epoque-poster",
+   "suprematism"
+  ],
+  "links": [
+   {
+    "label": "Federal Art Project, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Federal_Art_Project"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/wpa-poster-1.jpg",
+    "kind": "real",
+    "title": "Exhibition of posters - Federal Art Project Works Progress Administration LCCN98518243",
+    "author": "Work Projects Administration Poster Collection",
+    "date": "between 1936 and 1941 date QS:P,+1950-00",
+    "source": "https://commons.wikimedia.org/wiki/File:Exhibition_of_posters_-_Federal_Art_Project_Works_Progress_Administration_LCCN98518243.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Flat blue striding figure, white lettering, hard shapes"
+   },
+   {
+    "file": "images/art/wpa-poster-2.jpg",
+    "kind": "real",
+    "title": "WPA Federal Art Project exhibition - mural studies LCCN98513156",
+    "author": "Work Projects Administration Poster Collection",
+    "date": "1936",
+    "source": "https://commons.wikimedia.org/wiki/File:WPA_Federal_Art_Project_exhibition_-_mural_studies_LCCN98513156.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Tall stacked letters, few inks and simple geometric layout"
+   }
+  ]
+ },
+ {
+  "id": "renaissance",
+  "group": "art",
+  "family": "Painting",
+  "name": "Renaissance",
+  "oneLine": "European painting of the 1400s and 1500s with balanced scenes and deep, measured space.",
+  "recognize": {
+   "color": "Earth red #8C3B2A, deep green #2F4A34, warm stone",
+   "type": "Roman capitals; pair with Cinzel",
+   "light": "Soft gradual shading, clear calm light",
+   "shape": "Symmetry, arches, perspective lines meeting at one point"
+  },
+  "usedWell": "Groups and big ideas, as in Raphael's School of Athens.",
+  "gtm": "A sales team arranged like philosophers under arches, debating one buying signal.",
+  "effort": {
+   "score": 4,
+   "why": "Group scenes are hard to stage"
+  },
+  "prompt": "sales team debating around a table under grand stone arches, balanced symmetrical composition, deep one point perspective, earth red and green robes, soft gradual shading, calm daylight, fine oil and fresco surface",
+  "recipe": "In Canva crop a public domain fresco wide, add one modern laptop with matched #8C3B2A tint, and set the title in Cinzel.",
+  "watchOut": "Meme style face swaps cheapen it.",
+  "related": [
+   "baroque-chiaroscuro",
+   "illuminated-manuscript"
+  ],
+  "links": [
+   {
+    "label": "Renaissance art, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Renaissance_art"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/renaissance-1.jpg",
+    "kind": "real",
+    "title": "\"The School of Athens\" by Raffaello Sanzio da Urbino",
+    "author": "Raphael",
+    "date": "1511 date QS:P571,+1511-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Central arches, perspective floor and balanced groups"
+   },
+   {
+    "file": "images/art/renaissance-2.jpg",
+    "kind": "real",
+    "title": "Van Eyck - Arnolfini Portrait",
+    "author": "Jan van Eyck",
+    "date": "1434",
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Still figures, rich green cloth, fine detail and soft room light"
+   }
+  ]
+ },
+ {
+  "id": "baroque-chiaroscuro",
+  "group": "art",
+  "family": "Painting",
+  "name": "Baroque chiaroscuro",
+  "oneLine": "Painting of the 1600s where strong light pulls people out of darkness.",
+  "recognize": {
+   "color": "Near black #14100C, amber #C98A3C, deep red",
+   "type": "Quiet old serif; pair with Cormorant Garamond",
+   "light": "One hard side light, most of the scene in shadow",
+   "shape": "Close groups, gestures, diagonal light"
+  },
+  "usedWell": "Decisions and tension, as in Caravaggio's Calling of Saint Matthew.",
+  "gtm": "Rahul at a dark desk, lit from one side as a buying signal arrives.",
+  "effort": {
+   "score": 3,
+   "why": "One lamp and a dark room can do it"
+  },
+  "prompt": "person at a desk looking up from a letter, single hard light from the upper left, face and hands glowing amber, background almost black, deep red cloth, dramatic gesture, dark oil painting surface",
+  "recipe": "Film beside one lamp with the room dark; in DaVinci Resolve lower shadows, warm highlights toward #C98A3C, add a soft vignette.",
+  "watchOut": "Crushed blacks can hide the face on a phone.",
+  "related": [
+   "renaissance",
+   "romantic-landscape"
+  ],
+  "links": [
+   {
+    "label": "Chiaroscuro, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chiaroscuro"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/baroque-chiaroscuro-1.jpg",
+    "kind": "real",
+    "title": "The Calling of Saint Matthew-Caravaggo (1599-1600)",
+    "author": "Caravaggio",
+    "date": "circa 1599-1600",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Calling_of_Saint_Matthew-Caravaggo_(1599-1600).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Slanting light picks out faces and hands in a dark room"
+   },
+   {
+    "file": "images/art/baroque-chiaroscuro-2.jpg",
+    "kind": "real",
+    "title": "Rembrandt - De Staalmeesters- het college van staalmeesters (waardijns) van het Amsterdamse lakenbereidersgilde - Google Art Project",
+    "author": "Rembrandt",
+    "date": "1662",
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Dark clothes, lit faces and white collars around a red table"
+   }
+  ]
+ },
+ {
+  "id": "romantic-landscape",
+  "group": "art",
+  "family": "Painting",
+  "name": "Romantic landscape",
+  "oneLine": "Late 1700s and 1800s painting where nature feels vast and people small.",
+  "recognize": {
+   "color": "Mist blue #9FB2C1, gold #D9A85B, dark rock",
+   "type": "Wide spaced serif; pair with Cormorant",
+   "light": "Glowing haze, sunset or storm light",
+   "shape": "Tiny figure, huge sky, far layers"
+  },
+  "usedWell": "Journeys and ambition, as in Friedrich's Wanderer.",
+  "gtm": "Rahul from behind on a ridge, looking over fog with company towers rising through it.",
+  "effort": {
+   "score": 2,
+   "why": "One figure and one wide photo work"
+  },
+  "prompt": "lone person seen from behind on a dark rocky ridge, vast sea of fog, distant peaks and towers, pale blue haze, golden light, tiny human against huge sky, smooth oil painting surface",
+  "recipe": "In Photopea cut out a back view, place it on a CC0 mountain photo, add fog at 40 percent, grade toward #9FB2C1 and #D9A85B.",
+  "watchOut": "It easily becomes a motivational poster.",
+  "related": [
+   "impressionism",
+   "baroque-chiaroscuro"
+  ],
+  "links": [
+   {
+    "label": "Romanticism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Romanticism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/romantic-landscape-1.jpg",
+    "kind": "real",
+    "title": "Caspar David Friedrich - Wanderer above the Sea of Fog",
+    "author": "Caspar David Friedrich",
+    "date": "1817",
+    "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Back view on a rock, fog and fading mountain layers"
+   },
+   {
+    "file": "images/art/romantic-landscape-2.jpg",
+    "kind": "real",
+    "title": "The Fighting Temeraire, JMW Turner, National Gallery",
+    "author": "J. M. W. Turner",
+    "date": "1839 date QS:P571,+1839-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Glowing sunset, wide water and a ship in haze"
+   }
+  ]
+ },
+ {
+  "id": "impressionism",
+  "group": "art",
+  "family": "Painting",
+  "name": "Impressionism",
+  "oneLine": "French painting from the 1870s that catches passing light with quick strokes.",
+  "recognize": {
+   "color": "Blue grey #7F97A8, soft violet, orange #E9793A",
+   "type": "Light serif, kept off the busy paint",
+   "light": "Changing daylight, colored shadows, haze",
+   "shape": "Loose short strokes, soft edges, open scenes"
+  },
+  "usedWell": "City life and weather, as in Monet's station scenes.",
+  "gtm": "A morning train station where one commuter in focus is labelled \"new sales lead\".",
+  "effort": {
+   "score": 3,
+   "why": "Filters are quick, good ones need cleanup"
+  },
+  "prompt": "busy train station in morning steam, quick loose brush strokes, soft broken edges, blue and violet shadows, small orange light accents, hazy daylight, everyday crowd, visible oil paint, no black outlines",
+  "recipe": "In Krita paint over a photo with a 40 px bristle brush, no outlines, using #7F97A8 and #E9793A.",
+  "watchOut": "A one click oil filter looks like wallpaper.",
+  "related": [
+   "pointillism",
+   "post-impressionism"
+  ],
+  "links": [
+   {
+    "label": "Impressionism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Impressionism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/impressionism-1.jpg",
+    "kind": "real",
+    "title": "Monet - Impression, Sunrise",
+    "author": "Claude Monet",
+    "date": "1872 date QS:P571,+1872-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Loose harbor strokes, haze and one orange sun"
+   },
+   {
+    "file": "images/art/impressionism-2.jpg",
+    "kind": "real",
+    "title": "La Gare Saint-Lazare - Claude Monet",
+    "author": "Claude Monet",
+    "date": "1877 date QS:P571,+1877-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Gare_Saint-Lazare_-_Claude_Monet.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Steam, broken blue strokes and station light"
+   }
+  ]
+ },
+ {
+  "id": "pointillism",
+  "group": "art",
+  "family": "Painting",
+  "name": "Pointillism",
+  "oneLine": "1880s painting built from separate dots of pure color.",
+  "recognize": {
+   "color": "Paired blue and orange, violet and yellow",
+   "type": "Rounded simple sans; pair with Nunito",
+   "light": "Shimmering light mixed by the eye",
+   "shape": "Small even dots, still figures, clear outlines"
+  },
+  "usedWell": "Many small parts making one picture, as in Seurat's Grande Jatte.",
+  "gtm": "Hundreds of dots labelled \"signals\" zoom out to form one buyer.",
+  "effort": {
+   "score": 2,
+   "why": "Code can make the dots"
+  },
+  "prompt": "crowd in a sunny city park built entirely from small separate dots of pure color, orange beside blue, yellow beside violet, still simplified figures, shimmering light, no outlines, dots clearly visible",
+  "recipe": "In HTML canvas sample a photo every 10 px, draw 8 px circles, and shift every third dot toward its opposite color.",
+  "watchOut": "Dots too small disappear when compressed.",
+  "related": [
+   "impressionism",
+   "fauvism"
+  ],
+  "links": [
+   {
+    "label": "Pointillism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pointillism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/pointillism-1.jpg",
+    "kind": "real",
+    "title": "A Sunday on La Grande Jatte, Georges Seurat, 1884",
+    "author": "Georges Seurat",
+    "date": "between 1884 and 1886 date QS:P571,+1884",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Tiny dots, still park figures and bright lawn"
+   },
+   {
+    "file": "images/art/pointillism-2.jpg",
+    "kind": "real",
+    "title": "Paul Signac - The Port of Saint-Tropez - Google Art Project",
+    "author": "Paul Signac",
+    "date": "(1901 - 1902)",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Signac_-_The_Port_of_Saint-Tropez_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Large color dabs, pink sky and blue harbor"
+   }
+  ]
+ },
+ {
+  "id": "post-impressionism",
+  "group": "art",
+  "family": "Painting",
+  "name": "Post-Impressionism",
+  "oneLine": "Painting of about 1886 to 1905 with stronger form, pattern and feeling than Impressionism.",
+  "recognize": {
+   "color": "Cobalt #2450A4, yellow #F2C230, ochre",
+   "type": "Hand painted letters; pair with Caveat Brush",
+   "light": "Light shown as pattern, thick paint",
+   "shape": "Swirls, solid blocks, visible directed strokes"
+  },
+  "usedWell": "Mood and ordinary people, as in Van Gogh and Cézanne.",
+  "gtm": "A small home office glowing yellow under a swirling blue night sky.",
+  "effort": {
+   "score": 3,
+   "why": "Texture and swirls need hand work"
+  },
+  "prompt": "small office window glowing yellow at night, swirling cobalt sky, thick directed brush strokes, bold dark contours, curling lines around lights, textured oil paint, simplified buildings, strong blue and yellow contrast",
+  "recipe": "In Krita use thick bristle strokes that follow each shape, #2450A4 against #F2C230, and 6 px dark contours.",
+  "watchOut": "Starry Night copies are everywhere.",
+  "related": [
+   "impressionism",
+   "expressionism"
+  ],
+  "links": [
+   {
+    "label": "Post-Impressionism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Post-Impressionism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/post-impressionism-1.jpg",
+    "kind": "real",
+    "title": "Van Gogh - Starry Night - Google Art Project",
+    "author": "Vincent van Gogh",
+    "date": "1889 date QS:P571,+1889-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Swirling thick strokes, yellow stars and blue night"
+   },
+   {
+    "file": "images/art/post-impressionism-2.jpg",
+    "kind": "real",
+    "title": "Les Joueurs de cartes, par Paul Cézanne",
+    "author": "Paul Cézanne",
+    "date": "1890",
+    "source": "https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Two men built from solid color blocks at a card table"
+   }
+  ]
+ },
+ {
+  "id": "art-nouveau",
+  "group": "art",
+  "family": "Painting",
+  "name": "Art Nouveau",
+  "oneLine": "Decorative style of about 1890 to 1910 with flowing plant lines.",
+  "recognize": {
+   "color": "Sage #8FA37E, dusty rose, gold #C9A24B",
+   "type": "Curved ornamental letters; pair with Limelight",
+   "light": "Flat soft tints, little shadow",
+   "shape": "Long curves, halo circles, flower borders"
+  },
+  "usedWell": "Packaging and posters, as in Mucha's advertisements.",
+  "gtm": "A founder in a round floral frame holding a phone, title in a curved panel.",
+  "effort": {
+   "score": 4,
+   "why": "Ornament and line quality take skill"
+  },
+  "prompt": "person holding a phone inside a circular floral halo, long flowing hair, elegant varied outline, flat sage, rose and gold tints, plant border, curved ornamental lettering panel, vintage lithograph paper",
+  "recipe": "In Figma place a portrait in a circle, trace with a 5 px outer line and 2 px inner lines, add public domain borders.",
+  "watchOut": "Clip art flourishes look like a wedding card.",
+  "related": [
+   "belle-epoque-poster",
+   "ukiyo-e"
+  ],
+  "links": [
+   {
+    "label": "Art Nouveau, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Art_Nouveau"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/art-nouveau-1.jpg",
+    "kind": "real",
+    "title": "Alfons Mucha - F. Champenois Imprimeur-Éditeur",
+    "author": "Alphonse Mucha",
+    "date": "1897",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_F._Champenois_Imprimeur-%C3%89diteur.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Round halo, flowers, strong outer line and pastel tint"
+   },
+   {
+    "file": "images/art/art-nouveau-2.jpg",
+    "kind": "real",
+    "title": "Alfons Mucha - 1896 - Biscuits Lefèvre-Utile",
+    "author": "Alphonse Mucha",
+    "date": "1896",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1896_-_Biscuits_Lef%C3%A8vre-Utile.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Curling hair, ornate frame and drawn product name"
+   }
+  ]
+ },
+ {
+  "id": "fauvism",
+  "group": "art",
+  "family": "Painting",
+  "name": "Fauvism",
+  "oneLine": "French painting of about 1905 to 1908 with wild, unnatural color.",
+  "recognize": {
+   "color": "Red #E2412E, cobalt #2350B5, green, raw yellow",
+   "type": "Rough brush capitals; pair with Rubik",
+   "light": "Color replaces shadow",
+   "shape": "Loose patches, bare canvas, simple shapes"
+  },
+  "usedWell": "Cities and boats, as in Derain's London pictures.",
+  "gtm": "A city bridge with a red river and one yellow office marked \"signal\".",
+  "effort": {
+   "score": 2,
+   "why": "Loose shapes forgive mistakes"
+  },
+  "prompt": "city bridge over a river, wild unnatural colors, red water, green sky, cobalt bridge, raw yellow light, loose separate brush dabs, bare canvas showing between strokes, simple shapes, joyful energy",
+  "recipe": "In Krita sketch a city photo in large shapes, then replace real colors with #E2412E, #2350B5, #2F9E62 and #F4C62B.",
+  "watchOut": "All colors at equal size gives noise.",
+  "related": [
+   "expressionism",
+   "pointillism"
+  ],
+  "links": [
+   {
+    "label": "Fauvism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fauvism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/fauvism-1.jpg",
+    "kind": "real",
+    "title": "Derain CharingCrossBridge",
+    "author": "w:André Derain",
+    "date": "1906 date QS:P571,+1906-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Derain_CharingCrossBridge.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Unreal reds and blues, yellow water dabs and bridge"
+   },
+   {
+    "file": "images/art/fauvism-2.jpg",
+    "kind": "real",
+    "title": "André Derain, 1905, Le séchage des voiles (The Drying Sails), oil on canvas, 82 x 101 cm, Pushkin Museum, Moscow. Exhibited at the 1905 Salon d'Automne",
+    "author": "w:André Derain",
+    "date": "1905",
+    "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Derain,_1905,_Le_s%C3%A9chage_des_voiles_(The_Drying_Sails),_oil_on_canvas,_82_x_101_cm,_Pushkin_Museum,_Moscow._Exhibited_at_the_1905_Salon_d%27Automne.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Pure color strokes, white gaps and simplified sails"
+   }
+  ]
+ },
+ {
+  "id": "expressionism",
+  "group": "art",
+  "family": "Painting",
+  "name": "Expressionism",
+  "oneLine": "Early 1900s art that bends form and color to show feeling.",
+  "recognize": {
+   "color": "Acid yellow #D9C62E, black, sick green, blood orange",
+   "type": "Jagged hand cut capitals; pair with Rubik Dirt",
+   "light": "Harsh contrast, no natural light",
+   "shape": "Tilted streets, sharp angles, warped figures"
+  },
+  "usedWell": "Stress and city speed, as in Munch and Kirchner.",
+  "gtm": "A worker in a tilted yellow street, surrounded by leaning inbox towers.",
+  "effort": {
+   "score": 3,
+   "why": "Distortion must look deliberate"
+  },
+  "prompt": "anxious office worker in a tilted city street, leaning buildings, jagged black contours, acid yellow and dark green, warped perspective, rough fast brush marks, harsh contrast, tense emotional mood",
+  "recipe": "In Figma skew buildings 8 to 20 degrees, add rough 8 px black outlines, and use #D9C62E with #1F4A3D.",
+  "watchOut": "It can feel gloomy when the post is helpful.",
+  "related": [
+   "fauvism",
+   "cubism"
+  ],
+  "links": [
+   {
+    "label": "Expressionism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Expressionism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/expressionism-1.jpg",
+    "kind": "real",
+    "title": "Ernst Ludwig Kirchner - Nollendorfplatz",
+    "author": "Ernst Ludwig Kirchner",
+    "date": "1912 date QS:P571,+1912-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Nollendorfplatz.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Tilted yellow square, black contours and crossing trams"
+   },
+   {
+    "file": "images/art/expressionism-2.jpg",
+    "kind": "real",
+    "title": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway",
+    "author": "Edvard Munch",
+    "date": "1893",
+    "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Wavy red sky, warped figure and steep bridge"
+   }
+  ]
+ },
+ {
+  "id": "cubism",
+  "group": "art",
+  "family": "Painting",
+  "name": "Cubism",
+  "oneLine": "Early 1900s art that breaks a subject into planes seen from several sides.",
+  "recognize": {
+   "color": "Grey blue #7F93A3, brown, or flat bright planes",
+   "type": "Cut newspaper letters; pair with Josefin Sans",
+   "light": "Each plane has its own shading",
+   "shape": "Facets, overlaps, split faces"
+  },
+  "usedWell": "Many views of one thing, as in Gris's portrait of Picasso.",
+  "gtm": "One buyer's face split into role, company, timing and need.",
+  "effort": {
+   "score": 3,
+   "why": "Planes need planning to stay readable"
+  },
+  "prompt": "portrait of a buyer broken into angular overlapping planes, several viewpoints at once, cool grey blue and brown, shaded facets, sharp diagonal grid, simplified hands, fragments of newspaper lettering, oil surface",
+  "recipe": "In Figma cut a portrait along six diagonal lines, shift pieces 10 to 30 px, and shade each from #7F93A3 to white.",
+  "watchOut": "Too many pieces lose the face.",
+  "related": [
+   "suprematism",
+   "expressionism"
+  ],
+  "links": [
+   {
+    "label": "Cubism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cubism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/cubism-1.jpg",
+    "kind": "real",
+    "title": "Juan Gris - Portrait of Pablo Picasso - Google Art Project",
+    "author": "Juan Gris",
+    "date": "1912",
+    "source": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Diagonal facets, cool greys and a split face"
+   },
+   {
+    "file": "images/art/cubism-2.jpg",
+    "kind": "real",
+    "title": "Albert Gleizes, 1920, Femme au gant noir (Woman with Black Glove), oil on canvas, 126 x 100 cm. Private collection",
+    "author": "Albert Gleizes",
+    "date": "1920 date QS:P571,+1920-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1920,_Femme_au_gant_noir_(Woman_with_Black_Glove),_oil_on_canvas,_126_x_100_cm._Private_collection.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Flat bright planes, simplified profile and overlapping curves"
+   }
+  ]
+ },
+ {
+  "id": "suprematism",
+  "group": "art",
+  "family": "Painting",
+  "name": "Suprematism",
+  "oneLine": "Russian abstract art from 1915 using plain shapes on a pale ground.",
+  "recognize": {
+   "color": "Off white #F1EEE6, black, red #C9301C, blue, yellow",
+   "type": "Bold plain sans; pair with Archivo Black",
+   "light": "Completely flat, no shadow",
+   "shape": "Tilted bars and squares floating in empty space"
+  },
+  "usedWell": "Ideas and movement without objects, as in Malevich.",
+  "gtm": "A red square \"signal\" pushes black bars toward a small yellow \"email\".",
+  "effort": {
+   "score": 1,
+   "why": "A few shapes make a template"
+  },
+  "prompt": "abstract composition of tilted rectangles and thin bars, red, black, cobalt and yellow on off white, one large dominant block, small shapes drifting diagonally, completely flat paint, wide empty space, no objects",
+  "recipe": "In Figma rotate one large block 30 degrees, align smaller bars to it, and use at most four colors on #F1EEE6.",
+  "watchOut": "Random scattering looks like a slide background.",
+  "related": [
+   "cubism",
+   "wpa-poster"
+  ],
+  "links": [
+   {
+    "label": "Suprematism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Suprematism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/suprematism-1.jpg",
+    "kind": "real",
+    "title": "Suprematist Composition - Kazimir Malevich",
+    "author": "Kazimir Malevich",
+    "date": "1916",
+    "source": "https://commons.wikimedia.org/wiki/File:Suprematist_Composition_-_Kazimir_Malevich.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Tilted blue square and bars on white"
+   },
+   {
+    "file": "images/art/suprematism-2.jpg",
+    "kind": "real",
+    "title": "Supremus 55 (Malevich, 1916)",
+    "author": "Kazimir Malevich",
+    "date": "1916 date QS:P571,+1916-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Supremus_55_(Malevich,_1916).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Brown diagonal block with small bars and pale circle"
+   }
+  ]
+ },
+ {
+  "id": "surrealism",
+  "group": "art",
+  "family": "Painting",
+  "name": "Surrealism",
+  "oneLine": "Art movement from 1924 that paints dreams and impossible scenes with calm realism.",
+  "recognize": {
+   "color": "Dusk green, ochre #C58B3B, pale sky",
+   "type": "Plain serif, small and calm; pair with Libre Baskerville",
+   "light": "Long hard shadows, clear dream light",
+   "shape": "Empty deep space, wrong scale, strange pairings"
+  },
+  "usedWell": "Strange ideas shown plainly, as in Magritte and Tanguy.",
+  "gtm": "A giant ringing phone stands alone in a desert as a tiny salesperson walks toward it.",
+  "effort": {
+   "score": 2,
+   "why": "One wrong object in a clean photo works"
+  },
+  "prompt": "giant ringing telephone alone in an empty desert plaza, tiny person walking toward it, calm realistic painting, long hard shadows, pale green dusk sky, deep empty space, dreamlike wrong scale",
+  "recipe": "In Photopea place one CC0 object at ten times normal size in an empty landscape and add a long shadow at one angle.",
+  "watchOut": "Many odd objects at once look random.",
+  "related": [
+   "romantic-landscape",
+   "cubism"
+  ],
+  "links": [
+   {
+    "label": "Tate: Surrealism",
+    "url": "https://www.tate.org.uk/art/art-terms/s/surrealism"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/surrealism-made.jpg",
+    "kind": "made",
+    "title": "The letter with a door",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/surrealism.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A letter as big as a house with an open door, tiny visitor, long shadow, empty desert"
+   },
+   {
+    "file": "images/art/surrealism-2.jpg",
+    "kind": "real",
+    "title": "To Edgar Poe (The Eye, Like a Strange Balloon, Mounts toward Infinity) (A Edgar Poe (L'oeil, comme un ballon bizarre se dirige vers l'infini)) LACMA AC1997.14.1.1",
+    "author": "Odilon Redon (France, Bordeaux, 1840-1916)",
+    "date": "1882 date QS:P571,+1882-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:To_Edgar_Poe_(The_Eye,_Like_a_Strange_Balloon,_Mounts_toward_Infinity)_(A_Edgar_Poe_(L%27oeil,_comme_un_ballon_bizarre_se_dirige_vers_l%27infini))_LACMA_AC1997.14.1.1.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "An eye drawn as a hot air balloon over an empty sea; an 1882 print, before the movement, with the same dream logic"
+   }
+  ]
+ },
+ {
+  "id": "watercolor",
+  "group": "art",
+  "family": "Painting",
+  "name": "Watercolor",
+  "oneLine": "Transparent paint in water on paper, used across many eras.",
+  "recognize": {
+   "color": "Thin blues and earths with white paper showing",
+   "type": "Light handwriting or serif; pair with Cormorant Italic",
+   "light": "Light comes from bare paper",
+   "shape": "Soft bleeds, layered washes, crisp dry edges"
+  },
+  "usedWell": "Places and gentle stories, as in Winslow Homer's boats.",
+  "gtm": "A small painted street of offices with one lit window and a handwritten note.",
+  "effort": {
+   "score": 3,
+   "why": "Real paint is quick, control takes practice"
+  },
+  "prompt": "small boat on calm water, transparent watercolor washes, soft bleeding edges, white paper left for highlights, layered blues and browns, few crisp dark strokes, visible paper grain, loose edges",
+  "recipe": "In Krita use a wet watercolor brush at 40 percent, build light to dark in three layers, and leave 20 percent paper bare.",
+  "watchOut": "Generic splash backgrounds look like stationery.",
+  "related": [
+   "pencil-charcoal",
+   "scientific-plate"
+  ],
+  "links": [
+   {
+    "label": "Watercolor painting, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Watercolor_painting"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/watercolor-1.jpg",
+    "kind": "real",
+    "title": "The Blue Boat 1892 Winslow Homer",
+    "author": "Winslow Homer",
+    "date": "1892 date QS:P571,+1892-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Boat_1892_Winslow_Homer.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Blue washes, soft clouds and bare paper light"
+   },
+   {
+    "file": "images/art/watercolor-2.jpg",
+    "kind": "real",
+    "title": "Winslow Homer - Boys in a Dory",
+    "author": "Winslow Homer",
+    "date": "1873 date QS:P571,+1873-00-00T00:00:00Z/",
+    "source": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Boys_in_a_Dory.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Thin washes, water reflections and crisp dark accents"
+   }
+  ]
+ },
+ {
+  "id": "pencil-charcoal",
+  "group": "art",
+  "family": "Painting",
+  "name": "Pencil and charcoal",
+  "oneLine": "Drawing with graphite, chalk or charcoal, from quick sketch to full shading.",
+  "recognize": {
+   "color": "Black to grey on warm paper #EFE8DA",
+   "type": "Handwriting; pair with Kalam",
+   "light": "Smudged tone, paper grain in the light parts",
+   "shape": "Loose searching lines, soft edges"
+  },
+  "usedWell": "Sketches, storyboards and portraits.",
+  "gtm": "A rough drawing of a person reading a job post, with one line circled in red.",
+  "effort": {
+   "score": 2,
+   "why": "A phone photo of a sketch is enough"
+  },
+  "prompt": "person reading a job post at a desk, charcoal and pencil drawing, soft smudged shadows, visible paper grain, loose searching lines, dark accents around the head, warm off white paper, one red pencil circle",
+  "recipe": "Draw with a soft 4B pencil, photograph by a window, raise contrast in Photopea, multiply over #EFE8DA.",
+  "watchOut": "Fake sketch filters outline every edge equally.",
+  "related": [
+   "watercolor",
+   "engraving"
+  ],
+  "links": [
+   {
+    "label": "Charcoal (art), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Charcoal_(art)"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/pencil-charcoal-1.jpg",
+    "kind": "real",
+    "title": "Seurat - Casseur de pierres, REC 164, Recto",
+    "author": "Georges Seurat",
+    "date": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Seurat_-_Casseur_de_pierres,_REC_164,_Recto.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "A bending worker built from smudged black tone and visible paper grain"
+   },
+   {
+    "file": "images/art/pencil-charcoal-2.jpg",
+    "kind": "real",
+    "title": "Georges seurat en marche022300)",
+    "author": "Georges Seurat",
+    "date": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Georges_seurat_en_marche022300).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "A walking man in soft dark tone with no hard outline"
+   }
+  ]
+ }
+]

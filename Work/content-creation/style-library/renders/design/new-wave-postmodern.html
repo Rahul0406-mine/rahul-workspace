@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;900&display=block" rel="stylesheet">
+<style>*{margin:0}body{width:1080px;height:1350px;background:#F3EFE6;position:relative;overflow:hidden;font-family:Inter;color:#111}
+span,i,p{position:absolute;white-space:nowrap;line-height:1}canvas{position:absolute;left:0;top:0}i{display:block}.rev{background:#111;color:#F3EFE6;padding:10px 18px}</style>
+<canvas id=c width=1080 height=1350></canvas>
+<span style="font-weight:900;font-size:232px;left:48px;top:62px;letter-spacing:-12px">Find</span>
+<span style="font-weight:300;font-size:84px;left:560px;top:176px;letter-spacing:34px">the</span>
+<span style="font-weight:300;font-size:128px;left:196px;top:330px;letter-spacing:30px">b<b style="font-weight:900">uy</b>ing</span>
+<span style="left:0;top:0;transform:translate(130px,735px) rotate(-14deg);transform-origin:0 0;font-weight:900;font-size:250px;letter-spacing:-10px;color:#111">sign<b style="font-weight:300;letter-spacing:4px">al</b></span>
+<span class=rev style="left:540px;top:842px;font-size:44px;font-weight:500;letter-spacing:9px">before you</span>
+<span class=rev style="left:604px;top:906px;font-size:44px;font-weight:500;letter-spacing:9px;background:#E8432E">write the</span>
+<span class=rev style="left:668px;top:970px;font-size:44px;font-weight:900;letter-spacing:9px">email</span>
+<p style="left:48px;top:1078px;font-size:31px;line-height:38px;font-weight:500"><b style="font-weight:900;letter-spacing:12px;font-size:36px">Watch</b><br>a company posts<br>its first sales job</p>
+<p style="left:384px;top:1124px;font-size:31px;line-height:38px;font-weight:500"><b style="font-weight:900;letter-spacing:12px;font-size:36px">Check</b><br>is it a company<br>you can help?</p>
+<p style="left:720px;top:1170px;font-size:31px;line-height:38px;font-weight:500"><b style="font-weight:900;letter-spacing:12px;font-size:36px">Write</b><br>one email about<br>that one change</p>
+<span style="font-size:30px;font-weight:500;letter-spacing:8px;left:48px;top:1278px">Rahul on GTM</span>
+<script>
+const x=c.getContext('2d');
+function dots(X,Y,W,H,col,f,st=11,ang=.4){x.save();x.beginPath();x.rect(X,Y,W,H);x.clip();x.fillStyle=col;const R=Math.hypot(W,H);x.translate(X+W/2,Y+H/2);x.rotate(ang);for(let a=-R/2;a<R/2;a+=st)for(let b=-R/2;b<R/2;b+=st){const u=a*Math.cos(ang)-b*Math.sin(ang)+W/2,v=a*Math.sin(ang)+b*Math.cos(ang)+H/2;const r=f(u/W,v/H)*st*.72;if(r>.5){x.beginPath();x.arc(a,b,r,0,7);x.fill()}}x.restore()}
+// open grid
+x.strokeStyle='#111';x.lineWidth=1.5;for(let i=0;i<=6;i++){x.globalAlpha=.28;x.beginPath();x.moveTo(48+i*164,0);x.lineTo(48+i*164,1350);x.stroke()}x.globalAlpha=1;
+// tilted colour planes
+x.fillStyle='#F6B8C6';x.beginPath();x.moveTo(0,560);x.lineTo(1080,290);x.lineTo(1080,640);x.lineTo(0,910);x.fill();
+x.fillStyle='#8CCFC6';x.fillRect(704,0,376,300);
+dots(704,0,376,430,'#111',(u,v)=>Math.max(0,.75-v*.95),12);
+dots(0,470,520,420,'#E8432E',(u,v)=>Math.max(0,.7-Math.hypot(u-.15,v-.5)*1.1),13,.2);
+dots(740,560,340,280,'#1D3FBB',(u,v)=>.1+u*.6,11,.8);
+// stair steps, the mark of the style
+x.fillStyle='#111';for(let i=0;i<7;i++)x.fillRect(0,300+i*34,(7-i)*24,34.5);
+x.fillStyle='#F2C230';for(let i=0;i<6;i++)x.fillRect(1080-(i+1)*52,1010+i*26-10,(i+1)*52,26.5);
+x.fillStyle='#111';x.fillRect(48,1052,300,8);x.fillRect(384,1098,300,8);x.fillRect(720,1144,312,8);
+x.fillRect(560,276,330,16);
+x.save();x.translate(0,968);x.rotate(-14*Math.PI/180);x.fillRect(-60,0,600,5);for(let i=0;i<24;i++)x.fillRect(i*22,12,11,16);x.restore();
+</script>

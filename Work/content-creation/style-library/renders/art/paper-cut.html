@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#0F2C4C}svg{display:block}text{font-family:Fredoka}</style><svg id="s" width="1080" height="1350" viewBox="0 0 1080 1350"></svg>
+<script>
+let sd=11;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;let h=`<defs><filter id="p" x="-10%" y="-10%" width="120%" height="125%"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" result="t"/><feDiffuseLighting in="t" surfaceScale=".9" lighting-color="#fff" result="l"><feDistantLight azimuth="235" elevation="62"/></feDiffuseLighting><feComposite in="l" in2="SourceGraphic" operator="in" result="l2"/><feBlend in="SourceGraphic" in2="l2" mode="multiply" result="b"/><feDropShadow in="b" dx="7" dy="14" stdDeviation="11" flood-color="#03101f" flood-opacity=".55"/></filter></defs>`;
+// frames: rect with wavy hole, back to front
+function hole(r,col,cx=540,cy=760,w=.13){const n=11,p=[];const o=rnd()*6;for(let i=0;i<n;i++){const a=i/n*Math.PI*2,R=r*(1+w*Math.sin(a*3+o)*.7+w*(rnd()-.5));p.push([cx+R*Math.cos(a),cy+R*Math.sin(a)*1.12])}
+let d='';for(let i=0;i<n;i++){const a=p[i],b=p[(i+1)%n],m=[(a[0]+b[0])/2,(a[1]+b[1])/2];d+=i?`Q${a} ${m}`:`M${[(p[n-1][0]+a[0])/2,(p[n-1][1]+a[1])/2]}Q${a} ${m}`}
+return `<path filter="url(#p)" fill-rule="evenodd" fill="${col}" d="M-40-40H1120V1390H-40Z${d}Z"/>`}
+h+=`<rect width="1080" height="1350" fill="#FFE8B0"/><circle filter="url(#p)" cx="620" cy="640" r="120" fill="#FF8A4C"/>`;
+h+=`<g filter="url(#p)" fill="#F7B267"><path d="M200 1100V700h90v-60h70v60h60v400z"/><path d="M640 1100V760h70v-50h110v390z"/></g>`;
+h+=`<g filter="url(#p)" fill="#E8604C"><path d="M300 1150V640h170v510zM480 1150V820h130v330zM620 1150V880h200v270z"/></g><g fill="#FFE8B0">`;for(let r=0;r<6;r++)for(let k=0;k<3;k++)h+=`<rect x="${324+k*46}" y="${668+r*56}" width="30" height="36" rx="3"/>`;h+='</g>';
+h+=`<g filter="url(#p)"><rect x="350" y="548" width="250" height="86" rx="10" fill="#FFF8EA"/></g><text x="475" y="607" text-anchor="middle" font-size="42" font-weight="700" fill="#C23B4B">HIRING</text>`;
+h+=hole(400,'#2FA4A0')+hole(440,'#1F7F8C')+hole(490,'#1B5F7A');
+// leaves
+function leaf(x,y,s,r,c){return `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><g filter="url(#p)"><path d="M0 0C-60-60-60-170 0-250C60-170 60-60 0 0Z" fill="${c}"/></g><path d="M0-14V-222M0-60l-28-30M0-60l28-30M0-110l-28-30M0-110l28-30M0-160l-20-22M0-160l20-22" stroke="#0003" stroke-width="4" fill="none"/></g>`}
+h+=leaf(120,1230,1.2,24,'#5CC08B')+leaf(60,1130,1.1,55,'#3E9E77')+leaf(960,1230,1.2,-28,'#5CC08B')+leaf(1040,1100,1.1,-58,'#3E9E77');
+h+=hole(560,'#16476A')+hole(630,'#123657');
+// envelope in front
+h+=`<g transform="translate(560 1010) rotate(-7)"><g filter="url(#p)"><rect x="-190" y="-125" width="380" height="250" rx="12" fill="#FFF8EA"/></g><g filter="url(#p)"><path d="M-190 125L-20-10h40L190 125z" fill="#FBE9CF"/></g><g filter="url(#p)"><path d="M-190-118q0-7 8-7h364q8 0 8 7L16 24q-16 12-32 0z" fill="#FFD3C2"/></g><g filter="url(#p)"><circle cy="22" r="38" fill="#C23B4B"/></g></g>`;
+h+=`<text x="540" y="128" text-anchor="middle" font-size="76" font-weight="700" fill="#FFF8EA"><tspan x="540">Find the buying signal</tspan><tspan x="540" dy="78" font-size="58" fill="#FFD3A0">before you write the email</tspan></text><text x="540" y="1306" text-anchor="middle" font-size="34" font-weight="600" fill="#FFF8EA">Rahul on GTM</text>`;
+s.innerHTML=h;
+</script>

@@ -1,0 +1,475 @@
+[
+ {
+  "id": "word-by-word-captions",
+  "group": "video",
+  "family": "Edits and layouts",
+  "name": "Bold word by word captions",
+  "oneLine": "A person talks to camera while each spoken word pops up large, the common short video look.",
+  "recognize": {
+   "color": "Natural footage, white words, active word yellow #FFE500.",
+   "type": "Montserrat 900 capitals, black outline.",
+   "light": "Soft key light on the face.",
+   "shape": "One to three words low on screen, a pop per word, punch-in cuts each phrase."
+  },
+  "sound": "Clear close voice, quiet beat.",
+  "usedWell": "Alex Hormozi's short clips made this caption style widely copied. Submagic sells ready templates for it.",
+  "gtm": "You tell the camera about one email that got ignored and why. The caption turns yellow on the single word that was wrong with it.",
+  "effort": {
+   "score": 1,
+   "why": "Auto captions do most of it."
+  },
+  "prompt": "Person in a gray hoodie talking to camera against a dark background, medium close-up, huge white capital captions with thick black outline, one or two words at a time, spoken word bright yellow, wide gaps between words, quick punch-in cuts, soft side light.",
+  "recipe": "Film 1080 x 1920 with your eyes in the top third. In CapCut run auto captions, one to three words at a time, Montserrat Black about 110 px, white with a 10 px black outline, active word #FFE500. Pop each word from 80 to 100% over 3 frames. Zoom 100 to 130% on phrase cuts.",
+  "watchOut": "Captions over the mouth, or every word shouting.",
+  "related": [
+   "podcast-two-camera"
+  ],
+  "links": [
+   {
+    "label": "Submagic",
+    "url": "https://www.submagic.co"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/word-by-word-captions-made.mp4",
+    "kind": "made",
+    "title": "Bold word by word captions clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/word-by-word-captions.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A simulation from a still photo: outlined words pop in, the active word is yellow and the frame punches in.",
+    "uses": [
+     {
+      "file": "images/video/word-by-word-captions-1.jpg",
+      "title": "Bearded man in hoodie (Unsplash)",
+      "author": "Ryan Holloway hollowaykryan",
+      "date": "2017-05-18",
+      "source": "https://commons.wikimedia.org/wiki/File:Bearded_man_in_hoodie_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photos: Bearded man in hoodie (Unsplash), Ryan Holloway hollowaykryan, CC0"
+   }
+  ]
+ },
+ {
+  "id": "podcast-two-camera",
+  "group": "video",
+  "family": "Edits and layouts",
+  "name": "Podcast two-camera cut",
+  "oneLine": "A talk filmed from two angles, cut to whoever speaks.",
+  "recognize": {
+   "color": "Dark set, orange #FF9A4D and blue #4DB8FF lamps.",
+   "type": "Small sans name tag.",
+   "light": "Soft key, colored lamp behind.",
+   "shape": "Hard cuts between close-ups, a silent reaction shot, then a wide."
+  },
+  "sound": "Close dry voices, no music under talk.",
+  "usedWell": "The Diary of a CEO and the Lex Fridman Podcast.",
+  "gtm": "You ask a sales lead which event makes them contact a company the same day. Cut to their face thinking, then to the answer with a name tag.",
+  "effort": {
+   "score": 3,
+   "why": "Needs a guest, two phones and sync."
+  },
+  "prompt": "Two people recording a podcast, separate close camera angles, large steel microphone in front of each, warm light on the host, dark background for the guest, quick cuts between speakers, short split screen with both, simple orange name bar at lower left.",
+  "recipe": "Two phones at 4K and 24 fps, one per person, each 1.5 m away at eye height, plus one close microphone each. Clap once to sync. In DaVinci Resolve make a multicam clip and cut 3 to 6 frames after a new speaker starts. Hold shots 4 seconds or more and add a silent reaction every 20 seconds.",
+  "watchOut": "Cutting on every sentence.",
+  "related": [
+   "word-by-word-captions"
+  ],
+  "links": [
+   {
+    "label": "Riverside",
+    "url": "https://riverside.com"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/podcast-two-camera-made.mp4",
+    "kind": "made",
+    "title": "Podcast two-camera cut clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/podcast-two-camera.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A simulation from still photos: cuts between two people, a split screen, a cut out microphone and a name bar.",
+    "uses": [
+     {
+      "file": "images/video/podcast-two-camera-1.jpg",
+      "title": "Gray-haired man portrait (Unsplash)",
+      "author": "Foto Sushi fotosushi",
+      "date": "2016-08-25",
+      "source": "https://commons.wikimedia.org/wiki/File:Gray-haired_man_portrait_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "file": "images/video/podcast-two-camera-2.jpg",
+      "title": "Portrait (Unsplash)",
+      "author": "Alesia Kazantceva saltnstreets",
+      "date": "2017-05-09",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "file": "images/video/podcast-mic-1.jpg",
+      "title": "Elegant steel microphone (Unsplash)",
+      "author": "Claus Grünstäudl w18",
+      "date": "2016-10-10",
+      "source": "https://commons.wikimedia.org/wiki/File:Elegant_steel_microphone_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photos: Gray-haired man portrait (Unsplash), Foto Sushi fotosushi, CC0; Portrait (Unsplash), Alesia Kazantceva saltnstreets, CC0; Elegant steel microphone (Unsplash), Claus Grünstäudl w18, CC0"
+   }
+  ]
+ },
+ {
+  "id": "paper-collage-explainer",
+  "group": "video",
+  "family": "Drawn and built",
+  "name": "Paper collage explainer",
+  "oneLine": "Cut photos and torn paper slide together like stop motion.",
+  "recognize": {
+   "color": "Tan #D9C7A3, red #C8402B, teal #2F5D62, yellow #F2B632.",
+   "type": "Old print serif such as Abril Fatface.",
+   "light": "Paper grain, small drop shadows.",
+   "shape": "Torn white edges, jitter at 12 frames a second, a drawn red circle."
+  },
+  "sound": "Paper rustle, calm voice.",
+  "usedWell": "Vox explainer videos, and Terry Gilliam's cut-out animations for Monty Python.",
+  "gtm": "A short history of the cold email: a cut-out typewriter, then a fax, then a laptop slide in over torn paper while you say what changed each time.",
+  "effort": {
+   "score": 4,
+   "why": "Cutting and layering take hours."
+  },
+  "prompt": "Paper collage animation, black and white photo cut outs of two people with thick white edges, torn red, teal and yellow paper, cream background, bold serif words on paper strips, hand drawn red circle, soft shadows, pieces sliding in with jerky twelve poses per second.",
+  "recipe": "Remove photo backgrounds in Canva and add a 12 px white edge. Scan or photograph real torn paper in #C8402B, #2F5D62 and #F2B632. In DaVinci Resolve animate at 12 fps: slide each piece in over 5 poses, then let it jitter 2 px every second pose. Shadow 8 px, soft. Draw the red circle on over 0.5 seconds.",
+  "watchOut": "Smooth motion kills the paper feel.",
+  "related": [
+   "whiteboard-drawing"
+  ],
+  "links": [
+   {
+    "label": "Vox",
+    "url": "https://www.youtube.com/@Vox"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/paper-collage-explainer-made.mp4",
+    "kind": "made",
+    "title": "Paper collage explainer clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/paper-collage-explainer.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Real photo cut outs with white edges slide in over torn paper at 12 poses a second, with a red circle.",
+    "uses": [
+     {
+      "file": "images/video/paper-collage-explainer-1.jpg",
+      "title": "Hipster Professional (Unsplash)",
+      "author": "rawpixel.com rawpixel",
+      "date": "2017-05-26",
+      "source": "https://commons.wikimedia.org/wiki/File:Hipster_Professional_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "file": "images/video/paper-collage-explainer-2.jpg",
+      "title": "Joyful woman in heart sunglasses (Unsplash)",
+      "author": "James Garcia james8152",
+      "date": "2016-03-22",
+      "source": "https://commons.wikimedia.org/wiki/File:Joyful_woman_in_heart_sunglasses_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photos: Hipster Professional (Unsplash), rawpixel.com rawpixel, CC0; Joyful woman in heart sunglasses (Unsplash), James Garcia james8152, CC0"
+   }
+  ]
+ },
+ {
+  "id": "screen-recording-zooms",
+  "group": "video",
+  "family": "Screen and data",
+  "name": "Screen recording with zooms and cursor",
+  "oneLine": "A clean capture of real software where the camera glides in on each click, common in product demos.",
+  "recognize": {
+   "color": "A bright gradient behind the window, violet #6D5DF6 to peach #FFB27A, with the app in its own colors.",
+   "type": "The app text is the lettering. Extra labels in Inter 600.",
+   "light": "Flat screen light, 16 px rounded window corners, one large soft shadow.",
+   "shape": "One window floats on a backdrop. The view eases to about 1.8x on each click, holds, then pulls back. The cursor is enlarged and moves in smooth curves."
+  },
+  "sound": "Soft click sounds and a calm voice. Music very low or absent.",
+  "usedWell": "The demo clips on Screen Studio's own site, a tool built around this look, and those of Cap, an open source recorder.",
+  "gtm": "Record your signal list. Zoom on the First sales job filter, click one company, then zoom on the email draft beside it.",
+  "effort": {
+   "score": 2,
+   "why": "Record once, then add three or four zooms. About 30 minutes for a short clip."
+  },
+  "prompt": "Screen recording of a clean web app in a rounded white window on a violet to peach gradient, oversized black cursor gliding in smooth curves, camera easing in close on a clicked filter, side panel sliding in, highlighted sentence, soft window shadow, then a smooth pull back to the full window.",
+  "recipe": "Record at 1080p or more with OBS. In DaVinci Resolve put the clip at 86% over a gradient. Keyframe zoom 1.0 to 1.8 over 0.7 s with ease in and out, start just before the click, hold at least 1 s.",
+  "watchOut": "Zooming on every click makes people dizzy. Private customer data left on screen is worse.",
+  "related": [
+   "split-screen-compare",
+   "animated-chart"
+  ],
+  "links": [
+   {
+    "label": "Screen Studio",
+    "url": "https://screen.studio"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/screen-recording-zooms-made.mp4",
+    "kind": "made",
+    "title": "Screen recording with zooms and cursor clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/screen-recording-zooms.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A made-up app on a violet to peach gradient, a large cursor, zooms to a filter and a detail panel, click ripples and a final pull back. Sample data."
+   }
+  ]
+ },
+ {
+  "id": "kinetic-typography",
+  "group": "video",
+  "family": "Type in motion",
+  "name": "Kinetic typography",
+  "oneLine": "Words are the whole picture and each one moves in a way that fits its meaning. Film titles made it famous in the 1950s and 1960s.",
+  "recognize": {
+   "color": "Two or three flat colors that swap by scene: black #111111, orange #FF4B1F, cream #F4EFE6.",
+   "type": "One heavy sans such as Archivo 900, set against a light weight of the same family.",
+   "light": "Completely flat. Motion blur only on fast entries.",
+   "shape": "Words fill the frame, slam, stretch, push and type on. Full color wipes on the beat, a new idea about every 0.8 s."
+  },
+  "sound": "Cut to a beat with a hit on each big word. Works with voice or music alone.",
+  "usedWell": "Saul Bass's titles for North by Northwest from 1959, and Apple's Don't Blink film from its September 2016 event.",
+  "gtm": "Open a video on follow-ups with words only: WAIT stretches slowly across the frame, ASK snaps in small, then the full sentence holds still.",
+  "effort": {
+   "score": 3,
+   "why": "One to two hours for five seconds by hand, faster once you reuse the same moves."
+  },
+  "prompt": "Full-frame kinetic typography, huge heavy sans-serif words on flat black, orange and cream, one or two words at a time, letters stretching wide to narrow, hard color wipes between words, short motion blur on entry, thin rings spreading behind one word, final full sentence held still, no people, no texture.",
+  "recipe": "HTML or Remotion with variable font Archivo: animate font width 125 to 76 over 0.4 s. Or CapCut: one text layer per word, 0.3 s slide in, strong ease out. Place each word on a beat marker. Hold the final line 0.7 s or more.",
+  "watchOut": "Random motion on every word. If nothing holds still, nobody can read it.",
+  "related": [
+   "animated-chart",
+   "flat-2d-motion-graphics"
+  ],
+  "links": [
+   {
+    "label": "North by Northwest titles, Art of the Title",
+    "url": "https://www.artofthetitle.com/title/north-by-northwest/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/kinetic-typography-made.mp4",
+    "kind": "made",
+    "title": "Kinetic typography clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/kinetic-typography.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Giant Archivo words slam, stretch and type on over black, orange and cream wipes, with signal rings and a full closing sentence."
+   }
+  ]
+ },
+ {
+  "id": "animated-chart",
+  "group": "video",
+  "family": "Screen and data",
+  "name": "Animated chart",
+  "oneLine": "One chart that draws itself while the story is told, with the scale and labels moving along.",
+  "recognize": {
+   "color": "Cream #FBF7F0, one strong line in #E4572E, everything else grey #A9A59B.",
+   "type": "Libre Franklin 800 for the headline, 500 for labels. Values sit beside the line, not in a legend.",
+   "light": "Flat with thin grid lines and a pale tint under the main line.",
+   "shape": "The line grows left to right with a dot and a counting number at its tip. The scale shrinks as values rise. A note lands last."
+  },
+  "sound": "Voice first. A light rising tone while the line grows and one soft tick on the note.",
+  "usedWell": "Hans Rosling's 200 countries in 200 years clip from The Joy of Stats, and John Burn-Murdoch's moving bar charts for the Financial Times.",
+  "gtm": "Your own test results: grey line for a general pitch, orange line for emails that name the change, with one note at the turning point.",
+  "effort": {
+   "score": 2,
+   "why": "With a saved template you only change the numbers. The first build takes an hour or two."
+  },
+  "prompt": "Minimal animated line chart on cream paper color, one bold orange line and one grey line drawing from left to right, round dot at each tip with a counting number, thin beige grid lines sliding down as the scale grows, bold dark headline top left, one short note with a pointer, flat, no 3D.",
+  "recipe": "Use the Flourish free plan or HTML with SVG at 1080 x 1350. Draw the line for 2.6 seconds with ease in and out, then pause 0.5 seconds before the note. Main line 9 px, grey line 6 px, labels 32 px or larger. Name the source under the headline and hold the last frame for 2 seconds.",
+  "watchOut": "Showing made-up or tiny numbers as proof. Also racing through so nobody can read the end value.",
+  "related": [
+   "screen-recording-zooms",
+   "split-screen-compare"
+  ],
+  "links": [
+   {
+    "label": "Gapminder tools",
+    "url": "https://www.gapminder.org/tools/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/animated-chart-made.mp4",
+    "kind": "made",
+    "title": "Animated chart clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/animated-chart.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "An orange line pulls away from a grey one with live values at the tips, a rescaling grid and a late note. Labelled sample data."
+   }
+  ]
+ },
+ {
+  "id": "split-screen-compare",
+  "group": "video",
+  "family": "Edits and layouts",
+  "name": "Split screen compare",
+  "oneLine": "Two versions run side by side at the same time so the viewer sees the difference without being told.",
+  "recognize": {
+   "color": "One dull side, grey #8E99A6, and one bright side, yellow #FFCF3F, with a black divider.",
+   "type": "Short matching labels in a heavy sans such as DM Sans 900, same size and spot on both sides.",
+   "light": "Both sides use the same light and shadow. Only the thing compared changes.",
+   "shape": "A hard vertical split, mirrored layouts and matching timing. The divider moves toward the winner at the end."
+  },
+  "sound": "One steady track. A small pop on each change and a short stop before the verdict.",
+  "usedWell": "The Expectations and Reality scene in 500 Days of Summer, and Digital Foundry's side by side game comparisons.",
+  "gtm": "Left: one general email copied into a pile. Right: one email with the job post highlighted. Both type at the same speed.",
+  "effort": {
+   "score": 2,
+   "why": "Two clips and one mask. About 30 minutes once the copy is written."
+  },
+  "prompt": "Vertical split screen, left half cool grey, right half bright yellow, thick black divider, identical white email cards typing in sync, left card multiplies into a messy stack, right card gets one yellow highlighted phrase and grows, divider slides left at the end, bold labels at the top, flat clean design.",
+  "recipe": "CapCut: stack two clips, use a split mask at 0 px feather, start both on the same frame. At the end keyframe the divider from 50% to 37% over 0.65 s. Keep labels under four words.",
+  "watchOut": "A rigged comparison. If the bad side is a cartoon of itself, people stop trusting you.",
+  "related": [
+   "screen-recording-zooms",
+   "animated-chart"
+  ],
+  "links": [
+   {
+    "label": "Digital Foundry",
+    "url": "https://www.youtube.com/@DigitalFoundry"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/split-screen-compare-made.mp4",
+    "kind": "made",
+    "title": "Split screen compare clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/split-screen-compare.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Grey and yellow halves with matching cards that type together, a growing pile on the left, one highlight on the right, and a divider that shifts."
+   }
+  ]
+ },
+ {
+  "id": "flat-2d-motion-graphics",
+  "group": "video",
+  "family": "Drawn and built",
+  "name": "Flat 2D motion graphics",
+  "oneLine": "Simple flat shapes act out an idea with bouncy, overlapping movement, the standard explainer look of the 2010s.",
+  "recognize": {
+   "color": "Five fixed colors: navy #25315B, coral #FF6B57, yellow #FFC54A, green #3FB69A, cream #FFE9C7.",
+   "type": "A round geometric sans such as Poppins 700, only on signs and labels.",
+   "light": "No outlines or gradients. Depth comes from a darker half of the same color.",
+   "shape": "Circles, boxes and simple people. Things grow from the ground, overshoot, settle and hand over to the next move."
+  },
+  "sound": "Light plucky music with a pop, whoosh or click on each landing.",
+  "usedWell": "Kurzgesagt is the best known rich version. Dumb Ways to Die, the 2012 train safety film from Melbourne, is a simpler one.",
+  "gtm": "A shop hangs up a First sales job sign. A person spots it with a magnifier and sends one envelope to the door.",
+  "effort": {
+   "score": 4,
+   "why": "Drawing and timing take most of a day per 30 seconds. A reused kit of shapes cuts that down."
+  },
+  "prompt": "Flat 2D vector animation, small navy shop with coral striped awning on a cream background, simple city blocks and round yellow sun, hanging sign swinging into place, faceless character with a magnifying glass, white envelope flying in an arc to a yellow door, green check badge, bouncy movement, no outlines, no gradients.",
+  "recipe": "Draw parts in Figma, export SVG, move them in HTML, Remotion or Blender. Entries 0.6 s with about 10% overshoot, start each part 0.06 s after the last. Arc every flight. Keep to five colors.",
+  "watchOut": "Stock characters with bent limbs and purple skin. It looks like every software ad.",
+  "related": [
+   "whiteboard-drawing",
+   "kinetic-typography"
+  ],
+  "links": [
+   {
+    "label": "Kurzgesagt",
+    "url": "https://kurzgesagt.org"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/flat-2d-motion-graphics-made.mp4",
+    "kind": "made",
+    "title": "Flat 2D motion graphics clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/flat-2d-motion-graphics.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A flat city grows, a job sign swings onto a shop, a simple person walks in, and an envelope arcs to the door before a check pops."
+   }
+  ]
+ },
+ {
+  "id": "whiteboard-drawing",
+  "group": "video",
+  "family": "Drawn and built",
+  "name": "Whiteboard drawing",
+  "oneLine": "A hand draws the idea line by line on white while a voice explains it.",
+  "recognize": {
+   "color": "White board with black #22262B lines plus one red #D8342B and one blue #1F62C9 marker.",
+   "type": "Handwriting such as Caveat 700, short labels only.",
+   "light": "Even white light, slightly darker at the edges. No shading on the drawing.",
+   "shape": "A hand and marker follow every stroke. The picture builds left to right and stays up until the full diagram is visible."
+  },
+  "sound": "Voice leads. Marker squeaks low in the mix and little or no music.",
+  "usedWell": "The RSA Animate talks, and MinutePhysics, where a hand draws each idea in marker.",
+  "gtm": "Draw a house with a HIRING sign, an arrow to a magnifier marked good fit, then one envelope.",
+  "effort": {
+   "score": 2,
+   "why": "Film your real hand from above in one take and speed it up. The software version takes longer."
+  },
+  "prompt": "Clean white whiteboard, a hand in a blue sleeve holding a black marker draws simple line icons from left to right, building with red HIRING label, curved arrow, blue magnifying glass with red check, arrow, envelope, handwritten captions, thin uneven marker lines, no shading, drawing appears stroke by stroke.",
+  "recipe": "Phone on an overhead arm, white paper, 2 mm markers in black, red and blue. Lock exposure. Speed up 4 to 8 times in CapCut to match the voice. Digital: Excalidraw drawing with animated SVG stroke length.",
+  "watchOut": "The stock hand drawing stock icons. Your own rough drawing looks more honest.",
+  "related": [
+   "flat-2d-motion-graphics"
+  ],
+  "links": [
+   {
+    "label": "MinutePhysics",
+    "url": "https://www.youtube.com/@MinutePhysics"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/whiteboard-drawing-made.mp4",
+    "kind": "made",
+    "title": "Whiteboard drawing clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/whiteboard-drawing.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A drawn hand and marker trace a house, arrows, magnifier and envelope in black, red and blue, ending on the full diagram. The hand is an illustration."
+   }
+  ]
+ }
+]

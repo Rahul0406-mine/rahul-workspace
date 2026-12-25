@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap" rel="stylesheet"><style>body{margin:0}canvas{display:block}</style><canvas id="c" width="1080" height="1350"></canvas><script>
+let q=7;const r=()=>(q=(q*16807)%2147483647)/2147483647,j=a=>(r()-.5)*2*a;
+const x=c.getContext('2d'),mk=()=>{const k=document.createElement('canvas');k.width=1080;k.height=1350;return k};
+x.fillStyle='#FBF7EC';x.fillRect(0,0,1080,1350);
+// paper tooth: smoothed noise used to break every stroke
+const t=mk(),tx=t.getContext('2d'),im=tx.createImageData(1080,1350),N=new Float32Array(1080*1350);for(let i=0;i<N.length;i++)N[i]=r();
+for(let y=1;y<1349;y++)for(let X=1;X<1079;X++){const i=y*1080+X,v=(N[i]*2+N[i-1]+N[i+1]+N[i-1080]+N[i+1080])/6;im.data[i*4+3]=v>.66?0:v>.56?120:255}tx.putImageData(im,0,0);
+const layer=(f,al=.92)=>{const k=mk(),g=k.getContext('2d');g.lineCap=g.lineJoin='round';f(g);g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='destination-in';g.drawImage(t,0,0);x.globalAlpha=al;x.globalCompositeOperation='multiply';x.drawImage(k,0,0);x.globalAlpha=1;x.globalCompositeOperation='source-over'};
+const line=(pts,col,w=13)=>layer(g=>{for(let k=0;k<2;k++){g.strokeStyle=col;g.lineWidth=w*(.7+r()*.4);g.beginPath();pts.forEach(([X,Y],i)=>{X+=j(4);Y+=j(4);if(!i)g.moveTo(X,Y);else{const p=pts[i-1];g.quadraticCurveTo((p[0]+X)/2+j(7),(p[1]+Y)/2+j(7),X,Y)}});g.stroke()}});
+const poly=p=>g=>{g.beginPath();p.forEach(([X,Y],i)=>i?g.lineTo(X,Y):g.moveTo(X,Y));g.closePath()};
+const circ=(X,Y,R,R2=R)=>{const p=[];for(let a=0;a<=6.6;a+=.42)p.push([X+Math.cos(a)*R,Y+Math.sin(a)*R2]);return p};
+// scribble fill at an angle, slightly outside the lines, gaps left
+const fill=(p,col,ang=.9,gap=13,w=15)=>layer(g=>{const xs=p.map(v=>v[0]),ys=p.map(v=>v[1]),X0=(Math.min(...xs)+Math.max(...xs))/2,Y0=(Math.min(...ys)+Math.max(...ys))/2,D=Math.hypot(Math.max(...xs)-X0,Math.max(...ys)-Y0)+20;
+g.save();poly(p.map(([a,b])=>[a+(a>X0?7:-7),b+(b>Y0?7:-7)]))(g);g.clip();g.translate(X0,Y0);g.rotate(ang);g.strokeStyle=col;g.lineWidth=w;g.beginPath();let s=1;g.moveTo(-D,-D);for(let y=-D;y<D;y+=gap){g.lineTo(s*D+j(14),y+j(6));s=-s}g.stroke();g.restore()},.85);
+const box=(a,b,w,h)=>[[a,b],[a+w,b],[a+w,b+h],[a,b+h],[a,b]];
+const K='#2B2A33',R='#E23B2E',Y='#F7B916',B='#2F7FD6',G='#3AA648',O='#F07B22',P='#8A4FBF',S='#E9A77C';
+// sky strip, grass, sun
+fill(box(0,300,1080,90),B,.06,17,17);fill(box(0,1090,1080,130),G,1.35,12,16);for(let i=0;i<34;i++)line([[i*33,1100+j(10)],[i*33+j(14),1050+j(16)]],G,9);
+fill(circ(930,520,78),Y,.5,12,16);line(circ(930,520,82),O,12);for(let a=0;a<6.28;a+=.52)line([[930+Math.cos(a)*108,520+Math.sin(a)*108],[930+Math.cos(a)*158,520+Math.sin(a)*158]],Y,14);
+// office
+const of=[[90,1092],[100,560],[420,548],[428,1092]];fill(of,R,.95,14,16);line([...of,of[0]],K,13);line([[70,566],[256,440],[450,552]],K,14);fill([[80,560],[256,446],[440,550]],P,.2,12,15);
+for(let i=0;i<3;i++)for(let k=0;k<3;k++){const b=box(134+i*96+j(6),606+k*112+j(6),60,62);x.fillStyle='#FBF7EC';x.fillRect(b[0][0],b[0][1],60,62);fill(b,Y,.4,13,14);line(b,K,9);line([[b[0][0]+30,b[0][1]],[b[0][0]+30,b[0][1]+62]],K,6)}
+x.fillStyle='#FBF7EC';x.fillRect(222,950,84,140);fill(box(222,950,84,140),B,1.4,13,15);line(box(222,950,84,142),K,11);line(circ(288,1026,5),K,9);
+// sign
+line([[540,1096],[540,860]],'#8B5A2B',18);x.fillStyle='#FBF7EC';x.fillRect(456,752,250,116);line(box(456,752,250,116),K,12);
+// person, arms up, giant hands
+line([[790,1000],[760,1100],[730,1102]],K,14);line([[836,1000],[862,1100],[892,1102]],K,14);
+const bd=[[760,850],[866,850],[890,1004],[736,1004]];fill(bd,G,.6,12,15);line([...bd,bd[0]],K,12);
+line([[766,872],[700,930],[664,960]],K,13);line([[862,872],[930,820],[958,790]],K,13);for(const a of[-1,-.3,.4])line([[664,960],[664-32*Math.cos(a),960+32*Math.sin(a)]],K,9);
+x.fillStyle='#FBF7EC';x.beginPath();x.arc(812,764,84,0,7);x.fill();fill(circ(812,764,78),S,.9,13,15);line(circ(812,764,84),K,12);line(circ(784,750,6),K,11);line(circ(842,748,6),K,11);line([[776,790],[796,814],[830,814],[852,786]],R,11);for(let i=0;i<9;i++)line([[748+i*16,704-Math.sin(i/8*3.1)*22],[740+i*18+j(8),664-Math.sin(i/8*3.1)*22]],'#6B3E1E',12);
+// envelope held up
+const en=box(908,690,150,98);x.fillStyle='#FBF7EC';x.fillRect(908,690,150,98);line(en,K,12);line([[908,692],[984,746],[1056,692]],K,11);fill([[966,662],[982,640],[1000,662],[983,690]],R,.5,9,12);
+document.fonts.load("700 90px Gaegu").then(()=>{const T=(s,X,Y,z,col,rot=0,w=5)=>layer(g=>{g.font=`700 ${z}px Gaegu`;g.fillStyle=g.strokeStyle=col;g.lineWidth=w;g.translate(X,Y);g.rotate(rot);g.fillText(s,0,0);g.strokeText(s,0,0)},1);
+T('They are HIRING!',60,140,122,R,-.015,8);T('So I wrote one email.',62,246,92,B,.008,6);T('SALES',506,804,56,K,-.03,4);T('JOB!',532,854,56,K,-.02,4);T('Rahul on GTM',62,1302,60,K,0,4)});
+</script>

@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Anton&display=block" rel=stylesheet>
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#e8dcc3;position:relative;overflow:hidden;color:#14110f;font-family:Oswald,sans-serif;text-transform:uppercase}
+svg{position:absolute;inset:0}.r{position:absolute;left:-60px;top:0;transform-origin:0 0;transform:rotate(-22deg)}
+.t{position:absolute;white-space:nowrap;font-family:Anton;line-height:1}
+.s{position:absolute;font-size:33px;line-height:1.16;font-weight:500}.s b{font:400 60px/1.1 Anton;display:block;color:#c5221a}</style>
+<svg width=1080 height=1350>
+<circle cx=235 cy=655 r=205 fill="#14110f"/><circle cx=235 cy=655 r=120 fill="#e8dcc3"/><circle cx=235 cy=655 r=62 fill="#c5221a"/>
+<path d="M235 655L1080 0V560Z" fill="#c5221a"/><path d="M1080 0V-10H760L1080 -10Z" fill="#14110f"/>
+<g fill="#14110f"><path d="M430 750L1080 590V632L440 766Z"/><path d="M440 782L1080 652V672L444 790Z"/></g>
+<path d="M0 960L1080 760V786L0 986Z" fill="#c5221a"/>
+<path d="M0 0H60V430L0 460Z" fill="#c5221a"/><path d="M78 0H96V412L78 421Z" fill="#14110f"/>
+</svg>
+<svg width=1080 height=1350 id=w></svg>
+<div class=t style="left:130px;top:62px;font-size:120px">Find the</div><div class=t style="left:130px;top:196px;font-size:120px;color:#c5221a">Buying</div>
+<div class=t style="left:470px;top:782px;font-size:84px;transform:rotate(-10.5deg);transform-origin:0 0;display:none"></div>
+<div class=t style="left:56px;top:902px;font-size:86px;transform:rotate(-10.5deg);transform-origin:0 0;top:1002px">Before you write the email</div>
+<div class=s style="left:60px;top:1106px;width:290px;"><b>Watch</b>a company posts its first sales job</div>
+<div class=s style="left:400px;top:1106px;width:290px"><b>Check</b>is it a company you can help?</div>
+<div class=s style="left:740px;top:1106px;width:290px"><b>Write</b>one email about that one change</div>
+<div class=s style="left:60px;top:1276px;letter-spacing:.08em">Rahul on GTM</div>
+<canvas id=c width=1080 height=1350 style="position:absolute;inset:0"></canvas>
+<script>document.fonts.load('200px Anton').then(()=>{const o=document.createElement('canvas');o.width=1600;o.height=300;const q=o.getContext('2d');q.font='300px Anton';q.fillStyle='#e8dcc3';q.textBaseline='alphabetic';
+const W=q.measureText('SIGNAL!').width,m=q.measureText('SIGNAL!'),A=m.actualBoundingBoxAscent;o.width=W;o.height=A;const p=o.getContext('2d');p.font='300px Anton';p.fillStyle='#e8dcc3';p.fillText('SIGNAL!',0,A);
+const g=c.getContext('2d'),x0=430,x1=1058;for(let x=x0;x<x1;x++){const k=(x-x0)/(x1-x0),u=Math.pow(k,.78)*W; // wedge edges at x
+const T=655-(x-235)*(655/845)+26,B=655-(x-235)*(95/845)-22;g.drawImage(o,Math.min(u,W-2),0,2,A,x,T,1.6,B-T)}})</script>

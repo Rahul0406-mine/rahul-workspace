@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500&display=block"><style>*{margin:0}html,body{width:1280px;height:720px;overflow:hidden;background:#111}canvas{display:block}</style></head><body><canvas id="c" width="1280" height="720"></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d'),I=n=>document.getElementById(n),C=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),P=(t,s,d)=>C((t-s)/d),L=(a,b,k)=>a+(b-a)*k,io=k=>k*k*(3-2*k),out=k=>1-(1-k)**4,S=Math.sin;
+const rnd=s=>()=>(s=(s*16807)%2147483647)/2147483647,mk=(w,h)=>{const o=document.createElement('canvas');o.width=w;o.height=h;return o};
+// cover: fill the box with an image, z zoom, u v = centre in image fractions; returns image to screen mapping
+const cov=(g,im,z,u,v,X=0,Y=0,W=1280,H=720)=>{const w=im.naturalWidth,h=im.naturalHeight,s=Math.max(W/w,H/h)*z,sw=W/s,sh=H/s,sx=C(u*w-sw/2,0,w-sw),sy=C(v*h-sh/2,0,h-sh);g.drawImage(im,sx,sy,sw,sh,X,Y,W,H);return(a,b)=>[X+(a*w-sx)*s,Y+(b*h-sy)*s]};
+const noise=[1,2,3,4].map(k=>{const o=mk(320,180),g=o.getContext('2d'),d=g.createImageData(320,180),r=rnd(k*991);for(let i=0;i<d.data.length;i+=4){d.data[i]=d.data[i+1]=d.data[i+2]=r()*255;d.data[i+3]=255}g.putImageData(d,0,0);return o});
+const grain=(t,a)=>{x.save();x.globalAlpha=a;x.globalCompositeOperation='overlay';x.drawImage(noise[Math.floor(t*24)%4],0,0,1280,720);x.restore()},fill=(f,a=1,m='source-over')=>{x.save();x.globalAlpha=a;x.globalCompositeOperation=m;x.fillStyle=f;x.fillRect(0,0,1280,720);x.restore()};
+const T=(s,X,Y,f,col,al='left')=>{x.font=f;x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y)};
+window.DURATION=5;window.seek=t=>{const inv=io(P(t,3.3,.55));fill('#fff');x.fillStyle='#000';const dot=(X,Y,r)=>{x.beginPath();x.arc(X,Y,Math.max(0,r),0,7);x.fill()};
+if(t<1.3){const k=P(t,.1,.6),y=L(-80,360,k*k),b=t>.7?Math.exp(-(t-.7)*7)*S((t-.7)*24)*.35:0;x.save();x.translate(640,y);x.scale(1+b,1-b);dot(0,0,58);x.restore()}
+else{const k=io(P(t,1.3,.6)),m=io(P(t,2.1,.7));for(let i=-4;i<=4;i++)for(let j=-2;j<=2;j++){const me=i==2&&j==-1,r=L(L(58,26,k),me?26+30*io(P(t,2.9,.4)):13,m);dot(640+i*110*k,360+j*110*m,r)}}
+if(inv>0){const X=860,Y=250;x.save();x.beginPath();x.arc(X,Y,inv*1250,0,7);x.clip();fill('#000');x.fillStyle='#fff';dot(L(X,330,io(P(t,3.6,.6))),L(Y,360,io(P(t,3.6,.6))),56);x.globalAlpha=P(t,4,.35);T('One signal.',L(470,440,out(P(t,4,.5))),392,'500 96px Inter','#fff');x.restore()}}
+seek(0)</script></body></html>
