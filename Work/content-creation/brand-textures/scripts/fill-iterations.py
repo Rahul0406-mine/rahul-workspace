@@ -23,7 +23,7 @@ V2={'Red chalk (gesture drawing)':['gesture-drawing'],'Engraving':['engraving'],
 
 def ntn(*a,data=None):
     for n in range(5):
-        r=subprocess.run([NTN,*a],input=data,capture_output=True);t=(r.stdout+r.stderr).decode(errors='replace')
+        r=subprocess.run([NTN,*a],capture_output=True,timeout=100,**({'input':data}if data else{'stdin':subprocess.DEVNULL}));t=(r.stdout+r.stderr).decode(errors='replace')
         try:
             d=json.loads(r.stdout)
             if d.get('object')!='error':time.sleep(.35);return d
@@ -110,7 +110,10 @@ def main():
     for i,x in enumerate(L,1):
         u=gh(x['file'])
         if u in have:continue
-        f=ntn('files','create','--filename',x['file'].name,'--content-type','image/png','--json',data=x['file'].read_bytes())
+        if x['file'].stat().st_size>5e6:sys.exit(f"{x['file'].name} is over 5 MB, the limit of the free Notion plan")
+        f=ntn('api','v1/file_uploads','--data',json.dumps({'mode':'single_part','filename':x['file'].name,'content_type':'image/png'}))
+        f=ntn('api',f"v1/file_uploads/{f['id']}/send",'-X','POST','--file',str(x['file']))
+        if f.get('status')!='uploaded':sys.exit('upload not finished: '+x['name'])
         sel=lambda v:{'select':{'name':v}if v else None}
         p={'Name':{'title':rt(x['name'])},'Picture':{'files':[{'type':'file_upload','file_upload':{'id':f['id']},'name':x['file'].name}]},'Made by':sel(who),'Category':sel(x['cat']),'Kind':sel(x['kind']),'Result':sel(x['result']),
            'Maker suggests':{'checkbox':x['pick']},'Why':{'rich_text':rt(x['why'])},'Style':{'relation':[{'id':ids[s]}for s in x['style']]},'How it was made':sel(x['made']),'Credit needed':{'rich_text':rt(x['credit'])},'File in GitHub':{'url':u},'Order':{'number':base+i}}
