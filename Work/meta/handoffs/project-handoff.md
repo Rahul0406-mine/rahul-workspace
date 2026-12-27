@@ -17,6 +17,8 @@ One page for the whole product. Each pull request keeps its own handoff with the
 | 17 | Plan for the 67 YouTube creators | `Work/content-creation/runs/idea-bank-youtube-plan/handoffs/handoff-02.md` | merged 2026-12-27 |
 | 18 | GTM visual references | `Work/content-creation/runs/visual-references/handoffs/handoff-00.md` | merged 2026-12-27 |
 | sync | Laptop-only files, NOW.md | `Work/meta/runs/laptop-sync/handoffs/handoff-00.md` | merged 2026-12-27 |
+| elements | ChatGPT element styles, batch 1 | `Work/content-creation/runs/chatgpt-element-styles/handoffs/handoff-00.md` | merged 2026-12-27 |
+| elements | ChatGPT task runner and Notion fill script | `Work/content-creation/runs/chatgpt-element-task/handoffs/handoff-00.md` | merged 2026-12-27 |
 | earlier | GTM pipeline framework | `Work/gtm/runs/pipeline/handoffs/` | see that folder |
 
 ## State of the work
