@@ -1,0 +1,5732 @@
+[
+ {
+  "id": "ln",
+  "level": "part",
+  "family": "Lines",
+  "name": "Straight line",
+  "use": "Divides, joins or carries a scale",
+  "how_it_moves": "Draws from one end to the other",
+  "parts": [],
+  "used_in": [
+   "lead",
+   "formula",
+   "cols",
+   "axs",
+   "qg",
+   "tbl",
+   "fan",
+   "mrg",
+   "mag",
+   "Wrace",
+   "Wseq",
+   "Wstep",
+   "Wtl",
+   "Wfan",
+   "Wmrg",
+   "Whub",
+   "Wnet",
+   "Wladder",
+   "Wrel",
+   "Wdir",
+   "Wedit"
+  ],
+  "graphics": 121,
+  "still": 72,
+  "moving": 49,
+  "creators": {
+   "Nick Saraev": 10,
+   "Diandra Escobar": 3,
+   "Harry Long": 1,
+   "Nate Herk": 21,
+   "Greg Isenberg": 35
+  },
+  "linkedin_posts": 51,
+  "drawing": "l 15 40 105 40"
+ },
+ {
+  "id": "dl",
+  "level": "part",
+  "family": "Lines",
+  "name": "Dashed line",
+  "use": "Marks something planned, weak or not solid",
+  "how_it_moves": "Draws, or a dot travels along it",
+  "parts": [],
+  "used_in": [
+   "tgt",
+   "Wseq",
+   "Winf",
+   "Whub",
+   "Wtech"
+  ],
+  "graphics": 37,
+  "still": 25,
+  "moving": 12,
+  "creators": {
+   "Nick Saraev": 1,
+   "Harry Long": 1,
+   "Greg Isenberg": 21
+  },
+  "linkedin_posts": 14,
+  "drawing": "l 12 40 108 40 d"
+ },
+ {
+  "id": "cu",
+  "level": "part",
+  "family": "Lines",
+  "name": "Curved line",
+  "use": "Joins two things without a hard corner",
+  "how_it_moves": "Draws along the curve",
+  "parts": [],
+  "used_in": [
+   "cuT",
+   "Wmetro",
+   "Wmind",
+   "Wvenn"
+  ],
+  "graphics": 18,
+  "still": 8,
+  "moving": 10,
+  "creators": {
+   "Nick Saraev": 2,
+   "Diandra Escobar": 1,
+   "Nate Herk": 4,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 8,
+  "drawing": "p M12,62_C40,8_80,72_108,18"
+ },
+ {
+  "id": "elb",
+  "level": "part",
+  "family": "Lines",
+  "name": "Elbow line",
+  "use": "Joins boxes with square corners",
+  "how_it_moves": "Draws from the parent to each child",
+  "parts": [],
+  "used_in": [],
+  "graphics": 7,
+  "still": 6,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 6,
+  "drawing": "p M16,20_H60_V60_H104"
+ },
+ {
+  "id": "ar",
+  "level": "part",
+  "family": "Lines",
+  "name": "Straight arrow",
+  "use": "Shows direction or what comes next",
+  "how_it_moves": "Draws, then the head lands",
+  "parts": [],
+  "used_in": [
+   "pair",
+   "Wflow",
+   "Wdec",
+   "Wseq",
+   "Wlane",
+   "Wring",
+   "Wtech",
+   "Wba"
+  ],
+  "graphics": 92,
+  "still": 68,
+  "moving": 24,
+  "creators": {
+   "Nick Saraev": 2,
+   "Diandra Escobar": 1,
+   "Harry Long": 1,
+   "Nate Herk": 5,
+   "Greg Isenberg": 61
+  },
+  "linkedin_posts": 22,
+  "drawing": "a 14 40 104 40"
+ },
+ {
+  "id": "ca",
+  "level": "part",
+  "family": "Lines",
+  "name": "Curved arrow",
+  "use": "Points at something or hands it over",
+  "how_it_moves": "Draws along the curve",
+  "parts": [],
+  "used_in": [
+   "note",
+   "loopa",
+   "Wloop"
+  ],
+  "graphics": 39,
+  "still": 28,
+  "moving": 11,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Nate Herk": 3,
+   "Greg Isenberg": 27
+  },
+  "linkedin_posts": 8,
+  "drawing": "p M14,60_Q55,4_100,46;p M88,44_L101,48_L103,34"
+ },
+ {
+  "id": "sline",
+  "level": "part",
+  "family": "Lines",
+  "name": "Chart line",
+  "use": "Shows a value over time",
+  "how_it_moves": "Draws from left to right",
+  "parts": [],
+  "used_in": [
+   "Wline"
+  ],
+  "graphics": 6,
+  "still": 4,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1
+  },
+  "linkedin_posts": 4,
+  "drawing": "p M10,64_L34,50_L56,54_L80,28_L110,12 o3"
+ },
+ {
+  "id": "ul",
+  "level": "part",
+  "family": "Lines",
+  "name": "Underline",
+  "use": "Stresses a word",
+  "how_it_moves": "Draws under the word",
+  "parts": [],
+  "used_in": [],
+  "graphics": 14,
+  "still": 6,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 2,
+   "Diandra Escobar": 1,
+   "Nate Herk": 3,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 6,
+  "drawing": "t 60 42 word T;p M34,52_Q60,46_88,53 o3"
+ },
+ {
+  "id": "st",
+  "level": "part",
+  "family": "Lines",
+  "name": "Strike-through",
+  "use": "Shows the old or wrong option",
+  "how_it_moves": "Draws across the word",
+  "parts": [],
+  "used_in": [
+   "srep"
+  ],
+  "graphics": 12,
+  "still": 0,
+  "moving": 12,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 5,
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 0,
+  "drawing": "t 60 48 word T;l 30 42 90 40 o3"
+ },
+ {
+  "id": "tk",
+  "level": "part",
+  "family": "Lines",
+  "name": "Tick marks",
+  "use": "Marks the steps on a scale",
+  "how_it_moves": "Fades in with the scale",
+  "parts": [],
+  "used_in": [
+   "Wtl"
+  ],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "l 12 50 108 50;l 24 44 24 50;l 42 44 42 50;l 60 38 60 50;l 78 44 78 50;l 96 44 96 50"
+ },
+ {
+  "id": "gl",
+  "level": "part",
+  "family": "Lines",
+  "name": "Chart grid lines",
+  "use": "Helps read a value off a chart",
+  "how_it_moves": "Fades in before the data",
+  "parts": [],
+  "used_in": [
+   "Wline",
+   "Wscat",
+   "Wradar",
+   "Wgantt"
+  ],
+  "graphics": 3,
+  "still": 2,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "l 14 18 106 18 g;l 14 34 106 34 g;l 14 50 106 50 g;l 14 66 106 66"
+ },
+ {
+  "id": "brk",
+  "level": "part",
+  "family": "Lines",
+  "name": "Corner brackets",
+  "use": "Frames the thing to look at",
+  "how_it_moves": "Closes in on the target",
+  "parts": [],
+  "used_in": [],
+  "graphics": 3,
+  "still": 0,
+  "moving": 3,
+  "creators": {
+   "Nick Saraev": 3
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M28,26_V14_H42;p M78,14_H92_V26;p M92,54_V66_H78;p M42,66_H28_V54"
+ },
+ {
+  "id": "circ",
+  "level": "part",
+  "family": "Lines",
+  "name": "Hand-drawn circle",
+  "use": "Rings one detail on a picture",
+  "how_it_moves": "Draws round the detail",
+  "parts": [],
+  "used_in": [],
+  "graphics": 11,
+  "still": 4,
+  "moving": 7,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Nate Herk": 3,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 4,
+  "drawing": "x 42 38 36;p M34,42_C30,16_92,14_92,38_C92,66_30,64_36,36 o3"
+ },
+ {
+  "id": "obox",
+  "level": "part",
+  "family": "Lines",
+  "name": "Outline box round a detail",
+  "use": "Picks out one phrase, row or button",
+  "how_it_moves": "Draws round it, or jumps to the next one",
+  "parts": [],
+  "used_in": [
+   "Wanat"
+  ],
+  "graphics": 27,
+  "still": 4,
+  "moving": 23,
+  "creators": {
+   "Nick Saraev": 9,
+   "Diandra Escobar": 2,
+   "Harry Long": 3,
+   "Nate Herk": 10,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "x 24 22 60;x 40 40 40;x 24 58 50;r 32 32 56 18 5 o3"
+ },
+ {
+  "id": "db",
+  "level": "part",
+  "family": "Lines",
+  "name": "Dashed box",
+  "use": "An empty slot, or something still missing",
+  "how_it_moves": "Fills when the item lands",
+  "parts": [],
+  "used_in": [],
+  "graphics": 9,
+  "still": 4,
+  "moving": 5,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 3,
+  "drawing": "r 24 16 72 48 6 d"
+ },
+ {
+  "id": "wavl",
+  "level": "part",
+  "family": "Lines",
+  "name": "Sound arcs",
+  "use": "Shows a sound or a call",
+  "how_it_moves": "Pulses outward",
+  "parts": [],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "c 30 40 7 f;p M46,26_Q58,40_46,54;p M58,18_Q76,40_58,62;p M70,10_Q94,40_70,70"
+ },
+ {
+  "id": "bx",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Box",
+  "use": "Holds almost everything else",
+  "how_it_moves": "Pops, slides or rises in",
+  "parts": [],
+  "used_in": [
+   "card",
+   "node",
+   "hbx",
+   "sum",
+   "tag",
+   "itile",
+   "stamp",
+   "stack",
+   "sticky",
+   "pair",
+   "cta",
+   "qcard",
+   "price",
+   "qg",
+   "hlcell",
+   "cscale",
+   "fan",
+   "mrg",
+   "loopa",
+   "win",
+   "term",
+   "phone",
+   "lap",
+   "pbox",
+   "menu",
+   "tab",
+   "toast",
+   "post",
+   "cam",
+   "panel",
+   "doc",
+   "fold",
+   "tape",
+   "Wcheck"
+  ],
+  "graphics": 602,
+  "still": 288,
+  "moving": 314,
+  "creators": {
+   "Nick Saraev": 52,
+   "Diandra Escobar": 12,
+   "Harry Long": 23,
+   "Nate Herk": 123,
+   "Greg Isenberg": 191
+  },
+  "linkedin_posts": 201,
+  "drawing": "r 24 16 72 48 7"
+ },
+ {
+  "id": "pil",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Pill shape",
+  "use": "Base of labels, chips and buttons",
+  "how_it_moves": "Pops in, or opens from a dot",
+  "parts": [],
+  "used_in": [
+   "pl",
+   "chip",
+   "btn",
+   "tog",
+   "sbar"
+  ],
+  "graphics": 126,
+  "still": 25,
+  "moving": 101,
+  "creators": {
+   "Nick Saraev": 13,
+   "Diandra Escobar": 2,
+   "Harry Long": 13,
+   "Nate Herk": 43,
+   "Greg Isenberg": 34
+  },
+  "linkedin_posts": 21,
+  "drawing": "r 20 28 80 24 12"
+ },
+ {
+  "id": "sqc",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Small square or cell",
+  "use": "One unit in a grid, month or meter",
+  "how_it_moves": "Fills one after another",
+  "parts": [],
+  "used_in": [
+   "meter",
+   "cal",
+   "Wwaf",
+   "Wheat"
+  ],
+  "graphics": 18,
+  "still": 3,
+  "moving": 15,
+  "creators": {
+   "Nick Saraev": 2,
+   "Harry Long": 1,
+   "Nate Herk": 6,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 3,
+  "drawing": "r 30 16 14 14 2 b;r 47 16 14 14 2 b;r 64 16 14 14 2 m;r 30 33 14 14 2 b;r 47 33 14 14 2 m;r 64 33 14 14 2 m;r 30 50 14 14 2 k;r 47 50 14 14 2 m;r 64 50 14 14 2 m"
+ },
+ {
+  "id": "bar",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Bar",
+  "use": "Length shows the amount",
+  "how_it_moves": "Grows from its base",
+  "parts": [],
+  "used_in": [
+   "hbar",
+   "foot",
+   "pbar",
+   "brow",
+   "cols",
+   "wavf",
+   "Wcol",
+   "Whbar",
+   "Wstack",
+   "Wwfall",
+   "Wgantt",
+   "Wstair",
+   "Wedit"
+  ],
+  "graphics": 106,
+  "still": 62,
+  "moving": 44,
+  "creators": {
+   "Nick Saraev": 13,
+   "Harry Long": 1,
+   "Nate Herk": 19,
+   "Greg Isenberg": 14
+  },
+  "linkedin_posts": 59,
+  "drawing": "r 18 30 84 18 3 b"
+ },
+ {
+  "id": "trk",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Empty track behind a bar",
+  "use": "Shows the full amount behind the part",
+  "how_it_moves": "Stays still while the bar fills",
+  "parts": [],
+  "used_in": [
+   "pbar",
+   "slid",
+   "Wshare",
+   "Wscale"
+  ],
+  "graphics": 25,
+  "still": 4,
+  "moving": 21,
+  "creators": {
+   "Nick Saraev": 7,
+   "Nate Herk": 11,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 4,
+  "drawing": "r 14 32 92 14 7 m;r 14 32 40 14 7 b"
+ },
+ {
+  "id": "ci",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Circle",
+  "use": "Holds a number, icon, person or idea",
+  "how_it_moves": "Pops in from its centre",
+  "parts": [],
+  "used_in": [
+   "nb",
+   "vsb",
+   "tog",
+   "ccam",
+   "Wmetro",
+   "Whub",
+   "Wwheel",
+   "Wvenn",
+   "Wbub",
+   "Wtech"
+  ],
+  "graphics": 64,
+  "still": 44,
+  "moving": 20,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 3,
+   "Harry Long": 6,
+   "Nate Herk": 9,
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 38,
+  "drawing": "c 60 40 26"
+ },
+ {
+  "id": "dot",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Dot",
+  "use": "A data point, a list mark or a moving token",
+  "how_it_moves": "Travels, lights up or pops",
+  "parts": [],
+  "used_in": [
+   "lead",
+   "bul",
+   "slid",
+   "pdot",
+   "leg",
+   "win",
+   "term",
+   "Wline",
+   "Wscat",
+   "Wrace",
+   "Wpipe",
+   "Wtl",
+   "Worb",
+   "Wnet",
+   "Wfun",
+   "Wquad"
+  ],
+  "graphics": 211,
+  "still": 103,
+  "moving": 108,
+  "creators": {
+   "Nick Saraev": 24,
+   "Diandra Escobar": 2,
+   "Harry Long": 3,
+   "Nate Herk": 39,
+   "Greg Isenberg": 86
+  },
+  "linkedin_posts": 57,
+  "drawing": "c 60 40 7 f"
+ },
+ {
+  "id": "el",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Oval",
+  "use": "A start point or an actor in a flow",
+  "how_it_moves": "Not seen moving",
+  "parts": [],
+  "used_in": [
+   "Wtech"
+  ],
+  "graphics": 4,
+  "still": 4,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 1,
+  "drawing": "e 60 40 40 22"
+ },
+ {
+  "id": "rg",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Ring",
+  "use": "Base of a donut or timer, or a pulse",
+  "how_it_moves": "Fills round, or spreads outward",
+  "parts": [],
+  "used_in": [
+   "ringp",
+   "rgband",
+   "clk",
+   "mag",
+   "Wdonut",
+   "Wgauge",
+   "Worb"
+  ],
+  "graphics": 35,
+  "still": 3,
+  "moving": 32,
+  "creators": {
+   "Nick Saraev": 7,
+   "Harry Long": 3,
+   "Nate Herk": 11,
+   "Greg Isenberg": 11
+  },
+  "linkedin_posts": 3,
+  "drawing": "c 60 40 25 k9"
+ },
+ {
+  "id": "dia",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Diamond",
+  "use": "A decision in a flow",
+  "how_it_moves": "Not seen moving",
+  "parts": [],
+  "used_in": [
+   "Wdec",
+   "Wrel"
+  ],
+  "graphics": 13,
+  "still": 13,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 12
+  },
+  "linkedin_posts": 1,
+  "drawing": "p M60,12_L98,40_L60,68_L22,40_Z"
+ },
+ {
+  "id": "tri",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Triangle",
+  "use": "Base of a pyramid or a play mark",
+  "how_it_moves": "Builds level by level",
+  "parts": [],
+  "used_in": [
+   "Wpyr"
+  ],
+  "graphics": 4,
+  "still": 3,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 1,
+  "drawing": "p M60,12_L98,66_H22_Z"
+ },
+ {
+  "id": "tz",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Trapezoid",
+  "use": "One stage of a funnel",
+  "how_it_moves": "Drops in under the last one",
+  "parts": [],
+  "used_in": [
+   "Wfun"
+  ],
+  "graphics": 4,
+  "still": 3,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 3,
+  "drawing": "p M20,22_H100_L82,58_H38_Z"
+ },
+ {
+  "id": "wg",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Wedge",
+  "use": "One slice of a pie or wheel",
+  "how_it_moves": "Not seen moving",
+  "parts": [],
+  "used_in": [
+   "Wpie",
+   "Wwheel"
+  ],
+  "graphics": 5,
+  "still": 5,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 5,
+  "drawing": "p M60,62_L30,18_A52,52_0_0,1_92,20_Z b"
+ },
+ {
+  "id": "slab",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Step or slab with depth",
+  "use": "A level that feels solid",
+  "how_it_moves": "Stacks or lights up",
+  "parts": [],
+  "used_in": [
+   "Wpyr",
+   "Wlayer",
+   "Wstair"
+  ],
+  "graphics": 3,
+  "still": 2,
+  "moving": 1,
+  "creators": {
+   "Diandra Escobar": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "p M20,34_L50,22_L100,30_L70,44_Z b;p M20,34_V48_L70,60_V44_Z m;p M70,60_L100,44_V30_L70,44_Z"
+ },
+ {
+  "id": "poly",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Many-sided shape",
+  "use": "The outline inside a radar chart",
+  "how_it_moves": "Not seen moving",
+  "parts": [],
+  "used_in": [
+   "Wradar"
+  ],
+  "graphics": 2,
+  "still": 2,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 2,
+  "drawing": "p M60,12_L92,32_L82,64_L38,66_L26,34_Z g;p M60,24_L82,36_L70,58_L46,56_L40,38_Z b5"
+ },
+ {
+  "id": "area",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Filled area under a line",
+  "use": "Gives a chart line more weight",
+  "how_it_moves": "Fills in behind the line",
+  "parts": [],
+  "used_in": [
+   "Wdist"
+  ],
+  "graphics": 2,
+  "still": 1,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 1,
+  "drawing": "p M12,64_L34,46_L58,52_L82,26_L108,16_V66_H12_Z b5;p M12,64_L34,46_L58,52_L82,26_L108,16"
+ },
+ {
+  "id": "bubs",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Speech bubble shape",
+  "use": "Turns words into speech",
+  "how_it_moves": "Pops in, then its words type",
+  "parts": [],
+  "used_in": [
+   "bub"
+  ],
+  "graphics": 25,
+  "still": 8,
+  "moving": 17,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 3,
+   "Harry Long": 3,
+   "Nate Herk": 1,
+   "Greg Isenberg": 10
+  },
+  "linkedin_posts": 7,
+  "drawing": "p M24,18_H96_V52_H54_L40,66_V52_H24_Z"
+ },
+ {
+  "id": "band",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Thick arrow piece",
+  "use": "Carries a number and points on to the next",
+  "how_it_moves": "Not seen moving",
+  "parts": [],
+  "used_in": [
+   "Winf"
+  ],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "p M20,26_H80_L100,40_L80,54_H20_L36,40_Z k"
+ },
+ {
+  "id": "burst",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Burst or star",
+  "use": "Makes a result feel big",
+  "how_it_moves": "Spins or bursts out",
+  "parts": [],
+  "used_in": [],
+  "graphics": 10,
+  "still": 2,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 3,
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 1,
+  "drawing": "p M60,8_L67,28_L88,20_L78,38_L100,46_L78,50_L84,70_L64,58_L52,74_L50,55_L28,60_L42,44_L22,32_L44,31_L40,12_L54,26_Z k"
+ },
+ {
+  "id": "pin",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Map pin",
+  "use": "Marks a place",
+  "how_it_moves": "Drops onto the map",
+  "parts": [],
+  "used_in": [
+   "Wpins"
+  ],
+  "graphics": 3,
+  "still": 1,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 1,
+  "drawing": "p M60,68_C40,44_40,16_60,14_C80,16_80,44_60,68_Z k;c 60 32 7 w"
+ },
+ {
+  "id": "star",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Star or sparkle",
+  "use": "A rating or a small bullet mark",
+  "how_it_moves": "Glints or fades in",
+  "parts": [],
+  "used_in": [
+   "Wladder"
+  ],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Diandra Escobar": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M60,12_Q64,36_90,40_Q64,44_60,68_Q56,44_30,40_Q56,36_60,12_Z k"
+ },
+ {
+  "id": "flag",
+  "level": "part",
+  "family": "Shapes",
+  "name": "Flag",
+  "use": "A goal or a deadline",
+  "how_it_moves": "Arrives with its card",
+  "parts": [],
+  "used_in": [
+   "Wstair"
+  ],
+  "graphics": 6,
+  "still": 5,
+  "moving": 1,
+  "creators": {
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 5,
+  "drawing": "l 42 12 42 70;p M42,14_L86,26_L42,40_Z k"
+ },
+ {
+  "id": "ck",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Check mark",
+  "use": "Done, right or included",
+  "how_it_moves": "Draws or pops on a row",
+  "parts": [],
+  "used_in": [
+   "crow",
+   "Wdom",
+   "Wmatr",
+   "Wcheck",
+   "Wterm"
+  ],
+  "graphics": 49,
+  "still": 12,
+  "moving": 37,
+  "creators": {
+   "Nick Saraev": 7,
+   "Harry Long": 2,
+   "Nate Herk": 14,
+   "Greg Isenberg": 15
+  },
+  "linkedin_posts": 11,
+  "drawing": "p M34,42_L52,60_L88,20 g3"
+ },
+ {
+  "id": "xx",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Cross",
+  "use": "Wrong, missing or cancelled",
+  "how_it_moves": "Draws over the thing",
+  "parts": [],
+  "used_in": [
+   "xrow",
+   "Wdom",
+   "Wmatr"
+  ],
+  "graphics": 18,
+  "still": 6,
+  "moving": 12,
+  "creators": {
+   "Harry Long": 2,
+   "Nate Herk": 4,
+   "Greg Isenberg": 8
+  },
+  "linkedin_posts": 4,
+  "drawing": "p M40,20_L80,60 o3;p M80,20_L40,60 o3"
+ },
+ {
+  "id": "qm",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Question mark",
+  "use": "Something unknown or still to answer",
+  "how_it_moves": "Pops, then gives way to the answer",
+  "parts": [],
+  "used_in": [],
+  "graphics": 6,
+  "still": 1,
+  "moving": 5,
+  "creators": {
+   "Harry Long": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 1,
+  "drawing": "t 60 58 ? X"
+ },
+ {
+  "id": "ex",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Warning mark",
+  "use": "A risk or a disclaimer",
+  "how_it_moves": "Pops in",
+  "parts": [],
+  "used_in": [],
+  "graphics": 3,
+  "still": 1,
+  "moving": 2,
+  "creators": {
+   "Nate Herk": 1,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M60,12_L96,66_H24_Z k;t 60 59 ! TW"
+ },
+ {
+  "id": "sign",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Greater or less than sign",
+  "use": "Says which side wins",
+  "how_it_moves": "Pops between two cards",
+  "parts": [],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M42,18_L82,40_L42,62"
+ },
+ {
+  "id": "cur",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Cursor",
+  "use": "Shows who acts, or where to look",
+  "how_it_moves": "Moves, then clicks",
+  "parts": [],
+  "used_in": [
+   "clk",
+   "Wprompt"
+  ],
+  "graphics": 31,
+  "still": 1,
+  "moving": 30,
+  "creators": {
+   "Nick Saraev": 8,
+   "Harry Long": 3,
+   "Nate Herk": 8,
+   "Greg Isenberg": 11
+  },
+  "linkedin_posts": 1,
+  "drawing": "p M48,14_L48,62_L60,51_L68,68_L76,64_L68,48_L84,47_Z f"
+ },
+ {
+  "id": "mk",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Marker swipe",
+  "use": "Hand-made stress on a key word",
+  "how_it_moves": "Swipes across from the left",
+  "parts": [],
+  "used_in": [],
+  "graphics": 10,
+  "still": 1,
+  "moving": 9,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 1,
+  "drawing": "p M20,32_L98,28_L104,50_L24,54_Z h;t 60 48 word T"
+ },
+ {
+  "id": "hl",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Highlight block behind words",
+  "use": "Stresses a word, phrase or sentence",
+  "how_it_moves": "Sweeps along the line",
+  "parts": [],
+  "used_in": [
+   "Wquote",
+   "Wdoc"
+  ],
+  "graphics": 77,
+  "still": 57,
+  "moving": 20,
+  "creators": {
+   "Nick Saraev": 4,
+   "Diandra Escobar": 1,
+   "Harry Long": 2,
+   "Nate Herk": 13,
+   "Greg Isenberg": 19
+  },
+  "linkedin_posts": 38,
+  "drawing": "r 24 26 72 28 2 h;t 60 47 word T"
+ },
+ {
+  "id": "sel",
+  "level": "part",
+  "family": "Marks and signs",
+  "name": "Selection box with handles",
+  "use": "Makes a word look selected",
+  "how_it_moves": "Drags open over the word",
+  "parts": [],
+  "used_in": [],
+  "graphics": 6,
+  "still": 0,
+  "moving": 6,
+  "creators": {
+   "Nick Saraev": 5,
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 22 24 76 32 0 b1;c 22 24 4 b;c 98 56 4 b;t 60 47 word T"
+ },
+ {
+  "id": "hd",
+  "level": "part",
+  "family": "Text",
+  "name": "Headline text",
+  "use": "The line read first",
+  "how_it_moves": "Types, blurs in or slides up",
+  "parts": [],
+  "used_in": [
+   "card",
+   "stamp",
+   "ttl",
+   "srep",
+   "cta",
+   "Wacro",
+   "Wmeta",
+   "Wquote",
+   "Wdoc",
+   "Wtitle",
+   "Wthumb"
+  ],
+  "graphics": 390,
+  "still": 212,
+  "moving": 178,
+  "creators": {
+   "Nick Saraev": 33,
+   "Diandra Escobar": 7,
+   "Harry Long": 22,
+   "Nate Herk": 71,
+   "Greg Isenberg": 105
+  },
+  "linkedin_posts": 152,
+  "drawing": "t 60 50 Headline H"
+ },
+ {
+  "id": "lb",
+  "level": "part",
+  "family": "Text",
+  "name": "Small label text",
+  "use": "Names a part",
+  "how_it_moves": "Fades in after its part",
+  "parts": [],
+  "used_in": [
+   "card",
+   "node",
+   "hbx",
+   "hbar",
+   "sum",
+   "pl",
+   "chip",
+   "tag",
+   "btn",
+   "vsb",
+   "sticky",
+   "lead",
+   "ttl",
+   "bul",
+   "crow",
+   "xrow",
+   "nrow",
+   "irow",
+   "frow",
+   "formula",
+   "cap",
+   "kcap",
+   "auth",
+   "foot",
+   "src",
+   "qcard",
+   "stat",
+   "cnt",
+   "brow",
+   "axs",
+   "leg",
+   "tgt",
+   "tbl",
+   "rgband",
+   "cuT",
+   "cscale",
+   "win",
+   "phone",
+   "sbar",
+   "pbox",
+   "menu",
+   "tab",
+   "toast",
+   "bub",
+   "post",
+   "doc",
+   "cal",
+   "Wcol",
+   "Whbar",
+   "Wpie",
+   "Wshare",
+   "Wheat",
+   "Wscat",
+   "Wradar",
+   "Wgantt",
+   "Wdist",
+   "Wchoro",
+   "Wscale",
+   "Wrace",
+   "Wdec",
+   "Wseq",
+   "Wpipe",
+   "Wtl",
+   "Wloop",
+   "Wmetro",
+   "Wdom",
+   "Whub",
+   "Wnet",
+   "Wpyr",
+   "Wlayer",
+   "Wring",
+   "Wvenn",
+   "Wfun",
+   "Wstair",
+   "Wladder",
+   "Wquad",
+   "Wbub",
+   "Wtech",
+   "Wba",
+   "Wtab",
+   "Wdir",
+   "Wicons",
+   "Wanat",
+   "Wpins",
+   "Wscene",
+   "Wmeta",
+   "Wpost",
+   "Wapp",
+   "Wphone"
+  ],
+  "graphics": 778,
+  "still": 378,
+  "moving": 400,
+  "creators": {
+   "Nick Saraev": 62,
+   "Diandra Escobar": 22,
+   "Harry Long": 33,
+   "Nate Herk": 163,
+   "Greg Isenberg": 214
+  },
+  "linkedin_posts": 284,
+  "drawing": "t 60 44 label L"
+ },
+ {
+  "id": "kw",
+  "level": "part",
+  "family": "Text",
+  "name": "One word in the accent colour",
+  "use": "Pulls the eye to the point",
+  "how_it_moves": "Changes colour as it is said",
+  "parts": [],
+  "used_in": [
+   "kcap",
+   "Wstat",
+   "Wquote"
+  ],
+  "graphics": 73,
+  "still": 36,
+  "moving": 37,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 6,
+   "Harry Long": 3,
+   "Nate Herk": 20,
+   "Greg Isenberg": 10
+  },
+  "linkedin_posts": 33,
+  "drawing": "t 38 46 one L;t 78 46 word LK"
+ },
+ {
+  "id": "num",
+  "level": "part",
+  "family": "Text",
+  "name": "Number",
+  "use": "Gives the order or the amount",
+  "how_it_moves": "Pops, or counts up",
+  "parts": [],
+  "used_in": [
+   "nb",
+   "nrow",
+   "stat",
+   "cnt",
+   "price",
+   "ringp",
+   "brow",
+   "hlcell",
+   "Wcol",
+   "Whbar",
+   "Wstack",
+   "Wpie",
+   "Wwfall",
+   "Wseq",
+   "Wwheel",
+   "Wladder",
+   "Wlist"
+  ],
+  "graphics": 150,
+  "still": 70,
+  "moving": 80,
+  "creators": {
+   "Nick Saraev": 20,
+   "Diandra Escobar": 5,
+   "Harry Long": 6,
+   "Nate Herk": 39,
+   "Greg Isenberg": 23
+  },
+  "linkedin_posts": 57,
+  "drawing": "t 60 60 3 X"
+ },
+ {
+  "id": "mono",
+  "level": "part",
+  "family": "Text",
+  "name": "Code-style text",
+  "use": "Looks like a tool or a terminal",
+  "how_it_moves": "Types letter by letter",
+  "parts": [],
+  "used_in": [
+   "term",
+   "Wterm"
+  ],
+  "graphics": 39,
+  "still": 4,
+  "moving": 35,
+  "creators": {
+   "Nick Saraev": 10,
+   "Nate Herk": 17,
+   "Greg Isenberg": 11
+  },
+  "linkedin_posts": 1,
+  "drawing": "t 60 45 >_run_plan M"
+ },
+ {
+  "id": "ital",
+  "level": "part",
+  "family": "Text",
+  "name": "Slanted serif text",
+  "use": "Adds a softer second voice",
+  "how_it_moves": "Builds word by word",
+  "parts": [],
+  "used_in": [],
+  "graphics": 26,
+  "still": 3,
+  "moving": 23,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 22,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 1,
+  "drawing": "t 60 48 so_much I"
+ },
+ {
+  "id": "hw",
+  "level": "part",
+  "family": "Text",
+  "name": "Handwritten text",
+  "use": "Feels personal and quick",
+  "how_it_moves": "Writes on",
+  "parts": [],
+  "used_in": [
+   "note"
+  ],
+  "graphics": 33,
+  "still": 20,
+  "moving": 13,
+  "creators": {
+   "Nick Saraev": 6,
+   "Diandra Escobar": 1,
+   "Harry Long": 4,
+   "Greg Isenberg": 9
+  },
+  "linkedin_posts": 13,
+  "drawing": "t 60 48 by_hand W"
+ },
+ {
+  "id": "pix",
+  "level": "part",
+  "family": "Text",
+  "name": "Pixel lettering",
+  "use": "Old computer look",
+  "how_it_moves": "Assembles from blocks",
+  "parts": [],
+  "used_in": [],
+  "graphics": 6,
+  "still": 1,
+  "moving": 5,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 26 28 6 24 0 f;r 32 28 12 6 0 f;r 32 46 12 6 0 f;r 52 28 6 24 0 f;r 58 46 12 6 0 f;r 78 28 6 24 0 f;r 84 28 8 6 0 f;r 84 46 8 6 0 f;r 90 28 6 24 0 f"
+ },
+ {
+  "id": "cut",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Cut-out person",
+  "use": "Puts a face in front of the design",
+  "how_it_moves": "Slides in or shrinks to a circle",
+  "parts": [],
+  "used_in": [
+   "Wthumb"
+  ],
+  "graphics": 14,
+  "still": 12,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 12,
+  "drawing": "c 60 26 12 m;p M34,72_Q36,42_60,42_Q84,42_86,72_Z m"
+ },
+ {
+  "id": "ph",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Photo or picture",
+  "use": "Shows the real thing",
+  "how_it_moves": "Zooms, slides or swaps",
+  "parts": [],
+  "used_in": [
+   "cam",
+   "ccam",
+   "Wba",
+   "Wcoll",
+   "Wquote",
+   "Wmeme",
+   "Wedit",
+   "Wroll"
+  ],
+  "graphics": 177,
+  "still": 134,
+  "moving": 43,
+  "creators": {
+   "Nick Saraev": 17,
+   "Diandra Escobar": 2,
+   "Harry Long": 6,
+   "Nate Herk": 16,
+   "Greg Isenberg": 82
+  },
+  "linkedin_posts": 54,
+  "drawing": "r 22 14 76 52 4;c 42 30 6 k;p M22,58_L46,40_L62,52_L78,36_L98,54_V66_H22_Z m"
+ },
+ {
+  "id": "av",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Round person picture",
+  "use": "Stands for a person or an owner",
+  "how_it_moves": "Pops in beside a row",
+  "parts": [],
+  "used_in": [
+   "auth",
+   "post",
+   "Wpost",
+   "Wchat"
+  ],
+  "graphics": 173,
+  "still": 153,
+  "moving": 20,
+  "creators": {
+   "Nick Saraev": 2,
+   "Diandra Escobar": 5,
+   "Harry Long": 7,
+   "Nate Herk": 6,
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 146,
+  "drawing": "c 60 40 26;c 60 33 9 f;p M42,58_Q60,38_78,58_Z f"
+ },
+ {
+  "id": "stick",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Stick figure",
+  "use": "Plays the customer, owner or user",
+  "how_it_moves": "Pops in and changes pose",
+  "parts": [],
+  "used_in": [
+   "Wscene"
+  ],
+  "graphics": 27,
+  "still": 7,
+  "moving": 20,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Greg Isenberg": 19
+  },
+  "linkedin_posts": 7,
+  "drawing": "c 60 20 9;l 60 29 60 50;l 42 38 78 38;l 60 50 46 70;l 60 50 74 70"
+ },
+ {
+  "id": "masc",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Mascot",
+  "use": "A repeating character that carries the story",
+  "how_it_moves": "Pops, walks or peeks over a card",
+  "parts": [],
+  "used_in": [],
+  "graphics": 24,
+  "still": 3,
+  "moving": 21,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 7,
+   "Greg Isenberg": 12
+  },
+  "linkedin_posts": 3,
+  "drawing": "r 38 22 44 34 8 k;r 48 32 6 9 0 w;r 66 32 6 9 0 w;r 44 56 7 10 0 k;r 69 56 7 10 0 k"
+ },
+ {
+  "id": "ic",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Icon",
+  "use": "Says a word without writing it",
+  "how_it_moves": "Pops in one by one",
+  "parts": [],
+  "used_in": [
+   "itile",
+   "irow",
+   "sbar",
+   "toast",
+   "Wwheel",
+   "Wgrid",
+   "Wcols",
+   "Wicons",
+   "Wacro"
+  ],
+  "graphics": 107,
+  "still": 36,
+  "moving": 71,
+  "creators": {
+   "Nick Saraev": 7,
+   "Diandra Escobar": 2,
+   "Harry Long": 2,
+   "Nate Herk": 24,
+   "Greg Isenberg": 38
+  },
+  "linkedin_posts": 34,
+  "drawing": "c 60 40 11;l 60 18 60 25;l 60 55 60 62;l 38 40 45 40;l 75 40 82 40;l 44 24 49 29;l 71 51 76 56;l 76 24 71 29;l 49 51 44 56"
+ },
+ {
+  "id": "lg",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Logo",
+  "use": "Names a tool or company",
+  "how_it_moves": "Pops in",
+  "parts": [],
+  "used_in": [
+   "Whub",
+   "Wdir",
+   "Wpins",
+   "Wthumb"
+  ],
+  "graphics": 78,
+  "still": 46,
+  "moving": 32,
+  "creators": {
+   "Nick Saraev": 8,
+   "Harry Long": 6,
+   "Nate Herk": 7,
+   "Greg Isenberg": 14
+  },
+  "linkedin_posts": 43,
+  "drawing": "r 40 20 40 40 10 b;t 60 48 A TW"
+ },
+ {
+  "id": "emo",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Emoji",
+  "use": "A quick mood or topic sign",
+  "how_it_moves": "Not seen moving alone",
+  "parts": [],
+  "used_in": [],
+  "graphics": 18,
+  "still": 18,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 16
+  },
+  "linkedin_posts": 2,
+  "drawing": "c 60 40 25 h;c 51 34 3 f;c 69 34 3 f;p M47,46_Q60,60_73,46"
+ },
+ {
+  "id": "obj",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Drawn object",
+  "use": "A thing that stands for the idea, like a house or a key",
+  "how_it_moves": "Grows, falls, breaks or is carried over",
+  "parts": [],
+  "used_in": [
+   "Wdom",
+   "Wtech",
+   "Wsee",
+   "Wanat",
+   "Wscene",
+   "Wmeta"
+  ],
+  "graphics": 79,
+  "still": 36,
+  "moving": 43,
+  "creators": {
+   "Nick Saraev": 6,
+   "Diandra Escobar": 5,
+   "Harry Long": 3,
+   "Nate Herk": 8,
+   "Greg Isenberg": 25
+  },
+  "linkedin_posts": 32,
+  "drawing": "p M28,40_L60,16_L92,40_V68_H28_Z;r 52 48 16 20 0 k"
+ },
+ {
+  "id": "o3d",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "3D object",
+  "use": "Adds depth and weight",
+  "how_it_moves": "Turns, or the camera flies past",
+  "parts": [],
+  "used_in": [
+   "Wscene"
+  ],
+  "graphics": 16,
+  "still": 6,
+  "moving": 10,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Nate Herk": 7,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 6,
+  "drawing": "p M60,10_L94,26_L60,42_L26,26_Z m;p M26,26_V56_L60,72_V42_Z b;p M94,26_V56_L60,72_V42_Z"
+ },
+ {
+  "id": "land",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Map shape",
+  "use": "Ground for places",
+  "how_it_moves": "Slides in before the pins",
+  "parts": [],
+  "used_in": [
+   "Wchoro",
+   "Wpins"
+  ],
+  "graphics": 6,
+  "still": 3,
+  "moving": 3,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 3,
+  "drawing": "p M18,28_L40,16_L62,24_L88,14_L104,32_L96,56_L66,66_L40,58_L20,54_Z m"
+ },
+ {
+  "id": "coin",
+  "level": "part",
+  "family": "Pictures and figures",
+  "name": "Coin",
+  "use": "Money, in a small moving form",
+  "how_it_moves": "Pops, stacks or travels",
+  "parts": [],
+  "used_in": [],
+  "graphics": 7,
+  "still": 0,
+  "moving": 7,
+  "creators": {
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 0,
+  "drawing": "c 60 40 24 h;c 60 40 24;t 60 50 $ T"
+ },
+ {
+  "id": "glow",
+  "level": "part",
+  "family": "Surface effects",
+  "name": "Glow",
+  "use": "Pulls the eye on a dark ground",
+  "how_it_moves": "Swells behind the object",
+  "parts": [],
+  "used_in": [
+   "Wtitle"
+  ],
+  "graphics": 47,
+  "still": 6,
+  "moving": 41,
+  "creators": {
+   "Nick Saraev": 2,
+   "Diandra Escobar": 6,
+   "Harry Long": 7,
+   "Nate Herk": 24,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 2,
+  "drawing": "c 60 40 34 k1;c 60 40 24 k2;c 60 40 12 k"
+ },
+ {
+  "id": "light",
+  "level": "part",
+  "family": "Surface effects",
+  "name": "Light running round a border",
+  "use": "Keeps a still card alive",
+  "how_it_moves": "Travels round the edge",
+  "parts": [],
+  "used_in": [],
+  "graphics": 7,
+  "still": 0,
+  "moving": 7,
+  "creators": {
+   "Nate Herk": 7
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 22 16 76 48 8;p M50,16_H90_Q98,16_98,26 o5"
+ },
+ {
+  "id": "grad",
+  "level": "part",
+  "family": "Surface effects",
+  "name": "Colour fade",
+  "use": "Gives a flat ground depth",
+  "how_it_moves": "Stays still behind the content",
+  "parts": [],
+  "used_in": [],
+  "graphics": 13,
+  "still": 9,
+  "moving": 4,
+  "creators": {
+   "Nate Herk": 1,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 9,
+  "drawing": "r 16 14 88 52 6 G"
+ },
+ {
+  "id": "blur",
+  "level": "part",
+  "family": "Surface effects",
+  "name": "Blurred ground",
+  "use": "Pushes the back away from the point",
+  "how_it_moves": "Blurs as the card lands",
+  "parts": [],
+  "used_in": [],
+  "graphics": 9,
+  "still": 3,
+  "moving": 6,
+  "creators": {
+   "Nick Saraev": 3,
+   "Diandra Escobar": 1,
+   "Nate Herk": 3,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 18 14 84 52 6 B;r 40 28 40 24 4 w"
+ },
+ {
+  "id": "dim",
+  "level": "part",
+  "family": "Surface effects",
+  "name": "Dimmed rest",
+  "use": "Leaves one item lit",
+  "how_it_moves": "The rest fades down",
+  "parts": [],
+  "used_in": [],
+  "graphics": 13,
+  "still": 0,
+  "moving": 13,
+  "creators": {
+   "Nick Saraev": 3,
+   "Harry Long": 1,
+   "Nate Herk": 6,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 0,
+  "drawing": "x 24 16 60 g;x 24 28 50 g;r 20 36 80 14 3 k;x 24 58 56 g"
+ },
+ {
+  "id": "grid",
+  "level": "part",
+  "family": "Surface effects",
+  "name": "Grid or dot ground",
+  "use": "Makes the ground feel like a canvas",
+  "how_it_moves": "Drifts slowly",
+  "parts": [],
+  "used_in": [],
+  "graphics": 9,
+  "still": 2,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 3,
+   "Nate Herk": 2,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M20,12_V68_M36,12_V68_M52,12_V68_M68,12_V68_M84,12_V68_M100,12_V68_M12,20_H108_M12,36_H108_M12,52_H108_M12,66_H108 g"
+ },
+ {
+  "id": "paper",
+  "level": "part",
+  "family": "Surface effects",
+  "name": "Paper ground",
+  "use": "Makes digital text feel printed",
+  "how_it_moves": "Not seen moving",
+  "parts": [],
+  "used_in": [],
+  "graphics": 12,
+  "still": 12,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 11,
+  "drawing": "p M24,8_H88_L100,20_V72_H24_Z;p M88,8_V20_H100"
+ },
+ {
+  "id": "card",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Card with a heading and text",
+  "use": "Holds one idea",
+  "how_it_moves": "Pops in, one after another",
+  "parts": [
+   "bx",
+   "hd",
+   "lb"
+  ],
+  "used_in": [
+   "Wdash",
+   "Wflow",
+   "Wstep",
+   "Winf",
+   "Worg",
+   "Wmind",
+   "Wquad",
+   "Wgrid",
+   "Wvs2",
+   "Wba",
+   "Wcols",
+   "Wacro",
+   "Wcoll",
+   "Wsplit"
+  ],
+  "graphics": 221,
+  "still": 91,
+  "moving": 130,
+  "creators": {
+   "Nick Saraev": 26,
+   "Diandra Escobar": 4,
+   "Harry Long": 13,
+   "Nate Herk": 48,
+   "Greg Isenberg": 64
+  },
+  "linkedin_posts": 66,
+  "drawing": "r 22 12 76 56 7 w;X 32 22 40;x 32 34 56;x 32 43 50;x 32 52 54"
+ },
+ {
+  "id": "node",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Flow box",
+  "use": "One step or actor in a flow",
+  "how_it_moves": "Pops as the arrow reaches it",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [
+   "Wflow",
+   "Wdec",
+   "Wseq",
+   "Wlane",
+   "Wpipe",
+   "Wloop",
+   "Wfan",
+   "Wmrg",
+   "Worg",
+   "Wside"
+  ],
+  "graphics": 61,
+  "still": 49,
+  "moving": 12,
+  "creators": {
+   "Nick Saraev": 4,
+   "Nate Herk": 4,
+   "Greg Isenberg": 41
+  },
+  "linkedin_posts": 12,
+  "drawing": "r 28 26 64 28 4 w;t 60 44 step L"
+ },
+ {
+  "id": "hbx",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Titled frame round other boxes",
+  "use": "Says that these boxes belong together",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [
+   "Wlane"
+  ],
+  "graphics": 35,
+  "still": 35,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 35
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 12 10 96 60 4;t 60 22 group L;r 20 32 24 22 3 b;r 48 32 24 22 3 b;r 76 32 24 22 3 b"
+ },
+ {
+  "id": "hbar",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Coloured heading strip",
+  "use": "Names a column or a card",
+  "how_it_moves": "Arrives with its card",
+  "parts": [
+   "bar",
+   "lb"
+  ],
+  "used_in": [
+   "Worg",
+   "Wvs2",
+   "Wcols",
+   "Wtab"
+  ],
+  "graphics": 13,
+  "still": 11,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 2
+  },
+  "linkedin_posts": 11,
+  "drawing": "r 22 14 76 52 5 w;r 22 14 76 15 5 b;x 32 40 54;x 32 50 46"
+ },
+ {
+  "id": "sum",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Closing strip with the takeaway",
+  "use": "Ends the picture on one line",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 9,
+  "still": 9,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 9
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 10 48 100 18 5 k;x 20 55 78 w;r 14 14 26 24 3;r 47 14 26 24 3;r 80 14 26 24 3"
+ },
+ {
+  "id": "pl",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Pill label",
+  "use": "Names a thing on top of a picture",
+  "how_it_moves": "Pops, stacks or falls into a pile",
+  "parts": [
+   "pil",
+   "lb"
+  ],
+  "used_in": [
+   "Wmetro",
+   "Wsee",
+   "Wtitle"
+  ],
+  "graphics": 61,
+  "still": 10,
+  "moving": 51,
+  "creators": {
+   "Nick Saraev": 5,
+   "Diandra Escobar": 2,
+   "Harry Long": 13,
+   "Nate Herk": 17,
+   "Greg Isenberg": 16
+  },
+  "linkedin_posts": 8,
+  "drawing": "r 26 28 68 24 12 b;t 60 44 label LW"
+ },
+ {
+  "id": "chip",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Status chip",
+  "use": "Gives the state of a row",
+  "how_it_moves": "Changes from waiting to done",
+  "parts": [
+   "pil",
+   "lb"
+  ],
+  "used_in": [
+   "Wtab"
+  ],
+  "graphics": 31,
+  "still": 7,
+  "moving": 24,
+  "creators": {
+   "Nick Saraev": 4,
+   "Nate Herk": 15,
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 5,
+  "drawing": "r 32 28 56 22 11 g5;t 60 43 done L"
+ },
+ {
+  "id": "tag",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Tag",
+  "use": "Marks one item as special",
+  "how_it_moves": "Drops on a corner",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [
+   "Wanat"
+  ],
+  "graphics": 31,
+  "still": 18,
+  "moving": 13,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Harry Long": 5,
+   "Nate Herk": 6,
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 14,
+  "drawing": "p M28,26_H84_L98,40_L84,54_H28_Z k;t 56 44 tag LW"
+ },
+ {
+  "id": "nb",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Number badge",
+  "use": "Gives the reading order",
+  "how_it_moves": "Pops with its step",
+  "parts": [
+   "ci",
+   "num"
+  ],
+  "used_in": [
+   "Wstep",
+   "Winf",
+   "Wpyr",
+   "Wstair",
+   "Wgrid"
+  ],
+  "graphics": 27,
+  "still": 23,
+  "moving": 4,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Harry Long": 1,
+   "Nate Herk": 3
+  },
+  "linkedin_posts": 22,
+  "drawing": "c 60 40 20 b;t 60 47 1 TW"
+ },
+ {
+  "id": "itile",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Icon tile",
+  "use": "Turns an app or idea into one square",
+  "how_it_moves": "Pops in one by one",
+  "parts": [
+   "bx",
+   "ic"
+  ],
+  "used_in": [
+   "Whub",
+   "Worb",
+   "Wmind",
+   "Wicons"
+  ],
+  "graphics": 38,
+  "still": 8,
+  "moving": 30,
+  "creators": {
+   "Nick Saraev": 4,
+   "Harry Long": 2,
+   "Nate Herk": 11,
+   "Greg Isenberg": 14
+  },
+  "linkedin_posts": 7,
+  "drawing": "r 38 18 44 44 10 b;c 60 40 9 w;l 60 27 60 53 w;l 47 40 73 40 w"
+ },
+ {
+  "id": "btn",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Button",
+  "use": "Shows an action",
+  "how_it_moves": "Is pressed by a cursor",
+  "parts": [
+   "pil",
+   "lb"
+  ],
+  "used_in": [
+   "Wapp",
+   "Wphone",
+   "Wprompt"
+  ],
+  "graphics": 25,
+  "still": 7,
+  "moving": 18,
+  "creators": {
+   "Nick Saraev": 3,
+   "Nate Herk": 8,
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 7,
+  "drawing": "r 26 28 68 24 7 k;t 60 44 Send LW"
+ },
+ {
+  "id": "stamp",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Tilted stamp",
+  "use": "Gives a loud verdict",
+  "how_it_moves": "Slams down",
+  "parts": [
+   "bx",
+   "hd"
+  ],
+  "used_in": [],
+  "graphics": 6,
+  "still": 0,
+  "moving": 6,
+  "creators": {
+   "Nate Herk": 6
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M22,32_L96,20_L100,46_L26,58_Z o3;t 60 44 NO TK"
+ },
+ {
+  "id": "stack",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Stack of cards",
+  "use": "Shows that there are many",
+  "how_it_moves": "Fans out or piles up",
+  "parts": [
+   "bx"
+  ],
+  "used_in": [
+   "Wcoll"
+  ],
+  "graphics": 14,
+  "still": 0,
+  "moving": 14,
+  "creators": {
+   "Nick Saraev": 2,
+   "Diandra Escobar": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 10
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 36 10 60 40 5 w;r 30 18 60 40 5 w;r 24 26 60 40 5 w;x 32 36 40;x 32 46 34"
+ },
+ {
+  "id": "vsb",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "VS badge",
+  "use": "Joins two sides of a comparison",
+  "how_it_moves": "Pops between two cards",
+  "parts": [
+   "ci",
+   "lb"
+  ],
+  "used_in": [
+   "Wmind",
+   "Wvs2",
+   "Wcols"
+  ],
+  "graphics": 6,
+  "still": 4,
+  "moving": 2,
+  "creators": {
+   "Nate Herk": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 4,
+  "drawing": "r 14 18 38 44 5 w;r 68 18 38 44 5 w;c 60 40 13 k;t 60 44 VS LW"
+ },
+ {
+  "id": "note",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Side note with an arrow",
+  "use": "Explains one odd value",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "hw",
+   "ca"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "t 34 28 look_here W2;p M50,34_Q70,38_76,54;p M68,50_L77,56_L82,46"
+ },
+ {
+  "id": "sticky",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Sticky note",
+  "use": "Adds a late or new number",
+  "how_it_moves": "Slaps on",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 0,
+  "moving": 1,
+  "creators": {
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M34,14_H88_V54_L76,68_H34_Z h;x 42 28 34;x 42 38 26"
+ },
+ {
+  "id": "lead",
+  "level": "group",
+  "family": "Boxes and labels",
+  "name": "Callout with a leader line",
+  "use": "Names one spot in a picture",
+  "how_it_moves": "Line draws, then the label shows",
+  "parts": [
+   "dot",
+   "ln",
+   "lb"
+  ],
+  "used_in": [
+   "Wscene"
+  ],
+  "graphics": 13,
+  "still": 6,
+  "moving": 7,
+  "creators": {
+   "Nate Herk": 6,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 6,
+  "drawing": "c 36 56 5 k;p M36,56_L58,28_H100;t 80 24 label S"
+ },
+ {
+  "id": "ttl",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Title with a smaller line",
+  "use": "Opens the picture",
+  "how_it_moves": "Types or blurs in first",
+  "parts": [
+   "hd",
+   "lb"
+  ],
+  "used_in": [
+   "Wstat",
+   "Whbar",
+   "Wflow",
+   "Wgrid",
+   "Wvs2",
+   "Wlist",
+   "Wtitle"
+  ],
+  "graphics": 127,
+  "still": 92,
+  "moving": 35,
+  "creators": {
+   "Nick Saraev": 15,
+   "Diandra Escobar": 3,
+   "Harry Long": 1,
+   "Nate Herk": 13,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 89,
+  "drawing": "X 22 28 76;x 34 46 52"
+ },
+ {
+  "id": "bul",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Bullet line",
+  "use": "Packs detail under a heading",
+  "how_it_moves": "Appears line by line",
+  "parts": [
+   "dot",
+   "lb"
+  ],
+  "used_in": [
+   "Winf",
+   "Wcols"
+  ],
+  "graphics": 40,
+  "still": 37,
+  "moving": 3,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Greg Isenberg": 20
+  },
+  "linkedin_posts": 19,
+  "drawing": "c 26 26 3 f;x 36 24 58;c 26 40 3 f;x 36 38 50;c 26 54 3 f;x 36 52 54"
+ },
+ {
+  "id": "crow",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Check row",
+  "use": "Shows what is done or included",
+  "how_it_moves": "Ticks one at a time",
+  "parts": [
+   "ck",
+   "lb"
+  ],
+  "used_in": [
+   "Wcheck"
+  ],
+  "graphics": 17,
+  "still": 9,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 2,
+   "Harry Long": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 9,
+  "drawing": "p M20,24_L25,30_L34,18 g3;x 44 22 54;p M20,50_L25,56_L34,44 g3;x 44 48 46"
+ },
+ {
+  "id": "xrow",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Cross row",
+  "use": "Shows what to avoid",
+  "how_it_moves": "Crosses appear one at a time",
+  "parts": [
+   "xx",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 3,
+  "moving": 1,
+  "creators": {
+   "Harry Long": 1
+  },
+  "linkedin_posts": 3,
+  "drawing": "p M20,18_L32,30 o3;p M32,18_L20,30 o3;x 44 22 54;p M20,44_L32,56 o3;p M32,44_L20,56 o3;x 44 48 46"
+ },
+ {
+  "id": "nrow",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Numbered row",
+  "use": "A step or a rank with its text",
+  "how_it_moves": "Drops in one by one",
+  "parts": [
+   "num",
+   "lb"
+  ],
+  "used_in": [
+   "Wstep",
+   "Wlist"
+  ],
+  "graphics": 26,
+  "still": 17,
+  "moving": 9,
+  "creators": {
+   "Harry Long": 3,
+   "Nate Herk": 4,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 15,
+  "drawing": "t 26 30 1 T;X 42 22 50;t 26 60 2 T;X 42 52 44"
+ },
+ {
+  "id": "irow",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Icon row",
+  "use": "Lists tools, features or signs",
+  "how_it_moves": "Slides in one by one",
+  "parts": [
+   "ic",
+   "lb"
+  ],
+  "used_in": [
+   "Wdir"
+  ],
+  "graphics": 10,
+  "still": 3,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 3,
+  "drawing": "r 18 16 18 18 5 b;X 44 20 50;r 18 46 18 18 5 k;X 44 50 44"
+ },
+ {
+  "id": "frow",
+  "level": "group",
+  "family": "Text groups",
+  "name": "App list row",
+  "use": "Looks like an inbox or a log",
+  "how_it_moves": "Rows fill from the top",
+  "parts": [
+   "lb"
+  ],
+  "used_in": [
+   "Wmail"
+  ],
+  "graphics": 14,
+  "still": 2,
+  "moving": 12,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 7,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 1,
+  "drawing": "c 26 24 8 m;X 42 18 40;x 42 28 54;c 26 54 8 m;X 42 48 34;x 42 58 50"
+ },
+ {
+  "id": "pair",
+  "level": "group",
+  "family": "Text groups",
+  "name": "From and to pair",
+  "use": "Shows a change in the smallest space",
+  "how_it_moves": "Second box lands after the arrow",
+  "parts": [
+   "bx",
+   "ar"
+  ],
+  "used_in": [],
+  "graphics": 8,
+  "still": 6,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 6,
+  "drawing": "r 14 28 34 24 4 w;a 52 40 68 40;r 72 28 34 24 4 b"
+ },
+ {
+  "id": "srep",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Struck word with its replacement",
+  "use": "Swaps an old idea for a new one",
+  "how_it_moves": "Strikes, then the new word types",
+  "parts": [
+   "st",
+   "hd"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 0,
+  "moving": 4,
+  "creators": {
+   "Nate Herk": 2,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "t 60 30 old L;l 42 26 78 26 o3;t 60 58 new TK"
+ },
+ {
+  "id": "formula",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Formula line",
+  "use": "Shows how a number is worked out",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "ln",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "X 26 28 60;l 22 40 90 40;X 36 48 40;t 102 44 % L"
+ },
+ {
+  "id": "cap",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Caption",
+  "use": "Shows the words being said",
+  "how_it_moves": "Swaps with the speech",
+  "parts": [
+   "lb"
+  ],
+  "used_in": [
+   "Wmeme",
+   "Wthumb",
+   "Wsplit",
+   "Wface",
+   "Wroll"
+  ],
+  "graphics": 60,
+  "still": 41,
+  "moving": 19,
+  "creators": {
+   "Nick Saraev": 5,
+   "Diandra Escobar": 4,
+   "Harry Long": 2,
+   "Nate Herk": 14,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 29,
+  "drawing": "r 24 30 72 22 5 f;t 60 45 said_now LW"
+ },
+ {
+  "id": "kcap",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Caption with one stressed word",
+  "use": "Shows speech and what matters in it",
+  "how_it_moves": "Builds word by word",
+  "parts": [
+   "lb",
+   "kw"
+  ],
+  "used_in": [
+   "Wface"
+  ],
+  "graphics": 28,
+  "still": 6,
+  "moving": 22,
+  "creators": {
+   "Diandra Escobar": 3,
+   "Harry Long": 1,
+   "Nate Herk": 15,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 5,
+  "drawing": "t 40 46 this L;t 78 47 word TK"
+ },
+ {
+  "id": "cta",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Comment-this-word strip",
+  "use": "Asks for one simple reply",
+  "how_it_moves": "Pops at the very end",
+  "parts": [
+   "bx",
+   "hd"
+  ],
+  "used_in": [],
+  "graphics": 21,
+  "still": 16,
+  "moving": 5,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 4
+  },
+  "linkedin_posts": 16,
+  "drawing": "r 12 30 96 22 5 f;t 60 45 Comment_GO LW"
+ },
+ {
+  "id": "auth",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Name line with a picture",
+  "use": "Says who made or said it",
+  "how_it_moves": "Arrives with its card",
+  "parts": [
+   "av",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 149,
+  "still": 143,
+  "moving": 6,
+  "creators": {
+   "Nick Saraev": 1,
+   "Harry Long": 3,
+   "Nate Herk": 2,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 140,
+  "drawing": "c 30 40 13 m;X 50 32 46;x 50 44 34"
+ },
+ {
+  "id": "foot",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Footer strip",
+  "use": "Carries the name on every post",
+  "how_it_moves": "Arrives with its card",
+  "parts": [
+   "bar",
+   "lb"
+  ],
+  "used_in": [
+   "Wgrid"
+  ],
+  "graphics": 52,
+  "still": 51,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 50,
+  "drawing": "r 12 12 96 56 4;r 12 54 96 14 0 b;c 24 61 4 w;x 34 59 44 w"
+ },
+ {
+  "id": "src",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Source line",
+  "use": "Says where the number came from",
+  "how_it_moves": "Fades in last",
+  "parts": [
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 16,
+  "still": 8,
+  "moving": 8,
+  "creators": {
+   "Nate Herk": 8,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 7,
+  "drawing": "r 18 12 84 42 4 m;x 18 62 50"
+ },
+ {
+  "id": "qcard",
+  "level": "group",
+  "family": "Text groups",
+  "name": "Quote card",
+  "use": "Brings in someone else's words",
+  "how_it_moves": "Slides under the footage",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 11,
+  "still": 3,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 3,
+  "drawing": "r 18 14 84 52 6 w;t 30 38 “ X;x 44 30 46;x 44 40 50;x 44 50 34"
+ },
+ {
+  "id": "stat",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Big number with a label",
+  "use": "Makes one number the point",
+  "how_it_moves": "Counts up",
+  "parts": [
+   "num",
+   "lb"
+  ],
+  "used_in": [
+   "Wstat",
+   "Wline",
+   "Wdonut",
+   "Wshare",
+   "Wgauge",
+   "Wdash",
+   "Wfun",
+   "Wba"
+  ],
+  "graphics": 51,
+  "still": 17,
+  "moving": 34,
+  "creators": {
+   "Nick Saraev": 9,
+   "Diandra Escobar": 2,
+   "Harry Long": 2,
+   "Nate Herk": 21,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 15,
+  "drawing": "t 60 46 47% X;x 38 58 44"
+ },
+ {
+  "id": "cnt",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Counter",
+  "use": "Shows a number changing",
+  "how_it_moves": "Rolls up or down",
+  "parts": [
+   "num",
+   "lb"
+  ],
+  "used_in": [
+   "Wdonut",
+   "Wwaf"
+  ],
+  "graphics": 22,
+  "still": 0,
+  "moving": 22,
+  "creators": {
+   "Nick Saraev": 11,
+   "Harry Long": 1,
+   "Nate Herk": 9,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 30 24 60 32 6 f;t 60 47 0128 M2"
+ },
+ {
+  "id": "price",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Price tag",
+  "use": "Gives the cost of a thing",
+  "how_it_moves": "Drops, or is struck and replaced",
+  "parts": [
+   "bx",
+   "num"
+  ],
+  "used_in": [],
+  "graphics": 9,
+  "still": 0,
+  "moving": 9,
+  "creators": {
+   "Nick Saraev": 3,
+   "Nate Herk": 1,
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M24,40_L40,22_H98_V58_H40_Z g5;c 42 40 4 w;t 72 46 $49 L"
+ },
+ {
+  "id": "pbar",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Progress bar",
+  "use": "Shows how far along",
+  "how_it_moves": "Fills from the left",
+  "parts": [
+   "bar",
+   "trk"
+  ],
+  "used_in": [
+   "Wshare",
+   "Wpipe"
+  ],
+  "graphics": 16,
+  "still": 3,
+  "moving": 13,
+  "creators": {
+   "Nick Saraev": 4,
+   "Nate Herk": 8,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 3,
+  "drawing": "r 14 34 92 12 6 m;r 14 34 58 12 6 b;t 60 26 63% S"
+ },
+ {
+  "id": "ringp",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Progress ring",
+  "use": "Time left, or a share",
+  "how_it_moves": "Fills or empties round",
+  "parts": [
+   "rg",
+   "num"
+  ],
+  "used_in": [
+   "Wdonut",
+   "Wdash"
+  ],
+  "graphics": 7,
+  "still": 0,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 2,
+   "Harry Long": 2,
+   "Nate Herk": 2,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "c 60 40 24 m9;p M60,16_A24,24_0_1,1_37,47 k9;t 60 45 70 L"
+ },
+ {
+  "id": "meter",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Meter made of blocks",
+  "use": "Shows use against a limit",
+  "how_it_moves": "Blocks light one by one",
+  "parts": [
+   "sqc"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 1,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 2
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 16 30 14 20 2 b;r 34 30 14 20 2 b;r 52 30 14 20 2 b;r 70 30 14 20 2 m;r 88 30 14 20 2 m"
+ },
+ {
+  "id": "slid",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Slider",
+  "use": "Puts a value on a scale",
+  "how_it_moves": "Knob drops or slides",
+  "parts": [
+   "trk",
+   "dot"
+  ],
+  "used_in": [
+   "Wscale"
+  ],
+  "graphics": 4,
+  "still": 0,
+  "moving": 4,
+  "creators": {
+   "Nick Saraev": 2,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 14 37 92 6 3 m;c 72 40 9 k;t 18 60 low S;t 100 60 high S"
+ },
+ {
+  "id": "tog",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Toggle switch",
+  "use": "On or off, one or the other",
+  "how_it_moves": "Flips",
+  "parts": [
+   "pil",
+   "ci"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 2,
+  "moving": 1,
+  "creators": {
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "r 36 28 48 24 12 g6;c 72 40 9 w"
+ },
+ {
+  "id": "pdot",
+  "level": "group",
+  "family": "Numbers and progress",
+  "name": "Progress dots",
+  "use": "Shows the part you are on",
+  "how_it_moves": "Next dot lights",
+  "parts": [
+   "dot"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 0,
+  "moving": 1,
+  "creators": {
+   "Harry Long": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "c 28 40 5 b;c 44 40 5 b;c 60 40 5 k;c 76 40 5 m;c 92 40 5 m"
+ },
+ {
+  "id": "brow",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Bar row: name, bar, value",
+  "use": "One line of a bar chart",
+  "how_it_moves": "Bar grows while the value counts",
+  "parts": [
+   "lb",
+   "bar",
+   "num"
+  ],
+  "used_in": [
+   "Whbar",
+   "Wdash"
+  ],
+  "graphics": 14,
+  "still": 5,
+  "moving": 9,
+  "creators": {
+   "Nick Saraev": 5,
+   "Nate Herk": 4,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 4,
+  "drawing": "x 8 38 22;r 34 32 52 16 3 b;t 100 45 52 L"
+ },
+ {
+  "id": "cols",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Set of columns",
+  "use": "Compares amounts side by side",
+  "how_it_moves": "Columns grow from the base",
+  "parts": [
+   "bar",
+   "ln"
+  ],
+  "used_in": [
+   "Wcol",
+   "Wdash"
+  ],
+  "graphics": 12,
+  "still": 4,
+  "moving": 8,
+  "creators": {
+   "Harry Long": 1,
+   "Nate Herk": 4,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 3,
+  "drawing": "r 24 44 14 24 1 m;r 44 34 14 34 1 m;r 64 24 14 44 1 m;r 84 12 14 56 1 k;l 16 68 106 68"
+ },
+ {
+  "id": "axs",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Axes with labels",
+  "use": "Gives a chart its scale",
+  "how_it_moves": "Fades in first",
+  "parts": [
+   "ln",
+   "lb"
+  ],
+  "used_in": [
+   "Wcol",
+   "Wstack",
+   "Wline",
+   "Wscat",
+   "Wwfall",
+   "Wdist",
+   "Wquad"
+  ],
+  "graphics": 17,
+  "still": 14,
+  "moving": 3,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 13,
+  "drawing": "p M22,10_V62_H108;t 12 18 9 S;t 12 40 5 S;t 40 74 a S;t 70 74 b S;t 98 74 c S"
+ },
+ {
+  "id": "leg",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Legend",
+  "use": "Says what each colour means",
+  "how_it_moves": "Arrives with its card",
+  "parts": [
+   "dot",
+   "lb"
+  ],
+  "used_in": [
+   "Wstack",
+   "Wpie",
+   "Wheat"
+  ],
+  "graphics": 7,
+  "still": 6,
+  "moving": 1,
+  "creators": {
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 6,
+  "drawing": "c 34 26 6 b;x 46 24 40;c 34 42 6 k;x 46 40 34;c 34 58 6 m;x 46 56 44"
+ },
+ {
+  "id": "tgt",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Target or limit line",
+  "use": "Shows good against not enough",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "dl",
+   "lb"
+  ],
+  "used_in": [
+   "Wradar"
+  ],
+  "graphics": 2,
+  "still": 2,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 2,
+  "drawing": "r 26 40 14 28 1 m;r 50 28 14 40 1 b;r 74 18 14 50 1 b;l 14 32 106 32 od;t 98 27 goal S"
+ },
+ {
+  "id": "qg",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Two-by-two frame",
+  "use": "Sorts things by two questions",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "ln",
+   "bx"
+  ],
+  "used_in": [
+   "Wquad"
+  ],
+  "graphics": 5,
+  "still": 5,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 5,
+  "drawing": "r 22 8 76 62 2;l 60 8 60 70;l 22 39 98 39;t 41 27 a L;t 79 27 b L;t 41 58 c L;t 79 58 d L"
+ },
+ {
+  "id": "tbl",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Table grid",
+  "use": "Lines facts up in rows and columns",
+  "how_it_moves": "Fills row by row or cell by cell",
+  "parts": [
+   "ln",
+   "lb"
+  ],
+  "used_in": [
+   "Wdash",
+   "Wtab",
+   "Wmatr"
+  ],
+  "graphics": 27,
+  "still": 19,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 4,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 17,
+  "drawing": "r 16 12 88 56 3;r 16 12 88 13 3 b;l 16 40 104 40 g;l 16 54 104 54 g;l 46 25 46 68 g;l 76 25 76 68 g"
+ },
+ {
+  "id": "hlcell",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Coloured table cell",
+  "use": "Shows the row or value to read",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "bx",
+   "num"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "r 16 12 88 56 3;l 16 30 104 30 g;l 16 49 104 49 g;l 46 12 46 68 g;l 76 12 76 68 g;r 46 30 30 19 0 k"
+ },
+ {
+  "id": "rgband",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Ring band",
+  "use": "One layer of a circle picture",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "rg",
+   "lb"
+  ],
+  "used_in": [
+   "Wring"
+  ],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "c 60 40 32 m9;c 60 40 18 b9;c 60 40 6 k"
+ },
+ {
+  "id": "cuT",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Text along a curve",
+  "use": "Labels a wheel without straight lines",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "cu",
+   "lb"
+  ],
+  "used_in": [
+   "Wwheel"
+  ],
+  "graphics": 2,
+  "still": 2,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 2,
+  "drawing": "p M20,58_A44,44_0_0,1_100,58 g;t 30 36 a L;t 45 24 b L;t 62 20 c L;t 79 25 d L;t 92 38 e L"
+ },
+ {
+  "id": "cscale",
+  "level": "group",
+  "family": "Chart pieces",
+  "name": "Colour scale",
+  "use": "Says what light and dark mean",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [
+   "Wchoro"
+  ],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "r 18 32 14 14 0 c1;r 32 32 14 14 0 c2;r 46 32 14 14 0 c3;r 60 32 14 14 0 c4;r 74 32 14 14 0 c5;t 20 58 low S;t 84 58 high S"
+ },
+ {
+  "id": "fan",
+  "level": "group",
+  "family": "Connectors",
+  "name": "One splits into many",
+  "use": "Shows options, parts or helpers",
+  "how_it_moves": "Lines draw branch by branch",
+  "parts": [
+   "ln",
+   "bx"
+  ],
+  "used_in": [
+   "Wdec",
+   "Wfan",
+   "Worg"
+  ],
+  "graphics": 24,
+  "still": 18,
+  "moving": 6,
+  "creators": {
+   "Nick Saraev": 3,
+   "Diandra Escobar": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 15
+  },
+  "linkedin_posts": 4,
+  "drawing": "r 10 32 24 16 3 b;p M34,40_C50,40_50,16_70,16;p M34,40_H70;p M34,40_C50,40_50,64_70,64;r 72 9 34 14 3 w;r 72 33 34 14 3 w;r 72 57 34 14 3 w"
+ },
+ {
+  "id": "mrg",
+  "level": "group",
+  "family": "Connectors",
+  "name": "Many join into one",
+  "use": "Shows inputs making one result",
+  "how_it_moves": "Dots travel in along the lines",
+  "parts": [
+   "ln",
+   "bx"
+  ],
+  "used_in": [
+   "Wmrg",
+   "Wmetro"
+  ],
+  "graphics": 15,
+  "still": 11,
+  "moving": 4,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 12
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 86 32 24 16 3 k;p M50,16_C68,16_68,40_86,40;p M50,40_H86;p M50,64_C68,64_68,40_86,40;r 14 9 34 14 3 w;r 14 33 34 14 3 w;r 14 57 34 14 3 w"
+ },
+ {
+  "id": "loopa",
+  "level": "group",
+  "family": "Connectors",
+  "name": "Arrow back to the start",
+  "use": "Shows that it repeats",
+  "how_it_moves": "Draws last and closes the loop",
+  "parts": [
+   "ca",
+   "bx"
+  ],
+  "used_in": [
+   "Wloop"
+  ],
+  "graphics": 8,
+  "still": 7,
+  "moving": 1,
+  "creators": {
+   "Nate Herk": 1,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 4,
+  "drawing": "r 16 38 26 20 3 w;a 44 48 74 48;r 78 38 26 20 3 w;p M91,36_C88,8_32,8_29,32;p M22,25_L29,34_L37,26"
+ },
+ {
+  "id": "wavf",
+  "level": "group",
+  "family": "Connectors",
+  "name": "Sound wave",
+  "use": "Shows voice or audio",
+  "how_it_moves": "Bounces with the voice",
+  "parts": [
+   "bar"
+  ],
+  "used_in": [
+   "Wedit"
+  ],
+  "graphics": 8,
+  "still": 0,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 16 34 4 12 2 b;r 24 26 4 28 2 b;r 32 18 4 44 2 b;r 40 28 4 24 2 b;r 48 34 4 12 2 b;r 56 22 4 36 2 b;r 64 12 4 56 2 b;r 72 24 4 32 2 b;r 80 32 4 16 2 b;r 88 26 4 28 2 b;r 96 34 4 12 2 b"
+ },
+ {
+  "id": "win",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "App window",
+  "use": "Makes a screenshot or mock look like software",
+  "how_it_moves": "Scrolls, zooms or fills",
+  "parts": [
+   "bx",
+   "dot",
+   "lb"
+  ],
+  "used_in": [
+   "Wmail",
+   "Wapp"
+  ],
+  "graphics": 101,
+  "still": 47,
+  "moving": 54,
+  "creators": {
+   "Nick Saraev": 8,
+   "Diandra Escobar": 1,
+   "Harry Long": 2,
+   "Nate Herk": 22,
+   "Greg Isenberg": 48
+  },
+  "linkedin_posts": 20,
+  "drawing": "r 14 12 92 56 6 w;l 14 24 106 24;c 21 18 2 k;c 27 18 2 h;c 33 18 2 g6;x 22 34 60;x 22 44 72;x 22 54 50"
+ },
+ {
+  "id": "term",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Terminal window",
+  "use": "Shows a command and its answer",
+  "how_it_moves": "Command types, lines print",
+  "parts": [
+   "bx",
+   "dot",
+   "mono"
+  ],
+  "used_in": [
+   "Wterm"
+  ],
+  "graphics": 27,
+  "still": 1,
+  "moving": 26,
+  "creators": {
+   "Nick Saraev": 7,
+   "Nate Herk": 10,
+   "Greg Isenberg": 10
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 14 12 92 56 6 f;c 21 18 2 k;c 27 18 2 h;c 33 18 2 g6;t 42 40 >_run MW;x 22 52 54"
+ },
+ {
+  "id": "phone",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Phone frame",
+  "use": "Shows a mobile screen",
+  "how_it_moves": "Slides up, screen changes",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [
+   "Wphone"
+  ],
+  "graphics": 15,
+  "still": 1,
+  "moving": 14,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 3,
+   "Greg Isenberg": 9
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 40 6 40 68 8 w;r 52 9 16 4 2 f;x 47 24 26;x 47 34 20;r 47 48 26 12 3 b"
+ },
+ {
+  "id": "lap",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Laptop frame",
+  "use": "Shows a desktop screen",
+  "how_it_moves": "Zooms in or out",
+  "parts": [
+   "bx"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 1,
+  "moving": 3,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 26 14 68 42 4 w;p M14,60_H106_L98,68_H22_Z m;x 36 28 44;x 36 38 34"
+ },
+ {
+  "id": "sbar",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Search bar",
+  "use": "Shows what someone looks for",
+  "how_it_moves": "Query types in",
+  "parts": [
+   "pil",
+   "ic",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 7,
+  "still": 0,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 3,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 14 28 92 24 12 w;c 28 39 5;l 32 43 36 47;x 42 38 46"
+ },
+ {
+  "id": "pbox",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Prompt box",
+  "use": "Shows what is asked of an AI tool",
+  "how_it_moves": "Prompt types, then sends",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [
+   "Wchat",
+   "Wprompt"
+  ],
+  "graphics": 17,
+  "still": 2,
+  "moving": 15,
+  "creators": {
+   "Nick Saraev": 4,
+   "Nate Herk": 5,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 2,
+  "drawing": "r 14 18 92 44 8 w;x 24 28 62;x 24 38 44;c 94 51 6 k"
+ },
+ {
+  "id": "menu",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Drop-down menu",
+  "use": "Shows a choice between options",
+  "how_it_moves": "Opens, one option lights",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 34 10 52 14 4 b;r 34 27 52 42 4 w;x 42 36 32;r 36 43 48 10 2 h;x 42 46 28;x 42 58 30"
+ },
+ {
+  "id": "tab",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Tabs",
+  "use": "Groups pages of the same thing",
+  "how_it_moves": "Active tab moves",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 7,
+  "still": 5,
+  "moving": 2,
+  "creators": {
+   "Nate Herk": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 5,
+  "drawing": "r 14 22 28 14 4 b;r 44 22 28 14 4 m;r 74 22 28 14 4 m;r 14 34 92 32 0 w"
+ },
+ {
+  "id": "toast",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Notification",
+  "use": "Brings in a message or result",
+  "how_it_moves": "Slides in from an edge",
+  "parts": [
+   "bx",
+   "ic",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 10,
+  "still": 2,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 4,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 14 24 92 32 9 w;r 22 32 16 16 4 k;X 46 32 44;x 46 43 50"
+ },
+ {
+  "id": "bub",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Speech or chat bubble",
+  "use": "Turns an idea into talk",
+  "how_it_moves": "Pops, then types",
+  "parts": [
+   "bubs",
+   "lb"
+  ],
+  "used_in": [
+   "Wchat"
+  ],
+  "graphics": 25,
+  "still": 8,
+  "moving": 17,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 3,
+   "Harry Long": 3,
+   "Nate Herk": 1,
+   "Greg Isenberg": 10
+  },
+  "linkedin_posts": 7,
+  "drawing": "p M16,14_H78_V38_H36_L26,48_V38_H16_Z w;x 24 24 44;p M42,46_H106_V66_H42_Z b;x 52 54 44 w"
+ },
+ {
+  "id": "post",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Social post card",
+  "use": "Shows a real or mock post",
+  "how_it_moves": "Scrolls or gets marked",
+  "parts": [
+   "bx",
+   "av",
+   "lb"
+  ],
+  "used_in": [
+   "Wpost"
+  ],
+  "graphics": 96,
+  "still": 88,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 4,
+   "Harry Long": 5,
+   "Nate Herk": 2,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 83,
+  "drawing": "r 24 6 72 68 6 w;c 35 17 6 m;X 45 13 30;x 32 30 54;x 32 39 48;r 32 48 56 18 2 m"
+ },
+ {
+  "id": "clk",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Cursor click",
+  "use": "Shows the action being taken",
+  "how_it_moves": "Moves, clicks, ring spreads",
+  "parts": [
+   "cur",
+   "rg"
+  ],
+  "used_in": [],
+  "graphics": 19,
+  "still": 1,
+  "moving": 18,
+  "creators": {
+   "Nick Saraev": 6,
+   "Harry Long": 1,
+   "Nate Herk": 5,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 24 24 56 24 6 b;c 72 44 12 o3;p M70,42_V62_L75,58_L79,66_L83,64_L79,56_L86,55_Z f"
+ },
+ {
+  "id": "cam",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Face camera box",
+  "use": "Keeps the speaker in the picture",
+  "how_it_moves": "Changes size between scenes",
+  "parts": [
+   "ph",
+   "bx"
+  ],
+  "used_in": [
+   "Wsplit",
+   "Wside"
+  ],
+  "graphics": 85,
+  "still": 68,
+  "moving": 17,
+  "creators": {
+   "Nick Saraev": 3,
+   "Diandra Escobar": 1,
+   "Harry Long": 1,
+   "Nate Herk": 9,
+   "Greg Isenberg": 71
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 36 14 48 52 8 m;c 60 34 9 f;p M42,66_Q44,48_60,48_Q76,48_78,66_Z f"
+ },
+ {
+  "id": "ccam",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Round face camera",
+  "use": "Keeps the speaker small",
+  "how_it_moves": "Stays still",
+  "parts": [
+   "ph",
+   "ci"
+  ],
+  "used_in": [],
+  "graphics": 6,
+  "still": 4,
+  "moving": 2,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Harry Long": 4,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "c 60 40 28 m;c 60 33 9 f;p M42,60_Q46,46_60,46_Q74,46_78,60_Z f"
+ },
+ {
+  "id": "panel",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Board panel on a ground",
+  "use": "Turns the screen into a whiteboard",
+  "how_it_moves": "Pans across a bigger board",
+  "parts": [
+   "bx"
+  ],
+  "used_in": [
+   "Wside"
+  ],
+  "graphics": 20,
+  "still": 18,
+  "moving": 2,
+  "creators": {
+   "Greg Isenberg": 20
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 6 6 108 68 0 m;r 22 12 90 56 8 w;x 32 24 40;r 32 36 20 16 3;r 60 36 20 16 3;r 88 36 18 16 3"
+ },
+ {
+  "id": "doc",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Document page",
+  "use": "Shows the source or the result",
+  "how_it_moves": "Zooms to one line",
+  "parts": [
+   "bx",
+   "lb"
+  ],
+  "used_in": [
+   "Wdoc"
+  ],
+  "graphics": 39,
+  "still": 15,
+  "moving": 24,
+  "creators": {
+   "Nick Saraev": 1,
+   "Harry Long": 2,
+   "Nate Herk": 20,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 13,
+  "drawing": "r 34 6 52 68 3 w;X 42 14 28;x 42 26 36;x 42 34 34;x 42 42 36;x 42 50 30;x 42 58 34"
+ },
+ {
+  "id": "fold",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Folder",
+  "use": "Stands for a set of files",
+  "how_it_moves": "Opens and gives up a card",
+  "parts": [
+   "bx"
+  ],
+  "used_in": [
+   "Wicons"
+  ],
+  "graphics": 10,
+  "still": 5,
+  "moving": 5,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 5,
+  "drawing": "p M22,20_H50_L56,28_H98_V66_H22_Z h;l 22 34 98 34"
+ },
+ {
+  "id": "cal",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Calendar strip",
+  "use": "Puts things on days",
+  "how_it_moves": "Days light or get ticked",
+  "parts": [
+   "sqc",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 8,
+  "still": 1,
+  "moving": 7,
+  "creators": {
+   "Harry Long": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 14 20 92 42 4 w;r 14 20 92 10 4 k;l 32 30 32 62 g;l 50 30 50 62 g;l 68 30 68 62 g;l 86 30 86 62 g;r 52 38 14 14 2 b"
+ },
+ {
+  "id": "mag",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Magnifier",
+  "use": "Zooms on one detail or a search",
+  "how_it_moves": "Sweeps over, then grows",
+  "parts": [
+   "rg",
+   "ln"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "c 52 34 20;l 67 49 88 68 o5;x 42 32 20"
+ },
+ {
+  "id": "tape",
+  "level": "group",
+  "family": "Screens and devices",
+  "name": "Tape strip",
+  "use": "Holds paper pieces together",
+  "how_it_moves": "Slaps on",
+  "parts": [
+   "bx"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 1,
+  "moving": 1,
+  "creators": {
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 24 20 72 46 2 w;p M44,12_L78,16_L76,28_L42,24_Z h"
+ },
+ {
+  "id": "Wstat",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "One big number",
+  "use": "One number is the whole message",
+  "how_it_moves": "Number counts up, label follows",
+  "parts": [
+   "stat",
+   "ttl",
+   "kw"
+  ],
+  "used_in": [],
+  "graphics": 7,
+  "still": 5,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Harry Long": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 4,
+  "drawing": "t 60 48 47% X;x 34 58 52;r 40 8 40 12 6 k"
+ },
+ {
+  "id": "Wcol",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Column chart",
+  "use": "Compares amounts side by side",
+  "how_it_moves": "Columns grow from the base, the key one last",
+  "parts": [
+   "cols",
+   "bar",
+   "axs",
+   "num",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 10,
+  "still": 4,
+  "moving": 6,
+  "creators": {
+   "Nate Herk": 5,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 3,
+  "drawing": "l 14 68 108 68;r 24 48 14 20 1 m;r 44 38 14 30 1 m;r 64 28 14 40 1 m;r 84 12 14 56 1 k;t 91 9 91 S"
+ },
+ {
+  "id": "Whbar",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Horizontal bar chart",
+  "use": "Ranks things with long names",
+  "how_it_moves": "Bars grow from the left in turn",
+  "parts": [
+   "brow",
+   "bar",
+   "lb",
+   "num",
+   "ttl"
+  ],
+  "used_in": [],
+  "graphics": 12,
+  "still": 5,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 3,
+   "Nate Herk": 4,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 4,
+  "drawing": "x 8 14 20;r 32 10 70 12 2 k;x 8 34 20;r 32 30 48 12 2 m;x 8 54 20;r 32 50 28 12 2 m"
+ },
+ {
+  "id": "Wstack",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Stacked bar chart",
+  "use": "Shows how a whole is split, more than once",
+  "how_it_moves": "A block grows on top of the last",
+  "parts": [
+   "bar",
+   "axs",
+   "leg",
+   "num"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 2,
+  "moving": 1,
+  "creators": {
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "r 16 12 40 12 0 b;r 56 12 28 12 0 k;r 84 12 20 12 0 m;r 16 32 30 12 0 b;r 46 32 30 12 0 k;r 76 32 28 12 0 m;r 16 52 18 12 0 b;r 34 52 34 12 0 k;r 68 52 36 12 0 m"
+ },
+ {
+  "id": "Wline",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Line chart",
+  "use": "Shows change over time",
+  "how_it_moves": "Line draws, end point pops with its value",
+  "parts": [
+   "axs",
+   "sline",
+   "gl",
+   "dot",
+   "stat"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 2,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "p M16,8_V68_H108;l 16 28 108 28 g;l 16 48 108 48 g;p M20,60_L40,50_L58,54_L80,30_L102,14 o3;c 102 14 4 k"
+ },
+ {
+  "id": "Wpie",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Pie chart",
+  "use": "Shows shares of one whole",
+  "how_it_moves": "Slides in whole, as one card",
+  "parts": [
+   "wg",
+   "leg",
+   "lb",
+   "num"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 2,
+  "moving": 1,
+  "creators": {
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "c 60 40 30 m;p M60,40_V10_A30,30_0_0,1_88,50_Z k;p M60,40_L88,50_A30,30_0_0,1_48,67_Z b"
+ },
+ {
+  "id": "Wdonut",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Donut chart",
+  "use": "One share, with the number inside",
+  "how_it_moves": "Ring fills while the number counts",
+  "parts": [
+   "rg",
+   "ringp",
+   "stat",
+   "cnt"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 1,
+  "moving": 3,
+  "creators": {
+   "Nick Saraev": 1,
+   "Harry Long": 1,
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 1,
+  "drawing": "c 60 40 25 m9;p M60,15_A25,25_0_1,1_36,48 k9;t 60 45 70% L"
+ },
+ {
+  "id": "Wshare",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Share bar",
+  "use": "One share in very little height",
+  "how_it_moves": "Bar fills to the share",
+  "parts": [
+   "pbar",
+   "trk",
+   "stat",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Nate Herk": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "t 60 26 63% T;r 12 36 96 14 7 m;r 12 36 60 14 7 k;x 12 58 44"
+ },
+ {
+  "id": "Wwaf",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Grid of squares or dots",
+  "use": "Lets people count the share",
+  "how_it_moves": "Squares fill row by row",
+  "parts": [
+   "sqc",
+   "cnt"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Nate Herk": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "q"
+ },
+ {
+  "id": "Wheat",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Heat grid",
+  "use": "Shows busy and quiet cells at once",
+  "how_it_moves": "Cells fill month by month",
+  "parts": [
+   "sqc",
+   "leg",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 2,
+  "moving": 1,
+  "creators": {
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "qh"
+ },
+ {
+  "id": "Wscat",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Scatter chart",
+  "use": "Places many items on two scales",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "axs",
+   "dot",
+   "lb",
+   "gl"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 2,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 2,
+  "drawing": "p M16,8_V68_H108;c 30 56 4 b;c 42 44 4 b;c 52 50 4 b;c 60 34 4 b;c 74 38 4 b;c 84 22 4 k;c 96 18 4 k"
+ },
+ {
+  "id": "Wradar",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Radar chart",
+  "use": "Scores one thing on many sides",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "poly",
+   "gl",
+   "tgt",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 2,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 2,
+  "drawing": "p M60,8_L92,32_L80,68_L40,68_L28,32_Z g;p M60,24_L76,36_L70,52_L50,52_L44,36_Z g;p M60,14_L82,36_L72,60_L48,56_L36,34_Z b5;p M60,14_L82,36_L72,60_L48,56_L36,34_Z"
+ },
+ {
+  "id": "Wwfall",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Waterfall chart",
+  "use": "Shows what added and what took away",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "bar",
+   "axs",
+   "num"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "l 10 68 110 68;r 14 38 14 30 0 b;r 32 24 14 14 0 g6;r 50 14 14 10 0 g6;r 68 14 14 18 0 k;r 86 32 14 36 0 b"
+ },
+ {
+  "id": "Wgauge",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Gauge",
+  "use": "Shows good, middle or bad at a glance",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "rg",
+   "stat"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "p M24,60_A36,36_0_0,1_96,60 m9;p M24,60_A36,36_0_0,1_74,27 k9;l 60 60 74 34;c 60 60 4 f"
+ },
+ {
+  "id": "Wgantt",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Gantt plan",
+  "use": "Shows which work runs when",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "gl",
+   "bar",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "l 38 8 38 70 g;l 62 8 62 70 g;l 86 8 86 70 g;x 6 14 24;r 38 12 30 8 3 b;x 6 32 24;r 52 30 34 8 3 k;x 6 50 24;r 74 48 32 8 3 b"
+ },
+ {
+  "id": "Wdist",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Bell curve",
+  "use": "Shows what is usual and what is rare",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "area",
+   "axs",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "l 10 66 110 66;p M12,64_C38,64_42,14_60,14_C78,14_82,64_108,64 o3;l 60 14 60 66 d"
+ },
+ {
+  "id": "Wchoro",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Shaded map",
+  "use": "Compares places by colour",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "land",
+   "cscale",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "p M18,26_L42,16_V46_L22,56_Z c4;p M42,16_L68,24_V50_L42,46_Z c2;p M68,24_L98,14_L102,40_L68,50_Z c5;p M42,46_L68,50_L62,68_L36,62_Z c3"
+ },
+ {
+  "id": "Wscale",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Scale with a marker",
+  "use": "Places one value between two ends",
+  "how_it_moves": "Marker slides to the value",
+  "parts": [
+   "slid",
+   "trk",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 0,
+  "moving": 4,
+  "creators": {
+   "Nick Saraev": 2,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 12 37 96 6 3 m;c 78 40 9 k;t 78 22 here S;t 16 60 low S;t 102 60 high S"
+ },
+ {
+  "id": "Wrace",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Race to a line",
+  "use": "Shows who gets there first",
+  "how_it_moves": "Dots run, one pulls ahead",
+  "parts": [
+   "dot",
+   "ln",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 0,
+  "moving": 1,
+  "creators": {
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "l 12 28 92 28 g;l 12 54 92 54 g;c 84 28 7 k;c 44 54 7 m;l 100 14 100 66 d"
+ },
+ {
+  "id": "Wdash",
+  "level": "whole infographic",
+  "family": "Number charts",
+  "name": "Dashboard",
+  "use": "Many numbers for one topic",
+  "how_it_moves": "Flies in as separate cards",
+  "parts": [
+   "stat",
+   "cols",
+   "brow",
+   "ringp",
+   "tbl",
+   "card"
+  ],
+  "used_in": [],
+  "graphics": 7,
+  "still": 6,
+  "moving": 1,
+  "creators": {
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 6,
+  "drawing": "r 10 8 32 20 3 b;r 46 8 30 20 3 m;r 80 8 30 20 3 m;r 10 34 58 38 3;r 18 54 8 12 0 k;r 30 48 8 18 0 b;r 42 42 8 24 0 b;r 54 50 8 16 0 b;r 74 34 36 38 3;c 92 53 11 k5"
+ },
+ {
+  "id": "Wflow",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Flow with arrows",
+  "use": "Shows what leads to what",
+  "how_it_moves": "Boxes and arrows appear in order",
+  "parts": [
+   "node",
+   "card",
+   "ar",
+   "ttl"
+  ],
+  "used_in": [],
+  "graphics": 46,
+  "still": 33,
+  "moving": 13,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 4,
+   "Greg Isenberg": 37
+  },
+  "linkedin_posts": 4,
+  "drawing": "r 6 28 26 24 4 b;a 34 40 45 40;r 47 28 26 24 4 b;a 75 40 86 40;r 88 28 26 24 4 k"
+ },
+ {
+  "id": "Wdec",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Decision flow",
+  "use": "Leads to an answer through questions",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "dia",
+   "node",
+   "ar",
+   "lb",
+   "fan"
+  ],
+  "used_in": [],
+  "graphics": 15,
+  "still": 15,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 10
+  },
+  "linkedin_posts": 5,
+  "drawing": "p M60,6_L82,24_L60,42_L38,24_Z k;p M38,24_H24_V52;p M82,24_H96_V52;r 8 52 32 18 3 b;r 80 52 32 18 3 b;t 30 18 yes S;t 91 18 no S"
+ },
+ {
+  "id": "Wseq",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Message sequence",
+  "use": "Shows who talks to whom, in order",
+  "how_it_moves": "Seen as a still board",
+  "parts": [
+   "node",
+   "ln",
+   "dl",
+   "ar",
+   "num",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 5,
+  "still": 5,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 10 6 24 12 2 b;r 48 6 24 12 2 b;r 86 6 24 12 2 b;l 22 18 22 74 g;l 60 18 60 74 g;l 98 18 98 74 g;a 22 32 58 32;a 60 46 96 46;p M98,60_H24 d"
+ },
+ {
+  "id": "Wlane",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Rows of steps in frames",
+  "use": "Compares two ways of working step by step",
+  "how_it_moves": "Seen as a still board",
+  "parts": [
+   "hbx",
+   "node",
+   "ar"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 4,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 8 6 104 30 3;r 16 14 22 14 2 b;a 40 21 50 21;r 52 14 22 14 2 b;r 82 14 22 14 2 k;r 8 44 104 30 3;r 16 52 22 14 2 b;a 40 59 50 59;r 52 52 22 14 2 b;r 82 52 22 14 2 g6"
+ },
+ {
+  "id": "Wpipe",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Stage track",
+  "use": "Shows where something is stuck",
+  "how_it_moves": "Token moves, stages light",
+  "parts": [
+   "pbar",
+   "node",
+   "lb",
+   "dot"
+  ],
+  "used_in": [],
+  "graphics": 5,
+  "still": 2,
+  "moving": 3,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 2
+  },
+  "linkedin_posts": 2,
+  "drawing": "r 8 37 104 6 3 m;r 8 37 60 6 3 k;c 18 40 7 k;c 46 40 7 k;c 74 40 7 w;c 102 40 7 w"
+ },
+ {
+  "id": "Wstep",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Numbered steps",
+  "use": "Gives a method in order",
+  "how_it_moves": "Steps land one by one",
+  "parts": [
+   "nb",
+   "nrow",
+   "ln",
+   "card"
+  ],
+  "used_in": [],
+  "graphics": 8,
+  "still": 5,
+  "moving": 3,
+  "creators": {
+   "Harry Long": 1,
+   "Nate Herk": 2
+  },
+  "linkedin_posts": 5,
+  "drawing": "c 20 24 12 b;t 20 29 1 LW;l 32 24 48 24;c 60 24 12 b;t 60 29 2 LW;l 72 24 88 24;c 100 24 12 k;t 100 29 3 LW;x 8 48 26;x 47 48 26;x 87 48 26;x 10 58 20;x 50 58 20;x 90 58 20"
+ },
+ {
+  "id": "Wtl",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Timeline",
+  "use": "Puts events on time",
+  "how_it_moves": "Line runs, points light",
+  "parts": [
+   "ln",
+   "dot",
+   "tk",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 3,
+  "moving": 1,
+  "creators": {
+   "Nate Herk": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "l 8 40 112 40;c 22 40 5 b;c 60 40 5 b;c 98 40 5 k;x 12 22 22;x 50 54 22;x 88 22 22"
+ },
+ {
+  "id": "Wloop",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Loop",
+  "use": "Shows something that feeds itself",
+  "how_it_moves": "Dot travels round",
+  "parts": [
+   "loopa",
+   "node",
+   "ca",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 5,
+  "still": 4,
+  "moving": 1,
+  "creators": {
+   "Nate Herk": 1,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 2,
+  "drawing": "p M60,10_A30,30_0_0,1_88,50;p M86,56_A30,30_0_0,1_36,58;p M32,52_A30,30_0_0,1_54,10;c 60 10 7 k;c 88 53 7 b;c 32 55 7 b"
+ },
+ {
+  "id": "Wfan",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Split into branches",
+  "use": "One thing gives many",
+  "how_it_moves": "Lines draw branch by branch",
+  "parts": [
+   "fan",
+   "node",
+   "ln"
+  ],
+  "used_in": [],
+  "graphics": 14,
+  "still": 7,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 3,
+   "Diandra Escobar": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 44 6 32 16 3 k;p M60,22_V34_H20_V48;p M60,34_H100_V48;l 60 34 60 48;r 6 48 28 20 3 b;r 46 48 28 20 3 b;r 86 48 28 20 3 b"
+ },
+ {
+  "id": "Wmrg",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Many into one",
+  "use": "Many inputs give one result",
+  "how_it_moves": "Lines close in on the last box",
+  "parts": [
+   "mrg",
+   "node",
+   "ln"
+  ],
+  "used_in": [],
+  "graphics": 12,
+  "still": 7,
+  "moving": 5,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 2,
+  "drawing": "r 6 8 28 18 3 b;r 46 8 28 18 3 b;r 86 8 28 18 3 b;p M20,26_V40_H100_V26;l 60 26 60 54;r 40 54 40 18 3 k"
+ },
+ {
+  "id": "Wmetro",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Metro map",
+  "use": "Many paths that share one route",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "cu",
+   "ci",
+   "mrg",
+   "pl",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 3,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 3,
+  "drawing": "p M14,14_V30_Q14,44_40,44_H56_V74 o3;p M60,14_V74 b3;p M106,14_V30_Q106,44_80,44_H64_V74 g3;c 14 14 5 w;c 60 14 5 w;c 106 14 5 w;c 60 60 5 w"
+ },
+ {
+  "id": "Winf",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Figure-eight loop",
+  "use": "Two loops that feed each other",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "band",
+   "nb",
+   "card",
+   "dl",
+   "bul"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "p M60,40_C46,20_16,16_16,40_C16,64_46,60_60,40 k9;p M60,40_C74,20_104,16_104,40_C104,64_74,60_60,40 b9;c 26 26 6 w;c 92 26 6 w;c 26 55 6 w;c 92 55 6 w"
+ },
+ {
+  "id": "Wdom",
+  "level": "whole infographic",
+  "family": "Flows and time",
+  "name": "Falling dominoes",
+  "use": "One failure knocks over the next",
+  "how_it_moves": "They fall in turn",
+  "parts": [
+   "obj",
+   "xx",
+   "ck",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Nate Herk": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M14,66_L30,60_L46,24_L36,20_Z m;p M44,66_L56,64_L66,26_L56,22_Z b;r 74 24 12 42 1 b;r 96 24 12 42 1 k;l 8 67 114 67"
+ },
+ {
+  "id": "Worg",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Team chart",
+  "use": "Shows who reports to whom",
+  "how_it_moves": "Tree draws from the top",
+  "parts": [
+   "fan",
+   "node",
+   "hbar",
+   "card"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 3,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 3,
+  "drawing": "r 44 6 32 16 3 k;p M60,22_V32_M24,32_H96_M24,32_V42_M60,32_V42_M96,32_V42;r 10 42 28 14 3 b;r 46 42 28 14 3 b;r 82 42 28 14 3 b;x 12 62 24;x 48 62 24;x 84 62 24"
+ },
+ {
+  "id": "Whub",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Hub and spokes",
+  "use": "One centre with things around it",
+  "how_it_moves": "Items pop in around the centre",
+  "parts": [
+   "ci",
+   "ln",
+   "dl",
+   "itile",
+   "lb",
+   "lg"
+  ],
+  "used_in": [],
+  "graphics": 8,
+  "still": 5,
+  "moving": 3,
+  "creators": {
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 5,
+  "drawing": "l 60 40 24 16;l 60 40 96 16;l 60 40 20 62;l 60 40 100 62;c 60 40 14 k;c 24 16 9 b;c 96 16 9 b;c 20 62 9 b;c 100 62 9 b"
+ },
+ {
+  "id": "Worb",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Orbit",
+  "use": "Things that move around one centre",
+  "how_it_moves": "Ring of items turns",
+  "parts": [
+   "rg",
+   "dot",
+   "itile"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Nate Herk": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "c 60 40 30 g;c 60 40 11 k;c 60 10 6 b;c 88 50 6 b;c 34 55 6 b"
+ },
+ {
+  "id": "Wmind",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Two-sided mind map",
+  "use": "Two lists grow from one topic",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "cu",
+   "card",
+   "itile",
+   "vsb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "r 48 30 24 20 6 k;p M48,40_C36,40_40,14_30,14;p M48,40_H30;p M48,40_C36,40_40,66_30,66;p M72,40_C84,40_80,14_90,14;p M72,40_H90;p M72,40_C84,40_80,66_90,66;r 6 8 24 12 3 b;r 6 34 24 12 3 b;r 6 60 24 12 3 b;r 90 8 24 12 3 m;r 90 34 24 12 3 m;r 90 60 24 12 3 m"
+ },
+ {
+  "id": "Wnet",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Network of dots",
+  "use": "Everything touches everything",
+  "how_it_moves": "Camera pulls back from one dot",
+  "parts": [
+   "dot",
+   "ln",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 1,
+  "moving": 2,
+  "creators": {
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 1,
+  "drawing": "l 30 20 60 40 g;l 60 40 94 18 g;l 60 40 88 62 g;l 60 40 28 60 g;l 30 20 28 60 g;l 94 18 88 62 g;l 30 20 94 18 g;c 60 40 9 k;c 30 20 5 b;c 94 18 5 b;c 88 62 5 b;c 28 60 5 b"
+ },
+ {
+  "id": "Wpyr",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Pyramid",
+  "use": "Levels, with less at the top",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "tri",
+   "slab",
+   "lb",
+   "nb"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 4,
+  "moving": 0,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 3,
+  "drawing": "p M60,6_L74,26_H46_Z k;p M44,30_H76_L90,50_H30_Z b;p M28,54_H92_L106,74_H14_Z m"
+ },
+ {
+  "id": "Wlayer",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Stacked layers",
+  "use": "Parts that sit on each other",
+  "how_it_moves": "Layers land one by one",
+  "parts": [
+   "slab",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 2,
+  "moving": 1,
+  "creators": {
+   "Diandra Escobar": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "p M24,22_L60,8_L96,22_L60,36_Z k;p M24,38_L60,52_L96,38 ;p M24,52_L60,66_L96,52"
+ },
+ {
+  "id": "Wring",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Rings inside rings",
+  "use": "Core first, then what grows from it",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "rgband",
+   "lb",
+   "ar"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "c 60 40 34 m;c 60 40 23 b;c 60 40 11 k"
+ },
+ {
+  "id": "Wwheel",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Wheel of wedges",
+  "use": "Sides of one topic with equal weight",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "wg",
+   "num",
+   "cuT",
+   "ic",
+   "ci"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 3,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 3,
+  "drawing": "c 60 40 33 m;l 60 7 60 73 w;l 31 24 89 56 w;l 31 56 89 24 w;p M60,40_V7_A33,33_0_0,1_89,24_Z k;c 60 40 9 w"
+ },
+ {
+  "id": "Wvenn",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Row of linked circles",
+  "use": "A few ideas that work as one set",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "ci",
+   "lb",
+   "cu"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "c 24 40 16 k5;c 48 40 16 b5b;c 72 40 16 k5;c 96 40 16 b5b;t 24 44 1 L;t 48 44 2 L;t 72 44 3 L;t 96 44 4 L"
+ },
+ {
+  "id": "Wfun",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Funnel",
+  "use": "Many go in, few come out",
+  "how_it_moves": "Dots fall, most stop early",
+  "parts": [
+   "tz",
+   "dot",
+   "stat",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 6,
+  "still": 5,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1
+  },
+  "linkedin_posts": 4,
+  "drawing": "p M12,8_H108_L94,26_H26_Z b;p M28,30_H92_L80,48_H40_Z b;p M42,52_H78_L70,72_H50_Z k"
+ },
+ {
+  "id": "Wstair",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Stairs",
+  "use": "Progress by level",
+  "how_it_moves": "Steps rise in order",
+  "parts": [
+   "slab",
+   "bar",
+   "nb",
+   "lb",
+   "flag"
+  ],
+  "used_in": [],
+  "graphics": 7,
+  "still": 5,
+  "moving": 2,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 3,
+  "drawing": "p M10,70_V56_H34_V42_H58_V28_H82_V14_H108_V70_Z b;c 95 7 4 k"
+ },
+ {
+  "id": "Wladder",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Ladder",
+  "use": "Weak at the bottom, strong at the top",
+  "how_it_moves": "Rungs light one by one",
+  "parts": [
+   "ln",
+   "star",
+   "num",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 0,
+  "moving": 1,
+  "creators": {
+   "Diandra Escobar": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "l 44 6 38 76;l 76 6 82 76;l 43 18 77 18;l 42 34 78 34 o3;l 41 50 79 50;l 40 66 80 66;t 98 38 now S"
+ },
+ {
+  "id": "Wquad",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Four-box matrix",
+  "use": "Sorts by two questions",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "qg",
+   "axs",
+   "card",
+   "dot",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 5,
+  "still": 5,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 5,
+  "drawing": "r 20 6 38 32 3 k;r 62 6 38 32 3 b;r 20 42 38 32 3 b;r 62 42 38 32 3 m"
+ },
+ {
+  "id": "Wgrid",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Card grid",
+  "use": "Many equal points at once",
+  "how_it_moves": "Cards pop in one by one",
+  "parts": [
+   "card",
+   "nb",
+   "ic",
+   "ttl",
+   "foot"
+  ],
+  "used_in": [],
+  "graphics": 32,
+  "still": 25,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 4,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 21,
+  "drawing": "r 10 8 30 28 4 b;r 45 8 30 28 4 b;r 80 8 30 28 4 b;r 10 44 30 28 4 b;r 45 44 30 28 4 k;r 80 44 30 28 4 b"
+ },
+ {
+  "id": "Wrel",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Triangle of three",
+  "use": "Three things that need each other",
+  "how_it_moves": "Seen as a still board",
+  "parts": [
+   "dia",
+   "ln"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 2,
+  "moving": 0,
+  "creators": {
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M60,14_L22,62_H98_Z;p M60,4_L74,16_L60,28_L46,16_Z k;p M22,50_L36,62_L22,74_L8,62_Z b;p M98,50_L112,62_L98,74_L84,62_Z b"
+ },
+ {
+  "id": "Wbub",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Cluster of circles",
+  "use": "Shows that there is a lot of it",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "ci",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "c 44 34 18 b;c 74 28 14 k;c 72 56 16 b;c 42 62 9 m;c 94 46 10 m;c 24 50 9 m"
+ },
+ {
+  "id": "Wtech",
+  "level": "whole infographic",
+  "family": "Structure",
+  "name": "Labelled technical drawing",
+  "use": "Names the parts of a system",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "ci",
+   "el",
+   "dl",
+   "obj",
+   "lb",
+   "ar"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "e 60 40 40 14;e 60 40 16 32;c 60 40 6 k;c 100 40 4 b;c 60 8 4 b;x 78 12 28;x 6 64 28"
+ },
+ {
+  "id": "Wvs2",
+  "level": "whole infographic",
+  "family": "Comparisons",
+  "name": "Two sides",
+  "use": "Puts one choice against another",
+  "how_it_moves": "One side dims, the other lights",
+  "parts": [
+   "card",
+   "vsb",
+   "hbar",
+   "ttl"
+  ],
+  "used_in": [],
+  "graphics": 26,
+  "still": 12,
+  "moving": 14,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 5,
+   "Greg Isenberg": 9
+  },
+  "linkedin_posts": 11,
+  "drawing": "r 8 10 48 60 5 m;r 64 10 48 60 5 k;x 16 22 32;x 16 34 26;x 72 22 32 w;x 72 34 26 w;c 60 40 9 w;t 60 43 VS S"
+ },
+ {
+  "id": "Wba",
+  "level": "whole infographic",
+  "family": "Comparisons",
+  "name": "Before and after",
+  "use": "Shows a change",
+  "how_it_moves": "Arrow draws, then the second side lands",
+  "parts": [
+   "ar",
+   "card",
+   "stat",
+   "lb",
+   "ph"
+  ],
+  "used_in": [],
+  "graphics": 19,
+  "still": 12,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 3,
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 9,
+  "drawing": "r 8 16 40 48 4 m;a 52 40 66 40;r 72 16 40 48 4 g6"
+ },
+ {
+  "id": "Wcols",
+  "level": "whole infographic",
+  "family": "Comparisons",
+  "name": "Side-by-side columns",
+  "use": "Three or four options on the same questions",
+  "how_it_moves": "Columns rise in turn",
+  "parts": [
+   "card",
+   "hbar",
+   "bul",
+   "ic",
+   "vsb"
+  ],
+  "used_in": [],
+  "graphics": 10,
+  "still": 9,
+  "moving": 1,
+  "creators": {
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 9,
+  "drawing": "r 6 8 24 14 3 k;r 34 8 24 14 3 b;r 62 8 24 14 3 b;r 90 8 24 14 3 b;x 8 30 20;x 36 30 20;x 64 30 20;x 92 30 20;x 8 42 16;x 36 42 18;x 64 42 14;x 92 42 18;x 8 54 20;x 36 54 14;x 64 54 20;x 92 54 16"
+ },
+ {
+  "id": "Wtab",
+  "level": "whole infographic",
+  "family": "Comparisons",
+  "name": "Table",
+  "use": "Facts lined up for looking up",
+  "how_it_moves": "Rows fill from the top",
+  "parts": [
+   "tbl",
+   "hbar",
+   "lb",
+   "chip"
+  ],
+  "used_in": [],
+  "graphics": 16,
+  "still": 11,
+  "moving": 5,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 9,
+  "drawing": "r 10 8 100 64 3;r 10 8 100 14 3 b;l 10 38 110 38 g;l 10 54 110 54 g;l 42 22 42 72 g;l 76 22 76 72 g"
+ },
+ {
+  "id": "Wmatr",
+  "level": "whole infographic",
+  "family": "Comparisons",
+  "name": "Check matrix",
+  "use": "Shows who has what",
+  "how_it_moves": "Checks pop cell by cell",
+  "parts": [
+   "tbl",
+   "ck",
+   "xx"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 0,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "x 46 12 22;x 82 12 22;x 8 32 26;x 8 54 26;p M50,32_L56,38_L66,26 g3;p M86,28_L96,38 o3;p M96,28_L86,38 o3;p M50,54_L56,60_L66,48 g3;p M86,54_L92,60_L102,48 g3"
+ },
+ {
+  "id": "Wsee",
+  "level": "whole infographic",
+  "family": "Comparisons",
+  "name": "Balance",
+  "use": "Shows which side weighs more",
+  "how_it_moves": "Tips to one side",
+  "parts": [
+   "obj",
+   "pl"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 0,
+  "moving": 1,
+  "creators": {
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M60,40_L74,68_H46_Z k;l 16 52 104 24;r 14 32 22 16 3 b;r 84 10 14 12 3 m"
+ },
+ {
+  "id": "Wlist",
+  "level": "whole infographic",
+  "family": "Lists",
+  "name": "Numbered list",
+  "use": "Points in order",
+  "how_it_moves": "Rows light one by one",
+  "parts": [
+   "nrow",
+   "ttl",
+   "num"
+  ],
+  "used_in": [],
+  "graphics": 20,
+  "still": 12,
+  "moving": 8,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Harry Long": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 11,
+  "drawing": "t 18 22 1 T;X 32 14 72;t 18 46 2 T;X 32 38 60;t 18 70 3 T;X 32 62 66"
+ },
+ {
+  "id": "Wcheck",
+  "level": "whole infographic",
+  "family": "Lists",
+  "name": "Checklist",
+  "use": "Things to do or to have",
+  "how_it_moves": "Boxes tick in turn",
+  "parts": [
+   "crow",
+   "bx",
+   "ck"
+  ],
+  "used_in": [],
+  "graphics": 6,
+  "still": 2,
+  "moving": 4,
+  "creators": {
+   "Nick Saraev": 1,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 2,
+  "drawing": "r 14 10 14 14 3;p M17,17_L21,21_L28,11 g3;x 36 15 66;r 14 33 14 14 3;p M17,40_L21,44_L28,34 g3;x 36 38 58;r 14 56 14 14 3;x 36 61 62"
+ },
+ {
+  "id": "Wdir",
+  "level": "whole infographic",
+  "family": "Lists",
+  "name": "Resource list",
+  "use": "A page worth saving",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "irow",
+   "lg",
+   "lb",
+   "ln"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 4,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 4,
+  "drawing": "r 10 8 12 12 3 k;X 28 8 50;x 28 17 74;r 10 32 12 12 3 b;X 28 32 44;x 28 41 70;r 10 56 12 12 3 b;X 28 56 54;x 28 65 66"
+ },
+ {
+  "id": "Wicons",
+  "level": "whole infographic",
+  "family": "Lists",
+  "name": "Row or grid of icons",
+  "use": "A set of tools, types or files",
+  "how_it_moves": "Icons pop in one by one",
+  "parts": [
+   "ic",
+   "itile",
+   "lb",
+   "fold"
+  ],
+  "used_in": [],
+  "graphics": 13,
+  "still": 5,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 6
+  },
+  "linkedin_posts": 4,
+  "drawing": "r 12 16 26 26 6 b;r 47 16 26 26 6 k;r 82 16 26 26 6 b;x 13 50 24;x 48 50 24;x 83 50 24"
+ },
+ {
+  "id": "Wanat",
+  "level": "whole infographic",
+  "family": "Lists",
+  "name": "Marked-up example",
+  "use": "Explains the parts of one real thing",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "obox",
+   "tag",
+   "obj",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {
+   "Diandra Escobar": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 28 8 52 64 4 w;x 34 18 40;r 32 28 44 12 2 h;x 34 32 36;x 34 48 40;x 34 58 32;l 76 34 90 34;x 92 32 22"
+ },
+ {
+  "id": "Wacro",
+  "level": "whole infographic",
+  "family": "Lists",
+  "name": "Acronym cards",
+  "use": "Makes steps easy to remember",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "card",
+   "hd",
+   "ic"
+  ],
+  "used_in": [],
+  "graphics": 1,
+  "still": 1,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 1,
+  "drawing": "r 8 14 24 50 4 w;t 20 36 P TK;x 12 46 16;r 36 14 24 50 4 w;t 48 36 L TK;x 40 46 16;r 64 14 24 50 4 w;t 76 36 A TK;x 68 46 16;r 92 14 22 50 4 w;t 103 36 N TK;x 95 46 16"
+ },
+ {
+  "id": "Wpins",
+  "level": "whole infographic",
+  "family": "Pictures as infographics",
+  "name": "Map with pins",
+  "use": "Shows where things are",
+  "how_it_moves": "Pins drop one by one",
+  "parts": [
+   "land",
+   "pin",
+   "lb",
+   "lg"
+  ],
+  "used_in": [],
+  "graphics": 4,
+  "still": 2,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 2,
+  "drawing": "p M12,24_L40,12_L66,22_L104,10_V56_L66,68_L40,58_L12,68_Z m;p M40,44_C30,32_30,22_40,22_C50,22_50,32_40,44_Z k;p M80,54_C70,42_70,32_80,32_C90,32_90,42_80,54_Z k"
+ },
+ {
+  "id": "Wscene",
+  "level": "whole infographic",
+  "family": "Pictures as infographics",
+  "name": "Drawn world with labels",
+  "use": "Turns a system into a place",
+  "how_it_moves": "Camera travels or people act",
+  "parts": [
+   "obj",
+   "o3d",
+   "stick",
+   "lead",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 11,
+  "still": 6,
+  "moving": 5,
+  "creators": {
+   "Diandra Escobar": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 6,
+  "drawing": "p M8,68_H112;p M24,68_V34_H52_V68;p M52,68_V20_H86_V68;r 60 28 8 8 0 k;r 72 28 8 8 0 b;r 60 44 8 8 0 b;r 32 44 8 8 0 b;c 100 18 8 h"
+ },
+ {
+  "id": "Wmeta",
+  "level": "whole infographic",
+  "family": "Pictures as infographics",
+  "name": "One picture that stands for the idea",
+  "use": "People remember the object",
+  "how_it_moves": "A line or a piece builds the picture",
+  "parts": [
+   "obj",
+   "lb",
+   "hd"
+  ],
+  "used_in": [],
+  "graphics": 8,
+  "still": 7,
+  "moving": 1,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 7,
+  "drawing": "p M26,66_L34,46_H86_L94,66_Z b;p M38,44_V28_H82_V44_Z k;p M48,26_V14_H72_V26_Z b;c 60 9 5 k"
+ },
+ {
+  "id": "Wcoll",
+  "level": "whole infographic",
+  "family": "Pictures as infographics",
+  "name": "Wall of screens or cards",
+  "use": "Shows a lot of work at once",
+  "how_it_moves": "Zooms out from one",
+  "parts": [
+   "ph",
+   "stack",
+   "card"
+  ],
+  "used_in": [],
+  "graphics": 16,
+  "still": 6,
+  "moving": 10,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 2,
+   "Harry Long": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 4,
+  "drawing": "r 6 6 32 24 3 m;r 42 12 36 26 3 b;r 82 4 32 28 3 m;r 10 36 28 36 3 b;r 42 44 36 28 3 k;r 82 38 32 34 3 m"
+ },
+ {
+  "id": "Wquote",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Quote or statement card",
+  "use": "One sentence is the whole picture",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "hd",
+   "kw",
+   "ph",
+   "hl"
+  ],
+  "used_in": [],
+  "graphics": 30,
+  "still": 30,
+  "moving": 0,
+  "creators": {
+   "Nick Saraev": 1
+  },
+  "linkedin_posts": 29,
+  "drawing": "r 12 8 96 64 5 f;X 24 24 72 w;X 24 36 60 w;X 24 48 66 k"
+ },
+ {
+  "id": "Wpost",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Social post as a picture",
+  "use": "Looks like a post people already trust",
+  "how_it_moves": "Pops in with a close button",
+  "parts": [
+   "post",
+   "av",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 84,
+  "still": 82,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Harry Long": 1,
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 81,
+  "drawing": "r 14 10 92 60 5 f;c 28 24 6 w;x 38 22 34 w;x 24 38 70 w;x 24 47 62 w;x 24 58 26 m"
+ },
+ {
+  "id": "Wdoc",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Page to read",
+  "use": "The full text is the picture",
+  "how_it_moves": "One line gets highlighted",
+  "parts": [
+   "doc",
+   "hd",
+   "hl"
+  ],
+  "used_in": [],
+  "graphics": 17,
+  "still": 14,
+  "moving": 3,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 2,
+   "Greg Isenberg": 5
+  },
+  "linkedin_posts": 8,
+  "drawing": "r 32 4 56 72 3 w;X 40 12 40;x 40 24 40;x 40 32 36;x 40 40 40;x 40 48 32;x 40 56 40;x 40 64 26"
+ },
+ {
+  "id": "Wmail",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Email or inbox",
+  "use": "Shows the message itself",
+  "how_it_moves": "Rows fill, or one line lights",
+  "parts": [
+   "win",
+   "frow"
+  ],
+  "used_in": [],
+  "graphics": 3,
+  "still": 1,
+  "moving": 2,
+  "creators": {
+   "Nate Herk": 2
+  },
+  "linkedin_posts": 1,
+  "drawing": "r 14 10 92 60 5 w;x 22 20 26;l 14 30 106 30 g;x 22 38 72;x 22 47 64;x 22 56 50"
+ },
+ {
+  "id": "Wchat",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Chat thread",
+  "use": "Tells it as a talk",
+  "how_it_moves": "Bubbles pop, dots type",
+  "parts": [
+   "bub",
+   "av",
+   "pbox"
+  ],
+  "used_in": [],
+  "graphics": 7,
+  "still": 0,
+  "moving": 7,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Harry Long": 1,
+   "Nate Herk": 2,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "p M14,10_H70_V28_H26_L18,34_V28_H14_Z w;p M50,40_H106_V58_H50_Z b;c 22 68 3 m;c 31 68 3 m;c 40 68 3 m"
+ },
+ {
+  "id": "Wtitle",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Title card",
+  "use": "Opens a video or a chapter",
+  "how_it_moves": "Types or blurs in",
+  "parts": [
+   "hd",
+   "ttl",
+   "pl",
+   "glow"
+  ],
+  "used_in": [],
+  "graphics": 18,
+  "still": 2,
+  "moving": 16,
+  "creators": {
+   "Nick Saraev": 3,
+   "Harry Long": 6,
+   "Nate Herk": 2,
+   "Greg Isenberg": 7
+  },
+  "linkedin_posts": 0,
+  "drawing": "X 24 28 72;X 34 40 52 k;x 44 54 32"
+ },
+ {
+  "id": "Wmeme",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Meme",
+  "use": "A joke that carries the point",
+  "how_it_moves": "Not seen moving",
+  "parts": [
+   "cap",
+   "ph"
+  ],
+  "used_in": [],
+  "graphics": 14,
+  "still": 14,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 14,
+  "drawing": "r 18 6 84 68 2 m;X 30 12 60 w;X 36 62 48 w;c 60 38 14 h"
+ },
+ {
+  "id": "Wthumb",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Video cover",
+  "use": "Sells the click",
+  "how_it_moves": "Still",
+  "parts": [
+   "cut",
+   "hd",
+   "lg",
+   "cap"
+  ],
+  "used_in": [],
+  "graphics": 5,
+  "still": 5,
+  "moving": 0,
+  "creators": {},
+  "linkedin_posts": 5,
+  "drawing": "r 8 12 104 58 5 b;X 16 24 50 w;X 16 36 38 k;c 88 34 10 w;p M72,70_Q74,48_88,48_Q102,48_104,70_Z w"
+ },
+ {
+  "id": "Wapp",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Full app screen",
+  "use": "Shows the real tool",
+  "how_it_moves": "Zooms to one area",
+  "parts": [
+   "win",
+   "btn",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 14,
+  "still": 10,
+  "moving": 4,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 1,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 10,
+  "drawing": "r 8 8 104 64 5 w;l 8 20 112 20;r 8 20 24 52 0 m;r 40 28 30 18 2 b;r 76 28 28 18 2 m;x 40 54 60;x 40 62 44"
+ },
+ {
+  "id": "Wphone",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Phone screen",
+  "use": "Shows a mobile step",
+  "how_it_moves": "Slides up, then acts",
+  "parts": [
+   "phone",
+   "btn",
+   "lb"
+  ],
+  "used_in": [],
+  "graphics": 6,
+  "still": 0,
+  "moving": 6,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1,
+   "Greg Isenberg": 4
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 40 3 40 74 8 w;r 52 6 16 4 2 f;r 45 18 30 18 3 b;x 46 44 28;x 46 52 20;r 46 62 28 9 4 k"
+ },
+ {
+  "id": "Wterm",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Terminal session",
+  "use": "Proof that it really ran",
+  "how_it_moves": "Command types, lines print",
+  "parts": [
+   "term",
+   "mono",
+   "ck"
+  ],
+  "used_in": [],
+  "graphics": 10,
+  "still": 0,
+  "moving": 10,
+  "creators": {
+   "Nick Saraev": 3,
+   "Nate Herk": 4,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 8 8 104 64 6 f;c 16 15 2 k;c 22 15 2 h;c 28 15 2 g6;t 34 34 >_run MW;x 16 44 60;x 16 53 46;x 16 62 20 k"
+ },
+ {
+  "id": "Wprompt",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Prompt being typed",
+  "use": "Shows the exact ask",
+  "how_it_moves": "Types, then sends",
+  "parts": [
+   "pbox",
+   "cur",
+   "btn"
+  ],
+  "used_in": [],
+  "graphics": 6,
+  "still": 0,
+  "moving": 6,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 1,
+   "Greg Isenberg": 3
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 10 16 100 48 8 w;x 20 28 74;x 20 38 60;l 84 36 84 44 o3;c 98 53 7 k"
+ },
+ {
+  "id": "Wedit",
+  "level": "whole infographic",
+  "family": "Text and posts",
+  "name": "Editing timeline",
+  "use": "Shows how something was made",
+  "how_it_moves": "Playhead moves, tracks fill",
+  "parts": [
+   "ph",
+   "bar",
+   "wavf",
+   "ln"
+  ],
+  "used_in": [],
+  "graphics": 2,
+  "still": 0,
+  "moving": 2,
+  "creators": {
+   "Nick Saraev": 1,
+   "Nate Herk": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 10 8 30 22 2 m;r 44 8 30 22 2 b;r 78 8 32 22 2 m;r 10 36 60 10 2 k;r 74 36 36 10 2 b;r 10 52 100 16 2 g6;l 56 4 56 76"
+ },
+ {
+  "id": "Wsplit",
+  "level": "whole infographic",
+  "family": "Video frame layouts",
+  "name": "Graphic above, face below",
+  "use": "Keeps the face and the point together",
+  "how_it_moves": "Panel pushes the face down",
+  "parts": [
+   "card",
+   "cam",
+   "cap"
+  ],
+  "used_in": [],
+  "graphics": 13,
+  "still": 5,
+  "moving": 8,
+  "creators": {
+   "Nick Saraev": 1,
+   "Harry Long": 2,
+   "Nate Herk": 8,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 34 4 52 72 5;r 40 10 40 24 3 b;r 34 42 52 34 0 m;c 60 54 7 f;p M46,76_Q48,64_60,64_Q72,64_74,76_Z f"
+ },
+ {
+  "id": "Wside",
+  "level": "whole infographic",
+  "family": "Video frame layouts",
+  "name": "Board with a face box",
+  "use": "Teaches while the speaker stays small",
+  "how_it_moves": "Board pans, face stays",
+  "parts": [
+   "panel",
+   "cam",
+   "node"
+  ],
+  "used_in": [],
+  "graphics": 13,
+  "still": 4,
+  "moving": 9,
+  "creators": {
+   "Nick Saraev": 1,
+   "Diandra Escobar": 1,
+   "Harry Long": 2,
+   "Nate Herk": 1,
+   "Greg Isenberg": 8
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 26 8 86 64 5 w;r 36 20 24 16 3 b;r 70 20 24 16 3 b;r 6 28 28 32 4 m;c 20 40 6 f;p M10,60_Q12,49_20,49_Q28,49_30,60_Z f"
+ },
+ {
+  "id": "Wface",
+  "level": "whole infographic",
+  "family": "Video frame layouts",
+  "name": "Full face with a caption",
+  "use": "Brings the talk back to the person",
+  "how_it_moves": "Punches in on a key line",
+  "parts": [
+   "cap",
+   "kcap"
+  ],
+  "used_in": [],
+  "graphics": 26,
+  "still": 16,
+  "moving": 10,
+  "creators": {
+   "Nick Saraev": 4,
+   "Diandra Escobar": 1,
+   "Harry Long": 1,
+   "Nate Herk": 8,
+   "Greg Isenberg": 2
+  },
+  "linkedin_posts": 10,
+  "drawing": "r 34 4 52 72 5 m;c 60 28 12 f;p M40,76_Q42,44_60,44_Q78,44_80,76_Z f;r 42 56 36 10 4 k"
+ },
+ {
+  "id": "Wroll",
+  "level": "whole infographic",
+  "family": "Video frame layouts",
+  "name": "Full footage with text",
+  "use": "Changes the mood between points",
+  "how_it_moves": "Pans or zooms",
+  "parts": [
+   "ph",
+   "cap"
+  ],
+  "used_in": [],
+  "graphics": 6,
+  "still": 3,
+  "moving": 3,
+  "creators": {
+   "Nick Saraev": 2,
+   "Nate Herk": 3,
+   "Greg Isenberg": 1
+  },
+  "linkedin_posts": 0,
+  "drawing": "r 34 4 52 72 5 b;p M34,52_L50,38_L64,52_L74,44_L86,56_V76_H34_Z m;X 42 60 36 w"
+ }
+]

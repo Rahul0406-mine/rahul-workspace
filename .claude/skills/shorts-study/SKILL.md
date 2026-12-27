@@ -11,9 +11,9 @@ Output lives in `Work/content-creation/references/`. Media is private study mate
 ```
 uv run .claude/skills/shorts-study/scripts/extract.py URL [URL ...]
 ```
-Flags: `--whisper small` (faster), `--redo`, `--root DIR`. First run downloads the Whisper model (about 1.6 GB). Runs long: start it in the background and wait for `DONE n failed: [...]`.
+Flags: `--whisper small` (faster), `--redo`, `--root DIR`, `--fps N` (frames per second on sheets, default 4). `--sheets-only` (no URLs) redraws the sheets of every studied video from stored cut times, 4 videos at a time (`--jobs N`), without touching metrics. First run downloads the Whisper model (about 1.6 GB). Runs long: start it in the background and wait for `DONE n failed: [...]`.
 
-Per video in `shorts/<youtube|instagram>/<id>/`: `metrics.json`, `transcript.txt`, `words.json`, `sheet_N.jpg` (about 1 frame per second; red label means just after a cut), plus video and `info.json`.
+Per video in `shorts/<youtube|instagram>/<id>/`: `metrics.json`, `transcript.txt`, `words.json`, `sheet_N.jpg` (4 frames per second plus one just after each cut, 36 to a sheet; red label means just after a cut), plus video and `info.json`.
 
 Rules:
 - Never pass browser cookies. If Instagram asks for login, stop and ask Rahul.

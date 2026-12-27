@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Special+Elite&family=Archivo+Black&family=Bodoni+Moda:ital,wght@1,700&family=Reenie+Beanie&family=Oswald:wght@500&display=block" rel="stylesheet">
+<style>*{margin:0}body{width:1080px;height:1350px;background:#A98D55;position:relative;overflow:hidden;color:#16120d}
+canvas{position:absolute;left:0;top:0}span{position:absolute;white-space:nowrap;line-height:1}.w{filter:url(#wear)}.p{color:#EFE6CF}.t{background:#EFE6CF;color:#16120d;font:400 37px/42px 'Special Elite';padding:12px 18px 8px;clip-path:polygon(0 4%,9% 0,24% 3%,41% 0,58% 4%,77% 1%,92% 4%,100% 0,99% 34%,100% 66%,98% 97%,83% 100%,66% 96%,47% 100%,29% 97%,12% 100%,1% 96%,2% 60%,0 31%)}.t b{font:500 50px/54px Oswald;color:#B23A1B}</style>
+<svg width=0 height=0 style="position:absolute"><filter id=wear x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="5" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 0 0 0 -3.3" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
+<filter id=lite x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="3" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 0 -2.3" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></svg>
+<canvas id=c width=1080 height=1350></canvas>
+<span style="font:400 560px 'Archivo Black';left:-60px;top:560px;letter-spacing:-60px;color:#5b2413;filter:blur(9px);opacity:.55;transform:rotate(-5deg)">sig</span>
+<span class="w" style="font:400 330px Anton;left:30px;top:28px;letter-spacing:-6px;transform:rotate(-2deg)">FIND</span>
+<span class="w p" style="font:400 96px 'Special Elite';left:560px;top:92px;transform:rotate(4deg)">the</span>
+<span class="w p" style="font:italic 700 250px 'Bodoni Moda';left:330px;top:276px;letter-spacing:-12px">buy</span><span class="w" style="font:400 190px 'Archivo Black';left:706px;top:342px;letter-spacing:-14px;transform:rotate(3deg)">ing</span>
+<span class="w" style="font:400 430px Anton;left:84px;top:512px;transform:rotate(-4deg) scaleX(1.12);transform-origin:0 50%;letter-spacing:-4px;color:#EFE6CF">SIG</span>
+<span class="w" style="font:400 430px Anton;left:618px;top:560px;transform:rotate(3deg) scaleX(.7);transform-origin:0 50%;letter-spacing:-14px;color:#B23A1B">NAL</span>
+<span style="font:400 66px 'Special Elite';left:300px;top:968px;background:#16120d;color:#EFE6CF;padding:14px 22px 4px;transform:rotate(-1.5deg);filter:url(#lite)">before you write</span>
+<span class="w" style="font:400 104px 'Archivo Black';left:560px;top:1044px;letter-spacing:-6px;transform:rotate(-3deg)">the email</span>
+<div style="filter:url(#lite)"></div>
+<span class=t style="left:10px;top:1056px;transform:rotate(-1.5deg)"><b>WATCH</b><br>a company posts<br>its first sales job</span>
+<span class=t style="left:400px;top:1172px;transform:rotate(1.5deg)"><b>CHECK</b><br>is it a company<br>you can help?</span>
+<span class=t style="left:736px;top:1160px;transform:rotate(-2deg)"><b>WRITE</b><br>one email about<br>that one change</span>
+<span class=p style="font:400 66px 'Reenie Beanie';left:40px;top:1258px;transform:rotate(-4deg)">Rahul on GTM</span>
+<script>
+let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647;const x=c.getContext('2d');
+const blob=(X,Y,r,col)=>{const g=x.createRadialGradient(X,Y,0,X,Y,r);g.addColorStop(0,col);g.addColorStop(1,col.replace(/[\d.]+\)$/,'0)'));x.fillStyle=g;x.fillRect(0,0,1080,1350)};
+blob(200,300,600,'rgba(214,190,130,.8)');blob(900,900,620,'rgba(70,34,18,.95)');blob(1000,160,480,'rgba(52,62,48,.8)');blob(120,1000,460,'rgba(205,170,96,.7)');blob(520,620,360,'rgba(120,52,22,.7)');
+x.fillStyle='rgba(22,18,13,.9)';x.save();x.translate(1000,0);x.rotate(.03);x.fillRect(0,-20,140,900);x.restore();
+// scratches, dust, photocopy streaks
+for(let i=0;i<120;i++){x.strokeStyle=R()>.5?`rgba(240,230,205,${R()*.5})`:`rgba(20,15,10,${R()*.6})`;x.lineWidth=R()*2.4;x.beginPath();let a=R()*1080,b=R()*1350;x.moveTo(a,b);const t=R()>.35?1.5+R()*.2:R()*3;const l=60+R()*520;x.quadraticCurveTo(a+Math.cos(t)*l/2+R()*14,b+Math.sin(t)*l/2,a+Math.cos(t)*l,b+Math.sin(t)*l);x.stroke()}
+for(let i=0;i<5000;i++){x.fillStyle=R()>.45?`rgba(18,14,9,${R()*.6})`:`rgba(245,236,214,${R()*.45})`;const r=R()**9*7+.6;x.beginPath();x.ellipse(R()*1080,R()*1350,r,r*(.4+R()),R()*3,0,7);x.fill()}
+</script>

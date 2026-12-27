@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Michroma&family=Oxanium:wght@500;700&display=block" rel=stylesheet>
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:radial-gradient(circle at 55% 32%,#fff 0,#cfeaff 26%,#6db4f2 58%,#1c4fb8 100%);position:relative;overflow:hidden;color:#0a2a6b;font-family:Oxanium,sans-serif}
+svg{position:absolute;inset:0}h1{position:absolute;left:0;width:1080px;top:618px;text-align:center;font:400 66px/1.16 Michroma;letter-spacing:-.03em;background:linear-gradient(#5b93ea 8%,#1d4fb4 47%,#04133d 50%,#0c2f86 78%,#2f6fd6);background-size:100% 77px;-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #fff) drop-shadow(0 0 8px #fff)}
+.s{position:absolute;left:70px;width:940px;height:112px;border-radius:56px;background:linear-gradient(#f4fbff 0,#a9dcff 46%,#58b4f7 50%,#9fe4ff 100%);border:3px solid #fff;box-shadow:0 10px 24px #0a2a6b66,inset 0 -8px 18px #fff9,0 0 0 2px #2f6fd0;display:flex;align-items:center;font-size:32px;font-weight:500;padding-left:44px}
+.s b{font:400 32px Michroma;width:200px}.s i{position:absolute;left:32px;right:32px;top:7px;height:38px;border-radius:30px;background:linear-gradient(#fff,#fff3)}.s *{position:relative}.s i{position:absolute}</style>
+<svg width=1080 height=1350 id=v></svg>
+<h1>Find the buying<br>signal before you<br>write the email</h1>
+<div class=s style="top:900px"><i></i><b>Watch</b><span>a company posts its first sales job</span></div>
+<div class=s style="top:1032px"><i></i><b>Check</b><span>is it a company you can help?</span></div>
+<div class=s style="top:1164px"><i></i><b>Write</b><span>one email about that one change</span></div>
+<div style="position:absolute;left:0;width:1080px;text-align:center;top:1296px;font:400 28px/1 Michroma;color:#fff">Rahul on GTM</div>
+<script>
+let o=`<defs><linearGradient id=cr x1=0 y1=0 x2=.3 y2=1><stop offset=0 stop-color="#fff"/><stop offset=.22 stop-color="#b9cbe4"/><stop offset=.42 stop-color="#f7fbff"/><stop offset=.5 stop-color="#27406f"/><stop offset=.58 stop-color="#7f9fce"/><stop offset=.8 stop-color="#eef6ff"/><stop offset=1 stop-color="#5474aa"/></linearGradient><radialGradient id=b cx=.35 cy=.28 r=.8><stop offset=0 stop-color="#fff"/><stop offset=.25 stop-color="#bfe6ff"/><stop offset=.7 stop-color="#3f93ea"/><stop offset=1 stop-color="#0e3fa6"/></radialGradient><radialGradient id=f><stop offset=0 stop-color="#fff"/><stop offset=.3 stop-color="#fff" stop-opacity=".7"/><stop offset=1 stop-color="#fff" stop-opacity=0 /></radialGradient></defs>`;
+// wire globe
+o+='<g fill=none stroke="#fff" stroke-width=3 opacity=.85 transform="rotate(-18 540 330)">';for(let i=-5;i<=5;i++){const y=i*48,r=Math.sqrt(290*290-y*y);o+=`<ellipse cx=540 cy=${330+y} rx=${r} ry=${r*.16} />`}for(let i=0;i<6;i++)o+=`<ellipse cx=540 cy=330 rx=${290*Math.cos(i*Math.PI/12)} ry=290 />`;o+='</g>';
+// chrome orbit rings
+o+='<g fill=none transform="rotate(-24 540 330)"><ellipse cx=540 cy=330 rx=440 ry=112 stroke="#12326e" stroke-width=26 /><ellipse cx=540 cy=330 rx=440 ry=112 stroke="url(#cr)" stroke-width=20 /></g>';
+// chrome envelope blob
+o+=`<g filter="drop-shadow(0 18px 24px #0a2a6b88)"><rect x=370 y=215 width=340 height=230 rx=62 fill="url(#cr)" stroke="#12326e" stroke-width=3 /><path d="M408 262Q540 392 672 262" fill=none stroke="#12326e" stroke-width=26 stroke-linecap=round /><path d="M408 258Q540 388 672 258" fill=none stroke="#f4faff" stroke-width=13 stroke-linecap=round /></g>`;
+for(const [x,y,r] of [[150,200,62],[215,120,28],[930,480,74],[850,560,30],[110,520,40]])o+=`<circle cx=${x} cy=${y} r=${r} fill="url(#b)"/><ellipse cx=${x-r*.2} cy=${y-r*.5} rx=${r*.5} ry=${r*.24} fill="#fff" opacity=.8 />`;
+const st=(x,y,r)=>`<circle cx=${x} cy=${y} r=${r*.7} fill="url(#f)"/><path fill="#fff" d="M${x} ${y-r}Q${x+r*.06} ${y-r*.06} ${x+r} ${y}Q${x+r*.06} ${y+r*.06} ${x} ${y+r}Q${x-r*.06} ${y+r*.06} ${x-r} ${y}Q${x-r*.06} ${y-r*.06} ${x} ${y-r}Z"/>`;
+o+=st(880,150,110)+st(415,225,70)+st(250,500,50)+st(985,300,40);v.innerHTML=o</script>

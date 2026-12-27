@@ -100,6 +100,8 @@ def get_response_cost(call):
         return 0
     full = int(len(to_json(r)) / 4)
     tool = text_of(call.get('tool_name'))
+    if tool == 'Read' and str((call.get('tool_input') or {}).get('file_path', '')).lower().endswith(('.jpg', '.jpeg', '.png')):
+        return 6000
     if tool in ('Write', 'Edit', 'MultiEdit', 'NotebookEdit'):
         return min(full, 100)
     text = None

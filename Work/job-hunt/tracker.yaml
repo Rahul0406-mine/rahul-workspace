@@ -21,18 +21,17 @@ applications:
   company: Secfix
   role_title: GTM Engineer (Fresh grad, India)
   link: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
-  status: researched
+  status: drafted, awaiting Rahul approval
   qualified_date: 2026-11-11
-  drafted_date: none
+  drafted_date: 2026-12-18
   sent_date: none
-  next_action: Review company problem and local demonstration; write post from actual
-    inspected work. Applications deferred.
+  next_action: Rahul reads Work/job-hunt/application-drafts/secfix.md, resolves the listed checks, approves, then sends himself. Nothing sent.
   next_action_date: none
   files:
     lead: Work/job-hunt/company-research/secfix/opportunity.yaml
     research: Work/job-hunt/company-research/secfix/research.md
     playbook: Work/job-hunt/company-research/secfix/playbook-v3.md
-    draft: none
+    draft: Work/job-hunt/application-drafts/secfix.md
   notes: Selected company case, not applicant readiness pass. Rahul confirms no employment
     or internship experience and basic, mostly AI-assisted coding.
   approval_status: pending
@@ -471,18 +470,17 @@ applications:
   company: Redblack Software
   role_title: GTM Engineer
   link: see Work/job-hunt/company-research/redblack-software/opportunity.yaml
-  status: researched
+  status: drafted, awaiting Rahul approval
   qualified_date: 2026-11-14
-  drafted_date: none
+  drafted_date: 2026-12-18
   sent_date: none
-  next_action: Rahul reads Work/job-hunt/master_docs/redblack-software.md; applications
-    deferred (decision 221).
+  next_action: Rahul reads Work/job-hunt/application-drafts/redblack-software.md, resolves the listed checks, approves, then sends himself. Nothing sent.
   next_action_date: none
   files:
     lead: Work/job-hunt/company-research/redblack-software/opportunity.yaml
     research: Work/job-hunt/master_docs/redblack-software.md
     playbook: none
-    draft: none
+    draft: Work/job-hunt/application-drafts/redblack-software.md
   notes: Keep on list. Vertical is wealth technology for financial advisers (feed
     domain redblack.com is a lottery site; real domain redblacksoftware.com). Asks
     0 to 2 years, Atlanta onsite. Whether the role is open now is unconfirmed; visa,
@@ -552,18 +550,17 @@ applications:
   company: Grepsr
   role_title: AI GTM Engineer
   link: see Work/job-hunt/company-research/grepsr/opportunity.yaml
-  status: researched
+  status: drafted, awaiting Rahul approval
   qualified_date: 2026-11-14
-  drafted_date: none
+  drafted_date: 2026-12-18
   sent_date: none
-  next_action: Rahul reads Work/job-hunt/master_docs/grepsr.md; applications deferred
-    (decision 221).
+  next_action: Rahul reads Work/job-hunt/application-drafts/grepsr.md, resolves the listed checks, approves, then sends himself. Nothing sent.
   next_action_date: none
   files:
     lead: Work/job-hunt/company-research/grepsr/opportunity.yaml
     research: Work/job-hunt/master_docs/grepsr.md
     playbook: none
-    draft: none
+    draft: Work/job-hunt/application-drafts/grepsr.md
   notes: Research case. Role open on Grepsr's own Zoho board; remote not stated; Kathmandu.
     Internal sales automation (n8n, Make, Clay, Apollo). Pay and India eligibility
     unknown.
@@ -1492,17 +1489,17 @@ applications:
   company: gigarev
   role_title: GTM Engineer
   link: see Work/job-hunt/company-research/gigarev/opportunity.yaml
-  status: researched
+  status: drafted, awaiting Rahul approval
   qualified_date: 2026-11-19
-  drafted_date: none
+  drafted_date: 2026-12-18
   sent_date: none
-  next_action: "Rahul reads Work/job-hunt/master_docs/gigarev.md; applications deferred (decision 221)."
+  next_action: Rahul reads Work/job-hunt/application-drafts/gigarev.md, resolves the listed checks, approves, then sends himself. Nothing sent.
   next_action_date: none
   files:
     lead: Work/job-hunt/company-research/gigarev/opportunity.yaml
     research: Work/job-hunt/master_docs/gigarev.md
     playbook: none
-    draft: none
+    draft: Work/job-hunt/application-drafts/gigarev.md
   notes: "Research case, needs clarification. Open; apply by email. GigaRev is a B2B growth agency with an engineering arm, not a software product. Public proof thin; pay open to discussion; asks 3 or more years or equivalent evidence; some roles need client calls until 2 PM US Eastern. India page exists; eligibility otherwise unknown."
   approval_status: pending
 - id: planhat
@@ -1662,17 +1659,17 @@ applications:
   company: Justworks
   role_title: Associate GTM Engineer
   link: see Work/job-hunt/company-research/justworks/opportunity.yaml
-  status: researched
+  status: drafted, awaiting Rahul approval
   qualified_date: 2026-11-19
-  drafted_date: none
+  drafted_date: 2026-12-18
   sent_date: none
-  next_action: "Rahul reads Work/job-hunt/master_docs/justworks.md; applications deferred (decision 221)."
+  next_action: Rahul reads Work/job-hunt/application-drafts/justworks.md, resolves the listed checks, approves, then sends himself. Nothing sent.
   next_action_date: none
   files:
     lead: Work/job-hunt/company-research/justworks/opportunity.yaml
     research: Work/job-hunt/master_docs/justworks.md
     playbook: none
-    draft: none
+    draft: Work/job-hunt/application-drafts/justworks.md
   notes: "Worth a deeper study. Open, hybrid New York two days a week, 98K to 122K. Payroll, HR and PEO for small businesses; one of seven GTM Effectiveness hires. Asks 2 to 3 years Salesforce and marketing operations. Work authorization and India eligibility unknown. Site returned 403 on every page."
   approval_status: pending
 - id: genius-ai

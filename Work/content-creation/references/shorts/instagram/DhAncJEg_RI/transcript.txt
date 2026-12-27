@@ -1,0 +1,8 @@
+[  0.00-  4.26] A former McKinsey consultant just built a Claude tool that does entire consulting projects for you.
+[  4.36-  8.30] It's called Hire Your MCK, and he put the full source code on GitHub totally free.
+[  8.42- 13.00] Just give Claude a business problem, and it'll research the market using public data, just like a real consulting team.
+[ 13.08- 18.56] Then it builds a full strategy presentation with editable PowerPoint charts, plus an Excel sheet showing the source for every number.
+[ 18.68- 22.06] And if it can't find reliable data, it'll tell you what's missing instead of making things up.
+[ 22.16- 26.64] You can use it to analyze competition, check out new markets, or even prepare board presentations in minutes.
+[ 26.78- 29.00] And right now it works with both Claude and Claude code.
+[ 29.00- 31.66] So if you want to try it, just comment deck below and I'll send it to you.

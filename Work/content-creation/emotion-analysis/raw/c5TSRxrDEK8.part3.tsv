@@ -1,0 +1,253 @@
+503	19:14	Refresh.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Refresh	-
+504	19:14	There they are.	Answer:closes a question	Proof:demo	-	excited	informed	1	There they are	-
+505	19:14	There's the files.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There's the files	-
+506	19:14	We can see the four commits right here.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	the four commits right here	-
+507	19:20	It's so many actually seeing what we do in the command line show up in like a web browser.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	show up in like a web browser	Caption likely mis-hears "so fun" as "so many".
+508	19:25	I don't know why.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	I don't know why	-
+509	19:25	Now it's also cool is we can now do this.	Pivot:new topic	Re-hook:tease ahead	-	excited	curious	2	also cool is we can now do this	-
+510	19:25	Let's just CD to our root directory.	Continue:add	Teach:step	-	calm teacher	informed	1	CD to our root directory	-
+511	19:30	Just type in CD and space.	Continue:explain	Teach:step	-	calm teacher	informed	1	type in CD and space	-
+512	19:30	And now we can use command git clone, and we can just paste in our repo URL.	Continue:add	Teach:step	-	calm teacher	informed	1	git clone, and we can just paste	-
+513	19:40	Where it has to end in .git.	Continue:explain	Teach:warning	-	calm teacher	informed	1	it has to end in .git	-
+514	19:40	Oh, it's the same name.	Reverse:twist	Problem:obstacle	-	matter-of-fact	curious	1	Oh, it's the same name	-
+515	19:46	Let's make a new directory, call it test git good, and we'll jump in there.	Answer:closes a question	Teach:step	-	calm teacher	informed	1	make a new directory	-
+516	19:50	And we'll run that git clone command inside that directory because it's it was the same name.	Continue:explain	Teach:step	-	calm teacher	informed	1	because it was the same name	-
+517	19:54	And it just downloaded that entire thing.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	just downloaded that entire thing	-
+518	19:54	LS.	Continue:add	Teach:step	-	matter-of-fact	informed	1	LS	-
+519	19:54	There it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There it is	-
+520	19:54	Let's jump in there.	Continue:add	Teach:step	-	matter-of-fact	informed	1	jump in there	-
+521	19:58	And if I type in git log one line, there it all is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	there it all is	-
+522	20:02	This is a separate folder.	Continue:explain	Setup:context	-	calm teacher	informed	1	This is a separate folder	-
+523	20:02	Now let's go back to our main repo that we were we were working in.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	go back to our main repo	-
+524	20:06	CD tilde git good.	Continue:add	Teach:step	-	matter-of-fact	informed	1	CD tilde git good	-
+525	20:06	And now we're going to make a change just push it up there, right?	Continue:add	Setup:context	-	calm teacher	informed	1	make a change just push it up there	-
+526	20:11	Cuz now we can.	Continue:explain	Claim:assertion	-	confident	informed	1	Cuz now we can	-
+527	20:11	Let's change our story again.	Continue:add	Teach:step	-	calm teacher	informed	1	change our story again	-
+528	20:11	And it was a zombie story.	Callback:returns to an earlier point	Setup:context	-	amused	informed	1	it was a zombie story	-
+529	20:11	No, Chuck reached into his beard and pulled out another cup of coffee.	Continue:add	Aside:joke	named person or brand	amused	amused	2	pulled out another cup of coffee	Story text he types into the file.
+530	20:20	Let's leave it at that.	Judge:verdict	Aside:self-talk or meta	-	amused	amused	1	leave it at that	-
+531	20:20	Control X, Y, enter to save.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Control X, Y, enter to save	-
+532	20:20	Git diff.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Git diff	-
+533	20:20	We have differences.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We have differences	-
+534	20:24	Let's add it, commit it.	Continue:add	Teach:step	-	matter-of-fact	informed	1	add it, commit it	-
+535	20:24	And now that commit just made it live in our local repo,	Continue:explain	Setup:context	-	calm teacher	informed	1	made it live in our local repo	-
+536	20:24	but the remote repo it doesn't know about it yet.	Reverse:twist	Problem:obstacle	-	calm teacher	curious	2	remote repo it doesn't know about it yet	-
+537	20:31	We got to do git push.	Answer:closes a question	Teach:step	-	calm teacher	informed	1	We got to do git push	-
+538	20:31	Git push.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Git push	-
+539	20:31	Now remember earlier when I'm like, hey, I'll explain that git -u thing.	Callback:returns to an earlier point	Setup:context	direct you	calm teacher	curious	1	remember earlier when I'm like	Returns to his earlier promise to explain the -u flag.
+540	20:38	All that did for us was it helped us to be able to just be able to type in git push without having to specify the origin and all that stuff.	Answer:delivers a promise	Payoff:reveal	-	calm teacher	informed	2	without having to specify the origin	-
+541	20:44	Just git push and we're good.	Continue:add	Payoff:conclusion	-	confident	relieved	1	Just git push and we're good	-
+542	20:44	Now if we go to GitHub, if I refresh, I can see, hey, zombie story updated now.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	zombie story updated now	-
+543	20:51	Let's go look at it.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Let's go look at it	-
+544	20:51	There's our line.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There's our line	-
+545	20:51	Also, I forgot to mention this earlier.	Pivot:digression	Aside:self-talk or meta	-	humble	curious	1	I forgot to mention this earlier	-
+546a	20:55	When we pushed, what do you not see here?	Continue:add	Setup:rhetorical question	direct you	calm teacher	curious	2	what do you not see here?	Split: question then its answer.
+546b	20:55	.env cuz it's in our .gitignore file.	Answer:answers own question	Proof:demo	-	calm teacher	informed	1	it's in our .gitignore file	-
+547	20:59	So that file itself is not here.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	that file itself is not here	-
+548	20:59	Now what if we did the opposite?	Pivot:new topic	Setup:rhetorical question	-	curious	curious	2	what if we did the opposite?	-
+549	20:59	What if we jumped into zombie story and we edited this?	Continue:explain	Setup:rhetorical question	-	curious	curious	1	jumped into zombie story and we edited this	-
+550	21:06	He sipped the coffee and gave him zombie fighting power powers.	Continue:example-of	Aside:joke	-	amused	amused	1	gave him zombie fighting power powers	Story text he types on GitHub.
+551	21:06	And we commit these changes.	Continue:add	Teach:step	-	matter-of-fact	informed	1	we commit these changes	-
+552	21:11	We're committing directly to the main branch.	Continue:explain	Setup:context	-	calm teacher	informed	1	directly to the main branch	-
+553	21:11	Now if we get back to our terminal in our local repo, we can pull down those changes.	Continue:add	Teach:step	-	calm teacher	informed	1	we can pull down those changes	-
+554	21:19	Git.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Git	-
+555	21:19	So instead of push, we're pulling.	Continue:explain	Teach:step	-	calm teacher	informed	1	instead of push, we're pulling	-
+556	21:19	Git pull.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Git pull	-
+557	21:19	And boom, we got our remote changes.	Continue:add	Proof:demo	-	excited	informed	2	boom, we got our remote changes	-
+558	21:25	We are fast forwarding.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	We are fast forwarding	-
+559	21:25	So git log one line.	Continue:add	Teach:step	-	matter-of-fact	informed	1	git log one line	-
+560	21:25	We actually have some new stuff we haven't talked about yet.	Pivot:zoom in	Re-hook:tease ahead	open loop	curious	curious	2	new stuff we haven't talked about yet	-
+561	21:31	Here's our local main branch.	Answer:delivers a promise	Proof:demo	-	calm teacher	informed	1	Here's our local main branch	-
+562	21:31	We're on this commit hash, this comment.	Continue:explain	Proof:demo	-	calm teacher	informed	1	this commit hash	-
+563	21:35	And the remote, which is named origin, is on the main branch and that's also where the head is at.	Continue:add	Setup:definition	-	calm teacher	informed	1	the remote, which is named origin	-
+564	21:39	Now a lot of this your agent does for you.	Pivot:zoom out	Claim:assertion	direct you	calm teacher	relieved	2	your agent does for you	-
+565	21:39	And you normally don't have to worry about it,	Continue:add	Viewer voice:permission	direct you	empathetic	relieved	1	you normally don't have to worry	-
+566	21:39	but now you know what's happening behind the scenes.	Disagree:rebut	Payoff:lesson	direct you	sincere	validated	2	now you know what's happening behind the scenes	-
+567	21:45	But now we're about to get your agents involved because GitHub has a to-do list.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; named person or brand	excited	curious	2	about to get your agents involved	-
+568	21:49	It has a list of things that you can assign out to your agents, to other people.	Continue:explain	Solution:feature	direct you	matter-of-fact	informed	1	assign out to your agents	-
+569	21:53	It's one of the best ways to think about new features you have or, hey, I found this problem.	Continue:add	Solution:benefit	superlative	confident	informed	2	one of the best ways	-
+570	21:58	How do I let my agent know in a very organized way?	Continue:explain	Setup:rhetorical question	-	curious	curious	1	How do I let my agent know	-
+571	21:58	This is the way to do it.	Answer:answers own question	Claim:assertion	-	confident	informed	2	This is the way to do it	-
+572	22:01	Built into GitHub, it's awesome.	Judge:praise	Solution:benefit	named person or brand	excited	impressed	2	Built into GitHub, it's awesome	-
+573	22:01	Coffee break.	Pivot:new topic	Connect:sign-off	signature phrase or ritual	amused	amused	1	Coffee break	Section-break ritual between parts of the video.
+574	22:01	I'll see you in the next part.	Continue:add	Connect:sign-off	cliffhanger before cut	matter-of-fact	curious	1	see you in the next part	-
+575	22:06	It's finally time to start using an agent.	Pivot:new topic	Re-hook:best part coming	-	excited	motivated	2	finally time to start using an agent	-
+576	22:06	Agent time.	Continue:add	Re-hook:best part coming	short punch line after a long one	excited	motivated	2	Agent time	-
+577	22:06	And we're going to do it in the form of giving it tasks, things to do.	Continue:explain	Setup:context	-	calm teacher	informed	1	giving it tasks, things to do	-
+578	22:12	Here you go, buddy.	Continue:example-of	Aside:joke	-	amused	amused	1	Here you go, buddy	Role-plays talking to the agent.
+579	22:12	Do this, do that.	Continue:add	Aside:joke	-	amused	amused	1	Do this, do that	-
+580	22:12	And that's going to come in the form of issues.	Answer:delivers a promise	Solution:reveal	delayed reveal	calm teacher	informed	2	in the form of issues	-
+581	22:17	Now just so you know, issues is not a git thing.	Continue:explain	Contrast:myth vs truth	direct you	calm teacher	informed	1	issues is not a git thing	-
+582	22:17	You won't find this inside git.	Continue:explain	Contrast:myth vs truth	direct you	calm teacher	informed	1	You won't find this inside git	-
+583	22:21	It's a GitHub or remote hub thing thing.	Continue:explain	Contrast:reframe	named person or brand	calm teacher	informed	1	It's a GitHub or remote hub thing	-
+584	22:25	Easy for me to say.	Doubt:sarcasm	Aside:joke	-	amused	amused	1	Easy for me to say	-
+585	22:25	So most of the remote repos out there have the idea of issues.	Pivot:back to main topic	Claim:generalization	-	calm teacher	informed	1	most of the remote repos out there	-
+586	22:29	And also traditionally they have been a to-do list for coders, right?	Continue:add	Setup:context	-	calm teacher	informed	1	a to-do list for coders	-
+587	22:33	Hey, add this new feature.	Continue:example-of	Proof:example	-	calm teacher	informed	1	Hey, add this new feature	-
+588	22:33	Hey, this thing isn't working.	Continue:example-of	Proof:example	rule of three or repetition	calm teacher	informed	1	Hey, this thing isn't working	-
+589	22:33	Or even open source.	Continue:add	Proof:example	-	calm teacher	informed	1	Or even open source	-
+590	22:36	You might create an issue on a project cuz you realized this button isn't working or something.	Continue:example-of	Proof:example	direct you	calm teacher	informed	1	this button isn't working	-
+591	22:41	So, let's create one.	Pivot:zoom in	Teach:step	participation	calm teacher	informed	1	let's create one	-
+592	22:41	We're going to use the GitHub CLI once more with the GH command.	Continue:explain	Teach:step	named person or brand	calm teacher	informed	1	use the GitHub CLI once more	-
+593	22:45	Command will be GH issue create.	Continue:add	Teach:step	-	calm teacher	informed	1	GH issue create	-
+594	22:45	We'll give it a title, add a line, and we'll do dash dash body to give it a body, kind of like here's what you're going to do.	Continue:add	Teach:step	-	calm teacher	informed	1	dash dash body to give it a body	-
+595	22:52	Add one line, just one more line to our scary story in zombiestory.md.	Continue:example-of	Teach:step	-	calm teacher	informed	1	just one more line to our scary story	-
+596	22:59	Ready, set, create the issue.	Continue:add	Teach:step	signature phrase or ritual	excited	informed	1	Ready, set, create the issue	-
+597	22:59	There it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There it is	-
+598	22:59	If we do GH issue list, there it is, our first issue, issue number one.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	our first issue, issue number one	-
+599	23:07	We got issues.	Continue:add	Aside:joke	-	amused	amused	1	We got issues	Wordplay on having issues.
+600	23:07	We get issue.	Continue:add	Aside:joke	rule of three or repetition	amused	amused	1	We get issue	-
+601	23:07	Get got.	Continue:add	Aside:joke	rule of three or repetition	amused	amused	1	Get got	Wordplay on git and get.
+602	23:07	Now let's create another issue.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	create another issue	-
+603	23:07	I want to show you one more thing, two more things actually.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct you	excited	curious	2	two more things actually	-
+604	23:13	GH issue create.	Continue:add	Teach:step	-	matter-of-fact	informed	1	GH issue create	-
+605	23:13	Title, Japanese.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Title, Japanese	-
+606	23:13	Body, create translate zombiestory.md into Japanese in another file.	Continue:add	Teach:step	-	matter-of-fact	informed	1	translate zombiestory.md into Japanese	-
+607	23:22	That's going to be fun to see.	Judge:praise	Re-hook:tease ahead	tease of what's coming	excited	curious	1	going to be fun to see	-
+608	23:22	We can also apply a label with dash dash label saying like, I don't know, feature.	Continue:add	Teach:tip	-	calm teacher	informed	1	apply a label with dash dash label	-
+609	23:27	You can also do, you know, things like bug or don't work, I don't know.	Continue:add	Teach:tip	direct you	amused	informed	1	things like bug or don't work	-
+610	23:31	It's your label.	Continue:add	Viewer voice:permission	direct you	calm teacher	validated	1	It's your label	-
+611	23:31	Let's label it feature.	Continue:add	Teach:step	-	matter-of-fact	informed	1	label it feature	-
+612	23:31	And you can also do assignee if you want to assign it to somebody or assign it to an agent, like assign Claude.	Continue:add	Teach:tip	named person or brand; direct you	calm teacher	informed	1	assign it to an agent, like assign Claude	-
+613	23:38	And it can actually automatically work that for you.	Escalate:sharper claim	Solution:benefit	direct you	excited	impressed	2	automatically work that for you	-
+614	23:38	I'm not going to do the feature or I'm not going to do the assignee part.	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1	not going to do the assignee part	-
+615	23:43	I'll just create the issue.	Continue:add	Teach:step	-	matter-of-fact	informed	1	just create the issue	-
+616	23:43	Done.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Done	-
+617	23:43	Oh, we don't have the labels on that.	Reverse:twist	Problem:obstacle	-	curious	surprised	2	we don't have the labels on that	-
+618	23:43	Guess you have to add labels.	Continue:explain	Teach:warning	direct you	humble	informed	1	you have to add labels	-
+619	23:46	Didn't know that.	Continue:add	Aside:self-talk or meta	-	humble	amused	1	Didn't know that	-
+620	23:46	Learned that right now with you.	Continue:add	Connect:care or values	direct you	humble	validated	1	Learned that right now with you	-
+621	23:46	Get issue list.	Pivot:back to main topic	Teach:step	-	matter-of-fact	informed	1	Get issue list	-
+622	23:46	Oh, sorry.	Disagree:correct	Aside:self-talk or meta	-	humble	amused	1	Oh, sorry	-
+623	23:50	GH issue list.	Disagree:correct	Teach:step	-	matter-of-fact	informed	1	GH issue list	-
+624	23:50	Oh, I couldn't create the issue because of that dumb label.	Reverse:reveal	Problem:obstacle	-	frustrated	amused	2	because of that dumb label	-
+625	23:50	Well, let's just not do a label.	Answer:closes a question	Teach:step	-	matter-of-fact	informed	1	let's just not do a label	-
+626	23:55	Now we can list and we have two issues there.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	we have two issues there	-
+627	23:55	Cool.	Judge:praise	Aside:demo reaction	-	excited	relieved	1	Cool	-
+628	23:55	We have our to-do list.	Continue:add	Payoff:conclusion	-	matter-of-fact	informed	1	We have our to-do list	-
+629	23:55	Now it's time to assign this task to our agent.	Pivot:new topic	Re-hook:best part coming	-	excited	curious	2	time to assign this task to our agent	-
+630	24:00	Now you can do this in whatever way you want.	Continue:add	Viewer voice:permission	direct you	calm teacher	validated	1	in whatever way you want	-
+631	24:00	Um,	Continue:add	other	-	matter-of-fact	informed	1	Um	Filler-only caption line; kept because input lines may not be skipped or merged.
+632	24:00	but let's pretend that the agent is in another computer.	Pivot:zoom in	Setup:scene	-	calm teacher	curious	1	pretend that the agent is in another computer	-
+633	24:05	And we'll simulate that by going to that other directory that we cloned earlier.	Continue:explain	Teach:step	-	calm teacher	informed	1	simulate that by going to that other directory	-
+634	24:05	Remember if we went to CD dot dot forward slash, what did I call Oh, test it good.	Callback:returns to an earlier point	Teach:step	-	matter-of-fact	informed	1	what did I call	-
+635	24:14	And we'll get into test it good.	Continue:add	Teach:step	-	matter-of-fact	informed	1	get into test it good	-
+636	24:14	Remember I git cloned our repo into another folder.	Callback:returns to an earlier point	Setup:context	-	calm teacher	informed	1	Remember I git cloned our repo	-
+637	24:18	So, it's essentially another copy of our repo.	Continue:explain	Setup:definition	-	calm teacher	informed	1	essentially another copy of our repo	-
+638	24:18	And I'll do a git pull to make sure everything's accurate.	Continue:add	Teach:step	-	calm teacher	informed	1	git pull to make sure everything's accurate	-
+639	24:25	And I'll start an agent right here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	start an agent right here	-
+640	24:25	And I'll tell my agent, hey, work issue number one.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	work issue number one	Demo dialogue: Chuck instructing the agent.
+641	24:30	Put it, do that work in a branch.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	do that work in a branch	Demo dialogue: Chuck instructing the agent.
+642	24:30	That's it.	Continue:add	Claim:assertion	-	confident	impressed	2	That's it	-
+643	24:30	Ready, set, go.	Continue:add	Proof:demo	signature phrase or ritual	excited	curious	1	Ready, set, go	-
+644	24:34	Now, keep in mind that my agent has access to everything.	Pivot:zoom out	Teach:warning	-	calm teacher	informed	1	has access to everything	-
+645	24:34	Notice he's pulling in the the issue cuz he's being launched from the same place I am.	Continue:explain	Proof:demo	-	calm teacher	informed	1	launched from the same place I am	-
+646	24:41	Same directory, same tools, same GitHub CLI, same git.	Continue:explain	Proof:demo	rule of three or repetition; named person or brand	calm teacher	informed	2	Same directory, same tools, same GitHub CLI	-
+647	24:41	Look, there he goes.	Continue:add	Aside:demo reaction	-	excited	curious	1	Look, there he goes	-
+648	24:45	I can see he added a line right there.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	he added a line right there	-
+649	24:45	That's fun.	Judge:praise	Aside:demo reaction	-	excited	amused	1	That's fun	-
+650	24:45	Notice he's using all the tools that we've been using, and he's done.	Continue:add	Proof:demo	-	calm teacher	validated	2	using all the tools that we've been using	-
+651	24:51	Let's uh get out of there.	Continue:add	Teach:step	-	matter-of-fact	informed	1	get out of there	-
+652	24:51	If I type in, let me actually make this bigger so we all see it.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	make this bigger so we all see it	-
+653	24:56	If I type in git branch, hey, there's another branch.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	hey, there's another branch	-
+654	24:56	He created that for us.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	He created that for us	-
+655	24:56	We're actually in it right now.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We're actually in it right now	-
+656	25:01	Let's LS Nano Zombie Story.	Continue:add	Teach:step	-	matter-of-fact	informed	1	LS Nano Zombie Story	-
+657	25:01	There it is, the Zombie Grown.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There it is	-
+658	25:05	And Network Chuck swung his coffee cup like a bat.	Continue:example-of	Proof:demo	named person or brand	amused	amused	1	swung his coffee cup like a bat	Reads out the line the agent wrote.
+659	25:05	I love it.	Judge:praise	Aside:demo reaction	-	excited	amused	1	I love it	-
+660	25:09	Oh, I forgot to tell him to push it.	Reverse:twist	Problem:mistake	-	humble	amused	1	I forgot to tell him to push it	-
+661	25:09	So push it.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	So push it	Demo dialogue: Chuck instructing the agent.
+662	25:09	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+663	25:15	The branch is on GitHub.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	The branch is on GitHub	-
+664	25:15	And whoa, he's getting way ahead of himself.	Reverse:twist	Aside:demo reaction	-	amused	amused	2	he's getting way ahead of himself	-
+665	25:19	Don't look at that yet.	Continue:add	Re-hook:tease ahead	delayed reveal; direct you	amused	curious	2	Don't look at that yet	-
+666	25:19	Don't look at that yet.	Continue:add	Re-hook:tease ahead	rule of three or repetition; delayed reveal	amused	curious	2	Don't look at that yet	-
+667	25:19	We're going to cover that here in a moment.	Continue:explain	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	2	cover that here in a moment	-
+668	25:19	Okay, he's done.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	Okay, he's done	-
+669	25:23	Let's go take a look at GitHub cuz I want you to see this.	Continue:add	Re-hook:tease ahead	direct you; named person or brand	excited	curious	1	I want you to see this	-
+670	25:23	Looking at our home page of our repo, notice we got a new branch here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we got a new branch here	-
+671	25:28	We can actually go to main right here and switch branches just like we did in the command line.	Continue:add	Solution:feature	-	calm teacher	informed	1	switch branches just like we did	-
+672	25:32	Getting back to the command line, which is our happy place, by typing git branch, I can see it right there.	Pivot:back to main topic	Proof:demo	-	amused	amused	1	which is our happy place	-
+673	25:37	Remember, this is the agent's computer or at least our simulation of it, right?	Callback:returns to an earlier point	Setup:context	-	calm teacher	informed	1	this is the agent's computer	-
+674	25:41	It's a different folder.	Continue:explain	Setup:context	-	calm teacher	informed	1	It's a different folder	-
+675	25:41	Let's go back to the folder we were working in.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	go back to the folder	-
+676	25:41	So CD Tilda git good.	Continue:add	Teach:step	-	matter-of-fact	informed	1	CD Tilda git good	-
+677	25:46	I type in git branch here, it's not there.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it's not there	-
+678	25:46	The agent's work is in a different branch.	Continue:explain	Setup:context	-	calm teacher	informed	1	agent's work is in a different branch	-
+679	25:50	I don't even have that branch right now,	Continue:add	Problem:obstacle	-	calm teacher	curious	1	I don't even have that branch	-
+680	25:50	but I can do this.	Reverse:twist	Re-hook:tease ahead	open loop	confident	curious	2	but I can do this	-
+681	25:50	New command time.	Continue:add	Re-hook:tease ahead	signature phrase or ritual	excited	curious	1	New command time	-
+682	25:50	Type in git fetch.	Answer:delivers a promise	Teach:step	-	calm teacher	informed	1	git fetch	-
+683	25:54	Ready, set, fetch.	Continue:add	Teach:step	signature phrase or ritual	excited	amused	1	Ready, set, fetch	-
+684	25:54	It fetched that new branch, which is kind of like a dog.	Continue:add	Proof:analogy	-	amused	amused	1	kind of like a dog	-
+685	25:58	Go get it.	Continue:example-of	Aside:joke	-	amused	amused	1	Go get it	-
+686	25:58	And it fetched it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it fetched it	-
+687	25:58	It hasn't merged or anything.	Continue:explain	Setup:context	-	calm teacher	informed	1	It hasn't merged or anything	-
+688	25:58	It's not part of our stuff, our main stuff yet, the sacred timeline.	Continue:explain	Setup:context	signature phrase or ritual	calm teacher	informed	1	the sacred timeline	-
+689	26:04	It just grabbed the branch so we can take a look at it.	Continue:explain	Setup:context	-	calm teacher	informed	1	just grabbed the branch	-
+690	26:04	Now, if I type in git branch, it's not there.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	it's not there	-
+691	26:08	But try this one.	Reverse:twist	Teach:tip	participation	calm teacher	curious	1	But try this one	-
+692	26:08	Git branch -a.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Git branch -a	-
+693a	26:08	It is there because we grabbed a remote branch.	Answer:closes a question	Proof:demo	-	calm teacher	informed	1	we grabbed a remote branch	Split: result then flag meaning.
+693b	26:08	-a is for all.	Continue:explain	Setup:definition	-	calm teacher	informed	1	-a is for all	-
+694	26:13	Now, what do you say we go into another dimension?	Pivot:new topic	Re-hook:tease ahead	direct you	excited	curious	2	go into another dimension	-
+695	26:13	We can switch to that branch right now and go, what did this agent do?	Continue:explain	Teach:step	-	curious	curious	1	what did this agent do?	-
+696	26:18	So just real quick, if I cat my Zombie Story, I can see it's still at he sipped the coffee and gave him zombie fighting powers.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it's still at he sipped the coffee	-
+697	26:25	But I can do git switch, switching to another branch.	Reverse:twist	Teach:step	-	calm teacher	informed	1	I can do git switch	-
+698	26:25	What was the name again?	Continue:add	Aside:self-talk or meta	-	humble	amused	1	What was the name again?	-
+699	26:30	I don't remember.	Continue:add	Aside:self-talk or meta	-	humble	amused	1	I don't remember	-
+700	26:30	Git branch dash A.	Answer:closes a question	Teach:step	-	matter-of-fact	informed	1	Git branch dash A	-
+701	26:30	There it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There it is	-
+702	26:30	Git switch.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Git switch	-
+703	26:30	And I think I should just get my use the name of the branch right here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	use the name of the branch	-
+704	26:40	Yeah, there it is.	Agree:confirm	Proof:demo	-	matter-of-fact	informed	1	Yeah, there it is	-
+705	26:40	Now if I cat zombie.	Continue:add	Teach:step	-	matter-of-fact	informed	1	if I cat zombie	-
+706	26:40	There's that new line right there.	Answer:delivers a promise	Proof:demo	-	matter-of-fact	informed	1	There's that new line right there	-
+707	26:45	Boom.	Judge:praise	Aside:demo reaction	short punch line after a long one	excited	impressed	2	Boom	-
+708	26:45	Now I can type in get branch.	Continue:add	Teach:step	-	matter-of-fact	informed	1	type in get branch	-
+709	26:45	And it's like we're in that dimension.	Callback:returns to an earlier point	Proof:analogy	-	excited	impressed	2	like we're in that dimension	-
+710	26:49	It's so crazy.	Judge:praise	Aside:demo reaction	-	awed	impressed	2	It's so crazy	-
+711	26:49	I love git.	Escalate:sharper claim	Connect:care or values	named person or brand	excited	motivated	2	I love git	-
+712	26:49	And like when you really understand it, it becomes fun.	Continue:add	Claim:generalization	direct you	sincere	motivated	2	when you really understand it, it becomes fun	-
+713	26:53	If I type in git log dash dash one line, I can see the history.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	I can see the history	-
+714	26:53	Noticing that we are right here on this branch, which is matching up to the remote branch,	Continue:explain	Proof:demo	-	calm teacher	informed	1	matching up to the remote branch	-
+715	27:01	but we're ahead of everything else.	Reverse:twist	Proof:demo	-	calm teacher	informed	1	we're ahead of everything else	-
+716	27:01	We're not on the sacred timeline.	Callback:repeats a phrase	Setup:context	signature phrase or ritual	calm teacher	informed	1	not on the sacred timeline	-
+717	27:01	Now I like the add to the story.	Judge:praise	Aside:demo reaction	-	excited	informed	1	I like the add to the story	-
+718	27:06	Let's add it to the sacred timeline.	Continue:add	Teach:step	signature phrase or ritual	calm teacher	informed	1	add it to the sacred timeline	-
+719	27:06	Let's add it to our main thing.	Continue:explain	Teach:step	-	calm teacher	informed	1	add it to our main thing	-
+720	27:06	But we're not going to do it in the traditional merge way.	Disagree:correct	Contrast:old way vs new way	open loop	calm teacher	curious	2	not in the traditional merge way	-
+721	27:11	We're going to do it in the GitHub way.	Continue:add	Contrast:old way vs new way	named person or brand	confident	curious	2	do it in the GitHub way	-
+722	27:11	And you'll see this used a lot actually.	Continue:add	Claim:generalization	direct you	calm teacher	informed	1	you'll see this used a lot	-
+723	27:15	It's called a PR or a pull request.	Answer:delivers a promise	Setup:definition	delayed reveal	calm teacher	informed	2	a PR or a pull request	-
+724	27:15	Similar to issues, this is not a git feature.	Callback:returns to an earlier point	Contrast:myth vs truth	-	calm teacher	informed	1	this is not a git feature	-
+725	27:20	It's part of remote repo stuff like GitHub, Git T, GitLab.	Continue:explain	Setup:definition	named person or brand	calm teacher	informed	1	GitHub, Git T, GitLab	-
+726	27:25	GitLab actually calls it a merge request because that's essentially what you're doing.	Continue:add	Setup:definition	named person or brand	calm teacher	informed	1	GitLab actually calls it a merge request	-
+727	27:25	You're requesting to merge, requesting a pull.	Continue:explain	Setup:definition	direct you; rule of three or repetition	calm teacher	informed	1	requesting to merge, requesting a pull	-
+728	27:30	And we're essentially asking permission to merge this branch, this dimension with the sacred timeline.	Continue:explain	Proof:analogy	signature phrase or ritual	calm teacher	informed	1	this dimension with the sacred timeline	-
+729	27:36	Can we fuse these realities?	Continue:explain	Proof:analogy	-	amused	amused	1	Can we fuse these realities?	-
+730	27:36	Makes me think of Spider-Man.	Pivot:digression	Aside:tangent	named person or brand	amused	amused	1	Makes me think of Spider-Man	-
+731	27:36	I should have made a lot more Spider-Man analogies here.	Continue:add	Aside:self-talk or meta	named person or brand	amused	amused	1	a lot more Spider-Man analogies	-
+732	27:45	Moving on.	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1	Moving on	-
+733	27:45	Now I'm going to switch back to main.	Continue:add	Teach:step	-	matter-of-fact	informed	1	switch back to main	-
+734	27:49	Get switch main.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Get switch main	-
+735	27:49	We're back on the sacred timeline.	Callback:repeats a phrase	Proof:demo	signature phrase or ritual	amused	informed	1	back on the sacred timeline	-
+736	27:49	And actually what I'm going to do right now is switch back to the agent's computer, which was this directory.	Continue:add	Teach:step	-	calm teacher	informed	1	switch back to the agent's computer	-
+737	27:55	Test it good, get good.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Test it good, get good	-
+738	27:55	And we'll talk to our agent once more.	Continue:add	Teach:step	-	matter-of-fact	informed	1	talk to our agent once more	-
+739	27:55	I'll resume that conversation.	Continue:add	Teach:step	-	matter-of-fact	informed	1	resume that conversation	-
+740	28:01	And I'll tell him to create a PR.	Continue:add	Teach:step	-	matter-of-fact	informed	1	tell him to create a PR	-
+741	28:01	Go ahead and create a PR for me.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	create a PR for me	Demo dialogue: Chuck instructing the agent.
+742	28:05	And he's actually doing the uh teaching for me right now.	Continue:add	Aside:joke	-	amused	amused	1	doing the uh teaching for me	-
+743	28:05	Notice what he did.	Continue:add	Proof:demo	-	calm teacher	curious	1	Notice what he did	-
+744	28:05	GH PR create.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	GH PR create	-
+745	28:10	And he's adding a lot more command line options than we might want to add.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	a lot more command line options	-
+746	28:10	And there we go.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	And there we go	-
+747	28:10	The PR number three is open.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	The PR number three is open	-
+748	28:16	Not sure why it's number three.	Doubt:disbelief	Aside:self-talk or meta	-	curious	amused	1	Not sure why it's number three	-
+749	28:16	Let's get out of here.	Pivot:back to main topic	Teach:step	-	matter-of-fact	informed	1	Let's get out of here	-
+750	28:16	We can do GH PR view three.	Continue:add	Teach:step	-	matter-of-fact	informed	1	GH PR view three	-
+751	28:20	There it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There it is	-
+752	28:20	Notice the details about it.	Continue:add	Proof:demo	-	calm teacher	informed	1	Notice the details about it	-
+753	28:20	It's like hey, um it's going to add this one line.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	going to add this one line	-

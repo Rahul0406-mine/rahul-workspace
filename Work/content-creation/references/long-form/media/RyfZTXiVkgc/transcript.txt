@@ -1,0 +1,534 @@
+[00:00] This is the only video that you need to watch in order to finally understand what Grokbot actually is, how to set it
+[00:08] up for the purposes of lead generation and cold outreach, and how to then create an entire system that can automatically [music] find, enrich,
+[00:17] and qualify prospects, personalizing cold outreach at scale using a mix of AI and automation inside of Grokbot.
+[00:25] So here is the exact structure of this course. First of all, we're going to talk about what Grokbot actually is and how it compares to
+[00:33] some alternatives on the market like Codex, Claude Code, Open Claw, Hermes Agents, and all the other hyped up tools.
+[00:41] We then go through the entire setup step by step so that you can follow along and set up Grokbot at the same time as watching this video in another tab.
+[00:49] And by the end of it, we'll have an entire army of Grokbots, in other words, a team of AI agents that will enable
+[00:58] you to run multi-channel outreach across SMS, WhatsApp, LinkedIn outreach, and email outreach.
+[01:04] And of course, I'll make sure to cover all of the key concepts behind Grokbot so you understand how to use it like a true power user.
+[01:11] And we will even talk about how you can package this up and set it up as a service for other businesses if that's something that you are considering doing in the near future.
+[01:19] And yes, if you previously watched Eric Navoraslauski's video about how Grokbots apparently changed businesses forever, make sure to watch
+[01:28] till the end as I will be reverse engineering and building out Eric Navoraslauski's entire system, which is responsible for anywhere from 50
+[01:36] positive replies to 100 positive replies per day for his own agency clients.
+[01:40] Anyways, let's jump into the first section where we talk about what Grokbot actually is and why there is an entire wave of people switching away from Open Claw and Hermes
+[01:49] [music] Agents and using Grokbot instead. Okay guys, let's first of all cover what Grokbot actually is.
+[01:56] And if you think about some basic AI tools like ChatGPT and Claude, people just use them as a talking tool whereby you ask it a question, it
+[02:04] gives you an answer, and then based on that answer you have to go and actually do that work yourself.
+[02:10] Now, Grokbot is the complete opposite. It basically enables you to create a team of bots that you would message like co-workers.
+[02:19] Something that I'll talk about in a couple of minutes from now will be how Growth Engine X, Eric Nowoslawski's lead generation agency, uses Grokbot right now to
+[02:27] generate 300 to 400 positive replies per day. And essentially in their case, they have domain and inbox operations bots.
+[02:35] They have data and list bots for list building. They have campaign strategy bots for creating the campaign for their GTM clients.
+[02:42] Then they have deliverability bots that sort out the domain and mailbox infrastructure.
+[02:47] And don't worry, we'll come back to Eric's system in a second because we're going to try and copy and paste that system into our own setup by the end of this course
+[02:55] video. Now, most of the power users of Grokbot typically have one master bot that some people refer to as chief of staff or
+[03:04] head of operations or whatever fancy name you want to call it. And as soon as you prompt it to do something, you will then delegate it to one of the co-worker bots
+[03:13] that specializes in that specific task. So, as you can see based on this infographic, you give one bot an instruction, it hands pieces the right teammates, so
+[03:22] other bots in the system. Then the whole team goes and finishes the task if needed so they can collaborate using their skills and that kind of thing.
+[03:29] And then it comes back to you when it's done. Sounds too good to be true to be totally honest.
+[03:34] And I did fall on the hype with Open Claw and Homie's Agents. I went down a rabbit hole of paying for consulting hours for some dudes to teach me how to use those.
+[03:42] And honestly, I just wasted a lot of time previously on Open Claw and Homie's Agents.
+[03:47] Now that I've played around with Grokbot for the last couple of weeks, I can testify that it's way better than the other tools.
+[03:52] And don't worry, I'll compare Grokbot and explain how it's different in a second as well.
+[03:56] Now, just so that we're on the same page, Grokbot is built by Grok, the company owned by Elon Musk.
+[04:03] There are some alternatives that are kind of alternatives to Grokbot, but not really, like Codex and Claude Code.
+[04:09] And of course, Codex is owned by OpenAI, the famous NGO that's probably has like a trillion dollar valuation by now and the company behind
+[04:17] ChatGPT. And then Claude Code is owned by Anthropic, the company that was in trouble with the US government recently because of their fable model
+[04:25] being too dangerous for public use, allegedly. And by the way guys, the reason I'm telling you that Grokbot is created by Grok and Codex is created by OpenAI
+[04:34] and Claude Code is created by Anthropic is just so that you understand that they have hundreds of engineers that are working on these projects every single day, as opposed to Hermès Agent
+[04:43] being built by a community project which a random dude just released on Twitter, I believe.
+[04:47] And that applies both to Hermès and Open Claw. Hence, I would disregard Hermès and Open Claw together and I would say this alone makes it more credible.
+[04:55] But in the meantime, let's just cover really quickly how Grokbot compares to the two main alternatives, which are Open Claw and Hermès Agent.
+[05:02] First of all, it runs 24/7 in the cloud. You don't need to make sure that your laptop is switched on in order for all of the processes and systems to run 24/7.
+[05:10] You can actually paste API keys into the boxes inside of Grokbot without you being worried for pasting some API keys into the chat.
+[05:19] The recurring jobs, your ability to schedule automations in the background are a lot more reliable with Grokbot compared to Open Claw and Hermès Agent specifically.
+[05:27] And in case if you're totally new to this and you've just used ChatGPT before, simply put, ChatGPT tells you what to do versus Grokbot can actually go and do
+[05:36] it for you. So I could ask ChatGPT how to create a website, it'll tell me, oh, go do this, go do that.
+[05:41] I can tell Grokbot to go and create it and my website designer or whoever it is will go and actually build the website.
+[05:48] Now we will cover this in more detail later on in the video, but for the time being, this is the video that I'm referring to from Eric Nawaslawski.
+[05:54] And by the way, super important to note that Grokbot can connect to all of our existing tools already.
+[06:00] So if you're using tools like Lemlist for multi-channel outreach or you're using Slack for your messaging, or you're using Gmail or Outlook, or SharePoint, or Google Drive, you can
+[06:09] plug these tools directly into Grokbot, similar to how you could do it with pretty much any AI tool on the market right now.
+[06:16] Now that we hopefully know what Grokbot actually is, how it stacks up against some of the incumbents in the market, which I know, yes, incumbents
+[06:25] is quite a big word. I will get the definition to pop up on the screen here. Now let me show you how to set up Grokbot in the next couple of minutes.
+[06:32] All you need to do is head into Google, type in Grokbot, and voila, you should see it top of the list here, AI teammate to finish the work, Grokbot.
+[06:40] You can click into it over here, download it for your device. So for the purpose of this one, I have to reinstall it again.
+[06:46] So you can see it over here. It's just been downloaded after I clicked on download for macOS, which is my device.
+[06:52] Now I'm going to click into it, and I'm going to drag it into the applications. And now there has been downloaded in my device.
+[06:58] I'm going to type in Grok into my finder and then open the newly installed app.
+[07:02] It asks us to open it. Of course, we want to open it. That's the whole purpose of today's course.
+[07:07] And now we need to sign in. So let's click into sign in. And over here, it's now asking us how we want to start using Grokbot.
+[07:13] In this case, I would have to create an account because I don't have an account yet, and I'm going to be creating one from scratch so that you can follow along because I'm sure you don't have an account before installing
+[07:22] this. I'm going to sign in with Google for the purpose of this one. It's just super simple, super super fast.
+[07:26] I will leave the toggle on to share my data. I don't really care at this point because I 'm sure like all of them are scraping all the data possible.
+[07:34] And I'm going to activate the free trial. So I'm going to start with the free trial in case we may need to upgrade to $20 a month later down the line, but I'm sure if we see the value, we
+[07:42] can do that. In the meantime, I'm going to fill in my card details. And most importantly, I'm going to now go into the calendar and in 5 days time, set
+[07:50] a reminder to cancel this account if I still have not got.
+[07:54] Now that I put a reminder into my calendar to cancel my free trial later down the line, I can sign into the Grokbot account.
+[08:01] So I'm going to click on sign in and open Grokbot. So voila, this should now open the app, and it will look something like this.
+[08:09] It will say setting up Grokbot's computer. It will ask you for notification preferences.
+[08:13] I would recommend for you to allow notifications from the Grokbot because sometimes when a recurring task does not work or something of that sort, you want to be the first in the know, similar
+[08:22] to how your colleagues you would usually message you about, you know, being behind on a task or something.
+[08:26] And then over here it says meet Grokbot. We can just click on next. It should be pretty straightforward.
+[08:30] It says it has its own computer and works just like you. We can click on next.
+[08:34] Give each bot a job. So for example, it gives us the examples of invoice chaser, weekly stand-up, sales forecast.
+[08:40] Now I'm going to click on get started. It's going to take a couple of minutes to load.
+[08:44] And over here, you're welcome to this message that says think of me as a teammate with my computer.
+[08:49] I can dig up answers, write and send things, work in your tools once you connect them, and run recurring work in the background while you're busy.
+[08:56] What could I take off your plate? Here is where we need to pause for a second because guys, let's be real.
+[09:02] Chances are you are drowning in a bunch of different softwares, a bunch of different tools.
+[09:07] And by the way, don't worry, I'm not going to pitch your random software. But what I would recommend to you right now is go into your email, type in
+[09:15] the keyword invoice, and see what you're currently spending money on in terms of softwares.
+[09:22] So for example, you may be paying for Slack, you may be paying for Notion, you may be paying for Lemlist, you may be paying for a bunch of other softwares.
+[09:29] These are the softwares that you would need to connect into Grokbot first so that it has all the relevant tool accesses so that you can set this bot
+[09:37] up for success. So in my case, I'm going to do two things.
+[09:41] I'm going to go into Claude, which is my current AI of choice that I'm currently using, and I'm going to say look up my memory and create a
+[09:50] checklist of softwares that I need to connect to a new AI agent if I started using it today.
+[09:58] Look at my invoices in Gmail, my connectors, etc.
+[10:03] Now by the way, if you're not familiar with this just yet, if you head into Claude and if you go to the very bottom left hand corner and click on your name.
+[10:10] You can go into settings and you can then go into connectors. And that way inside of Claude, you can connect all of the other tools.
+[10:17] For example, you could give it access to read your Gmail, to write your Gmail.
+[10:21] And all it takes for you is to click on Discover and type in the tool that you want to connect, right?
+[10:25] So assuming that you've connected Gmail, it can go and look up your inbox for any emails containing these invoices that we're looking for or anything of that sort.
+[10:32] So I'm going to let it run in the background. And if you're an avid ChatGPT user, if you head over into your ChatGPT account and click on plugins on the left hand side, again, you
+[10:41] can just give it access to Gmail and paste the same prompt. And then basically that way you can then look inside of Gmail.
+[10:47] Okay guys, we can now see that Claude's in this case told me that these are all the tools that I want to connect.
+[10:53] So in this case, all I'm going to do now is just grab a list of all of these tools.
+[10:56] I'm probably going to remove Stripe and I'm going to remove PayPal for obvious reasons from that list, but all of these tools are the ones that I've connected and actually paid for over the last
+[11:04] few months. So I'm now going to just basically drag all of these tools and I can just drag this list into Grokbot.
+[11:10] So let's just do that. And I can just drag that into Grokbot. And then over here at the very bottom where it says message Grokbot, I can say let's start by connecting the
+[11:18] following tools. So you have the relevant level of access to everything.
+[11:24] And the reason I'm doing this first is because a lot of the time people will tell you to jump into the deep end, build some funky AI agents.
+[11:30] And regardless, this will take up a bunch of your time where you have to go and fetch the API keys.
+[11:35] So you might as well front load the pain. And I appreciate that for those of you that are looking for shortcuts and that kind of thing, you can just skip further into the video.
+[11:42] But for me personally, this is very very important to just get the basics right.
+[11:46] And in this case, I'll say actually let's remove Stripe and PayPal as I don't want you to have access to it.
+[11:54] And then I can send that as a separate chat, but in the meantime it's saying add the Gmail connector. I'll say yes, add Gmail.
+[11:59] And what you will do now, it's saying add Gmail. So here Gmail pops up.
+[12:03] We can click on add. It's pretty seamless in that way. So now I just need to sign into my Gmail account, give it a quick permission.
+[12:08] So I'm going to select all permissions, click on continue, open Grokbot. Voila, done.
+[12:13] And Gmail is connected. Next up is Google Calendar. Yes, add Google Calendar.
+[12:17] Looks like it's added instantly. Again, this is mental, but the first thing that we would need to do is we'll go through that process.
+[12:23] And by the way, guys, I'm not going to show you how to connect to every single tool necessarily, but there are two main types of connections.
+[12:30] You either click on sign in, which is super intuitive. Alternatively, you need to go and fetch the API keys.
+[12:34] So I'll show you how to do that for one platform, and then after that, I will assume that you have connected all of the relevant tools so we can move on and actually get insanely productive in
+[12:43] order to set up that code outreach GTM lead generation system of our dreams.
+[12:47] Now I'm going to close this tab on the assumption that we have now connected all of the relevant platforms.
+[12:53] And if you're looking on my screen right now, you will see that the first step was to connect all the tools and plug in the tools that we use on a day-to-day basis.
+[13:00] The tools like your CRM, your email, your calendar, and some other tools.
+[13:04] Don't worry, I'll also talk about some of the other tools that we would need to connect in order to set up our lead generation system later down the line.
+[13:10] The second thing that I want us to do is to create a task master Grokbot. So for the purposes of this, we can navigate into the Grokbot screen.
+[13:17] And over here, we can click on plus in the top left-hand corner, and then we can click on create new bot.
+[13:22] And in my case, I'm going to do the exact same thing as what Eric Natsvlishvili did.
+[13:26] I'm going to right-click on the bot, rename it, and I'll call this task master because I believe that's what Eric called his.
+[13:31] For the purpose of this, I'm going to be copying this description prompt, which you can find in the free resources down below in one of the guides.
+[13:39] Again, I'll make sure to label it freebies so you see it underneath this video.
+[13:43] And I'm going to basically go into this task master. I'm going to click into it.
+[13:47] And on the right-hand side, we see this description. And here we are. I'll call it task master.
+[13:51] The description is you are the central point of contact for our lead generation operation.
+[13:55] You do not execute tasks yourself. You do not execute the tasks yourself, but you delegate to the appropriate specialist bot for each stage, confirm task completion
+[14:03] with the user, and summarize what happened. Now we can leave the label empty over here.
+[14:08] We can switch on notifications. We make sure that the speed is at 1x, and we can select a a voice as well.
+[14:14] By now, so far we completed steps out of all the steps that we want to cover throughout this course video.
+[14:19] So, we've connected some tools. We created that Taskmaster bot. Now, what I highly recommend for you guys to do is go and download a GitHub repository.
+[14:26] This is a GitHub repository that I have created. I should shout out Eric Nowoslawski for this because I used his code outbound skills repository in order to recreate it and
+[14:35] to tailor it to a wider, broader audience that is likely watching this specific video.
+[14:40] By the way, for this, it's 100% free. All you need to do is just click on the link.
+[14:43] You'll be in inside of the freebies guide down below on the detail video.
+[14:47] And then over here, if you click on code, you can then click on download zip. Obviously, zip is just a way to compress a bunch of files.
+[14:53] I'm going to drag it into my desktop. Now that we have downloaded the GitHub repository onto our computer, we can see it beautifully over here in
+[15:01] the bottom right-hand corner. We can click on rename and just copy the name of this repository from over here.
+[15:07] I'm now going to go into Grok bots, go into my new Taskmaster bot, and I'm going to paste the following prompt here.
+[15:12] I'm going to say clone this repo. I just added it to my desktop.
+[15:17] Then read every stage and folder in order and builds the bot team as described.
+[15:22] As soon as I do that, we should see some progress from Taskmaster here and you can go on a mad one and build this out.
+[15:30] Again, just as a quick reminder, it basically will build the following bots, the onboarding bots, the email infrastructure bots, list building bots, campaign strategy
+[15:39] durability, a lot of other bots as well, hopefully. And in this case, it's going to ask us for the level of permissions that we want to grant it.
+[15:46] And we'll click on always allow just so that it can have a reasonable amount of permissions.
+[15:50] Again, for that, you can literally go to ChatGPT or Claude or Grok itself and just ask it what are the different levels of permissions and what you're giving it.
+[15:57] Again, it's up to your personal judgment. I'm sure if you're watching this, you are of a reasonable enough age to make such decisions for yourself.
+[16:04] You can see that this will take a while to load. It's now going to say working. For the time being, I'm going to tick off this third step of grabbing the repository because I assume you've done that.
+[16:12] And in the meantime, we can download the mobile app for Grok bots. And that's another thing that Eric talks about in his video where he's able to like speak to it and
+[16:21] basically if he speaks to his phone, he can record a voice note or something and then it can basically to ask master can go and delegate any sort of task to a desired bot.
+[16:30] In the meantime it says got the code outbound repo open. Next I'll read each stage folder and spin up one specialist bot per stage.
+[16:36] You can see those ones coming in data intake, company time, people time.
+[16:40] I'll explain those in a second. I slightly adapted them to my personal taste and it says building the specialist team and copying the skill library onto my computer so every bot can use it.
+[16:48] You can see multi-channel outreach, copywriting bot, QA bots. All of these are popping up on the left hand side.
+[16:53] We probably want to give them like a nice image as well otherwise, you know, they just look a bit AI which again that's the whole point and then it says building the team's the specialist team
+[17:01] for stages two to nine now and copying the skill library onto my computer so every bot can use it.
+[17:07] Now I think this is probably the right time as I mentioned for you to go and download the app and next up I want to show you what the typical structure of a lead generation
+[17:15] or go-to-market system actually looks like. Most of the time it starts off with data intake whereby basically we need Grokbot to interview you so in
+[17:24] case if you're doing lead generation or cold outreach for your own company, in that case you just need to feed it your company website URL, the persona that you sell to, the products
+[17:32] that you sell, the pain points that you solve and your current process in terms of the tools, the campaigns you run, any sort of scrappy CSV files that you can feed it any additional business
+[17:41] context. After you give it the data intake which is very similar to what Eric Nuzlawsky has in his Grokbot system, the second step is typically the email infrastructure.
+[17:49] I personally use a tool called Prime Forge for almost half our domains so for the purpose of this I just head over to their pricing page and over here you can basically calculate the number of contacts you want
+[17:58] to reach out to per month. Say it's 5,000, the number of emails that you want to send per contact, say it's three emails per contact.
+[18:04] You probably want to go with two mailboxes per domain and based on that it basically just gives us a price of like okay this will cost us about $200 a year in domain cost.
+[18:11] It will cost us about $113 per month in mailboxes and based on the number crunching that we've done there we can just basically sign into Prime Forge.
+[18:19] I'll make sure to drop a link to them down below just so that you can check them out if that's something that you want to do.
+[18:24] Here you can just create your domains. You'll select Google mailboxes most likely. You can type in your main company website.
+[18:29] I'm just going to type in my community Unlock GTME and then you could search for lookalike domains.
+[18:34] And again, if you have no idea about email deliverability, just put yourself out of misery, go watch my email deliverability course and you will know exactly how to basically buy the domains, how
+[18:42] to buy the mailboxes, how to connect them to warmups, how to make sure that everything is optimal.
+[18:46] And from my experience, the easiest way to get set up is using PrimeForge.
+[18:50] I'll make sure to drop a tutorial to how to use them into the freebies guide down below so you can go and check it out in your own time.
+[18:56] If we go back to Grokbot for a second, we can see that all the specialists have been created.
+[19:00] So there is state intake, email infrastructure company, total address market building.
+[19:05] So progressively we go through these steps. So it starts off with we train the bots on what our business does.
+[19:10] Then we buy the relevant email infrastructure because it takes two to three weeks to warm up your mailboxes typically or to make sure that you have optimal durability.
+[19:18] Then after that we build out a company level total addressable market, meaning that we basically just go and build a bunch of company level lead lists.
+[19:24] Then we have a people level total addressable market. Again, for both of these we make sure to qualify and enrich companies and make sure that you know they fit our ICP ideal
+[19:33] client profile criteria. On the back of that we can then do the messaging and copywriting where we have a specialist bot that's trained on direct response copy.
+[19:40] Then after we do the copywriting, we will then launch that copy across multiple different channels if that's something that you want using LinkedIn, using emails, using WhatsApp, using
+[19:49] SMS, um whatever means possible. And then after that we can QA everything and then turn it into a skill.
+[19:55] And by the way, there are not too many technical words that you would typically find commonly used when it comes to Grokbot itself.
+[20:02] I mean, technically I should not be referring to things as skills, but rather I should be referring to things as tasks inside of Grokbot, but
+[20:11] it's the same concepts like where it is turned into a skill. I basically mean turning a one-off thing that you got a Grokbot to do into a repeatable motion where
+[20:19] you don't need to babysit and micromanage this bot and it knows and remembers how you like things done.
+[20:24] So, when we say turn into a skill, I mean we could we can turn this into a task, for example.
+[20:28] But the way that it basically works is we can now go to Taskmaster, we can give it a bunch of random info and it will go and delegate it to the relevant bots that are on the left-hand side.
+[20:37] What I will do in the next 10 minutes or so is I'm going to zoom out for a second and I 'm going to give you a hypothetical example of
+[20:46] a company on behalf of which I am setting up Grokbot. I must say this is not a real client of ours, it's just me messing around for the purpose of this video
+[20:54] and I'll show you how we can go through all of the steps all the way from data intake all the way through to multi-channel campaign creation, quality assurance checks, and then launching
+[21:03] everything live, and then turning this into a skill beyond that.
+[21:06] So, let's jump straight into that, but before that, if you've watched this far, if you set things up, if you're getting a reasonable amount of value, please consider subscribing to
+[21:15] the channel, double check that you maybe already liked this video, comment down below any questions that you have throughout this process.
+[21:21] I try to reply to every comment pretty much every day these days, so I'd really appreciate your feedback.
+[21:26] Okay guys, the time has come for us to set up the GTM system for our own business.
+[21:32] For the purpose of this demonstration, I will be pretending to set up the GTM system for a company called Commerce Seven.
+[21:39] You can see the website screenshot on your screen right now. Long story short, it's a winery software for the tasting room and direct sales.
+[21:48] So, for the purpose of this, we're going to be reaching out to wineries in Oregon and in Washington and the main idea behind me using this company for
+[21:56] the purpose of this demonstration is just to show you how you could do it if you have a very niche product or service that you're selling.
+[22:02] In this case, there are about 3,000 wineries that we can target in total, so their total addressable market is maybe 2,000 to 3,000 target wineries.
+[22:11] So, for the purpose of this, if you go into Grokbot and if you navigate over here, you should be able to go into Taskmaster and you can see the first step is the data intake.
+[22:19] So, that's the ICP onboarding, the same thing as what Eric Nowoslawski has in his Grokbot setup as well, whereby you need to feed it context on what
+[22:27] your business does. So it says, what should we do next? I'm going to say start data intake.
+[22:32] And to be honest, there are two ways that you can go about this. You could either get Grokbot to ask your bunch of questions about your products, your persona that you sell to, the pain points that
+[22:41] you'll solve, and any other high-level overview of the process of onboarding clients and that kind of thing.
+[22:46] And you can see in this case Taskmaster says stage two is live. I've woken data intake, which is this second uh bot over here to run ICP onboarding.
+[22:54] And it's now saying, okay, what's the website of the business you're running cold email for? Paste the URL and I'll scrape it.
+[22:59] In this case, I've already prepared pretty well, so I have this uh data intake form.
+[23:03] Again, it's just purely for demonstrational purposes. So if someone from Commerce 7 is watching this, then by all means forgive me because I had to just pick a company randomly.
+[23:12] And in this case, all I'm doing is I'm basically just attaching the intake form. Alternatively, you could just get Grokbots to interview you.
+[23:18] And I will also be providing you with this example of this form filled in as one of the resources underneath the videos so that you can see the level of detail that you need to go into in order
+[23:26] for Grokbots to work well for the GTM setup. So all I'm doing here is I'm basically adding the markdown file, bearing in mind that markdown files are a lot more compatible with
+[23:35] these AI tools than if we use PDFs or CSV files because MD files are compressed a lot better, so they optimize the amount of token usage to digest
+[23:43] them and so on. And you can see in this case it says got the file, reading it now.
+[23:47] So if we zoom out for a second, we're at this stage, right, data intake where Grokbot interviews us.
+[23:52] And over here it says, okay, based on your intake form and the website here is Wine to Stand, you sell winery D2C software, so direct to consumer software, POS, e-commerce,
+[24:01] wine clubs, CRM, reservations, analytics to winery owners, general managers, and tasting room DTC managers.
+[24:07] Core pitch, one connected platform, so wine sells better when you know the customer.
+[24:11] Uh social proof, 3,500 wineries. So basically, yeah, fair enough, AI can read.
+[24:16] Who could have imagined in 2026, right? Then we have a proposed ICP starting point based on the intake form.
+[24:22] These are the job titles that we want to go after at small, mid, independent wineries specifically in Oregon and Washington with a tasting room on uh or DTC shipping.
+[24:30] Uh so that means that they ship this number of wine cases per year. Hard disqualifiers, no tasting room or no DTC, bulk custom crush only, whatever that
+[24:38] means. And then the lead magnet can be a free map of the wine tasting wineries.
+[24:43] And it even comes up with a lead magnet idea and a CTA ladder, which is a bunch of different call to actions that we can use later down the line when it comes to the messaging and
+[24:51] copywriting. So in this case, it will basically say, hey, do you want to use this ICP anchor based on this information or is there another angle that you want to pursue?
+[24:59] I'll say looks right, continue. And now you can see that it will basically load at the bottom and says based on the site and your intake, you sell a single platform for winery, blah blah blah.
+[25:07] Confirm or correct that one liner. I'll just say let's end this interview.
+[25:12] All the data is there. Make a bunch of assumptions and send me to the company TAM agent uh bots, please.
+[25:20] And for context, the reason I'm doing this is because we fed it enough information to digest all of it.
+[25:25] And as you can see over here, like that interview step will take longer, of course, if you have to go and fetch a bunch of information about your business.
+[25:31] But in my case, I already prepared well in advance. So it says skipping the rest of the interview, drafting a client profile from your intake and the site scrape now.
+[25:39] So it's basically adding additional information by scraping the website of Seven Commerce.
+[25:44] And you can see it will basically read the files, it will digest this. And let's give it a couple of seconds.
+[25:48] And now all of this has been saved, handling you to overview and making stage two done with Task Master.
+[25:53] Uh and over here it says now, okay, company TAM has the path and it's where we can up.
+[25:57] So simply put, it's the same as now me being down that over from data intake over to company TAM.
+[26:01] So you can see Task Master in the meantime said stage two is done for Commerce, blah blah blah.
+[26:06] Email infrastructure skipped for now. Company TAM is ready. Uh let's go to company TAM.
+[26:09] So it's just flipping from one conversation to another. And now company TAM, which is the next step over here.
+[26:14] So we can skip the email infrastructure. We can come back to that later. The company TAM step is super super important.
+[26:20] So uh for the purpose of this, it says routing this as geographic license lists.
+[26:24] We want to basically just pull Oregon and Washington public winery licenses then Google Maps tasting rooms.
+[26:29] For the time being, it's important to pause because I think most people make a large chunk of their mistakes where it comes to the company level total addressable market and
+[26:37] not really understanding it well enough. So let me try and oversimplify things and then show you how I would approach this inside of Croct.
+[26:44] So for the purpose of this, if we look at those three acronyms at the top, TAM, SAM, and SOM.
+[26:49] If whenever someone talks about the total addressable market, that literally refers to every single company in existence assuming 100% market
+[26:58] share. So if you're watching a show like Shark Tank in America or if you're watching a show like Dragons' Den in the UK, you would know how every single entrepreneur
+[27:07] that goes there tells the dragons or the sharks that their total addressable market is like 400 million people and if they capture it, the total
+[27:15] market capitalization is like 23 billion. Hence it's huge market that's any of these entrepreneurs in these shows are selling into.
+[27:23] So essentially what they're talking about here is the TAM, right? And obviously the TAM in this case includes like a random barber shop that I have underneath our building now where
+[27:31] we live or random supermarkets. Those are not ICP businesses. That's why we need to basically then narrow down towards the SAM, which is the service available markets,
+[27:40] and that's using the typical filtering criteria like the employee count, the geography, the industry, you know, those kind of factors.
+[27:46] And that's when you get into the SAM. And then finally there is like if you want to get even more obsessive over this, there is also the SOM, which is like a small small chunk of the SAM, which
+[27:54] is the service obtainable market, which is the slice of the SAM that you can realistically convert, right?
+[27:59] So essentially what we're trying to do to start off with is create a bunch of little SOMs, which are basically a lot of different market segments within the SAM.
+[28:07] And on the back of that is the same as us like slicing a pizza and each slice is a chunk of the total addressable market that we need to test out for our business.
+[28:14] And the reason that we segment the market that way is so that we can have a tailored messaging every single time.
+[28:19] And typically I go through the same thought process when it comes to sourcing total addressable market leads.
+[28:24] First of all, I ask myself, where do those prospects typically live?
+[28:28] For the purpose of this demonstration now with Commerce 7, since we're selling to wineries and they're based out of Oregon Washington, chances are they're not going to be necessarily on
+[28:36] LinkedIn, right? So here is where it's important to understand the five different ways to build a lead list, right?
+[28:42] For the purpose of this one, we will be relying on two main methods. The first method we'll be relying on is Google Maps and we'll talk about Google Maps scraping.
+[28:51] The second method is lookalikes. For the purpose of lookalikes, we'll be using a tool called Company Enrich and in order for us to max out the number of contacts and companies across
+[28:59] other states, we can then use another provider like Lemlist, which has over 600 million contacts inside of their lead database as well.
+[29:07] Again, I have a separate guide on different ways to build lead lists. You can keep count on that and read it in your own time.
+[29:12] I'll put it in the notes down below underneath the video in the freebies so you can just go and check it out in your own time.
+[29:18] And by the way, the other thing to keep in mind, remember how we just talked about the sums within the SAM?
+[29:22] In this case, we want to break down every single service available market based on the following segmentation methods, sub industries, customer sizes, geographies, customer stages and
+[29:30] customer maturity and the problems that you're solving. And after you break down your entire market using these segmentation methods, that's when you can go on an absolute mad
+[29:39] one and then for each individual market segment, you will choose the segment name, the persona that you sell into, the problems that that segment faces and then the messaging will
+[29:47] reflect upon all of these random observations here. So again, for the purpose of this, the first approach that I want to try out is the company lookalikes.
+[29:55] So for this, I will say go and pull every single named client or testimonial or case study from the Commerce 7
+[30:04] website and call this my to lookalike company list.
+[30:08] Then save it here and we can run the Company Enrich lookalikes functionality on it.
+[30:14] By the way guys, if you're not familiar with Company Enrich yet, I use this tool a lot inside of Grokbot and specifically because of the following API endpoints.
+[30:23] So simply put, you just copy and paste your API key, something that I'll show you in a second how to do and based on that, you can basically enrich companies so that you can find out the
+[30:32] firmographics like how many employees they have, what industries they're in, the tech stack, the funding, company profiles, job titles of people within the company.
+[30:39] You can do any sort of like people filtering, similar company searches. So whereby, let's say you work with Coca-Cola, you want to find lookalike companies like Pepsi, you can do that using
+[30:47] their similar companies. You can find out funding, jobs. You can even enrich your CRM and do all of this freaky stuff on the right hand side as well.
+[30:54] So long story short, I'm going to put this tool to good use because I've just topped up with I think about 100,000 credits and you can see I've got 84,000 credits
+[31:03] left. So all I'm going to do is just head over to access keys on the left hand side, just copy one of these keys or create a new one in the top right hand corner.
+[31:10] And now I'm just going to say let me add the company enrich.com API key here safely please.
+[31:17] And this is why I absolutely love Grokbot compared to all of the other AI wrappers because in this case it's going to give me like a safe space where I can add
+[31:26] the API key. And you can see that in the meantime over here it already comes up with a bunch of winery names that they already have on their website.
+[31:33] Now I'm just going to paste my API key here, click on save securely and voila, company enrich API key has been added.
+[31:39] And by the way guys, if you want to try out company enrich because I have a directory of over 50 different sales tools, I reached out to their team and
+[31:47] they agreed to a 30% discount on any of their pricing plans apart from their enterprise pricing plans.
+[31:54] So simply put, you can get their data for as cheap as about $25 $30 for 5,000 contacts.
+[32:00] So go try it out literally companyenrich.com. I'll make sure to leave the code down below.
+[32:05] The code unlock at checkout gives you 30% off.
+[32:08] And I think you would greatly benefit from this because this is the tool that powers a lot of this tech stack funding data for some of the bigger providers in the market as well.
+[32:17] So this way you go directly to the provider rather than you going to some markup databases otherwise.
+[32:23] So that's company enrich and I highly recommend for you guys to try it out because for any sort of lookalike campaigns whereby you have a set list of accounts that already exist for example, you
+[32:31] can then perform lookalikes. And in this case you can see that it says that it's still finishing the name client lookalike seed list and it found 31 named clients uh
+[32:40] with four domains. It's trying to enrich the domains now, and then obviously we can use company enriches similar companies.
+[32:46] Um and I'm going to say use company enriches similar companies, but filter just for the two states we
+[32:54] want to target. So essentially in this case, because the total addressable market is so so small, I'm going to use company enrich mainly on the company side
+[33:02] of things. We can also use as a backup. By the way guys, I'm not sure how familiar you are with the term waterfall that refers to the recommendation to
+[33:11] use multiple different providers for data points like mobile numbers, company list building, people list building, email addresses and so on.
+[33:18] But the main idea behind the waterfall concept is that the first vendor typically will give you some data, the second vendor will give you some data, the third vendor will give you some data, and based on that by
+[33:26] you pulling data from numerous different sources, your data accuracy will improve and you'll you will be exposed to more data than just one single provider, you know, is able to provide you.
+[33:35] So for the purpose of this, we'll be using company enrich as the first place that we go to for the lookalike data.
+[33:40] Then secondly on top of that, I'm going to go into my tool directory, which I absolutely love.
+[33:45] By the way, I'll make sure to leave a link down below because we have tutorial videos of how to use every single one of these tools here, and it explains what we can use them for.
+[33:53] There is this tool that I came across recently called local prospects, and of course I impulsively bought it.
+[33:59] It basically helps you to enrich Google Maps leads on demand, literally what it says on the website right now.
+[34:04] In this case, I literally just had to click into the dashboard. You can see I have 50,000 credits here, so I'm literally just going to copy my API key from over here.
+[34:12] And again, I'll leave a link to local prospects so you can have a link to it just in case.
+[34:16] And now I'm going to say I want to also use a tool called local prospects to find the leads in these two states.
+[34:25] Let me drop the API key for that tool here, please.
+[34:29] By the way guys, I just want to be 100% transparent on this.
+[34:33] Right now, I freaked out a bit because it basically stopped loading on the left hand side, and I was like, you okay?
+[34:39] Hello, what's going on? And at that point, I thought, well, something must be off with the Grokbot.
+[34:44] So I clicked on my name in the bottom left hand corner. I saw that my trial usage was at 100% so in this case you can just go and click on change limit.
+[34:51] Unfortunately, this is the point at which you need to decide to upgrade to a pro plan.
+[34:55] In my case, I'm going to do that straight away by clicking on upgrade. You can see it takes me straight into Stripe.
+[35:00] It's going to charge me about $20 for the first month, which is equivalent of £16 or just under that in pounds, which honestly is not the biggest amount in the world for,
+[35:09] you know, the kind of value that it provides. So I'm going to fill in my card details here, click on pay and confirm.
+[35:15] And now if we go back here into Grokbot, you can see your weekly usage is at 0%.
+[35:20] So I'm going to say let's continue. And voila. So you can see it has now come back.
+[35:24] Company and Rich lookalikes for Oregon and Washington are ready. So there was 1,000 companies, so 500 in Oregon, 493 in Washington, headcount
+[35:32] 1 to 50 for our Commerce 7 client seeds. And then next up is Local Prospects, the tool that I talked to you about earlier.
+[35:40] By the way, guys, just so we're in the same page, I don't actually get paid for promoting Local Prospects here.
+[35:45] I genuinely wanted to try using them for this use case because I think it's a relevant use case.
+[35:50] And here it says Local Prospects key is saved securely, looking up their API then pulling Oregon and Washington winery and tasting room leads.
+[35:56] So essentially just so that we're on the same page up to this point, I would expect you to know what are the different industries and market segments
+[36:05] that you're going after. And if you are unsure, you can go into the company TAM bot and just say use Kalen's market segmentation technique
+[36:15] to segment my TAM. And it will know what to do because it's taught Kalen Quesada's four-step market segmentation process, which
+[36:23] is again like a nerdy thing that I took away from Kalen. I'll make sure to drop his LinkedIn profile down below so you can go and check him out as well.
+[36:30] He has actually come on calls with my community. Some details on my community down below in the description.
+[36:35] And he taught us this framework for how you can basically break down your total addressable market into different digestible chunks, something that I already showed you earlier in the video.
+[36:43] And in this case, by now we're already by using company enrich for the lookalike searches.
+[36:47] We're using local prospects to scrape Google Maps. For the Google Maps scraping locations, we'll then use company enrich to enrich it further with people TAM agents with
+[36:55] a people TAM bot later on. But for the time being, we just need to sit back and wait.
+[36:59] And typically, this is the iterative process, right? This is where we need to go back and forth a couple of times so that we can build out that company list of our dreams.
+[37:07] That's why I'm not even asking it to display it to me in a table format. I'm just going to wait for it to basically collect all the data, and then we'll basically pull it all into one spreadsheet, for
+[37:15] example, just so we can see it for ourselves. By the way, guys, whilst this loads, I'm also going to upload this as some of
+[37:23] the knowledge base for Grok bot. And basically, this is just an ebook that I have put together on cold email copywriting.
+[37:30] And you can see it's basically got about 160 pages here in total, so you can flip through all of those including over 50 different cold email templates.
+[37:39] I should be recording a cold email copywriting course, which I probably already mentioned, and that should be available completely for free on my YouTube channel, so double check that you're subscribed.
+[37:47] But more than that, if you're inside of my unlocked GTME community, just drop me a message inside and I'll be more than happy to share this ebook with you directly so you can check it out.
+[37:54] This is like the first draft of the ebook, but it contains more than enough information to teach AI on how to write better cold emails.
+[38:02] So you can see it's over here. And in the meantime, I'm going to go into Grok bot. I'm going to go into copywriting and I'll say I'll click on the plus button.
+[38:08] I'll go into attach. I'm going to attach this PDF and say, by the way, reference this for later.
+[38:14] And by the way, I also attached that file, so it should be there. And here I'm going to say, look at my cold email ebook in desktop for reference.
+[38:23] And you can see that the copywriting agent now basically just pulled the details and is basically using some of the useful bits from that for the strategy here as well.
+[38:31] So if we go into company tab for the time being, we can say any updates on the company TAM build out.
+[38:37] And by the way, this would have been way way quicker if you just wanted to set up a one-off campaign, but in my case, because the total addressable market is so small, I 'm using company enrich that I'm using
+[38:45] local prospects as well in order to combine those two different data sources to pull in all the 3,000 wineries and then I'll use another tool after that
+[38:54] to make sure that they fit the relevant qualification criteria before passing them onto the people total addressable markets.
+[38:59] And by the way, after just dropping this question asking about any updates, it basically just gives me a quick breakdown.
+[39:05] I'm still waiting on the local prospects leads so that I can basically have one company that I could just look at in a spreadsheet and based on that I can decide whether
+[39:13] we move on to the people or whether we need to add another data provider here for that.
+[39:18] So by now we should be able to see over here that the company master list is ready.
+[39:22] We have 3,447 unique wineries across the following two states, Oregon and Washington and now we want to hand this over to
+[39:30] the people total addressable market agents and to basically then notify task master so the task master can basically just update me on progress because remember the task master
+[39:39] is like the general manager if you will. So for the purpose of this, I'm going to do something slightly different, right?
+[39:44] I'm going to say display all the 3647 companies in a Google sheet so I can QA them myself
+[39:53] before moving to the next people step.
+[39:57] And by the way, please note how it says stage five over here. This is 100% in line with the various stages that we have inside of this whiteboard.
+[40:06] Hence we're going through everything sequentially from start to finish, right? So you can see it's putting all of the master companies and now we just need to connect to Google Drive.
+[40:15] So let me just do that really quickly. I'm going to say let's go because I want to motivate the company and then now it's uploading the master company to Google Drive so I can open it
+[40:23] in a Google sheet. Again, alternatively I can ask it to display it to me in a table format here, but I don't really like to see so many tables here inside of the chat.
+[40:31] So let's just see what comes out. So here we are. We have the Google sheets.
+[40:34] Let's click into it. We can see that it has been fully scraped over here.
+[40:38] So we see the list of companies, the domains, the websites. We can basically just go and check it out for ourselves.
+[40:43] We can also see the sources so we can see which source is better and on top of that we can see any license types, whether it's um has
+[40:51] a tasting room listing or it doesn't have a tasting room listing as well, which is important in the context of this niche that we're operating in.
+[40:59] So what I'm going to do next is I'm going to say update task master, which is what we should do at the end of completing every single one of the stages.
+[41:06] And let's move to the people bot.
+[41:10] Um and honestly, the word bot's just, you know, not a good word. And who calls their tool Grock bot as well?
+[41:17] Again, yeah, not ideal. Uh stage four is locked. Notify task master and handing the master company list to people now.
+[41:23] Done. And now Bosch, we have a new chat that we need to chase here.
+[41:27] So it says, ooh, got the hand off. Let's do this thing next.
+[41:31] And for the purpose of this, I'm going to talk about an super underrated tool which I bet you didn't know can find you prospects.
+[41:38] And also I'm going to talk about how I'm going to hopefully get the best coverage ever when it comes to finding prospects working across my total addressable market.
+[41:45] So for context, I'm 100% sure that you heard of Lemlist. It's a French bootstrapped startup that went from nothing to over 50 million in
+[41:53] annual recurring revenue, all thanks to their multi-channel outreach functionality.
+[41:58] So in other words, you can use Lemlist to send cold emails, LinkedIn messages, SMS, WhatsApp, voice notes, I think videos
+[42:07] probably as well. And the main idea behind this is if you click into the products, they have a lead database additionally on top of that.
+[42:13] So it can enable you to actually source and build out your lead list as well. So for the purpose of this, I'm going to log into my accounts.
+[42:19] I'm going to click into my name in the bottom left hand corner. You can see I'm quite low on credits now, but I'm going to go into settings.
+[42:24] And now I can go down into integrations, APIs and webhooks, and generate a new API key.
+[42:30] I'm going to call this Winery, just so I remember this one. And I'm going to copy it to clipboard.
+[42:34] And over here now you can see that it's asking me for Blitz API key, which is something that Eric Nowoslawski uses, but we're not going to use Blitz for the purpose of this.
+[42:42] I'll say instead of Blitz, let's use the following data waterfall instead.
+[42:47] And we talked about a data waterfall whereby you go to one provider, then you go to bunch of fallback providers.
+[42:53] I'll say provider one equals Lemlist. Let me paste the API key for them.
+[42:58] And then provider two will then be Company Enrich because remember they have the endpoint for finding prospects at a company.
+[43:04] And provider three, we could try Local Prospects, but I'm going to put TBC if they find people too because I know they definitely scrape Google Maps, but I don't know
+[43:13] if they find prospects as well. And in this case, I'm just going to basically do that here so that it can go and basically just prepare to go via this waterfall method.
+[43:21] So here we go. Just pasted the Lemlist API key, saved it.
+[43:25] It says that the key was accepted. I'm checking how it lands in new processes, then pulling Lemlist people search filters so we can query by winery domain and ICP titles.
+[43:33] By the way, guys, when it comes to building out your contact level, people level total addressable market, I use something called the multi-persona hypothesis.
+[43:43] To be totally honest, I don't have the time to explain it to you throughout this course video, but I'll make sure to link a resource down below so you can go and check it out.
+[43:51] Huge shout out for this resource goes to Michael Kirakides who shared it with me in the first place, and we did a one hour deep dive into this over a
+[43:59] community expert call whereby every single week inside of my Unlock GTME community, we invite a thought leader when it comes to go to market to teach
+[44:08] us something new, and this topic came up. And long story short, what it does is it basically hypothesizes the personas that you need to sell your products and services to
+[44:16] because most of the time most companies just sell to the C-level leadership.
+[44:20] They don't really sell to the end users like the project managers or the associates who are going to be the end users of the product and the service.
+[44:27] And also on top of that, this multi-persona hypothesis thing specifically is able to scrape case studies and testimonials from your direct competitors.
+[44:35] And based on that, not only can you retarget the people that already use your competitor softwares, but on top of that, it gives you an insight into the job titles so you can test out new
+[44:44] personas that you didn't really know existed in the first place. So again, all of that will be in the freebies guide down below, but for the time being, you can see over here that it comes up with a hit
+[44:52] list of some contacts that have been enriched. So we have their email addresses that upload on the right hand side.
+[44:57] We have the company names, the contacts, the titles. And it says ready to hand this people list to copywriting.
+[45:02] And in this case, I'll basically just say list looks good.
+[45:06] But do all their companies fit their qualification criteria such as?
+[45:12] And in this case, if we look at the qualification criteria here. So for example, little things like they have a tasting room in place and they have direct to consumer shipping as
+[45:20] well. So tasting room plus D2C shipping available.
+[45:24] And I assume because obviously this is based on a whole repository which teaches AI on how to do various things.
+[45:31] I assume that this will already be enriched and qualified perfectly. So it says good catch.
+[45:35] I'll verify all 10 for tasting room and DTC shipping and pull out any that don't clear both of these.
+[45:41] So again, for the purpose of this, that's something that we would have QA'd later down the line.
+[45:45] But for the time being, it's just important for you at this stage when it creates the contact level total addressable market for you to basically make sure that it can do the qualifications after
+[45:53] it does the enrichment piece of finding the data points and all of this good stuff. So in hindsight, you could actually enrich the email addresses only after you did those qualifications.
+[46:02] But again, anyone is a genius in hindsight, right? And hence let's just give it a bit of time to load here.
+[46:07] And you can see in this case over here just said that basically seven out of 10 have fitted the qualification criteria.
+[46:13] And in this case, I'll say okay, let's swap the three in the list that failed.
+[46:17] And I'll say let's move onto the copywriting step for the seven.
+[46:22] In the meantime, update task master and move me to the copywriting bot.
+[46:28] So here we can click on enter again. And now we should be actually handed over to the task master.
+[46:34] And you can see over here that was the last update from it. And now task master here identified the framework.
+[46:39] So we want to start with the trigger, then agitation of the pain points, then the pitch, then the soft call to action.
+[46:43] They need to be short, crispy and peer tone with soft CTAs and relevancy over vanity personalization.
+[46:49] And top five first launch picks. These are like specific templates that we have inside of this guide that I attached, which is my version
+[46:58] one of the eBook that I mentioned earlier, and now it's asking which campaign should I write copy for first.
+[47:03] So, in this case, I'll basically just select this um first campaign, which is for most of the prospects anyways, so the Oregon tasting rooms and
+[47:12] direct consumer winery owners. And in this case, it's saying which subject and first line approach.
+[47:16] I'll just say up to you. Let's see the first draft. So, if we go back into the People Town step, it says stage five is done on the seven qualified accounts.
+[47:25] The handoff has happened to copywriting. Task master has been updated as well, so task master here is updating us, and now we're waiting for the copywriting bot to work its magic so
+[47:34] that we can see the first iteration of the outreach copy for the cold emails.
+[47:38] So, here it says got it. We sell commerce seven to winery owners. Rewriting the sequence, every line speaks to the winery as the buyer and commerce seven as the product.
+[47:46] Now, the first approach that the copywriting bot has come up with so far is all right.
+[47:50] It just says Russell, I mapped tasting room wineries across these two states, and I put your one on it.
+[47:56] Happy to send over all of the details about your sign up process, your reservations, and your checkout experience.
+[48:02] Again, this is relevant because they are trying to sell the winery directly to consumers, so obviously they want to see how their sign up reservations and checkout process compares to their competitors.
+[48:11] Built it while helping wineries tighten D to C ops on commerce seven. No pitch in this note.
+[48:15] Want me to send you your line. Again, doesn't really make too much sense, but I really like the lead magnet idea that it came up with.
+[48:21] So, um I'm going to click on tweak more, and I'm going to pull at the bottom here.
+[48:25] I like the angle. Let's just change to the following structure instead.
+[48:30] And then what we could do is basically like hi first name, I mapped every tasting room winery in whatever the state of the winery and
+[48:38] spent the last weekend creating a comparison between number of total wineries in the state, showing the differences in
+[48:47] the sign up reservation and checkout process for your D to C whatever like consumers or whatever you call them.
+[48:55] Want me to send you the report. And again, we can have another bot that specializes in basically creating the lead magnets.
+[49:03] And that way, whenever someone replies to us later on, we could basically just go and actually scrape a bunch of these wineries in these states and look at their sign-up process, their
+[49:11] reservation process, or something of that sort. We just need to make sure that Grok has the ability to basically click on the buttons and do that agentic stuff.
+[49:17] If not, I'm sure there are some forms of like plugins or extensions that we can try out or some sort of API keys for like Firecrawl, for example, that we can paste into the
+[49:26] chat so that it can basically use Firecrawl to go and click a bunch of different buttons.
+[49:30] So in this case, says got it, swapping it to your report structure, checking that all winery counts so the number isn't invented, and then we'll see what the messaging looks like.
+[49:38] So here is the adapted messaging. Hi Russell, I mapped every tasting room winery in Oregon and spent the last weekend creating a comparison across 1,133 of
+[49:46] them, showing the differences in the sign-up reservation check-out process for your DTC guests.
+[49:51] Want me to send you the report? Again, it will take quite a lot of time to do it for 1,133, so we may want to do it based on like the specific part of Oregon,
+[49:59] right? Because I'm sure within the the state is huge, so you want to do it for like east or south or north or whatever, west, right?
+[50:06] Um part of it. So again, you could narrow this down to your specific part of the of the state.
+[50:11] That's a decent lead magnet angle. The main thing here is that it attracts hand raises and time wasters sometimes.
+[50:18] So people will be like, hey, yes, I want to see that report. And by the way, I do cover over 50 different cold email templates inside of the copywriting course, which will be 100% free
+[50:26] on my channel as I mentioned numerous times already, so stay tuned for that. The main goal here is to show you how to use Grokbot and as such, I would say for the email side of things, this is a decent enough
+[50:35] first email. I'm not going to go into too much detail. I'm sure you understand how it works.
+[50:39] It has been trained on a bunch of different templates already, so all you basically need to do is just rewrite it from AI's version to your version, and then you can ask
+[50:48] for handover to the next agent. So I'll say consider this done. Let's move onto the next bot.
+[50:54] And I believe it's multi-channel outreach, I believe, after this. So for that, we can have a look over here.
+[50:59] So we've done and we can tick off the company level TAM, which we've done thanks to Company Enrich, people level TAM, which we've done thanks to Company Enrich and Lemlist database.
+[51:08] We've done the messaging to an extent, and now next step is multi-channel outreach.
+[51:11] I'm just going to tick it off in advance. But again, if you're not familiar with Lemlist, we talked about this already.
+[51:16] All you need to do is sign up for a 30-day free trial. I'll make sure to drop a link down below.
+[51:20] It will be the top link in the description. You can get 30 days completely for free and you can try out their multi-channel functionality.
+[51:26] So that includes LinkedIn, email, SMS, and WhatsApp. For SMS and WhatsApp, you do have to pay an add-on.
+[51:31] I think I paid like $12 or something of that sort before for those channels. But then what you can do is you can either log manually into Lemlist and then create a campaign from scratch.
+[51:39] And here you just need to click on create and basically you could just create the campaign manually or alternatively, if you still want to do it manually as if it's 2018, you
+[51:48] could go inside of Lemlist and you could go into Lem agents. And if you click into Lem agents, it looks like ChatGPT or Claude or any of these kind of things.
+[51:55] And you can literally ask it to do everything for you. So you can ask it to build a lead list, you can ask it to write the messaging, to send out the cold emails, to create the campaign.
+[52:02] It does everything for you without you needing to really set up something like Grokbot. But for the time being though, as I mentioned already, you can get 30 days free trial.
+[52:09] If you head into settings and if you go over into integrations, you can go into APIs and webhooks and basically and basically just click on generate key over here, give it a name, create
+[52:18] the key, copy it, paste it into the Grokbot chat. And then over here it says handed to multi-channel outreach.
+[52:23] You can see now it's been handed over here. And all we basically need to do now is do the following.
+[52:27] Let's set up a campaign that is cold email, LinkedIn, SMS, and WhatsApp heavy, trying to get the attention of
+[52:36] the ICP contacts. Set up the campaign, send me the URL of that campaign and do not add any connection request
+[52:46] notes for LinkedIn as it is cringe. Let's go.
+[52:49] And then based on that, you'll now go and create the campaign on our behalf.
+[52:53] And that means that if we go back into the system setup end-to-end, we've done pretty much everything now.
+[52:57] We will do the multi-channel outreach setup campaign thing right now.
+[53:01] And all it is is just you just tell it to do it and it will do it for right? Not too much to it.
+[53:06] Uh then we'll do quality assurance checks to make sure that the qualification criteria are met before we launch the campaign.
+[53:11] And then at the very end we will turn all of these individual tasks that we have just done into a reusable skill that we can basically use inside of GrokBot.
+[53:20] So over here the multi-channel it is Lemlist, draft with email, LinkedIn, SMS and WhatsApp, no LinkedIn connection request notes.
+[53:26] He or she the bot is currently building this out live inside of Lemlist and they won't hit start until we say so.
+[53:33] So let's give it a couple of seconds. So we can see that this campaign has been drafted probably within two to three minutes.
+[53:39] If I go into Lemlist this is what it looks like. The reason that you are seeing these pop up over here is because I disconnected my email because it was fully warmed up and my deliverability was at
+[53:47] 100% for my main email inbox. So I still need to basically connect a bunch of emails to it and then also same for the LinkedIn profiles I still need to connect them.
+[53:55] But in this case this is what it would look like so we can see the mapping inside of the campaign of the custom variables for each prospect.
+[54:00] If you want to see for a specific prospect we can go into preview and then over here this is what it would look like.
+[54:06] Again we can space it out as we wish so that we can format the email correctly.
+[54:10] Then we can click on preview and then here we can see what it would look like on a computer as well.
+[54:14] We can send the test email to ourselves as well if that's something that we want to do. And from time being we can just see the sequence of actions so we can scroll through them.
+[54:22] So it starts with that. We can see the SMS and the WhatsApp and the LinkedIn parts of it.
+[54:26] And by the way I know what you guys are thinking now, Tim show us how to do multi-channel outreach across all of these other channels outside of emails.
+[54:33] And that's why I'm going to be spending the next couple of months recording these longer style videos where I will have one specifically on LinkedIn DMs.
+[54:40] I will have another one on cold email copywriting and I'm just going to make my way slowly through those videos.
+[54:45] Again this takes time to film. For context I'm finishing filming this on a Sunday morning.
+[54:50] It's literally 10:15 in the morning right now so if you want to see more videos like this just comments down below what kind of topics you want me to cover next and I'll be more than happy to do
+[54:58] that. In the meantime I'm going to say leave this in draft and as I mentioned we can cover the exact messaging psychology and templates for SMS and WhatsApp and so on later on as
+[55:06] well. And now it says sounds good, leaving this in draft, pinging whenever you've reviewed and want to start if you want sequence tweaks first.
+[55:12] Typically at this stage, you would go into the multi-channel outreach bot and you would say let's hand over to the QA bot.
+[55:19] In this case, what I would recommend is after he hands you over to the QA bot, you just basically give it a set list of criteria for the QA bot to look for.
+[55:27] So for example, email signatures being present, all the qualifications being passed on a contact level, on a company level.
+[55:34] And typically run this just for the first 10 to 50 prospects before you run it across your entire list.
+[55:40] So what I've done up to this point is I only have 10 contacts that pass through to multi-channel outreach, but assuming that say like three or four of them survive, I then have
+[55:48] 3,600 contacts that I can then enrich with emails and so on.
+[55:52] This way I know that the campaign works end to end and then we can enrich the rest of the list as well.
+[55:57] Uh so you can see over here it says got the handoff. That's basically that. And now finally turning it into a skill at the very bottom here.
+[56:04] So essentially for the purpose of this, we covered the multi-channel outreach piece to an extent. We've covered the quality assurance stuff because again, it's just going back and forth.
+[56:10] I'm sure you know how to talk to AI. You just prompt it and it does the thing, right?
+[56:15] In this case, you just need to make sure on a contact level, on a company level it passes the qualifications.
+[56:19] And then finally turning it all into a turning all of this one-off tasks into an actual skill.
+[56:25] In this case, with this one where it says turn into a skill, we can just basically go here and say look at all the stuff we did today and on Friday
+[56:34] for the Commerce 7 GTM system setup.
+[56:38] Save that and update that as a skill. In this case, the minute that you click on enter, this will basically save it into a skill.
+[56:44] And next time whenever you start with a new bot or if you want to launch another campaign, you could say reference this specific Commerce 7 skill and it will ask you where you
+[56:53] want to pick things up and what you need to do. And based on that, it will help you to map out end-to-end what you need to do there.
+[56:58] So that's basically that. That's how to set up Grok bots. That's exactly how you can use Grok bots in order to set things up completely from scratch.
+[57:06] I must say that after you save this as a skill, all you need to do is go into Taskmaster and say, hey, try this skill and let's do it for this other client.
+[57:14] And that's how you turn it from one-off random kind of work that you're doing to repeatable kind of services that you can potentially offer later down the line if that's something that you want to do.
+[57:22] If you watch this far and you simply can't be bothered to set up the go-to-market motion, lead generation, cold outreach, all that boring stuff, just remember that my agency's details
+[57:31] will be down below in the description and we can audit what tools you already have.
+[57:35] We can probably cut down your subscription costs and reinvest that money into working with our agency instead.
+[57:40] So if that's something that you want to take me up on, by all means, I'll leave a link to my agency down below.
+[57:45] In the meantime, just a quick shout-out about a couple of offers that I think are super super appetizing for anyone that watches this far.
+[57:51] First of all, the 30-day one-month free trial of Lemlist. Go try it out for multi-channel outreach and for that 700 or 600 million lead database.
+[58:00] And then secondly, the Company Enrich offer that I mentioned with the code Unlock, you get 30% off most of their pricing plans.
+[58:06] So go check out Lemlist, go check out Company Enrich, go check out my community as well, which is called Unlock GTME.
+[58:12] Shameless plugs all over the place. All the details will be down below in the description.
+[58:15] If you enjoyed this, give it a like. Consider hyping this video as well so other people can watch it as well and I'll see you in later videos.

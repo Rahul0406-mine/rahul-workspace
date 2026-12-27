@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&display=swap" rel=stylesheet>
+<style>*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden;background:#cfe3ff;font-family:Rubik;color:#17245c}svg{position:absolute;inset:0}
+h1{position:absolute;left:64px;top:62px;width:960px;font-weight:700;font-size:82px;line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.s{position:absolute;bottom:112px;width:300px;font-weight:500;font-size:29px;line-height:1.25}.s strong{display:block;font-size:40px;font-weight:700;color:#e2401b;margin-bottom:6px}
+b{position:absolute;left:64px;bottom:44px;font-size:30px;font-weight:600}</style>
+<svg id=v viewBox="0 0 1080 1350"></svg><h1>Find the buying signal before you write the email</h1>
+<div class=s style="left:64px"><strong>Watch</strong>A company posts its first sales job.</div><div class=s style="left:396px"><strong>Check</strong>Is it a company you can help?</div><div class=s style="left:728px"><strong>Write</strong>One email about that one change.</div><b>Rahul on GTM</b>
+<script>
+const T=62,C=Math.cos(Math.PI/6),S=.5,ox=540,oy=490;const P=(x,y,z)=>[(ox+(x-y)*T*C).toFixed(1),(oy+(x+y)*T*S-z*T).toFixed(1)];
+let o='';const pg=(pts,f,e='')=>o+=`<polygon points="${pts.map(p=>P(...p).join(',')).join(' ')}" fill="${f}" ${e}/>`;
+const blue=['#ffffff','#9db9ee','#6d8fdb'],pal={w:['#ffffff','#a9c1f2','#7d9ce2'],b:['#7fa4f5','#3f66d0','#2b4bab'],n:['#5b78d6','#2c429c','#1f2f78'],h:['#ffb27a','#ff6a34','#d9401a'],g:['#9fe3c0','#58bd90','#3c9c74'],y:['#ffe08a','#f7bd3e','#d99a1e']};
+function box(x,y,z,w,d,h,c,win){const[t,l,r]=pal[c]||c;pg([[x,y+d,z],[x+w,y+d,z],[x+w,y+d,z+h],[x,y+d,z+h]],l);pg([[x+w,y,z],[x+w,y+d,z],[x+w,y+d,z+h],[x+w,y,z+h]],r);pg([[x,y,z+h],[x+w,y,z+h],[x+w,y+d,z+h],[x,y+d,z+h]],t);
+ if(win){const n=Math.floor((h-.2)/.42);for(let k=0;k<n;k++)for(let i=0;i<3;i++){const a=.14+i*(w-.16)/3,b=a+(w-.16)/3-.13,zz=z+.2+k*.42;pg([[x+a,y+d,zz],[x+b,y+d,zz],[x+b,y+d,zz+.24],[x+a,y+d,zz+.24]],win[0]);const a2=.14+i*(d-.16)/3,b2=a2+(d-.16)/3-.13;pg([[x+w,y+a2,zz],[x+w,y+b2,zz],[x+w,y+b2,zz+.24],[x+w,y+a2,zz+.24]],win[1])}}}
+const sh=(x,y,w,d,h)=>pg([[x+w,y,0],[x+w+h*.55,y+h*.12,0],[x+w+h*.55,y+d+h*.12,0],[x+w,y+d,0]],'#17245c','opacity=".16"');
+// ground slab
+box(0,0,-.55,9,9,.55,['#e9f1ff','#8fb0ee','#6b8fdc']);
+for(const r of[2.75,5.75]){pg([[r,0,0],[r+.5,0,0],[r+.5,9,0],[r,9,0]],'#c3d5f8');pg([[0,r,0],[9,r,0],[9,r+.5,0],[0,r+.5,0]],'#c3d5f8')}
+const B=[[.3,.3,1.0,1.0,2.6,'b'],[1.6,.35,.9,.9,1.3,'w'],[.35,1.6,.95,.9,1.6,'w'],[1.6,1.6,.9,.9,.5,'g'],[3.5,.3,.95,1,1.7,'w'],[4.7,.4,.8,.9,3.0,'n'],[3.5,1.6,2,.85,.9,'b'],[6.5,.4,1,.9,2.1,'b'],[7.8,.4,.9,.9,1.2,'w'],[6.6,1.6,2.1,.8,.6,'g'],
+[.3,3.5,.95,.95,1.3,'w'],[1.6,3.5,.9,.9,2.3,'n'],[.35,4.8,2,.7,.55,'g'],[3.75,3.75,1.5,1.5,3.6,'h'],[6.5,3.5,.9,.9,1.2,'w'],[7.7,3.5,1,1,1.8,'b'],[6.6,4.75,2,.75,.7,'w'],
+[.4,6.5,1,.9,1.1,'b'],[1.7,6.5,.8,.9,.7,'w'],[.4,7.8,2,.8,.4,'g'],[3.5,6.5,.9,.9,.8,'w'],[4.7,6.5,.8,.9,1.2,'b'],[3.5,7.8,2,.8,.5,'w'],[6.6,6.5,.9,.9,.9,'n'],[7.8,6.6,.8,.8,.5,'w'],[6.6,7.8,2,.8,.35,'g']];
+B.sort((a,b)=>(a[0]+a[1]+(a[2]+a[3])/2)-(b[0]+b[1]+(b[2]+b[3])/2));
+for(const[x,y,w,d,h]of B)sh(x,y,w,d,h);
+const win={w:['#dbe7ff','#9fb8ee'],b:['#a9c4ff','#6f92e6'],n:['#8fa9f0','#4a63bd'],h:['#fff0b8','#ffd884'],g:0};
+for(const[x,y,w,d,h,c]of B){box(x,y,0,w,d,h,c,c=='g'?0:win[c]);if(c=='g'){for(let i=0;i<w-.4;i+=.62)box(x+.18+i,y+.25,h,.34,.34,.42,['#7fd3a8','#3fa87b','#2c8761'])}else if(c!='h')box(x+w*.2,y+d*.2,h,w*.35,d*.35,.16,c);
+ if(c=='h'){ // beacon and rings
+  box(x+.5,y+.5,h,.5,.5,.35,'y');const[bx,by]=P(x+.75,y+.75,h+.35);o+=`<path d="M${bx} ${by}v-62" stroke=#17245c stroke-width=7 />`;o+=`<path d="M${bx} ${by-62}h74l-18 21 18 21h-74z" fill="#e2401b"/>`}}
+v.innerHTML=o;</script>

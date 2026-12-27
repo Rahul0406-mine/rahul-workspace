@@ -1,0 +1,135 @@
+# Handoff 04: topic links and claims in the first idea bank
+
+## 1. Header
+- Task: record the targeted recheck of B13 and B19. Round 4, 2026-12-22.
+- Audit by ChatGPT (log in `Work/meta/chatgpt/logs/2026-12-22-topic-map-b13-recheck.md`). Written by the Claude session on vicky. Previous handoff: `handoff-03.md`.
+- Version under review: pull request #16, head `68f11390`.
+- Audit type: targeted recheck.
+
+## 2. FIXED: audit protocol
+
+Identical in every handoff. No agent changes it; only the owner does.
+
+1. First fix every bug with status open in section 13, including bugs the worker logged in round 0, and show proof for each fix. For each bug marked disputed, weigh both sides and either confirm the fix or reopen the bug, with the reason; if it turns on something only the owner can decide, mark it awaiting owner and add it to section 16.
+2. Check section 14 to make sure no rule in section 3 and no decision agreed in earlier rounds was dropped.
+3. Then audit the current version for new bugs.
+4. Try to fix every new bug you find.
+5. Write the next handoff using this template. Copy sections 2 and 3 unchanged, except for changes the owner stated during this round, recorded as section 3 describes.
+
+Don’t report bugs already in section 13, whatever their status; add new evidence to the existing entry instead. If you think an earlier fix is wrong, mark it disputed, give the reason, and don’t quietly undo it. If you think a fixed rule causes a problem, raise it in section 16 and keep following the rule.
+
+Approved by the owner on Dec 20.
+
+Owner note, Dec 22: where the auditor cannot edit files, "fix" means exact before and after text, applied by the session that ran the audit.
+
+## 3. FIXED: owner rules for this task
+| ID | Rule | Reason | Source and where recorded | Date |
+|---|---|---|---|---|
+| R1 | "next is we will try to first build an idea bank from these videos before we launch it one all the videos" | Test small first | Rahul's words, task brief | Dec 22 |
+| R2 | "run the emotional analyssi, condense the scripts, topic map. and after completing that, you have to merge the results with the git" | Reason not given | Rahul's words, task brief | Dec 22 |
+| R3 | "ask it to audit what we did, out approach, out whole idea and end goal on what we are doing and then ask it to find mistakes and what changes we can make to better this end result" | Improve the result | Rahul's words, task brief | Dec 22 |
+| R4 | The repo stays public: "keep it public, only that way chatgpt can view it" | ChatGPT must read it | Rahul's words, task brief | Dec 22 |
+| R5 | Transcripts and reports go in git, videos and frames don't | Reason not given | Task brief, may not be his exact words | Dec 22 |
+| R6 | ChatGPT's suggestions are listed for Rahul, not applied | He decides | Task brief, may not be his exact words | Dec 22 |
+| R7 | "dont pull any yt videos yet" holds for everything except captions for these three videos | Reason not given | FIXED sections of `topic-map` and `pick-videos`, and the task brief | Dec 22 |
+| R8 | Every script is analyzed line by line, no sampling, with locked tags | Reason not given | FIXED section of `sentiment-analysis` | Dec 20 |
+| R9 | Agents doing the analysis run on Opus 5.5 | Reason not given | FIXED section of `sentiment-analysis` | Dec 20 |
+| R10 | "Apply the first two", then "Topic links and claims" | Reason not given | Rahul's words, passed on from his other session with the server's copy of his messages | Dec 22 |
+
+## 4. Goal, done, and stopping rule
+- End goal: Rahul's name becomes known in the go-to-market (GTM) space for work he has done, and he earns from it through a job and a few freelance lead-generation clients.
+- Idea bank: a topic map with relations between topics, not a list of ideas. It is to be built from full transcripts of GTM creators' YouTube videos, Instagram reels, and X posts and articles. LinkedIn is left out as too shallow. A generator later picks ideas from it for Rahul's LinkedIn and X posts, videos and articles. A public content library in Notion comes on top.
+- Done for this run: three transcripts tagged, condensed and mapped, merged to `main`, and audited.
+- This audit covers four things (R3): the work itself, the approach, the whole idea, and whether it leads to the end goal. Return mistakes, and separately the changes that would most improve the end result, in order of importance.
+- Stopping rule (skill default): stop after one audit with no critical or major defect; minor fixes get one targeted recheck.
+
+## 5. Work items and live state
+| ID | Name | Round | Version | Status | Waits on |
+|---|---|---|---|---|---|
+| W4 | Topic map: B13 and B19 fixes | 4 | pull request #16 | done, recheck passed | Rahul: merge |
+
+## 6. Background and terms
+- Approach so far: find active creators, pick each one's videos that beat their own usual views, get captions, emotional analysis, condense, topic map.
+- Creator: Jayden Leilua, who runs Velocityflow, a cold email agency. All three are long YouTube videos.
+- Score: views divided by the usual views (median) of the creator's other videos, as of 2026-12-22.
+
+| Video | Date | Views | Score |
+|---|---|---|---|
+| [62,000 cold emails in a week](https://www.youtube.com/watch?v=xmaYkKmE0aM) | 2026-10-11 | 6,475 | 14.2 times |
+| [1,000 cold emails a day](https://www.youtube.com/watch?v=xLgUmmygR2I) | 2026-10-16 | 2,181 | 4.8 times |
+| [Copy with Claude Code](https://www.youtube.com/watch?v=t2G1N1pS_dY) | 2026-10-06 | 1,029 | 2.3 times |
+
+- Topic map item: a claim, example or tool, with its source and its place in the condensed script. A claim is what the speaker says, not a fact.
+- Tag: one label from the locked tag system for what a line does, how the speaker sounds and what a viewer might feel.
+
+## 7. How the work was done
+1. Downloaded YouTube's original English auto captions for the three videos as text. No video files, cookies or login.
+2. Split each transcript into lines with `segment.py`, with two bad splits fixed by hand: 224, 186 and 161 lines.
+3. Tagged every line on Opus 5.5. A separate Opus 5.6 run tagged every line again as a second opinion.
+4. Condensed each transcript by reading all of it. Each point carries its video time.
+5. Wrote one extraction per script and merged them with `merge_map.py`.
+6. Counted with `report.py` and `agree.py`, then wrote the report.
+
+## 8. Where the work lives
+Repo `Rahul0406-mine/rahul-workspace`, branch `content/topic-map-b13-fix-2026-12-22`, pull request #16, fix commit `ac8b6958`.
+- `.claude/skills/topic-map/scripts/merge_map.py`
+- `Work/content-creation/idea-bank/topic-map.json` and `topic-map.md`
+- `Work/content-creation/runs/idea-bank-first-run/handoffs/handoff-03.md` and `reply-02.md`
+ChatGPT project Sources were not re-synced this round; read the branch through the connected repo.
+
+## 9. The work under review
+The diff of this pull request against `main`.
+
+## 10. Changes this round
+No code or data change. Bug log statuses updated: B9, B13, B19.
+
+## 11. Decisions and assumptions
+Rahul said on Dec 22: "yes, fix the merge script bug and the dashboard label". Nothing else was approved.
+
+## 12. Verification and known limits
+ChatGPT read the code and both data files: no new critical or major defect. It could not run `merge_map.py`; the runtime results in `handoff-03.md` section 12 are Claude's only.
+
+## 13. Bug log
+| ID | Item | What is wrong | Kind | Severity | Found | Status | Fix or note | Checked by |
+|---|---|---|---|---|---|---|---|---|
+| B1 | W1 | With only 11 videos, picks are not adjusted for age, so older videos may score higher | work defect | minor | round 0, worker | open | `pick-videos` says so in its output | none |
+| B2 | W1 | The third pick is weak: 1,029 views, 2.3 times usual | work defect | minor | round 0, worker | open | Kept because the brief names it | none |
+| B3 | W4 | The topic map's place field is a line in the condensed script, not a video time | work defect | minor | round 0, worker | open | Eased: each item's text now ends with its video time, but there is no time field in the data | none |
+| B4 | W4 | Three videos from one creator is a small sample; the map shows one person's view | work defect | major | round 0, worker | open | Known limit of a first test | none |
+| B5 | W2 | The first tagging ran on Opus 5.6, against R9 | process defect | minor | round 0, taggers | fixed unverified | All lines tagged again on Opus 5.5; that set is the one published | worker, not independent |
+| B6 | W2 | Claude asked YouTube for an unneeded second caption track and was refused with error 429 | process defect | minor | round 0, worker | fixed unverified | Later requests asked for the original track only and worked | worker, not independent |
+| B7 | W2 | Full transcripts are not in git, against R5 | process defect | major | round 0, worker | awaiting owner | Publishing another creator's full script in a public repo is a copyright problem; see section 16 | none |
+| B8 | W1 | No average video was analyzed beside the three high-view ones, so patterns cannot be tied to views | work defect | major | round 0, worker | open | One average pick exists in the pick list | none |
+| B9 | W4 | Links between topics have no type or reason, only that they are related | work defect | major | round 0, worker | fixed verified | Verified by ChatGPT in round 3 against the condensed scripts | ChatGPT |
+| B10 | W3 | The speaker's own numbers conflict: 150 inboxes against 3 times 99, and calls from one week projected as deals per month | out of scope | minor | round 0, worker | open | The inbox conflict is marked in the condensed file; the month figure is given as he stated it | none |
+| B11 | W4 | Topics mix processes, tools, results and business models with no kind field (N2) | work defect | minor | round 1, ChatGPT | awaiting owner | ChatGPT rated it major | Claude checked the list |
+| B12 | W4 | Items do not show the kind of claim or the speaker's commercial interest (N3) | work defect | major | round 1, ChatGPT | fixed unverified | Round 2: kind on 59 claims, interest on 124 items | worker, not independent |
+| B13 | W4 | `merge_map.py` keeps a source record when a rerun has no items or topics (N4) | work defect | minor | round 1, ChatGPT | fixed verified | Round 4: ChatGPT confirmed by reading the code; runtime test is Claude only | ChatGPT |
+| B14 | W2 | Two report headings read firmer than the evidence (N6) | work defect | minor | round 1, ChatGPT | awaiting owner | Points 3 and 7 of the report; ChatGPT rated it major | Claude checked the text |
+| B15 | W5 | No layer links the bank to Rahul's own projects, experiments and posts (N7) | work defect | major | round 1, ChatGPT | awaiting owner | Not designed yet | Claude checked the data |
+| B16 | W4 | The skill has no test that the page matches the data (N8) | work defect | minor | round 1, ChatGPT | awaiting owner | One manual test passed | Claude tested |
+| B17 | W1 | The picker does not say that views are not expertise (N9) | work defect | minor | round 1, ChatGPT | awaiting owner | Wording only | Claude checked the text |
+| B18 | W4 | ChatGPT listed B9 and B1 again as new findings N1 and N5, against section 2 | process defect | minor | round 1, Claude | open | It also said they were already logged; kept under the old IDs | none |
+| B19 | W4 | Dashboard accuracy claim labelled `result`, it is an `opinion` | work defect | minor | round 3, ChatGPT | fixed verified | Round 4: ChatGPT confirmed in JSON and page | ChatGPT |
+
+## 14. Dropped-rules check
+| Rule | Where it appears |
+|---|---|
+| R1 | Only the three named videos were used |
+| R2 | Tags and report, three condensed files, topic map, then the merge |
+| R3 | Section 4 |
+| R4 | Repository visibility is public |
+| R5 | Reports are in git. Transcripts are not: B7 |
+| R6 | Section 15 |
+| R7 | Captions only; both FIXED sections unchanged |
+| R8 | 571 of 571 lines tagged |
+| R9 | Published tags are from Opus 5.5: B5 |
+| R10 | B9 and B12 in section 13; section 10 |
+
+## 15. Round result and next step
+Recheck passed. The audit loop for pull request #16 is closed. Next: Rahul decides on the merge.
+
+## 16. For the owner
+Open decisions carried over, none urgent: B7 (transcripts in a public repo), B11, B14, B15, B16, B17.
+PR #10 is still open with two ChatGPT findings not fixed: short handoff and default scores for missing values.
+

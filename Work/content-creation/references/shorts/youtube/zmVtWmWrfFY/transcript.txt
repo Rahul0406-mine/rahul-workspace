@@ -1,0 +1,16 @@
+[  0.00-  2.96] If you're building an AI startup and you want to land big enterprise customers,
+[  3.22-  5.90] then security and compliance stop being optional very quickly.
+[  5.96-  7.44] And you can have the best product in the world,
+[  7.50- 12.38] but the second a bigger company asks you for SOC 2 or ISO 27001,
+[ 12.60- 14.28] the deal can stall if you're not ready for it.
+[ 14.34- 15.96] And that's exactly where Vanta comes in.
+[ 16.08- 18.40] Vanta is the number one agentic trust platform,
+[ 18.46- 22.86] and it helps companies get compliant with frameworks like SOC 2, ISO, HIPAA, and GDPR
+[ 22.86- 25.26] while continuously monitoring the controls behind them.
+[ 25.40- 29.52] So instead of pulling engineers off product to manually collect evidence and prep for audits,
+[ 29.52- 33.12] you can automate a lot of that work and stay ready for when a big customer asks for all that
+[ 33.12- 37.62] proof. There's this one AI company called Snowfire, and they used Vanta to get audit ready in under a
+[ 37.62- 41.74] month, and then they closed a multi-million dollar deal that had been blocked because of
+[ 41.74- 45.64] SOC 2. So if you're serious about moving up market, being enterprise ready isn't just a
+[ 45.64- 49.32] security thing. It can directly affect whether the deal actually closes or not. So if you want
+[ 49.32- 52.50] to check it out, just comment Vanta and I'll send it over, or you can check out the link in my bio.

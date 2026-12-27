@@ -1,0 +1,123 @@
+n	ts	move	function	devices	stance	feeling	intensity
+1	00:00:00	Start:-	Hook:contrarian	tease of what's coming	confident	curious	3
+2	00:00:00	Continue:add	Hook:outcome promise	direct "you"; tease of what's coming	confident	hopeful	2
+3	00:00:00	Escalate:bigger number	Hook:result first	specific number; named person or brand	confident	impressed	3
+4	00:00:00	Callback:returns to the hook	Setup:context	list counter	matter-of-fact	informed	1
+5	00:00:00	Continue:explain	Contrast:before/after	direct "you"; named person or brand	matter-of-fact	called out	2
+6	00:00:58	Pivot:new topic	Teach:framework name	specific number	confident	curious	3
+7	00:01:18	Continue:explain	Claim:assertion	-	confident	informed	1
+8	00:01:30	Pivot:zoom in	Setup:context	tease of what's coming	matter-of-fact	curious	1
+9	00:01:30	Continue:explain	Claim:assertion	named person or brand	matter-of-fact	informed	1
+10	00:01:30	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1
+11	00:01:30	Escalate:raise stakes	Stakes:cost of not acting	direct "you"	confident	anxious or FOMO	2
+12	00:01:49	Continue:add	Claim:generalization	-	matter-of-fact	informed	1
+13	00:01:49	Continue:example-of	Proof:example	-	matter-of-fact	informed	1
+14	00:01:49	Escalate:raise stakes	Problem:mistake	-	matter-of-fact	called out	2
+15	00:02:06	Continue:add	Problem:pain	short punch line after a long one	matter-of-fact	called out	2
+16	00:02:06	Escalate:raise stakes	Stakes:cost of not acting	direct "you"	urgent	anxious or FOMO	2
+17	00:02:06	Continue:add	Stakes:cost of not acting	direct "you"	urgent	anxious or FOMO	2
+18	00:02:06	Judge:verdict	Payoff:conclusion	-	confident	motivated	2
+19	00:02:19	Pivot:new topic	Teach:framework name	list counter	confident	curious	2
+20	00:02:19	Continue:explain	Problem:mistake	-	matter-of-fact	called out	1
+21	00:02:19	Judge:criticize	Problem:mistake	direct "you"	confident	called out	2
+22	00:02:19	Pivot:zoom in	Claim:rule	named person or brand	matter-of-fact	informed	1
+23	00:02:49	Continue:add	Claim:rule	specific number	matter-of-fact	informed	1
+24	00:02:49	Judge:criticize	Problem:mistake	-	confident	called out	2
+25	00:02:49	Continue:explain	Claim:rule	-	confident	informed	1
+26	00:02:49	Pivot:digression	Proof:personal story	specific number	humble	validated	1
+27	00:03:07	Continue:add	Proof:personal story	-	vulnerable	validated	2
+28	00:03:07	Reverse:plot turn	Contrast:before/after	-	sincere	hopeful	2
+29	00:03:26	Pivot:back to main topic	Teach:tip	specific number	calm teacher	informed	1
+30	00:03:26	Continue:add	Teach:tip	specific number	calm teacher	informed	1
+31	00:03:26	Continue:add	Teach:tip	specific number; direct "you"	calm teacher	informed	1
+32	00:03:46	Continue:explain	Teach:step	-	calm teacher	informed	1
+33	00:03:46	Continue:explain	Stakes:gain	direct "you"	calm teacher	hopeful	1
+34	00:03:59	Agree:concede	Viewer voice:empathy	-	empathetic	validated	2
+35	00:03:59	Continue:add	Connect:personal backstory	-	vulnerable	validated	1
+36	00:03:59	Escalate:raise stakes	Connect:personal backstory	-	vulnerable	validated	2
+37	00:03:59	Reverse:twist	Contrast:before/after	short punch line after a long one	confident	hopeful	2
+38	00:03:59	Pivot:to offer or sponsor	Solution:reveal	named person or brand	excited	curious	2
+39	00:03:59	Continue:add	Solution:feature	-	excited	wanting	2
+40	00:03:59	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+41	00:04:27	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+42	00:04:27	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1
+43	00:04:27	Continue:add	Solution:how it works	specific number	matter-of-fact	informed	1
+44	00:04:55	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1
+45	00:04:55	Continue:explain	Solution:benefit	-	confident	relieved	2
+46	00:04:55	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1
+47	00:05:11	Continue:add	Teach:tip	specific number	calm teacher	informed	1
+48	00:05:11	Pivot:new topic	Teach:framework name	list counter	confident	curious	2
+49	00:05:31	Continue:explain	Problem:mistake	-	confident	called out	2
+50	00:05:31	Continue:add	Setup:context	participation	matter-of-fact	curious	1
+51	00:05:31	Continue:explain	Proof:number	specific number	confident	surprised	2
+52	00:05:31	Disagree:correct	Contrast:reframe	specific number	confident	informed	2
+53	00:05:51	Continue:explain	Payoff:lesson	-	calm teacher	informed	2
+54	00:05:51	Continue:explain	Contrast:old way vs new way	specific number	calm teacher	informed	2
+55	00:06:15	Escalate:raise stakes	Stakes:gain	rule of three or repetition	confident	hopeful	2
+56	00:06:36	Doubt:disbelief	Viewer voice:voices an objection	direct "you"	empathetic	validated	2
+57	00:06:36	Continue:add	Viewer voice:voices an objection	-	empathetic	validated	1
+58	00:06:36	Continue:add	Viewer voice:voices an objection	rule of three or repetition	empathetic	validated	2
+59	00:06:36	Disagree:rebut	Solution:reveal	named person or brand	confident	relieved	2
+60	00:06:55	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+61	00:06:55	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+62	00:06:55	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1
+63	00:07:24	Continue:add	Solution:feature	-	excited	impressed	2
+64	00:07:37	Continue:example-of	Solution:feature	rule of three or repetition	matter-of-fact	informed	1
+65	00:07:37	Continue:add	Solution:feature	rule of three or repetition	matter-of-fact	informed	1
+66	00:07:37	Continue:add	Solution:feature	-	matter-of-fact	informed	1
+67	00:07:37	Continue:explain	Solution:benefit	-	confident	relieved	1
+68	00:07:37	Callback:returns to an earlier point	Viewer voice:voices an objection	specific number	empathetic	validated	2
+69	00:07:37	Answer:closes a question	Solution:feature	-	confident	relieved	2
+70	00:07:37	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+71	00:07:37	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+72	00:07:37	Continue:explain	Payoff:lesson	named person or brand; direct "you"	confident	informed	2
+73	00:08:18	Continue:add	Teach:tip	named person or brand; direct "you"	confident	motivated	2
+74	00:08:41	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1
+75	00:08:41	Pivot:new topic	Teach:framework name	list counter	confident	curious	2
+76	00:09:10	Continue:explain	Claim:rule	short punch line after a long one	confident	surprised	2
+77	00:09:10	Doubt:disbelief	Viewer voice:voices an objection	direct "you"	matter-of-fact	validated	2
+78	00:09:10	Disagree:rebut	Claim:assertion	superlative	confident	informed	2
+79	00:09:10	Continue:explain	Proof:number	specific number	confident	impressed	2
+80	00:09:10	Escalate:bigger number	Proof:number	specific number; topper	confident	surprised	3
+81	00:09:35	Judge:verdict	Problem:mistake	list counter	confident	called out	2
+82	00:09:55	Escalate:raise stakes	Stakes:cost of not acting	-	confident	anxious or FOMO	2
+83	00:09:55	Continue:add	Claim:generalization	list counter	confident	informed	2
+84	00:10:12	Reverse:twist	Teach:tip	-	confident	surprised	2
+85	00:10:12	Continue:explain	Problem:mistake	specific number	matter-of-fact	called out	2
+86	00:10:32	Continue:add	Teach:step	-	calm teacher	informed	1
+87	00:10:32	Continue:explain	Contrast:old way vs new way	rule of three or repetition	calm teacher	motivated	2
+88	00:10:32	Callback:recap	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1
+89	00:10:32	Callback:returns to an earlier point	Proof:demo	named person or brand	matter-of-fact	informed	1
+90	00:10:32	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+91	00:10:32	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+92	00:11:01	Continue:explain	Solution:how it works	-	confident	relieved	1
+93	00:11:01	Continue:add	Solution:feature	-	matter-of-fact	informed	1
+94	00:11:01	Continue:add	Teach:step	specific number	calm teacher	informed	1
+95	00:11:01	Callback:recap	Teach:step	list counter	calm teacher	informed	1
+96	00:11:01	Callback:recap	Teach:step	list counter	calm teacher	informed	1
+97	00:11:31	Continue:explain	Contrast:old way vs new way	specific number	calm teacher	informed	1
+98	00:11:31	Continue:add	Setup:rhetorical question	participation	calm teacher	curious	2
+99	00:11:31	Answer:answers own question	Payoff:lesson	short punch line after a long one	confident	validated	2
+100	00:11:31	Continue:add	Teach:step	-	calm teacher	informed	1
+101	00:11:50	Judge:praise	Solution:benefit	named person or brand	excited	wanting	2
+102	00:11:50	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+103	00:12:13	Callback:returns to an earlier point	Teach:tip	-	calm teacher	informed	1
+104	00:12:13	Continue:explain	Teach:tip	-	calm teacher	informed	1
+105	00:12:42	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1
+106	00:12:42	Pivot:back to main topic	Proof:demo	named person or brand	amused	informed	1
+107	00:12:42	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+108	00:13:05	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+109	00:13:05	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+110	00:13:05	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+111	00:13:05	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+112	00:13:05	Callback:recap	Teach:step	list counter	matter-of-fact	informed	1
+113	00:13:05	Continue:explain	Setup:rhetorical question	-	calm teacher	curious	1
+114	00:13:05	Answer:answers own question	Solution:benefit	-	confident	relieved	2
+115	00:13:05	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+116	00:13:05	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+117	00:13:37	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+118	00:13:37	Continue:explain	Solution:how it works	superlative	confident	relieved	2
+119	00:13:37	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+120	00:13:37	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1
+121	00:14:06	Continue:add	Solution:feature	named person or brand	matter-of-fact	informed	1
+122	00:14:06	Pivot:to CTA	CTA:watch next video	direct "you"	confident	motivated	2

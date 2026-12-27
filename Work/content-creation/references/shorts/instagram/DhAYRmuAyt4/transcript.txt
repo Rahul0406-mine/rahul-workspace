@@ -1,0 +1,9 @@
+[  0.00-  4.32] This new GitHub repo just killed the need for paid APIs, because it can now turn any website
+[  4.32-  9.10] into its own API, even if it doesn't have one. It's called Reverse API Engineer, and it's totally
+[  9.10- 12.64] free to use. Normally, to get data off of a website, you either have to pay for a scraping
+[ 12.64- 16.94] tool or hope that the site has its own built-in API. With this, just give it the site and tell it
+[ 16.94- 21.14] what data you want. Then an AI agent will browse the site and work out how to talk to its own
+[ 21.14- 26.06] backend for you. From that, it builds you a clean API, so you can pull data from almost any site
+[ 26.06- 29.72] for free. Even restricted sites work like LinkedIn, Instagram, and Reddit. And it doesn't
+[ 29.72- 33.96] break when the site changes its design. So if you want to repo, just comment API down below and I'll
+[ 33.96- 34.40] send it to you.

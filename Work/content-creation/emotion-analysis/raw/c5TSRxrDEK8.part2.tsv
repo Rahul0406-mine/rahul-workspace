@@ -1,0 +1,256 @@
+252	09:25	So, nano zombie story.	Continue:add	Teach:step	-	calm teacher	informed	1	nano zombie story	-
+253	09:25	I'm just going to add one line at the end.	Continue:add	Teach:step	-	calm teacher	informed	1	add one line at the end	-
+254	09:25	I hate this change.	Continue:example-of	Proof:demo	-	amused	amused	1	I hate this change	-
+255	09:30	Ctrl X Y enter to save.	Continue:add	Teach:step	-	calm teacher	informed	1	Ctrl X Y enter to save	-
+256	09:30	We'll do the same thing to index dot html.	Continue:add	Teach:step	-	calm teacher	informed	1	same thing to index dot html	-
+257	09:30	I hate this change.	Continue:add	Proof:demo	rule of three or repetition	amused	amused	1	I hate this change	-
+258	09:36	We'll stage it, git add dot, and we'll commit it.	Continue:add	Teach:step	-	calm teacher	informed	1	git add dot, and we'll commit it	-
+259	09:36	Git commit dash m, I hate this change.	Continue:explain	Teach:step	rule of three or repetition	calm teacher	amused	1	I hate this change	-
+260	09:42	And it's live.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it's live	-
+261	09:42	Type in git log dash dash one line.	Continue:add	Teach:step	-	calm teacher	informed	1	git log dash dash one line	-
+262	09:47	Not one line, one line.	Disagree:correct	Aside:self-talk or meta	-	amused	amused	1	Not one line, one line	Corrects his own pronunciation of the command flag.
+263	09:47	We now have three commits and we are here.	Pivot:back to main topic	Proof:demo	specific number	matter-of-fact	informed	1	three commits and we are here	-
+264	09:52	But what if we're like, man, I hate this change.	Pivot:new topic	Problem:pain	-	amused	curious	2	what if we're like, man	-
+265	09:52	I wonder what it was like on our first commit.	Continue:add	Setup:scene	-	curious	curious	1	what it was like on our first commit	-
+266	09:57	I wish I could go back in time.	Escalate:sharper claim	Problem:pain	-	curious	curious	2	I wish I could go back in time	-
+267	09:57	We can.	Answer:closes a question	Solution:reveal	short punch line after a long one	confident	surprised	3	We can	-
+268	09:57	Watch this.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	Watch this	-
+269	09:57	This is so cool.	Judge:praise	Aside:demo reaction	-	excited	curious	2	This is so cool	-
+270	10:01	Type in the command git checkout.	Answer:delivers a promise	Teach:step	-	calm teacher	informed	1	git checkout	-
+271	10:01	Like the checkout of a book out of the library.	Continue:explain	Proof:analogy	-	calm teacher	informed	1	checkout of a book out of the library	-
+272	10:04	What book?	Continue:add	Setup:rhetorical question	-	amused	curious	1	What book?	-
+273	10:04	This book right here, our first commit.	Answer:answers own question	Teach:step	-	calm teacher	informed	1	our first commit	-
+274	10:04	And we're going to grab this hash.	Continue:add	Teach:step	-	calm teacher	informed	1	grab this hash	-
+275	10:09	And we're going to get copy it, paste it right here, and some weird stuff happened.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	some weird stuff happened	-
+276	10:14	Lot of words,	Continue:add	Aside:self-talk or meta	-	matter-of-fact	confused	1	Lot of words	-
+277	10:14	but pay attention right here.	Disagree:correct	Teach:tip	direct you	calm teacher	informed	1	pay attention right here	-
+278	10:14	The head is now at blah blah blah, my first commit.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	The head is now at	-
+279	10:19	The you are here arrow on the map is now pointing us back in time.	Callback:returns to an earlier point	Proof:analogy	-	calm teacher	informed	1	you are here arrow on the map	-
+280	10:23	We got into our DeLorean, man.	Continue:add	Aside:joke	named person or brand	excited	amused	2	We got into our DeLorean	-
+281	10:23	Let's prove it.	Continue:add	Re-hook:tease ahead	participation	confident	curious	1	Let's prove it	-
+282	10:23	And we are literally back in time.	Answer:delivers a promise	Proof:demo	-	excited	impressed	2	literally back in time	-
+283	10:27	We can't even see the other commits.	Escalate:sharper claim	Proof:demo	-	excited	surprised	2	can't even see the other commits	-
+284	10:27	This is the only commit we have.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	the only commit we have	-
+285	10:27	We are here.	Callback:repeats a phrase	Proof:demo	short punch line after a long one	matter-of-fact	informed	1	We are here	-
+286	10:31	But as we look at our story, we're like, you know what?	Pivot:new topic	Setup:scene	-	amused	curious	1	you know what?	-
+287	10:31	I like those changes anyway.	Reverse:twist	Setup:scene	-	amused	amused	2	I like those changes anyway	-
+288	10:35	I like the way they were.	Continue:add	Setup:scene	-	amused	informed	1	I like the way they were	-
+289	10:35	I want to go back, back to the present.	Continue:add	Setup:scene	-	amused	amused	1	back, back to the present	-
+290	10:35	Let's get back into our DeLorean, get back into it.	Callback:returns to an earlier point	Aside:joke	named person or brand	excited	amused	2	get back into our DeLorean	-
+291	10:40	Get switch, and we're going to switch back to the main branch.	Continue:add	Teach:step	-	calm teacher	informed	1	switch back to the main branch	-
+292	10:45	And by the way, yeah, that is called the main branch.	Pivot:digression	Setup:definition	-	matter-of-fact	informed	1	that is called the main branch	-
+293	10:45	What our live repo is.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	our live repo	-
+294	10:48	It'll make sense here in a moment.	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	make sense here in a moment	-
+295	10:48	But anyways, back in our DeLorean, Doc Brown, here we come.	Pivot:back to main topic	Aside:joke	named person or brand	excited	amused	2	Doc Brown, here we come	-
+296	10:53	Woo!	Continue:add	Aside:demo reaction	pattern break	excited	amused	2	Woo!	-
+297	10:53	What a ride.	Judge:praise	Aside:demo reaction	-	excited	amused	1	What a ride	-
+298	10:53	Just so you know, all those changes, all that stuff happening, LS dash AL, all of it is in here.	Pivot:zoom in	Solution:how it works	direct you	calm teacher	informed	1	all of it is in here	-
+299	10:59	If I were to list that directory, all this stuff, folders and files, is what helps us maintain our time machine.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	maintain our time machine	-
+300	11:06	It's the plutonium.	Continue:explain	Proof:analogy	short punch line after a long one	amused	amused	2	It's the plutonium	-
+301	11:06	Now I want to give you another word for main right here.	Pivot:new topic	Setup:definition	direct you	calm teacher	curious	1	another word for main	-
+302	11:06	This is our sacred timeline.	Answer:delivers a promise	Setup:definition	-	confident	amused	2	our sacred timeline	-
+303	11:11	About to get weird, analogy central.	Continue:add	Re-hook:tease ahead	tease of what's coming	amused	curious	2	About to get weird, analogy central	-
+304	11:11	But what if we wanted to branch off of this sacred timeline?	Pivot:new topic	Setup:rhetorical question	-	curious	curious	2	branch off of this sacred timeline	-
+305	11:17	Let's draw a tree.	Continue:add	Setup:scene	participation	amused	curious	1	Let's draw a tree	-
+306	11:17	This is the worst tree ever.	Judge:criticize	Aside:joke	superlative	amused	amused	2	the worst tree ever	-
+307	11:17	I know.	Agree:concede	Aside:self-talk or meta	-	amused	amused	1	I know	-
+308	11:20	We may want to make some crazy changes or hand our code over to an agent and say, just do some stuff.	Pivot:back to main topic	Setup:context	-	matter-of-fact	informed	1	hand our code over to an agent	-
+309	11:25	Or even another coder and say, just figure something out.	Continue:add	Setup:context	-	matter-of-fact	informed	1	just figure something out	-
+310	11:25	But I don't want you to touch my main.	Disagree:correct	Problem:obstacle	direct you	defiant	validated	2	I don't want you to touch my main	-
+311	11:29	All these commits, all these things are just the way I want it.	Continue:explain	Setup:context	-	confident	informed	1	just the way I want it	-
+312	11:29	You go do your crazy thing.	Continue:add	Setup:scene	direct you	amused	amused	1	go do your crazy thing	-
+313	11:32	And this alternate dimension I'm going to make for you.	Continue:add	Setup:scene	-	amused	curious	1	this alternate dimension	-
+314	11:32	This branch off of the sacred timeline is called a branch.	Answer:delivers a promise	Setup:definition	delayed reveal	amused	amused	2	is called a branch	Joke: the obvious name is delivered as a reveal.
+315	11:38	Sorry, that that's all I got.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	that's all I got	-
+316	11:38	That's what it's called.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	That's what it's called	-
+317	11:38	A safe place to break things and change things that don't affect the sacred timeline.	Continue:explain	Setup:definition	-	calm teacher	informed	1	A safe place to break things	-
+318	11:44	In fact, main, the sacred timeline is also called a branch.	Continue:add	Setup:definition	-	matter-of-fact	informed	1	also called a branch	-
+319	11:44	It's the main branch.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	It's the main branch	-
+320	11:44	But we can branch off of main with a branch.	Continue:add	Setup:definition	rule of three or repetition	amused	amused	1	branch off of main with a branch	-
+321	11:49	I've said branch too much.	Judge:criticize	Aside:self-talk or meta	-	amused	amused	2	I've said branch too much	-
+322	11:49	I'll see you in the next part.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	amused	curious	1	see you in the next part	Section break inside the video, not the end of the video.
+323	11:49	Here we have our sacred timeline.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	Here we have our sacred timeline	-
+324	11:49	If we type in get branch, cuz now we're talking about branches, we can see our one branch, the sacred timeline.	Continue:add	Teach:step	-	calm teacher	informed	1	we can see our one branch	-
+325	11:58	Do you want to create another dimension, an alternate reality?	Continue:add	Re-hook:tease ahead	direct you	excited	curious	2	create another dimension, an alternate reality	-
+326	11:58	Let's do it.	Answer:closes a question	Teach:step	participation	excited	motivated	1	Let's do it	-
+327	11:58	To create our branch, we'll type in get branch, and we'll call it, I don't know, zombie attack.	Continue:add	Teach:step	-	calm teacher	informed	1	call it, I don't know, zombie attack	-
+328	12:06	That's it.	Continue:add	Payoff:conclusion	short punch line after a long one	confident	relieved	1	That's it	-
+329	12:06	We did it.	Continue:add	Aside:demo reaction	-	excited	relieved	1	We did it	-
+330	12:06	It felt very like, aren't we sure we did it?	Doubt:disbelief	Aside:self-talk or meta	-	amused	amused	1	aren't we sure we did it?	-
+331	12:10	Let's type in get branch.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's type in get branch	-
+332	12:10	There it is, our alternate reality.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	There it is, our alternate reality	-
+333	12:10	And notice currently our asterisk is on main, we're on the sacred timeline.	Continue:explain	Teach:tip	-	calm teacher	informed	1	our asterisk is on main	-
+334	12:17	Let's go to this other dimension.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's go to this other dimension	-
+335	12:17	Type in git switch zombie attack.	Continue:add	Teach:step	-	calm teacher	informed	1	git switch zombie attack	-
+336	12:21	We are now on the branch zombie attack.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	now on the branch zombie attack	-
+337	12:21	Type in git branch.	Continue:add	Teach:step	-	calm teacher	informed	1	Type in git branch	-
+338	12:21	There we are.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There we are	-
+339	12:25	If we type in ls, all the files are there.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	all the files are there	-
+340	12:25	If we type in git log - - one line, it has the same commits.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it has the same commits	-
+341	12:32	It's an exact copy,	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	It's an exact copy	-
+342	12:32	but notice it does call out the other dimension.	Disagree:correct	Teach:tip	-	calm teacher	curious	1	but notice it does call out	-
+343	12:36	It's like, hey, this commit, it's where the zombie attack branches and the main branches.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	where the zombie attack branches	-
+344	12:41	Both realities match up.	Continue:explain	Payoff:conclusion	-	matter-of-fact	informed	1	Both realities match up	-
+345	12:41	But let's make a change on this alternate reality.	Continue:add	Teach:step	participation	calm teacher	informed	1	let's make a change on this alternate reality	-
+346	12:41	Let's add to our story, nano zombie story.	Continue:explain	Teach:step	participation	calm teacher	informed	1	Let's add to our story	-
+347	12:48	I'll actually take away, I hate this change.	Callback:returns to an earlier point	Teach:step	-	matter-of-fact	informed	1	take away, I hate this change	-
+348	12:48	I'll add a story beat to this.	Continue:add	Teach:step	-	calm teacher	informed	1	add a story beat	-
+349	12:52	Control X, Y, enter to save.	Continue:add	Teach:step	-	calm teacher	informed	1	Control X, Y, enter to save	-
+350	12:52	Git diff.	Continue:add	Teach:step	-	calm teacher	informed	1	Git diff	-
+351	12:52	We can see the differences.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	We can see the differences	-
+352	12:57	Let's stage it.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's stage it	-
+353	12:57	Git add .	Continue:explain	Teach:step	-	calm teacher	informed	1	Git add	-
+354	12:57	Let's commit.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's commit	-
+355	12:57	Git commit - m new story beat.	Continue:explain	Teach:step	-	calm teacher	informed	1	Git commit - m new story beat	-
+356	13:04	Changed, saved, now officially part of this alternate reality.	Callback:recap	Payoff:conclusion	rule of three or repetition	confident	informed	1	Changed, saved, now officially part	-
+357	13:08	And watch this.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	And watch this	-
+358	13:08	Git log - - one line.	Continue:add	Teach:step	-	calm teacher	informed	1	Git log - - one line	-
+359	13:08	Look at that.	Continue:add	Aside:demo reaction	direct you	excited	impressed	2	Look at that	-
+360	13:08	This is so crazy.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	This is so crazy	-
+361	13:13	I love this stuff.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	I love this stuff	-
+362	13:13	Here's the sacred timeline, and then here's our alternate reality.	Pivot:back to main topic	Proof:demo	-	calm teacher	informed	1	here's our alternate reality	-
+363	13:16	We're actually ahead.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	We're actually ahead	-
+364	13:16	We have a different commit.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	We have a different commit	-
+365	13:16	The story is now different.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	The story is now different	-
+366	13:20	Now what's cool about this is that we can switch back to the other timeline.	Continue:add	Solution:benefit	-	excited	curious	2	what's cool about this	-
+367	13:20	Git switch main.	Continue:add	Teach:step	-	calm teacher	informed	1	Git switch main	-
+368	13:26	We're back in main.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We're back in main	-
+369	13:26	If we jump into our story, same, just like it was before.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	same, just like it was before	-
+370	13:30	And if we do git log one line, even that other commit is not part of this timeline.	Escalate:sharper claim	Proof:demo	-	matter-of-fact	surprised	2	even that other commit is not part	-
+371	13:34	It's a completely different dimension.	Continue:explain	Payoff:conclusion	-	excited	impressed	2	a completely different dimension	-
+372	13:34	And then we'll switch back to zombie attack.	Continue:add	Teach:step	-	calm teacher	informed	1	switch back to zombie attack	-
+373	13:39	Git log one line, different dimension.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	different dimension	-
+374	13:39	I just it's so cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	it's so cool	-
+375	13:39	Now what if this story that we added or the story beat we love and we want that to be part of the sacred timeline?	Pivot:new topic	Setup:rhetorical question	-	curious	curious	2	part of the sacred timeline?	-
+376	13:47	And that's kind of the point of doing another branch is like you want to make some changes and if you like them, if they're good, you'll want to make them part of the main story or the main code.	Continue:explain	Setup:context	direct you	calm teacher	informed	1	the point of doing another branch	-
+377	13:56	To do that, we have to merge it.	Answer:answers own question	Solution:reveal	-	calm teacher	informed	2	we have to merge it	-
+378	13:56	That's what it's called.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	That's what it's called	-
+379	13:59	So real quick, I want to get back to main.	Continue:add	Teach:step	-	calm teacher	informed	1	get back to main	-
+380	13:59	Git switch main.	Continue:explain	Teach:step	-	calm teacher	informed	1	Git switch main	-
+381	13:59	We're on the main branch.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We're on the main branch	-
+382	14:03	I want to type in git merge zombie attack.	Continue:add	Teach:step	-	calm teacher	informed	1	git merge zombie attack	-
+383	14:03	Ready, set, merge.	Continue:add	Aside:self-talk or meta	signature phrase or ritual	excited	curious	2	Ready, set, merge	-
+384	14:08	And that zombie story just got added to the sacred timeline.	Answer:delivers a promise	Proof:demo	-	matter-of-fact	impressed	1	just got added to the sacred timeline	-
+385	14:08	Notice it even said fast forward because the sacred timeline was actually behind zombie attack.	Continue:explain	Teach:tip	-	calm teacher	informed	1	it even said fast forward	-
+386	14:16	We fast-forwarded to a future commit.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	fast-forwarded to a future commit	-
+387	14:16	If I type in git branch, I can see that main and zombie attack are still there, and we're on main.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	main and zombie attack are still there	-
+388	14:23	But if I type in git log one line once more, I can see now that both dimensions, sacred timeline and zombie attack, are lined up.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	both dimensions	-
+389	14:31	Same commit.	Continue:explain	Payoff:conclusion	short punch line after a long one	matter-of-fact	informed	1	Same commit	-
+390	14:31	We are here.	Callback:repeats a phrase	Payoff:conclusion	rule of three or repetition	matter-of-fact	informed	1	We are here	-
+391	14:31	Isn't that cool?	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Isn't that cool?	-
+392	14:31	By the way, this is what your agent is doing a lot when you ask them to code and make changes.	Pivot:zoom out	Claim:generalization	direct you	matter-of-fact	informed	2	what your agent is doing a lot	-
+393	14:39	Now, we don't probably want to keep zombie attack around.	Pivot:back to main topic	Teach:tip	-	calm teacher	informed	1	don't probably want to keep zombie attack	-
+394	14:39	Typing in git branch once once more.	Continue:add	Teach:step	-	calm teacher	informed	1	Typing in git branch	-
+395	14:44	It's just sitting there.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	It's just sitting there	-
+396	14:44	It's the same.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	It's the same	-
+397	14:44	Why do we need it?	Continue:add	Setup:rhetorical question	-	matter-of-fact	curious	1	Why do we need it?	-
+398	14:44	We can delete it.	Answer:answers own question	Teach:tip	-	confident	informed	1	We can delete it	-
+399	14:44	Git branch -d zombie attack, and it's gone.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Git branch -d zombie attack	-
+400	14:50	So now if I type in git branch once more, just our main sacred timeline.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	just our main sacred timeline	-
+401	14:54	Now, are you finally ready to put the git in GitHub?	Pivot:new topic	Re-hook:tease ahead	direct you; named person or brand	excited	curious	2	put the git in GitHub	-
+402	14:54	We're going to take our git repo and get it up there.	Continue:explain	Setup:context	-	calm teacher	informed	1	get it up there	-
+403	14:59	Git it somewhere else.	Continue:add	Aside:joke	-	amused	amused	1	Git it somewhere else	Pun on git and get.
+404	14:59	Let's get it.	Continue:add	Aside:joke	rule of three or repetition	amused	amused	1	Let's get it	-
+405	14:59	Git her done.	Continue:add	Aside:joke	rule of three or repetition	amused	amused	2	Git her done	-
+406	14:59	Sorry.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Sorry	-
+407	15:03	I warned you.	Continue:add	Aside:self-talk or meta	direct you	amused	amused	1	I warned you	-
+408	15:03	I'm done.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	I'm done	-
+409	15:03	We'll get to the next section.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	the next section	-
+410	15:03	Little coffee break, you and me, right now.	Pivot:digression	Connect:care or values	signature phrase or ritual; direct you	amused	amused	2	coffee break, you and me	Coffee-break ritual with the viewer; care or values is the closest Connect sub-tag.
+411	15:07	Let's sip.	Continue:add	Connect:care or values	signature phrase or ritual; participation	amused	amused	1	Let's sip	-
+412	15:07	Cheers.	Continue:add	Connect:care or values	signature phrase or ritual	amused	amused	1	Cheers	-
+413	15:07	I just staged that and committed it.	Continue:add	Aside:joke	-	amused	amused	2	staged that and committed it	-
+414	15:12	Okay.	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	-
+415	15:12	Let's go.	Continue:add	Aside:self-talk or meta	participation	excited	motivated	1	Let's go	-
+416	15:12	Now, what's crazy is that all the things we've been doing so far have just been local, like on our computer.	Callback:recap	Setup:context	-	matter-of-fact	surprised	2	have just been local	-
+417	15:18	All that history, all that interdimensional travel, just inside that one folder on our computer.	Continue:explain	Setup:context	rule of three or repetition	matter-of-fact	informed	1	all that interdimensional travel	-
+418	15:24	Nothing touching the cloud or another service.	Continue:add	Problem:status quo	-	matter-of-fact	informed	1	Nothing touching the cloud	-
+419	15:24	But if you do want to back your code up or your stories up or you want to share your code with others or show it off or invite other people to code with you, you want to put that in a public place.	Pivot:new topic	Setup:context	direct you; rule of three or repetition	calm teacher	informed	1	put that in a public place	-
+420	15:33	And that is where GitHub comes in.	Answer:closes a question	Solution:reveal	named person or brand	confident	informed	2	that is where GitHub comes in	-
+421	15:39	It's going to be your remote git.	Continue:explain	Solution:how it works	direct you	calm teacher	informed	1	your remote git	-
+422	15:39	Let's get into it.	Continue:add	Re-hook:tease ahead	participation	excited	curious	1	Let's get into it	-
+423	15:39	Now, just so you know, GitHub is not the only player out there.	Pivot:digression	Setup:context	named person or brand	matter-of-fact	informed	1	not the only player out there	-
+424	15:46	By far the most famous one, yes.	Agree:concede	Claim:assertion	superlative	matter-of-fact	informed	1	By far the most famous one	-
+425	15:46	But there's also GitLab, Bitbucket.	Disagree:rebut	Setup:context	named person or brand	matter-of-fact	informed	1	also GitLab, Bitbucket	-
+426	15:46	These are both cloud-based,	Continue:explain	Setup:context	-	matter-of-fact	informed	1	both cloud-based	-
+427	15:46	but you can also self-host, which we'll cover in a later video.	Callback:to another video	CTA:watch next video	tease of what's coming	matter-of-fact	curious	1	we'll cover in a later video	Line also turns to self-hosting; tagged by the later-video mention that ends it.
+428	15:53	It's my personal favorite.	Judge:praise	Claim:assertion	-	sincere	curious	1	my personal favorite	-
+429	15:53	Actually, it might already be out, so check it out somewhere around here.	Disagree:correct	CTA:watch next video	direct you	matter-of-fact	curious	1	check it out somewhere around here	-
+430	15:56	But for now, we'll stick with the big boy because it's a great place to learn.	Pivot:back to main topic	Claim:assertion	-	calm teacher	informed	1	stick with the big boy	-
+431	15:56	Everyone knows it.	Continue:add	Claim:generalization	-	matter-of-fact	informed	1	Everyone knows it	-
+432	16:00	And while GitHub isn't itself a website, we can interact with it via the CLI, you better believe that's where we're going to stay.	Pivot:zoom in	Setup:context	-	confident	informed	1	that's where we're going to stay	Caption likely means GitHub is itself a website; tagged as written.
+433	16:05	Now, to actually interact with GitHub in the CLI, we'll need to install GitHub CLI.	Continue:add	Teach:step	named person or brand	calm teacher	informed	1	install GitHub CLI	-
+434	16:09	You can head out to this website right here and install it with pretty much any option.	Continue:add	Teach:step	direct you	calm teacher	informed	1	head out to this website	-
+435	16:13	And once you have it installed, type in gh --version to make sure you got it.	Continue:add	Teach:step	direct you	calm teacher	informed	1	type in gh --version	-
+436	16:18	That's it.	Continue:add	Payoff:conclusion	short punch line after a long one	confident	relieved	1	That's it	-
+437	16:18	So you've got GitHub CLI,	Callback:recap	Setup:context	direct you	calm teacher	informed	1	So you've got GitHub CLI	-
+438	16:18	but you'll also need a GitHub account, completely free, if you don't already have one.	Continue:add	Teach:step	direct you	calm teacher	informed	1	a GitHub account, completely free	-
+439	16:23	Once you got these two things, boom boom, we can continue.	Callback:recap	Teach:step	specific number	calm teacher	motivated	1	boom boom, we can continue	-
+440	16:23	First thing we got to do is get our GitHub CLI logged into our GitHub account.	Continue:add	Teach:step	list counter	calm teacher	informed	1	First thing we got to do	-
+441	16:29	We'll do that with the command gh auth login.	Continue:explain	Teach:step	-	calm teacher	informed	1	gh auth login	-
+442a	16:29	Where do we use GitHub?	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Where do we use GitHub?	He reads the CLI's prompt aloud.
+442b	16:29	github.com.	Answer:closes a question	Teach:step	-	matter-of-fact	informed	1	github.com	-
+443	16:33	We'll log in with https and we will log in with our credentials and we'll log in with the web browser.	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	log in with the web browser	-
+444	16:39	And what that should do is open up this web page or just copy and paste it from here.	Continue:add	Teach:step	-	calm teacher	informed	1	open up this web page	-
+445	16:43	Go to your web browser and throw in this one-time code that I gave you.	Continue:add	Teach:step	direct you	calm teacher	informed	1	throw in this one-time code	-
+446	16:46	It should tell us we're all set.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we're all set	-
+447	16:46	We're good.	Continue:add	Proof:demo	-	matter-of-fact	relieved	1	We're good	-
+448	16:46	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	relieved	1	Cool	-
+449	16:46	The next thing we'll do is we're going to create a remote repo.	Pivot:new topic	Teach:step	list counter	calm teacher	informed	1	create a remote repo	-
+450	16:52	So you know, right now we're inside git good.	Continue:explain	Setup:context	direct you	calm teacher	informed	1	right now we're inside git good	-
+451	16:52	This is our local repo.	Continue:explain	Setup:definition	-	calm teacher	informed	1	This is our local repo	-
+452a	16:52	We're going to create a remote repo on GitHub.	Continue:add	Teach:step	named person or brand	calm teacher	informed	1	create a remote repo on GitHub	-
+452b	16:52	gh repo create.	Continue:explain	Teach:step	-	calm teacher	informed	1	gh repo create	-
+453a	16:58	We'll call it git good	Continue:add	Teach:step	-	calm teacher	informed	1	We'll call it git good	-
+453b	16:58	and even though this is on a public website, we can actually make it a private repo with the dash dash private switch	Continue:add	Teach:tip	-	calm teacher	informed	1	we can actually make it a private repo	-
+453c	16:58	and this will create an empty repo on GitHub ready set go.	Continue:add	Teach:step	signature phrase or ritual	calm teacher	informed	1	create an empty repo on GitHub	-
+454	17:11	Done.	Answer:delivers a promise	Proof:demo	short punch line after a long one	matter-of-fact	informed	1	Done	-
+455	17:11	And actually there is the web page right now.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	there is the web page right now	-
+456	17:11	If I were to take this, copy and paste it up into my browser, there it is, ready to go, waiting for us.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	ready to go, waiting for us	-
+457	17:19	Now one thing we want to do before we throw anything up to GitHub, sometimes inside your repo, you might have things you don't want to go public.	Pivot:new topic	Teach:warning	direct you	calm teacher	informed	2	things you don't want to go public	-
+458	17:27	For example, if we created a, let's do it right now together, a .env file, you might throw passwords, password 1 2 3, or secret keys, things that your code might use.	Continue:example-of	Proof:example	participation	calm teacher	informed	1	passwords, password 1 2 3, or secret keys	-
+459	17:35	Control x y enter to save.	Continue:add	Teach:step	-	calm teacher	informed	1	Control x y enter to save	-
+460	17:35	If I type in ls -al, there it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	there it is	-
+461	17:40	So to make sure that a file like that does not get spit up to GitHub, we can create what's called a git ignore file.	Answer:closes a question	Solution:reveal	-	calm teacher	informed	1	what's called a git ignore file	-
+462	17:47	So nano .gitignore.	Continue:add	Teach:step	-	calm teacher	informed	1	nano .gitignore	-
+463	17:47	And all this is is a file inside your repo that will tell GitHub what files to ignore and it will not upload those.	Continue:explain	Setup:definition	direct you	calm teacher	informed	1	tell GitHub what files to ignore	-
+464	17:55	So we'll say, you know, don't put in .env.	Continue:add	Teach:step	-	calm teacher	informed	1	don't put in .env	-
+465	17:55	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+466	17:59	You might have other files,	Continue:add	Teach:tip	direct you	calm teacher	informed	1	You might have other files	-
+467	17:59	but we only have one right now.	Disagree:correct	Setup:context	-	matter-of-fact	informed	1	we only have one right now	-
+468	17:59	So control x y enter to save.	Continue:add	Teach:step	-	calm teacher	informed	1	control x y enter to save	-
+469	17:59	So git should ignore it.	Continue:explain	Payoff:conclusion	-	confident	informed	1	git should ignore it	-
+470	18:04	Now we're ready to push all our stuff to the cloud, to our remote git.	Pivot:new topic	Setup:context	-	confident	curious	1	push all our stuff to the cloud	-
+471	18:04	We'll first tell our repo using git, hey, you have a remote place.	Continue:add	Teach:step	-	calm teacher	informed	1	hey, you have a remote place	-
+472	18:11	You have a vacation home in Cabo.	Continue:explain	Proof:analogy	-	amused	amused	2	a vacation home in Cabo	-
+473	18:11	Sorry, I don't know.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Sorry, I don't know	-
+474	18:11	That's just what came to mind.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	just what came to mind	-
+475	18:15	So to do that, we'll say git remote add.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	git remote add	-
+476	18:15	We'll name it origin.	Continue:add	Teach:step	-	calm teacher	informed	1	We'll name it origin	-
+477	18:19	That's what we're naming the remote place and then we'll tell it where that remote place is.	Continue:explain	Teach:step	-	calm teacher	informed	1	where that remote place is	-
+478	18:23	It'll be the URL of your Git repo.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	the URL of your Git repo	-
+479	18:23	Now, we created that earlier.	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	we created that earlier	-
+480	18:23	It spit it out for us,	Continue:add	Setup:context	-	matter-of-fact	informed	1	It spit it out for us	-
+481	18:23	but I'm going to go grab this URL.	Continue:add	Teach:step	-	calm teacher	informed	1	go grab this URL	-
+482	18:30	It will be this right here, and your URL will end in .git, not .bit, .git.	Continue:explain	Teach:warning	direct you; rule of three or repetition	calm teacher	informed	1	end in .git, not .bit, .git	-
+483	18:34	Boom.	Continue:add	Aside:demo reaction	short punch line after a long one	excited	amused	1	Boom	-
+484	18:34	Now let's type in git remote -v, kind of giving us a status of our remote stuff, our remote situation here.	Continue:add	Teach:step	participation	calm teacher	informed	1	git remote -v	-
+485	18:40	And now let's push our code up there.	Continue:add	Teach:step	participation	calm teacher	informed	1	let's push our code up there	-
+486	18:40	Push it.	Continue:add	Aside:joke	-	amused	amused	1	Push it	-
+487	18:40	Git push -u origin main.	Continue:add	Teach:step	-	calm teacher	informed	1	Git push -u origin main	-
+488	18:47	Now, what is this?	Continue:add	Setup:rhetorical question	-	calm teacher	curious	1	what is this?	-
+489	18:47	What's happening here?	Continue:add	Setup:rhetorical question	-	calm teacher	curious	1	What's happening here?	-
+490	18:47	Well, right here we're telling it, hey, we want the main branch to go up there.	Answer:answers own question	Solution:how it works	-	calm teacher	informed	1	the main branch to go up there	-
+491	18:53	Up where?	Continue:add	Setup:rhetorical question	-	amused	curious	1	Up where?	-
+492a	18:53	To that remote place, origin, that we just specified right here.	Answer:answers own question	Solution:how it works	-	calm teacher	informed	1	To that remote place, origin	-
+492b	18:53	-u we'll explain in a second.	Continue:add	Re-hook:tease ahead	tease of what's coming; open loop	calm teacher	curious	1	-u we'll explain in a second	-
+493	18:58	Ready for this?	Continue:add	Re-hook:best part coming	direct you	excited	curious	2	Ready for this?	-
+494	18:58	Ready, set, go.	Continue:add	Proof:demo	signature phrase or ritual	excited	curious	2	Ready, set, go	-
+495	18:58	I'm already logged in.	Continue:add	Setup:context	-	matter-of-fact	informed	1	I'm already logged in	-
+496	19:03	Why is it asking for my username?	Reverse:plot turn	Problem:obstacle	-	frustrated	surprised	2	Why is it asking for my username?	-
+497	19:03	I think maybe something I messed up.	Continue:explain	Problem:mistake	-	humble	validated	1	something I messed up	-
+498	19:03	You may not hit this,	Continue:add	Viewer voice:empathy	direct you	empathetic	relieved	1	You may not hit this	-
+499	19:03	but if I do gh auth setup - git, that might fix it for me.	Continue:add	Teach:tip	-	calm teacher	hopeful	1	gh auth setup - git	-
+500	19:11	I'm going to try it one more time now.	Continue:add	Proof:demo	-	curious	hopeful	1	try it one more time now	-
+501	19:11	Okay, that worked.	Answer:closes a question	Aside:demo reaction	-	matter-of-fact	relieved	2	that worked	-
+502	19:11	So now let's go look at GitHub, see if it's up there.	Continue:add	Re-hook:tease ahead	participation	curious	curious	1	see if it's up there	-

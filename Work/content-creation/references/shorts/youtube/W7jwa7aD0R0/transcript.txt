@@ -1,0 +1,15 @@
+[  0.00-  4.68] If you use an iPhone and a Mac every day, there's a new AI assistant designed to actually take work
+[  4.68-  9.36] off your plate. It's called NA by MacPaw, and it works across your Mac and iPhone. So you could
+[  9.36- 13.08] finish a two-hour meeting, and instead of spending another 30 minutes sorting through everything,
+[ 13.34- 17.28] NA can turn it into a clean recap, pull out the action items, and help update what needs doing
+[ 17.28- 21.34] next. Or record a messy voice memo on your iPhone with a bunch of thoughts for a client,
+[ 21.44- 25.34] and have NA turn those notes into a proper proposal on your Mac and export it as a PDF.
+[ 25.62- 29.88] Your desktop and downloads are a complete mess? Tell NA to organize the files for you while you
+[ 29.88- 33.98] get on with something else. And then there's NA Wand. You can point at whatever is already on
+[ 33.98- 39.16] your screen. A screenshot, chart, image, text, or file, and have NA act on it directly. So no
+[ 39.16- 43.68] screenshotting something, opening chat GPT, uploading it, copying the answer, and moving
+[ 43.68- 48.42] everything back again. That's the real idea behind NA. It covers your work, your life, and even just
+[ 48.42- 52.72] tedious tasks you don't want to do but need done. Instead of constantly switching between apps and
+[ 52.72- 56.54] doing all the little steps yourself, you give it the outcome you want and let it help get you there.
+[ 56.54- 61.14] NA is available now for Mac at the website na.ai and iPhone on the App Store,
+[ 61.18- 64.98] and it's free to try for your first 14 days with 10,000 AI credits.

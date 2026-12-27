@@ -1,0 +1,15 @@
+[  0.00-  3.28] Claude Code just emailed 50 business owners something they'd actually read.
+[  3.42-  5.92] Most people scrape Google Maps, and all they get is a phone number
+[  5.92-  9.08] and a generic hello at business.com email that no one checks.
+[  9.28- 13.20] So I gave Claude Code one sentence, and it launched an entire outbound campaign.
+[ 13.44- 14.52] Claude Code did the building.
+[ 14.74- 17.56] Clay did the data work to find the business owner, verify their email,
+[ 17.74- 20.92] and see what's happening in their business to write an email that's actually relevant.
+[ 21.06- 21.60] Like this one.
+[ 21.74- 25.30] It saw they just posted a job for a new front desk manager, so the email opened with that.
+[ 25.50- 28.32] That got the owner's attention, because it's a problem they're dealing with right now.
+[ 28.48- 29.74] Then I turned it into a skill.
+[ 29.74- 33.30] So now I can run this for any type of business in any city in minutes.
+[ 33.50- 36.44] Med spas in Miami, plumbers in Denver, tattoo shops in Austin.
+[ 36.62- 37.66] Same system for all of them.
+[ 37.84- 40.14] Comment skills, and I'll send over the entire system.

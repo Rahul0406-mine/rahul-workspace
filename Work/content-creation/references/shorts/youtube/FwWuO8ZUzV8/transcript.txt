@@ -1,0 +1,26 @@
+[  0.00-  2.24] So the biggest bank in America went down for hours,
+[  2.24-  4.48] and people on X are convinced that it was an AI hack.
+[  4.66-  6.34] In five days, Microsoft went down,
+[  6.52-  8.78] every flight in America got grounded, and Chase broke.
+[  8.98- 10.88] Microsoft says that it was a network upgrade
+[ 10.88- 11.70] that had gone wrong.
+[ 11.86- 14.04] The flights traced back to one brand new router
+[ 14.04- 16.58] that a contractor plugged in at a radio site in Arkansas.
+[ 16.88- 18.76] And then Chase says that it was just a software bug,
+[ 18.92- 19.58] not a cyber attack.
+[ 19.78- 21.82] So apparently AI didn't hack the banks.
+[ 21.94- 22.62] But earlier this year,
+[ 22.72- 24.28] Anthropic gave a model called Mythos
+[ 24.28- 25.86] to companies like JPMorgan Chase,
+[ 26.06- 28.72] and they found over 10,000 serious security flaws
+[ 28.72- 29.48] with the model.
+[ 29.48- 33.48] And now what happens is banks are racing to patch decade-old legacy systems.
+[ 33.68- 38.16] Bank of America themselves hired a thousand extra contractors just to help patch up all those bugs.
+[ 38.34- 40.88] So nobody has actually confirmed that's what broke Chase,
+[ 41.08- 44.22] but push that much change into that much old tech and stuff is going to break.
+[ 44.38- 48.38] Public company like Chase would have to disclose if they were actually under some sort of cyber attack
+[ 48.38- 49.68] or they'd be in trouble with the SEC.
+[ 49.94- 52.50] So I don't think it's that, but AI is definitely involved here.
+[ 52.60- 55.14] And I'm sure we're going to be seeing a lot more of stuff like this happen.
+[ 55.32- 56.12] So what do you guys think?
+[ 56.22- 56.90] Was this an AI hack?

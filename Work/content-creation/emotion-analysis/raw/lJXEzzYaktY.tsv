@@ -1,0 +1,16 @@
+1	00:00	All the hilarious Jensen memes aside, his exit from NVIDIA could actually crash the entire economy.	Start:-	Hook:bold claim	named person or brand	confident	anxious or FOMO	3	could actually crash the entire economy	-
+2	00:03	Because NVIDIA didn't just sell AI's chips, it was the bank.	Continue:explain	Contrast:reframe	named person or brand	confident	surprised	2	it was the bank	-
+3	00:03	It promised $105 billion for an open AI data center.	Continue:example-of	Proof:number	specific number; named person or brand	matter-of-fact	impressed	2	promised $105 billion	-
+4	00:08	So when Jensen left, NVIDIA's stock dropped to about 4%.	Continue:add	Proof:number	specific number; named person or brand	matter-of-fact	informed	1	stock dropped to about 4%	-
+5	00:08	But the companies renting out its chips actually fell up to 19%.	Escalate:bigger number	Proof:number	specific number	matter-of-fact	surprised	2	actually fell up to 19%	-
+6	00:12	Because when the bank wobbles, everyone it funded also wobbles.	Continue:explain	Claim:generalization	rule of three or repetition	confident	informed	2	when the bank wobbles	-
+7	00:17	And here's the part that a lot of people aren't thinking about.	Escalate:raise stakes	Re-hook:best part coming	tease of what's coming; open loop	confident	curious	2	a lot of people aren't thinking about	-
+8	00:17	Economists estimate that AI spending now drives up to a third of US growth.	Answer:delivers a promise	Proof:authority or quote	specific number	matter-of-fact	surprised	2	up to a third of US growth	-
+9	00:21	So if that money slows, the entire economy feels that.	Callback:returns to the hook	Stakes:fear	rule of three or repetition	confident	anxious or FOMO	2	the entire economy feels that	Repeats entire economy from line 1.
+10	00:26	Now that doesn't mean that your AI tools are going to change tomorrow,	Pivot:zoom in	Claim:assertion	direct you	calm teacher	relieved	1	your AI tools are going to change	-
+11	00:30	but the AI boom rode on basically one company and your automations probably ride on one model.	Reverse:twist	Problem:status quo	direct you; rule of three or repetition	confident	called out	3	your automations probably ride on one model	-
+12	00:34	So run them all through open router instead.	Answer:closes a question	Teach:tip	named person or brand; direct you	confident	hopeful	2	run them all through open router	-
+13	00:34	It's basically one API key for hundreds of models from every major lab.	Continue:explain	Solution:how it works	-	matter-of-fact	impressed	1	one API key for hundreds of models	-
+14	00:39	And you can also turn on fallbacks.	Continue:add	Solution:feature	direct you	matter-of-fact	informed	1	turn on fallbacks	-
+15	00:39	So if one model goes down, it automatically switches to the next model.	Continue:explain	Solution:how it works	-	matter-of-fact	relieved	1	automatically switches to the next model	-
+16	00:42	So just comment back up and I'll send you my guide to set it all up.	Pivot:to CTA	CTA:comment keyword	direct you	matter-of-fact	wanting	2	just comment back up	-

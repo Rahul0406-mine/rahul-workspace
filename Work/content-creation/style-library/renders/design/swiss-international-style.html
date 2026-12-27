@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700&display=block" rel=stylesheet>
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#f3f1ec;position:relative;overflow:hidden;font-family:'Inter Tight',Helvetica,Arial,sans-serif;color:#111}
+svg{position:absolute;left:0;top:0}h1{position:absolute;left:60px;top:610px;font-weight:700;font-size:92px;line-height:.96;letter-spacing:-.035em}
+.s{position:absolute;top:1090px;width:290px;font-size:31px;line-height:1.2;letter-spacing:-.01em}.s b{display:block;font-weight:700}
+.k{position:absolute;left:60px;top:56px;font-size:31px;line-height:1.2;font-weight:500}</style>
+<svg width=1080 height=1350 id=v></svg>
+<div class=k>Rahul<br>on GTM</div>
+<h1>find the buying<br>signal before<br>you write<br>the email</h1>
+<div class=s style="left:60px"><b>watch</b>a company posts its first sales job</div>
+<div class=s style="left:390px"><b>check</b>is it a company you can help?</div>
+<div class=s style="left:720px"><b>write</b>one email about that one change</div>
+<script>
+// arcs: each ring twice as wide as the last, 32 unit angular grid
+const cx=390,cy=390,P=(r,a)=>[cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)];
+let o='',r=62,w=11;const A=[[-90,45],[-135,0],[-67.5,22.5],[-112.5,11.25],[-78.75,22.5],[-56.25,0]];
+A.forEach(([a,b],i)=>{const R=r+w,[x1,y1]=P(r,a),[x2,y2]=P(R,a),[x3,y3]=P(R,b),[x4,y4]=P(r,b),l=b-a>180?1:0;
+o+=`<path fill="#111" d="M${x1} ${y1}L${x2} ${y2}A${R} ${R} 0 ${l} 1 ${x3} ${y3}L${x4} ${y4}A${r} ${r} 0 ${l} 0 ${x1} ${y1}Z"/>`;r=R+w*.75;w*=1.95});
+o+=`<circle cx="${cx}" cy="${cy}" r="40" fill="#e2231a"/>`;v.innerHTML=o</script>

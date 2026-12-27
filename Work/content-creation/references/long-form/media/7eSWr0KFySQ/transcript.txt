@@ -1,0 +1,367 @@
+[00:00] In this video, I'm going to walk you through everything that I know about GTM engineering.
+[00:06] And in case if we're not best friends just yet, my name is Tim Jacobson, and I've built arguably one of the biggest GTM engineering
+[00:15] and Clay communities out there called Unlock GTME with 1,152 students trained to
+[00:23] date inside of my NAE10, Clay, Cloud Code, and various other courses.
+[00:29] All of that whilst running a Clay certified GTM engineering agency over the last 2 years, being one of
+[00:37] the first Clay experts in the UK with over 70 GTM implementations and over 50 B2B testimonials from clients.
+[00:46] If I'm totally real with you, almost everything that I learned when it came to GTM engineering was contradictory.
+[00:54] Pretty much everyone's road map includes just a set list of random tools like Hermes Agent and Open Claw.
+[01:02] And if I'm totally real with you, 99.9% of people that post on LinkedIn about GTM engineering literally should not be allowed to
+[01:10] do that because it's just so misleading, and it just pushes people towards the wrong pathway of learning.
+[01:16] And in today's video, I'm going to give you my top 17 lessons that I have learned over the last 2 years of running my
+[01:24] GTM engineering agency. And hopefully, this creates the right road map for any aspiring GTM engineers watching this video.
+[01:31] Now, the number one tip that I wish that I knew before jumping on the GTM engineering bandwagon is the fact that before you
+[01:40] touch a single shiny tool like Clay or Cloud Code, go and read books on B2B sales.
+[01:47] Most people just learn every shiny feature. They complete various courses, and then they just sit there staring at the ceiling wondering,
+[01:57] "Okay, but what's the actual commercial use case here?
+[02:00] What do I actually use this random AI feature for?
+[02:04] Where do I apply this in real life?" And that's disconnect between you running like a headless chicken and learning Hermes agents and open claw just for the sake
+[02:12] of it. And that's why I recommend, before you consider learning a single software, go and read books and specifically, not just any books, I would recommend that
+[02:21] you go and pick one or two books at least from either of Close Loop book store, which is by Close Loop University, the same company that's
+[02:30] we paid thousands of dollars to be enrolled in sales trainings with in the past over at my previous employers' companies, and also Winning by Design, which
+[02:38] is top sales coaching company that's has a lot of great on their website as well.
+[02:42] If I had to pick three books to recommend to any aspiring GTM engineer, most likely from Close Loop, I would recommend the Sales Enablement Playbook, which
+[02:51] you can find on their website over here. Triangle Selling is a really good book as well, so go check it out as well.
+[02:56] It's on the right-hand side over here. And the third book that I highly recommend is called Fanatical Prospecting, and this is the best book that you will probably ever read
+[03:05] when it comes to the day-to-day life of a sales person and the kind of activities that they tend to perform.
+[03:10] Now, in my opinion, these books level up the playing field when it comes to your understanding of B2B sales.
+[03:17] And if you want to take it a step further, there is also the Revenue Architecture book.
+[03:21] I listened to it twice now on Audible. You can get like a free 1-month trial of Audible, by the way.
+[03:28] I'm not sponsored, but I'll make sure to leave a link in the description though to all of these books and resources that I mentioned throughout.
+[03:34] But I highly recommend that you start off with those three books that I mentioned, and this book on Revenue Architecture is a bit more advanced, but you will enable you to think in
+[03:42] a more systematic way, which separates you straight away from random lead list builders and glamorized freelancers that are applying for the
+[03:50] same GTM engineer roles as yourself. And I don't mean to say that in a patronizing way.
+[03:55] The market is very saturated and not many people have true sales acumen.
+[03:59] And just by reading these books, you already have a competitive edge. Now, the second thing that I wish I knew before getting into the GTM engineering landscape.
+[04:08] And again, this is contrary to most advice that you're going to hear on the internet.
+[04:12] Before you think about learning a single sales tool, you need to adopt the following mindset.
+[04:18] First of all, when it comes to any sort of B2B sales activity, you need to have a bias towards spotting inefficiency.
+[04:25] What I mean by that, anyone that provides any sort of services related to GTM engineering, basically solving a repetitive, time-consuming,
+[04:34] inefficient, and blatantly stupid and manual process for sales and marketing teams.
+[04:40] So, when you think about the GTM engineer role, it's basically a well-marketed, glamorized, well-packaged way of saying,
+[04:48] "Hey, you're going to be paid for solving inefficiencies between sales, marketing, and customer support teams.
+[04:55] In order for you to solve those inefficiencies, you need to spot those inefficiencies." So, that's the first thing that you need to have a bias towards, whereby every
+[05:03] time that you speak to a sales team, you need to ask them, "What's giving you a headache?
+[05:08] What are you spending a lot of time on? What's manual? What's the kind of data points that you're missing?
+[05:12] Is your CRM up-to-date? Random stuff like that." And as I mentioned, the first thing that you would do is sniff for that inefficiency.
+[05:19] The second thing you will then do on the back of that inefficiency is scoping it into a process.
+[05:24] What I mean by that is you typically want to do something known as reverse demos.
+[05:28] So, if you're speaking to a sales team or a marketing team, you would say, "Okay, cool.
+[05:33] So, I hear these are the inefficiencies. Do you mind screen sharing on your side how you pull a list from LinkedIn Sales Navigator or something of that sort?
+[05:40] Walk me through the process so I can understand it on a manual level." And only after you spot the inefficiency, you understand that it's manual and it's time-consuming, you
+[05:48] understand the way of doing things right now or the status quo is.
+[05:52] Only then can you go and scope it in a mirror board that could look something like this, right?
+[05:57] Where all you do is you just scope every single thing that they would do manually otherwise.
+[06:01] And in this case, you need to separate it into triggers. The trigger is the first thing that basically triggers the running of the entire workflow or sequence or play table or whatever
+[06:10] it is. And you need to understand what the triggers are, what the inputs are. So, is it company data, people data, job data?
+[06:16] What's the input? What's the output? What do we want to do with that input? And then you create the bridge.
+[06:20] And that bridge between the input and output typically lies inside of Claude Code, Clay, any turn, or whatever mechanism you use in order to get from the input to
+[06:28] the output. And only after you scope it inside of some sort of mirror board or something of that sort, only then do you need to choose what
+[06:37] automation platform to use. If I'm totally honest with you guys, all it takes is for you to prompt ChatGPT or Claude describe the triggers and the actions and
+[06:45] the kind of process that you're looking to automate. Based on that, most of the time it will give you one of four options.
+[06:50] Either Zapier, which is the most beginner-friendly and I recommend most of you start with Zapier.
+[06:55] Alternatively, make.com or n8n, which I'm sure you've heard a lot about already.
+[07:00] I've done a 2-hour free n8n course, by the way. I'll make sure to leave it in a free resources section of this video.
+[07:05] Or the fourth automation platform, which in my opinion is underrated and will only get better over time, Claude Routines.
+[07:12] You can literally just prompt AI and it will build a Claude Routine, which is the same as like an n8n flow or make.com scenario.
+[07:19] So, you can build automations just like prompting it, if you know how to do that, using Claude Routines.
+[07:24] Again, I've recorded videos on how to do that in the past. So, please bear with me, listen till the end of this video, and then I'll share all of the free resources as the second
+[07:32] link in the description underneath the video. And as a part of this second recommendation that I'm giving you now, I want to refer to Yash, the first GTM engineer
+[07:41] in the world, the founding GTM engineer over at Clay, which is now valued at over $2 billion last time that I checked, I believe.
+[07:48] His advice for aspiring GTM engineers is to learn on demand.
+[07:52] What that means is if you have a use case, if you have a whiteboard where you scoped this process or this system or whatever it is that you want to build, only at that point
+[08:01] go and figure out how to do that inside of the tool. Of course, I'll share like the kind of progression of what tools you need to learn first, second, third, etc.
+[08:09] But for the time being, in my opinion, contrary to Javeria Shah and a bunch of other people, and by the way, Javeria Shah is the number one best GTM
+[08:17] engineer. She won the Play World Cup like a year ago, I believe. And she says that every engineer needs to know how to use Any 10.
+[08:24] In my opinion, that's not the case. I've worked with countless GTM engineers that basically just prompt AI in order to build them the JSON that they can then feed into Any 10,
+[08:32] and they're not as advanced with Any 10. Anyways, entire separate rant altogether, but my advice is don't spend your precious time on learning your
+[08:41] Any 10s and Make.coms and all of these tools until you have a real use case.
+[08:45] And remember, first of all, to find an efficiency, secondly, to do the reverse demos whereby you get a person to show you their manual process so that you
+[08:54] can scope it, and only when you scope it, only then you figure out the right tool to use because you don't want to be so attached to one specific tool because the tools
+[09:02] change. So, you need to be quite flexible in that regard. Now, the third recommendation for any aspiring GTM engineer is to join any sort
+[09:11] of GTM chats. What I mean by that, there isn't abundance of free communities out there.
+[09:16] Inside of Unlock GTM E, which is my paid community, we are going to have a free tier very soon.
+[09:21] I'll make sure to drop a link to the waitlist so you can join the free tier when it launches with free access to various courses, a free WhatsApp group, early
+[09:30] beta course releases, and a lot more. Again, all of the details will be in the description underneath the video.
+[09:35] But when it comes to the GTM chat, what I mean is go to GTM world, go to Clay Cafe, watch the live streams, which are on clay.com/livestreams.
+[09:46] Go to weekly webinars that companies like Smart Lead run, for example.
+[09:49] Well, you may ask, "Why? Isn't this a waste of time?" And no, in my opinion, that's how you get your creative juices flowing.
+[09:56] Every single time that you join one of those conversations, you can hear the terminology, you can hear what kind of sales problems people are talking about.
+[10:04] That's a good way to understand where the market is going, in terms of the tools that are on offer, in terms of the tactics, the messaging that people use for campaigns, and
+[10:13] most importantly, that way you can network, you can expand your circle, you can send connection requests at the end of each one of those GTM chats that you attend.
+[10:21] And on top of that, most importantly, in my opinion, if you join the right communities, you can literally land your first paying client, your
+[10:29] first freelance gig, or meet your co-founder inside of one of these communities.
+[10:33] Take Jorge Massi as for example. He's now a certified Clay expert.
+[10:38] He has quite a lot of clients on his agency side that he was telling me about the last time that we caught up with him.
+[10:43] And it all started for him inside of my Unlock Clay program like 2 years ago, when he was one of the first people to join, and he literally was just proactively helping
+[10:52] different people inside of the community by answering their questions about what Clay enrichment to use, or, you know, just basic FAQs.
+[10:59] And as a result of him being responsive to one particular person inside of the community, that's how he landed his first paying client.
+[11:06] So again, let me just reiterate with this third recommendation, go to GTM chats, go join those free communities.
+[11:13] I honestly think there is only an upside there, there is hardly a downside. Now, my recommendation number four is to learn Clay first.
+[11:20] Contrary to what a lot of people are saying now, I have to admit, I was wrong.
+[11:25] I jumped on that bandwagon of people who were saying that Claude code replaced Clay overnight, until I realized that you can't wipe code
+[11:33] your way through GTM, right? And most companies would not take you seriously if you implement their go-to-market approach using Clay code.
+[11:41] So, just to recap the fourth recommendation, learn Clay first.
+[11:45] Clay is the baseline. It's literally synonymous with GTM engineering simply because Clay was the company that popularized the job title of
+[11:53] the GTM engineer, the same way as Salesforce popularized their SDR sales development representative title years ago.
+[11:59] I spoke to Jacob Tubman here inside of my CRM and RevOps course that recently launched.
+[12:04] Shameless plug, by the way, the link to that is down in the description below if you want to check it out.
+[12:08] And Jacob Tubman here, in case you didn't know, one of the first certified Clay experts, has the most case studies and testimonials when it comes to CRM and
+[12:17] revenue operations implementations. And he runs an agency called Sculpted.
+[12:21] And he was telling me about how the GTM engineer job title now, the prerequisite number one for it is Clay.
+[12:26] And it's just an expectation. It's just a baseline. Every single company that hires a GTM engineer expects the GTM engineer to be insanely good at Clay.
+[12:34] And it's no longer like a standout on someone's CV if they're Clay experts.
+[12:38] It's just, you know, a part of the job description. So, learn Clay first. I have recorded a 6-hour free Clay course, I must say as well.
+[12:44] It will pop up over here now, but I'll make sure to put it in the resources section down underneath the video as well.
+[12:50] But just learn Clay first. But out of all the funky softwares, just learn Clay first.
+[12:55] Don't bother with other tools until you truly master Clay. And in my opinion, you only get so competent at Clay when you pass their certifications, which you can
+[13:03] do inside of something known as Clay University, which I'm sure you should be aware of.
+[13:07] If not, I'll just drop a link to the certifications inside of Clay University down underneath the video.
+[13:12] Tip number five is pretty straightforward. We established that you should learn Clay first.
+[13:16] Let me now tell you what to not bother learning, which is equally as important.
+[13:21] First of all, don't bother learning Open Claw, Hermes Agent, or any other random AI wrapper that contains claw
+[13:30] or bots as a part of its name. Why? Because it's an overkill.
+[13:34] The only people hyping up such tools from my experience are people that run school communities where they hype off every new feature release and
+[13:42] then create a really click-baity title like, "Hey, this tool just changed the world forever." And then they ask you to join their school community for $9.99 every
+[13:51] single month. But, if I'm totally honest with you, we'll talk about the kind of AI wrapper that are worth learning later down the line.
+[13:57] But, objectively speaking, Hermit's agents and open claw are not going to be taken seriously by companies.
+[14:03] No person in their right mind is going to allow you to implement a GTM system using these tools.
+[14:08] And more than that, any video that teaches you how to create an Obsidian second brain, no offense, in my opinion, is just designed for people to binge
+[14:17] watch and procrastinate through, and I don't really see a net benefit from that for any GTM engineers that are either aspiring or trying to upskill.
+[14:25] And this brings me nicely to recommendation number six. And that recommendation is to spend a good couple of hours, at least, to polish off your LinkedIn profile.
+[14:34] For context, by the time that this video goes live, I would have finally released an over 2-hour free LinkedIn course.
+[14:41] Just go check it out in your own time. It will be on YouTube. I'll make sure to put it in the free resources section.
+[14:46] And having spoken to Naomi Jackwiman, the number one GTM engineer recruiter in the whole world who places over 100 GTM engineers
+[14:54] in the last 2 years alone, she told me that just by looking at a LinkedIn profile of a person, she can tell if this person is going to get through the first round of
+[15:03] interviews or not. By the way, if you want to see the behind the scenes of the 1-hour expert call that we had with Naomi as a part of my Unlock GTM Engineering
+[15:11] community, I'll make sure to drop it alongside all of the free resources as long as you pinky promise to join the waitlist for our program on how to
+[15:20] to a GTM engineer. Again, the details for that will be down below, but essentially we're going to handpick five, maybe 10 people, and for each person we're
+[15:28] going to optimize their LinkedIn profile. We'll help apply for jobs. We'll help them to improve their CV and their resume, and we will use our connections in the
+[15:36] clay agency space in order to hopefully secure them a placement. So, if you want to sign up for that program, all of the details will be down below.
+[15:43] Joining the wait list completely free. Of course, part of that will be completely free as well.
+[15:47] And although the cohort will be a part of a pay package, again, there will be more information to follow.
+[15:52] Make sure to join the wait list in the meantime down below. And that's recommendation number six.
+[15:56] Go and watch that course on how to grow on LinkedIn. Adapt your headline, your profile picture, your bio, your work experience.
+[16:02] And even if you have no work experience, there are a bunch of examples of how you can make up for that by branding yourself correctly on LinkedIn.
+[16:09] Now, onto recommendation number seven. By now, I expect you to have read some of those B2B sales books, joined various GTM
+[16:18] chat. And yes, you could go and learn a bunch of random tools for no reason, with no application, and no real use case.
+[16:26] But in my opinion, you should just get one guinea pig client or one random kind of GTM gig, so that you can put some
+[16:34] of that theory that you learned into practice. Again, for context, I run a community myself, and just a quick disclaimer, what I'm about to recommend goes
+[16:43] against the policy of a lot of the communities that are out there. It is something that I would personally do if I was an aspiring GTM engineer, and if I wanted
+[16:52] to land my first gig. However, please be a bit careful if you do choose to do this.
+[16:56] And essentially, my recommendation is for you to join various free communities and just offer your support completely for free to fellow members of that community.
+[17:05] So, whenever someone drops a question inside of a WhatsApp group, you can say, "Hey, direct message me, and I'll help you out." Or something of that sort.
+[17:12] And that way, you can build the reps of going from a problem to a solution every time.
+[17:17] and basically whenever someone has an inefficiency, you're the person that they can message and then you can help them out.
+[17:22] Of course, for that, you would need to do your own research. A lot of the time, any questions that are asked inside of my WhatsApp group for my community, for example, those
+[17:30] questions have been asked and answered a hundred times inside of Clay's Slack community.
+[17:35] So, you can literally join Clay's Slack community completely for free, go into their questions or feedback channels, literally type in the keyword, for example,
+[17:44] how to connect Clay to the smart lead, which is a common question that I get inside of my community, and then you could just basically whenever someone messages you with that concern, you go into the Clay's Slack community, look
+[17:52] for the same thing, and then just reply to the person. And that's how a lot of the time, by depositing some goodwill, by helping people out, that's typically how you can land that first freelance
+[18:01] client. And again, there are a lot of opportunities across various communities, and worst comes to worst, you can literally just go and pull a random list of
+[18:09] founders that are based out of the US, for example, in companies of one to ten employees, and just literally say something like, "Hey, I
+[18:17] bet clay.com is top of mind for your sales team, yet you don't know how to use it.
+[18:22] If I could speak to a couple of people on your sales team and spot some of the inefficiency and manual tasks that you're currently doing that a tool like Clay can automate for you, would
+[18:30] you take me up on that? Would that be useful? Will you give me a shot? I'll do it completely for free just in return for you giving me a nice review." And that's all it takes, just one
+[18:38] foot in the door, which enables you to basically put that theory into practice.
+[18:43] And no, you don't need to pay $5,000 for Clay Book Camp or $2,000 for GTM Engineer School or even $50 for
+[18:52] Unlock GTME, which is my community. And by the way, as a quick tangent, we literally give you like over 15 different courses for $50 a
+[19:00] month, and you can literally just study all of these courses in one go in one month, and then just cancel your subscription, and it will still work out 30 times cheaper than
+[19:09] any other alternative on the market. And that still baffles me that some people still sign up for the more expensive programs when you've literally got this community that we've got now with over
+[19:17] like 300 400 testimonials. Anyways, that's another rant that I can go down, but don't go for these high ticket investments as their
+[19:26] sales guys will tell you. You don't need other programs. Honestly, like I've seen so many people go through these programs.
+[19:31] They still buy my bloody courses and they're still in the same position after that.
+[19:35] And I'm not having a go. I'm sure there are a lot of stories behind other programs, but if I paid $2,000 for program on how to become a GTM engineer and if I didn't become a GTM engineer
+[19:44] by the end of it, clearly it doesn't work, right? So, that's that. Go get one guinea pig client.
+[19:49] Go hit up those community charts and offer your people that are struggling.
+[19:52] And on the back of that, just ask for a review which again will give you some sort of testimonial and some reassurance that you're going in the right direction.
+[20:00] Okay, guys, my recommendation number eight for you is to create a GTM swipe file with some GTM
+[20:09] frameworks inside. Now, let's zoom out for a second.
+[20:12] I'm sure you're familiar with Dan Kennedy, one of the OGs behind direct response copywriting.
+[20:20] And he famously said that any great copywriter needs to have a swipe file with copywriting examples that they can use as
+[20:28] inspiration in their day-to-day work. I think we can draw parallel between that and GTM as well.
+[20:34] And in my opinion, every single person that is in one way or another involved in B2B sales or go-to-market or especially GTM
+[20:43] engineering, every single person needs to have a centralized swipe file with all the GTM frameworks inside.
+[20:49] Now, I understand that this may sound a bit broad and generic, but let me give you some examples of framework that I still store on my side.
+[20:56] For example, there is the SPICED framework by Winning by Design, which is the sales coaching company that I referred to at the start of this video.
+[21:05] The SPICED framework stands for the six components that you need to uncover in order to uncover the pain points of the prospect.
+[21:11] So, S stands for situational questions, P stands for pain-based questions, I stands for impact-based.
+[21:18] Then this C E component stands for identifying the critical events, and the D stands for the decision criteria.
+[21:24] And essentially, this is just one framework called the Despised Framework for uncovering the pain points of prospects, which I learned a very long time ago in order
+[21:32] to pitch prospects on sales calls. And there are a lot of different frameworks.
+[21:37] For example, I have a closer sales script right now that I use internally in my agency when selling prospects.
+[21:43] So, it basically consists of the closer acronym, which is verifying why the prospect turns up to the call, laying out the agenda, overviewing the pain points, selling
+[21:51] the dream aka our services, empathizing with the prospect's objections, and then reinforcing the next steps.
+[21:57] And there are a lot of different acronyms, and there are a lot of different frameworks that you can chase after.
+[22:01] For example, I have this framework for building lead lists, which is like the only ways that you need to know in order to build the perfect lead list.
+[22:08] Or the 10-step go-to-market that I learned from a chief revenue officer friend called Alex Kudelka, who used to work at big companies like Sapia and
+[22:17] new-scaled software companies from zero up to 10-20 million ARR before.
+[22:22] All of these frameworks act as mental shortcuts. So, whenever you get to work on a real GTM use case with a real client, or whenever you
+[22:30] do land that job of your dreams, you don't just have to start from scratch.
+[22:34] You have a framework that you can rely on. So, for example now, if a friend of mine asks me for how to pitch their services to prospects, I can literally just dig
+[22:43] up a framework, give them the script, and all they need to do is probably use AI to adapt it to their business, products, and services.
+[22:50] By the way, huge shout-out for this framework's piece of this video goes to Penn Frank, the founder over at Stack Optimize.
+[22:58] You may not know this, but he went, I believe, to school or to university with my brother, and hence I knew Penn a long time before we eventually met
+[23:06] in this Clay GTM ecosystem. And I remember when I landed my first head of sales role at a startup in London, I had the worst imposter syndrome
+[23:15] ever. And my brother organized a call with Penn, and Penn at the time was a head of sales in a laundry SaaS company in London, and he gave me this idea
+[23:24] of having like a sales playbook, which is this swipe file idea that I'm now sharing with you.
+[23:28] So, no wonder that Penn came quite a long way. Now, his agency is doing like 3 million in annual recurring revenue.
+[23:34] And I think this is just testament to how far you can come if you do have this sense of structure and the frameworks, the swipe files, and if you have the right kind
+[23:43] of work ethic where you basically centralize all these ideas and you bookmark them for later reference in your career as well.
+[23:50] Moving into recommendation number nine, you should learn either of Claude Code or Cursor or Codec.
+[23:56] Let me just make something clear. All of these are AI wrappers. All these platforms basically are is your ability to prompt and for
+[24:05] these AI platforms like Cursor, Codec, or Claude Code to perform actions on the computer for you, logging into the various platforms, connecting
+[24:14] the various platforms, creating automations, doing actually anything on your behalf that you would have done manually otherwise.
+[24:19] So, you don't need to learn Cursor and Codec and Claude Code.
+[24:24] It's just one of the three. Given that I've already recorded a free Claude Code course, I would recommend probably starting with that.
+[24:30] Although, I am low-key quite tempted to record a Codec course for go-to-market engineering and a Cursor course for go-to-market engineering because, if I'm totally honest with
+[24:38] you guys, all these platforms work exactly the same way. The installation process is practically the same, and if you can use one of these platforms, you can switch to another one overnight,
+[24:47] and you would still know how to use it. Now, tip number 10, after you learned Clay and after you learned Claude Code, Cursor, or Codec,
+[24:56] only then, in my opinion, do you need to learn skills and tools that are complementary to clay.
+[25:03] So, what I mean by that, LinkedIn automation tools like A reach, for example, or email automation platforms like smart lead, for example.
+[25:09] And for that, if I were you, yes, you can start with email automation tools and LinkedIn automation tools.
+[25:15] I've recorded a bunch of free tutorials for those. I'll make sure to add them to the freebies down below.
+[25:19] But, my first recommendation to you to watch a video that I've done on every single way to build a lead list.
+[25:25] Because it teaches you over 20 different web scraping techniques. And again, by the way, this is not me trying to self-promote here.
+[25:32] Trust me, I don't really care about the number of views that I get on a random YouTube video that I recorded a year ago.
+[25:37] But, I genuinely think that if you watch that video, and if you're a sales rep, or you're someone that doesn't even know what the hell web scraping is, you'll teach you every single
+[25:46] way that you can possibly scrape the internet for leads. Be it scraping LinkedIn, Twitter, Glassdoor, indeed, or any random job board, for example.
+[25:54] And on top of that, spoiler alert, I don't know if this video already came out, or it's about to come out, but I am releasing a free 5-hour cold email
+[26:03] copywriting course, which will be completely for free on YouTube. So, just I'm sure you will see it on your YouTube feed.
+[26:08] Alternatively, if you're part of my newsletter, I'll make sure to send it out to everyone whenever that's live.
+[26:13] Quite a big release. I've literally spent like an entire two, maybe three days filming it, and a week before that like senior and preparing it.
+[26:19] So, I think it'll be a really killer course. And by the way, if you can't be bothered to pay money for using sales tool subscriptions, there is this website called Temp
+[26:28] Mail, which gives you a temporary email inbox. So, you can basically sign up for any software using the email address provided at the top, and it will then send to
+[26:36] you the email verification code and stuff over here into the inbox.
+[26:40] And that way, you can basically have a disposable email address that you use to sign up for softwares and to redeem the free trials.
+[26:46] Again, I'm not sure about the morality or the ethics behind that, or the legality.
+[26:51] But, in my case, I heard some people reference this tool, so apparently that's something that some people do.
+[26:56] So, maybe you may want to try it. Obviously, as a responsible adult myself, I probably would not recommend it, but if you try it out, let me know.
+[27:04] Okay, guys. Now, recommendation number 11. Do not try to use AI to build clay tables, N8N flows,
+[27:13] make scenarios, or anything of that sort until you truly master the tool on a manual level.
+[27:18] What I mean by that, I probably already mentioned it throughout this video multiple times.
+[27:23] You need to understand how to build an N8N flow if that's something that you want to learn node by node.
+[27:27] And if instead you just brainlessly pipe up the AI prompt into Go or whatever and it builds you the JSON that you can then import into the N8N flow,
+[27:36] it's not really that useful for you in my opinion because if there is any bug that occurs, you would not be able to fix it because you don't understand the principles of
+[27:45] building stuff from scratch. So, I recommend master the tool inside of the UI first where like you click button by button and only then go into this generic autonomous
+[27:54] world of just trying to prompt and to get the instant result inside of the relevant N8N or clay platform.
+[28:00] I hope this is clear. Basically, what I'm trying to say is go learning the button by button inside of a platform before trying to basically prompt your way through using
+[28:09] that platform through code code or cursor or codex or something of that sort.
+[28:13] Now, tip number 12. In my opinion, one of the biggest confidence builders for anyone that I have seen and I've trained over 1,100 people
+[28:22] by now how to use all these funky tools. One of the biggest confidence boost that I have seen is people getting their certifications.
+[28:29] So, if I were you, head over to Clay University and head over to their certification section.
+[28:34] I'll make sure to drop it in the free resources down below. In my humble opinion, if you cannot pass Clay's certifications, then you're not ready to get
+[28:43] any sort of real GTM related role that involves Clay as a part of the job description because the certifications are designed for beginners.
+[28:51] Then if you can't pass that, chances are you're not job ready. Again, I've recorded a video on how you can get certified with clay.
+[28:57] That video by now has helped over 20 people to be certified by clay.
+[29:01] And again, you can just read the comment section under that video. It's popping up on your screen now of what it looks like and I'll make sure to drop it into the free resources as well.
+[29:09] And recommendation number 13 is pretty simple. Yes, you will hear stories about a massage therapist turning into a GTM engineer
+[29:17] that earns $90,000 a year. That's a podcast I have recorded with someone that went through my unlock clay program called Firmin and the Jar.
+[29:25] Again, I'll pop up the video here. I'll put it in the free resources down below in case if you want to check that out.
+[29:30] Yes, you will hear about rare cases of students like Jorge Macias who landed his first client inside of my program for example again and
+[29:38] now he has a bunch of clients that he manages as a part of his own agency.
+[29:42] However, these are all outliers. This is one in a hundred students.
+[29:46] Most people realistically take three to six months to learn the tools, become actually employable, or get some sort
+[29:55] of foot in the door gig, or lands the right kind of opportunity. So, don't put yourself into financial or emotional distress, but expectations are
+[30:03] everything here. You probably would not become an actual GTM engineer by just doing a couple of courses and building some lead lists.
+[30:11] But if you go through the steps that I talked about in the previous 12 recommendations, I think you will be way better than 99.9% of other people that are applying for
+[30:19] the exact same roles. And again, I'm not trying to necessarily sell you anything with this.
+[30:24] I'm generally trying to share some wisdom so I can deposit some goodwill so you subscribe to this channel, right?
+[30:29] Nothing else apart from that. This brings me nicely into tip number 14 which I want to talk about, and that is realistically that 90% of people watching this
+[30:38] video are not ready to become a GTM engineer. I know I briefly just mentioned that and I can tell if you're ready to be a GTM engineer by your answers to
+[30:46] the following four questions. First of all, do you have any sort of proof that anything GTM related, any GTM system, or
+[30:55] campaign, or anything of that sort that you built in the past has worked out and gotten actual result for someone?
+[31:01] If you're like most aspiring GTM engineers, you may have built a couple of lead lists, you may have launched a couple of campaigns, but getting three positive replies is not going to
+[31:09] cut it. When you're competing against guys that want to land like a $50,000 a year GTM engineer gig, at least.
+[31:16] Secondly, related to that, do you have any testimonials, case studies, or any sort of references for your past work?
+[31:22] Again, a disqualification question. Thirdly, can you explain the difference between a sales led and a product led sales motion?
+[31:29] Will you be able to tell the difference if I showed you a couple of websites? If not, again, go back, read some of the books.
+[31:35] And I don't mean it in an offensive way. I understand how this may come across.
+[31:39] A guy in a dark room with a random microphone recording himself on a random Saturday afternoon and ranting about this.
+[31:46] But I have good intentions behind this. And then fourthly, if I asked you to explain what MEDDIC is or what sales lead qualification frameworks you
+[31:54] know, would you be able to think of anything before you resort to Google or ChatGPT to research that?
+[32:00] If not, you're not objectively ready to be a GTM engineer. And by the way, there is nothing wrong with that.
+[32:05] For context, the reason I'm recording this on a Saturday is because I had an injury about six, seven months ago playing football, aka soccer for those of you
+[32:14] that are American watching this. And the analogy that I want to make here is after six or seven months of no football whatsoever, I'm not suddenly going
+[32:22] to go onto the pitch and run for 90 minutes. Instead, I'm going to go on a treadmill for three minutes runs, six minutes runs, and you know, progress my way into coming
+[32:30] back from injury fully. Same with this kind of GTM engineering knowledge.
+[32:34] You have to just compound it over time, and expectations everything, as I mentioned earlier on.
+[32:39] So, if you struggle to answer any of these questions, these are just common sense questions.
+[32:43] Go and research your answers to those, and I think that will uncover a lot of things.
+[32:46] And hopefully, this pushes you towards a rabbit hole of continuous learning.
+[32:50] Now, recommendation number 15 is just a personal observation, again, nothing more than that.
+[32:55] But, from what I've seen, there are three pathways that you can take in GTM engineering.
+[32:59] And you need to be consciously deciding that pathway for yourself. So, typically, the first option that you have is to become a freelancer or agency owner, whereby
+[33:07] you basically provide some sort of GTM services. It's anything ranging from running outbound campaigns to enriching CRMs to something of that sort.
+[33:16] And that's specifically good for people that have an entrepreneurial mindset, people with some cash flow as well, because obviously, you need a bit of runway.
+[33:24] For that, you may want to watch my video on the top 10 projects that you can try in order to land your first $2,500 client.
+[33:31] Again, I'll put that in the resources down below underneath the video. And that's just the first path of you going and starting your own business, essentially, implementing all of this funky GTM
+[33:40] stuff. The second option, in my opinion, is the best in the long run, and that is to work for an agency.
+[33:46] That's the fastest way for you to marinate yourself in this GTM world, to be a part of a fast-paced environment.
+[33:52] You will have a lot of clients to practice on as your guinea pigs.
+[33:55] And more than that, you'll be on a salary whilst working as a part of an agency.
+[33:59] For that, you can go to clay.com/ experts, and you will see every expert agency on there.
+[34:05] So, for example, my agency, B2B Boosted, which will soon be rebranded to Unlock GTM E, by the way, so stay tuned for that announcement.
+[34:12] Every agency is there. And if you call DM every single agency founder, I bet you someone would want you to just build them a free lead list, which is your foot
+[34:20] in the door before you eventually then can land some sort of gig. And by the way, the progression in agencies that I've noticed for anyone that ended up becoming a GTM engineer, the
+[34:29] progression typically is you start off by getting some really crappy job as an inbox manager or as a virtual assistant and gradually as you show up every day
+[34:37] with great work ethic, enthusiasm, and you upskill yourself, you get moved from virtual assistant work and inbox management all the way through to some
+[34:46] basic lead list building for example. Then eventually they start trusting you with a bit of copywriting and a bit of client facing role assuming that you are someone that
+[34:54] can be trusted in front of clients and that's typically the progression in agency setting, especially if you're just getting started with very little B2B sales experience or very little GTM experience
+[35:03] in the past. And then thirdly, this pathway, in my opinion, is just for people with over 1 and 1/2 years of B2B sales experience working
+[35:12] as an account executive, SDR, or something of that sort in the past.
+[35:16] And that third pathway is to become a in-house GTM engineer at an actual startup, scale up, or corporate firm.
+[35:24] Just to give you an example of each pathway, by the way, if we're talking about agencies, let's look at Jorge Macias as an example.
+[35:30] He runs his own agency. I'll make sure to drop his LinkedIn profile so you can go and connect with him and study his LinkedIn profile as well.
+[35:36] Then on the side of people that work at a GTM agency who started off as inbox managers, there is Saad Mauzri for example, who
+[35:45] I had a great conversation with in the past and he started off in The Deal Lab as an inbox manager and now he's a full-time GTM engineer.
+[35:52] And then thirdly, on the SaaS GTM engineer side, there is Kayden Anderson who worked alongside me in my agency and now he got a very nice opportunity to
+[36:00] work over at Apollo.io. And again, in my opinion, for you to be a GTM engineer at a software company or at a startup, scale up, or in as
+[36:09] a part of an in-house team other than an agency, in my opinion, the only way to do that is if you have existing sales experience and you're fairly technical and you've worked in an agency role
+[36:17] as well as in a sales role before. As I mentioned already, I recorded a conversation with Armin who is a GTM engineer over at The Coal, which is one of the leading GTM agencies
+[36:26] in the whole world. I'm going to be recording a conversation with Caden Anderson very soon as well, who is the GTM engineer over at Apollo.
+[36:32] So, stay tuned. I'll make sure to share those on the YouTube channel as soon as possible.
+[36:37] Now, recommendation number 16 is going to save you a bit of money leads down the line, and that is the fact that you don't need to pay for every single sales tool.
+[36:44] Simply put, just get the clients, your guinea pig, or whoever it is to pay for the sales tools instead.
+[36:50] So, the way that I personally did it for my first couple of gigs a couple of years ago was that I went to companies and I said, "Hey, if you pay for the tool, I'll build using this tool." And
+[36:59] all I asked for in return is a nice review. And essentially, it works as a barter agreement.
+[37:03] They pay for the software, you learn on the job, you build them clay tables, and it's basically as simple as that.
+[37:08] Spoiler alert, by the way, inside of our Unlock GTM Engineering community, we have various software tools that are provided below market rate.
+[37:16] For example, we have this email infrastructure that is completely white-labeled under our Unlock GTM Engineering branding, as you can see.
+[37:23] And here, you can buy mailboxes for as low as $13. And all of these domains, you could buy with premium email deliverability built in, enterprise-level instant
+[37:32] Slack customer support. And that's not to mention that we also offer various other perks like LinkedIn automation tools alongside LinkedIn lead databases
+[37:41] that you can get for as low as $24 a month. So again, inside of our community that are on code Unlock GTME, we have so many perks that a lot of people are not even aware of.
+[37:49] And this is one of those hidden gems that I just thought to voice because we're basically looking to add a lot of these software tools at a fraction of the price of what you would pay if
+[37:58] you go to these tools and you try to check out using their websites otherwise.
+[38:01] Because we have a huge amount of students that basically purchase those tools and hence, these softwares can give us a huge discount.
+[38:08] Again, more details of my community down below. I don't really care if you join or if you don't join.
+[38:12] I honestly think that most GTM teams that use Clay need to be a part of my community because there is an abundance of courses on absolutely everything, and you can just stay on top of
+[38:20] all the tools, all the tech. And in fact, a lot of VPs of sales and heads of marketing and stuff buy my courses just so they can message me once a month being like, "Tim, what's
+[38:28] new in the space?" And then I send them a couple of videos to watch. And by the way, hopefully I don't come across as a know-it-all because there are a lot of things that I'm still working on now, but I
+[38:37] think this road map of becoming a GTM engineer, I've seen it unfold so many times that I feel fairly qualified to give this specific advice.
+[38:45] Now, to close off this video, I want to talk about recommendation number 17.
+[38:50] And this one is pretty simple. Just literally give it 1 year. When I quit my sales job literally 3 years ago, I had enough money for 45 days.
+[38:58] I remember I quit about mid-July and by September, I would have run out of money.
+[39:02] It was tricky to cover rent after those initial first weeks of running my agency business at the time, B2B Boosted.
+[39:08] Eventually, I had to move in with my girlfriend into a little 18 square meter studio which had barely any daylight, meaning that I had to work out of
+[39:16] some random hotel reception with a really wonky Wi-Fi where I basically learned clay completely from scratch.
+[39:23] I must have looked like an absolute imbecile in a hotel just typing away, watching all of these videos from like Eric Nowoslawski and various other dudes.
+[39:30] And yeah, one was literally suffering. It was just learning. I wasn't really monetizing much.
+[39:35] I was barely making enough to cover, you know, the bills. And again, I don't want to talk about that too much because I know you're not my therapist, but I do think the first year is
+[39:43] tricky. I've not really spoken to too many people that broke into the GTM engineering space who didn't have to sacrifice something.
+[39:50] Like I spoke to Firmin, who I mentioned multiple times already, who is now a really well-paid GTM engineer, who told me that he spent his last $400 on a
+[39:58] clay subscription. I think he was transitioning from being a masseuse to being a sales rep.
+[40:02] And yes, I totally understand that a lot of the time you will automatically apply for jobs, you will DM people, and you wouldn't hear back.
+[40:08] You'd be frustrated, but I do think it's a part of the process. It's a part of that learning process.
+[40:12] And eventually, there will be this opening. And it's the same as if you're a striker in a football game, you know that you will have this one opportunity when you will have an open goal.
+[40:21] And the question is, will you score or will you miss? And that's the kind of thoughts that I want to end this video on.
+[40:26] Literally give it 1 year. And if that means that you need to go for barter agreements whereby you offer your services free in return for sales tools, so be it.
+[40:33] But at the very least directionally you'll be going in the right direction. Okay guys, I will leave you with that.
+[40:38] I know I ranted for quite a long time. I know I would have said some things that may have come across contrary to the kind of recommendations that you would have heard somewhere
+[40:47] else. But honestly, I did with the best intentions in mind. So, I hope this will give you a more clear road map of how to become a GTM engineer or how to break
+[40:56] into the GTM engineering space. In the meantime, if there is any questions that you have for me, drop them down in the comment section down below.
+[41:02] Or alternatively, feel free to message me on LinkedIn or email me on tim@b2b-boosted.com.
+[41:09] Now, if you liked this video, you would absolutely love my 6-hour free play course that I've recorded very recently.
+[41:17] So, go check it out. It's the video popping up on the screen. Anyways, please double check that you're subscribed to the channel.
+[41:22] Make sure to like this video if you enjoyed it. Press that hype button down below that apparently exists.
+[41:27] Comment any questions down below, and I'll see you in the next video.

@@ -1,0 +1,873 @@
+[
+ {
+  "id": "type-grotesk-neutral",
+  "group": "design",
+  "family": "Type pairing",
+  "name": "Heavy grotesque with neutral sans",
+  "oneLine": "A bold sans with some character for the headline and a quiet sans for everything else, the common look of software companies today.",
+  "recognize": {
+   "color": "Kept neutral here on purpose: near black #161616 on off-white #F4F3F0, and the reverse for covers. Any palette in this library can replace it.",
+   "type": "Headline: Bricolage Grotesque 800, line height 1.0, letter spacing -3.5%. Text: Inter 400, line height 1.4, labels Inter 600. Headline is 3 times the text size (116 px to 38 px).",
+   "light": "Flat. No shadow, glow or texture, so the letter shapes carry the look.",
+   "shape": "Tight, dark headline block with narrow gaps between letters, set left, then wide empty space and thin rules."
+  },
+  "usedWell": "Product posts, how-to carousels and slides. It is the same family of idea as the plain bold sans on New York subway signs: clear first, personality second.",
+  "gtm": "A carousel on spotting buying signals: the title fills the top of slide one, then each slide carries one step in Inter with a thin rule above it.",
+  "effort": {
+   "score": 1,
+   "why": "Save one post and one cover as templates, then only the words change."
+  },
+  "prompt": "Minimal social post, very bold tight grotesque sans headline in near black on off-white, three short lines set left, large empty space below, three rows of small neutral sans text separated by thin black rules, small signature bottom left, flat, no images, crisp vector typography, 4:5 portrait",
+  "recipe": "Figma or Canva, page 1080 x 1350, margin 80 px. Headline Bricolage Grotesque ExtraBold 116 px, line 100%, spacing -3.5%. Text Inter Regular 38 px, line 140%. Rules 2 px #161616.",
+  "watchOut": "Two sans fonts that look almost the same. Keep the headline at weight 700 or more and at least 2.5 times the text size, or the pairing disappears.",
+  "related": [
+   "type-condensed-sans",
+   "type-mono-sans"
+  ],
+  "links": [
+   {
+    "label": "Bricolage Grotesque on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Bricolage+Grotesque"
+   },
+   {
+    "label": "Inter on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Inter"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/type-grotesk-neutral-made.jpg",
+    "kind": "made",
+    "title": "Post card, heavy grotesque with neutral sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-grotesk-neutral.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Tight heavy headline with ink-trap style notches, plain Inter rows, thin rules, left alignment."
+   },
+   {
+    "file": "images/design/type-grotesk-neutral-cover-made.jpg",
+    "kind": "made",
+    "title": "Cover, heavy grotesque with neutral sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-grotesk-neutral-cover.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The same headline font at 214 px on near black, with a small neutral text block."
+   }
+  ]
+ },
+ {
+  "id": "type-serif-sans",
+  "group": "design",
+  "family": "Type pairing",
+  "name": "High contrast serif with sans",
+  "oneLine": "A fashion magazine serif with thick stems and hairline joins, held steady by a plain sans.",
+  "recognize": {
+   "color": "Kept neutral here on purpose: near black #161616 on off-white #F4F3F0, and the reverse for covers. Any palette in this library can replace it.",
+   "type": "Headline: Bodoni Moda 600, line height 1.04, letter spacing -2%, optical size set to 28 so the thin strokes survive on a phone. Text: DM Sans 400, line height 1.45. Ratio 3.2 to 1 (122 px to 38 px).",
+   "light": "Flat. No shadow, glow or texture, so the letter shapes carry the look.",
+   "shape": "Vertical stress, sharp thick to thin jumps, ball ends on letters such as y and g. Calm, spacious page."
+  },
+  "usedWell": "Essays, opinion posts and quote cards. The best known use of this kind of letter is the Vogue masthead. It says editorial, not software.",
+  "gtm": "An article cover for a long post on why most cold emails fail: only the title in large Bodoni, one sentence in DM Sans, and the signature.",
+  "effort": {
+   "score": 1,
+   "why": "Save one post and one cover as templates, then only the words change."
+  },
+  "prompt": "Editorial magazine style title page, large elegant high contrast Didone serif headline with thick stems and hairline strokes, near black on warm white, generous empty space, small plain sans serif text rows below with thin rules, refined and quiet, no images, flat print look, 4:5 portrait",
+  "recipe": "Figma: Bodoni Moda SemiBold 122 px, line 104%, spacing -2%, optical size axis 28. Text DM Sans 38 px, line 145%. In Canva, where the axis may be missing, use Playfair Display Bold instead.",
+  "watchOut": "Hairlines vanish at small sizes or over photos. Never set this serif under about 60 px on a 1080 page, and keep it off busy images.",
+  "related": [
+   "type-soft-serif-hand",
+   "type-slab-sans"
+  ],
+  "links": [
+   {
+    "label": "Bodoni Moda on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Bodoni+Moda"
+   },
+   {
+    "label": "DM Sans on Google Fonts",
+    "url": "https://fonts.google.com/specimen/DM+Sans"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/type-serif-sans-made.jpg",
+    "kind": "made",
+    "title": "Post card, high contrast serif with sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-serif-sans.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Thick stems against thin joins in the headline, ball ends on y and g, neutral DM Sans rows."
+   },
+   {
+    "file": "images/design/type-serif-sans-cover-made.jpg",
+    "kind": "made",
+    "title": "Cover, high contrast serif with sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-serif-sans-cover.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The contrast between thick and thin strokes at 206 px, light on dark."
+   }
+  ]
+ },
+ {
+  "id": "type-slab-sans",
+  "group": "design",
+  "family": "Type pairing",
+  "name": "Heavy slab serif with sans",
+  "oneLine": "Block-ended letters from nineteenth century posters, paired with a clean modern sans.",
+  "recognize": {
+   "color": "Kept neutral here on purpose: near black #161616 on off-white #F4F3F0, and the reverse for covers. Any palette in this library can replace it.",
+   "type": "Headline: Rokkitt 800, line height 0.94, letter spacing -2%. Text: Public Sans 400, line height 1.42, labels 700. Ratio 3.5 to 1 (130 px to 37 px). For a typewriter version use Courier Prime 700.",
+   "light": "Flat. No shadow, glow or texture, so the letter shapes carry the look.",
+   "shape": "Square feet as thick as the stems, even stroke weight, wide sturdy words that stack into a block."
+  },
+  "usedWell": "Lessons, field notes and strong opinions. The IBM logo is the best known mark built on slab letters.",
+  "gtm": "A \"what I learned\" post: the lesson in Rokkitt as a stacked block, then three plain rows for what happened, what changed and what to try.",
+  "effort": {
+   "score": 1,
+   "why": "Save one post and one cover as templates, then only the words change."
+  },
+  "prompt": "Bold poster style social card, extra heavy geometric slab serif headline with square block serifs, near black on off-white, four stacked lines set left with very tight line spacing, small clean sans serif rows below divided by thin rules, sturdy and honest, flat, no images, 4:5 portrait",
+  "recipe": "Figma or Canva: Rokkitt ExtraBold 130 px, line 94%, spacing -2%. Text Public Sans 37 px, line 142%. Word gaps in Rokkitt are wide, so tighten word spacing to about -8% if the tool allows.",
+  "watchOut": "Turns into a western poster with brown paper, stars or borders. Keep the page plain and modern.",
+  "related": [
+   "type-serif-sans",
+   "type-mono-sans"
+  ],
+  "links": [
+   {
+    "label": "Rokkitt on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Rokkitt"
+   },
+   {
+    "label": "Public Sans on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Public+Sans"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/type-slab-sans-made.jpg",
+    "kind": "made",
+    "title": "Post card, heavy slab serif with sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-slab-sans.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Square block serifs on every letter, even heavy strokes, tight stacked lines over plain sans rows."
+   },
+   {
+    "file": "images/design/type-slab-sans-cover-made.jpg",
+    "kind": "made",
+    "title": "Cover, heavy slab serif with sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-slab-sans-cover.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Block serifs filling the width at 256 px."
+   }
+  ]
+ },
+ {
+  "id": "type-condensed-sans",
+  "group": "design",
+  "family": "Type pairing",
+  "name": "Condensed heavy capitals with sans",
+  "oneLine": "Tall, narrow, very heavy capitals that shout, with a friendly narrow sans for the details.",
+  "recognize": {
+   "color": "Kept neutral here on purpose: near black #161616 on off-white #F4F3F0, and the reverse for covers. Any palette in this library can replace it.",
+   "type": "Headline: Anton 400 (it has one weight, already heavy), all capitals, line height 1.08. Text: Barlow 500, line height 1.35, labels 700. Ratio 3.7 to 1 (146 px to 40 px).",
+   "light": "Flat. No shadow, glow or texture, so the letter shapes carry the look.",
+   "shape": "Tall letters with small gaps, stacked into a dense wall of type that takes half the page."
+  },
+  "usedWell": "Video covers, hooks and one-line claims read on a small screen. It is the same shape of letter as Impact, the classic internet meme font, but better drawn.",
+  "gtm": "A video cover: \"FIND THE BUYING SIGNAL\" fills the frame, your cut-out photo sits low right, and the caption font in the video matches.",
+  "effort": {
+   "score": 1,
+   "why": "Save one post and one cover as templates, then only the words change."
+  },
+  "prompt": "High impact video cover, huge condensed ultra bold sans serif capitals stacked in three lines filling the frame, off-white letters on near black background, tight line spacing, one short line of small clean sans text at the bottom left, signature bottom right, flat, no effects, 4:5 portrait",
+  "recipe": "Canva or CapCut: Anton 146 px for posts, 262 px for covers, capitals, line 108%. Text Barlow Medium 40 px. Break lines by meaning and keep three to five lines.",
+  "watchOut": "Too many words. Past about ten words it becomes a grey wall, and lower case text set in Anton is hard to read.",
+  "related": [
+   "type-grotesk-neutral",
+   "type-slab-sans"
+  ],
+  "links": [
+   {
+    "label": "Anton on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Anton"
+   },
+   {
+    "label": "Barlow on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Barlow"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/type-condensed-sans-made.jpg",
+    "kind": "made",
+    "title": "Post card, condensed heavy capitals with sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-condensed-sans.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Tall narrow capitals stacked in four lines, with Barlow rows under thin rules."
+   },
+   {
+    "file": "images/design/type-condensed-sans-cover-made.jpg",
+    "kind": "made",
+    "title": "Cover, condensed heavy capitals with sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-condensed-sans-cover.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Three stacked capital lines at 262 px, readable at thumbnail size."
+   }
+  ]
+ },
+ {
+  "id": "type-mono-sans",
+  "group": "design",
+  "family": "Type pairing",
+  "name": "Monospace with sans",
+  "oneLine": "Code-style letters of equal width for the headline and labels, with a matching sans for reading.",
+  "recognize": {
+   "color": "Kept neutral here on purpose: near black #161616 on off-white #F4F3F0, and the reverse for covers. Any palette in this library can replace it.",
+   "type": "Headline: IBM Plex Mono 600, line height 1.14, letter spacing -4.5%. Labels: Plex Mono 600. Text: IBM Plex Sans 400, line height 1.42. Ratio 2.3 to 1 (88 px to 38 px), smaller than other pairs because mono runs wide.",
+   "light": "Flat. No shadow, glow or texture, so the letter shapes carry the look.",
+   "shape": "Every letter takes the same width, so words look evenly spaced and columns line up on a grid."
+  },
+  "usedWell": "Automation builds, workflows, prompts and data posts. IBM uses the Plex family as its own typeface.",
+  "gtm": "A build post: \"Find the buying signal\" as the headline, then the real steps of the automation as mono labels with plain sentences beside them.",
+  "effort": {
+   "score": 1,
+   "why": "Save one post and one cover as templates, then only the words change."
+  },
+  "prompt": "Technical social card, semibold monospace headline in near black on off-white, evenly spaced letters aligned to a grid, three rows with monospace labels on the left and clean sans serif text on the right, thin black rules, flat, precise, engineering notebook feel, no images, 4:5 portrait",
+  "recipe": "Figma or Canva: IBM Plex Mono SemiBold 88 px, line 114%, spacing -4.5%. Labels Plex Mono 34 px. Text IBM Plex Sans 38 px. Align everything to one left edge and one second column at 220 px.",
+  "watchOut": "Long paragraphs in mono are tiring, and fake code or green hacker text looks like costume. Use mono for titles and labels only.",
+  "related": [
+   "type-grotesk-neutral",
+   "type-slab-sans"
+  ],
+  "links": [
+   {
+    "label": "IBM Plex Mono on Google Fonts",
+    "url": "https://fonts.google.com/specimen/IBM+Plex+Mono"
+   },
+   {
+    "label": "IBM Plex Sans on Google Fonts",
+    "url": "https://fonts.google.com/specimen/IBM+Plex+Sans"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/type-mono-sans-made.jpg",
+    "kind": "made",
+    "title": "Post card, monospace with sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-mono-sans.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Equal width letters in the headline and labels, slab feet on i and r, Plex Sans sentences in a second column."
+   },
+   {
+    "file": "images/design/type-mono-sans-cover-made.jpg",
+    "kind": "made",
+    "title": "Cover, monospace with sans",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-mono-sans-cover.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Equal letter widths visible at 176 px, light on dark."
+   }
+  ]
+ },
+ {
+  "id": "type-soft-serif-hand",
+  "group": "design",
+  "family": "Type pairing",
+  "name": "Soft serif with handwriting accent",
+  "oneLine": "A rounded, warm old-style serif with a small touch of pen: one underline, the labels and the signature.",
+  "recognize": {
+   "color": "Kept neutral here on purpose: near black #161616 on off-white #F4F3F0, and the reverse for covers. Any palette in this library can replace it.",
+   "type": "Headline: Fraunces 600 with softness 100, line height 1.03, letter spacing -2.5%. Accent: Caveat 700 at 58 px. Text: Figtree 400, line height 1.42. Ratio 2.9 to 1 (112 px to 38 px).",
+   "light": "Flat. No shadow, glow or texture, so the letter shapes carry the look.",
+   "shape": "Rounded serif ends and swelling curves, broken by one loose pen stroke under the key word."
+  },
+  "usedWell": "Personal stories, newsletters and lessons where you want to sound like a person. Warm serifs of this kind, such as Windsor in Woody Allen film titles, have long carried a human tone.",
+  "gtm": "A story post about your first outreach test: title in Fraunces with one word underlined by hand, your name signed in Caveat.",
+  "effort": {
+   "score": 1,
+   "why": "Save one post and one cover as templates, then only the words change."
+  },
+  "prompt": "Warm personal newsletter style card, soft rounded semibold old style serif headline in near black on off-white, one word underlined with a loose hand drawn pen stroke, handwritten labels beside small friendly sans serif text, thin rules, handwritten signature, flat, calm, no images, 4:5 portrait",
+  "recipe": "Figma: Fraunces SemiBold 112 px, SOFT axis 100, line 103%. Labels and signature Caveat Bold 54 to 58 px. Text Figtree 38 px. Draw the underline with the pencil tool, 6 px, round ends.",
+  "watchOut": "Too much handwriting. One underline plus short labels is enough. Whole sentences in Caveat look like a greeting card.",
+  "related": [
+   "type-serif-sans",
+   "type-grotesk-neutral"
+  ],
+  "links": [
+   {
+    "label": "Fraunces on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Fraunces"
+   },
+   {
+    "label": "Caveat on Google Fonts",
+    "url": "https://fonts.google.com/specimen/Caveat"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/type-soft-serif-hand-made.jpg",
+    "kind": "made",
+    "title": "Post card, soft serif with handwriting accent",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-soft-serif-hand.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Soft serif headline, hand drawn line under \"before\", Caveat labels and signature."
+   },
+   {
+    "file": "images/design/type-soft-serif-hand-cover-made.jpg",
+    "kind": "made",
+    "title": "Cover, soft serif with handwriting accent",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/type-soft-serif-hand-cover.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Soft serif at 196 px on near black, with the pen underline and signed name."
+   }
+  ]
+ },
+ {
+  "id": "palette-black-white-signal",
+  "group": "design",
+  "family": "Color palette",
+  "name": "Black, white and one signal color",
+  "oneLine": "Pure contrast with a single hot orange-red that only marks what matters.",
+  "palette": [
+   {
+    "role": "background",
+    "hex": "#FFFFFF"
+   },
+   {
+    "role": "text",
+    "hex": "#0A0A0A"
+   },
+   {
+    "role": "accent",
+    "hex": "#FF3D00"
+   },
+   {
+    "role": "second",
+    "hex": "#8A8A8A"
+   },
+   {
+    "role": "surface",
+    "hex": "#EFEFEF"
+   }
+  ],
+  "recognize": {
+   "color": "background #FFFFFF, text #0A0A0A, accent #FF3D00, second #8A8A8A, surface #EFEFEF. Text on background is 19.8 to 1, black on the accent 5.6 to 1. The accent on white is 3.5 to 1, so use it for blocks and big type only.",
+   "type": "Heavy sans, near black.",
+   "light": "Flat, bright, no tints beyond two greys.",
+   "shape": "Large white areas with one hot block."
+  },
+  "usedWell": "News, data and opinion. The Economist works this way, with black text, white page and one red block.",
+  "gtm": "A chart post where every bar is grey except the week you are talking about.",
+  "effort": {
+   "score": 1,
+   "why": "Save the five values once as brand colors. After that every post takes minutes."
+  },
+  "prompt": "Clean white social card, near black bold sans headline, one phrase inside a solid hot orange-red block, light grey panels with short text, everything else black, white and grey, flat vector design, strong contrast, generous white space, 4:5 portrait",
+  "recipe": "Canva or Figma: save the five hex values as brand colors. Page #FFFFFF, all reading text #0A0A0A, panels #EFEFEF, quiet bars and icons #8A8A8A. Use #FF3D00 on one thing per page. The example uses Hanken Grotesk 800 at 108 px and 500 at 36 px.",
+  "watchOut": "Using the signal color three or four times on a page. Then nothing is a signal.",
+  "related": [
+   "palette-neon-dark",
+   "palette-paper-ink"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/palette-black-white-signal-made.jpg",
+    "kind": "made",
+    "title": "Post card and swatches, black, white and one signal color",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-black-white-signal.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "All five colors in use, one accent block on the key words, and labelled swatches along the bottom."
+   },
+   {
+    "file": "images/design/palette-black-white-signal-chart-made.jpg",
+    "kind": "made",
+    "title": "Chart slide, black, white and one signal color",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-black-white-signal-chart.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The accent color marks one bar while the second color keeps the others quiet. Sample data."
+   }
+  ]
+ },
+ {
+  "id": "palette-paper-ink",
+  "group": "design",
+  "family": "Color palette",
+  "name": "Warm paper and ink",
+  "oneLine": "The colors of a printed book: cream page, brown-black ink and a brick red stamp.",
+  "palette": [
+   {
+    "role": "background",
+    "hex": "#F5EDDC"
+   },
+   {
+    "role": "text",
+    "hex": "#1E1A15"
+   },
+   {
+    "role": "accent",
+    "hex": "#B23A20"
+   },
+   {
+    "role": "second",
+    "hex": "#A8946F"
+   },
+   {
+    "role": "surface",
+    "hex": "#E8DCC3"
+   }
+  ],
+  "recognize": {
+   "color": "background #F5EDDC, text #1E1A15, accent #B23A20, second #A8946F, surface #E8DCC3. Text on background is 14.9 to 1, cream on the accent 5.1 to 1.",
+   "type": "Serif or typewriter suits it. A plain sans keeps it modern.",
+   "light": "Matte and warm, like daylight on paper.",
+   "shape": "Quiet page, thin rules, one red mark."
+  },
+  "usedWell": "Essays and newsletters. The Financial Times is the best known example of a tinted paper page.",
+  "gtm": "A long article cover: cream page, ink title, and the one word you want remembered in brick red.",
+  "effort": {
+   "score": 1,
+   "why": "Save the five values once as brand colors. After that every post takes minutes."
+  },
+  "prompt": "Warm cream paper background, brown-black ink headline, one phrase in a brick red block, slightly darker cream panels, muted tan details, calm printed book feeling, flat and matte, plenty of margin, no gradients, 4:5 portrait",
+  "recipe": "Canva or Figma: save the five hex values as brand colors. Page #F5EDDC, all reading text #1E1A15, panels #E8DCC3, quiet bars and icons #A8946F. Use #B23A20 on one thing per page. The example uses Hanken Grotesk 800 at 108 px and 500 at 36 px.",
+  "watchOut": "Adding fake stains and burnt edges. Also check the cream on a phone: too yellow looks dirty.",
+  "related": [
+   "palette-earthy-1970s",
+   "palette-black-white-signal"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/palette-paper-ink-made.jpg",
+    "kind": "made",
+    "title": "Post card and swatches, warm paper and ink",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-paper-ink.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "All five colors in use, one accent block on the key words, and labelled swatches along the bottom."
+   },
+   {
+    "file": "images/design/palette-paper-ink-chart-made.jpg",
+    "kind": "made",
+    "title": "Chart slide, warm paper and ink",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-paper-ink-chart.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The accent color marks one bar while the second color keeps the others quiet. Sample data."
+   }
+  ]
+ },
+ {
+  "id": "palette-green-cream",
+  "group": "design",
+  "family": "Color palette",
+  "name": "Deep green and cream",
+  "oneLine": "A dark forest green page with cream text and a small amount of gold.",
+  "palette": [
+   {
+    "role": "background",
+    "hex": "#12352A"
+   },
+   {
+    "role": "text",
+    "hex": "#F6ECD6"
+   },
+   {
+    "role": "accent",
+    "hex": "#E9B44C"
+   },
+   {
+    "role": "second",
+    "hex": "#8FB59A"
+   },
+   {
+    "role": "surface",
+    "hex": "#1D4A3B"
+   }
+  ],
+  "recognize": {
+   "color": "background #12352A, text #F6ECD6, accent #E9B44C, second #8FB59A, surface #1D4A3B. Text on background is 11.4 to 1, text on panels 8.5 to 1, dark green on the accent 7.1 to 1.",
+   "type": "Works with a serif for a classic feel or a heavy sans for a modern one.",
+   "light": "Dark but soft, with no pure black or white.",
+   "shape": "Tone on tone panels, one gold block."
+  },
+  "usedWell": "Calm, trusted, grown-up topics. Starbucks is a well known brand built on green with cream and white.",
+  "gtm": "A slow, careful how-to on picking companies you can truly help, with the key step in gold.",
+  "effort": {
+   "score": 1,
+   "why": "Save the five values once as brand colors. After that every post takes minutes."
+  },
+  "prompt": "Deep forest green background, warm cream bold headline, one phrase in a muted gold block, slightly lighter green panels with cream text, sage green details, calm premium feeling, flat vector design, no gradients, 4:5 portrait",
+  "recipe": "Canva or Figma: save the five hex values as brand colors. Page #12352A, all reading text #F6ECD6, panels #1D4A3B, quiet bars and icons #8FB59A. Use #E9B44C on one thing per page. The example uses Hanken Grotesk 800 at 108 px and 500 at 36 px.",
+  "watchOut": "Pure white text or bright green accents break the calm. Keep every light color slightly yellow.",
+  "related": [
+   "palette-paper-ink",
+   "palette-earthy-1970s"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/palette-green-cream-made.jpg",
+    "kind": "made",
+    "title": "Post card and swatches, deep green and cream",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-green-cream.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "All five colors in use, one accent block on the key words, and labelled swatches along the bottom."
+   },
+   {
+    "file": "images/design/palette-green-cream-chart-made.jpg",
+    "kind": "made",
+    "title": "Chart slide, deep green and cream",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-green-cream-chart.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The accent color marks one bar while the second color keeps the others quiet. Sample data."
+   }
+  ]
+ },
+ {
+  "id": "palette-cobalt-offwhite",
+  "group": "design",
+  "family": "Color palette",
+  "name": "Cobalt and off-white",
+  "oneLine": "One strong blue does the work of black, on a soft white page, with a small yellow highlight.",
+  "palette": [
+   {
+    "role": "background",
+    "hex": "#F7F5EF"
+   },
+   {
+    "role": "text",
+    "hex": "#1433C8"
+   },
+   {
+    "role": "accent",
+    "hex": "#FFC21A"
+   },
+   {
+    "role": "second",
+    "hex": "#A9B7F6"
+   },
+   {
+    "role": "surface",
+    "hex": "#E1E6FA"
+   }
+  ],
+  "recognize": {
+   "color": "background #F7F5EF, text #1433C8, accent #FFC21A, second #A9B7F6, surface #E1E6FA. Text on background is 8.2 to 1, blue on the accent 5.6 to 1. Yellow on the page is 1.5 to 1, so never set yellow text.",
+   "type": "Heavy sans, set in blue, not black.",
+   "light": "Flat like one-color printing with a marker on top.",
+   "shape": "Blue type, pale blue panels, one yellow block."
+  },
+  "usedWell": "Tech and teaching posts. A single strong blue recalls Yves Klein paintings and blue pen on paper.",
+  "gtm": "A process map in blue lines and blue type, with the step that needs a person marked in yellow.",
+  "effort": {
+   "score": 1,
+   "why": "Save the five values once as brand colors. After that every post takes minutes."
+  },
+  "prompt": "Off-white background, all text and shapes in one saturated cobalt blue, one phrase highlighted in warm yellow, pale periwinkle panels, no black anywhere, flat graphic design like single color printing, confident and clean, 4:5 portrait",
+  "recipe": "Canva or Figma: save the five hex values as brand colors. Page #F7F5EF, all reading text #1433C8, panels #E1E6FA, quiet bars and icons #A9B7F6. Use #FFC21A on one thing per page. The example uses Hanken Grotesk 800 at 108 px and 500 at 36 px.",
+  "watchOut": "Adding black text. The look depends on blue replacing black everywhere.",
+  "related": [
+   "palette-black-white-signal",
+   "palette-pastel"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/palette-cobalt-offwhite-made.jpg",
+    "kind": "made",
+    "title": "Post card and swatches, cobalt and off-white",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-cobalt-offwhite.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "All five colors in use, one accent block on the key words, and labelled swatches along the bottom."
+   },
+   {
+    "file": "images/design/palette-cobalt-offwhite-chart-made.jpg",
+    "kind": "made",
+    "title": "Chart slide, cobalt and off-white",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-cobalt-offwhite-chart.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The accent color marks one bar while the second color keeps the others quiet. Sample data."
+   }
+  ]
+ },
+ {
+  "id": "palette-pastel",
+  "group": "design",
+  "family": "Color palette",
+  "name": "Soft pastel set",
+  "oneLine": "Pale pink, sky and mint on a warm white page, held together by a dark plum text color.",
+  "palette": [
+   {
+    "role": "background",
+    "hex": "#FFF9F2"
+   },
+   {
+    "role": "text",
+    "hex": "#2E2A45"
+   },
+   {
+    "role": "accent",
+    "hex": "#FFB8C9"
+   },
+   {
+    "role": "second",
+    "hex": "#B9DCF7"
+   },
+   {
+    "role": "surface",
+    "hex": "#D9F0CF"
+   }
+  ],
+  "recognize": {
+   "color": "background #FFF9F2, text #2E2A45, accent #FFB8C9, second #B9DCF7, surface #D9F0CF. Text on background is 13.1 to 1, plum on pink 8.4 to 1. Pink on the page is 1.6 to 1, so pastels are fills, never text.",
+   "type": "Rounded or friendly sans, always dark.",
+   "light": "Light and even, with almost no shadow.",
+   "shape": "Rounded panels, each a different pale color."
+  },
+  "usedWell": "Friendly explainers and beginner guides. Pastels also separate categories without ranking them.",
+  "gtm": "A beginner map of GTM jobs, with each job on its own pastel panel.",
+  "effort": {
+   "score": 1,
+   "why": "Save the five values once as brand colors. After that every post takes minutes."
+  },
+  "prompt": "Warm white background, pale pink, sky blue and mint green rounded panels, dark plum bold sans headline and text, one phrase in a pink block, friendly and light, flat vector design, even spacing, no gradients, 4:5 portrait",
+  "recipe": "Canva or Figma: save the five hex values as brand colors. Page #FFF9F2, all reading text #2E2A45, panels #D9F0CF, quiet bars and icons #B9DCF7. Use #FFB8C9 on one thing per page. The example uses Hanken Grotesk 800 at 108 px and 500 at 36 px.",
+  "watchOut": "Grey or colored text on pastel. It looks weak and is hard to read. Keep all text dark plum.",
+  "related": [
+   "palette-cobalt-offwhite",
+   "palette-earthy-1970s"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/palette-pastel-made.jpg",
+    "kind": "made",
+    "title": "Post card and swatches, soft pastel set",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-pastel.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "All five colors in use, one accent block on the key words, and labelled swatches along the bottom."
+   },
+   {
+    "file": "images/design/palette-pastel-chart-made.jpg",
+    "kind": "made",
+    "title": "Chart slide, soft pastel set",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-pastel-chart.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The accent color marks one bar while the second color keeps the others quiet. Sample data."
+   }
+  ]
+ },
+ {
+  "id": "palette-earthy-1970s",
+  "group": "design",
+  "family": "Color palette",
+  "name": "Earthy 1970s",
+  "oneLine": "Burnt orange, mustard and brown on cream, the mix linked with 1970s homes and record sleeves.",
+  "palette": [
+   {
+    "role": "background",
+    "hex": "#F4E4C1"
+   },
+   {
+    "role": "text",
+    "hex": "#3A2213"
+   },
+   {
+    "role": "accent",
+    "hex": "#B5471A"
+   },
+   {
+    "role": "second",
+    "hex": "#DDA02B"
+   },
+   {
+    "role": "surface",
+    "hex": "#E6CE9C"
+   }
+  ],
+  "recognize": {
+   "color": "background #F4E4C1, text #3A2213, accent #B5471A, second #DDA02B, surface #E6CE9C. Text on background is 11.8 to 1. Cream on the accent is 4.3 to 1, so use it for large type only.",
+   "type": "Soft heavy serif such as Fraunces or Cooper-like letters. A heavy sans also holds up.",
+   "light": "Warm, slightly faded, no pure white.",
+   "shape": "Broad bands and blocks, often with rounded stripes."
+  },
+  "usedWell": "Stories and opinion with warmth. It stands out beside the blue and white of most business posts.",
+  "gtm": "A series cover for a weekly field note, with orange, mustard and brown bands behind the title.",
+  "effort": {
+   "score": 1,
+   "why": "Save the five values once as brand colors. After that every post takes minutes."
+  },
+  "prompt": "Cream background, dark brown bold headline, one phrase in a burnt orange block, mustard yellow and tan panels, warm faded 1970s color mix, flat print design, broad simple shapes, no pure white, no black, 4:5 portrait",
+  "recipe": "Canva or Figma: save the five hex values as brand colors. Page #F4E4C1, all reading text #3A2213, panels #E6CE9C, quiet bars and icons #DDA02B. Use #B5471A on one thing per page. The example uses Hanken Grotesk 800 at 108 px and 500 at 36 px.",
+  "watchOut": "Adding flowers, flares and fake wear on top. The colors already say the decade.",
+  "related": [
+   "palette-paper-ink",
+   "palette-green-cream"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/palette-earthy-1970s-made.jpg",
+    "kind": "made",
+    "title": "Post card and swatches, earthy 1970s",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-earthy-1970s.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "All five colors in use, one accent block on the key words, and labelled swatches along the bottom."
+   },
+   {
+    "file": "images/design/palette-earthy-1970s-chart-made.jpg",
+    "kind": "made",
+    "title": "Chart slide, earthy 1970s",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-earthy-1970s-chart.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The accent color marks one bar while the second color keeps the others quiet. Sample data."
+   }
+  ]
+ },
+ {
+  "id": "palette-neon-dark",
+  "group": "design",
+  "family": "Color palette",
+  "name": "Neon on dark",
+  "oneLine": "Acid lime and hot pink on an almost black page, high energy and made for screens.",
+  "palette": [
+   {
+    "role": "background",
+    "hex": "#0C0C14"
+   },
+   {
+    "role": "text",
+    "hex": "#F3F3FA"
+   },
+   {
+    "role": "accent",
+    "hex": "#C8FF1A"
+   },
+   {
+    "role": "second",
+    "hex": "#FF3D9A"
+   },
+   {
+    "role": "surface",
+    "hex": "#1D1D2C"
+   }
+  ],
+  "recognize": {
+   "color": "background #0C0C14, text #F3F3FA, accent #C8FF1A, second #FF3D9A, surface #1D1D2C. Text on background is 17.6 to 1, lime on background 16.5 to 1, pink on background 5.9 to 1.",
+   "type": "Heavy or condensed sans. Thin type buzzes on dark.",
+   "light": "Looks lit from inside, even without any glow effect.",
+   "shape": "Dark panels with small, very bright blocks."
+  },
+  "usedWell": "Tool demos, launches and video covers. Spotify is a well known case of a bright green on near black.",
+  "gtm": "A screen recording of an automation, framed in near black, with lime captions and a pink cursor ring.",
+  "effort": {
+   "score": 1,
+   "why": "Save the five values once as brand colors. After that every post takes minutes."
+  },
+  "prompt": "Near black background with a slight blue tint, white bold sans headline, one phrase in an acid lime block with black text, dark indigo panels, small hot pink details, high energy, crisp flat vector design, no blur, 4:5 portrait",
+  "recipe": "Canva or Figma: save the five hex values as brand colors. Page #0C0C14, all reading text #F3F3FA, panels #1D1D2C, quiet bars and icons #FF3D9A. Use #C8FF1A on one thing per page. The example uses Hanken Grotesk 800 at 108 px and 500 at 36 px.",
+  "watchOut": "Two neons in equal amounts plus glow on everything. Let lime lead, use pink in small spots, and skip the glow.",
+  "related": [
+   "palette-black-white-signal",
+   "palette-cobalt-offwhite"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/palette-neon-dark-made.jpg",
+    "kind": "made",
+    "title": "Post card and swatches, neon on dark",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-neon-dark.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "All five colors in use, one accent block on the key words, and labelled swatches along the bottom."
+   },
+   {
+    "file": "images/design/palette-neon-dark-chart-made.jpg",
+    "kind": "made",
+    "title": "Chart slide, neon on dark",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/palette-neon-dark-chart.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The accent color marks one bar while the second color keeps the others quiet. Sample data."
+   }
+  ]
+ }
+]

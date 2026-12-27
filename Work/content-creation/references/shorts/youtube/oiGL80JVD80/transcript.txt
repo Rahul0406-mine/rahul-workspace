@@ -1,0 +1,17 @@
+[  0.00-  4.36] I just gave Claude 100 real freelance job postings from $10 all the way up to $15,000,
+[  4.52-  8.36] and then I had a second Claude who played the picky client that only pays if the project is
+[  8.36- 12.48] perfect. So this one's 400 customer records that are stuck in a PDF, and Claude typed them into
+[ 12.48- 16.86] Excel, cleaned them up, and wrote the report in about 11 minutes, and this one was paid in full.
+[ 17.02- 21.34] Here's a $140 freelance job, a tractor-pulling game, and Claude built a physics sim that you can
+[ 21.34- 26.02] actually drive, paid in full. Now what about a $1,250 freelance job? An Unreal Engine game,
+[ 26.02- 29.84] but Claude never got Unreal running, so the client couldn't even press play and Claude did
+[ 29.84- 34.08] not get paid for this one. And here we have a $15,000 freelance job, which was for a business
+[ 34.08- 38.04] website. Claude said that it tested it on the smallest phones, but it never actually did. And
+[ 38.04- 42.16] the menu button hangs off the edge of the screen. So Claude did not get paid for this one. So all 20
+[ 42.16- 47.52] of the cheapest jobs got paid and only one of the top 20 did. Overall, Claude got paid on 61 out of
+[ 47.52- 54.42] the 100 jobs for $12,564 total. And it cost about 555 bucks to actually run all this. And every big
+[ 54.42- 59.20] job that didn't pay came back as a fix this first type of feedback because Claude only got one shot.
+[ 59.38- 62.94] And what that shows me is that Claude alone can do a lot of freelance work, but in order to really
+[ 62.94- 66.96] get paid, you have to apply your expertise and your human skills on top of that. But then of
+[ 66.96- 70.84] course, actually getting hired and handling the client is still on you. So comment hired and I'll
+[ 70.84- 74.76] send you my first client SOP, which is the exact steps to land your first AI automation client.

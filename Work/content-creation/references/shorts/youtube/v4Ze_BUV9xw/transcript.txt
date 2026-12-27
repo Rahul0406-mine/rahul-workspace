@@ -1,0 +1,11 @@
+[  0.00-  1.60] How is this different than computer use?
+[  2.22-  6.80] It's different in how fast it is and how accurate it is.
+[  7.40- 13.82] So with computer use previously, you kind of had to send an agent off to like go do a test.
+[ 13.96- 19.44] You're like, okay, I want you to go put together a spreadsheet analysis of this thing and it would go and use your computer.
+[ 19.70- 24.60] But you wouldn't really be in the loop on that and it was much harder to give feedback.
+[ 25.48- 30.16] um so it's really designed for a more of an asynchronous experience where you could you
+[ 30.16- 36.46] had to define more what you want up front and like it was harder to intervene with skydive you are in
+[ 36.46- 43.18] the loop constantly and it moves much faster than historically computer use has ever moved and
+[ 44.42- 49.54] because it has real-time voice you can kind of you can give it feedback in the loop to modify
+[ 49.54- 54.58] what it's doing as things are going so you can think of it more as a new way of
+[ 54.58- 57.04] doing in-the-loop work with your agent

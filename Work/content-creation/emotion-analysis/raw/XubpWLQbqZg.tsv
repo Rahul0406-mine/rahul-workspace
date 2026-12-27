@@ -1,0 +1,16 @@
+1	00:00	You can now turn GPT 6.3 Astra into an insane 3D animator with two tools.	Start:-	Hook:bold claim	named person or brand; direct you	excited	impressed	3	insane 3D animator with two tools	-
+2	00:05	I connected it to Higsfield and Blender.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	connected it to Higsfield and Blender	-
+3	00:07	Watch this eye blink.	Pivot:zoom in	Proof:demo	direct you	excited	curious	2	Watch this eye blink	-
+4	00:08	Astra took a clip from Higsfield and animated over 20,000 little metal pins in Blender to match it.	Continue:explain	Proof:demo	specific number; named person or brand	excited	impressed	2	over 20,000 little metal pins	-
+5	00:12	Now watch the middle TV.	Continue:add	Proof:demo	direct you	excited	curious	1	Now watch the middle TV	-
+6	00:14	As we pull back, that whale swims across all 15 screens, even as they float apart.	Continue:explain	Proof:demo	specific number	awed	impressed	2	swims across all 15 screens	-
+7	00:18	See those colors behind the horse?	Continue:add	Proof:demo	direct you	excited	curious	1	See those colors behind the horse?	-
+8	00:19	Each one's a different frame of the same gallop.	Answer:closes a question	Proof:demo	-	matter-of-fact	impressed	2	a different frame of the same gallop	-
+9	00:21	And the sun inside this watch is a Higsfield clip.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	the sun inside this watch	-
+10	00:24	Everything coming apart around it, Astra built in Blender.	Continue:explain	Proof:demo	named person or brand	matter-of-fact	impressed	2	Everything coming apart around it	-
+11	00:26	Then I had Astra build me a game called Last Flight.	Pivot:new topic	Proof:demo	named person or brand	excited	surprised	2	build me a game called Last Flight	-
+12	00:28	I've got to drive this car into the back of that plane before it takes off.	Continue:explain	Proof:demo	-	excited	amused	1	into the back of that plane	-
+13	00:32	And look at the license plate.	Continue:add	Proof:demo	direct you	amused	curious	1	look at the license plate	-
+14	00:33	It put my last name on there.	Answer:closes a question	Proof:demo	-	amused	amused	2	It put my last name on there	-
+15	00:34	And of course, I had GPT 6.3 Astra edit this entire video.	Reverse:reveal	Payoff:reveal	named person or brand	confident	surprised	3	edit this entire video	-
+16	00:37	If you want to see my full breakdown of me testing 6.3 Astra, then just comment Astra and I will shoot over the link.	Pivot:to CTA	CTA:comment keyword	direct you	matter-of-fact	wanting	2	just comment Astra	-

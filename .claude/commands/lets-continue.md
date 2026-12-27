@@ -6,8 +6,9 @@ Continue the work Rahul already planned. Show only open tasks, never history. Do
 
 Arguments: `$ARGUMENTS`. If there is a topic (for example `jev` or `content`), narrow every step below to the work that matches it.
 
-1. **Already loaded?** If this chat already holds a restored state (the start hook printed "CHAT STATE RESTORED" after a compact or resume), report from it and skip steps 2 and 3.
-2. **Read `NOW.md`** and the newest files in `Brain/MACHINE/decisions/`.
+0. **Pull first. GitHub is the source of truth for progress.** Before reading anything, in the first reply: `git fetch --all --prune`, then `git pull --ff-only` on the current branch. Never stash, reset, merge or switch branches to make the pull work. Read progress from the latest `origin/main`, not from local files: `git show origin/main:NOW.md`, `git ls-tree` and `git show` for `Brain/MACHINE/decisions/`, handoffs and plans, `git log origin/main` and `gh pr list` for what was finished or is waiting. A local file counts only for work not yet pushed; name it in Warnings as "not on GitHub". If the fetch or pull fails, say so in Warnings before reporting.
+1. **Already loaded?** If this chat already holds a restored state (the start hook printed "CHAT STATE RESTORED" after a compact or resume), report from it and skip steps 2 and 3 (step 0 still runs).
+2. **Read `NOW.md`** and the newest files in `Brain/MACHINE/decisions/`, both from `origin/main` (step 0).
 3. **Recent and unwrapped chats.** Run `python3 .machine/scripts/records.py recent` and `... records.py sweep` (skip if the start hook already printed both in this chat). Several chats may run in parallel: read all of them, skip `off-scope` chats. The newest chat does not own every task; each task belongs to the chat whose plan holds it.
 4. **Unwrapped chats.** Those idle 50 minutes or more are wrapped automatically in the background: start `python3 .claude/hooks/sweep-wrap.py --session-id <this chat> &` unless the start hook already did. Mention one only if its failure blocks the work being continued.
 5. **Records.** State lives in `NOW.md`, decisions and ideas for later in `Brain/MACHINE/decisions/`. `records.py` and the records lock do not exist here: skip any step that calls them.

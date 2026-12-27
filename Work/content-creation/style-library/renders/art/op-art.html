@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#fff;width:1080px;height:1350px;position:relative;overflow:hidden}canvas{position:absolute;inset:0}div{position:absolute;font-family:'Archivo Black';color:#000}</style>
+<canvas id="c" width="1080" height="1350"></canvas>
+<div style="left:0;bottom:0;width:1080px;height:300px;background:#fff"></div>
+<div style="left:60px;bottom:104px;font-size:74px;line-height:82px;letter-spacing:-2px">Find the<br>buying signal</div>
+<div style="right:60px;bottom:112px;font-size:32px;line-height:42px;text-align:right">before you<br>write the email</div><div style="left:62px;bottom:40px;font-size:30px">Rahul on GTM</div>
+<script>
+const x=c.getContext('2d'),W=1080,H=1350,im=x.createImageData(W,H),D=im.data,q=3;
+const cx=600,cy=500,R=360;
+function v(X,Y){let dx=X-cx,dy=Y-cy,r=Math.hypot(dx,dy),u=X,w=Y;
+ if(r<R){const t=r/R,z=Math.asin(t)/(Math.PI/2),k=r?z*R/r*.62:1;u=cx+dx*k*1.0;w=cy+dy*k;const a=.5*(1-t);const C=Math.cos(a),S=Math.sin(a),e=u-cx,f=w-cy;u=cx+e*C-f*S;w=cy+e*S+f*C}
+ const wx=u+18*Math.sin(w/90);return (Math.floor(wx/45)+Math.floor(w/45))&1}
+for(let Y=0;Y<H;Y++)for(let X=0;X<W;X++){let s=0;for(let a=0;a<q;a++)for(let b=0;b<q;b++)s+=v(X+a/q,Y+b/q);const g=255*s/(q*q),i=4*(Y*W+X);D[i]=D[i+1]=D[i+2]=g;D[i+3]=255}
+x.putImageData(im,0,0);
+// one red signal cell in the bulge
+x.fillStyle='#E10600';x.beginPath();x.arc(cx,cy,46,0,7);x.fill();
+</script>

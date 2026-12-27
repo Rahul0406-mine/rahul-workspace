@@ -1,0 +1,48 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=block"><style>*{box-sizing:border-box;margin:0;padding:0}html,body{width:1280px;height:720px;overflow:hidden}body{position:relative}
+body{font-family:Inter;background:linear-gradient(135deg,#6D5DF6,#C86DD7 52%,#FFB27A);color:#1B1D28}
+#cam{position:absolute;inset:0;transform-origin:0 0}
+#win{position:absolute;left:90px;top:56px;width:1100px;height:608px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 34px 80px #2a10508c,0 0 0 1px #0002}
+.bar{height:42px;background:#F3F3F7;display:flex;align-items:center;gap:8px;padding:0 16px;border-bottom:1px solid #E4E4EC}.bar i{width:12px;height:12px;border-radius:50%}
+.url{margin:0 auto;background:#fff;border-radius:7px;font-size:13px;color:#777;padding:5px 110px}
+.side{position:absolute;left:0;top:42px;bottom:0;width:176px;background:#FAFAFC;border-right:1px solid #ECECF2;padding:22px 16px;font-size:15px;color:#666;line-height:40px}.side b{display:block;color:#1B1D28;font-size:17px;margin-bottom:6px}.side span{display:block;padding-left:12px;border-radius:8px}.side .on{background:#ECE9FF;color:#5646E5;font-weight:600}
+.main{position:absolute;left:176px;top:42px;right:0;bottom:0;padding:24px 28px}
+h1{font-size:25px;letter-spacing:-.02em;display:flex;align-items:center;gap:12px}h1 small{font-size:13px;font-weight:600;color:#8a6a10;background:#FFF1C9;border-radius:6px;padding:4px 9px;letter-spacing:0}
+.chips{display:flex;gap:10px;margin:16px 0 12px}.chip{border:1.5px solid #DDDDE8;border-radius:20px;padding:8px 16px;font-size:15px;font-weight:600;color:#555}
+.row{position:absolute;left:28px;right:28px;height:58px;border-top:1px solid #EEEEF4;display:flex;align-items:center;font-size:17px;font-weight:600;padding:0 12px;border-radius:8px}
+.row em{width:34px;height:34px;border-radius:9px;margin-right:14px;color:#fff;font-style:normal;display:grid;place-items:center;font-size:16px}.row span{margin-left:auto;font-size:14px;padding:6px 12px;border-radius:7px;background:#F1F1F5;color:#666}.row.h span{background:#DDF7E8;color:#0C7A45}
+#panel{z-index:5;position:absolute;right:0;top:42px;bottom:0;width:430px;background:#fff;border-left:1px solid #E4E4EC;box-shadow:-20px 0 50px #1b1d2822;padding:28px}
+#panel h2{font-size:25px;margin-bottom:4px}#panel p{font-size:16px;line-height:1.5;color:#444}.box{border:1.5px solid #E4E4EC;border-radius:12px;padding:16px;margin-top:16px}.box b{display:block;font-size:13px;color:#5646E5;margin-bottom:6px}
+#hl{background:linear-gradient(#FFE27A,#FFE27A) no-repeat 0 0/0 100%;color:#1B1D28;font-weight:600}
+.btn{margin-top:18px;background:#5646E5;color:#fff;border-radius:10px;padding:14px;text-align:center;font-weight:700;font-size:17px}
+#cur{z-index:10;position:absolute;left:0;top:0;width:34px;filter:drop-shadow(0 3px 5px #0007);transform-origin:4px 3px}#rip{z-index:9;position:absolute;border-radius:50%;background:#5646E5;transform:translate(-50%,-50%)}
+</style></head><body><div id="cam"><div id="win">
+<div class="bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><div class="url">signals.example</div></div>
+<div class="side"><b>Signal list</b><span class="on">Companies</span><span>Signals</span><span>Emails</span><span>Notes</span></div>
+<div class="main"><h1>Companies <small>Sample data</small></h1><div class="chips"><div class="chip" id="chip">First sales job</div><div class="chip">New office</div><div class="chip">New tool</div></div><div id="rows"></div></div>
+<div id="panel"><h2>Northwind Labs</h2><p style="color:#888">Software, 24 people</p><div class="box"><b>SIGNAL</b><p><span id="hl">Posted its first sales job</span> this week.</p></div><div class="box"><b>YOUR EMAIL</b><p id="em"></p></div><div class="btn" id="btn">Save draft</div></div>
+<div id="rip"></div><svg id="cur" viewBox="0 0 24 28"><path d="M3 2v20l5.2-4.8 3.4 8 3.8-1.6-3.4-7.8H19z" fill="#111" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg></div></div>
+<script>const C=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,s,d)=>C((t-s)/d),L=(a,b,k)=>a+(b-a)*k;
+const out=x=>1-(1-x)**4,inn=x=>x**3,io=x=>x<.5?8*x**4:1-(-2*x+2)**4/2,back=x=>1+2.2*(x-1)**3+1.2*(x-1)**2,spring=x=>x<=0?0:x>=1?1:1-Math.exp(-6*x)*Math.cos(11*x);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// camera keys: [time, x, y, scale]
+const keys=(t,ks,e=io)=>{if(t<=ks[0][0])return ks[0].slice(1);for(let i=1;i<ks.length;i++)if(t<ks[i][0]){const k=e((t-ks[i-1][0])/(ks[i][0]-ks[i-1][0]));return ks[i].slice(1).map((v,j)=>L(ks[i-1][j+1],v,k))}return ks.at(-1).slice(1)};
+
+window.DURATION=5;
+const R=[['Acorn Foods','#E58A2B','No change',0],['Northwind Labs','#2B7FE5','First sales job',1],['Bluebird Travel','#1FA58B','No change',0],['Oak and Iron','#8B5CF6','First sales job',1],['Paper Lane','#D94A6A','New office',0],['Fern Health','#3B9B46','First sales job',1]];
+$('#rows').innerHTML=R.map(r=>`<div class="row ${r[3]?'h':''}"><em style="background:${r[1]}">${r[0][0]}</em>${r[0]}<span>${r[2]}</span></div>`).join('');
+const msg='Saw you are hiring your first salesperson. Who finds the buyers until they start?';
+window.seek=t=>{
+ // camera: point in frame that sits at centre, and scale
+ const [cx,cy,s]=keys(t,[[0,640,360,1],[.35,640,360,1],[1.05,520,290,1.85],[1.75,520,290,1.85],[2.35,640,310,1.6],[2.7,650,310,1.6],[3.3,960,305,1.72],[4.2,960,315,1.72],[4.85,640,360,1]]);
+ $('#cam').style.transform=`translate(${640-cx*s}px,${360-cy*s}px) scale(${s})`;
+ const [mx,my]=keys(t,[[0,900,540],[.2,900,540],[1.1,262,140],[1.55,262,140],[2.2,420,214],[2.5,420,214],[3.35,850,330],[3.6,850,330],[4.15,880,375]],x=>x<.5?4*x**3:1-(-2*x+2)**3/2);
+ const arc=Math.sin(P(t,.2,.9)*Math.PI)*-40,cl=Math.max(...[1.32,2.4,4.25].map(c=>1-Math.abs(C((t-c)/.11,-1,1))));
+ $('#cur').style.transform=`translate(${mx}px,${my+arc}px) scale(${1-cl*.22})`;
+ const c0=[1.32,2.4,4.25].filter(c=>t>=c).at(-1),q=c0?P(t,c0,.45):0;$('#rip').style.cssText=`left:${mx+4}px;top:${my+3}px;width:${out(q)*90}px;height:${out(q)*90}px;opacity:${q>0?(1-q)*.45:0}`;
+ const f=io(P(t,1.4,.4));$('#chip').style.cssText=`background:${f>0?'#5646E5':'#fff'};color:${f>0?'#fff':'#555'};border-color:${f>0?'#5646E5':'#DDDDE8'};transform:scale(${1-.06*(1-Math.abs(C((t-1.34)/.12,-1,1)))})`;
+ let n=0;$$('.row').forEach((e,i)=>{const h=R[i][3],y=L(i,h?n:i,f);if(h)n++;e.style.top=(128+y*60)+'px';e.style.opacity=h?1:1-C(f*1.8);e.style.background=i==1&&t>2.15?'#F1EFFF':'#fff';e.style.zIndex=h?2:1});
+ $('#panel').style.transform=`translateX(${(1-out(P(t,2.48,.5)))*500}px)`;
+ $('#hl').style.backgroundSize=io(P(t,3.1,.45))*100+'% 100%';
+ $('#em').innerHTML=msg.slice(0,Math.floor(P(t,3.15,.95)*msg.length))+`<span style="opacity:0">${msg.slice(Math.floor(P(t,3.15,.95)*msg.length))}</span>`;
+ const b=t>4.27;$('#btn').textContent=b?'Saved':'Save draft';$('#btn').style.background=b?'#12935A':'#5646E5';
+};seek(0)</script></body></html>

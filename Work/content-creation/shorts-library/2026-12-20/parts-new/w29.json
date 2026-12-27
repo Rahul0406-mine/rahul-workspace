@@ -1,0 +1,914 @@
+{
+ "graphics": [
+  {
+   "id": "sh-folder-word-cards",
+   "name": "Word cards rise out of a 3D folder",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 1.75,
+   "ui_id": "sh-folder-word-cards",
+   "desc": "Hook words on small dark cards with teal serif text and a tiny date line rise one by one out of a glossy dark green 3D folder icon while the folder tilts back and shrinks",
+   "layout": "Folder centred in the upper half of a cream vignetted frame",
+   "fonts": "Serif, bold and italic (closest: EB Garamond / Lora)",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#7cc7b2"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Folder large, first card \"If you\" peeks out",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Second card \"Take\" out, folder tilts and shrinks",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "Third card \"Notes\" rises",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "Three cards stacked above the folder",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "Folder drifts down-left",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_0.5s_sh-folder-word-cards.jpg",
+    "sh_yJK5GueSHmU_1.25s_sh-folder-word-cards.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-icon-flip",
+   "name": "Folder flips into a glowing logo tile",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "sh-icon-flip",
+   "desc": "The folder icon turns edge-on around its vertical axis and comes back as a dark green tile with a glowing mint asterisk logo",
+   "layout": "Centred, cream frame",
+   "fonts": "none",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#bff8ee"
+   },
+   "animation": [
+    {
+     "at_s": 1.75,
+     "what": "Icon edge-on, glow showing",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.0,
+     "what": "Glowing asterisk tile face-on",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.17,
+     "what": "Hard cut to the dark green scene",
+     "conf": "measured"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_1.75s_sh-icon-flip.jpg",
+    "sh_yJK5GueSHmU_2.0s_sh-icon-flip.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 1.75
+    }
+   ]
+  },
+  {
+   "id": "sh-word-constellation",
+   "name": "Word cards around a glowing logo",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 1.75,
+   "ui_id": "sh-word-constellation",
+   "desc": "Glowing asterisk in the middle of a dark green frame; white word cards with teal serif words (the rest of the hook) pop in around it, each with a tiny date line and icon, joined to the centre by thin dashed lines",
+   "layout": "Asterisk centred; seven cards spread over the full frame",
+   "fonts": "Serif, bold and italic (closest: EB Garamond / Lora)",
+   "colours": {
+    "bg": "#1f3329",
+    "ink": "#2f6e5c"
+   },
+   "animation": [
+    {
+     "at_s": 2.25,
+     "what": "Asterisk alone, first cards entering blurred at the top",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "Four cards in, lines drawing",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.75,
+     "what": "All seven cards in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.75,
+     "what": "Held",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.01,
+     "what": "Scene smears off left",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_3.0s_sh-word-constellation.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 2.25
+    }
+   ]
+  },
+  {
+   "id": "sh-feature-card-stack",
+   "name": "App feature cards stack then fall",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.25,
+   "ui_id": "sh-feature-card-stack",
+   "desc": "Dark app feature cards (Links, Graph, Canvas, Plugins, each with a short description and a small screenshot) stack upward one behind another, then scatter and fall away tilted",
+   "layout": "Cards centred, about 70 % of frame width, cream frame",
+   "fonts": "Sans UI type (closest: Inter)",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#eeeeee"
+   },
+   "animation": [
+    {
+     "at_s": 5.25,
+     "what": "First card (Links) on screen",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.75,
+     "what": "Second card stacks above",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.0,
+     "what": "Four cards stacked",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.75,
+     "what": "Cards start falling, one fanning out",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7.0,
+     "what": "Cards scattered and tilting down",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7.15,
+     "what": "Cut",
+     "conf": "measured"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_6.25s_sh-feature-card-stack.jpg",
+    "sh_yJK5GueSHmU_7.0s_sh-feature-card-stack.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 5.25
+    }
+   ]
+  },
+  {
+   "id": "sh-note-list-app",
+   "name": "App icon over a note list window",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-note-list-app",
+   "desc": "A dark app icon tile with a purple gem drops in, then rises as a dark list window with \"New note 1\" to \"New note 8\" rows slides up under it; \".MD FILE\" tags with file icons appear next to each row; the camera pushes into the window and a teal \"VAULT\" bar slides up at its bottom",
+   "layout": "Icon above window, both centred on cream",
+   "fonts": "Serif rows, sans tags (closest: Georgia / Inter)",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 7.15,
+     "what": "Icon tile drops in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 8.25,
+     "what": "Icon rises, list window enters from below",
+     "conf": "seen"
+    },
+    {
+     "at_s": 8.75,
+     "what": "Rows filled",
+     "conf": "seen"
+    },
+    {
+     "at_s": 9.25,
+     "what": ".MD FILE tags appear",
+     "conf": "seen"
+    },
+    {
+     "at_s": 10.75,
+     "what": "Push in, icon leaves",
+     "conf": "seen"
+    },
+    {
+     "at_s": 11.0,
+     "what": "VAULT bar in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 11.55,
+     "what": "Window drops out with blur",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_9.5s_sh-note-list-app.jpg",
+    "sh_yJK5GueSHmU_11.0s_sh-note-list-app.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 7.15
+    }
+   ]
+  },
+  {
+   "id": "sh-terminal-command",
+   "name": "Terminal window with a command",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "sh-terminal-command",
+   "desc": "Dark terminal window with a light title bar and three dots; a path line and a long install command highlighted in red; the camera then pushes in so the text fills the frame with blur",
+   "layout": "Window centred on cream, later zoomed to full frame",
+   "fonts": "Monospace (closest: JetBrains Mono)",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#dddddd"
+   },
+   "animation": [
+    {
+     "at_s": 16.5,
+     "what": "Window on cream, lines typed",
+     "conf": "seen"
+    },
+    {
+     "at_s": 17.85,
+     "what": "Cut: window zoomed, command in red",
+     "conf": "measured"
+    },
+    {
+     "at_s": 19.5,
+     "what": "Window pushes in and tilts",
+     "conf": "seen"
+    },
+    {
+     "at_s": 20.0,
+     "what": "Text huge and blurred",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_17.0s_sh-terminal-command.jpg",
+    "sh_yJK5GueSHmU_18.5s_sh-terminal-command.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 16.5
+    }
+   ]
+  },
+  {
+   "id": "sh-graph-bloom",
+   "name": "Dot web blooms between two captions",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "sh-graph-bloom",
+   "desc": "On a near-black frame, strands of white dots rise from the bottom like a bouquet and gather into one glowing cluster; a teal serif line with a white italic word sits above (\"An entire web\") and a second line fades in below (\"of how you actually think\")",
+   "layout": "Top caption about 12 % down, cluster centred, bottom caption about 70 % down",
+   "fonts": "Serif, bold and italic (closest: EB Garamond / Lora)",
+   "colours": {
+    "bg": "#262626",
+    "ink": "#5a9a88"
+   },
+   "animation": [
+    {
+     "at_s": 20.25,
+     "what": "Top caption on, strands rising",
+     "conf": "seen"
+    },
+    {
+     "at_s": 21.5,
+     "what": "Strands tall",
+     "conf": "seen"
+    },
+    {
+     "at_s": 21.75,
+     "what": "Strands gather into a glowing cluster",
+     "conf": "seen"
+    },
+    {
+     "at_s": 22.0,
+     "what": "Bottom caption fades in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 22.25,
+     "what": "Bottom caption full",
+     "conf": "seen"
+    },
+    {
+     "at_s": 23.75,
+     "what": "Background brightens to cream, captions slide out",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_21.0s_sh-graph-bloom.jpg",
+    "sh_yJK5GueSHmU_22.5s_sh-graph-bloom.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 20.25
+    }
+   ]
+  },
+  {
+   "id": "sh-command-branch",
+   "name": "Line draws to two command chips",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-command-branch",
+   "desc": "A black line draws down from the top edge in a loose curve to a teal chip with serif text (\"Daily Commands\", first word italic); a second chip (\"Thinking Commands\") grows below it; later one chip is shown alone and hands over to the next window",
+   "layout": "Line from top centre, chips centred and stacked on cream",
+   "fonts": "Serif, bold and italic (closest: EB Garamond / Lora)",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#14201c"
+   },
+   "animation": [
+    {
+     "at_s": 26.25,
+     "what": "Line starts drawing down",
+     "conf": "seen"
+    },
+    {
+     "at_s": 26.75,
+     "what": "First chip pops small, grows",
+     "conf": "seen"
+    },
+    {
+     "at_s": 27.0,
+     "what": "Second chip pops below",
+     "conf": "seen"
+    },
+    {
+     "at_s": 27.25,
+     "what": "Both chips full size",
+     "conf": "seen"
+    },
+    {
+     "at_s": 28.25,
+     "what": "Whip with blur into the next card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 36.5,
+     "what": "Tiny chip grows into \"Thinking Commands\" alone",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_27.5s_sh-command-branch.jpg",
+    "sh_yJK5GueSHmU_36.75s_sh-command-branch.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 26.25
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 36.5
+    }
+   ]
+  },
+  {
+   "id": "sh-cc-command-window",
+   "name": "Claude Code window types a command",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-cc-command-window",
+   "desc": "A teal window with three dots and a big pixel title \"CLAUDE CODE\" grows from a small square; a slash command types into its input bar (\"/today\", later \"/emerge\"), then the window grows tall to show results (a day plan list, or rows of notes)",
+   "layout": "Window centred on cream, about 75 % of frame width",
+   "fonts": "Pixel display capitals (closest: Silkscreen); serif input text",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#f4f0dc"
+   },
+   "animation": [
+    {
+     "at_s": 28.5,
+     "what": "Blank teal card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 28.75,
+     "what": "Pixel title appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 29.5,
+     "what": "Command starts typing",
+     "conf": "seen"
+    },
+    {
+     "at_s": 30.0,
+     "what": "\"/today\" typed",
+     "conf": "seen"
+    },
+    {
+     "at_s": 34.25,
+     "what": "Window grows tall with a day plan",
+     "conf": "seen"
+    },
+    {
+     "at_s": 38.25,
+     "what": "Small square grows into a new window",
+     "conf": "seen"
+    },
+    {
+     "at_s": 39.0,
+     "what": "\"/emerge\" typed",
+     "conf": "seen"
+    },
+    {
+     "at_s": 40.0,
+     "what": "Note rows fill in one by one",
+     "conf": "seen"
+    },
+    {
+     "at_s": 41.25,
+     "what": "Eight rows in",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_29.75s_sh-cc-command-window.jpg",
+    "sh_yJK5GueSHmU_40.75s_sh-cc-command-window.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 28.5
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 38.25
+    }
+   ]
+  },
+  {
+   "id": "sh-context-cards-feed",
+   "name": "Context cards feed into the window",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-context-cards-feed",
+   "desc": "Dark green cards slide in under the command window one at a time (Calendar, Tasks, Notes), each with a header icon and two teal pill rows; each earlier card folds to its header as the next one arrives; then the cards drop away with blur and the window grows tall",
+   "layout": "Under the command window, same width, cream frame",
+   "fonts": "Serif labels (closest: EB Garamond)",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#f0f0ea"
+   },
+   "animation": [
+    {
+     "at_s": 31.25,
+     "what": "Calendar card slides in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 32.0,
+     "what": "Calendar folds, Tasks enters",
+     "conf": "seen"
+    },
+    {
+     "at_s": 32.75,
+     "what": "Tasks folds, Notes enters",
+     "conf": "seen"
+    },
+    {
+     "at_s": 33.0,
+     "what": "Three cards shown",
+     "conf": "seen"
+    },
+    {
+     "at_s": 34.0,
+     "what": "Cards drop away with blur",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_31.5s_sh-context-cards-feed.jpg",
+    "sh_yJK5GueSHmU_34.75s_sh-context-cards-feed.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 31.25
+    }
+   ]
+  },
+  {
+   "id": "sh-graph-zoomout",
+   "name": "Code graph pulls back to a disc",
+   "cat": "Zoom",
+   "type": "motion",
+   "dur": 1.5,
+   "ui_id": "sh-graph-zoomout",
+   "desc": "Close on a dense node graph with small code labels on pale grey; the camera pulls back fast until the whole graph is a round dark cloud, which turns into a solid dark disc",
+   "layout": "Full frame, disc centred",
+   "fonts": "Small sans labels",
+   "colours": {
+    "bg": "#d8d6d2",
+    "ink": "#2a2a2a"
+   },
+   "animation": [
+    {
+     "at_s": 43.5,
+     "what": "Window falls out, graph close up",
+     "conf": "seen"
+    },
+    {
+     "at_s": 43.75,
+     "what": "Labels readable",
+     "conf": "seen"
+    },
+    {
+     "at_s": 44.25,
+     "what": "Pulled back, clusters visible",
+     "conf": "seen"
+    },
+    {
+     "at_s": 44.5,
+     "what": "Round cloud",
+     "conf": "seen"
+    },
+    {
+     "at_s": 44.75,
+     "what": "Solid disc, first caption word appears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_43.75s_sh-graph-zoomout.jpg",
+    "sh_yJK5GueSHmU_44.5s_sh-graph-zoomout.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 43.5
+    }
+   ]
+  },
+  {
+   "id": "sh-words-around-dot",
+   "name": "Payoff words around a dot",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "sh-words-around-dot",
+   "desc": "Final caption words placed around a small dark dot: key words in teal serif, the rest in dark serif; the last word lands blurred then sharpens; held to the end",
+   "layout": "Dot centred, words around it",
+   "fonts": "Serif, bold and italic (closest: EB Garamond / Lora)",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#14201c"
+   },
+   "animation": [
+    {
+     "at_s": 44.75,
+     "what": "Disc with first word",
+     "conf": "seen"
+    },
+    {
+     "at_s": 45.0,
+     "what": "Disc shrinking, three words in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 45.25,
+     "what": "Small dot, last word blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 45.5,
+     "what": "All sharp, held",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_45.5s_sh-words-around-dot.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 44.75
+    }
+   ]
+  },
+  {
+   "id": "sh-note-link-chain",
+   "name": "Note chips linked by a dashed line",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4.5,
+   "ui_id": "sh-note-link-chain",
+   "desc": "Dark green 3D note chips with a file icon and serif label; a teal dashed line draws out of one chip and the camera follows it and pulls back to the next chip (\"Project Notes\" to \"Meeting Notes\", then a whip pan to \"Ideas\" to \"Goals\"); at the end everything shrinks to a dot",
+   "layout": "Chips on cream; camera moves so the newest chip lands near the upper right",
+   "fonts": "Serif, bold and italic (closest: EB Garamond / Lora)",
+   "colours": {
+    "bg": "#e8e4de",
+    "ink": "#e8e8e4"
+   },
+   "animation": [
+    {
+     "at_s": 11.85,
+     "what": "First chip large on cream",
+     "conf": "seen"
+    },
+    {
+     "at_s": 12.25,
+     "what": "Dashed line starts drawing",
+     "conf": "seen"
+    },
+    {
+     "at_s": 12.75,
+     "what": "Camera pulls back, second chip arrives",
+     "conf": "seen"
+    },
+    {
+     "at_s": 13.25,
+     "what": "Two chips linked, held",
+     "conf": "seen"
+    },
+    {
+     "at_s": 13.75,
+     "what": "Whip pan with blur",
+     "conf": "seen"
+    },
+    {
+     "at_s": 14.25,
+     "what": "Third chip alone",
+     "conf": "seen"
+    },
+    {
+     "at_s": 15.0,
+     "what": "Line draws to the fourth chip",
+     "conf": "seen"
+    },
+    {
+     "at_s": 15.25,
+     "what": "Two chips linked",
+     "conf": "seen"
+    },
+    {
+     "at_s": 16.25,
+     "what": "Shrinks to a dot",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_12.5s_sh-note-link-chain.jpg",
+    "sh_yJK5GueSHmU_15.5s_sh-note-link-chain.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 11.85
+    }
+   ]
+  }
+ ],
+ "seen_in_existing": {
+  "sh-side-push-smear": [
+   {
+    "video": "yJK5GueSHmU",
+    "at_s": 4.0
+   }
+  ],
+  "sh-serif-stack-caption": [
+   {
+    "video": "yJK5GueSHmU",
+    "at_s": 4.25
+   },
+   {
+    "video": "yJK5GueSHmU",
+    "at_s": 24.25
+   },
+   {
+    "video": "yJK5GueSHmU",
+    "at_s": 42.0
+   }
+  ],
+  "sh-caption-blur-pop": [
+   {
+    "video": "yJK5GueSHmU",
+    "at_s": 4.5
+   },
+   {
+    "video": "yJK5GueSHmU",
+    "at_s": 24.25
+   },
+   {
+    "video": "yJK5GueSHmU",
+    "at_s": 42.0
+   },
+   {
+    "video": "yJK5GueSHmU",
+    "at_s": 45.25
+   }
+  ]
+ },
+ "transitions": [
+  {
+   "name": "Object turns edge-on and comes back as a new object",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "yJK5GueSHmU at 1.75 s"
+  },
+  {
+   "name": "Scene drops out downward with motion blur, next element already in place",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "yJK5GueSHmU at 11.55 s, 36.25 s, 43.5 s"
+  },
+  {
+   "name": "Push into a window until its text fills the frame",
+   "duration_s": 0.5,
+   "conf": "seen",
+   "evidence": "yJK5GueSHmU at 19.5 s"
+  },
+  {
+   "name": "Background brightens from dark to cream while captions slide out",
+   "duration_s": 0.5,
+   "conf": "seen",
+   "evidence": "yJK5GueSHmU at 23.75 s"
+  },
+  {
+   "name": "Whip pan with blur along a linking line",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "yJK5GueSHmU at 13.75 s"
+  }
+ ],
+ "face_cam_layouts": [],
+ "editing_shorts": {
+  "yJK5GueSHmU": {
+   "caption_style": "No running captions; key lines as stacked serif words with one or two teal italic words, last line landing blurred then sharp; graphic words on cards and chips carry the rest",
+   "zooms": "camera pushes into the window at 10.75 s and into the terminal at 19.5 s; fast pull-back at 43.75 s (seen)",
+   "camera_moves": "follows a dashed line between note chips with a whip pan at 13.75 s (seen); no presenter on screen",
+   "cuts": 6,
+   "cuts_per_min": 7.8,
+   "median_shot_s": 3.14,
+   "conf": "measured"
+  }
+ },
+ "sound_shorts": {
+  "yJK5GueSHmU": {
+   "lufs": -15.4,
+   "voice_minus_nonvoice_db": 11.0,
+   "sfx_like_hits": [
+    1.0,
+    1.5,
+    11.9,
+    17.6,
+    18.0,
+    24.4,
+    28.3,
+    31.0,
+    31.3,
+    31.7,
+    32.5,
+    34.0,
+    38.5,
+    42.4,
+    44.5
+   ],
+   "cuts_with_hit": 2,
+   "words_per_min": 182,
+   "conf": "measured"
+  }
+ },
+ "colours_shorts": {
+  "yJK5GueSHmU": [
+   [
+    "#c0c0c0",
+    0.119
+   ],
+   [
+    "#a8a8a8",
+    0.119
+   ],
+   [
+    "#909090",
+    0.102
+   ],
+   [
+    "#181818",
+    0.083
+   ],
+   [
+    "#303030",
+    0.052
+   ]
+  ]
+ },
+ "emphasis_methods": [
+  {
+   "method": "Key word in teal italic serif inside a stacked caption",
+   "conf": "seen"
+  },
+  {
+   "method": "Glow on the central logo or node cluster",
+   "conf": "seen"
+  },
+  {
+   "method": "Command typed letter by letter in an input bar",
+   "conf": "seen"
+  }
+ ],
+ "fonts": [
+  {
+   "name": "EB Garamond",
+   "role": "captions, chip and card words",
+   "conf": "inferred"
+  },
+  {
+   "name": "Silkscreen",
+   "role": "pixel title of the command window",
+   "conf": "inferred"
+  },
+  {
+   "name": "JetBrains Mono",
+   "role": "terminal text",
+   "conf": "inferred"
+  }
+ ],
+ "not_rebuilt": [
+  "Glossy 3D look of the folder, chips and cards is only approximated with flat shapes",
+  "Real app screenshots inside the feature cards are drawn as plain blocks",
+  "Exact node positions and code labels of the dense graph"
+ ]
+}

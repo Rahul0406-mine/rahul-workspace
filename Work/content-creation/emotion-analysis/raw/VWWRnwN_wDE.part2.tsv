@@ -1,0 +1,180 @@
+180	14:12	I'm just going to work there.	Continue:add	Setup:scene	-	matter-of-fact	informed	1	I'm just going to work there	-
+181	14:12	The beauty of a laptop like this is power everywhere, right?	Judge:praise	Claim:assertion	-	confident	validated	2	power everywhere	-
+182	14:19	It's my workstation and it plays nicely with my iPhone through WhatsApp and local send.	Continue:explain	Proof:example	named person or brand	matter-of-fact	informed	1	plays nicely with my iPhone	-
+183	14:24	I can easily take this to the office, you know, if I need it to.	Continue:add	Proof:example	-	matter-of-fact	informed	1	easily take this to the office	-
+184	14:24	Um like the other day I was doing some work on a platform I'm building with Lovable for you guys.	Continue:example-of	Proof:personal story	named person or brand	matter-of-fact	informed	1	a platform I'm building with Lovable	-
+185	14:33	Lovable is like another one of those AI platforms I use to get a lot of stuff done, mainly coding to be honest.	Continue:explain	Setup:definition	named person or brand	matter-of-fact	informed	1	mainly coding to be honest	-
+186	14:39	But being able to bring this laptop around and connect it to my servers at home or at the office is exactly what makes a laptop attractive, right?	Pivot:back to main topic	Claim:assertion	-	confident	validated	2	exactly what makes a laptop attractive	-
+187	14:48	At 1.48 kilos with one 140 watt USB-C charger and no giant power brick, I've got a little server like powerhouse going from my desk to the car, to the office, to anywhere else I'm going.	Continue:add	Proof:number	specific number	confident	impressed	2	1.48 kilos ... no giant power brick	-
+188	15:04	And when I'm somewhere without good Wi-Fi, I can still run an AI model right on the laptop.	Continue:add	Solution:benefit	-	confident	impressed	2	run an AI model right on the laptop	-
+189	15:11	Like no internet needed.	Continue:explain	Solution:benefit	short punch line after a long one	confident	impressed	2	no internet needed	-
+190	15:11	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yeah	Filler-only line, kept because input lines may not be dropped.
+191	15:11	This is This is the insane part.	Judge:praise	Aside:demo reaction	superlative	awed	impressed	2	This is the insane part	-
+192	15:17	Can't believe we are currently in December.	Pivot:digression	Aside:tangent	-	amused	amused	1	Can't believe we are currently in December	-
+193	15:17	Pretty crazy.	Continue:add	Aside:tangent	short punch line after a long one	amused	amused	1	Pretty crazy	-
+194	15:17	Um listen, this is This is a crazy laptop.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	This is a crazy laptop	Also returns to the main topic after the December tangent.
+195	15:23	These are the specs of this laptop.	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1	These are the specs	-
+196	15:23	128 GB of RAM.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	128 GB of RAM	-
+197	15:28	This is fully loaded, really.	Judge:verdict	Claim:assertion	-	confident	impressed	2	fully loaded	-
+198	15:28	Truthfully, uh I wasn't expecting all that much with this laptop.	Pivot:digression	Contrast:expectation vs reality	-	sincere	curious	2	I wasn't expecting all that much	-
+199	15:34	And then I kind of thought about it, man, I could make a really cool video about this because it's so freaking cool.	Continue:add	Aside:self-talk or meta	-	excited	amused	2	it's so freaking cool	-
+200	15:40	Hermes is running.	Pivot:new topic	Proof:demo	named person or brand	matter-of-fact	curious	1	Hermes is running	-
+201	15:40	I'm running a local model.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	running a local model	-
+202	15:40	Um I'm trying to learn about option trading.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	learn about option trading	The topic he is asking the local model about in the demo.
+203	15:46	I can just send this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I can just send this	-
+204	15:46	And this is not like cloud, right?	Continue:explain	Contrast:reframe	-	confident	informed	2	this is not like cloud	-
+205	15:46	It doesn't run in the cloud.	Continue:explain	Contrast:reframe	rule of three or repetition	confident	informed	1	doesn't run in the cloud	-
+206	15:51	It's running on this machine.	Continue:explain	Contrast:reframe	-	confident	informed	2	running on this machine	-
+207	15:51	So again, the model doesn't run on the cloud.	Callback:repeats a phrase	Contrast:reframe	rule of three or repetition	confident	informed	1	So again ... doesn't run on the cloud	-
+208	15:54	It runs on the machine itself.	Callback:repeats a phrase	Contrast:reframe	rule of three or repetition	confident	informed	1	runs on the machine itself	-
+209	15:54	And that is very interesting.	Judge:praise	Aside:demo reaction	-	curious	curious	1	very interesting	-
+210	15:58	So theoretically you can give it um sensitive information.	Continue:add	Solution:benefit	direct you	confident	relieved	2	give it um sensitive information	-
+211	16:02	But look at this.	Pivot:zoom in	Re-hook:best part coming	direct you	excited	curious	2	But look at this	-
+212	16:02	Now that it's running, uh the GPU is going crazy.	Continue:add	Proof:demo	-	excited	impressed	2	the GPU is going crazy	-
+213	16:02	100% utilization.	Escalate:bigger number	Proof:number	specific number; short punch line after a long one	excited	impressed	2	100% utilization	-
+214	16:07	So there's that.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	So there's that	-
+215	16:07	Um I will say the laptop for me hasn't been perfect.	Pivot:new topic	Problem:obstacle	-	sincere	curious	2	hasn't been perfect	-
+216	16:10	The other day uh I You know, I opened the lid and I couldn't really control the brightness of the display.	Continue:example-of	Problem:pain	-	frustrated	informed	1	couldn't really control the brightness	-
+217	16:18	It kind of weird, glitchy.	Continue:explain	Problem:pain	-	frustrated	informed	1	weird, glitchy	-
+218	16:18	It's happened quite a few times already.	Escalate:raise stakes	Problem:pain	-	frustrated	doubtful	2	happened quite a few times already	-
+219	16:23	Uh so there's that to be fixed.	Judge:verdict	Problem:obstacle	-	matter-of-fact	informed	1	there's that to be fixed	-
+220	16:23	With the fact that this is also an ARM platform, well uh there are some apps that I actually use that are just not compatible, so I can't use them.	Continue:add	Problem:obstacle	named person or brand	frustrated	informed	2	just not compatible, so I can't use them	-
+221	16:31	Kind of sucks.	Judge:criticize	Problem:pain	short punch line after a long one	frustrated	validated	2	Kind of sucks	-
+222	16:31	That's the nature of ARM.	Agree:concede	Claim:generalization	named person or brand	matter-of-fact	informed	1	That's the nature of ARM	-
+223	16:35	I also love the P16, okay, the blacked out one that I was using as my main laptop last year.	Pivot:new topic	Setup:context	named person or brand	sincere	informed	1	I also love the P16	-
+224	16:41	I don't like this silver model because it scratches quite easily.	Judge:criticize	Problem:pain	-	frustrated	informed	2	scratches quite easily	-
+225	16:45	I don't know if you guys can see,	Continue:add	Aside:self-talk or meta	direct you	matter-of-fact	curious	1	if you guys can see	-
+226	16:45	but because I bring it everywhere with me, uh I put bags and stuff on it, and yeah, it's kind of all scratched up a bit.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	kind of all scratched up	-
+227	16:53	Anyways, I do want to get into temps.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	I do want to get into temps	-
+228	16:53	Uh right now this is uh running fairly hot-ish.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	running fairly hot-ish	-
+229	17:00	It doesn't get hot here, which is really nice.	Disagree:correct	Proof:demo	-	confident	relieved	2	It doesn't get hot here	-
+230	17:00	Like it doesn't get as hot as like a gaming laptop.	Continue:explain	Contrast:them vs us	-	confident	impressed	2	doesn't get as hot as ... a gaming laptop	-
+231	17:05	So let me talk about thermals.	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1	let me talk about thermals	-
+232	17:05	Oh, I got my my response.	Pivot:digression	Aside:demo reaction	-	excited	amused	1	I got my my response	The local model's reply from the demo arrives.
+233	17:05	Nice.	Judge:praise	Aside:demo reaction	short punch line after a long one	excited	amused	1	Nice	-
+234	17:10	RTX Spark laptops, uh they run between 45 and 80 watts.	Pivot:back to main topic	Claim:assertion	specific number; named person or brand	matter-of-fact	informed	1	between 45 and 80 watts	-
+235	17:14	That's a fraction of what I have big gaming laptop pulls, and mine runs a hell of a lot more than just itself.	Escalate:sharper claim	Contrast:them vs us	-	confident	impressed	2	a fraction of what ... big gaming laptop pulls	-
+236	17:23	This is a laptop that connects an entire dock via USB 4.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	connects an entire dock via USB 4	-
+237	17:23	It also connects to an Ethernet dongle that provides 10 gigabit Ethernet speeds via USB 4.	Continue:add	Proof:example	specific number	matter-of-fact	impressed	1	10 gigabit Ethernet speeds	-
+238	17:31	Aside from that, I have a proper SD card reader dongle connected to the other USB 4 port cuz I mean when it's docked, the built-in reader is hard to reach and the one on my CalDigit isn't as good as this one.	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1	proper SD card reader dongle	-
+239	17:46	Some chassis will deliver different ports by the way and designs as well.	Pivot:digression	Aside:tangent	-	matter-of-fact	informed	1	Some chassis will deliver different ports	-
+240	17:50	I do find the P14 has the right amount of ports and also the right amount of vents to let this thing breathe.	Judge:verdict	Claim:assertion	named person or brand	confident	informed	2	right amount of ports ... vents	-
+241	17:57	I mean my laptop holder sure helps because it lets the entirety of the laptop kind of have proper airflow.	Continue:add	Proof:example	-	matter-of-fact	informed	1	my laptop holder sure helps	-
+242	18:04	This matters most when I'm pushing it, right?	Escalate:raise stakes	Claim:assertion	-	confident	informed	1	matters most when I'm pushing it	-
+243	18:04	Uh this thing pulls around 75 watts in short bursts.	Continue:explain	Proof:number	specific number	matter-of-fact	informed	1	around 75 watts in short bursts	-
+244	18:11	This is what more or less my Blackwell GPU with 6,144 CUDA cores does to this thing.	Continue:explain	Proof:number	specific number; named person or brand	matter-of-fact	impressed	2	Blackwell GPU with 6,144 CUDA cores	-
+245a	18:19	By the way, that's the same core count as a desktop RTX 5070,	Escalate:sharper claim	Proof:analogy	named person or brand	confident	impressed	2	same core count as a desktop RTX 5070	-
+245b	18:19	except a desktop 5070 pulls around 250 watts.	Reverse:twist	Contrast:them vs us	specific number	confident	impressed	2	desktop 5070 pulls around 250 watts	-
+246	18:28	This runs on a fraction of that, and it doesn't have VRAM the way a normal GPU does.	Continue:add	Contrast:old way vs new way	-	confident	curious	2	doesn't have VRAM the way a normal GPU	Line also holds "runs on a fraction of that" (efficiency); tagged the last part.
+247	18:35	It shares the laptop's 128 GB with the CPU.	Continue:explain	Solution:how it works	specific number	matter-of-fact	informed	1	shares the laptop's 128 GB with the CPU	-
+248	18:40	So you'll basically never run out of video memory in a game.	Continue:explain	Solution:benefit	direct you; superlative	confident	impressed	2	never run out of video memory	-
+249	18:40	Memory that moves about 300 GB a second.	Continue:add	Solution:feature	specific number	matter-of-fact	informed	1	about 300 GB a second	-
+250	18:47	A desktop RTX 5080 moves almost a thousand.	Reverse:twist	Contrast:them vs us	specific number; named person or brand	matter-of-fact	surprised	2	RTX 5080 moves almost a thousand	-
+251	18:51	So it has tons of room,	Continue:explain	Proof:analogy	-	calm teacher	informed	1	tons of room	-
+252	18:51	but a narrower road, if that makes sense.	Reverse:twist	Proof:analogy	short punch line after a long one	calm teacher	informed	2	but a narrower road	-
+253	18:56	And that's where the the AI comes in.	Pivot:new topic	Setup:context	tease of what's coming	matter-of-fact	curious	1	that's where the the AI comes in	-
+254	18:56	Inside the GPU, there are three kinds of cores, okay?	Continue:explain	Setup:context	specific number	calm teacher	curious	1	three kinds of cores	-
+255	19:02	Take a look at this.	Continue:add	Setup:scene	direct you	calm teacher	curious	1	Take a look at this	-
+256	19:02	CUDA cores draw the image, okay?	Continue:explain	Setup:definition	named person or brand	calm teacher	informed	1	CUDA cores draw the image	-
+257	19:07	RT cores calculate how light bounces, and tensor cores run AI.	Continue:add	Setup:definition	rule of three or repetition	calm teacher	informed	1	tensor cores run AI	-
+258	19:12	DLSS uses those tensor cores, right?	Continue:example-of	Solution:how it works	named person or brand	calm teacher	informed	1	DLSS uses those tensor cores	-
+259	19:12	The game renders at a lower resolution, and then AI kind of comes in and rebuilds the image back up to full resolution.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	AI ... rebuilds the image	-
+260	19:20	In games like DOOM Eternal, there are things like path tracing, for example.	Continue:add	Setup:context	named person or brand	calm teacher	informed	1	DOOM Eternal ... path tracing	-
+261	19:27	Normal games fake a lot of their lighting.	Continue:explain	Contrast:old way vs new way	-	calm teacher	informed	1	fake a lot of their lighting	-
+262	19:27	Path tracing actually simulates rays of light bouncing around the whole scene.	Continue:explain	Contrast:old way vs new way	-	calm teacher	informed	1	actually simulates rays of light	-
+263	19:34	It's like the most realistic lighting you can get and the hardest thing you can ask a GPU to do.	Escalate:sharper claim	Claim:assertion	superlative	confident	impressed	2	most realistic lighting ... the hardest thing	-
+264	19:42	And then there are effects like motion blur and radial blurs.	Continue:add	Setup:context	-	calm teacher	informed	1	motion blur and radial blurs	-
+265	19:46	Motion blur smears things as they move like a camera would.	Continue:explain	Setup:definition	-	calm teacher	informed	1	smears things as they move	-
+266	19:46	Radial blur blurs out from a center point, right?	Continue:add	Setup:definition	-	calm teacher	informed	1	blurs out from a center point	-
+267	19:54	So when you're sprinting or in a car chase, it feels like speed.	Continue:explain	Proof:example	direct you	calm teacher	informed	1	it feels like speed	-
+268	20:00	With all this, not only was I able to get a steady 35 frames per second playing DOOM Eternal at ultra settings,	Pivot:back to main topic	Proof:number	specific number; named person or brand	confident	impressed	2	a steady 35 frames per second	-
+269	20:08	but also keep this laptop running at very, very impressive temperatures internally.	Escalate:sharper claim	Proof:example	topper	confident	impressed	2	very, very impressive temperatures	-
+270	20:15	Nothing running over 75° for the most part.	Continue:explain	Proof:number	specific number	confident	impressed	2	Nothing running over 75°	-
+271	20:18	You know, what really blows me away is that this is not an open world game.	Pivot:zoom out	Claim:assertion	-	awed	curious	2	what really blows me away	Caption seems garbled; lines 271-278 compare DOOM Eternal's look with GTA.
+272	20:23	James is not an open world game.	Continue:add	Claim:assertion	rule of three or repetition	matter-of-fact	confused	1	not an open world game	"James" is likely a caption error for the game's name.
+273	20:23	In GTA 6 still manages to look so [snorts] much better.	Reverse:twist	Contrast:them vs us	named person or brand	awed	surprised	2	still manages to look so ... much better	-
+274	20:30	Uh, it's crazy.	Judge:verdict	Aside:demo reaction	-	awed	surprised	1	it's crazy	-
+275	20:30	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yeah	Filler-only line, kept because input lines may not be dropped.
+276	20:30	But don't get me wrong.	Disagree:correct	Viewer voice:voices an objection	direct you	sincere	validated	2	But don't get me wrong	-
+277	20:30	The game looks good.	Agree:concede	Claim:assertion	-	sincere	validated	1	The game looks good	-
+278	20:35	It just doesn't look as good as GTA.	Disagree:correct	Contrast:them vs us	named person or brand	sincere	informed	1	doesn't look as good as GTA	-
+279	20:35	All running on on this obviously, right?	Pivot:back to main topic	Claim:assertion	-	confident	impressed	1	All running on on this	-
+280	20:39	Very impressed with performance as well.	Judge:praise	Payoff:conclusion	-	sincere	impressed	2	Very impressed with performance	-
+281	20:39	It's been great.	Judge:praise	Aside:demo reaction	short punch line after a long one	sincere	impressed	1	It's been great	-
+282	20:39	Um, this this keeps breaking sometimes,	Disagree:correct	Problem:obstacle	-	matter-of-fact	doubtful	1	keeps breaking sometimes	-
+283	20:39	but I'm I'm averaging like uh 35 to 40 uh frames per second.	Disagree:rebut	Proof:number	specific number	confident	impressed	2	averaging like uh 35 to 40	-
+284	20:47	Thermals have also been really really good.	Continue:add	Claim:assertion	-	confident	impressed	2	Thermals have also been really really good	-
+285	20:51	This is the hottest uh I've seen it.	Continue:explain	Proof:demo	superlative	matter-of-fact	informed	1	the hottest uh I've seen it	-
+286	20:51	And it's crazy because when you touch it underneath, like it's insane how not hot this is.	Escalate:sharper claim	Proof:demo	direct you	awed	impressed	2	insane how not hot this is	-
+287	20:59	I've also got a little bit of clearance here and he doesn't really accumulate much uh [snorts] here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	doesn't really accumulate much	-
+288	21:05	Now, you surely don't pay this amount of money just to game.	Pivot:new topic	Claim:assertion	direct you	confident	curious	2	pay this amount of money just to game	-
+289	21:05	Not at all.	Continue:add	Claim:assertion	short punch line after a long one	confident	curious	2	Not at all	-
+290	21:09	This is actually to run local models, which is very interesting.	Answer:closes a question	Solution:benefit	-	confident	curious	2	actually to run local models	-
+291	21:14	And after using this for a little over a month, I kind of want to see how it performs against a $20,000 Mac Studio.	Pivot:new topic	Re-hook:tease ahead	specific number; named person or brand	curious	curious	2	against a $20,000 Mac Studio	-
+292	21:22	Um, not this.	Disagree:correct	Aside:self-talk or meta	-	matter-of-fact	informed	1	not this	-
+293	21:22	This is a $10,000 MacBook Pro,	Continue:explain	Setup:context	specific number; named person or brand	matter-of-fact	informed	1	a $10,000 MacBook Pro	-
+294	21:22	but uh I haven't really been using it since I've been on the Spark so much.	Reverse:twist	Proof:personal story	named person or brand	sincere	surprised	2	haven't really been using it	-
+295	21:29	I think it's time for me to install Hermes.	Pivot:new topic	Setup:context	named person or brand	matter-of-fact	curious	1	time for me to install Hermes	-
+296	21:29	Let me talk about Hermes a bit.	Continue:add	Setup:context	-	matter-of-fact	informed	1	Let me talk about Hermes a bit	-
+297	21:33	Hermes, an open source AI agent that runs entirely on your own machine.	Continue:explain	Setup:definition	named person or brand	matter-of-fact	informed	1	open source AI agent ... your own machine	-
+298	21:37	I've personally spent a lot of time on Apple hardware just to run AI models at home, like the Mac Studio with the M5 Ultra and now the MacBook Pro with the M5 Max.	Pivot:zoom out	Setup:credential	named person or brand	matter-of-fact	informed	1	spent a lot of time on Apple hardware	-
+299	21:46	So using Hermes, I decided to compare all three until I ran into a few hiccups cuz well, Hermes sets itself up differently on every machine, which made the results all over the place.	Continue:add	Problem:obstacle	named person or brand	matter-of-fact	informed	2	made the results all over the place	Line also holds the plan to compare all three machines; tagged the hiccup that ends it.
+300	22:00	Although before any of that, I did tweak one setting on the P14.	Pivot:digression	Setup:context	open loop; named person or brand	matter-of-fact	curious	1	tweak one setting on the P14	-
+301	22:06	So here's something I didn't know.	Continue:add	Re-hook:tease ahead	open loop	curious	curious	2	here's something I didn't know	-
+302	22:06	I guess this is what makes uh this Nvidia configuration a little bit different compared to Apple silicon in a way.	Continue:explain	Contrast:them vs us	named person or brand	matter-of-fact	curious	1	different compared to Apple silicon	-
+303	22:12	Okay, he said this laptop has 128 GB of memory,	Continue:add	Setup:context	specific number	matter-of-fact	informed	1	128 GB of memory	"he said" is likely a caption error for "I said".
+304a	22:12	but Windows is showing about a 64	Reverse:twist	Problem:obstacle	specific number	matter-of-fact	surprised	2	Windows is showing about a 64	-
+304b	22:12	uh really?	Doubt:rhetorical really?	Aside:self-talk or meta	short punch line after a long one	skeptical	surprised	2	really?	-
+305	22:20	And that's where it caps at.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	that's where it caps at	-
+306	22:20	And then I was like, okay, well, where's the rest of that 64 GB of memory?	Continue:add	Setup:rhetorical question	specific number	curious	curious	2	where's the rest of that 64 GB	-
+307	22:26	Where can I go get?	Continue:add	Setup:rhetorical question	-	curious	curious	1	Where can I go get?	-
+308	22:26	Well, that is reserved for the GPU.	Answer:answers own question	Payoff:reveal	-	matter-of-fact	informed	2	reserved for the GPU	-
+309	22:30	And even though it's literally split in half, this is how they share their memory pool.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	how they share their memory pool	-
+310	22:36	Now, I can change that, okay?	Reverse:twist	Solution:reveal	open loop	confident	hopeful	2	I can change that	-
+311	22:36	Nvidia made this app, okay?	Continue:explain	Solution:reveal	named person or brand	matter-of-fact	informed	1	Nvidia made this app	-
+312	22:39	The Nvidia app.	Continue:add	Solution:reveal	named person or brand; short punch line after a long one	matter-of-fact	informed	1	The Nvidia app	-
+313	22:39	We're all We all know about the Nvidia app, right?	Agree:yes-and	Setup:context	direct you; named person or brand	matter-of-fact	validated	1	We all know about the Nvidia app	-
+314	22:39	You use a lot a lot to update your drivers and what not.	Continue:explain	Setup:context	direct you	matter-of-fact	validated	1	update your drivers	-
+315	22:46	But I can top it up to 96 gigabyte and then the rest is pretty much reserved as a safety measure for Windows from what I understand.	Callback:returns to an earlier point	Solution:how it works	specific number	confident	impressed	2	top it up to 96 gigabyte	-
+316	22:54	Now, why would you do that?	Continue:add	Setup:rhetorical question	direct you	curious	curious	1	why would you do that?	-
+317	22:54	Well, essentially more memory means bigger models.	Answer:answers own question	Solution:benefit	-	calm teacher	informed	2	more memory means bigger models	-
+318	22:59	For Mac, you don't even get this option from what I can recall.	Escalate:sharper claim	Contrast:them vs us	named person or brand	confident	impressed	2	For Mac, you don't even get this option	-
+319	22:59	But this does mean that the trade-off is that Windows gets less.	Agree:concede	Problem:obstacle	named person or brand	sincere	informed	1	Windows gets less	-
+320	23:07	Now, let me apply this and I'll restart it now.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	let me apply this	-
+321	23:07	What you need to know about AI is that it doesn't read words.	Pivot:new topic	Setup:definition	direct you	calm teacher	curious	2	it doesn't read words	-
+322	23:14	It reads tokens.	Continue:explain	Contrast:reframe	short punch line after a long one	calm teacher	informed	2	It reads tokens	-
+323	23:14	A token is about three quarters of a word.	Continue:explain	Setup:definition	specific number	calm teacher	informed	1	about three quarters of a word	-
+324	23:18	So tokens per second is just like the speed.	Continue:explain	Setup:definition	-	calm teacher	informed	1	tokens per second is just like the speed	-
+325	23:18	The two numbers that matter are how fast it reads your prompt and how fast it writes the answer.	Continue:add	Setup:definition	specific number; direct you	calm teacher	informed	1	The two numbers that matter	-
+326	23:27	To make it fair, I took Hermes out of the equation, right?	Callback:returns to an earlier point	Setup:context	named person or brand	matter-of-fact	informed	1	took Hermes out of the equation	-
+327	23:31	Because it sets itself up differently on each machine like I said.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	like I said	-
+328	23:35	I loaded Qwen 3.8, a 27 billion parameter model.	Continue:add	Setup:context	named person or brand; specific number	matter-of-fact	informed	1	a 27 billion parameter model	-
+329	23:39	Same file, same engine, same settings, just chip versus chip.	Continue:explain	Setup:context	rule of three or repetition	confident	informed	2	Same file, same engine, same settings	-
+330	23:44	Reading the prompt, the P14 827 tokens per second.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	827 tokens per second	-
+331	23:50	Writing the answer, the P14 15 tokens per second.	Continue:add	Proof:number	specific number	matter-of-fact	surprised	2	15 tokens per second	-
+332	23:55	Every word the AI writes, it has to read the entire model from memory again.	Continue:explain	Setup:definition	-	calm teacher	informed	1	read the entire model from memory again	-
+333	24:01	So writing speed comes down to one thing.	Continue:explain	Claim:rule	delayed reveal	calm teacher	curious	2	comes down to one thing	-
+334	24:01	How fast the memory is.	Answer:closes a question	Payoff:reveal	short punch line after a long one	calm teacher	informed	2	How fast the memory is	-
+335	24:06	The P14, well, it's about 300 gigabytes a second.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	about 300 gigabytes a second	-
+336	24:10	I mean, you guys remember the narrow road from the gaming chapter?	Callback:returns to an earlier point	Proof:analogy	direct you	calm teacher	validated	2	the narrow road from the gaming chapter	-
+337	24:10	This is it.	Answer:closes a question	Payoff:reveal	short punch line after a long one	calm teacher	validated	2	This is it	-
+338	24:14	But 15 tokens a second is about 11 words a second.	Disagree:rebut	Proof:number	specific number	confident	relieved	2	about 11 words a second	-
+339	24:19	That is still faster than I can read.	Continue:explain	Claim:assertion	-	confident	relieved	2	still faster than I can read	-
+340	24:19	That's memory bandwidth.	Continue:add	Payoff:lesson	short punch line after a long one	calm teacher	informed	1	That's memory bandwidth	-
+341	24:23	And Apple, well, you guys guessed it.	Pivot:new topic	Setup:context	delayed reveal; named person or brand	confident	curious	1	you guys guessed it	-
+342	24:23	They have a lot of it.	Answer:closes a question	Claim:assertion	short punch line after a long one	confident	informed	1	They have a lot of it	-
+343	24:23	The MacBook Pro reads uh about the same speed and writes a tiny bit faster.	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1	writes a tiny bit faster	-
+344	24:31	And the Mac Studio, well, it's a desktop and it's it's faster again.	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1	it's faster again	-
+345	24:35	But these machines are built for very different people.	Disagree:rebut	Claim:assertion	-	confident	validated	2	built for very different people	-
+346	24:40	For references, I ran the same test on my Mac and here are the results.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	here are the results	-
+347	24:45	Now, where does that leave the P14?	Pivot:zoom out	Setup:rhetorical question	named person or brand	curious	curious	2	where does that leave the P14?	-
+348	24:45	It's first generation hardware in a smaller body, 14 in and weighs 1.48 kilos versus the 16-in MacBook at 214, right?	Answer:answers own question	Contrast:them vs us	specific number; named person or brand	matter-of-fact	informed	1	first generation hardware in a smaller body	-
+349	24:59	It runs CUDA, which is what most AI tools are built for first, and you get to decide how much memory the GPU gets.	Continue:add	Solution:benefit	direct you; named person or brand	confident	wanting	2	you get to decide how much memory	-
+350	25:07	After a few weeks with it, that's that's what stuck with me really.	Judge:verdict	Payoff:conclusion	-	sincere	informed	1	that's what stuck with me	-
+351	25:07	So if you want local AI, real PC gaming, and something this light, that's exactly what this was built for.	Callback:recap	Payoff:conclusion	rule of three or repetition; direct you	confident	wanting	3	exactly what this was built for	-
+352	25:16	A few weeks ago, I was ready to give up on Windows laptops.	Pivot:zoom out	Connect:personal backstory	named person or brand	vulnerable	curious	2	ready to give up on Windows laptops	-
+353	25:23	This one made me rethink that.	Reverse:twist	Contrast:before/after	short punch line after a long one	sincere	hopeful	3	made me rethink that	-
+354	25:23	I think they're just getting started.	Escalate:sharper claim	Claim:prediction	-	confident	hopeful	2	they're just getting started	-
+355	25:27	NVIDIA spent years building this on a racetrack most of us will never see.	Callback:returns to the hook	Claim:assertion	named person or brand	awed	impressed	2	a racetrack most of us will never see	Ties back to the opening on Nvidia's data-center R&D.
+356	25:33	So is NVIDIA really coming for Apple?	Callback:returns to the hook	Payoff:conclusion	unanswered question; named person or brand	curious	curious	3	is NVIDIA really coming for Apple?	Repeats the hook line "I think Nvidia is coming for Apple" (part 1, line 8) as a question.
+357	25:33	I guess uh it's to be seen.	Answer:closes a question	Payoff:conclusion	unanswered question	humble	curious	2	it's to be seen	-

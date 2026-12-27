@@ -1,0 +1,8 @@
+[  0.00-  4.34] This new AI tool works like OpenClaw, except its setup is 10 times simpler.
+[  4.66-  8.88] All you need to do is sign up, give it access to your mail, meetings, other relevant apps,
+[  8.94- 14.42] and that's it. Now, you can simply ask it to organize your inbox or schedule meetings directly
+[ 14.42- 19.22] through iMessage. But for it to do that proactively, you need to constantly feed it context.
+[ 19.54- 24.56] It could be by sending voice memos or even adding Lindy AI to your meetings. This way,
+[ 24.74- 29.04] if it hears you say, I didn't know about that, it'll literally start researching the topic
+[ 29.04- 34.14] and text you all the information you need now you can build around it by listing down every task you
+[ 34.14- 40.14] do in a week if more than 60 of that is recurring like these just hand it off to lindy.ai

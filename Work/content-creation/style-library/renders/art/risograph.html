@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#F4EFE2}svg{display:block}.b{mix-blend-mode:multiply}text{font-family:'Dela Gothic One'}</style>
+<svg id="s" width="1080" height="1350" viewBox="0 0 1080 1350"></svg><script>
+const P='#FF48B0',B='#1D5CB8',Y='#FFD91A';
+let h=`<defs><filter id="g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 5.6" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter><filter id="g2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="9"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 5.3"/><feComposite in="SourceGraphic" operator="in" in2="SourceGraphic" result="z"/><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="9"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 5.2" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></defs><rect width="1080" height="1350" fill="#F4EFE2"/>`;
+const dots=(cx,cy,R,fn,s=15,a=.4)=>{let o='';for(let i=-90;i<90;i++)for(let j=-90;j<90;j++){const x=(i*Math.cos(a)-j*Math.sin(a))*s,y=(i*Math.sin(a)+j*Math.cos(a))*s;if(x*x+y*y<R*R){const r=fn(x/R,y/R)*s*.72;if(r>.7)o+=`<circle cx="${(cx+x).toFixed(1)}" cy="${(cy+y).toFixed(1)}" r="${r.toFixed(1)}"/>`}}return o};
+// yellow layer
+h+=`<g class="b" fill="${Y}" filter="url(#g)"><circle cx="560" cy="640" r="380"/><path d="M60 1090h960v120H60z"/></g>`;
+// pink layer (offset 7,-5)
+h+=`<g class="b" fill="${P}" filter="url(#g)" transform="translate(8 -6)">${dots(560,640,380,(x,y)=>Math.max(0,(y+.75)/1.7))}<path d="M330 1090l150-600h100l150 600h-90l-28-120H448l-28 120z"/><circle cx="530" cy="430" r="66"/><path d="M700 800h270v180H700z"/></g>`;
+// blue layer
+let t='';for(let i=0;i<5;i++){const y=560+i*106,w=34+i*27,w2=w+27;t+=`M${530-w} ${y}L${530+w2} ${y+106}M${530+w} ${y}L${530-w2} ${y+106}M${530-w} ${y}H${530+w}`}
+h+=`<g class="b" fill="none" stroke="${B}" filter="url(#g2)"><path d="M496 490L364 1090M564 490L696 1090${t}" stroke-width="17"/><g stroke-width="24"><path d="M430 330a141 141 0 0 0 0 200M630 330a141 141 0 0 1 0 200"/><path d="M360 262a238 238 0 0 0 0 336M700 262a238 238 0 0 1 0 336"/><path d="M290 194a334 334 0 0 0 0 472M770 194a334 334 0 0 1 0 472" transform="translate(0 0)"/></g><circle cx="530" cy="430" r="34" fill="${B}"/><path d="M700 800h270v180H700zl135 104l135-104" stroke-width="13" stroke-linejoin="round"/></g>`;
+h+=`<g class="b" fill="${B}" filter="url(#g2)"><path d="M60 1078h960v14H60z"/><path d="M70 1078V880h110v-70h70v268zM860 1078v-60h50v-24h80v84z"/></g><g fill="#F4EFE2" ><path d="M96 910h22v26H96zM138 910h22v26h-22zM96 960h22v26H96zM138 960h22v26h-22zM96 1010h22v26H96z"/></g>`;
+const T=(f,dx,dy,e)=>`<g class="b" fill="${f}" filter="url(#${e})" transform="translate(${dx} ${dy})"><text x="60" y="142" font-size="89">BUYING SIGNAL</text></g>`;
+h+=T(P,8,-6,'g')+T(B,0,0,'g2');
+h+=`<g class="b" fill="${B}" filter="url(#g2)"><text x="78" y="1168" font-size="42">Find it before you write the email</text><text x="60" y="1284" font-size="34">Rahul on GTM</text></g><g class="b"><circle cx="880" cy="1272" r="24" fill="${Y}"/><circle cx="926" cy="1272" r="24" fill="${P}"/><circle cx="972" cy="1272" r="24" fill="${B}"/></g>`;
+s.innerHTML=h</script>

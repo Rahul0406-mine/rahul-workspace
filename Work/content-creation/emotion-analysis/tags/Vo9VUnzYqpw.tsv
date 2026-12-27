@@ -1,0 +1,210 @@
+n	ts	move	function	devices	stance	feeling	intensity
+1	00:00:00	Start:-	Hook:result first	specific number; named person or brand	confident	impressed	3
+2	00:00:00	Escalate:sharper claim	Hook:bold claim	specific number; named person or brand	excited	surprised	3
+3	00:00:29	Continue:explain	Proof:number	specific number; short punch line after a long one	confident	impressed	2
+4	00:00:29	Escalate:bigger number	Setup:credential	specific number; named person or brand	confident	impressed	2
+5	00:00:29	Judge:praise	Claim:assertion	named person or brand	sincere	informed	1
+6	00:00:29	Reverse:twist	Problem:obstacle	-	matter-of-fact	curious	2
+7	00:00:29	Continue:explain	Solution:price or free or access	specific number	confident	impressed	3
+8	00:00:50	Pivot:zoom out	Hook:outcome promise	tease of what's coming; direct "you"	confident	hopeful	3
+9	00:00:50	Continue:add	Aside:self-talk or meta	signature phrase or ritual	excited	curious	1
+10	00:01:02	Pivot:new topic	Setup:context	-	sincere	informed	1
+11	00:01:02	Continue:add	Connect:care or values	-	sincere	informed	1
+12	00:01:02	Continue:explain	Aside:self-talk or meta	-	sincere	curious	1
+13	00:01:02	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1
+14	00:01:02	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+15	00:01:02	Continue:add	Re-hook:tease ahead	tease of what's coming	sincere	curious	2
+16	00:01:02	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1
+17	00:01:02	Continue:explain	Connect:care or values	rule of three or repetition	excited	curious	1
+18	00:01:02	Continue:add	Connect:care or values	rule of three or repetition	excited	curious	1
+19	00:01:02	Pivot:back to main topic	Setup:rhetorical question	unanswered question	curious	curious	2
+20	00:01:02	Answer:answers own question	Problem:obstacle	specific number; named person or brand	confident	impressed	2
+21	00:01:25	Continue:example-of	Problem:obstacle	specific number; named person or brand	frustrated	informed	2
+22	00:01:25	Judge:criticize	Problem:pain	-	frustrated	validated	2
+23	00:01:25	Escalate:sharper claim	Problem:pain	-	frustrated	validated	2
+24	00:01:55	Continue:add	Problem:obstacle	named person or brand	matter-of-fact	informed	2
+25	00:02:13	Answer:answers own question	Connect:personal backstory	named person or brand	matter-of-fact	informed	1
+26	00:02:13	Continue:add	Connect:personal backstory	specific number; named person or brand	matter-of-fact	surprised	2
+27	00:02:28	Escalate:bigger number	Problem:pain	specific number	matter-of-fact	surprised	2
+28	00:02:28	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1
+29	00:02:28	Judge:praise	Solution:benefit	-	confident	informed	2
+30	00:02:28	Continue:explain	Solution:price or free or access	specific number; named person or brand	confident	informed	2
+31	00:02:28	Escalate:sharper claim	Proof:personal story	superlative; named person or brand	excited	impressed	3
+32	00:02:28	Pivot:new topic	Solution:how it works	named person or brand	humble	informed	1
+33	00:02:58	Continue:add	Solution:feature	named person or brand	excited	informed	1
+34	00:02:58	Continue:explain	Solution:how it works	-	humble	amused	1
+35	00:02:58	Continue:example-of	Proof:demo	-	matter-of-fact	curious	1
+36	00:03:24	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+37	00:03:24	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+38	00:03:24	Continue:add	Aside:joke	-	amused	amused	2
+39	00:03:24	Judge:praise	Aside:demo reaction	named person or brand	amused	impressed	1
+40	00:03:24	Continue:add	Claim:assertion	superlative	excited	curious	2
+41	00:03:24	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1
+42	00:03:24	Continue:add	Proof:number	specific number	amused	impressed	2
+43	00:03:24	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1
+44	00:03:24	Continue:add	Proof:demo	named person or brand	humble	amused	1
+45	00:03:54	Judge:praise	Proof:number	specific number	excited	impressed	2
+46	00:03:54	Continue:explain	Proof:analogy	-	calm teacher	informed	1
+47	00:03:54	Continue:add	Solution:feature	specific number	matter-of-fact	impressed	1
+48	00:03:54	Continue:explain	Contrast:reframe	direct "you"	calm teacher	curious	2
+49	00:04:23	Continue:explain	Contrast:reframe	-	calm teacher	informed	2
+50	00:04:23	Continue:add	Claim:assertion	-	calm teacher	informed	1
+51	00:04:23	Continue:add	Claim:assertion	direct "you"	calm teacher	informed	1
+52	00:04:23	Continue:add	Contrast:them vs us	specific number	calm teacher	informed	2
+53	00:04:23	Judge:verdict	Payoff:conclusion	-	calm teacher	informed	1
+54	00:04:23	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+55	00:04:23	Pivot:new topic	Solution:feature	named person or brand	matter-of-fact	informed	1
+56	00:04:23	Continue:explain	Solution:feature	named person or brand	excited	informed	1
+57	00:04:23	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1
+58	00:04:52	Continue:explain	Setup:context	-	matter-of-fact	informed	1
+59	00:04:52	Continue:explain	Solution:feature	rule of three or repetition	matter-of-fact	informed	1
+60	00:04:52	Callback:returns to an earlier point	Solution:benefit	named person or brand	matter-of-fact	informed	1
+61	00:04:52	Agree:concede	Claim:assertion	named person or brand	matter-of-fact	informed	1
+62	00:04:52	Continue:example-of	Proof:example	named person or brand	matter-of-fact	curious	1
+63	00:05:15	Continue:explain	Solution:feature	-	matter-of-fact	informed	1
+64	00:05:15	Continue:explain	Contrast:reframe	named person or brand	matter-of-fact	informed	1
+65	00:05:15	Continue:explain	Contrast:reframe	named person or brand	matter-of-fact	informed	1
+66	00:05:15	Continue:add	Claim:assertion	-	matter-of-fact	informed	1
+67	00:05:15	Agree:concede	Claim:assertion	named person or brand	humble	informed	2
+68	00:05:15	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1
+69	00:05:15	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1
+70	00:05:15	Continue:add	Claim:assertion	-	matter-of-fact	informed	1
+71	00:05:15	Continue:add	Solution:benefit	-	excited	wanting	2
+72	00:05:15	Pivot:zoom out	Claim:prediction	named person or brand	confident	curious	2
+73	00:05:40	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+74	00:05:40	Pivot:new topic	Solution:feature	named person or brand	matter-of-fact	informed	1
+75	00:05:40	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+76	00:05:40	Continue:explain	Solution:feature	named person or brand	matter-of-fact	informed	1
+77	00:05:40	Continue:add	Solution:feature	named person or brand	matter-of-fact	informed	1
+78	00:05:40	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1
+79	00:05:40	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+80	00:05:40	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+81	00:05:40	Callback:returns to an earlier point	Solution:price or free or access	named person or brand	confident	impressed	2
+82	00:05:40	Continue:add	Solution:price or free or access	specific number; named person or brand	confident	impressed	2
+83	00:06:09	Judge:praise	Aside:demo reaction	rule of three or repetition	excited	impressed	1
+84	00:06:09	Callback:returns to an earlier point	Claim:assertion	-	excited	curious	2
+85	00:06:09	Continue:example-of	Contrast:old way vs new way	specific number; named person or brand	matter-of-fact	surprised	2
+86	00:06:09	Escalate:raise stakes	Problem:pain	-	frustrated	validated	2
+87	00:06:09	Continue:explain	Problem:pain	direct "you"	frustrated	validated	1
+88	00:06:09	Callback:returns to the hook	Contrast:old way vs new way	specific number	confident	impressed	3
+89	00:06:09	Callback:repeats a phrase	Contrast:old way vs new way	specific number; short punch line after a long one	confident	impressed	3
+90	00:06:09	Pivot:to offer or sponsor	Solution:reveal	direct "you"; superlative	confident	wanting	2
+91	00:06:39	Pivot:back to main topic	Aside:self-talk or meta	direct "you"	confident	informed	1
+92	00:07:04	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; named person or brand	excited	curious	2
+93	00:07:04	Answer:delivers a promise	Solution:reveal	named person or brand	excited	curious	2
+94	00:07:31	Continue:explain	Teach:tip	named person or brand	calm teacher	informed	2
+95	00:07:31	Continue:add	Setup:context	specific number	matter-of-fact	informed	1
+96	00:07:31	Continue:explain	Solution:benefit	-	calm teacher	informed	1
+97	00:07:31	Continue:add	Solution:how it works	named person or brand	matter-of-fact	informed	2
+98	00:07:48	Continue:add	Solution:how it works	specific number	matter-of-fact	impressed	1
+99	00:08:04	Continue:add	Setup:context	specific number	matter-of-fact	curious	1
+100	00:08:04	Continue:explain	Proof:number	specific number	excited	impressed	3
+101	00:08:28	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1
+102	00:08:35	Continue:add	Setup:context	-	matter-of-fact	informed	1
+103	00:08:35	Continue:explain	Solution:benefit	named person or brand	confident	informed	1
+104	00:08:35	Escalate:sharper claim	Solution:benefit	-	confident	impressed	2
+105	00:08:35	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1
+106	00:08:35	Continue:add	Claim:assertion	named person or brand	confident	informed	1
+107	00:08:35	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1
+108	00:08:35	Continue:explain	Solution:benefit	specific number	excited	impressed	2
+109	00:09:01	Continue:add	Solution:feature	-	matter-of-fact	informed	1
+110	00:09:12	Continue:explain	Solution:how it works	rule of three or repetition	calm teacher	informed	1
+111	00:09:12	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+112	00:09:12	Judge:praise	Aside:demo reaction	short punch line after a long one	excited	impressed	2
+113	00:09:12	Continue:add	Solution:how it works	-	matter-of-fact	informed	1
+114	00:09:12	Callback:returns to an earlier point	Solution:feature	superlative	confident	impressed	2
+115	00:09:12	Continue:explain	Solution:feature	rule of three or repetition; named person or brand	matter-of-fact	informed	1
+116	00:09:41	Continue:add	Solution:how it works	named person or brand	matter-of-fact	informed	1
+117	00:09:41	Continue:explain	Solution:benefit	-	confident	hopeful	2
+118	00:09:41	Continue:example-of	Proof:number	specific number; named person or brand	matter-of-fact	informed	2
+119	00:09:41	Escalate:bigger number	Contrast:them vs us	specific number; superlative	confident	impressed	3
+120	00:09:41	Pivot:digression	Setup:context	open loop	amused	curious	2
+121	00:09:41	Continue:explain	Proof:personal story	-	amused	curious	1
+122	00:09:41	Continue:add	Viewer voice:voices an objection	-	amused	curious	1
+123	00:09:41	Agree:concede	Proof:personal story	-	amused	curious	1
+124	00:09:41	Disagree:rebut	Proof:personal story	delayed reveal	confident	curious	2
+125	00:09:41	Reverse:reveal	Payoff:reveal	delayed reveal; short punch line after a long one	confident	surprised	2
+126	00:10:11	Judge:praise	Proof:personal story	-	amused	impressed	2
+127	00:10:11	Pivot:new topic	Solution:reveal	list counter	matter-of-fact	curious	2
+128	00:10:11	Continue:explain	Solution:feature	-	confident	informed	1
+129	00:10:11	Continue:explain	Solution:how it works	named person or brand; specific number	matter-of-fact	informed	1
+130	00:10:11	Continue:add	Solution:benefit	superlative	confident	wanting	2
+131	00:10:11	Continue:add	Solution:feature	-	excited	impressed	1
+132	00:10:38	Continue:explain	Claim:generalization	-	calm teacher	informed	1
+133	00:10:38	Continue:explain	Claim:generalization	-	calm teacher	informed	1
+134	00:10:38	Continue:explain	Payoff:conclusion	-	confident	informed	2
+135	00:10:38	Escalate:sharper claim	Contrast:them vs us	short punch line after a long one	confident	impressed	2
+136	00:10:38	Continue:add	Contrast:them vs us	-	confident	impressed	1
+137	00:10:38	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+138	00:10:38	Pivot:new topic	Solution:reveal	-	excited	curious	2
+139	00:10:38	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1
+140	00:11:11	Continue:explain	Proof:demo	specific number	matter-of-fact	informed	1
+141	00:11:11	Continue:add	Claim:prediction	open loop	excited	curious	1
+142	00:11:11	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+143	00:11:40	Continue:add	Solution:feature	-	matter-of-fact	informed	1
+144	00:11:40	Judge:praise	Claim:prediction	tease of what's coming	excited	wanting	2
+145	00:12:08	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+146	00:12:08	Continue:explain	Proof:example	-	matter-of-fact	informed	1
+147	00:12:08	Pivot:new topic	Solution:reveal	named person or brand	matter-of-fact	curious	1
+148	00:12:08	Continue:explain	Problem:pain	named person or brand	matter-of-fact	informed	1
+149	00:12:37	Continue:add	Aside:tangent	named person or brand	matter-of-fact	informed	1
+150	00:12:37	Pivot:back to main topic	Solution:how it works	-	matter-of-fact	informed	1
+151	00:12:37	Continue:add	Solution:how it works	rule of three or repetition	matter-of-fact	informed	1
+152	00:12:37	Continue:add	Solution:how it works	rule of three or repetition	matter-of-fact	informed	1
+153	00:12:37	Continue:add	Teach:framework name	named person or brand	amused	informed	1
+154	00:12:37	Pivot:new topic	Aside:self-talk or meta	-	matter-of-fact	informed	1
+155	00:12:37	Continue:explain	Solution:reveal	list counter	matter-of-fact	curious	1
+156	00:12:37	Continue:add	Solution:feature	specific number	confident	impressed	2
+157	00:12:37	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+158	00:12:37	Continue:add	Claim:rule	-	sincere	informed	1
+159	00:13:06	Continue:explain	Solution:benefit	-	confident	impressed	2
+160	00:13:06	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1
+161	00:13:06	Continue:add	Solution:feature	superlative	matter-of-fact	informed	1
+162	00:13:17	Pivot:zoom in	Proof:demo	direct "you"	matter-of-fact	confused	1
+163	00:13:17	Continue:explain	Setup:context	-	matter-of-fact	informed	1
+164	00:13:17	Continue:explain	Contrast:reframe	-	matter-of-fact	informed	1
+165	00:13:17	Continue:explain	Setup:context	-	matter-of-fact	informed	1
+166	00:13:17	Pivot:back to main topic	Proof:demo	direct "you"	matter-of-fact	informed	1
+167	00:13:17	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+168	00:13:17	Continue:add	Solution:how it works	-	matter-of-fact	informed	1
+169	00:13:17	Continue:explain	Proof:example	named person or brand	excited	informed	2
+170	00:13:41	Continue:explain	Solution:feature	-	matter-of-fact	informed	1
+171	00:13:41	Callback:returns to an earlier point	Solution:how it works	named person or brand	matter-of-fact	informed	1
+172	00:13:41	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1
+173	00:13:41	Continue:add	Solution:benefit	named person or brand; superlative	excited	impressed	2
+174	00:13:41	Judge:verdict	Payoff:conclusion	-	confident	wanting	2
+175	00:13:41	Pivot:to offer or sponsor	Re-hook:tease ahead	named person or brand; tease of what's coming	excited	curious	2
+176	00:14:10	Continue:add	Re-hook:tease ahead	named person or brand; open loop	excited	curious	2
+177	00:14:10	Pivot:to CTA	CTA:soft CTA	-	excited	curious	2
+178	00:14:10	Pivot:new topic	Viewer voice:empathy	direct "you"	empathetic	validated	2
+179	00:14:10	Continue:explain	Proof:personal story	direct "you"	humble	hopeful	2
+180	00:14:26	Agree:concede	Proof:personal story	named person or brand	confident	hopeful	2
+181	00:14:26	Judge:verdict	Claim:assertion	superlative	confident	impressed	2
+182	00:14:26	Pivot:new topic	Teach:tip	direct "you"	calm teacher	motivated	2
+183	00:14:45	Continue:explain	Teach:warning	-	calm teacher	validated	1
+184	00:14:45	Continue:explain	Teach:step	direct "you"; superlative	calm teacher	motivated	1
+185	00:14:45	Continue:example-of	Proof:personal story	-	matter-of-fact	informed	1
+186	00:14:45	Continue:explain	Problem:pain	superlative	matter-of-fact	validated	2
+187	00:14:45	Reverse:plot turn	Proof:number	specific number	excited	impressed	3
+188	00:15:11	Callback:repeats a phrase	Proof:personal story	specific number	excited	impressed	2
+189	00:15:28	Continue:add	Proof:personal story	-	matter-of-fact	informed	1
+190	00:15:28	Continue:add	Teach:warning	direct "you"	sincere	validated	1
+191	00:15:28	Disagree:rebut	Stakes:gain	-	confident	motivated	2
+192	00:15:28	Continue:add	Connect:care or values	superlative	confident	motivated	1
+193	00:15:28	Pivot:back to main topic	Teach:tip	direct "you"; named person or brand	calm teacher	motivated	2
+194	00:15:57	Continue:add	Teach:warning	named person or brand	sincere	informed	2
+195	00:15:57	Continue:add	Aside:self-talk or meta	-	humble	informed	1
+196	00:15:57	Pivot:zoom out	Re-hook:mid-video call-out	direct "you"; open loop	confident	called out	2
+197	00:16:26	Continue:explain	Teach:tip	direct "you"	calm teacher	motivated	1
+198	00:16:26	Callback:recap	Teach:step	rule of three or repetition; named person or brand	calm teacher	motivated	2
+199	00:16:26	Pivot:to offer or sponsor	CTA:link	direct "you"	confident	wanting	2
+200	00:16:26	Continue:explain	Proof:case study	named person or brand; specific number	confident	impressed	2
+201	00:16:26	Continue:add	Proof:number	specific number	confident	impressed	2
+202	00:16:26	Continue:add	Proof:case study	named person or brand; specific number	confident	impressed	2
+203	00:16:26	Continue:add	Claim:hypothetical	specific number; open loop	confident	curious	1
+204	00:16:55	Escalate:bigger number	Claim:hypothetical	specific number	excited	impressed	3
+205	00:16:55	Continue:explain	Setup:definition	-	matter-of-fact	informed	1
+206	00:16:55	Judge:praise	Aside:demo reaction	short punch line after a long one; superlative	awed	impressed	2
+207	00:16:55	Continue:add	Proof:case study	named person or brand; specific number	confident	impressed	2
+208	00:16:55	Callback:repeats a phrase	CTA:link	rule of three or repetition	confident	wanting	2
+209	00:16:55	Callback:to another video	CTA:watch next video	specific number; named person or brand	confident	curious	2

@@ -1,0 +1,147 @@
+[00:00] Guys, if you genuinely enjoy our videos, please subscribe to the channel, give this video a like so we can keep reviewing cool stuff.
+[00:06] This here is my RTX Spark laptop, and that right there used to be my old gaming PC.
+[00:12] It has a 3080, a Ryzen 950 800X, and only 16 GB of RAM.
+[00:18] DDR4 on top of that. And honestly guys, I've been like I've been struggling, man.
+[00:22] Like hard because editing DaVinci with FX3 footage and stuff [music] well, it's been complicated doing it at home because of the specs.
+[00:30] Now, if you guys saw my server video, you know that I have a $17,000 Mac Studio sitting in here acting as a I
+[00:39] guess an LLM server, if you want to call it that. Now, by no means do I want to go out there and spend that money to be able to replace my my Windows PC,
+[00:48] but I tried to build another Windows PC and I just can't get myself to spend less than $10,000 for a Windows PC.
+[00:56] So now with a new MacBook in store in literally like 2 hours, I'm like, should I just maybe switch to Mac completely?
+[01:04] I'm having a bit of a first world problem. You see, at the moment, Apple is winning this power efficiency race.
+[01:12] And on top of that, speccing a MacBook is slowly becoming more convenient for your wallet, unlike PC where your hardware doesn't really give
+[01:20] you a bank for your buck. Not anymore at least because not only are GPUs insanely expensive, but memory and storage I mean,
+[01:29] the prices just don't even make sense anymore. And so if you want something really, really good for gaming and creative work, a Windows PC
+[01:38] with a proper GPU will for sure cost you more than $5,000.
+[01:43] And yes, RTX Spark laptops are currently being offered. I'm actually reviewing one as we speak, but that's a conversation for another day
+[01:52] because today today is the day where I might just [music] put Windows PCs on the side.
+[01:58] The variety and power that Apple currently with Apple's silicon at different prices [music] is why I believe this company will save computing
+[02:06] for the average consumer. Also, I'm mainly an Android user just using the Duo for review purposes, but I'll quickly show you how
+[02:15] having an Android doesn't hinder your Mac experience. Literally had an alarm for this occasion.
+[02:23] So we're at the mall, you know, waiting for the store to open so we can go get this MacBook Pro.
+[02:28] Yeah. [music] Well,
+[02:40] that's nice. There's literally nobody here. I guess nobody cares about MacBook.
+[02:44] >> What? >> Or people don't have the money to buy a $4,000 laptop.
+[02:48] I'm actually getting the base model, so yeah. Sure,
+[03:00] the guy who sold us the MacBook watches the channel. Shout out to you, my man.
+[03:04] Thank you for the help. I'm thinking of going to the office to actually unbox this.
+[03:08] And then I'll bring it to my man cave and I'll show it to you guys.
+[03:13] Yo, I swear this truck feels like you know the movie Step Brothers? So much room for activities.
+[03:17] >> Look at all the floor space. So many activities. >> Yeah, that's what it feels like.
+[03:22] MacBook Pro in 2026 [music] Pro LED XDR display, I should say.
+[03:28] I got the silver model, guys, cuz for reals, it's the best color for an Apple computer in my opinion.
+[03:34] Now, I did not get the nano-texture panel because I genuinely think a gloss panel for an XDR display is the way to go.
+[03:42] I also got a fully [music] base model to show you guys how easily this replaces my current desktop.
+[03:49] My unit is actually supposed to get here Monday. I got a really high-spec [music] laptop, but I'm excited to show you guys because I've been low-key itching to
+[03:57] go back to a Mac and I've been waiting for the longest time for quote-unquote redesign, which really barely is a redesign.
+[04:06] It's 0.5 mm thinner, and the 14 in now weighs 3 lb, half a pound lighter than before.
+[04:14] I swear this is not a gimmick. You actually feel it right away.
+[04:19] Apple says the OLED panel is what made this possible because [music] its display stack is thinner than the old mini LED one.
+[04:27] Uh the 14 in is now 14.2 in, so slightly bigger.
+[04:32] The hinges were redesigned to be sturdier so the screen doesn't wobble as much.
+[04:37] Keyboard, trackpad, and port layout haven't changed. Oh, and this new tandem [music] OLED Pro LED XDR has a new dynamic island.
+[04:46] It's it's very clean. I did wish MacBook had a 10 gigabit Ethernet port built in, but I guess it's not a big deal.
+[04:53] For me, it's just convenient because of my home [music] server setup.
+[04:57] Everything else, guys, that comes in the box, by the way, is the same as always.
+[05:02] A 70 W charger for this one, cable, papers, papers sort of actually.
+[05:08] So now this here is like a full piece of cardboard. Uh you only get this.
+[05:12] Yep. Okay, that's good. Silver MacBook, I believe silver is the way to go for Macs.
+[05:18] I mean, it looks so damn clean. Really, I think the biggest story here is just how light this is.
+[05:24] This is incredibly light. I know there are new internals in terms of thermals, uh obviously the new screen with
+[05:33] a new dynamic island, new speakers, which I still have to try.
+[05:37] The speakers on the MacBook were already phenomenal. And then also we have uh oh the nano texture, so it's very interesting now.
+[05:45] The nano texture, when you pick that option, it's actually part of the process of what makes up the display and it's not like a layer
+[05:54] on top from what I understand. So that's awesome, but I genuinely believe that when you get an XDR display like this one, you
+[06:03] should 100% just get the glossy display.
+[06:07] It's so nice. Okay. Well, my Windows workflow actually needs to be replicated on this new MacBook, and I'm happy to say that it's
+[06:15] not rocket science, believe it or not. And my god, I'm doing a full switch here, right?
+[06:21] iPhone dual for Fold 8 and Windows PC for MacBook. Luckily, with the way I have programs set up, it doesn't really change much in my life.
+[06:29] Yeah, believe it or not. I'm just like fed up of the iPhone dual bugs at the moment.
+[06:34] So let me know if you want me to make a Fold 8 versus iPhone dual video down below.
+[06:39] So I need to bring Windows to MacBook, right? Or [music] macOS without being locked into the Apple ecosystem.
+[06:47] Like my PC was part of my home server ecosystem. I need to make sure that my MacBook is also part of that.
+[06:53] And you will see a bit later as to why that is [music] important because being able to understand where my MacBook lives in my network is kind of
+[07:02] what makes my setup extremely [music] powerful. My UniFi rack is what allows my devices at home to directly connect to the studio via some hardware I
+[07:10] bought a few months ago. And to be able to set that up for MacBook, I needed to get a few things done.
+[07:17] First, set this up for Android. Genuinely, guys, I believe that the best OS for phones out there is currently One UI.
+[07:24] And being able to detach yourself from the entire Apple ecosystem makes this laptop a lot more powerful.
+[07:31] For starters, Chrome offers web app installs. That means that you can download Google Drive, Google Keep, Messages, and Google Photos
+[07:40] and use these as apps on your laptop. This along with local send allows me to send data back and forth from any device I wish.
+[07:47] One UI, however, does support AirDrop, so that's a plus for me.
+[07:51] Now, this is where it gets really interesting because of how I've set up the UniFi racks at my home and at the studio where the two locations are
+[08:00] linked together like one big network. So from my house, I can open Finder and connect straight to the server at the studio as if
+[08:08] it were sitting right here in the room with me. And depending on how fast the internet is on both ends, it genuinely feels like my computer is
+[08:17] plugged directly into the studio's network. I also put my own twist to the design and look of my Mac OS, I guess.
+[08:24] And of course, battery percentage for me, a big one 20. But here comes what this laptop really is all about.
+[08:31] When I say that Apple is saving computing for us, I mean it.
+[08:35] You guys see this massive server rack? Well, my MacBook Pro now connects directly to this server in order to retrieve a
+[08:43] footage. It can also be cold. It can be a bunch of different things, you know, like your photos, whatever, you name it.
+[08:50] And I have this base model Mac Mini when they were cheaper running DaVinci Studio server.
+[08:59] Absolutely insane. So technically, MacBook Pro connects to this that lives in the studio.
+[09:05] And then all my footage lives right here in my Linux server rack.
+[09:09] So that's pretty darn cool. Now I need a dock.
+[09:13] Let's have a dock somewhere in Literally had a brand new CalDigit dock somewhere here.
+[09:23] I swear. So I can go ahead and connect my my both of my monitors to the MacBook Pro and my peripherals.
+[09:29] I I heavily recommend you get a certified dock that Apple [music] recommends and not some third-party one.
+[09:36] More specifically, if you are looking to install a lot of monitors and whatnot.
+[09:41] It's been quite a while I don't dock a MacBook on a setup, so I kind of I've forgotten how finicky this can be.
+[09:48] Like I said, my whole point here is to be [music] able to replace this whole mini ITX tower in order to run operations when I need to from this
+[09:57] desk being powered by a MacBook. A MacBook on a desk also just creates a lot more space.
+[10:03] It frees up a lot more table real estate if you want to call it that.
+[10:08] It's specifically if you get those under desk laptop mount holders, which is what I kind of planned on doing to power my whole thing.
+[10:15] Oh, uh when powered, Apple brought back the logo glow.
+[10:20] Uh yeah, I kind of missed that. Here's where I was running through some issues [music] trying to get both of my monitors to connect, okay?
+[10:27] My Anchor Dock, although it offers two HDMI ports, these don't really act as dual outputs.
+[10:34] They they also cap at 60 Hz when I have like 240 Hz monitors.
+[10:39] I really need to get a TS 5 from CalDigit and plug both of these via Thunderbolt.
+[10:44] I feel like that's going to like just [music] help me. Um it will absolutely most likely solve my issues.
+[10:51] For now, this dock at least gives me 2.5 gigabit Ethernet.
+[10:55] I made sure of it and made sure my IP address was the same because every device at the studio lives on
+[11:04] its own little neighborhood, the 192.168.0.1 network, while everything at home right here lives on the .10 neighborhood.
+[11:13] But DaVinci handles this really well. It lets me connect straight to the Mac Mini living at the studio, right?
+[11:21] 192.168.10 network. And this, guys, is what allows me to use powerful hardware and a proper setup
+[11:30] to take advantage of my workflow. DaVinci on a base model MacBook with this new [music] display actually runs extremely well.
+[11:39] I would hope so. I mean, for $4,000 Yeah, I would hope so.
+[11:44] But it really feels a lot smoother than my current Mini ITX, which is exactly what I wanted.
+[11:49] On most PCs, the processor and graphics card each have their own memory and they're constantly copying data back and forth.
+[11:57] Apple Silicon puts everything in one shared pool. No copying, no waiting.
+[12:02] Even this M5 Pro moves data at 307 GB per second, more than three times what a typical desktop's [music] memory can
+[12:11] do. My setup also includes being able to connect to my Linux server where I have hosted my own version of Google Photos.
+[12:18] This is another really cool addition to my MacBook workflow. With a portable laptop, honestly guys, I can just [music] access this server from anywhere.
+[12:27] This, oh my god, this is really not a MacBook for the average consumer.
+[12:32] Really isn't. And at this price, I would hope it can do all the things that just did.
+[12:36] Now for those who are thinking of getting this for work, it is lighter and you can literally feel it.
+[12:41] Like it it feels lighter. I promise you, go to the Apple Store, grab one and you'll be like, whoa, this is lighter.
+[12:48] It is. It's just like one of those things that make it super easy to transport, you know?
+[12:52] Like and manipulate, I guess. Yeah. The XDR display though really is to create content.
+[12:59] Could be like design or anything like that. You know what I mean? Like anything that has to do with graphics, I would say that is why you
+[13:07] would get the XDR display. Other than that, don't don't get it.
+[13:11] Don't. Yo, and then check this whole thing out, okay? This thing goes down like that.
+[13:15] Pretty darn cool. Then I grab it here. Bam.
+[13:19] Take the MacBook and literally open it up. I can work and then I literally have an anchor charger here.
+[13:27] Plug this up. Bam. Here you go. Now this is technically a small brick that caps for me on like 45 W, but yeah.
+[13:34] Anyways, that's that. Let me show you the rest of this laptop. So what is MacBook Pro really looking like right now?
+[13:42] I mean same ports all around really. Truly there's no difference, [music] but compared to my M4 Pro, you'll see that the thermal vents
+[13:51] have a slight redesign. There seems to be less vents than before, so that's kind of interesting.
+[13:56] Side exhaust grills, when you when you look at them, they are also different compared to previous gens.
+[14:02] And this guys right here, okay? Is what 0.5 mm difference in height looks like.
+[14:10] Honestly though, the weight is what [music] truly makes this a bit more interesting.
+[14:14] The speakers, I tried them. Uh, they kind of sound the same to me.
+[14:18] If I had to nitpick, maybe a tiny little bit more punch with these.
+[14:25] [music] And
+[14:33] then the wobble the hinges produce. You know, that is definitely a visual improvement.
+[14:39] Like I can definitely tell it wobbles less, so that is very very nice.
+[14:44] The new Dynamic Island within this new display is also very cool.
+[14:48] I like the relationship it now has with some functions, but the display like as a whole, man, it is it is just
+[14:56] gorgeous. [music] Like wow. A 10 million to one contrast ratio.
+[15:01] I feel like that is insane. It it's factory calibrated.
+[15:05] It hits 2,000 nits and not just in HDR. [music] Everyday SDR content gets that brightness too apparently.
+[15:12] And because OLED is thinner, the whole laptop got thinner and lighter around it and rounder too.
+[15:19] Like [music] the the bottom corners of the display are rounder now.
+[15:24] They're they're they have a round to them, right? Um, it is honestly a gorgeous display and MacBook really has the best display on
+[15:33] a laptop at the moment in my opinion. And I guess that is pretty much it for me.
+[15:38] Uh, you guys aren't going to get to see a lot more MacBook on this channel because I'm I'm like 90% sure I'm going just back to Mac
+[15:46] in general. For the past like the year and a half or a couple of years I I gave Linux a try.
+[15:51] Uh, I rocked PC for a while. Um, but I kind of just miss this type of power and convenience and also pricing.
+[16:01] That's the main issue for me. You guys let me know what you are planning on doing like me.
+[16:06] Um, very curious to know. If you guys want more MacBook content, also just let me know down below.
+[16:12] [snorts] I will see you guys during the week actually. I have a cool video coming up, So, yeah, stay tuned.
