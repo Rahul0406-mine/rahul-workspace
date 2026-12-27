@@ -1,5 +1,10 @@
 # Secfix run 1: lead magnets by awareness stage
 
+## FIXED (only Rahul changes this section)
+- Internal test only; hypothetical, nothing sent. (Rahul, Dec 22)
+- Tag every claim as evidence with its source or as assumption. (Rahul, Dec 19)
+- Do not even out counts. (Rahul, Dec 22)
+
 All rows are **assumption**: ideas to test, not observed demand. None is built. Stage names: see `_shared/method.md`.
 
 | Stage | Buyer thinks | Lead magnet | Pain |

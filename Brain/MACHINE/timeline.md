@@ -1,9 +1,220 @@
 ---
-generated: 2026-12-19T23:02
+generated: 2026-12-22T22:10
 ---
 # Timeline: what changed, by day
 
 Newest day first. Each chat lists its files by folder with the time of the first write. Made by `.machine/scripts/changed.py --md`; ask Claude to refresh it.
+
+## 2026-12-22
+
+### 2026-12-22-1fb0c3ac, 18:01 to 18:01, 1 files
+- `./`
+  - 18:01 `NOW.md` (Edit, x2, last 18:01)
+
+### 2026-12-22-85bb0798, 19:21 to 20:15, 3 files
+- `./`
+  - 19:34 `CLAUDE.md` (Edit, once)
+- `.machine/archive/2026-12-15-fresh-start/.machine/Building/chatgpt-final-setup/out/full/`
+  - 19:21 `current-state.md` (Edit, once)
+- `.machine/chats/2026-12-22-85bb0798/`
+  - 20:15 `state.yaml` (Write, once)
+
+### 2026-12-22-2a2aa13d, 20:03 to 20:03, 1 files
+- `.machine/Building/idea-bank-x/`
+  - 20:03 `x-pull-test.md` (Write, once)
+
+### 2026-12-22-a1212f2a, 22:10 to 22:10, 1 files
+- `.machine/chats/2026-12-22-a1212f2a/`
+  - 22:10 `state.yaml` (Write, once)
+
+### no chat logged it (shell or other tool), 27 files
+- `.claude/` 1 files, 12:40 to 12:40
+- `.claude/skills/handoff-audit/` 2 files, 20:44 to 21:16
+- `.claude/skills/sharp-analysis/` 1 files, 12:40 to 12:40
+- `.machine/` 1 files, 21:53 to 21:53
+- `.machine/Building/idea-bank/` 2 files, 20:18 to 20:18
+- `.machine/Building/idea-bank-x/` 1 files, 20:16 to 20:16
+- `.machine/Building/jayden-test/` 4 files, 22:04 to 22:10
+- `Brain/MACHINE/` 1 files, 22:01 to 22:01
+- `Brain/MACHINE/decisions/` 2 files, 20:44 to 21:53
+- `Work/content-creation/idea-bank/` 4 files, 20:16 to 20:19
+- `Work/meta/chatgpt/` 5 files, 20:41 to 21:19
+- `Work/meta/runs/audit-loop/handoffs/` 2 files, 20:44 to 21:53
+- `scripts/` 1 files, 20:37 to 20:37
+
+## 2026-12-21
+
+### 2026-12-21-792026f0, 19:57 to 20:05, 6 files
+- `.claude/commands/`
+  - 20:05 `lets-continue.md` (Edit, once)
+- `.machine/Building/shorts-library/`
+  - 19:59 `merge.py` (Write, once)
+- `.machine/Building/shorts-library/parts/`
+  - 19:57 `w31.progress.md` (Write, once)
+  - 19:58 `w30.js` (Write, once)
+  - 19:58 `w28_build.py` (Write, once)
+  - 19:58 `w30_build.py` (Write, once)
+
+### no chat logged it (shell or other tool), 236 files
+- `.claude/skills/gtm-pipeline/` 5 files, 20:22 to 20:22
+- `.github/` 1 files, 20:22 to 20:22
+- `.machine/Building/shorts-library/` 2 files, 20:01 to 20:06
+- `.machine/Building/shorts-library/parts/` 10 files, 19:58 to 19:59
+- `.machine/Building/shorts-library/parts/ref_frames/` 74 files, 19:57 to 19:59
+- `Work/` 1 files, 20:42 to 20:42
+- `Work/content-creation/shorts-library/2026-12-20/` 1 files, 20:22 to 20:22
+- `Work/content-creation/shorts-library/2026-12-20/merged/` 8 files, 20:22 to 20:22
+- `Work/content-creation/shorts-library/2026-12-20/parts-new/` 9 files, 20:22 to 20:22
+- `Work/content-creation/shorts-library/2026-12-20/ref_frames_new/greg-isenberg/` 49 files, 20:22 to 20:22
+- `Work/content-creation/shorts-library/2026-12-20/ref_frames_new/nate-herk/` 33 files, 20:22 to 20:22
+- `Work/content-creation/shorts-library/2026-12-20/scripts/` 12 files, 20:22 to 20:22
+- `Work/diagrams/creator-analysis/creators/greg-isenberg/` 5 files, 20:22 to 20:22
+- `Work/diagrams/creator-analysis/creators/harry-long/` 5 files, 20:22 to 20:22
+- `Work/diagrams/creator-analysis/creators/nate-herk/` 5 files, 20:22 to 20:22
+- `Work/diagrams/creator-analysis/creators/nick-saraev/` 5 files, 20:22 to 20:22
+- `Work/diagrams/creator-library/` 1 files, 20:22 to 20:22
+- `Work/diagrams/creator-library/src/` 4 files, 20:22 to 20:22
+- `Work/gtm/runs/secfix/` 1 files, 20:26 to 20:26
+- `Work/gtm/runs/secfix/01-understand/` 5 files, 20:26 to 20:26
+
+## 2026-12-20
+
+### 2026-12-20-b35a126e, 01:57 to 01:57, 1 files
+- `.machine/Building/pipeline-v2-audit/`
+  - 01:57 `progress.md` (Write, once)
+
+### 2026-12-20-697625a3, 02:04 to 02:08, 2 files
+- `.machine/Building/shorts-library/parts/`
+  - 02:04 `w17.progress.md` (Write, once)
+  - 02:08 `w27.js` (Write, once)
+
+### no chat logged it (shell or other tool), 1376 files
+- `./` 1 files, 02:15 to 02:15
+- `.backup/content/20261220-0216/` 91 files, 02:16 to 02:16
+- `.claude/hooks/` 1 files, 01:59 to 01:59
+- `.claude/skills/sentiment-analysis/` 3 files, 15:39 to 15:39
+- `.claude/skills/sentiment-analysis/scripts/` 3 files, 15:39 to 15:39
+- `.claude/skills/simulation-judge/` 3 files, 15:39 to 15:39
+- `.machine/Building/pipeline-v2-audit/` 3 files, 01:59 to 02:06
+- `.machine/Building/shorts-library/parts/` 88 files, 02:05 to 02:09
+- `.machine/Building/shorts-library/parts/ref_frames/` 31 files, 02:05 to 02:06
+- `.machine/Building/shorts-library/parts/w08_ref_frames/` 22 files, 02:06 to 02:07
+- `.machine/Building/shorts-library/parts/w12_ref_frames/` 33 files, 02:06 to 02:07
+- `Work/content-creation/references/` 1 files, 01:56 to 01:56
+- `Work/content-creation/references/backup/` 9 files, 02:08 to 02:08
+- `Work/content-creation/references/working/_brief/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/backup-pre-fill/creators/diandra-escobar/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/backup-pre-fill/creators/greg-isenberg/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/backup-pre-fill/creators/greg-isenberg/excalidraw_boards/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/backup-pre-fill/creators/harry-long/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/backup-pre-fill/creators/nate-herk/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/backup-pre-fill/creators/nick-saraev/` 6 files, 02:08 to 02:08
+- `Work/content-creation/references/working/backup-pre-fill/src/` 8 files, 02:08 to 02:08
+- `Work/content-creation/references/working/copywriting-scratch/` 10 files, 02:08 to 02:08
+- `Work/content-creation/references/working/copywriting-scratch/blind/` 15 files, 02:08 to 02:08
+- `Work/content-creation/references/working/copywriting-scratch/key/` 4 files, 02:08 to 02:08
+- `Work/content-creation/references/working/copywriting-scratch/long2/` 13 files, 02:08 to 02:08
+- `Work/content-creation/references/working/copywriting-scratch/short/` 13 files, 02:08 to 02:08
+- `Work/content-creation/references/working/copywriting-scratch/src/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-diandra/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-diandra/final/creators/diandra-escobar/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-diandra/final/src/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-greg/` 9 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-greg/final/creators/greg-isenberg/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-greg/final/src/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-greg/src/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-harry/` 5 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-harry/final/creators/harry-long/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-harry/final/src/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-nate/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-nate/Work/diagrams/creator-library/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-nate/Work/diagrams/creator-library/src/` 4 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-nate/final/creators/nate-herk/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-nate/final/src/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-nate/stage/` 6 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/5C_l4yBFeq8/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/83fWzQSWB10/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/8ZC1G1ezN5o/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/DvKZlIiiQGM/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/H2nWsau3ItE/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/csuqL67z0iE/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/hdFfDdPXRVk/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/jEUHvkhUD_w/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/jJIOA4GroBw/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/frames/pYsK9dfUnYA/_raw/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/library/` 10 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/scripts/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/scripts/creator/` 10 files, 02:08 to 02:08
+- `Work/content-creation/references/working/creator-tmp/sheets/` 13 files, 02:08 to 02:08
+- `Work/content-creation/references/working/long-form-iterations-scratch/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/long-form-page-scratch/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/long-form-page-scratch/build/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/long-form-scratch/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-library/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-library/parts/` 92 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/` 38 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w05/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w06/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/` 5 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/` 35 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Cache/Cache_Data/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Cache/Cache_Data/index-dir/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Cache/No_Vary_Search/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/ClientCertificates/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Code Cache/js/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Code Cache/js/index-dir/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Code Cache/wasm/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Code Cache/wasm/index-dir/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/DawnGraphiteCache/` 5 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/DawnWebGPUCache/` 5 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extension Rules/` 5 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extension Scripts/` 5 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extension State/` 6 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extensions/aakndbfnmnahdggmjaipjfobeemaelkm/1.5_0/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extensions/aakndbfnmnahdggmjaipjfobeemaelkm/1.5_0/_metadata/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extensions/dmacfjpbijooagncjdakpklcmepkejom/1.0_0/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extensions/dmacfjpbijooagncjdakpklcmepkejom/1.0_0/_metadata/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extensions/ppllkecbgalineleahcmmfjonkfjhhpc/1.1_0/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Extensions/ppllkecbgalineleahcmmfjonkfjhhpc/1.1_0/_metadata/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/GPUCache/` 5 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Local Storage/leveldb/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/PersistentOriginTrials/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Segmentation Platform/SegmentInfoDB/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Segmentation Platform/SignalDB/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Segmentation Platform/SignalStorageConfigDB/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Service Worker/Database/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Service Worker/ScriptCache/` 10 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Service Worker/ScriptCache/index-dir/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Session Storage/` 5 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Sessions/` 4 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Sessions_Encrypted/` 4 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Shared Dictionary/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Shared Dictionary/cache/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Shared Dictionary/cache/index-dir/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Site Characteristics Database/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/Sync Data/LevelDB/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/WebStorage/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/chrome_cart_db/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/commerce_subscription_db/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/discount_infos_db/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/discounts_db/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/parcel_tracking_db/` 3 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/shared_proto_db/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/Default/shared_proto_db/metadata/` 7 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/GPUPersistentCache/GPUCache/T6VTLWPI645RA4A3MNOG2S3A5G46MDYX/` 2 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/WidevineCdm/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/extensions_crx_cache/` 1 files, 02:08 to 02:08
+- `Work/content-creation/references/working/shorts-scratch/w21chrome/segmentation_platform/` 1 files, 02:08 to 02:08
+- `Work/content-creation/taste/sources/handy/` 1 files, 15:55 to 15:55
+- `Work/content-creation/taste/sources/questionnaire/` 1 files, 15:55 to 15:55
+- `Work/diagrams/creator-analysis/creators/greg-isenberg/ref_frames/` 218 files, 02:05 to 02:09
+- `Work/diagrams/creator-analysis/creators/harry-long/ref_frames/` 29 files, 02:06 to 02:06
+- `Work/diagrams/creator-analysis/creators/nate-herk/ref_frames/` 199 files, 02:05 to 02:08
+- `Work/diagrams/creator-analysis/creators/nick-saraev/ref_frames/` 73 files, 02:05 to 02:07
+- `Work/gtm/runs/pipeline/handoffs/` 3 files, 02:00 to 02:06
+- `scripts/` 3 files, 15:39 to 15:39
+- `tmp/backup-build/` 2 files, 02:10 to 02:10
 
 ## 2026-12-19
 
@@ -24,9 +235,20 @@ Newest day first. Each chat lists its files by folder with the time of the first
   - 21:59 `tim-yakubson.md` (Write, once)
   - 21:59 `jordan-pulmano.md` (Write, once)
 
-### 2026-12-19-697625a3, 22:02 to 23:01, 2 files
+### 2026-12-19-697625a3, 22:02 to 23:08, 11 files
 - `.claude/skills/shorts-study/`
   - 22:02 `SKILL.md` (Write, once)
+- `.machine/Building/shorts-library/`
+  - 23:07 `progress-nate-4.md` (Write, once)
+  - 23:08 `nick-1.progress.md` (Write, once)
+- `.machine/Building/shorts-library/parts/`
+  - 23:07 `greg-3.progress.md` (Write, once)
+  - 23:07 `nick-2.progress.txt` (Write, once)
+  - 23:07 `nate-1.progress.md` (Write, once)
+  - 23:07 `nate-3-progress.md` (Write, once)
+  - 23:08 `greg-4.json` (Write, once)
+  - 23:08 `greg-5.progress.md` (Write, once)
+  - 23:08 `greg-7.progress.md` (Write, once)
 - `Work/content-creation/references/`
   - 23:01 `playbook.md` (Write, once)
 
@@ -39,32 +261,33 @@ Newest day first. Each chat lists its files by folder with the time of the first
   - 22:45 `tim-yakubson.md` (Write, once)
   - 22:45 `README.md` (Write, once)
 
-### no chat logged it (shell or other tool), 679 files
-- `./` 4 files, 21:20 to 23:02
+### no chat logged it (shell or other tool), 871 files
+- `./` 2 files, 21:21 to 21:21
 - `.agents/skills/source-command-lets-continue/` 1 files, 21:20 to 21:20
 - `.agents/skills/source-command-run-workflow/` 1 files, 21:21 to 21:21
 - `.agents/skills/source-command-week-check/` 1 files, 21:20 to 21:20
 - `.agents/skills/source-command-wrap-up/` 1 files, 21:20 to 21:20
 - `.claude/` 3 files, 21:20 to 21:20
 - `.claude/agents/` 2 files, 21:20 to 21:20
-- `.claude/commands/` 3 files, 21:20 to 21:20
+- `.claude/commands/` 2 files, 21:20 to 21:20
 - `.claude/docs/` 3 files, 21:20 to 21:21
 - `.claude/harness/` 3 files, 21:20 to 21:20
-- `.claude/hooks/` 1 files, 21:04 to 21:04
+- `.claude/hooks/` 2 files, 21:04 to 23:03
 - `.claude/pipelines/job-hunt/` 7 files, 21:21 to 21:21
 - `.claude/skills/icm-architect/` 3 files, 21:10 to 21:10
 - `.claude/skills/icm-architect/assets/templates/` 14 files, 21:10 to 21:10
 - `.claude/skills/icm-architect/references/` 4 files, 21:10 to 21:10
 - `.claude/skills/icm-architect/scripts/` 4 files, 21:10 to 21:10
 - `.claude/skills/longform-study/scripts/` 2 files, 21:56 to 22:00
-- `.claude/skills/shorts-study/scripts/` 1 files, 22:19 to 22:19
+- `.claude/skills/shorts-study/scripts/` 1 files, 23:03 to 23:03
 - `.claude/templates/` 1 files, 21:21 to 21:21
 - `.claude/tools/` 1 files, 21:21 to 21:21
 - `.codex/agents/` 2 files, 21:20 to 21:20
+- `.machine/Building/shorts-library/` 1 files, 23:06 to 23:06
 - `Brain/MACHINE/` 1 files, 21:20 to 21:20
 - `Brain/MACHINE/decisions/` 1 files, 21:20 to 21:20
 - `Brain/MACHINE/pipelines/` 4 files, 21:21 to 21:21
-- `Work/content-creation/references/` 2 files, 21:31 to 22:55
+- `Work/content-creation/references/` 2 files, 21:31 to 23:07
 - `Work/content-creation/references/creators/` 4 files, 23:01 to 23:01
 - `Work/content-creation/references/long-form/` 2 files, 21:43 to 21:58
 - `Work/content-creation/references/long-form/media/0LqLBHercIo/` 7 files, 21:48 to 21:49
@@ -95,43 +318,45 @@ Newest day first. Each chat lists its files by folder with the time of the first
 - `Work/content-creation/references/long-form/media/ruE12tnSDI8/` 6 files, 21:57 to 21:58
 - `Work/content-creation/references/long-form/media/uGon_IFPOpc/` 8 files, 21:55 to 21:57
 - `Work/content-creation/references/long-form/notes/` 28 files, 22:00 to 22:00
-- `Work/content-creation/references/long-form/tests/` 11 files, 22:54 to 22:55
-- `Work/content-creation/references/shorts/instagram/DhAYRmuAyt4/` 8 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/instagram/DhAncJEg_RI/` 8 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/instagram/DhFPY3lA3Xq/` 9 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/instagram/DhGAIhSh5Pq/` 8 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/instagram/DhIsxr5hCrX/` 9 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/0uwWzdWdaWg/` 10 files, 21:36 to 23:01
-- `Work/content-creation/references/shorts/youtube/5G9PAIUs5Pk/` 11 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/AWKnQEPqkmk/` 9 files, 21:34 to 23:01
-- `Work/content-creation/references/shorts/youtube/A_bVS6B_Ll8/` 8 files, 21:35 to 23:01
-- `Work/content-creation/references/shorts/youtube/BmHPUJnQmi0/` 10 files, 21:36 to 23:01
-- `Work/content-creation/references/shorts/youtube/CXk6RzbaDJE/` 9 files, 21:32 to 23:01
-- `Work/content-creation/references/shorts/youtube/DirGcMXm4zw/` 11 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/FwWuO8ZUzV8/` 9 files, 21:35 to 23:01
-- `Work/content-creation/references/shorts/youtube/MOhOTv1oG6o/` 10 files, 21:33 to 23:01
-- `Work/content-creation/references/shorts/youtube/W7jwa7aD0R0/` 9 files, 21:36 to 23:01
-- `Work/content-creation/references/shorts/youtube/WMysexc35qg/` 11 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/XJZS1CBMNjE/` 10 files, 21:34 to 23:01
-- `Work/content-creation/references/shorts/youtube/XubpWLQbqZg/` 9 files, 21:34 to 23:01
-- `Work/content-creation/references/shorts/youtube/ZithiWI0IbM/` 10 files, 21:34 to 23:01
-- `Work/content-creation/references/shorts/youtube/_gnKuGCk850/` 9 files, 21:35 to 23:01
-- `Work/content-creation/references/shorts/youtube/bjdJ51vWMR0/` 12 files, 21:32 to 23:01
-- `Work/content-creation/references/shorts/youtube/cUG0TGwE9-4/` 11 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/cf6WEZUVbEI/` 11 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/ei66ioxvD6s/` 9 files, 21:33 to 23:01
-- `Work/content-creation/references/shorts/youtube/hB5sq4QV6NA/` 10 files, 21:34 to 23:01
-- `Work/content-creation/references/shorts/youtube/jkyNtE7BXlc/` 9 files, 21:34 to 23:01
-- `Work/content-creation/references/shorts/youtube/lJXEzzYaktY/` 9 files, 21:36 to 23:01
-- `Work/content-creation/references/shorts/youtube/oiGL80JVD80/` 10 files, 21:35 to 23:01
-- `Work/content-creation/references/shorts/youtube/rITtk9H4d_w/` 11 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/sQtye43eyTs/` 10 files, 21:33 to 23:01
-- `Work/content-creation/references/shorts/youtube/sljH_6ptzrI/` 9 files, 21:34 to 23:01
-- `Work/content-creation/references/shorts/youtube/v4Ze_BUV9xw/` 9 files, 21:33 to 23:01
-- `Work/content-creation/references/shorts/youtube/xOYO3Zk7M98/` 11 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/yJK5GueSHmU/` 11 files, 21:31 to 23:01
-- `Work/content-creation/references/shorts/youtube/zVlFrK1WRL8/` 10 files, 21:36 to 23:01
-- `Work/content-creation/references/shorts/youtube/zmVtWmWrfFY/` 9 files, 21:34 to 23:01
+- `Work/content-creation/references/long-form/tests/` 15 files, 22:54 to 23:07
+- `Work/content-creation/references/shorts-copy/` 4 files, 23:05 to 23:06
+- `Work/content-creation/references/shorts-copy/tests/` 7 files, 23:07 to 23:07
+- `Work/content-creation/references/shorts/instagram/DhAYRmuAyt4/` 11 files, 21:31 to 23:03
+- `Work/content-creation/references/shorts/instagram/DhAncJEg_RI/` 11 files, 21:31 to 23:03
+- `Work/content-creation/references/shorts/instagram/DhFPY3lA3Xq/` 14 files, 21:31 to 23:03
+- `Work/content-creation/references/shorts/instagram/DhGAIhSh5Pq/` 11 files, 21:31 to 23:03
+- `Work/content-creation/references/shorts/instagram/DhIsxr5hCrX/` 12 files, 21:31 to 23:03
+- `Work/content-creation/references/shorts/youtube/0uwWzdWdaWg/` 16 files, 21:36 to 23:03
+- `Work/content-creation/references/shorts/youtube/5G9PAIUs5Pk/` 15 files, 21:31 to 23:03
+- `Work/content-creation/references/shorts/youtube/AWKnQEPqkmk/` 15 files, 21:34 to 23:04
+- `Work/content-creation/references/shorts/youtube/A_bVS6B_Ll8/` 11 files, 21:35 to 23:03
+- `Work/content-creation/references/shorts/youtube/BmHPUJnQmi0/` 15 files, 21:36 to 23:04
+- `Work/content-creation/references/shorts/youtube/CXk6RzbaDJE/` 12 files, 21:32 to 23:04
+- `Work/content-creation/references/shorts/youtube/DirGcMXm4zw/` 14 files, 21:31 to 23:04
+- `Work/content-creation/references/shorts/youtube/FwWuO8ZUzV8/` 14 files, 21:35 to 23:04
+- `Work/content-creation/references/shorts/youtube/MOhOTv1oG6o/` 19 files, 21:33 to 23:04
+- `Work/content-creation/references/shorts/youtube/W7jwa7aD0R0/` 15 files, 21:36 to 23:04
+- `Work/content-creation/references/shorts/youtube/WMysexc35qg/` 15 files, 21:31 to 23:04
+- `Work/content-creation/references/shorts/youtube/XJZS1CBMNjE/` 16 files, 21:34 to 23:04
+- `Work/content-creation/references/shorts/youtube/XubpWLQbqZg/` 12 files, 21:34 to 23:04
+- `Work/content-creation/references/shorts/youtube/ZithiWI0IbM/` 16 files, 21:34 to 23:05
+- `Work/content-creation/references/shorts/youtube/_gnKuGCk850/` 14 files, 21:35 to 23:05
+- `Work/content-creation/references/shorts/youtube/bjdJ51vWMR0/` 25 files, 21:32 to 23:05
+- `Work/content-creation/references/shorts/youtube/cUG0TGwE9-4/` 15 files, 21:31 to 23:05
+- `Work/content-creation/references/shorts/youtube/cf6WEZUVbEI/` 15 files, 21:31 to 23:05
+- `Work/content-creation/references/shorts/youtube/ei66ioxvD6s/` 13 files, 21:33 to 23:05
+- `Work/content-creation/references/shorts/youtube/hB5sq4QV6NA/` 16 files, 21:34 to 23:05
+- `Work/content-creation/references/shorts/youtube/jkyNtE7BXlc/` 12 files, 21:34 to 23:05
+- `Work/content-creation/references/shorts/youtube/lJXEzzYaktY/` 13 files, 21:36 to 23:05
+- `Work/content-creation/references/shorts/youtube/oiGL80JVD80/` 16 files, 21:35 to 23:05
+- `Work/content-creation/references/shorts/youtube/rITtk9H4d_w/` 16 files, 21:31 to 23:05
+- `Work/content-creation/references/shorts/youtube/sQtye43eyTs/` 17 files, 21:33 to 23:05
+- `Work/content-creation/references/shorts/youtube/sljH_6ptzrI/` 15 files, 21:34 to 23:05
+- `Work/content-creation/references/shorts/youtube/v4Ze_BUV9xw/` 14 files, 21:33 to 23:06
+- `Work/content-creation/references/shorts/youtube/xOYO3Zk7M98/` 16 files, 21:31 to 23:06
+- `Work/content-creation/references/shorts/youtube/yJK5GueSHmU/` 15 files, 21:31 to 23:06
+- `Work/content-creation/references/shorts/youtube/zVlFrK1WRL8/` 17 files, 21:36 to 23:06
+- `Work/content-creation/references/shorts/youtube/zmVtWmWrfFY/` 13 files, 21:34 to 23:06
 - `Work/gtm/` 2 files, 21:22 to 21:34
 - `Work/gtm/01_understand/` 1 files, 21:22 to 21:22
 - `Work/gtm/02_segment/` 1 files, 21:22 to 21:22
@@ -171,7 +396,7 @@ Newest day first. Each chat lists its files by folder with the time of the first
 - `.machine/Building/creator-nate/`
   - 00:39 `HANDOFF.md` (Edit, once)
 
-### no chat logged it (shell or other tool), 478 files
+### no chat logged it (shell or other tool), 466 files
 - `.machine/Building/` 1 files, 00:38 to 00:38
 - `.machine/Building/backup-pre-fill/` 1 files, 00:42 to 00:42
 - `.machine/Building/backup-pre-fill/creators/diandra-escobar/` 7 files, 00:42 to 00:42
@@ -203,13 +428,13 @@ Newest day first. Each chat lists its files by folder with the time of the first
 - `Work/diagrams/creator-analysis/creators/diandra-escobar/` 7 files, 00:42 to 00:42
 - `Work/diagrams/creator-analysis/creators/diandra-escobar/ref_frames/` 33 files, 00:42 to 00:42
 - `Work/diagrams/creator-analysis/creators/greg-isenberg/excalidraw_boards/` 1 files, 00:00 to 00:00
-- `Work/diagrams/creator-analysis/creators/harry-long/` 7 files, 00:42 to 00:42
+- `Work/diagrams/creator-analysis/creators/harry-long/` 2 files, 00:42 to 00:42
 - `Work/diagrams/creator-analysis/creators/harry-long/ref_frames/` 25 files, 00:42 to 00:42
-- `Work/diagrams/creator-analysis/creators/nate-herk/` 7 files, 00:42 to 00:42
+- `Work/diagrams/creator-analysis/creators/nate-herk/` 2 files, 00:42 to 00:42
 - `Work/diagrams/creator-analysis/creators/nate-herk/ref_frames/` 38 files, 00:42 to 00:42
 - `Work/diagrams/creator-analysis/creators/nick-saraev/ref_frames/` 1 files, 00:44 to 00:44
 - `Work/diagrams/creator-library/` 1 files, 00:44 to 00:44
-- `Work/diagrams/creator-library/src/` 4 files, 00:41 to 00:42
+- `Work/diagrams/creator-library/src/` 2 files, 00:41 to 00:42
 - `home-design-app/` 8 files, 18:55 to 20:13
 - `home-design-app/public/textures/Carpet001/` 3 files, 20:03 to 20:03
 - `home-design-app/public/textures/Concrete034/` 3 files, 20:03 to 20:03
@@ -267,11 +492,10 @@ Newest day first. Each chat lists its files by folder with the time of the first
 - `.machine/Building/creator-nate/`
   - 23:31 `HANDOFF.md` (Edit/Write, x2, last 23:34)
 
-### no chat logged it (shell or other tool), 71957 files
+### no chat logged it (shell or other tool), 71945 files
 - `./` 1 files, 14:37 to 14:37
 - `.claude/` 1 files, 14:29 to 14:29
 - `.claude/harness/` 1 files, 01:00 to 01:00
-- `.machine/` 1 files, 21:21 to 21:21
 - `.machine/Building/_brief/` 3 files, 23:31 to 23:38
 - `.machine/Building/creator-diandra/` 2 files, 23:31 to 23:34
 - `.machine/Building/creator-diandra/final/creators/diandra-escobar/` 4 files, 23:34 to 23:41
@@ -651,10 +875,10 @@ Newest day first. Each chat lists its files by folder with the time of the first
 - `Work/` 1 files, 16:17 to 16:17
 - `Work/diagrams/` 2 files, 17:51 to 17:51
 - `Work/diagrams/creator-analysis/` 1 files, 22:49 to 22:49
-- `Work/diagrams/creator-analysis/creators/greg-isenberg/` 7 files, 23:42 to 23:42
+- `Work/diagrams/creator-analysis/creators/greg-isenberg/` 2 files, 23:42 to 23:42
 - `Work/diagrams/creator-analysis/creators/greg-isenberg/excalidraw_boards/` 63 files, 23:56 to 23:57
 - `Work/diagrams/creator-analysis/creators/greg-isenberg/ref_frames/` 15 files, 23:42 to 23:42
-- `Work/diagrams/creator-analysis/creators/nick-saraev/` 5 files, 22:39 to 22:49
+- `Work/diagrams/creator-analysis/creators/nick-saraev/` 1 files, 22:40 to 22:40
 - `Work/diagrams/creator-analysis/creators/nick-saraev/ref_frames/` 31 files, 22:39 to 22:40
 - `Work/diagrams/creator-analysis/metrics/` 15 files, 22:36 to 22:36
 - `Work/diagrams/creator-analysis/raw/4HcU5leyATA/` 8 files, 21:15 to 21:18
@@ -703,8 +927,7 @@ Newest day first. Each chat lists its files by folder with the time of the first
 - `Work/diagrams/creator-analysis/raw/vXNrzWe5cNI/` 8 files, 21:07 to 21:18
 - `Work/diagrams/creator-analysis/raw/vXNrzWe5cNI/cut_windows/` 2678 files, 21:07 to 21:09
 - `Work/diagrams/creator-analysis/raw/vXNrzWe5cNI/frames_1s/` 1118 files, 21:07 to 21:09
-- `Work/diagrams/creator-library/` 2 files, 23:08 to 23:09
-- `Work/diagrams/creator-library/src/` 1 files, 23:42 to 23:42
+- `Work/diagrams/creator-library/` 1 files, 23:09 to 23:09
 - `Work/diagrams/design-systems/` 3 files, 18:51 to 19:05
 - `Work/diagrams/design-systems/guides/` 9 files, 18:51 to 18:51
 - `archive/2026-12-16-gtm-stack/` 1 files, 16:17 to 16:17
@@ -1548,10 +1771,8 @@ Newest day first. Each chat lists its files by folder with the time of the first
 
 ## 2026-12-15
 
-### no chat logged it (shell or other tool), 6 files
-- `.claude/` 1 files, 18:56 to 18:56
+### no chat logged it (shell or other tool), 4 files
 - `.claude/hooks/` 3 files, 19:02 to 19:02
-- `Brain/MACHINE/` 1 files, 19:04 to 19:04
 - `Brain/MACHINE/company-boards/bettercontact/` 1 files, 18:17 to 18:17
 
 ## 2026-12-14
@@ -1626,39 +1847,4 @@ Newest day first. Each chat lists its files by folder with the time of the first
 - `Work/content-creation/x-substack-library/` 22 files, 20:31 to 21:56
 - `Work/content-creation/x-substack-library/articles/` 47 files, 21:31 to 21:56
 - `Work/content-creation/x-substack-library/raw/` 428 files, 20:31 to 21:56
-
-## 2026-12-07
-
-### no chat logged it (shell or other tool), 2 files
-- `Work/Taplio Research/` 2 files, 16:39 to 16:39
-
-## 2026-12-06
-
-### no chat logged it (shell or other tool), 108 files
-- `./` 1 files, 16:03 to 16:03
-- `.machine/scripts/` 2 files, 22:46 to 22:46
-- `Work/Taplio Research/` 5 files, 22:44 to 23:03
-- `Work/Taplio Research/analysis-tools/` 1 files, 23:02 to 23:02
-- `Work/Taplio Research/chat-records/` 5 files, 19:21 to 22:42
-- `Work/Taplio Research/earlier-versions/` 2 files, 21:32 to 21:47
-- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/` 1 files, 22:47 to 22:47
-- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/planning-and-analysis/content/` 1 files, 22:37 to 22:37
-- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/planning-and-analysis/creators/` 9 files, 22:32 to 22:32
-- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/planning-and-analysis/maps/employers/` 1 files, 22:37 to 22:37
-- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/planning-and-analysis/research/` 6 files, 21:55 to 23:03
-- `Work/Taplio Research/planning-and-analysis/` 4 files, 21:41 to 22:46
-- `Work/Taplio Research/planning-and-analysis/codebook/` 2 files, 22:12 to 22:12
-- `Work/Taplio Research/planning-and-analysis/content/` 1 files, 23:00 to 23:00
-- `Work/Taplio Research/planning-and-analysis/creators/` 10 files, 22:32 to 23:02
-- `Work/Taplio Research/planning-and-analysis/evidence/` 1 files, 22:46 to 22:46
-- `Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/` 11 files, 22:10 to 22:28
-- `Work/Taplio Research/planning-and-analysis/evidence/employer-proof/` 2 files, 23:02 to 23:02
-- `Work/Taplio Research/planning-and-analysis/evidence/normalized/` 1 files, 22:37 to 22:37
-- `Work/Taplio Research/planning-and-analysis/evidence/samples/` 1 files, 22:12 to 22:12
-- `Work/Taplio Research/planning-and-analysis/maps/employers/` 2 files, 23:00 to 23:00
-- `Work/Taplio Research/planning-and-analysis/research/` 7 files, 22:57 to 23:02
-- `Work/Taplio Research/results/` 1 files, 22:12 to 22:12
-- `Work/Taplio Research/results/chats/` 1 files, 19:27 to 19:27
-- `Work/Taplio Research/results/raw/` 18 files, 18:57 to 22:12
-- `Work/Taplio Research/results/readable/` 12 files, 22:37 to 22:37
 

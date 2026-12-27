@@ -1,6 +1,6 @@
 ---
 name: sharp-analysis
-description: Replace a lazy AI summary with a sharper, decision-useful read — strategic insights, an action plan, hidden assumptions, opposing views, a role-specific filter, a reusable framework, contrarian takeaways, or leverage points. Use when the user says "extract insights", "give me the strategic read", "what's the real takeaway", "stop summarizing, tell me what matters", or "/sharp-analysis". Source: Notion AI Vault, "Stop AI to give lazy Summaries".
+description: "Replace a lazy AI summary with a sharper, decision-useful read — strategic insights, an action plan, hidden assumptions, opposing views, a role-specific filter, a reusable framework, contrarian takeaways, or leverage points. Use when the user says \"extract insights\", \"give me the strategic read\", \"what's the real takeaway\", \"stop summarizing, tell me what matters\", or \"/sharp-analysis\". Source: Notion AI Vault, \"Stop AI to give lazy Summaries\"."
 ---
 
 # Sharp Analysis
