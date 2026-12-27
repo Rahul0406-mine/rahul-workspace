@@ -1,0 +1,222 @@
+1	00:00	You need to self-host Google Photos right now.	Start:-	Hook:bold claim	direct you; named person or brand	confident	curious	3	self-host Google Photos right now	-
+2	00:00	And all you'll need is a spare laptop and a hard drive, because I realized, Google has pretty much every moment of my life.	Continue:explain	Problem:status quo	named person or brand	sincere	anxious or FOMO	2	Google has pretty much every moment	Line also lists what you need (spare laptop, hard drive); tagged the last part, Google holding his life.
+3	00:08	Every photo and video from birthdays, holidays, trips, silly moments with my kids, they have it all up on their servers and they can look at it anytime they want.	Escalate:sharper claim	Problem:pain	rule of three or repetition	sincere	anxious or FOMO	2	they can look at it anytime	-
+4	00:17	Do they look at it?	Continue:add	Setup:rhetorical question	-	curious	curious	1	Do they look at it?	-
+5	00:17	I don't know,	Answer:answers own question	Setup:rhetorical question	-	humble	informed	1	I don't know	-
+6	00:17	but I know they can.	Reverse:twist	Stakes:fear	short punch line after a long one	sincere	anxious or FOMO	2	but I know they can	-
+7	00:17	So I'm done.	Judge:verdict	Claim:assertion	short punch line after a long one	defiant	motivated	3	So I'm done.	-
+8	00:21	I'm taking them back and I think you should too.	Escalate:raise stakes	Claim:assertion	direct you	defiant	motivated	2	I think you should too	-
+9	00:21	So in this video we are going to self-host our very own Google Photos with a free open source tool called Immich.	Pivot:zoom in	Hook:outcome promise	named person or brand	excited	hopeful	2	self-host our very own Google Photos	-
+10	00:29	Not Image, Immich.	Disagree:correct	Setup:definition	-	amused	amused	1	Not Image, Immich.	-
+11	00:29	No cloud, all of our stuff safely stored on things that you can hold, things that you own, your stuff.	Continue:explain	Solution:benefit	direct you; rule of three or repetition	sincere	hopeful	2	things that you own, your stuff	-
+12	00:37	And let me tell you, Immich does way more than I expected.	Escalate:sharper claim	Hook:curiosity gap	tease of what's coming	excited	curious	2	way more than I expected	-
+13	00:37	Of course we'll have things like automatic phone backup, access from anywhere thanks to Twilio, memories and moments, face and object detection.	Continue:example-of	Solution:feature	named person or brand; rule of three or repetition	excited	impressed	1	automatic phone backup, access from anywhere	"Twilio" is likely a caption error for TwinGate, the sponsor named later.
+14	00:45	It uses local AI to do all the things that Google Photos does.	Continue:add	Solution:how it works	named person or brand	confident	impressed	2	local AI to do all the things	-
+15	00:49	It also does all this.	Escalate:sharper claim	Solution:feature	topper	excited	curious	2	It also does all this.	-
+16	00:49	Plus it has an API, so I custom built it into my family's portal and it's amazing.	Continue:add	Proof:personal story	-	excited	impressed	2	custom built it into my family's portal	-
+17	00:56	Look at this.	Pivot:zoom in	Proof:demo	direct you	excited	curious	2	Look at this.	-
+18	00:56	Get your copy ready.	Pivot:new topic	Connect:greeting or series intro	signature phrase or ritual	excited	amused	2	Get your copy ready	"copy" is likely a caption error for his ritual line "get your coffee ready".
+19	00:56	It's time to take back your stinking photos Google and Apple and all those places.	Callback:returns to the hook	Hook:bold claim	named person or brand; direct you	defiant	motivated	3	take back your stinking photos	-
+20	01:01	You're going to host it on your own stuff and we're going to make it awesome with local AI.	Continue:add	Re-hook:outcome promise	direct you	excited	hopeful	2	make it awesome with local AI	-
+21	01:05	If you're not sold with that, why are you even here?	Doubt:sarcasm	Re-hook:mid-video call-out	direct you	amused	called out	2	why are you even here?	-
+22	01:05	It's okay, stick around.	Agree:concede	Viewer voice:permission	direct you	empathetic	relieved	1	It's okay, stick around.	-
+23	01:08	You'll be convinced.	Continue:add	Re-hook:outcome promise	direct you	confident	hopeful	2	You'll be convinced.	-
+24	01:08	Let's go.	Pivot:new topic	Aside:self-talk or meta	signature phrase or ritual	excited	motivated	2	Let's go.	-
+25	01:08	Now as funny as I've known about Immich for a long time and I've known I've needed to do this,	Pivot:new topic	Connect:personal backstory	-	sincere	informed	1	I've known I've needed to do this	-
+26	01:08	but it took my wife asking me while we were shopping one day, hey honey, do we have any of our photos and videos backed up locally anywhere?	Reverse:twist	Connect:personal backstory	-	sincere	amused	2	it took my wife asking me	Line quotes his wife's question inside the story.
+27	01:21	And I'm like, no.	Continue:add	Connect:personal backstory	short punch line after a long one	vulnerable	amused	2	And I'm like, no.	-
+28	01:21	No, it's on my list,	Continue:add	Connect:personal backstory	rule of three or repetition	humble	amused	1	No, it's on my list	-
+29	01:21	but it's pretty far down.	Agree:concede	Connect:personal backstory	-	amused	amused	1	it's pretty far down	-
+30	01:25	So right then there I'm like, you know what hon, prior one.	Reverse:twist	Connect:personal backstory	-	sincere	motivated	2	you know what hon, prior one	"prior one" means priority one.
+31	01:25	Our memories are too important and I'm tired of Google looking at them.	Continue:explain	Connect:care or values	named person or brand	frustrated	validated	2	Our memories are too important	-
+32	01:30	Let's get started and let's talk about what you need for this.	Pivot:back to main topic	Setup:context	participation	excited	informed	1	Let's get started	-
+33	01:30	And by the way, at times in this tutorial I will move kind of fast.	Pivot:digression	Aside:self-talk or meta	-	calm teacher	informed	1	I will move kind of fast	-
+34	01:36	Feel free to pause, slow me down or check out the documentation below.	Continue:add	CTA:link	direct you	empathetic	relieved	1	check out the documentation below	Line also gives permission to pause; tagged the last part, the link.
+35	01:36	Now two things we got to figure out real quick.	Pivot:back to main topic	Setup:context	specific number	matter-of-fact	informed	1	two things we got to figure out	-
+36	01:40	First, where are you going to store all your photos and videos?	Continue:add	Setup:rhetorical question	list counter; direct you	calm teacher	informed	1	First, where are you going to store	-
+37	01:44	And second, where are you going to run the Immich app?	Continue:add	Setup:rhetorical question	list counter; direct you	calm teacher	informed	1	And second, where	-
+38	01:44	You'll need some kind of computer to run it on.	Continue:explain	Setup:context	direct you	matter-of-fact	informed	1	some kind of computer	-
+39	01:49	And actually third, I lied.	Reverse:twist	Aside:joke	list counter; pattern break	amused	amused	2	And actually third, I lied.	-
+40	01:49	There's one more.	Continue:add	Setup:context	-	amused	curious	1	There's one more.	-
+41	01:49	How are you going to access it wherever you go?	Continue:add	Setup:rhetorical question	direct you	calm teacher	curious	1	access it wherever you go	-
+42	01:53	Because I mean think about it.	Continue:explain	Setup:context	direct you	calm teacher	informed	1	think about it	-
+43	01:53	Most of our photos and and videos are taken from our phones.	Continue:explain	Claim:generalization	-	matter-of-fact	validated	1	Most of our photos	-
+44	01:57	You want that stuff to be auto backed up to your Immich server and you it be able to do that from anywhere.	Continue:add	Claim:assertion	direct you	calm teacher	validated	1	auto backed up	-
+45	02:02	And you want to access all those memories from anywhere.	Continue:add	Claim:assertion	direct you; rule of three or repetition	calm teacher	validated	1	access all those memories from anywhere	-
+46	02:02	This is actually the easiest one out of all of them.	Judge:verdict	Claim:assertion	superlative	confident	relieved	2	the easiest one out of all of them	-
+47	02:06	We're going to use a thing called TwinGate.	Answer:closes a question	Solution:reveal	named person or brand	confident	informed	2	a thing called TwinGate	-
+48	02:06	They are the sponsor of this video and the sponsor of making sure you can access every single stinking thing in your home lab for free from anywhere.	Pivot:to offer or sponsor	Solution:sponsor read	named person or brand; superlative	excited	wanting	2	sponsor of this video	Line ends with the free access-from-anywhere benefit; kept Solution:sponsor read per the sponsor-disclosure rule.
+49	02:13	I've been using it for like ever.	Continue:add	Proof:personal story	-	sincere	informed	1	using it for like ever	-
+50	02:13	We'll talk more about them here in a minute.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	informed	1	talk more about them here in a minute	-
+51	02:13	So where are you going to put your photos and videos?	Callback:returns to an earlier point	Setup:rhetorical question	direct you	calm teacher	informed	1	where are you going to put your photos	-
+52	02:18	It can just be this.	Answer:closes a question	Teach:tip	-	matter-of-fact	relieved	1	It can just be this.	-
+53	02:18	An external hard drive.	Continue:explain	Teach:tip	-	matter-of-fact	informed	1	An external hard drive.	-
+54	02:18	Simple as that.	Judge:verdict	Claim:assertion	-	confident	relieved	1	Simple as that.	-
+55	02:22	If you have a lot of stuff like me, get a few.	Continue:add	Teach:tip	direct you	matter-of-fact	informed	1	get a few	-
+56	02:22	If you want to go to the next level, get a NAS or a network attached storage.	Continue:add	Teach:tip	direct you	matter-of-fact	informed	1	get a NAS	-
+57	02:27	Now I'm not going to go into that in this video.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	not going to go into that	-
+58	02:27	Just know all of those are an option,	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	all of those are an option	-
+59	02:27	but the thing I want you to take away from this is just put your photos and videos somewhere.	Escalate:sharper claim	Payoff:lesson	direct you	calm teacher	relieved	2	just put your photos and videos somewhere	-
+60	02:35	Also, you want to back them up.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	you want to back them up	-
+61	02:35	3 2 1.	Continue:explain	Teach:framework name	specific number	matter-of-fact	curious	1	3 2 1.	-
+62	02:35	We'll talk about that later in the video.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	informed	1	talk about that later in the video	-
+63	02:39	Then where are you going to put that stinking image app?	Callback:returns to an earlier point	Setup:rhetorical question	direct you	amused	informed	1	that stinking image app	-
+64	02:39	This can be as simple as a spare laptop laying around.	Answer:closes a question	Teach:tip	-	matter-of-fact	relieved	1	a spare laptop laying around	-
+65	02:43	You don't need a ton of stuff.	Continue:add	Claim:assertion	direct you	calm teacher	relieved	1	You don't need a ton of stuff.	-
+66	02:43	In fact, here's the minimum requirements for what you need.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	here's the minimum requirements	-
+67	02:47	Can be a VM, it can even be an app running on your NAS.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	Can be a VM	-
+68	02:47	But for our demo, we're going to take a spare laptop.	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1	we're going to take a spare laptop	-
+69	02:52	We're going to install Ubuntu Server on this.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	install Ubuntu Server	-
+70	02:52	And this will be our image server, our Google Photos replacement or Apple Photos replacement, whatever.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	our Google Photos replacement	-
+71	03:00	Now a little asterisk on the hardware requirements.	Pivot:zoom in	Teach:warning	-	matter-of-fact	informed	1	a little asterisk	-
+72	03:00	This sucker does have a GPU.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	This sucker does have a GPU.	-
+73	03:00	And the reason I love that is because it makes your machine learning and local AI things go faster.	Continue:explain	Claim:assertion	-	excited	informed	1	local AI things go faster	-
+74	03:08	It's also going to open up some amazing possibilities for us in part two of this video.	Escalate:raise stakes	Re-hook:tease ahead	tease of what's coming; open loop	excited	curious	2	amazing possibilities for us in part two	-
+75	03:12	So just kind of keep that in mind.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	keep that in mind	-
+76	03:12	But CPU stuff is going to work just fine.	Agree:concede	Claim:assertion	-	empathetic	relieved	1	CPU stuff is going to work just fine	-
+77	03:12	You'll be fine.	Continue:add	Viewer voice:empathy	direct you	empathetic	relieved	1	You'll be fine.	-
+78	03:12	I just dropped that laptop.	Pivot:digression	Aside:tangent	pattern break	amused	amused	2	I just dropped that laptop.	-
+79	03:19	You okay, buddy?	Continue:add	Aside:joke	-	amused	amused	2	You okay, buddy?	Spoken to the dropped laptop.
+80	03:19	He seems to be okay.	Continue:add	Aside:joke	-	amused	amused	1	He seems to be okay.	-
+81	03:19	Hope he's okay.	Continue:add	Aside:joke	rule of three or repetition	amused	amused	1	Hope he's okay.	-
+82	03:19	You're our demo.	Continue:add	Aside:joke	-	amused	amused	1	You're our demo.	-
+83	03:23	Let's take a sip of coffee real quick.	Pivot:digression	Aside:tangent	signature phrase or ritual; participation	amused	amused	1	take a sip of coffee	-
+84	03:23	You and me.	Continue:add	Aside:tangent	participation	sincere	amused	1	You and me.	-
+85	03:23	Networkchuck.coffee.	Pivot:to offer or sponsor	CTA:soft CTA	named person or brand	amused	amused	1	Networkchuck.coffee.	Plug for his own coffee brand.
+86	03:28	Now let's go.	Pivot:back to main topic	Aside:self-talk or meta	signature phrase or ritual	excited	motivated	2	Now let's go.	-
+87	03:28	First thing we'll do is get Ubuntu Server 26.04 on our machine.	Continue:add	Teach:step	named person or brand; specific number	matter-of-fact	informed	1	get Ubuntu Server 26.04	-
+88	03:33	Whatever it's going to be for you.	Continue:add	Viewer voice:empathy	direct you	matter-of-fact	informed	1	Whatever it's going to be for you.	-
+89	03:33	Get that USB drive, flash it on there, install it on your computer.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	flash it on there, install it	-
+90	03:38	Make sure you enable open SSH so we can log into it.	Continue:add	Teach:step	-	calm teacher	informed	1	enable open SSH	-
+91	03:38	Find that IP address and you'll arrive with me right here where we're going to remote into it.	Continue:add	Teach:step	participation	calm teacher	informed	1	arrive with me right here	-
+92	03:45	I'll log into mine.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I'll log into mine.	-
+93	03:45	SSH networkchuck at my laptop's IP address.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	SSH networkchuck at	-
+94	03:49	10.70.7.114.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	10.70.7.114.	-
+95	03:49	I almost forgot the IP address.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	I almost forgot the IP address.	-
+96	03:53	Accept all fingerprints, put your password in, and we're in.	Continue:add	Teach:step	-	matter-of-fact	informed	1	and we're in	-
+97	03:53	Woo, I love being in the terminal.	Judge:praise	Aside:demo reaction	-	excited	amused	2	I love being in the terminal.	-
+98	03:59	And I'm not exaggerating.	Agree:confirm	Aside:joke	short punch line after a long one	amused	amused	1	I'm not exaggerating.	-
+99	03:59	Now quick note, if you're a GPU person like me, later in the video we're going to optimize Immich with some fun stuff.	Pivot:digression	Re-hook:tease ahead	tease of what's coming; direct you	excited	curious	2	later in the video we're going to optimize	Line opens with a call-out to GPU owners; tagged the last part, the tease.
+100	04:06	But for now we're not going to worry about that.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	not going to worry about that	-
+101	04:06	This part is for everyone, including people with CPUs only.	Continue:add	Viewer voice:empathy	-	empathetic	validated	1	This part is for everyone	-
+102	04:11	I'll also have a portion of the video later on as well for people with NAS.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	informed	1	a portion of the video later on	-
+103	04:11	First thing we'll do is get Docker set up.	Pivot:back to main topic	Teach:step	named person or brand	matter-of-fact	informed	1	get Docker set up	-
+104	04:17	Immich will be run inside a Docker container, actually Docker containers.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	actually Docker containers	-
+105	04:17	We'll run this command curling the Docker setup stuff here on Ubuntu ready set go.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	ready set go	-
+106	04:26	Put your sudo password in and let it do its thing.	Continue:add	Teach:step	-	matter-of-fact	informed	1	let it do its thing	-
+107	04:30	Coffee break.	Continue:add	Aside:joke	signature phrase or ritual	amused	amused	1	Coffee break.	-
+108	04:30	And then we'll run this one command to make our lives a bit easier.	Continue:add	Teach:step	-	matter-of-fact	informed	1	make our lives a bit easier	-
+109	04:34	Again, all this stuff will be below so all you got to do is copy and paste.	Callback:returns to an earlier point	CTA:link	direct you	calm teacher	relieved	1	all this stuff will be below	-
+110	04:34	This is adding our user to the Docker group so we can use it without sudo.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	use it without sudo	-
+111	04:40	Go.	Continue:add	Teach:step	short punch line after a long one	matter-of-fact	informed	1	Go.	-
+112	04:40	I'm just going to log out, exit, log back in, and now time to connect our storage.	Continue:add	Teach:step	-	matter-of-fact	informed	1	time to connect our storage	-
+113	04:44	Now at this point I'm hoping that you have your photos and everything on an external hard drive.	Pivot:new topic	Setup:context	direct you	calm teacher	informed	1	photos and everything on an external hard drive	-
+114	04:48	Now for many of you, me included, you might have more photos in Google Photos than you do at home, meaning like you backed it up and you don't have a local copy.	Continue:add	Problem:obstacle	direct you; named person or brand	empathetic	called out	2	for many of you, me included	-
+115	04:57	How do you get your photos out of Google Photos so you can host them locally?	Continue:add	Setup:rhetorical question	named person or brand	calm teacher	curious	1	How do you get your photos out	-
+116	04:57	They actually have a solution for that.	Answer:answers own question	Solution:reveal	-	matter-of-fact	relieved	1	They actually have a solution	-
+117	05:02	It's called Google Takeout.	Continue:explain	Solution:reveal	named person or brand	matter-of-fact	informed	1	Google Takeout	-
+118	05:02	Now I started that process.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	I started that process	-
+119	05:02	It's a it's a process.	Judge:criticize	Aside:joke	-	amused	amused	1	It's a it's a process.	-
+120	05:06	You have to request it.	Continue:explain	Problem:obstacle	direct you	matter-of-fact	informed	1	You have to request it.	-
+121	05:06	It gives it takes a few days and you'll download your gigabytes and gigabytes of stuff,	Continue:add	Problem:obstacle	rule of three or repetition	matter-of-fact	informed	1	gigabytes and gigabytes	-
+122	05:06	but you do have a way out.	Reverse:twist	Payoff:conclusion	direct you	calm teacher	relieved	2	but you do have a way out	-
+123	05:13	Let's plug it in.	Pivot:back to main topic	Teach:step	participation	excited	informed	1	Let's plug it in.	-
+124	05:13	Now with the drive plugged in, you may have noticed that nothing happened.	Continue:add	Problem:obstacle	direct you	matter-of-fact	confused	1	nothing happened	-
+125	05:21	It's not as straightforward on Linux as it is on Windows or Mac.	Continue:explain	Contrast:expectation vs reality	named person or brand	matter-of-fact	informed	1	not as straightforward on Linux	-
+126	05:21	We have to make sure our machine's going to see it all the time and every time it boots up.	Continue:explain	Setup:context	rule of three or repetition	matter-of-fact	informed	1	all the time and every time	-
+127	05:27	So let's make that happen right now.	Continue:add	Teach:step	participation	matter-of-fact	informed	1	let's make that happen right now	-
+128	05:27	First we're going to find it.	Continue:add	Teach:step	list counter	matter-of-fact	informed	1	First we're going to find it.	-
+129	05:27	So type in lsblk and then space - f.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	type in lsblk	-
+130	05:33	And I know that my drive is actually right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	my drive is actually right here	-
+131	05:33	It's named Untitled.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	It's named Untitled.	-
+132	05:36	It's formatted with exFAT and this is the name SDA2.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	formatted with exFAT	-
+133	05:36	Nothing you want to pay attention to is right here, the UUID.	Continue:add	Teach:tip	-	calm teacher	informed	1	right here, the UUID	"Nothing you want" is likely a caption error for "The thing you want".
+134	05:43	We're going to use that in a command right after this.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	use that in a command right after this	-
+135	05:43	Next we're going to create a new directory.	Continue:add	Teach:step	-	matter-of-fact	informed	1	create a new directory	-
+136	05:43	Sudo mkdir for make directory.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	Sudo mkdir	-
+137	05:49	We'll do - p and we'll do /mnt/photos.	Continue:add	Teach:step	-	matter-of-fact	informed	1	/mnt/photos	-
+138	05:49	This is creating a space for your drive to be mounted into.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	a space for your drive to be mounted	-
+139	05:57	I told you Linux is weird.	Callback:returns to an earlier point	Aside:joke	-	amused	amused	1	I told you Linux is weird.	-
+140	05:57	And then we're going to copy and paste this command.	Continue:add	Teach:step	-	matter-of-fact	informed	1	copy and paste this command	-
+141	05:57	It looks scary.	Continue:add	Viewer voice:empathy	-	empathetic	validated	1	It looks scary.	-
+142	05:57	It kind of is.	Agree:confirm	Aside:joke	-	amused	amused	1	It kind of is.	-
+143	06:01	No, I'm just kidding.	Reverse:twist	Aside:joke	pattern break	amused	relieved	2	No, I'm just kidding.	-
+144	06:01	It's doing a lot,	Continue:add	Claim:assertion	-	calm teacher	informed	1	It's doing a lot	-
+145	06:01	but it's simple to understand.	Reverse:twist	Contrast:expectation vs reality	-	calm teacher	relieved	1	but it's simple to understand	-
+146	06:01	Here it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Here it is.	-
+147	06:01	All it's doing here is writing to this file, your fstab file, which is where Linux looks, where Ubuntu looks to mount drives when it boots up.	Continue:explain	Setup:definition	-	calm teacher	informed	1	your fstab file	-
+148	06:09	We're saying, hey, dude, when you boot up, I want you to mount this drive right here.	Continue:explain	Setup:definition	-	amused	informed	1	hey, dude, when you boot up	-
+149	06:15	There's a few things we have to change.	Continue:add	Teach:step	-	matter-of-fact	informed	1	a few things we have to change	-
+150	06:15	First, our UUID.	Continue:add	Teach:step	list counter	matter-of-fact	informed	1	First, our UUID.	-
+151	06:15	We're going to remove this filler and put in our actual UUID, which is up there, 6 AF 7 4F 22.	Continue:explain	Teach:step	specific number	matter-of-fact	informed	1	put in our actual UUID	-
+152	06:25	So we're saying here's our drive and I want you to mount it in this directory you just made.	Callback:recap	Setup:context	-	calm teacher	informed	1	here's our drive	-
+153	06:30	Also notice that I'm specifying ext4, which is my format.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	I'm specifying ext4	He says ext4 here but said the drive was exFAT at 05:36; possible slip in the video.
+154	06:30	If yours is different, fill that in.	Continue:add	Teach:tip	direct you	matter-of-fact	informed	1	If yours is different, fill that in.	-
+155	06:35	That's all I got to do.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	relieved	1	That's all I got to do.	-
+156	06:35	All this is doing right now though is writing into a file.	Continue:explain	Setup:context	-	calm teacher	informed	1	is writing into a file	-
+157a	06:35	Next, we're going to reload our daemon to let Linux know that we changed that file.	Continue:add	Teach:step	-	matter-of-fact	informed	1	reload our daemon	-
+157b	06:35	sudo systemctl daemon-reload and it will tell Ubuntu here to go ahead and mount it.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	sudo systemctl daemon-reload	-
+157c	06:35	sudo mount -a.	Continue:add	Teach:step	-	matter-of-fact	informed	1	sudo mount -a.	-
+158	06:46	That should be it.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	relieved	1	That should be it.	-
+159	06:46	Now if we type in ls /mnt/photos, we should see our drive and you'll see your photos there.	Continue:add	Teach:step	direct you	matter-of-fact	informed	1	you'll see your photos there	-
+160	06:54	Immich demo is what I have.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Immich demo is what I have.	-
+161	06:54	If I list that as well, to add the / Immich demo, there's all my stuff.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	there's all my stuff	-
+162	07:01	Now we got to do one more thing with storage.	Continue:add	Setup:context	-	matter-of-fact	informed	1	one more thing with storage	-
+163	07:01	We're going to create a directory where our new uploads will go.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	where our new uploads will go	-
+164	07:05	So like when you have your phone and you have Immich on it, it's going to upload all your new stuff there.	Continue:explain	Setup:context	direct you	calm teacher	informed	1	upload all your new stuff there	-
+165a	07:09	This is the easiest thing.	Judge:verdict	Claim:assertion	superlative	confident	relieved	1	This is the easiest thing.	-
+165b	07:09	sudo mkdir for make directory.	Continue:add	Teach:step	-	matter-of-fact	informed	1	sudo mkdir	-
+166	07:09	We'll do -p and we'll put that inside mnt photos and we'll call it Immich upload.	Continue:add	Teach:step	-	matter-of-fact	informed	1	call it Immich upload	-
+167	07:18	Done.	Continue:add	Aside:demo reaction	short punch line after a long one	confident	relieved	1	Done.	-
+168	07:18	Now we're almost done with storage,	Continue:add	Setup:context	-	matter-of-fact	relieved	1	almost done with storage	-
+169	07:18	but we're going to do two things and it's Docker related.	Reverse:twist	Setup:context	specific number	matter-of-fact	informed	1	but we're going to do two things	-
+170	07:18	We're going to tell Docker, hey, don't even think about bringing up my containers until my storage is ready.	Continue:explain	Teach:step	-	amused	informed	1	don't even think about bringing up my containers	-
+171	07:26	That way it doesn't break anything.	Continue:explain	Stakes:cost of not acting	-	calm teacher	relieved	1	it doesn't break anything	-
+172	07:26	So we're going to run this command to create a directory for our custom Docker rules.	Continue:add	Teach:step	-	matter-of-fact	informed	1	custom Docker rules	-
+173	07:30	Go again all below and then we'll run this command to write that rule in there.	Continue:add	Teach:step	-	matter-of-fact	informed	1	write that rule in there	-
+174	07:34	Notice we're specifying, hey, wait for this directory to be mounted and go.	Continue:explain	Teach:tip	-	matter-of-fact	informed	1	wait for this directory to be mounted	-
+175a	07:39	Then we'll do one more daemon reload.	Continue:add	Teach:step	-	matter-of-fact	informed	1	one more daemon reload	-
+175b	07:39	sudo systemctl daemon-reload and now it's time to install Immich, which is actually going to be pretty fast and fun to watch.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	excited	motivated	2	pretty fast and fun to watch	Line starts with the reload command; tagged the last part, the move to installing Immich.
+176	07:47	First, we'll make a directory for Immich, a home it can live in.	Continue:add	Teach:step	-	matter-of-fact	informed	1	a home it can live in	-
+177a	07:52	We'll put this in our home directory, so we'll say tilde / Immich -app and then we'll jump in there.	Continue:add	Teach:step	-	matter-of-fact	informed	1	tilde / Immich -app	-
+177b	07:52	cd Immich app.	Continue:add	Teach:step	-	matter-of-fact	informed	1	cd Immich app.	-
+178	07:58	Then we're going to use this command to wget the Docker compose file from Immich.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	wget the Docker compose file	-
+179	08:05	This will tell us or tell Ubuntu, hey, this is how you're going to build out image.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	how you're going to build out image	-
+180	08:05	So go ahead and grab that.	Continue:add	Teach:step	-	matter-of-fact	informed	1	go ahead and grab that	-
+181	08:09	Boom, it's there.	Continue:add	Aside:demo reaction	-	excited	relieved	1	Boom, it's there.	-
+182	08:09	If you type in LS, there it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	there it is	-
+183	08:09	And then we're going to grab one more file from image.	Continue:add	Teach:step	-	matter-of-fact	informed	1	grab one more file	-
+184	08:16	We're going to Wget this example.env file and we're going to store it as .env, which is what image looks for.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	store it as .env	-
+185	08:22	Go ahead and grab that.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Go ahead and grab that.	-
+186	08:22	We type in LS, you're not going to see it because it's hidden.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	because it's hidden	-
+187	08:22	It had a dot before it.	Continue:explain	Setup:definition	-	calm teacher	informed	1	It had a dot before it.	-
+188	08:26	We type in LS-ALT, there that sucker is.	Continue:add	Proof:demo	-	amused	informed	1	there that sucker is	-
+189	08:26	And with that sucker there, we're now going to edit a few things in there.	Continue:add	Teach:step	-	matter-of-fact	informed	1	edit a few things in there	-
+190	08:32	So we're going to type in Nano, the simplest text editor inside of Linux, .env.	Continue:explain	Teach:step	named person or brand	matter-of-fact	informed	1	Nano, the simplest text editor	-
+191	08:37	And we're going to change just a few things.	Continue:add	Teach:step	-	matter-of-fact	informed	1	change just a few things	-
+192	08:37	One of the main things is our upload location.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	our upload location	-
+193	08:37	So when you have new photos being added to image, where is it going to go?	Continue:explain	Setup:rhetorical question	direct you	calm teacher	informed	1	where is it going to go?	-
+194	08:43	What directory?	Continue:add	Setup:rhetorical question	-	calm teacher	informed	1	What directory?	-
+195	08:43	We want it to go into that directory that we just created on our external drive.	Answer:answers own question	Teach:step	-	calm teacher	informed	1	that directory that we just created	-
+196	08:47	So I'm going to remove . /library and replace it with /mnt/photos/image upload or whatever you named yours.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	replace it with /mnt/photos/image upload	-
+197	08:56	Next thing, we'll change our time zone.	Continue:add	Teach:step	-	matter-of-fact	informed	1	change our time zone	-
+198	08:56	We're going to go down there, scroll down there.	Continue:add	Teach:step	-	matter-of-fact	informed	1	scroll down there	-
+199	08:59	We're going to remove the hashtag, which will uncomment that line, making the config line, and change it to your time zone.	Continue:explain	Teach:step	direct you	matter-of-fact	informed	1	remove the hashtag	-
+200	09:04	Mine will be America, Chicago.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	Mine will be America, Chicago.	-
+201	09:04	And then finally, let's change your database password to be secure.	Continue:add	Teach:step	list counter	matter-of-fact	informed	1	change your database password	-
+202	09:10	So I'm going to change mine to something random.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	something random	-
+203	09:10	And that's all you got to do.	Continue:add	Aside:self-talk or meta	direct you	matter-of-fact	relieved	1	that's all you got to do	-
+204	09:14	Control X, Y, enter to save.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Control X, Y, enter to save.	-
+205	09:14	And we're almost there.	Continue:add	Re-hook:outcome promise	-	confident	motivated	1	we're almost there	-
+206	09:18	We just have to change a few things inside the Docker Compose file.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	inside the Docker Compose file	-
+207	09:18	So we're going to do Nano Docker-Compose.	Continue:explain	Teach:step	named person or brand	matter-of-fact	informed	1	Nano Docker-Compose	-
+208	09:23	We're in, and we're only going to do one thing.	Continue:add	Teach:step	-	matter-of-fact	informed	1	only going to do one thing	-
+209	09:23	Notice under our image container server here, we have volumes.	Continue:explain	Teach:tip	-	matter-of-fact	informed	1	we have volumes	-
+210	09:29	This is going to tell it, hey, what storage are we looking at for the things we're going to be using?	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	what storage are we looking at	-
+211	09:33	By default, it already has the upload location, which this right here we don't have to change.	Continue:add	Setup:context	-	matter-of-fact	informed	1	we don't have to change	-
+212	09:36	It's looking at that location we added inside our .env file.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	inside our .env file	-
+213	09:36	But we do need to add one more because we have existing photos we want to pull into it.	Continue:add	Teach:step	-	matter-of-fact	informed	1	we do need to add one more	-
+214	09:43	So just underneath this time zone line, I'm going to press enter, space over, make sure everything's lined up just so.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	make sure everything's lined up just so	-
+215	09:50	It's very picky.	Continue:add	Teach:warning	short punch line after a long one	amused	informed	1	It's very picky.	-
+216a	09:50	On the left side, we're going to specify where our actual photos are on the operating system.	Continue:add	Teach:step	-	matter-of-fact	informed	1	where our actual photos are	-
+216b	09:50	mnt, photos.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	mnt, photos.	-

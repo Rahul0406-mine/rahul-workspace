@@ -1,0 +1,21 @@
+[  0.00-  2.78] Elon Musk keeps saying that we've entered the singularity.
+[  2.96-  4.60] So what actually is the singularity?
+[  4.78-  7.64] Well, it's the point where we build a machine that's smarter than we are,
+[  7.74-  9.96] and after that, nobody can really predict what happens next.
+[ 10.28- 12.56] A math professor wrote about this back in 1993,
+[ 12.58- 15.76] and he said that he'd be surprised if this happened after 2030.
+[ 16.16- 18.56] And nobody can predict it, because a machine that's smarter than us
+[ 18.56- 21.88] can design an even better machine, and then that one designs an even better one,
+[ 21.98- 23.82] and every round just goes faster and faster.
+[ 24.22- 27.18] So last month, a mathematician at Anthropic proved the Riemann hypothesis,
+[ 27.18- 32.74] which is a math problem that nobody had solved in 167 years, and he said that Claude far outpaced
+[ 32.74- 36.96] him near the finish line. The proof is 17 million lines long, so if you printed it out,
+[ 37.12- 41.58] that stack of paper would be about as tall as a 10-story building. Then, Anthropic and OpenAI
+[ 41.58- 45.32] said their unreleased models found weaknesses in the math behind some of the internet's
+[ 45.32- 49.62] encryption. But to really be in the singularity, you need that loop where AI builds the next AI
+[ 49.62- 54.00] without us, and nobody has shown that publicly yet. The group that tracks this says that the
+[ 54.00- 57.62] length of a job that AI can do on its own is doubling about every three and a half months,
+[ 57.80- 61.88] and the CEO of Anthropic is already asking for a speed limit on AI and proving itself.
+[ 62.12- 67.60] If AI just made 150 years of progress in math, what if AI is able to make 150 years of progress
+[ 67.60- 72.12] on AI, and nobody even knows how it works? Follow me and send this to someone who keeps
+[ 72.12- 74.66] hearing the word singularity and has no idea what it truly means.

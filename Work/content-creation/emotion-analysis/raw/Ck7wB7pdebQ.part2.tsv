@@ -1,0 +1,225 @@
+222	09:43	but only machine learning people think it's an insult.	Disagree:correct	Claim:assertion	-	amused	amused	1	only machine learning people	Guest speaker from TypeSafe (likely Ali), continuing from the context lines.
+223	09:49	So um like if we had classifiers for software engineers, like holy is that a good compliment?	Continue:explain	Aside:joke	-	amused	amused	1	holy is that a good compliment	Guest speaker (likely Ali).
+224	09:55	Okay, cool.	Judge:praise	Aside:self-talk or meta	-	amused	amused	1	Okay, cool	Creator reacting to the guest clip.
+225	09:55	Jev is fast at answering basic questions.	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	fast at answering basic questions	-
+226	09:55	It's different from an LLM,	Continue:add	Contrast:old way vs new way	-	matter-of-fact	informed	1	different from an LLM	-
+227	09:55	but do you need it?	Pivot:new topic	Setup:rhetorical question	unanswered question; direct you	curious	curious	2	do you need it	-
+228	10:01	Who is it actually for?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	2	Who is it actually for	-
+229	10:01	But I feel like there's like a simple answer, which is Jev is for developers.	Answer:closes a question	Claim:assertion	-	matter-of-fact	informed	1	Jev is for developers	Guest speaker (TypeSafe) answering.
+230	10:06	That's the simplest answer.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	the simplest answer	Guest speaker.
+231	10:06	I I like a longer answer that Jev is a little bit for everyone because I think that AI has been like telling a pretty dark story recently.	Pivot:zoom out	Claim:assertion	-	sincere	curious	2	Jev is a little bit for everyone	Guest speaker.
+232	10:14	Take your jobs, kill everyone, etc.	Continue:example-of	Problem:status quo	-	sarcastic	amused	2	Take your jobs, kill everyone	Guest speaker.
+233	10:20	And I think that like we're like back to like early internet builder energy and this is my dream.	Reverse:twist	Claim:assertion	-	excited	hopeful	2	early internet builder energy	Guest speaker.
+234	10:26	It's better than my dream to be honest.	Escalate:sharper claim	Claim:assertion	-	sincere	hopeful	2	better than my dream	Guest speaker.
+235	10:26	Like this part is what makes all of the sleep deprivation worth it.	Continue:explain	Connect:care or values	-	vulnerable	moved	2	makes all of the sleep deprivation worth it	Guest speaker.
+236	10:31	Okay, so clearly Jev is marketed at developers.	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	clearly Jev is marketed at developers	Creator resumes; returns to the guest's answer.
+237	10:31	And anytime before now be like, oh, well, I'm not a developer so it's not for me.	Continue:add	Viewer voice:voices an objection	-	empathetic	called out	2	not a developer so it's not for me	-
+238	10:37	But guess what?	Disagree:rebut	Setup:rhetorical question	delayed reveal	excited	curious	2	But guess what	-
+239	10:37	We're all developers now.	Answer:answers own question	Contrast:reframe	short punch line after a long one	confident	surprised	3	We're all developers now	-
+240	10:37	All of us are.	Continue:add	Claim:assertion	rule of three or repetition	confident	validated	2	All of us are	-
+241	10:37	Show of hands, how many of you have generated any amount of code with AI?	Continue:explain	Setup:rhetorical question	participation; direct you	amused	called out	2	Show of hands, how many of you	-
+242	10:44	So we're developers.	Answer:answers own question	Payoff:conclusion	-	confident	validated	2	So we're developers	-
+243	10:44	Jev is for us.	Answer:closes a question	Payoff:conclusion	short punch line after a long one	confident	validated	2	Jev is for us	Closes the question on line 228.
+244	10:44	And we're not going to be talking to Jev like we talked to ChatGPT.	Continue:add	Contrast:old way vs new way	named person or brand	matter-of-fact	informed	1	not going to be talking to Jev like	-
+245	10:49	And it's actually supposed to be talking to our code instead of us.	Continue:explain	Contrast:reframe	-	matter-of-fact	informed	1	talking to our code instead of us	-
+246	10:49	How do we use it?	Pivot:new topic	Setup:rhetorical question	unanswered question	curious	curious	1	How do we use it	-
+247	10:53	And again, should we?	Callback:returns to the hook	Setup:rhetorical question	unanswered question	curious	curious	2	And again, should we	Returns to line 12, or even if you should.
+248	10:53	Yeah, we have a whole a whole new world of creators of uh of engineers who um are either mostly or exclusively, you know, using coding agents.	Answer:closes a question	Setup:context	-	matter-of-fact	informed	1	a whole new world of creators	Guest speaker (TypeSafe) begins the answer to how do we use it.
+249	11:08	They aren't connected to the low-level code.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	aren't connected to the low-level code	Guest speaker.
+250	11:08	And so if they're not connected to the low-level code, where a primitive fits in is more challenging.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	where a primitive fits in is more challenging	Guest speaker.
+251	11:16	One solution to that is to say, well, I guess we don't actually need you to understand it.	Continue:add	Solution:reveal	-	matter-of-fact	relieved	2	we don't actually need you to understand it	Guest speaker.
+252	11:22	We just need your agent to understand it.	Continue:explain	Contrast:reframe	direct you	confident	relieved	2	We just need your agent to understand it	Guest speaker.
+253	11:22	Which is why we have an official agent skill that we definitely want to like improve.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	an official agent skill	Guest speaker.
+254	11:28	I love what Ali said.	Judge:praise	Proof:authority or quote	named person or brand	sincere	informed	1	I love what Ali said	Creator resumes.
+255	11:28	Decision models like Jev are a primitive that we don't really need to understand.	Callback:recap	Payoff:lesson	-	confident	relieved	2	primitive that we don't really need	-
+256	11:32	It's helpful and I hope you got enough from this video so far.	Pivot:digression	Connect:care or values	direct you	sincere	validated	1	I hope you got enough from this video	Two things: It's helpful plus a meta check-in; tagged the check-in.
+257	11:32	All we really need to know is that it could potentially help us with our code, our harnesses, or whatever.	Pivot:back to main topic	Payoff:lesson	rule of three or repetition	matter-of-fact	informed	1	it could potentially help us with our code	-
+258	11:40	We just need to be able to say, hey AI agent, your AI agent, look at this thing and tell me how can it help?	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	tell me how can it help	-
+259	11:46	Where in all of our code that we've made or the things we're doing, where could it help us?	Continue:add	Teach:tip	-	calm teacher	informed	1	where could it help us	-
+260	11:49	But I know it's always helpful to see some really cool examples of what people are already doing.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	excited	curious	2	really cool examples of what people	-
+261	11:53	Like using Jev in your AI harness to help you make model routing decisions.	Continue:example-of	Proof:example	direct you	matter-of-fact	curious	1	make model routing decisions	-
+262	11:53	So similar to what you might do, I just asked my AI agent, hey, how can we use Jev?	Continue:explain	Proof:personal story	direct you	matter-of-fact	informed	1	I just asked my AI agent	-
+263	12:01	And one of those was a model router.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	one of those was a model router	-
+264	12:01	Here I have it set up.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Here I have it set up	-
+265	12:01	I used open router and Jev to make some model decisions.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	I used open router and Jev	-
+266	12:06	Here's a quick demo.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Here's a quick demo	-
+267	12:06	Watch it work.	Continue:add	Proof:demo	participation	excited	curious	1	Watch it work	-
+268	12:06	2 + 2, it used a small model.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	it used a small model	-
+269	12:10	Write a haiku about coffee, it used medium.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	it used medium	-
+270	12:10	Explain BGP, it used medium.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Explain BGP, it used medium	-
+271	12:14	Hold on, it's going fast.	Judge:praise	Aside:demo reaction	-	excited	amused	1	Hold on, it's going fast	-
+272	12:14	Prove there are infinitely many primes.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Prove there are infinitely many primes	Demo prompt typed by the creator.
+273	12:14	It showed a large one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	It showed a large one	-
+274	12:19	Showed Cloud Sonata 5.	Continue:explain	Proof:demo	named person or brand	matter-of-fact	informed	1	Showed Cloud Sonata 5	-
+275	12:19	So, what you're seeing is Jev is making very quick decisions on model routing in moments you don't want to wait.	Continue:explain	Solution:benefit	direct you	calm teacher	informed	1	very quick decisions on model routing	-
+276	12:26	When you ask your question, what is 2 + 2, you don't want to another LLM to sit there and reason like, okay, is this a hard question?	Continue:explain	Problem:pain	direct you	amused	validated	2	another LLM to sit there and reason	-
+277	12:32	I don't know.	Continue:add	Aside:joke	-	amused	amused	1	I don't know	Creator voices the slow LLM's reasoning.
+278	12:32	And it might cost more money, and then it's it's it's so stupid.	Escalate:raise stakes	Problem:pain	-	frustrated	validated	2	it's so stupid	-
+279	12:35	But, Jev's like, easy, boom, easy.	Reverse:twist	Contrast:old way vs new way	rule of three or repetition	amused	amused	2	Jev's like, easy, boom, easy	-
+280	12:35	Hard, hard.	Continue:add	Contrast:old way vs new way	rule of three or repetition	amused	amused	1	Hard, hard	-
+281	12:35	Like, it's just really good.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	it's just really good	-
+282	12:40	Now, this one I'm so excited to share with you cuz it's what I'm using right now.	Callback:returns to the hook	Re-hook:best part coming	direct you	excited	curious	2	so excited to share with you	Returns to line 14 (I am literally using Jev right now).
+283	12:44	And it's an idea I got from Ali.	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1	an idea I got from Ali	-
+284	12:44	It's a teleprompter,	Continue:explain	Solution:reveal	-	matter-of-fact	informed	1	It's a teleprompter	Guest speaker (likely Ali, who built it during the TypeSafe interview) from here to line 303.
+285a	12:44	but instead of it being all of the words that you say,	Disagree:correct	Contrast:old way vs new way	-	matter-of-fact	informed	1	instead of it being all of the words	Split at a sentence restart; guest speaker.
+285b	12:44	I I can't work off a script.	Pivot:digression	Connect:personal backstory	-	humble	informed	1	I can't work off a script	Guest speaker.
+286	12:50	I'm This is how I'm good.	Continue:explain	Connect:personal backstory	-	confident	informed	1	This is how I'm good	Guest speaker.
+287	12:50	I just need to like just talk, right?	Continue:explain	Connect:personal backstory	-	matter-of-fact	informed	1	I just need to like just talk	Guest speaker.
+288	12:54	But, sometimes there are like bullet points that I need to hit, right?	Agree:concede	Problem:obstacle	-	matter-of-fact	informed	1	bullet points that I need to hit	Guest speaker.
+289	12:54	I need to There's like 10 things I need to make sure I cover.	Continue:explain	Problem:obstacle	specific number	matter-of-fact	informed	1	like 10 things I need	Guest speaker.
+290	13:00	So, the intellaprompter just holds those 10 bullet points, does real-time transcription, that's using 11 Labs cuz they're really great at that, and then it sends that real-time transcription every half second to TypeSafe to have Jev determine, has this bullet point been like discussed?	Continue:explain	Solution:how it works	named person or brand; specific number	matter-of-fact	informed	1	sends that real-time transcription every half second	Guest speaker.
+291	13:16	And for my uses, I only need to know like, did I start talking about it?	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	did I start talking about it	Guest speaker.
+292	13:16	Doesn't have to be even comprehensive.	Continue:add	Solution:how it works	-	matter-of-fact	informed	1	Doesn't have to be even comprehensive	Guest speaker.
+293	13:19	So, basically, have I started talking about that bullet point?	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	have I started talking about that bullet point	Guest speaker.
+294	13:19	Good, check it off.	Continue:add	Solution:how it works	short punch line after a long one	matter-of-fact	informed	1	Good, check it off	Guest speaker.
+295	13:19	And it just So, the this teleprompter's like a dynamic display of what I have yet to talk about.	Continue:explain	Solution:feature	-	matter-of-fact	informed	1	a dynamic display of what I have	Guest speaker; sentence restarts mid-line.
+296	13:28	It was going to cost me something like $30 an hour to run, and I wanted to use it for shows.	Pivot:zoom out	Problem:obstacle	specific number	matter-of-fact	informed	1	cost me something like $30 an hour	Guest speaker.
+297	13:33	I do stage shows.	Continue:explain	Connect:personal backstory	-	matter-of-fact	informed	1	I do stage shows	Guest speaker.
+298	13:33	So, I wanted to I wanted to have it running for like 3 hours during a show and not have to worry about it.	Continue:explain	Setup:context	specific number	matter-of-fact	informed	1	running for like 3 hours during a show	Guest speaker.
+299	13:38	I'm like, well, this this is just like a personal thing.	Continue:add	Setup:context	-	matter-of-fact	informed	1	this is just like a personal thing	Guest speaker.
+300	13:38	I can't pay 120 bucks for it to run for 3 hours.	Escalate:bigger number	Problem:obstacle	specific number	frustrated	validated	2	I can't pay 120 bucks	Guest speaker.
+301	13:43	Can't remember the exact cost.	Agree:concede	Aside:self-talk or meta	-	humble	informed	1	Can't remember the exact cost	Guest speaker.
+302	13:43	So, I shelved it.	Continue:add	Problem:obstacle	short punch line after a long one	matter-of-fact	informed	1	So, I shelved it	Guest speaker.
+303	13:43	And then when I the day I learned about TypeSafe, I actually built it as part of my interview process here, was I revived that project, integrated it with TypeSafe, and suddenly it was like completely reasonable.	Reverse:twist	Contrast:before/after	named person or brand	excited	impressed	2	suddenly it was like completely reasonable	Guest speaker; end of the guest clip.
+304	14:00	So, I was fascinated by this idea cuz it's how I record.	Pivot:back to main topic	Connect:personal backstory	-	sincere	informed	1	it's how I record	Creator resumes.
+305	14:00	So, I built it with Jev.	Continue:add	Proof:personal story	-	matter-of-fact	curious	1	I built it with Jev	-
+306	14:04	Here it is.	Answer:delivers a promise	Proof:demo	delayed reveal	excited	curious	2	Here it is	Pays off the line 14-16 tease (I am literally using Jev right now, You'll see).
+307	14:04	It's actually happening right now.	Reverse:reveal	Payoff:reveal	-	excited	surprised	3	It's actually happening right now	-
+308	14:04	It's looking at my script and telling me if I completed parts of my video.	Continue:explain	Solution:how it works	-	matter-of-fact	impressed	2	telling me if I completed parts	-
+309	14:12	Notice I have a live transcript down here, and Jev is quickly telling me and checking off if I've hit parts of my script.	Continue:explain	Proof:demo	participation	matter-of-fact	impressed	1	Jev is quickly telling me and checking off	-
+310	14:18	So, remember this part of the video right here?	Callback:returns to an earlier point	Proof:demo	participation; direct you	amused	curious	2	remember this part of the video	-
+311	14:18	Jev only has three answer types: yes or no, multiple choice, and a scoring system.	Callback:recap	Proof:demo	rule of three or repetition; specific number	matter-of-fact	informed	1	only has three answer types	Recaps lines 111-123, spoken to show the prompter checking off a bullet.
+312	14:26	Let's try another one.	Continue:add	Proof:demo	participation	matter-of-fact	curious	1	Let's try another one	-
+313	14:26	By the way, this is Diogo Almeida, co-founder of TypeSafe.	Callback:repeats a phrase	Proof:demo	named person or brand	matter-of-fact	informed	1	this is Diogo Almeida, co-founder of TypeSafe	Near-repeat of line 171, spoken to trigger the prompter demo.
+314	14:30	He actually worked on Instruct GPT at OpenAI before ChatGPT.	Callback:repeats a phrase	Proof:demo	named person or brand	matter-of-fact	informed	1	worked on Instruct GPT at OpenAI	Near-repeat of line 172, part of the prompter demo.
+315	14:30	Look at that.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Look at that	-
+316	14:36	So, it's helping me keep track of what I say and so I don't miss stuff when I'm actually recording, which I do often.	Continue:explain	Solution:benefit	-	humble	informed	1	so I don't miss stuff	-
+317	14:41	Isn't it an amazing example of Jev?	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Isn't it an amazing example	-
+318	14:41	Like it's checking it in real time, it's quick,	Continue:explain	Solution:benefit	rule of three or repetition	excited	impressed	1	checking it in real time, it's quick	-
+319	14:41	but the cost is like nothing.	Escalate:sharper claim	Solution:benefit	topper	excited	wanting	2	the cost is like nothing	-
+320	14:45	And by the way, it's not just checking for my exact words, it's checking for the idea.	Escalate:sharper claim	Contrast:reframe	topper	excited	impressed	2	it's checking for the idea	-
+321	14:45	Did I talk about the idea of that?	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	Did I talk about the idea	-
+322	14:50	Cuz I I tend to add little off my scripts.	Continue:explain	Connect:personal backstory	-	humble	informed	1	I tend to add little off my scripts	-
+323	14:50	Another demo I saw was putting Jev into AI web browsing and it made it super fast.	Pivot:new topic	Proof:example	-	matter-of-fact	curious	1	it made it super fast	-
+324	14:57	So, I decided to do one with like ordering a pizza from Domino's.	Callback:returns to the hook	Proof:demo	named person or brand	matter-of-fact	curious	1	ordering a pizza from Domino's	Returns to line 7 (ordering a Domino's pizza in seconds).
+325	14:57	I'm going to order a large hand-tossed pizza with pepperoni and mushrooms.	Continue:explain	Proof:demo	-	matter-of-fact	curious	1	order a large hand-tossed pizza	-
+326	15:03	Let's see how fast it goes.	Continue:add	Proof:demo	participation	excited	curious	1	Let's see how fast it goes	-
+327	15:03	Ready, set, go.	Continue:add	Proof:demo	signature phrase or ritual	excited	curious	1	Ready, set, go	-
+328	15:03	And notice it's making the decisions in the terminal right now.	Continue:explain	Proof:demo	participation	matter-of-fact	informed	1	making the decisions in the terminal	-
+329	15:12	I mean, that's it.	Answer:closes a question	Aside:demo reaction	-	awed	surprised	2	that's it	-
+330	15:12	That was done.	Continue:add	Aside:demo reaction	rule of three or repetition	awed	surprised	2	That was done	-
+331	15:12	It's pretty fast.	Judge:praise	Aside:demo reaction	-	matter-of-fact	impressed	1	It's pretty fast	-
+332	15:12	Let's try a different order.	Continue:add	Proof:demo	participation	matter-of-fact	curious	1	Let's try a different order	-
+333	15:16	My favorite type of pizza, a large thin crust pizza with Canadian bacon and pineapple.	Continue:example-of	Proof:demo	-	amused	amused	1	Canadian bacon and pineapple	-
+334	15:23	I haven't tested this one, so don't get mad at me if you don't get mad at me if it doesn't work.	Continue:add	Aside:self-talk or meta	open loop; direct you	amused	curious	1	I haven't tested this one	-
+335	15:23	Ready, set, go.	Continue:add	Proof:demo	signature phrase or ritual; rule of three or repetition	excited	curious	1	Ready, set, go	Word-for-word repeat of line 327.
+336	15:31	Dude, it's so fast.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Dude, it's so fast	-
+337	15:31	Wow, it did it.	Answer:closes a question	Aside:demo reaction	-	awed	impressed	2	Wow, it did it	Closes the open loop on line 334.
+338	15:37	I bet you can't order pizza that fast.	Escalate:sharper claim	Aside:joke	direct you	amused	amused	2	I bet you can't order pizza that fast	-
+339	15:37	And that was 15 seconds.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	that was 15 seconds	-
+340	15:37	Let's try the same thing with Codex.	Continue:add	Proof:demo	named person or brand; participation	matter-of-fact	curious	1	the same thing with Codex	-
+341	15:41	All right, open the tab, doing its thing, slowly.	Continue:add	Proof:demo	-	amused	amused	1	doing its thing, slowly	-
+342	15:41	And that took about a minute.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	took about a minute	-
+343	15:47	And according to Codex, it took about 61 seconds.	Continue:explain	Proof:number	specific number; named person or brand	matter-of-fact	informed	1	it took about 61 seconds	-
+344	15:47	Now, a few other projects I saw that I loved.	Pivot:new topic	Setup:context	tease of what's coming	excited	curious	1	a few other projects I saw	-
+345	15:51	One was Jev grep.	Continue:example-of	Proof:example	list counter	matter-of-fact	informed	1	One was Jev grep	-
+346	15:51	Jev will find the right files for a coding agent, decreasing the time for it to search.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	find the right files for a coding agent	-
+347	15:56	The claim is that it reduces your coding agent costs by 40%.	Continue:add	Solution:benefit	specific number; direct you	matter-of-fact	impressed	2	reduces your coding agent costs by 40%	-
+348	15:56	The repo passed 1,200 stars in 2 days.	Escalate:bigger number	Proof:number	specific number	matter-of-fact	impressed	2	passed 1,200 stars in 2 days	-
+349	16:02	Another is Jev in Hermes, the plug-in that will hand yes or no decisions to Jev inside Hermes.	Continue:add	Proof:example	list counter; named person or brand	matter-of-fact	informed	1	Another is Jev in Hermes	-
+350	16:07	And then one of my favorite ones was the one actually Ali made, Doom.	Callback:returns to the hook	Proof:example	named person or brand	excited	curious	1	one of my favorite ones	Returns to line 7 (playing Doom insanely fast).
+351	16:07	Jev playing Doom.	Continue:explain	Proof:example	short punch line after a long one	excited	amused	1	Jev playing Doom	-
+352	16:12	Okay, and I know you're wondering, all these people came up with their own decision models.	Pivot:new topic	Viewer voice:voices an objection	direct you	empathetic	curious	1	I know you're wondering	-
+353	16:16	Jev is supposed to be special,	Continue:add	Viewer voice:voices an objection	-	matter-of-fact	doubtful	1	Jev is supposed to be special	-
+354	16:16	but now we have Clef from Cloudflare, I almost forgot.	Disagree:rebut	Contrast:them vs us	named person or brand	matter-of-fact	doubtful	1	now we have Clef from Cloudflare	Includes a small aside (I almost forgot).
+355	16:21	That's a local model.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	That's a local model	-
+356	16:21	I'm actually running that locally here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	running that locally here	-
+357	16:21	We got the Decisions API, that's from OpenAI.	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1	the Decisions API, that's from OpenAI	-
+358	16:26	They just announced that at their Dev Day recently.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	announced that at their Dev Day	-
+359	16:26	I'm running a different size Clef, and then I'm running Nimble and Tev, which is from Ollama right now.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	running Nimble and Tev	-
+360	16:33	Also running locally on my Mac.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	running locally on my Mac	-
+361	16:33	And what I'm going to do is run this on 20 real bot comments, 107 real fan comments, and see what they can classify it as.	Continue:explain	Proof:demo	specific number; open loop	matter-of-fact	curious	2	20 real bot comments, 107 real fan comments	-
+362	16:41	Ready, set.	Continue:add	Proof:demo	signature phrase or ritual	excited	curious	1	Ready, set	-
+363	16:41	I'm excited for this.	Continue:add	Aside:self-talk or meta	-	excited	curious	1	I'm excited for this	-
+364	16:41	I haven't seen it yet.	Continue:add	Aside:self-talk or meta	open loop	excited	curious	2	I haven't seen it yet	-
+365	16:41	Go.	Continue:add	Proof:demo	signature phrase or ritual	excited	curious	1	Go	-
+366	16:45	This is fun.	Judge:praise	Aside:demo reaction	-	excited	amused	1	This is fun	-
+367	16:45	Woo!	Continue:add	Aside:demo reaction	pattern break	excited	amused	1	Woo	-
+368	16:49	All right, 27B is taking a minute.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	27B is taking a minute	-
+369	16:49	Okay, here's the results.	Answer:delivers a promise	Payoff:reveal	delayed reveal	excited	curious	2	here's the results	-
+370	16:49	Jev, clear winner.	Answer:closes a question	Payoff:reveal	superlative; short punch line after a long one	confident	impressed	3	Jev, clear winner	-
+371	16:53	Decisions API from OpenAI coming in at a close second.	Continue:add	Payoff:reveal	named person or brand	matter-of-fact	informed	1	coming in at a close second	-
+372	16:53	Everything else is local, and it's not bad.	Judge:verdict	Payoff:reveal	-	matter-of-fact	informed	1	it's not bad	-
+373	16:59	But it also looks like accuracy goes to our cloud models.	Disagree:correct	Contrast:them vs us	-	matter-of-fact	informed	1	accuracy goes to our cloud models	-
+374	16:59	The most accurate on the local side was the Clef 27B.	Continue:add	Payoff:reveal	superlative; named person or brand	matter-of-fact	informed	1	The most accurate on the local side	-
+375	17:04	Jev is still the cheaper one as far as cloud goes.	Continue:add	Payoff:reveal	-	confident	informed	1	Jev is still the cheaper one	-
+376	17:04	OpenAI's Decisions API is 2.4 times more expensive.	Continue:explain	Proof:number	specific number; named person or brand	matter-of-fact	impressed	2	2.4 times more expensive	-
+377	17:10	And on these tests, it looks like Jev is more accurate, a tad bit faster,	Continue:add	Payoff:reveal	-	matter-of-fact	impressed	1	more accurate, a tad bit faster	-
+378	17:10	but they're kind of neck and neck.	Agree:concede	Payoff:conclusion	-	matter-of-fact	informed	1	kind of neck and neck	-
+379	17:15	That's Jev.	Callback:recap	Payoff:conclusion	short punch line after a long one	matter-of-fact	informed	1	That's Jev	-
+380	17:15	This new thing, this new decision model, this new class of models, System One, that everyone was kind of freaking out about, and they still are.	Callback:returns to the hook	Payoff:conclusion	rule of three or repetition	confident	informed	2	everyone was kind of freaking out about	Returns to line 3 (everyone is freaking out about it).
+381	17:23	I find it fascinating that the devs are getting really excited about this.	Continue:add	Claim:assertion	-	curious	informed	1	the devs are getting really excited	-
+382	17:28	When I first heard about it, I'm like, okay.	Continue:add	Connect:personal backstory	-	humble	validated	1	When I first heard about it	-
+383	17:28	I don't get it.	Continue:add	Connect:personal backstory	short punch line after a long one	vulnerable	validated	2	I don't get it	-
+384	17:33	And it took me a minute to dive in and actually kind of appreciate what it is.	Continue:add	Connect:personal backstory	-	humble	validated	1	it took me a minute to dive in	-
+385	17:37	And talking with Diogo, and talking with Ali, and just seeing the reaction on Twitter made me realize, oh, Twitter, X, made me realize, this is actually something pretty cool.	Reverse:plot turn	Payoff:conclusion	rule of three or repetition; named person or brand	sincere	validated	2	this is actually something pretty cool	-
+386	17:47	This might be a new class of model that will enable us to do some really cool things.	Escalate:sharper claim	Claim:prediction	-	excited	hopeful	2	a new class of model	-
+387	17:53	I love what Ali said about it, comparing it to Docker.	Continue:add	Proof:authority or quote	named person or brand	sincere	informed	1	comparing it to Docker	-
+388	17:53	I'll I'll let her say it here.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	I'll let her say it here	-
+389	17:57	I like to, um, draw a parallel to Docker and, uh, AWS Lambda, serverless function execution.	Answer:delivers a promise	Proof:analogy	named person or brand	matter-of-fact	informed	1	draw a parallel to Docker	Guest speaker (Ali) from here to line 394.
+390	18:05	Both of these technologies, when they were new, they were really hard to like wrap your head around.	Continue:explain	Proof:analogy	-	matter-of-fact	validated	1	really hard to like wrap your head around	Guest speaker.
+391	18:11	You can't imagine being in any sort of infrastructure without having like a firm grasp of like Docker.	Continue:explain	Contrast:before/after	direct you	matter-of-fact	informed	1	You can't imagine being in any	Guest speaker.
+392	18:16	Docker's now like the main thing we use.	Continue:add	Contrast:before/after	-	matter-of-fact	informed	1	now like the main thing we use	Guest speaker.
+393	18:16	Like you can't imagine a world where developers aren't hosting their apps on Docker,	Continue:add	Contrast:before/after	rule of three or repetition	matter-of-fact	informed	1	you can't imagine a world	Guest speaker.
+394	18:16	but that's kind of how it was back then when Docker was introduced.	Reverse:twist	Contrast:before/after	-	matter-of-fact	informed	1	that's kind of how it was back then	Guest speaker.
+395	18:23	And I had a a similar experience.	Agree:yes-and	Connect:personal backstory	-	sincere	validated	1	a similar experience	Speaker unclear (guest or creator); likely the creator.
+396a	18:23	I'm like, "Docker, what is this?"	Continue:explain	Connect:personal backstory	-	humble	amused	1	Docker, what is this	Split: input line held two sentences.
+396b	18:23	Until like understand that and explain it, it took me a minute.	Continue:add	Connect:personal backstory	-	humble	validated	1	it took me a minute	-
+397	18:30	Decision models like Jev might be in that moment right now until we all become aware of like, "Oh, this is what it can do.	Pivot:back to main topic	Claim:prediction	-	confident	hopeful	2	might be in that moment right now	-
+398	18:37	Now I have ideas.	Continue:add	Claim:prediction	-	matter-of-fact	hopeful	1	Now I have ideas	Imagined voice of a future developer.
+399a	18:37	I could do this, this, and this."	Continue:add	Claim:prediction	rule of three or repetition	excited	hopeful	1	this, this, and this	Split: input line held two sentences.
+399b	18:37	Like an IntelliPrompter.	Callback:returns to an earlier point	Proof:example	-	matter-of-fact	informed	1	Like an IntelliPrompter	Returns to the prompter demo (lines 282-322).
+400	18:37	That's just one random idea I got from Ali.	Continue:add	Proof:example	named person or brand	humble	informed	1	one random idea I got from Ali	-
+401	18:43	And I'm already like, "This is pretty sick.	Judge:praise	Payoff:conclusion	-	excited	wanting	2	This is pretty sick	-
+402a	18:43	I'm going to use it."	Continue:add	Payoff:conclusion	-	confident	wanting	2	I'm going to use it	Split: input line held two sentences.
+402b	18:43	Anyways, that's all I got.	Pivot:to CTA	Connect:sign-off	-	matter-of-fact	informed	1	that's all I got	-
+403	18:43	Let me know in the comments below.	Continue:add	CTA:comment	direct you	matter-of-fact	motivated	1	Let me know in the comments below	-
+404	18:48	Like, are you going to use Jev?	Continue:explain	CTA:comment	direct you; unanswered question	curious	curious	1	are you going to use Jev	-
+405	18:48	Do you have any ideas for things like Jev?	Continue:add	CTA:comment	direct you	curious	curious	1	Do you have any ideas	-
+406	18:48	And also, have you hacked the YouTube algorithm today?	Continue:add	CTA:soft CTA	signature phrase or ritual; direct you	amused	amused	1	have you hacked the YouTube algorithm today	-
+407	18:54	You got to make sure you do.	Continue:add	CTA:soft CTA	direct you	amused	amused	1	You got to make sure you do	-
+408	18:54	You got to hit like, comment, subscribe, notification bell.	Continue:explain	CTA:subscribe	rule of three or repetition; signature phrase or ritual	amused	motivated	2	hit like, comment, subscribe, notification bell	Several CTAs in one line (like, comment, subscribe, bell); tagged subscribe.
+409	18:54	You got to hack YouTube today, ethically, of course.	Continue:add	Aside:joke	signature phrase or ritual	amused	amused	1	ethically, of course	CTA plus a joke; tagged the closing joke.
+410	19:00	All right, that's all I got.	Callback:repeats a phrase	Connect:sign-off	rule of three or repetition	matter-of-fact	informed	1	that's all I got	Repeats line 402b.
+411	19:00	I'll catch you guys next time.	Continue:add	Connect:sign-off	signature phrase or ritual	sincere	informed	1	I'll catch you guys next time	-
+412	19:00	Hey, you made it to the end of the video.	Pivot:new topic	Connect:care or values	direct you; signature phrase or ritual	sincere	validated	2	you made it to the end	-
+413	19:04	At the end of my videos, I like to pray for you, my audience.	Continue:explain	Connect:care or values	signature phrase or ritual; direct you	sincere	moved	2	I like to pray for you	-
+414	19:04	It's kind of weird.	Agree:concede	Viewer voice:voices an objection	-	humble	amused	1	It's kind of weird	-
+415	19:08	It's okay.	Disagree:rebut	Viewer voice:permission	-	empathetic	relieved	1	It's okay	-
+416	19:08	Just go with it.	Continue:add	Viewer voice:permission	direct you	empathetic	relieved	1	Just go with it	-
+417	19:08	You're not here by accident.	Escalate:sharper claim	Connect:care or values	direct you	sincere	moved	2	You're not here by accident	-
+418	19:08	I mean, how often do you make it to the end of a YouTube video?	Continue:explain	Setup:rhetorical question	direct you	amused	validated	1	how often do you make it	-
+419	19:14	So, here we go.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	informed	1	here we go	-
+420	19:14	1 2 3.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	amused	1	1 2 3	-
+421	19:14	Pray.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	Pray	-
+422	19:14	God, I thank you for the person on the other side of the screen, on the other side of this camera.	Continue:add	Connect:gratitude	rule of three or repetition	sincere	moved	2	the person on the other side	-
+423	19:21	I thank you for who they are.	Continue:add	Connect:gratitude	rule of three or repetition	sincere	moved	2	I thank you for who they are	-
+424	19:21	I ask right now that you bless them indeed right now.	Continue:add	Connect:care or values	-	sincere	moved	2	bless them indeed right now	-
+425	19:24	Bless them and their family.	Continue:add	Connect:care or values	-	sincere	moved	2	Bless them and their family	-
+426	19:24	Fill them with joy and peace.	Continue:add	Connect:care or values	-	sincere	moved	2	Fill them with joy and peace	-
+427	19:24	And, you know, this video was about decisions, about about using AI to help make decisions,	Callback:recap	Connect:care or values	-	sincere	informed	1	this video was about decisions	-
+428	19:32	but also, we as humans have to make some very important and often life-changing decisions.	Pivot:zoom out	Payoff:lesson	-	sincere	moved	2	often life-changing decisions	-
+429	19:39	So, I ask right now that this person I'm praying for, if they're facing a big decision right now, that you would give them wisdom, that you would give them insight, that you would allow them to commit their way to you and to plan their way,	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	that you would give them wisdom	-
+430	19:49	but trust you to um direct your steps, or direct their steps.	Continue:add	Connect:care or values	-	sincere	moved	2	direct their steps	-
+431	20:04	Just give them wisdom in that decision, God.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	give them wisdom in that decision	-
+432	20:04	And some decisions are really hard and and and and and rough and deep and others are like, "Oh, this could be a great opportunity.	Continue:explain	Viewer voice:empathy	-	empathetic	validated	2	some decisions are really hard	-
+433a	20:12	I don't know."	Continue:add	Viewer voice:empathy	-	empathetic	validated	1	I don't know	Split: input line held two sentences.
+433b	20:12	So, God, just give them wisdom in that.	Callback:repeats a phrase	Connect:care or values	rule of three or repetition	sincere	moved	2	just give them wisdom in that	-
+434	20:12	Help them to walk into it with confidence.	Continue:add	Connect:care or values	-	sincere	motivated	2	walk into it with confidence	-
+435	20:18	And I just thank you for who this person is.	Callback:repeats a phrase	Connect:gratitude	rule of three or repetition	sincere	moved	2	thank you for who this person is	Repeats line 423.
+436	20:18	Fill them with joy and peace right now.	Callback:repeats a phrase	Connect:care or values	rule of three or repetition	sincere	moved	2	Fill them with joy and peace right now	Repeats line 426.
+437	20:23	Fill with excitement and I pray ultimately this person can know you, Jesus.	Escalate:sharper claim	Connect:care or values	-	sincere	moved	3	this person can know you, Jesus	-
+438	20:29	I ask this in your name, Lord.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	2	I ask this in your name, Lord	-
+439	20:29	Amen.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	2	Amen	-
+440	20:29	Thank you for letting me do that.	Pivot:zoom out	Connect:gratitude	-	sincere	moved	1	Thank you for letting me do that	-
+441	20:33	I'll catch you guys next time.	Callback:repeats a phrase	Connect:sign-off	signature phrase or ritual; rule of three or repetition	sincere	informed	1	I'll catch you guys next time	Repeats line 411.

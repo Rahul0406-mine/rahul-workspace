@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Josefin+Sans:wght@600;700&display=swap" rel="stylesheet">
+<style>body{margin:0}svg{display:block}text{font-family:'Josefin Sans';font-weight:700}</style>
+<svg id="v" width="1080" height="1350" viewBox="0 0 1080 1350"><defs>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="9" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".006 .16" numOctaves="3" seed="8" result="b"/><feColorMatrix in="b" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 7.5" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
+<filter id="db" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".012 .3" numOctaves="2" seed="5" result="b"/><feColorMatrix in="b" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11 5.6" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+<filter id="dv" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".3 .012" numOctaves="2" seed="6" result="b"/><feColorMatrix in="b" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11 5.6" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+<filter id="pp" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3"/><feColorMatrix values="0 0 0 0 .25 0 0 0 0 .18 0 0 0 0 .1 0 0 0 .5 -.2"/></filter></defs>
+<rect width="1080" height="1350" fill="#EFE3C8"/><g id="a"></g><rect width="1080" height="1350" filter="url(#pp)" opacity=".55"/></svg><script>
+const o=[],F=(d,c,f='g',x='')=>o.push(`<path d="${d}" fill="${c}" filter="url(#${f})" ${x}/>`);
+const T='#1F6F70',M='#E0A52B',C='#D9583B',D='#2B2A2C',P='#EFE3C8',L='#8DB6A5',B='#7A4A2C';
+F('M0 330H1080V1060H0z','#9CC2B0');F('M0 330H1080V560H0z','#C9D9BF','db');F('M0 860H1080V1060H0z',T,'db','opacity=".5"');
+F('M700 480a120 120 0 1 1 240 0a120 120 0 1 1-240 0z',M);F('M730 440h180v90h-180z','#F3C75B','db');
+// buildings
+const bl=(x,y,w,h,c,wc,k)=>{F(`M${x} ${y}h${w}v${h}h-${w}z`,c);F(`M${x+w*.62} ${y}h${w*.38}v${h}h-${w*.38}z`,D,'dv','opacity=".55"');for(let Y=y+34;Y<y+h-50;Y+=62)for(let X=x+22;X<x+w-30;X+=48)F(`M${X} ${Y}h24l-2 34h-22z`,((X*3+Y)%k)<k/3?M:wc)};
+bl(60,700,170,370,B,P,7);bl(250,560,190,510,C,P,11);bl(830,680,190,390,T,P,9);bl(660,760,160,310,M,D,8);
+F('M300 560V440h7V560zM276 462h56v6h-56zM284 482h40v6h-40zM290 502h28v6h-28z',D);
+F('M0 1040H1080V1140H0z',D);F('M0 1040H1080V1075H0z',C,'db','opacity=".5"');
+// trees: lollipop brush trees
+[[470,900,70,T],[610,930,56,L],[150,960,54,L]].forEach(([x,y,r,c])=>{F(`M${x-4} ${y}h9v${1050-y}h-9z`,D);F(`M${x} ${y-r*1.7}C${x+r} ${y-r} ${x+r} ${y+r*.6} ${x} ${y+r*.7}C${x-r} ${y+r*.6} ${x-r} ${y-r} ${x} ${y-r*1.7}z`,c);F(`M${x} ${y-r*1.4}C${x+r*.9} ${y-r} ${x+r*.8} ${y+r*.5} ${x} ${y+r*.6}z`,D,'dv','opacity=".6"');o.push(`<path d="M${x} ${y+r}V${y-r}M${x} ${y}l${r*.4}-${r*.4}M${x} ${y+20}l-${r*.4}-${r*.4}" stroke="${P}" stroke-width="4" fill="none" filter="url(#g)"/>`)});
+// big bird
+F('M330 640C420 520 560 520 660 600L820 560 720 660C700 760 560 800 450 750C380 720 350 690 330 640z',D);F('M400 690C460 750 580 770 680 690L700 680C680 750 560 780 460 740z',T,'db');
+F('M470 620C540 480 640 420 770 390C740 520 660 640 540 690z',C);F('M520 610C580 520 660 450 740 420C710 520 640 610 550 660z',M,'db');
+F('M330 640L262 652 338 676z',M);o.push(`<circle cx="392" cy="632" r="15" fill="${P}"/><circle cx="390" cy="632" r="7" fill="${D}"/>`);
+// envelope in beak
+o.push('<g transform="rotate(-8 200 700)">');F('M110 640h170v112H110z',P);F('M110 640l86 62 84-62z','#D9C79E');F('M176 684h36v32h-36z',C);o.push('</g>');
+// title block
+o.push(`<g filter="url(#g)" fill="${D}"><text x="70" y="146" font-size="98" style="font-family:'Chelsea Market';font-weight:400">Find the buying</text><text x="70" y="256" font-size="98" style="font-family:'Chelsea Market';font-weight:400" fill="${C}">signal</text></g><text x="408" y="252" font-size="42" fill="${T}">before you write the email</text>`);
+o.push(`<text x="70" y="1232" font-size="38" fill="${D}">A company posts its first sales job.</text><text x="70" y="1284" font-size="38" fill="${D}">Write one email about that.</text><text x="1010" y="1284" text-anchor="end" font-size="34" fill="#B5401F">Rahul on GTM</text>`);
+a.innerHTML=o.join('');</script>

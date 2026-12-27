@@ -1,0 +1,162 @@
+1	00:00	I never thought that I was going to have a personal brand.	Start:-	Hook:story drop-in	-	vulnerable	curious	3	never thought I was going to have	-
+2	00:03	Back in 2016 or so, I was a freshman in college and my friend and I who lived on the same floor started a YouTube channel.	Continue:explain	Setup:scene	specific number	matter-of-fact	informed	1	Back in 2016 or so	-
+3	00:12	It's actually this YouTube channel that you're watching right now,	Continue:add	Setup:context	direct you	matter-of-fact	surprised	2	this YouTube channel that you're watching	-
+4	00:16	but all of the videos are deleted.	Reverse:twist	Setup:context	-	amused	curious	2	but all of the videos are deleted	-
+5	00:18	So, I've had this channel for that long.	Continue:explain	Setup:credential	-	matter-of-fact	informed	1	had this channel for that long	-
+6	00:19	And in the past, we made like videos on calisthenics.	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1	videos on calisthenics	-
+7a	00:21	We did eating challenges, like a 10,000 calorie challenge and other like talking head videos.	Continue:add	Connect:personal backstory	specific number	amused	amused	1	10,000 calorie challenge	-
+7b	00:21	and it didn't get anywhere.	Reverse:twist	Problem:obstacle	short punch line	vulnerable	validated	2	it didn't get anywhere	-
+8	00:31	We didn't know what we were doing.	Continue:explain	Problem:mistake	-	humble	validated	1	didn't know what we were doing	-
+9	00:31	But that wasn't the end.	Reverse:twist	Hook:curiosity gap	open loop	confident	curious	2	that wasn't the end	-
+10	00:32	I always had this desire to do something creative.	Continue:explain	Connect:care or values	-	sincere	validated	1	desire to do something creative	-
+11	00:35	I didn't think it was going to be a personal brand by any means,	Continue:add	Connect:personal backstory	-	humble	informed	1	didn't think it was going to be	-
+12	00:39	but I wanted to do something.	Disagree:correct	Connect:care or values	-	sincere	validated	1	but I wanted to do something	-
+13	00:40	And so naturally, I started experimenting with other things and I got into photography/digital art/editing.	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1	started experimenting with other things	-
+14	00:45	I really like the editing portion of it.	Continue:explain	Connect:personal backstory	-	sincere	informed	1	really like the editing portion	-
+15	00:49	And if you scroll to the bottom of my Instagram, you can see those edits.	Continue:add	Proof:example	direct you	matter-of-fact	curious	1	you can see those edits	-
+16	00:51	And that's technically when the name the Danco or my handle was born.	Continue:add	Setup:context	named person or brand	matter-of-fact	curious	1	my handle was born	-
+17a	00:55	I was a lifeguard over the summers and I was trying to think of, "Okay, what should I name my Instagram page?"	Continue:explain	Connect:personal backstory	-	amused	informed	1	what should I name my Instagram page	-
+17b	00:55	And the my co-workers at the time were like, "Oh, what if you just shorten your name to this?"	Continue:add	Connect:personal backstory	-	amused	amused	1	just shorten your name	Quoted speech is the creator retelling his co-workers.
+17c	00:55	And I'm like, "Okay, whatever."	Continue:add	Aside:joke	-	amused	amused	1	Okay, whatever	-
+17d	00:55	And it just stuck.	Answer:closes a question	Payoff:reveal	short punch line	amused	amused	2	it just stuck	-
+18	01:10	Now, I gained some followers doing the digital art and editing,	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1	gained some followers	-
+19	01:13	but I eventually burned out because I tried to do one edit a day and I couldn't handle taking Adderall every morning and busting out 6 hours staring at Photoshop.	Reverse:twist	Problem:pain	specific number	vulnerable	surprised	2	burned out ... Adderall every morning	-
+20	01:24	So, that failed.	Judge:verdict	Problem:mistake	short punch line	matter-of-fact	validated	1	that failed	-
+21	01:24	But I really, really, really didn't want to get a job after graduating college.	Escalate:raise stakes	Connect:care or values	rule of three or repetition	defiant	validated	2	really, really, really didn't want to get a job	-
+22	01:29	That was like my driving force.	Continue:explain	Connect:care or values	-	sincere	validated	1	my driving force	-
+23	01:32	I never really knew what I wanted to be when I grew up,	Continue:add	Connect:personal backstory	-	vulnerable	validated	1	never really knew what I wanted to be	-
+24	01:36	but I did know that I didn't want to be like most people.	Disagree:correct	Connect:care or values	-	defiant	motivated	2	didn't want to be like most people	-
+25	01:39	So, onward to more businesses.	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1	onward to more businesses	-
+26	01:41	I tried building three e-commerce stores.	Continue:add	Connect:personal backstory	specific number	matter-of-fact	informed	1	three e-commerce stores	-
+27	01:43	One was drop shipping rave clothes, the other was minimalist wallets, the other was blue light glasses.	Continue:example-of	Connect:personal backstory	rule of three or repetition	amused	amused	1	rave clothes ... minimalist wallets ... blue light glasses	-
+28	01:49	And after taking courses on Facebook ads and borrowing $8,000, not $8,000, borrowing $2,000 from my dad, I eventually racked up a total of $8,000 as a junior in college.	Escalate:bigger number	Problem:pain	specific number	vulnerable	surprised	2	racked up a total of $8,000	-
+29	02:00	And that was just after a bunch of short-lived ventures like the three e-commerce stores, an SEO agency, a content marketing agency, trying to do web design, trying to do Facebook ads, trying to do all of these things, and being $8,000 in debt as a broke college kid who's already living with seven other dudes trying to lower their rent to like 200, 300 a month while working part-time.	Escalate:raise stakes	Problem:pain	specific number; rule of three or repetition	vulnerable	validated	2	$8,000 in debt as a broke college kid	-
+30	02:26	That's not a good spot to be in.	Judge:verdict	Problem:pain	short punch line	vulnerable	validated	2	not a good spot to be in	-
+31	02:28	That's a lot of stress.	Continue:add	Problem:pain	short punch line	vulnerable	validated	1	That's a lot of stress	-
+32	02:28	Now, for the climax, I ended up getting a job.	Reverse:twist	Payoff:reveal	delayed reveal	amused	surprised	2	for the climax, I ended up getting a job	-
+33	02:31	I had been studying programming because I learned that it was something that I could do without a degree.	Continue:explain	Connect:personal backstory	-	matter-of-fact	informed	1	could do without a degree	-
+34	02:39	And I thought, okay, well, if I learn this, maybe that's my backup plan, right?	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1	maybe that's my backup plan	-
+35	02:42	I I don't I'm not going to be able to get a degree in programming,	Continue:add	Problem:obstacle	-	humble	informed	1	not going to be able to get a degree	-
+36	02:46	but I know I can learn it very quick because I'm good at self-educating.	Disagree:correct	Claim:assertion	-	confident	informed	1	good at self-educating	-
+37	02:49	And so that's what I did.	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1	that's what I did	-
+38	02:51	And I ended up getting a very base level web design job at an agency in Arizona where pretty much I would spend the first few hours of my day working on my own stuff because I learned the brutal reality of working a desk job early on is that most of your work is just procrastination.	Continue:add	Claim:generalization	-	sarcastic	called out	2	most of your work is just procrastination	Line opens as backstory (the agency job) and ends on the claim tagged.
+39	03:10	You're not really doing anything.	Escalate:sharper claim	Claim:generalization	direct you; short punch line	sarcastic	called out	2	You're not really doing anything	-
+40	03:12	Most people that work a desk job, I say most people, I know there's exceptions, most people can work on their own stuff, procrastinate their work like I did until the end, and then just copy paste templates for the e-commerce stores that I was working with and call it a day and get paid.	Continue:explain	Claim:generalization	-	sarcastic	called out	2	copy paste templates ... and get paid	Hedges mid-line (I know there's exceptions).
+41a	03:26	But I knew that if I stayed in that job for too long, I would get comfortable.	Reverse:twist	Stakes:cost of not acting	-	sincere	anxious or FOMO	2	I would get comfortable	-
+41b	03:26	the wife, the mortgage, the kids, the responsibilities.	Continue:example-of	Stakes:cost of not acting	rule of three or repetition	sincere	anxious or FOMO	2	the wife, the mortgage, the kids	-
+42	03:35	Nothing wrong with those things,	Agree:concede	Viewer voice:empathy	-	empathetic	validated	1	Nothing wrong with those things	-
+43	03:37	but it would just like pile drive me into the state of not having any time, money, or energy.	Escalate:raise stakes	Stakes:fear	rule of three or repetition	urgent	anxious or FOMO	2	pile drive me ... time, money, or energy	-
+44	03:41	My life at that point would then just go on autopilot.	Escalate:sharper claim	Stakes:fear	-	sincere	anxious or FOMO	2	go on autopilot	-
+45	03:46	Now, to keep this brief, I ended up making freelance web design work.	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1	to keep this brief	Opens with a meta aside (to keep this brief).
+46	03:50	So, while I was at my job, and I procrastinated all my work, I would just try to land freelance clients for my web design stuff because that's what I worked in.	Continue:explain	Connect:personal backstory	-	matter-of-fact	informed	1	land freelance clients	-
+47	03:59	That's what I understood.	Continue:explain	Connect:personal backstory	short punch line	matter-of-fact	informed	1	That's what I understood	-
+48	03:59	I had a general understanding of how to help people with web design.	Continue:add	Setup:credential	-	matter-of-fact	informed	1	general understanding of how to help	-
+49	04:04	But after making the freelance web design thing work, I realized that I had just built myself into a second 9 to5 because I was still working on client projects.	Reverse:twist	Problem:pain	-	frustrated	validated	2	built myself into a second 9 to5	-
+50	04:13	I was still working on projects that I didn't care about.	Continue:explain	Problem:pain	rule of three or repetition	frustrated	validated	1	projects that I didn't care about	-
+51	04:17	So with all of this stuff circulating in my head, it's not just like one decision of, oh, should I start a personal brand?	Callback:recap	Contrast:reframe	-	calm teacher	informed	1	it's not just like one decision	-
+52	04:24	I was in this job, well, I was in a job that I hated.	Callback:recap	Problem:pain	-	frustrated	validated	1	a job that I hated	-
+53	04:26	Then I went into freelancing which I hated and I had already tried so many different things.	Continue:add	Problem:pain	rule of three or repetition	frustrated	validated	1	freelancing which I hated	-
+54	04:32	So I had like my brain was primed to make this decision.	Continue:explain	Payoff:conclusion	-	matter-of-fact	informed	1	my brain was primed	-
+55	04:34	That's when I really discovered the power of social media.	Reverse:reveal	Payoff:reveal	delayed reveal	excited	hopeful	3	discovered the power of social media	-
+56	04:39	People were just posting about their knowledge and interests and I felt like I could write similar to what they posted.	Continue:explain	Solution:how it works	-	sincere	hopeful	1	posting about their knowledge and interests	-
+57	04:44	They didn't have to constantly reach out to clients because their content attracted the clients.	Continue:add	Contrast:old way vs new way	-	excited	wanting	2	their content attracted the clients	-
+58	04:48	And I saw web designers selling digital products that required zero effort kind of beyond creating the product to make money.	Escalate:sharper claim	Solution:benefit	-	excited	wanting	2	required zero effort	-
+59	04:57	So, it checked all the boxes,	Judge:verdict	Payoff:conclusion	-	excited	hopeful	1	it checked all the boxes	-
+60	04:57	but I had already tried that, right, with the YouTube stuff.	Callback:returns to an earlier point	Problem:obstacle	-	skeptical	doubtful	2	I had already tried that	-
+61	05:01	And I had already built some kind of an audience with the digital art,	Continue:add	Setup:context	-	matter-of-fact	informed	1	built some kind of an audience	-
+62	05:05	but I had no idea how to monetize that.	Reverse:twist	Problem:obstacle	-	vulnerable	validated	2	no idea how to monetize that	-
+63	05:08	Now, as time has gone by, as you guys can see now, I have a rather successful personal brand, if that's what you want to call it.	Pivot:zoom out	Setup:credential	direct you	humble	impressed	2	rather successful personal brand	-
+64	05:15	And I had learned so much from my prior business failures and my freelancing stuff and building web design, digital products and other things of that nature that I eventually started helping people with their brand, right?	Continue:explain	Setup:credential	-	matter-of-fact	informed	1	learned so much from my prior business failures	-
+65	05:27	I was a brand adviser for like a year or two and I that's still kind of what I consider myself.	Continue:add	Setup:credential	-	humble	informed	1	brand adviser for like a year or two	-
+66	05:33	If I were to label myself as two things, it would be a writer because I am an author.	Continue:add	Setup:credential	-	confident	informed	1	a writer because I am an author	-
+67	05:38	I write content.	Continue:explain	Setup:credential	short punch line	matter-of-fact	informed	1	I write content	-
+68a	05:38	That's what I like doing.	Continue:add	Connect:care or values	-	sincere	informed	1	That's what I like doing	-
+68b	05:38	and then a brand adviser where I help people set up their brands to do what they want in the unique way that I've discovered.	Continue:add	Setup:credential	-	confident	informed	1	the unique way that I've discovered	-
+69	05:46	So part of that is what I'm here to share with you today.	Pivot:back to main topic	Re-hook:outcome promise	direct you	sincere	hopeful	2	what I'm here to share with you today	-
+70	05:50	I want to give you the pieces that help you build a better personal brand than what 99% of people can do.	Escalate:sharper claim	Re-hook:outcome promise	superlative; direct you	confident	hopeful	3	better personal brand than what 99% of people	-
+71	05:54	So let's start with a quote from Naval.	Pivot:new topic	Setup:context	named person or brand	calm teacher	curious	1	start with a quote from Naval	-
+72	05:58	Artists are by definition authentic.	Continue:add	Proof:authority or quote	-	matter-of-fact	informed	2	Artists are by definition authentic	Creator reads a quote from Naval.
+73	06:01	Entrepreneurs are authentic too.	Continue:add	Proof:authority or quote	-	matter-of-fact	informed	1	Entrepreneurs are authentic too	-
+74	06:01	Who's going to be Elon Musk?	Continue:add	Proof:authority or quote	named person or brand; unanswered question	matter-of-fact	curious	1	Who's going to be Elon Musk?	-
+75	06:03	Who's going to be Jack Dorsey?	Continue:add	Proof:authority or quote	named person or brand; rule of three or repetition	matter-of-fact	curious	1	Who's going to be Jack Dorsey?	-
+76	06:06	These people are authentic and the businesses and products they create are authentic to their desires and means.	Answer:answers own question	Proof:authority or quote	-	matter-of-fact	informed	1	authentic to their desires and means	-
+77	06:12	That is from Naval's piece called Escape Competition Through Authenticity.	Continue:add	Proof:authority or quote	named person or brand	matter-of-fact	informed	1	Escape Competition Through Authenticity	-
+78	06:16	Now, let's speed this up a bit.	Pivot:back to main topic	Aside:self-talk or meta	pattern break	matter-of-fact	informed	1	let's speed this up a bit	-
+79	06:18	You're here because you have interests or skills that you want to turn into a futurep proof income source,	Pivot:zoom in	Viewer voice:empathy	direct you	empathetic	validated	2	You're here because you have interests	-
+80	06:24	but you don't want to become a hollow shell of a human being.	Escalate:sharper claim	Viewer voice:empathy	direct you	empathetic	validated	2	a hollow shell of a human being	-
+81	06:26	You don't want to put yourself into a box.	Continue:add	Viewer voice:empathy	direct you; rule of three or repetition	empathetic	validated	2	put yourself into a box	-
+82	06:28	You don't want to build yourself into another 9 to5.	Callback:repeats a phrase	Viewer voice:empathy	direct you; rule of three or repetition	empathetic	called out	2	another 9 to5	Echoes "second 9 to5" from line 49.
+83	06:32	So, I want to go over the highest impact things you could be doing.	Pivot:back to main topic	Re-hook:outcome promise	superlative	confident	hopeful	2	the highest impact things	-
+84	06:35	And these are the things that most beginners don't know because they haven't started or they just glance over because they're told that other things are more important.	Continue:explain	Problem:mistake	open loop	confident	called out	2	most beginners don't know	-
+85	06:45	Forget about your niche for now.	Disagree:myth-bust	Teach:tip	direct you; pattern break	confident	surprised	3	Forget about your niche for now	-
+86	06:47	Forget about your bio and banner and all of that stuff.	Continue:add	Teach:tip	direct you; rule of three or repetition	confident	surprised	2	Forget about your bio and banner	-
+87	06:49	It's important,	Agree:concede	Viewer voice:voices an objection	short punch line	calm teacher	validated	1	It's important	Concedes the viewer's likely objection without stating it.
+88	06:50	but there are plenty of people with no bio and a blank profile picture doing just fine.	Disagree:rebut	Proof:example	-	confident	relieved	2	no bio and a blank profile picture doing just fine	-
+89	06:55	Your content and the quality of ideas you post over a long enough time period are what create a brand that people can't help but trust.	Continue:explain	Claim:rule	-	confident	informed	2	create a brand that people can't help but trust	-
+90	07:03	That's your entire business strategy.	Escalate:sharper claim	Claim:assertion	-	confident	surprised	2	your entire business strategy	-
+91	07:05	Trust.	Continue:add	Payoff:conclusion	short punch line	confident	surprised	3	Trust.	-
+92	07:05	Money is a measure of trust.	Escalate:sharper claim	Claim:rule	short punch line	confident	surprised	3	Money is a measure of trust	-
+93	07:08	Now, I'm going to teach you what I call the trust matrix.	Pivot:new topic	Teach:framework name	-	confident	curious	2	what I call the trust matrix	-
+94	07:14	It's composed of three parts.	Continue:explain	Teach:framework name	specific number	calm teacher	informed	1	composed of three parts	-
+95	07:14	There's growth, so doing what works to attract people.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	There's growth	-
+96	07:18	There's authenticity, which is expressing your core beliefs.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	There's authenticity	-
+97	07:20	And then there's authority, so displaying your expertise.	Continue:add	Teach:framework name	list counter; rule of three or repetition	calm teacher	informed	1	then there's authority	-
+98	07:24	Now, when I was a brand adviser a few years ago, this I I called this the social matrix, and there have been spin-offs of it since, which is great because it's going around,	Pivot:digression	Setup:credential	-	humble	informed	1	I called this the social matrix	-
+99	07:33	but this is kind of like the baseline of what you need to focus on.	Pivot:back to main topic	Claim:assertion	-	calm teacher	informed	1	the baseline of what you need to focus on	-
+100	07:37	This is the big picture of personal branding as a whole.	Escalate:sharper claim	Claim:assertion	-	confident	informed	1	the big picture of personal branding	-
+101	07:41	And then after we talk about the trust matrix, we'll talk about monetization.	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	2	we'll talk about monetization	-
+102	07:45	Like, how do you start to think about monetization as a personal brand?	Continue:explain	Re-hook:tease ahead	unanswered question	calm teacher	curious	1	how do you start to think about monetization	-
+103	07:49	So, the first pillar is growth.	Pivot:zoom in	Teach:framework name	list counter	calm teacher	informed	1	the first pillar is growth	-
+104	07:52	And with growth, you need to build your idea to execution muscle.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	idea to execution muscle	-
+105	07:54	A pattern I've noticed in successful creators.	Continue:add	Setup:context	-	calm teacher	curious	1	A pattern I've noticed in successful creators	-
+106	07:57	The moment they notice an idea at the intersection of performance and excitement, they drop anything they were doing and write it down.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	drop anything they were doing and write it down	-
+107	08:04	These ideas typically come to them on a walk, while listening to an audiobook or video, while reading a book or heavy content, not brain rot social posts, or while having a conversation with others.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	not brain rot social posts	-
+108	08:15	Now, there are two pieces here.	Pivot:zoom in	Teach:framework name	specific number	calm teacher	informed	1	two pieces here	-
+109	08:17	First is performance.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	First is performance	-
+110	08:19	So they understand how to articulate ideas in an engaging way.	Continue:explain	Setup:definition	-	calm teacher	informed	1	articulate ideas in an engaging way	-
+111	08:21	The ideas have the potential to do well.	Continue:explain	Setup:definition	-	calm teacher	informed	1	potential to do well	-
+112	08:24	And then second, there's excitement.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	second, there's excitement	-
+113	08:26	So they have a genuine interest in understanding the idea or articulating it in their own way.	Continue:explain	Setup:definition	-	calm teacher	informed	1	genuine interest in understanding the idea	-
+114	08:33	They see their brand as a collection of notes of these ideas.	Continue:add	Claim:assertion	-	calm teacher	informed	1	a collection of notes of these ideas	-
+115	08:35	So that's how you generate ideas to talk about under your personal brand is performance.	Callback:recap	Payoff:conclusion	direct you	calm teacher	informed	1	that's how you generate ideas	-
+116	08:41	So will other people like it?	Continue:explain	Setup:rhetorical question	-	calm teacher	informed	1	will other people like it?	-
+117	08:43	Does it have the potential to do well?	Continue:add	Setup:rhetorical question	-	calm teacher	informed	1	potential to do well?	-
+118	08:45	And excitement.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	And excitement.	-
+119	08:45	Do you like it?	Continue:explain	Setup:rhetorical question	direct you	calm teacher	informed	1	Do you like it?	-
+120	08:45	Do you want to write about it?	Continue:add	Setup:rhetorical question	direct you; rule of three or repetition	calm teacher	informed	1	Do you want to write about it?	-
+121	08:48	Everything becomes a source of ideas when you know how to articulate an idea in an engaging way and when you want to write about it.	Escalate:sharper claim	Claim:generalization	-	confident	hopeful	2	Everything becomes a source of ideas	-
+122	08:58	The reason most people struggle to come up with ideas worth writing about are those two reasons.	Continue:explain	Problem:mistake	-	confident	called out	2	most people struggle to come up with ideas	-
+123	09:02	Their mind isn't trained to be articulate and they don't consume information at the edge of their understanding.	Answer:closes a question	Problem:mistake	-	confident	called out	2	mind isn't trained to be articulate	-
+124	09:08	So the single most beneficial thing you can do here for your writing is to use high-erforming post structures as training wheels for your articulation.	Continue:add	Teach:tip	superlative; direct you	confident	hopeful	2	single most beneficial thing you can do	-
+125	09:17	So when you have an idea, you can turn it into something that other people may like as well and it will get shared and you may gain followers.	Continue:explain	Stakes:gain	direct you	calm teacher	hopeful	1	it will get shared and you may gain followers	-
+126	09:25	So if you want to practice this, pull out a notebook or open a note-taking app.	Continue:add	Teach:step	participation; direct you	calm teacher	motivated	2	pull out a notebook	-
+127a	09:29	Write down five to 10 writers, thinkers, or creators who you admire for their articulation.	Continue:add	Teach:step	specific number	calm teacher	motivated	1	five to 10 writers, thinkers, or creators	-
+127b	09:29	spend 1 hour a day for the next week scrolling through their social accounts.	Continue:add	Teach:step	specific number	calm teacher	motivated	1	1 hour a day for the next week	-
+128	09:39	And this part is important.	Escalate:raise stakes	Re-hook:best part coming	tease of what's coming	confident	curious	2	this part is important	-
+129	09:41	Find their anomalies, the posts that have at least 2x the engagement as their other posts, and then screenshot or write them down in your note-taking app.	Continue:add	Teach:step	specific number	calm teacher	informed	1	at least 2x the engagement	-
+130	09:49	The key shift here is you need to stop reading ideas on the internet as a consumer, and you need to start doing so as a researcher.	Escalate:sharper claim	Contrast:reframe	direct you	confident	called out	2	stop reading ... as a consumer ... as a researcher	-
+131	09:57	You're doing it to generate ideas for your own writing.	Continue:explain	Claim:assertion	direct you	calm teacher	informed	1	to generate ideas for your own writing	-
+132	10:02	You aren't doing it for entertainment.	Continue:add	Contrast:reframe	direct you; short punch line	confident	called out	1	You aren't doing it for entertainment	-
+133	10:04	Now, when you have saved or written down at least 20 to 30 posts that represent the articulation you want to adopt, break down why these posts work so well.	Continue:add	Teach:step	specific number	calm teacher	informed	1	break down why these posts work	-
+134	10:14	So, you have this note or document of other people's posts or ideas inside of it that you want to be able to articulate in that way.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	this note or document of other people's posts	-
+135	10:22	Under each of those, you write down three to five bullet points of why it did well, what psychological patterns are being used, how did it capture attention, what's the value there, why do people care, why did it do so well.	Continue:add	Teach:step	specific number; rule of three or repetition	calm teacher	informed	1	three to five bullet points of why it did well	-
+136	10:35	Another thing you can do is just use this prompt where you can pause the screen right now, take a screenshot of it, and then copy paste it or do whatever.	Continue:add	Teach:tip	participation	calm teacher	wanting	2	pause the screen right now, take a screenshot	-
+137	10:43	But you paste this prompt in, you add the social post to it, and then it will break down exactly why that worked, how it's structured, and how to replicate it because it gives you a step-by-step way to replicate it with your own ideas.	Continue:explain	Solution:how it works	-	calm teacher	wanting	2	break down exactly why that worked	-
+138	11:00	Now, the point with all of this is that you are dissecting why already validated ideas have done well.	Callback:recap	Payoff:conclusion	-	calm teacher	informed	1	dissecting why already validated ideas have done well	-
+139	11:04	When you practice writing in a way that stops the scroll and nearly demands readers to absorb the idea, growth is a byproduct.	Escalate:sharper claim	Claim:rule	-	confident	hopeful	2	growth is a byproduct	-
+140	11:11	So that's why this is called the growth pillar because it helps with the growth of your audience.	Continue:explain	Payoff:conclusion	-	matter-of-fact	informed	1	that's why this is called the growth pillar	-
+141	11:19	If your audience isn't growing, then you don't have an influx of traffic, so you won't get paid.	Continue:explain	Stakes:cost of not acting	direct you	matter-of-fact	anxious or FOMO	2	so you won't get paid	-
+142	11:22	You don't need to grow by thousands or millions of followers.	Disagree:correct	Viewer voice:permission	direct you	empathetic	relieved	2	don't need to grow by thousands or millions	-
+143	11:26	You just need to be growing.	Continue:add	Viewer voice:permission	short punch line	empathetic	relieved	2	You just need to be growing	-
+144	11:28	Now, the click with this growth pillar is that validated ideas or things that make people grow are already out there and it's up to you to find those, take those and make them your own and experiment until you see consistent growth.	Callback:recap	Payoff:lesson	-	calm teacher	motivated	2	make them your own and experiment	-
+145	11:43	Now, pillar two is authenticity or the core beliefs to attract the right people.	Pivot:new topic	Teach:framework name	list counter	calm teacher	informed	1	pillar two is authenticity	-
+146	11:49	So far in the growth pillar, you know how to turn any idea into a social post that people can't ignore.	Callback:recap	Setup:context	direct you	calm teacher	informed	1	turn any idea into a social post	-
+147	11:54	But people don't follow ideas.	Reverse:twist	Claim:assertion	short punch line	confident	surprised	3	people don't follow ideas	-
+148	11:56	They follow people who share ideas.	Continue:explain	Claim:assertion	short punch line	confident	surprised	2	They follow people who share ideas	-
+149	11:58	Two people can write the same thing and people will perceive that post in drastically different ways.	Continue:explain	Claim:generalization	-	confident	curious	2	drastically different ways	-
+150a	12:04	So take James Clear versus a random guy off the street and imagine they both tweet, "Habits are good for you."	Continue:example-of	Proof:example	named person or brand	calm teacher	curious	2	James Clear versus a random guy	-
+150b	12:04	Tens of millions of people know who James Clear is.	Continue:explain	Proof:number	specific number; named person or brand	matter-of-fact	impressed	1	Tens of millions of people	-
+151	12:13	They know his story.	Continue:add	Proof:example	-	matter-of-fact	informed	1	They know his story	-
+152	12:15	They've read his book on habits.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	read his book on habits	-
+153	12:17	They have a deep yet indirect relationship with him.	Continue:add	Proof:example	-	matter-of-fact	informed	1	deep yet indirect relationship	-
+154	12:19	Most people who read the tweet from James Clear will like and repost simply because it's James Clear.	Escalate:sharper claim	Proof:example	named person or brand	confident	surprised	2	simply because it's James Clear	-

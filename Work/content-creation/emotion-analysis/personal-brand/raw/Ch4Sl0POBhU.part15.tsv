@@ -1,0 +1,270 @@
+3571	5:01:52	Well, I think a lot of us have probably heard the traditional saying,	Answer:answers own question	Setup:context	-	matter-of-fact	informed	1	heard the traditional saying	-
+3572	5:01:56	but it's traditional for a reason.	Disagree:rebut	Claim:assertion	-	confident	informed	2	traditional for a reason	-
+3573	5:01:56	It's true.	Agree:confirm	Claim:assertion	short punch line after a long one	confident	validated	2	It's true	-
+3574	5:01:58	You learn a lot by teaching.	Continue:explain	Claim:rule	-	confident	informed	2	You learn a lot by teaching	-
+3575	5:01:58	And so, giving people on your team the ability to train others and teach others allows them the opportunity to learn more about that, to really ingrain that learning into their repertoire, into their utility belt.	Continue:explain	Solution:benefit	-	calm teacher	informed	1	ingrain that learning into their repertoire	-
+3576	5:02:17	It teaches mastery.	Continue:add	Solution:benefit	short punch line after a long one	confident	informed	2	It teaches mastery	-
+3577	5:02:20	If you can't actually explain something, you don't fully understand it.	Continue:explain	Claim:rule	direct you	confident	called out	2	you don't fully understand it	-
+3578	5:02:23	You might be able to do the action.	Agree:concede	Claim:assertion	direct you	calm teacher	informed	1	You might be able to do the action	-
+3579	5:02:25	An example is editors.	Continue:example-of	Proof:example	-	calm teacher	informed	1	An example is editors	-
+3580	5:02:28	A very early entry-level editor who isn't super experienced or technically proficient if you ask them, why did you cut this video in this cadence, right?	Continue:explain	Proof:example	-	calm teacher	curious	1	why did you cut this video	-
+3581	5:02:38	Why did you go 12 frames, 36 frames, 12 frames, 36 frames as a cadence, in a sequence?	Continue:add	Proof:example	specific number	calm teacher	informed	1	12 frames, 36 frames	-
+3582	5:02:44	I got really technical there, so please just ignore it if you don't speak editor lingo.	Pivot:digression	Aside:self-talk or meta	pattern break; direct you	amused	amused	2	I got really technical there	-
+3583	5:02:48	But if that's the case and you ask them why they did that, a lot of beginners and novice editors will say it felt right.	Pivot:back to main topic	Proof:example	-	calm teacher	informed	1	will say it felt right	-
+3584	5:02:55	And that's a totally acceptable answer,	Agree:concede	Claim:assertion	-	empathetic	validated	1	a totally acceptable answer	-
+3585	5:02:56	but it's not a technically sound one.	Disagree:correct	Claim:assertion	-	confident	informed	2	not a technically sound one	-
+3586	5:02:58	An editor who truly understands would say, I was training the audience to understand and expect the cadence that I was going to edit in because the next scene was going to be very dramatic and I was going to break that pattern.	Continue:example-of	Proof:example	-	calm teacher	impressed	2	I was training the audience	-
+3587	5:03:10	And by training the audience to get used to cuts on that pattern, when we deviate from the pattern, it emphasized that moment.	Continue:explain	Proof:example	-	calm teacher	informed	1	when we deviate from the pattern	-
+3588	5:03:16	That would be an editor who is very technically proficient, experienced, and understands the why behind why they did the cut.	Judge:verdict	Payoff:conclusion	-	confident	informed	1	understands the why behind	-
+3589	5:03:25	And the magical third thing that you get here, which is absolutely incredible, is you reveal hidden strengths and passions.	Pivot:new topic	Solution:benefit	list counter; superlative	excited	curious	2	the magical third thing	-
+3590	5:03:32	I can't tell you how many different times that I'd have somebody on one of my teams, they would do a training on something that I had no idea that they were really proficient in and were passionate about.	Continue:explain	Proof:personal story	-	sincere	informed	2	I can't tell you how many	-
+3591	5:03:42	You learn all these interesting things, like people that love sound design, and all of a sudden you realize, oh yeah, that's right.	Continue:example-of	Proof:example	-	excited	informed	1	people that love sound design	-
+3592	5:03:47	All your edits are really good with sound design.	Continue:add	Proof:example	-	excited	informed	1	really good with sound design	-
+3593	5:03:49	Or you discover that somebody's really passionate about storytelling, and you realize, huh, now that they think about it, all of your videos actually do follow a very, very specific and strategic storytelling framework.	Continue:add	Proof:example	-	excited	informed	1	really passionate about storytelling	-
+3594a	5:04:00	Holy	Judge:praise	Aside:demo reaction	pattern break	awed	amused	2	Holy	Exclamation with a censored word dropped from the captions.
+3594b	5:04:00	And then you get to spread that information to the rest of the team.	Continue:add	Solution:benefit	-	matter-of-fact	informed	1	spread that information	-
+3595	5:04:05	And what happens is they start to develop their brand within the team.	Continue:add	Solution:benefit	-	matter-of-fact	informed	1	develop their brand within the team	-
+3596	5:04:11	And so if somebody does a presentation on storytelling, for example, and George, another editor, has a question about it, they're going to go to that person.	Continue:example-of	Proof:example	named person or brand	calm teacher	informed	1	George, another editor	-
+3597	5:04:20	And so what that does is increase efficiency.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	increase efficiency	-
+3598	5:04:22	Rather than sitting and trying to solve a problem on your own, you know who on the team is the subject matter expert to go to to solve the problem with.	Continue:explain	Solution:benefit	direct you	calm teacher	informed	1	the subject matter expert	-
+3599	5:04:30	Now, how do you actually implement this?	Pivot:zoom in	Setup:rhetorical question	-	calm teacher	curious	2	how do you actually implement this	-
+3600	5:04:32	Well, I would recommend that you conduct a weekly training.	Answer:answers own question	Teach:step	direct you	calm teacher	informed	1	conduct a weekly training	-
+3601	5:04:35	Rotate between the different members of your team on who leads the training weekly.	Continue:add	Teach:step	-	calm teacher	informed	1	Rotate between the different members	-
+3602	5:04:39	I also recommend setting up what is called like a mentorship loop.	Continue:add	Teach:framework name	-	calm teacher	informed	1	a mentorship loop	-
+3603	5:04:43	This is where you take somebody that is more senior on the team and you pair them with a more junior level individual.	Continue:explain	Teach:step	-	calm teacher	informed	1	pair them with a more junior	-
+3604	5:04:48	This doesn't mean uh seniority as far as tenure,	Continue:explain	Setup:definition	-	calm teacher	informed	1	doesn't mean uh seniority	-
+3605	5:04:51	but as far as skill set.	Disagree:correct	Contrast:reframe	short punch line after a long one	calm teacher	informed	2	as far as skill set	-
+3606	5:04:53	So maybe you have a videographer that's been on the team for a year and then you hire a brand new videographer who is far more technically proficient.	Continue:example-of	Proof:example	-	calm teacher	informed	1	far more technically proficient	-
+3607	5:05:02	I would recommend pairing them together.	Continue:add	Teach:step	-	calm teacher	informed	1	pairing them together	-
+3608	5:05:04	The cool byproduct of that is the new videographer, she can help train him on technical proficiencies and he can help train her on proficiencies on how to operate within the organization and how processes work.	Continue:explain	Solution:benefit	-	calm teacher	informed	1	The cool byproduct	-
+3609	5:05:18	You get a win-win on both sides.	Judge:verdict	Payoff:conclusion	short punch line after a long one	confident	validated	2	a win-win on both sides	-
+3610	5:05:20	Now, oftentimes when you're hiring an employee, we're humans, so we're selfish.	Pivot:new topic	Problem:status quo	-	sincere	called out	2	we're humans, so we're selfish	-
+3611	5:05:23	We're thinking about what's in it for us.	Continue:explain	Problem:status quo	-	sincere	called out	1	what's in it for us	-
+3612	5:05:25	What are we trying to get out of this person?	Continue:add	Problem:status quo	rule of three or repetition	sincere	called out	1	What are we trying to get	-
+3613	5:05:27	How can we maximize the returns from this human?	Escalate:sharper claim	Problem:status quo	rule of three or repetition	sincere	called out	2	maximize the returns from this human	-
+3614	5:05:31	But what I would recommend is gain understanding on what their long-term career goals are and start to line up opportunities that you give them with those long-term goals.	Disagree:correct	Teach:tip	direct you	calm teacher	hopeful	2	their long-term career goals	-
+3615	5:05:40	If they want to be in a place of leadership or they want to hold an executive role and they're an editor right now, well, something that would be very good for you to do is give them those training opportunities so they can gain the skill of communication and presenting.	Continue:example-of	Teach:tip	direct you	calm teacher	informed	1	give them those training opportunities	-
+3616a	5:05:55	Often times, especially with creative teams, there's this like myth out there that, oh, creatives don't want to talk to anybody.	Pivot:zoom in	Contrast:myth vs truth	-	skeptical	curious	2	this like myth out there	-
+3616b	5:05:55	they just want to be locked in a room and d and I believe that that is true	Agree:concede	Claim:assertion	-	sincere	surprised	2	I believe that that is true	-
+3616c	5:05:55	but my belief is the why behind that is because they've been trained they've been told that's how they are	Reverse:twist	Contrast:reframe	-	confident	surprised	3	they've been trained they've been told	-
+3616d	5:05:55	they work for an organization and the organization never gives them the opportunity to communicate with clients or with the whole team	Continue:explain	Problem:status quo	-	frustrated	informed	2	never gives them the opportunity	-
+3616e	5:05:55	they never give them presenting opportunities because they say well creatives don't like to do that so we're not going to give them the opportunity	Continue:add	Problem:status quo	rule of three or repetition	frustrated	called out	2	creatives don't like to do that	-
+3616f	5:05:55	whatever their desired outcome is for their career it is your job if you want to hold on to them for a long time to make sure that you give them opportunities to grow towards that.	Judge:verdict	Teach:tip	direct you	confident	motivated	2	it is your job	-
+3617	5:06:39	If you have somebody on your team that has expressed what they want to accomplish and what you are doing and the opportunities you're providing them are actually going in the opposite direction, what you're going to have is somebody who becomes very dissatisfied with their role and will want to leave at any opportunity they have.	Continue:explain	Stakes:cost of not acting	direct you	confident	anxious or FOMO	2	want to leave at any opportunity	-
+3618	5:06:53	Stop being like most leaders and start knowing what your people what your team wants.	Escalate:sharper claim	Teach:tip	direct you	confident	called out	3	Stop being like most leaders	-
+3619	5:06:59	This is why creative teams lose great people.	Continue:explain	Claim:assertion	-	confident	curious	2	why creative teams lose great people	-
+3620	5:07:04	It's usually not because of like the work output and stuff.	Disagree:myth-bust	Contrast:myth vs truth	-	confident	surprised	1	usually not because of like the work	-
+3621	5:07:05	It's because they no longer see themselves growing towards where they want to be.	Answer:closes a question	Contrast:reframe	-	confident	validated	2	no longer see themselves growing	-
+3622	5:07:10	In fact, often times they see themselves growing away from where they're wanting to be.	Escalate:sharper claim	Claim:assertion	-	confident	surprised	2	growing away from	-
+3623	5:07:14	And that is the exact opposite of what a human is going to prefer and choose to do because ultimately, like I said at the top, we are all selfish and we want to accomplish what we want to accomplish.	Callback:returns to an earlier point	Claim:generalization	-	confident	validated	2	like I said at the top	-
+3624	5:07:25	Make sure you align the work and opportunities you give your team with what they want to accomplish.	Continue:add	Teach:tip	direct you	calm teacher	motivated	2	align the work and opportunities	-
+3625	5:07:30	So, I recommend doing this by conducting one-on ones.	Continue:add	Teach:step	-	calm teacher	informed	1	conducting one-on ones	-
+3626	5:07:34	And here are a couple of great questions that I love to ask during a one-on-one.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	a couple of great questions	-
+3627	5:07:38	Question number one, very, very basic and obvious,	Continue:add	Teach:step	list counter	calm teacher	informed	1	Question number one	-
+3628	5:07:39	but most of you don't ask it.	Judge:criticize	Problem:mistake	direct you	confident	called out	2	most of you don't ask it	-
+3629	5:07:42	What's your long-term career goal?	Answer:delivers a promise	Teach:step	-	calm teacher	informed	2	What's your long-term career goal	-
+3630	5:07:44	Shocker.	Doubt:sarcasm	Aside:joke	short punch line after a long one; pattern break	sarcastic	amused	2	Shocker	-
+3631	5:07:44	If you find that out, the amazing thing is you can give them opportunities that move them towards that that also serve the company.	Continue:explain	Solution:benefit	-	excited	hopeful	2	the amazing thing is	-
+3632	5:07:54	Where do you see yourself after this?	Continue:add	Teach:step	-	calm teacher	informed	1	Where do you see yourself after this	-
+3633	5:07:55	Do you see yourself at another company?	Continue:example-of	Teach:step	-	calm teacher	informed	1	at another company	-
+3634	5:07:57	Do you see yourself starting another company?	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	starting another company	-
+3635	5:07:59	Do you want to jump to a different industry?	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	jump to a different industry	-
+3636	5:08:00	Are you wanting to experiment with different roles?	Continue:add	Teach:step	-	calm teacher	informed	1	experiment with different roles	-
+3637	5:08:02	What is it that you're wanting to accomplish directly after this?	Continue:add	Teach:step	-	calm teacher	informed	1	directly after this	-
+3638	5:08:04	You've already asked what their long-term career goal is,	Callback:returns to an earlier point	Teach:step	-	calm teacher	informed	1	You've already asked	-
+3639	5:08:07	but between then and now, what do you see?	Continue:explain	Teach:step	-	calm teacher	informed	1	between then and now	-
+3640	5:08:10	And third, what skills do you want to develop?	Continue:add	Teach:step	list counter	calm teacher	informed	1	And third, what skills	-
+3641	5:08:12	Is there anything that you've been interested in?	Continue:add	Teach:step	-	calm teacher	informed	1	anything that you've been interested in	-
+3642	5:08:14	Right?	Agree:confirm	Aside:self-talk or meta	-	calm teacher	informed	1	Right?	-
+3643	5:08:14	If they're a video editor,	Continue:example-of	Proof:example	-	calm teacher	informed	1	If they're a video editor	-
+3644	5:08:16	but they're really passionate about motion graphics, how cool would it be to be able to give them more opportunities?	Continue:explain	Proof:example	-	excited	hopeful	2	how cool would it be	-
+3645	5:08:21	Maybe you're not able to make them a full-time motion designer because that's not what's required on your team for the content you're producing.	Agree:concede	Proof:example	-	calm teacher	informed	1	not able to make them a full-time	-
+3646a	5:08:27	But maybe what you can do is say, "Well, I mean, it would be cool if we made our lower thirds a little bit more fancy and we did some cool transitions and maybe we got a little bit crazier with how we animate text."	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	lower thirds a little bit more fancy	-
+3646b	5:08:27	Okay, cool.	Judge:praise	Aside:demo reaction	short punch line after a long one	amused	amused	1	Okay, cool.	-
+3647	5:08:37	You're giving them an opportunity to hone in on the skill that they care about most and where they're wanting to go.	Continue:explain	Solution:benefit	direct you	calm teacher	informed	1	hone in on the skill	-
+3648	5:08:45	And then what you're going to get as a byproduct of that is them sticking around a lot longer.	Continue:add	Solution:benefit	-	confident	hopeful	2	sticking around a lot longer	-
+3649	5:08:49	So the goal here is ultra simple.	Pivot:zoom out	Payoff:conclusion	-	confident	relieved	2	the goal here is ultra simple	-
+3650	5:08:52	Make sure you align their growth with what they're doing daily.	Answer:delivers a promise	Payoff:lesson	direct you	confident	motivated	2	align their growth	-
+3651	5:08:57	If they feel like they're just checking boxes and doing tasks, they will eventually check the out.	Continue:explain	Stakes:cost of not acting	-	confident	anxious or FOMO	2	they will eventually check the out	A censored word is missing from the captions (check out).
+3652a	5:09:04	A really good example of this is I had somebody who was at a manager level on one of my teams that really expressed in the opening like literally in the interview process expressed that they eventually wanted to be a CEO and they wanted to uh have a pretty large organization that they ran	Continue:example-of	Proof:personal story	-	sincere	curious	1	eventually wanted to be a CEO	-
+3652b	5:09:04	and at this point they were at a manager level and so what did I do?	Continue:add	Setup:rhetorical question	open loop	calm teacher	curious	2	so what did I do?	-
+3653	5:09:24	I started to give them more opportunities to oversee the team or a section of the team entirely.	Answer:answers own question	Proof:personal story	-	calm teacher	informed	1	more opportunities to oversee the team	-
+3654	5:09:29	So, not just a manager level,	Continue:explain	Proof:personal story	-	calm teacher	informed	1	not just a manager level	-
+3655	5:09:32	but I gave them a lot of the responsibilities that I had without necessarily giving them a director title right away.	Escalate:raise stakes	Proof:personal story	-	confident	impressed	2	a lot of the responsibilities that I had	-
+3656	5:09:38	One, just to prove that they can do it and make sure that we were putting them in the right spot,	Continue:explain	Proof:personal story	list counter	calm teacher	informed	1	prove that they can do it	-
+3657	5:09:43	but I wanted to give them the opportunity to start to hone in on skills that were necessary and more importantly to be able to identify deficiencies they had that they needed to work on to eventually get to the point where they would be a CEO.	Continue:add	Proof:personal story	-	sincere	informed	1	identify deficiencies they had	-
+3658	5:09:56	Now, your jackof alltrades, your generalists or your specialists who are willing to generalize, that's going to work in the early days.	Pivot:new topic	Claim:assertion	-	calm teacher	informed	1	going to work in the early days	-
+3659	5:10:05	And it's actually not only going to work, it's necessary.	Escalate:sharper claim	Claim:assertion	-	confident	surprised	2	it's necessary	-
+3660	5:10:07	You can't hire specialists entirely from day one, unless you know, you just got unlimited money and really deep pockets.	Continue:explain	Claim:rule	-	matter-of-fact	informed	1	unlimited money and really deep pockets	-
+3661	5:10:14	But even then, I wouldn't advise doing that.	Escalate:sharper claim	Claim:assertion	-	confident	informed	1	I wouldn't advise doing that	-
+3662	5:10:15	But eventually, you get to a point where specialists are the way that you're going to actually drive real results, right?	Continue:add	Contrast:before/after	-	confident	informed	2	specialists are the way	-
+3663	5:10:23	We talked in the content section about specializing content to specific platforms.	Callback:returns to an earlier point	Setup:context	-	calm teacher	informed	1	We talked in the content section	-
+3664	5:10:27	We talked about how in the beginning you make content like you might make a short and then you distribute that on all the different platforms.	Continue:explain	Setup:context	-	calm teacher	informed	1	distribute that on all the different platforms	-
+3665	5:10:34	YouTube shorts, Instagram reels, Tik Tok, Facebook reels, LinkedIn video tab.	Continue:example-of	Setup:context	named person or brand	matter-of-fact	informed	1	YouTube shorts, Instagram reels, Tik Tok	-
+3666	5:10:38	But the best case version of this is you take that same asset, that same raw footage and re-edit it, remake it contextual to each platform specialization.	Continue:add	Contrast:old way vs new way	superlative	confident	informed	2	the best case version	-
+3667	5:10:48	Well, the same thing is going to happen with your team.	Pivot:back to main topic	Proof:analogy	-	confident	informed	2	the same thing is going to happen	-
+3668	5:10:50	In order to make that content special to the platform, you're going to need the individual to specialize in that platform.	Continue:explain	Claim:rule	-	calm teacher	informed	1	the individual to specialize	-
+3669	5:10:58	Here's why this matters.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	2	Here's why this matters	-
+3670	5:10:58	When you move from the generalist workflow to a specialist workflow, you get individuals who execute at much higher levels.	Answer:delivers a promise	Solution:benefit	-	confident	informed	2	execute at much higher levels	-
+3671	5:11:08	They gain massive efficiency by doing the same thing or relatively same thing over and over and over rather than hat jumping.	Continue:add	Solution:benefit	rule of three or repetition	confident	informed	1	over and over and over	-
+3672	5:11:16	They really iron out all the kinks, all the weird inefficiencies.	Continue:add	Solution:benefit	-	confident	informed	1	iron out all the kinks	-
+3673	5:11:22	They develop beautiful workflows on this because they're doing it all day every day.	Continue:add	Solution:benefit	-	confident	informed	1	develop beautiful workflows	-
+3674	5:11:26	Also, this leads to mastery, which reduces the amount of revisions and back and forth that you have to have with your team.	Continue:add	Solution:benefit	-	confident	informed	1	reduces the amount of revisions	-
+3675	5:11:34	You would not believe how effective it is and efficient it is if you can eliminate two rounds of revisions across all your editors on your team.	Escalate:sharper claim	Solution:benefit	direct you	excited	impressed	2	You would not believe	-
+3676	5:11:43	Sure, in a week that was nice,	Agree:concede	Claim:assertion	-	calm teacher	informed	1	Sure, in a week that was nice	-
+3677	5:11:45	but add up all that time over a year and you're saving weeks of your time.	Escalate:bigger number	Stakes:gain	-	confident	impressed	2	saving weeks of your time	-
+3678	5:11:49	The benefit for the individual is that specialists have way more long-term career value.	Pivot:zoom in	Solution:benefit	-	calm teacher	informed	1	way more long-term career value	-
+3679	5:11:55	They are able to earn far more throughout their career because they are a specialist.	Continue:explain	Solution:benefit	-	calm teacher	informed	1	earn far more	-
+3680	5:12:00	Companies will pay far more for that than somebody who is decent or proficient at everything.	Continue:explain	Claim:assertion	-	confident	informed	1	Companies will pay far more	-
+3681	5:12:08	So, by you investing in them as a specialist, you know, the reality is is unfortunately there's all these people that we love that we have on our team and we want them forever,	Continue:add	Setup:context	-	sincere	informed	1	we want them forever	-
+3682	5:12:15	but they're not going to stay with you forever.	Reverse:twist	Problem:obstacle	-	sincere	moved	2	not going to stay with you forever	-
+3683	5:12:17	The the nature of a career and of a job is that there is an expiration date most of the time.	Continue:explain	Claim:generalization	-	sincere	informed	1	there is an expiration date	-
+3684	5:12:23	It is my goal if you join my team, I want to set you the up so that when you go to the next spot, you are 10 times better than you could have ever imagined.	Continue:add	Connect:care or values	superlative	sincere	moved	2	10 times better	-
+3685a	5:12:31	And the way you do that is you promote specialization.	Continue:explain	Teach:tip	-	confident	informed	2	you promote specialization	-
+3685b	5:12:31	they will typically be far happier and earn way more throughout their career.	Continue:add	Solution:benefit	-	confident	hopeful	1	far happier and earn way more	-
+3686	5:12:38	Here's an example of this, and this is pretty typical that I find in creatives,	Continue:example-of	Proof:personal story	-	calm teacher	curious	1	Here's an example of this	-
+3687	5:12:41	but specifically short form editors for whatever reason.	Continue:explain	Setup:context	-	calm teacher	informed	1	specifically short form editors	-
+3688	5:12:47	Trevor on my team, I hired him about three three and a half years ago now.	Continue:add	Proof:personal story	named person or brand; specific number	sincere	curious	1	Trevor on my team	-
+3689a	5:12:51	And I remember we brought him on as a short form editor.	Continue:add	Proof:personal story	-	calm teacher	informed	1	as a short form editor	-
+3689b	5:12:51	about I'm probably going to get this wrong,	Pivot:digression	Aside:self-talk or meta	-	humble	informed	1	probably going to get this wrong	-
+3690	5:12:57	but let's call it 9 to 12 months in, he started getting to the point where he had mastered how we do short form and was absolutely crushing it and started noticing the editors that were working on long form content and how sexy that looked and how interesting and shiny that was.	Pivot:back to main topic	Proof:personal story	specific number	calm teacher	curious	1	how sexy that looked	-
+3691	5:13:15	And around 14 to 16 months in, he started vocalizing to me how he was considering wanting to move from being a short form editor to a long form editor.	Continue:add	Proof:personal story	specific number	calm teacher	curious	2	move from being a short form editor	-
+3692	5:13:27	Now, a little bit of context for you is at this point, we had reached a serious level of mastery to where he was the go-to guy on the team for shorts.	Continue:add	Setup:context	-	calm teacher	informed	1	the go-to guy on the team	-
+3693	5:13:35	In fact, so much so that every other short form editor whenever they ran into an issue would go to Trevor to help solve the problem.	Escalate:sharper claim	Proof:personal story	-	confident	impressed	2	every other short form editor	-
+3694	5:13:45	And so what I proposed to Trevor is two different paths.	Continue:add	Proof:personal story	open loop	calm teacher	curious	2	two different paths	-
+3695	5:13:48	I said, "Dude, like you're an A player.	Continue:add	Proof:personal story	-	sincere	informed	1	you're an A player	-
+3696	5:13:50	You're a gangster.	Continue:add	Proof:personal story	short punch line after a long one	amused	amused	2	You're a gangster	-
+3697	5:13:53	I want to keep you around and happy.	Continue:add	Proof:personal story	-	sincere	informed	1	keep you around and happy	-
+3698a	5:13:55	So I'll move you over to long form if that's what you want."	Continue:add	Proof:personal story	-	sincere	informed	1	move you over to long form	-
+3698b	5:13:55	Now, it won't happen overnight because we are a business and we have needs,	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	it won't happen overnight	-
+3699	5:14:00	but we can transition you if that's what you want.	Agree:yes-and	Proof:personal story	-	sincere	informed	1	we can transition you	-
+3700	5:14:03	The way this will work is if you move over to long form, you're going to go to the bottom of the totem pole.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	the bottom of the totem pole	-
+3701	5:14:07	You're going to the very bottom of the ladder.	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	2	the very bottom of the ladder	-
+3702	5:14:11	Okay?	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay?	-
+3703	5:14:11	Like there's already some serious gangsters over there and you're not as experienced in it.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	some serious gangsters over there	-
+3704	5:14:16	So, you're going to be starting from zero.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	starting from zero	-
+3705	5:14:17	Now, on the flip side, you could continue down this editing short form path.	Continue:add	Proof:personal story	-	calm teacher	curious	1	on the flip side	-
+3706	5:14:22	Right now, you're the top dog.	Continue:add	Proof:personal story	short punch line after a long one	confident	informed	1	you're the top dog	-
+3707a	5:14:24	And I see very soon in your future you managing all of the short form editors.	Escalate:raise stakes	Proof:personal story	-	confident	impressed	2	managing all of the short form editors	-
+3707b	5:14:24	not only being the person that they come to with their problems and helping them solve and the one who always ends up having the most viewed clips,	Continue:explain	Proof:personal story	-	confident	informed	1	the most viewed clips	-
+3708	5:14:37	but you actually manage them.	Escalate:sharper claim	Proof:personal story	topper	confident	impressed	2	you actually manage them	-
+3709	5:14:39	Now, a little bit more additional context.	Continue:add	Setup:context	-	calm teacher	informed	1	a little bit more additional context	-
+3710a	5:14:41	This was young as	Continue:add	Setup:context	-	matter-of-fact	informed	1	This was young as	A censored word is missing from the captions.
+3710b	5:14:41	He was 22 when we were having this conversation.	Continue:explain	Setup:context	specific number	matter-of-fact	surprised	2	He was 22	-
+3711	5:14:45	A 22-year-old managing editors that were like six, seven years older than him potentially.	Escalate:bigger number	Setup:context	specific number	awed	surprised	2	six, seven years older	-
+3712	5:14:50	This was a crazy crossroads for him.	Judge:verdict	Proof:personal story	-	excited	curious	2	a crazy crossroads	-
+3713	5:14:52	And I told him, I said, I believe that if you specialize, you will go into a place of leadership that there's not a world where you'll get there if you go over to YouTube.	Continue:add	Proof:personal story	-	confident	informed	2	if you specialize	YouTube here means the long-form team.
+3714	5:15:03	That will take years for you to establish here.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	That will take years	-
+3715	5:15:05	We're already 2 months out from this.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	2 months out	-
+3716	5:15:08	And if you go up to that level, then eventually if you want to do a lateral move over to long form, you move over there in a totally different position.	Continue:add	Proof:personal story	-	calm teacher	informed	1	a lateral move over to long form	-
+3717	5:15:17	And so you're not starting from zero.	Callback:repeats a phrase	Proof:personal story	rule of three or repetition	confident	informed	2	not starting from zero	-
+3718a	5:15:18	You're starting from a place of leadership.	Continue:explain	Contrast:reframe	-	confident	hopeful	2	from a place of leadership	-
+3718b	5:15:18	it's a completely different position for you to take.	Continue:explain	Proof:personal story	-	confident	informed	1	a completely different position	-
+3719	5:15:22	And so he chose to stick with short form.	Answer:closes a question	Payoff:reveal	-	calm teacher	informed	2	he chose to stick with short form	-
+3720	5:15:26	Now, we gave him some long form edits here and there because he's a creative guy and he wanted to do it to the best of my ability.	Continue:add	Proof:personal story	-	calm teacher	informed	1	some long form edits here and there	-
+3721	5:15:32	Whenever somebody on my team vocalizes an interest or something they're passionate about and want to do, I want to do my best to give them that opportunity.	Pivot:zoom out	Connect:care or values	-	sincere	informed	1	give them that opportunity	-
+3722	5:15:40	That's just how I like to roll.	Continue:add	Connect:care or values	-	sincere	informed	1	how I like to roll	-
+3723	5:15:41	But we focused on short form.	Pivot:back to main topic	Proof:personal story	-	calm teacher	informed	1	we focused on short form	-
+3724	5:15:41	And guess what?	Continue:add	Re-hook:best part coming	delayed reveal	excited	curious	2	And guess what?	-
+3725	5:15:44	He not only was promoted to senior editor, he was then promoted to lead editor.	Answer:delivers a promise	Payoff:reveal	topper	excited	impressed	3	then promoted to lead editor	-
+3726	5:15:49	So he was promoted the most out of anybody on the team and he was managing three different editors at the age of 22 and 23.	Escalate:bigger number	Proof:personal story	specific number; superlative	excited	impressed	2	promoted the most out of anybody	-
+3727	5:15:58	It was absurd.	Judge:verdict	Aside:demo reaction	short punch line after a long one	awed	impressed	2	It was absurd	-
+3728	5:16:03	Okay, he only got that because he chose to specialize.	Callback:returns to an earlier point	Payoff:lesson	-	confident	validated	3	because he chose to specialize	-
+3729	5:16:05	And now we're at a point in his career where he is starting to expand and be more of a generalist again.	Continue:add	Proof:personal story	-	calm teacher	informed	1	more of a generalist again	-
+3730	5:16:11	And so the way that this will most likely work is he'll have a couple of years or a season of time where he does more activities and then he'll focus again and he'll pick probably one lane or two that he goes more narrow and gains more mastery on.	Continue:explain	Claim:prediction	-	calm teacher	informed	1	one lane or two	-
+3731	5:16:26	It's very similar if you notice to the accordion framework or method that I use for content,	Callback:returns to an earlier point	Proof:analogy	-	calm teacher	informed	1	the accordion framework	-
+3732	5:16:30	but you can do the same thing with your career.	Pivot:zoom out	Claim:assertion	direct you	calm teacher	hopeful	2	the same thing with your career	-
+3733	5:16:35	Another thing that I would highly encourage you to do is not only utilize your team members to educate and train each other,	Pivot:new topic	Teach:tip	direct you	calm teacher	informed	1	educate and train each other	-
+3734	5:16:41	but invest in strategic education opportunities for your team.	Continue:add	Teach:tip	direct you	confident	informed	2	invest in strategic education	-
+3735	5:16:46	For example, if there is a workshop on YouTube retention editing that you can pay for with somebody who you know worked really closely with Mr.	Continue:example-of	Proof:example	named person or brand	calm teacher	informed	1	YouTube retention editing	-
+3736	5:16:55	Beast, for example, I would highly recommend that you invest in that.	Continue:add	Teach:tip	named person or brand	calm teacher	informed	1	highly recommend that you invest	Name split across lines (Mr. / Beast).
+3737	5:16:57	And then what you do is instead of you taking that course, you assign one or two of your team members to do it.	Continue:add	Teach:step	direct you	calm teacher	informed	1	assign one or two of your team	-
+3738	5:17:05	Here's the pro tip.	Continue:add	Re-hook:best part coming	tease of what's coming	excited	curious	2	Here's the pro tip	-
+3739	5:17:05	Don't just have them go and attend and consume the workshop or the course.	Answer:delivers a promise	Teach:warning	-	confident	informed	2	Don't just have them go	-
+3740	5:17:09	Have them then turn it into a team training that they present to the rest of the team.	Continue:add	Teach:tip	-	confident	informed	1	turn it into a team training	-
+3741	5:17:15	Again, we've already gone over this helps them retain the information far more, helps them develop mastery, and then they're able to share all of those insights and information with the rest of the team rather than hogging it all for themselves.	Callback:recap	Solution:benefit	-	calm teacher	informed	1	we've already gone over this	-
+3742	5:17:27	So, we've talked about doing regular check-ins,	Callback:returns to an earlier point	Setup:context	-	calm teacher	informed	1	regular check-ins	-
+3743	5:17:29	but what does that look like?	Continue:add	Setup:rhetorical question	-	calm teacher	curious	1	what does that look like?	-
+3744	5:17:30	Well, it looks like running effective one-on- ones.	Answer:answers own question	Teach:step	-	calm teacher	informed	1	running effective one-on- ones	-
+3745	5:17:32	I believe that if you only check in when something's going wrong, you've already lost.	Continue:explain	Claim:rule	direct you	confident	called out	2	you've already lost	-
+3746	5:17:37	Consistent, structured feedback is what keeps people from checking out.	Continue:add	Claim:rule	-	confident	informed	2	keeps people from checking out	-
+3747	5:17:39	It's what keeps people engaged and feeling like this is an area where I'm growing and my leadership cares about me and cares that I'm actually developing and growing rather than just staying stagnant and letting me rot.	Continue:explain	Solution:benefit	-	sincere	informed	1	letting me rot	-
+3748	5:17:52	In order to do this, you need to run effective 101 ones.	Continue:add	Teach:step	direct you	calm teacher	informed	1	run effective 101 ones	-
+3749	5:17:55	So, here is how I recommend you go about running effective one-on- ones.	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	here is how I recommend	-
+3750	5:18:01	Number one, talk about the workload and blockers.	Answer:delivers a promise	Teach:step	list counter	calm teacher	informed	1	talk about the workload and blockers	-
+3751	5:18:04	How's your workload look right now?	Continue:example-of	Teach:step	-	calm teacher	informed	1	How's your workload look	-
+3752	5:18:06	What's slowing you down?	Continue:add	Teach:step	-	calm teacher	informed	1	What's slowing you down?	-
+3753	5:18:08	Do you need any extra resources or support?	Continue:add	Teach:step	-	calm teacher	informed	1	extra resources or support	-
+3754	5:18:09	Is there anything currently getting in the way of you accomplishing your job?	Continue:add	Teach:step	-	calm teacher	informed	1	getting in the way	-
+3755	5:18:13	Can I bulldoze through any roadblocks to make your job easier?	Continue:add	Teach:step	-	confident	informed	1	bulldoze through any roadblocks	-
+3756	5:18:18	Revisit their long-term goals.	Continue:add	Teach:step	-	calm teacher	informed	1	Revisit their long-term goals	-
+3757	5:18:20	You're crushing this thing.	Continue:example-of	Teach:step	-	calm teacher	informed	1	You're crushing this thing	-
+3758	5:18:20	How do we set you up for the next step?	Continue:add	Teach:step	-	calm teacher	informed	1	set you up for the next step	-
+3759	5:18:22	What is it that you've been wanting to learn but haven't had the time to invest in?	Continue:add	Teach:step	-	calm teacher	informed	1	wanting to learn	-
+3760	5:18:25	Are there any interests that line up with your long-term goals that we're not currently leveraging right now that we're not giving you opportunities to gain skill in that maybe we can implement that would be effective for our content?	Continue:add	Teach:step	-	calm teacher	informed	1	line up with your long-term goals	-
+3761	5:18:37	I had a content strategist who was unbelievably good at running Tik Tok, ideulating, and creating a lot of engagement on that platform.	Continue:example-of	Proof:personal story	named person or brand	calm teacher	informed	1	unbelievably good at running Tik Tok	-
+3762	5:18:44	They had expressed interest in being a creative director.	Continue:add	Proof:personal story	-	calm teacher	informed	1	being a creative director	-
+3763	5:18:48	And so I started giving them opportunities to begin developing bigger campaigns and presenting those campaigns.	Continue:add	Proof:personal story	-	calm teacher	informed	1	developing bigger campaigns	-
+3764	5:18:56	Not just developing them,	Continue:explain	Proof:personal story	-	calm teacher	informed	1	Not just developing them	-
+3765	5:18:56	but presenting them to myself and to the talent that we were filming with.	Escalate:sharper claim	Proof:personal story	-	calm teacher	informed	1	presenting them to myself	-
+3766	5:19:01	The reason why this happened though was in our regular one-on- ones, I was asking them, "Well, okay, you've come in, you're killing it as a strategist here.	Continue:explain	Proof:personal story	-	calm teacher	informed	1	in our regular one-on- ones	-
+3767	5:19:11	You own this platform.	Continue:add	Proof:personal story	short punch line after a long one	confident	informed	1	You own this platform	-
+3768	5:19:11	You've told me you want to be a creative director.	Continue:add	Proof:personal story	-	calm teacher	informed	1	want to be a creative director	-
+3769a	5:19:14	Right now, none of what you're doing is really lading up to that.	Continue:add	Problem:obstacle	-	sincere	informed	2	none of what you're doing	-
+3769b	5:19:14	you're very much an individual contributor here.	Continue:explain	Problem:obstacle	-	sincere	informed	1	an individual contributor	-
+3770	5:19:19	And so what we did is in our 101, we developed a plan of how they were going to start taking on bigger tasks that involved more people.	Continue:add	Proof:personal story	-	calm teacher	informed	1	we developed a plan	-
+3771	5:19:26	So when you're developing a campaign and pitching a campaign, you're not thinking about just your sole contribution, you're thinking about how the entire team feeds into that campaign because it was a multiplatform approach.	Continue:explain	Proof:personal story	-	calm teacher	informed	1	a multiplatform approach	-
+3772	5:19:37	And in doing so, what we allow for is not only for them to gain the skills of thinking strategically of how to involve other people,	Continue:explain	Solution:benefit	-	calm teacher	informed	1	thinking strategically	-
+3773	5:19:45	but how to persuade other people to get involved and how to think about workflow and process, ultimately lading up to their long-term goal and vision of being a creative director.	Escalate:sharper claim	Solution:benefit	-	confident	informed	2	their long-term goal and vision	-
+3774	5:19:54	None of this would have happened if we didn't actually do regular check-ins to see, are they actually feeling like they're moving closer to their desired outcome? and am I following what I preach and actually giving them opportunities to be able to hone in those skills.	Judge:verdict	Payoff:lesson	-	confident	validated	2	None of this would have happened	-
+3775	5:20:10	So, here are the final takeaways on this section.	Callback:recap	Payoff:conclusion	tease of what's coming	calm teacher	informed	1	the final takeaways	-
+3776	5:20:13	Developing a team that grows with you.	Continue:add	Teach:framework name	-	calm teacher	informed	1	Developing a team that grows with you	-
+3777	5:20:15	Number one, push ownership down.	Callback:recap	Teach:step	list counter	confident	informed	2	push ownership down	-
+3778	5:20:15	If you're making every decision, you don't have a team.	Continue:explain	Claim:rule	direct you	confident	called out	2	you don't have a team	-
+3779	5:20:20	You have a bunch of assistants.	Escalate:sharper claim	Claim:assertion	short punch line after a long one	confident	called out	3	You have a bunch of assistants	-
+3780	5:20:22	Let them start to own the process and solve their problems.	Continue:add	Teach:tip	-	calm teacher	informed	1	own the process	-
+3781	5:20:25	Number two, make leadership a habit.	Callback:recap	Teach:step	list counter	confident	informed	1	make leadership a habit	-
+3782	5:20:28	Teaching and leading trainings should be part of the job, not your job, their jobs.	Continue:explain	Contrast:reframe	-	confident	informed	2	not your job, their jobs	-
+3783	5:20:32	Okay?	Agree:confirm	Aside:self-talk or meta	-	calm teacher	informed	1	Okay?	-
+3784	5:20:36	Typically, this is an afterthought.	Continue:add	Problem:status quo	-	matter-of-fact	informed	1	this is an afterthought	-
+3785	5:20:36	You want to make this a priority.	Disagree:correct	Teach:tip	direct you	confident	motivated	2	make this a priority	-
+3786	5:20:37	Number three, tie their growth to the company's growth.	Callback:recap	Teach:step	list counter	confident	informed	1	tie their growth to the company's growth	-
+3787	5:20:42	Let them see how what they're doing contributes to the overall growth of the company and the team.	Continue:explain	Teach:tip	-	calm teacher	informed	1	contributes to the overall growth	-
+3788	5:20:45	Especially with content teams, a lot of times they're like the weirdos in the cage in the corner.	Continue:explain	Problem:status quo	-	amused	amused	2	weirdos in the cage in the corner	-
+3789	5:20:52	It's like, don't feed the crazy creatives, right?	Continue:add	Aside:joke	-	sarcastic	amused	2	don't feed the crazy creatives	-
+3790	5:20:53	No, you want to show them how what they're doing is leading to the revenue and profitability that your organization has.	Disagree:rebut	Teach:tip	direct you	confident	motivated	2	No, you want to show them	-
+3791	5:20:59	Number four, go deep, not wide.	Callback:recap	Teach:step	list counter	confident	informed	2	go deep, not wide	-
+3792	5:21:01	As soon as you can, promote specialization.	Continue:explain	Teach:tip	-	confident	informed	1	promote specialization	-
+3793	5:21:04	This is beneficial for you and your team as well as them, the individual.	Continue:explain	Solution:benefit	-	calm teacher	informed	1	beneficial for you and your team	-
+3794	5:21:08	This makes them far more valuable to any future employer.	Continue:add	Solution:benefit	-	calm teacher	informed	1	far more valuable to any future employer	-
+3795	5:21:13	And number five, none of this is going to happen.	Callback:recap	Stakes:cost of not acting	list counter	confident	curious	2	none of this is going to happen	-
+3796	5:21:15	You're not going to be able to measure progress if you don't do structured check-ins.	Continue:explain	Stakes:cost of not acting	direct you	confident	informed	2	if you don't do structured check-ins	-
+3797	5:21:18	So have the one-on ones.	Continue:add	Teach:step	-	calm teacher	informed	1	have the one-on ones	-
+3798	5:21:20	Give them feedback.	Continue:add	Teach:step	-	calm teacher	informed	1	Give them feedback	-
+3799	5:21:20	Ask them for feedback on how you're doing as a leader.	Continue:add	Teach:step	-	calm teacher	informed	1	how you're doing as a leader	-
+3800	5:21:24	If you choose not to make time for feedback, you'll eventually have to make time for hiring.	Escalate:sharper claim	Stakes:cost of not acting	rule of three or repetition	confident	called out	3	make time for hiring	-
+3801	5:21:28	If you create a culture of ownership, of growth, and something where they know where they're headed, and they actually feel like the opportunities they're getting are lining up with their career goals, you're not just going to have a team of employees.	Pivot:zoom out	Stakes:gain	direct you	sincere	hopeful	2	a culture of ownership, of growth	-
+3802	5:21:44	You're going to have a team that wants to build and can build with you.	Escalate:sharper claim	Payoff:conclusion	-	sincere	motivated	2	wants to build and can build with you	-
+3803	5:21:45	All right, the final section on building your team is building a strong team culture.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	building a strong team culture	-
+3804	5:21:54	This is so important.	Continue:add	Claim:assertion	-	confident	informed	2	This is so important	-
+3805	5:21:54	I will not be able to emphasize it enough,	Escalate:sharper claim	Claim:assertion	-	sincere	informed	2	not be able to emphasize it enough	-
+3806	5:21:59	but I'm going to do my best.	Continue:add	Aside:self-talk or meta	-	humble	amused	1	I'm going to do my best	-
+3807	5:21:59	I'll tell you this, a good team culture is not built by accident.	Pivot:back to main topic	Claim:rule	-	confident	informed	2	not built by accident	-
+3808	5:22:02	A lot of team cultures are built by accident,	Agree:concede	Claim:generalization	-	matter-of-fact	informed	1	built by accident	-
+3809	5:22:04	but a good one is not.	Disagree:correct	Claim:assertion	short punch line after a long one	confident	informed	2	a good one is not	-
+3810	5:22:05	It's shaped by intentional decisions that you make every day through leadership, actions, and how you communicate with the team.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	shaped by intentional decisions	-
+3811	5:22:14	And if you do it right, it's not just a buzzword that everyone likes to talk about on Instagram to sound like a thought leader.	Continue:add	Claim:assertion	named person or brand	confident	amused	2	sound like a thought leader	-
+3812	5:22:19	It actually becomes the operating system of how your team works and how you make decisions.	Continue:explain	Contrast:reframe	-	confident	informed	2	the operating system of how your team works	-
+3813	5:22:23	This is how you grow.	Escalate:sharper claim	Claim:assertion	short punch line after a long one	confident	motivated	2	This is how you grow	-
+3814	5:22:26	In building this strong culture, you need to define and then once you've defined, you need to reinforce the core values.	Continue:add	Teach:step	direct you	calm teacher	informed	1	reinforce the core values	-
+3815	5:22:33	A strong culture starts with clear core values that guide your hiring, your decision-m, and your day-to-day behavior.	Continue:explain	Claim:rule	-	calm teacher	informed	1	clear core values that guide your hiring	-
+3816	5:22:42	These are not just words up on a wall or that exist on your website.	Continue:explain	Claim:assertion	-	confident	informed	1	not just words up on a wall	-
+3817	5:22:46	These are literally what you live by and how you decide what you will and will not do.	Escalate:sharper claim	Contrast:reframe	-	confident	informed	2	literally what you live by	-
+3818	5:22:53	So, here's how to reinforce your core values once you have established them.	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	here's how to reinforce your core values	-
+3819	5:22:57	Make sure you hire based on alignment with those core values, not just alignment on skill set.	Answer:delivers a promise	Teach:step	direct you	calm teacher	informed	1	hire based on alignment	-
+3820	5:23:01	Again, like we said earlier, skills can be trained.	Callback:returns to an earlier point	Claim:rule	-	calm teacher	informed	1	like we said earlier	-
+3821	5:23:05	Values very, very hard to change.	Continue:add	Claim:rule	short punch line after a long one	confident	informed	2	Values very, very hard to change	-
+3822	5:23:05	Number two, recognize and reward actions that reflect company values.	Continue:add	Teach:step	list counter	calm teacher	informed	1	recognize and reward actions	-
+3823	5:23:10	One of the best ways to do this is to publicly celebrate team members who are actively upholding the values that you've defined as a company.	Continue:explain	Teach:tip	-	calm teacher	informed	1	publicly celebrate team members	-
+3824	5:23:20	And this can look like a message in in Slack, shouting somebody out in front of the whole team.	Continue:example-of	Teach:tip	named person or brand	calm teacher	informed	1	a message in in Slack	-
+3825	5:23:23	This can look like during a full team meetup recognizing them and giving them a gift card or an award.	Continue:example-of	Teach:tip	-	calm teacher	informed	1	a gift card or an award	-

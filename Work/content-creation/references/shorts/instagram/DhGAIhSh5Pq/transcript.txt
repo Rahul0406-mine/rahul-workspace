@@ -1,0 +1,8 @@
+[  0.00-  3.94] Someone just open sourced a version of OpenAI Skydive that runs on your iPhone and it's
+[  3.94-  7.92] completely free. It's called Star Dive and it lets you control an entire iPhone with literally
+[  7.92- 11.64] just your voice. Just give it a task and it'll watch your screens, open your apps, and do the
+[ 11.64- 15.88] tapping and the typing for you. So now you can say, get me an Uber home and text my mom when I'm
+[ 15.88- 19.74] there. And it'll book a ride and send her your message. And before it sends or pays anything,
+[ 19.88- 23.90] it can pause so you can cancel if you want. It also runs on your own API keys so you guys can
+[ 23.90- 27.36] use it with literally any app model you want. Setting it up takes a bit more than just downloading
+[ 27.36- 31.08] an app. So if you want the link and the setup guide free, just comment start and I'll send it to you.

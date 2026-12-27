@@ -1,0 +1,242 @@
+485	34:31	There's no dream too big when you look at this skyline.	Escalate:sharper claim	Claim:generalization	rule of three or repetition	awed	motivated	2	no dream too big	-
+486	34:36	[>>] Totally.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Totally	back-channel by the guest (Hong Kong-based creator)
+487	34:37	[>>] I think one thing that was really big for me as well is it was it it expanded my horizon of what was possible.	Agree:yes-and	Claim:assertion	-	sincere	validated	1	expanded my horizon of what was possible	guest (Hong Kong-based creator) speaking
+488	34:41	You know, I remember meeting this guy for the first time who's also someone that that I worked with now.	Continue:example-of	Proof:personal story	-	matter-of-fact	curious	1	I remember meeting this guy	guest (Hong Kong-based creator) speaking
+489	34:50	And I remember him telling me he was like yeah, I'm like because I was freelancing at the time.	Continue:add	Proof:personal story	-	matter-of-fact	curious	1	I was freelancing at the time	guest (Hong Kong-based creator) speaking
+490	34:54	I think I was 18 or 19 and then I asked him what he was doing and then I was like hey like out of curiosity like how do you scope a project like this and like how much did they pay you?	Continue:add	Proof:personal story	specific number	curious	curious	1	how much did they pay you?	guest (Hong Kong-based creator) speaking
+491	35:07	And he was building a bank at the time and he was being contracted for that.	Continue:add	Proof:personal story	-	matter-of-fact	curious	1	he was building a bank	guest (Hong Kong-based creator) speaking
+492	35:10	So like I asked him it was like you know just how like curiosity like how much like like how do you scope that?	Callback:repeats a phrase	Proof:personal story	-	curious	curious	1	how do you scope that?	guest (Hong Kong-based creator) speaking
+493	35:15	He was like yeah, it's like it's like around 120 [clears throat] a month.	Answer:closes a question	Proof:personal story	specific number; delayed reveal	matter-of-fact	surprised	2	around 120 a month	guest (Hong Kong-based creator) speaking
+494	35:19	So I'm like ah Hong Kong dollar?	Doubt:rhetorical really?	Proof:personal story	-	curious	curious	2	ah Hong Kong dollar?	guest (Hong Kong-based creator) speaking
+495	35:20	He goes no no no it's US dollar.	Reverse:reveal	Proof:personal story	short punch line after a long one	matter-of-fact	surprised	3	no no no it's US dollar	guest (Hong Kong-based creator) speaking
+496	35:22	And I was like I was like what?	Doubt:disbelief	Proof:personal story	-	awed	amused	2	I was like what?	guest (Hong Kong-based creator) speaking
+497	35:25	Like 120 bands a month bro?	Escalate:bigger number	Proof:personal story	specific number	awed	impressed	3	120 bands a month bro?	guest (Hong Kong-based creator) speaking
+498	35:28	He was like yeah.	Agree:confirm	Proof:personal story	-	matter-of-fact	impressed	1	He was like yeah	guest (Hong Kong-based creator) speaking
+499	35:30	It's like [ __ ] that is disgusting.	Judge:verdict	Aside:joke	-	awed	amused	2	that is disgusting	guest (Hong Kong-based creator) speaking
+500	35:34	And like and it was just like those moments that like really stuck with me or else like man you know I'm charging $1,200	Pivot:zoom in	Contrast:them vs us	specific number	vulnerable	amused	2	I'm charging $1,200	guest (Hong Kong-based creator) speaking
+501	35:41	[>>] Yeah yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah yeah	-
+502	35:42	[>>] Maybe I should up my rates you know.	Continue:add	Proof:personal story	-	amused	amused	2	Maybe I should up my rates	guest (Hong Kong-based creator) speaking
+503	35:45	And then I got humbled in like the biggest way where it's like ah you know I up my rates and then it's like	Reverse:twist	Problem:mistake	open loop	vulnerable	curious	2	I got humbled in like the biggest way	guest (Hong Kong-based creator) speaking
+504	35:49	[>>] No one buys it.	Answer:closes a question	Payoff:reveal	short punch line after a long one	amused	amused	2	No one buys it	Matt Gray finishes the guest's sentence
+505	35:52	[>>] It's like oh man okay so I do have to live up to the expectation you know like if I ask for this I should be really [ __ ] good.	Continue:explain	Payoff:lesson	-	sincere	informed	2	I do have to live up to the expectation	guest (Hong Kong-based creator) speaking
+506	35:59	It's like ah great you know but it was	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	ah great you know but it was	guest (Hong Kong-based creator) speaking
+507	36:00	[>>] Not just a matter of asking for it.	Continue:add	Payoff:lesson	-	sincere	validated	2	Not just a matter of asking for it	Matt Gray finishes the guest's sentence
+508	36:03	[>>] Yeah but it was like all those oh dude there is one story that I think is really really really good.	Pivot:digression	Re-hook:best part coming	tease of what's coming; superlative	excited	curious	2	one story that I think is really really really good	guest (Hong Kong-based creator) speaking
+509	36:07	I had I did have one time where I asked and I received and I was like oh my god I just closed this like like $10,000 project.	Continue:example-of	Proof:personal story	specific number	excited	impressed	2	I just closed this like $10,000 project	guest (Hong Kong-based creator) speaking
+510	36:16	This is [ __ ] nuts.	Judge:praise	Proof:personal story	-	excited	amused	2	This is nuts	guest (Hong Kong-based creator) speaking
+511	36:19	And then I I like I called like anyone I knew where I was like guys I like I did like the greatest thing.	Continue:add	Proof:personal story	-	excited	amused	1	I did like the greatest thing	guest (Hong Kong-based creator) speaking
+512	36:29	Yes I did.	Agree:confirm	Aside:joke	-	amused	amused	1	Yes I did	guest (Hong Kong-based creator) speaking
+513	36:29	I was like I did the greatest thing ever but I felt like at the same time I also really dug my own grave.	Reverse:twist	Problem:mistake	open loop	vulnerable	curious	3	I also really dug my own grave	guest (Hong Kong-based creator) speaking
+514	36:36	And I ended up like doing a production shoot where I just like called three of my closest friends like guys I need models.	Continue:explain	Proof:personal story	specific number	amused	amused	1	called three of my closest friends	guest (Hong Kong-based creator) speaking
+515	36:43	I need you guys in the video.	Continue:add	Proof:personal story	-	amused	amused	1	I need you guys in the video	guest (Hong Kong-based creator) speaking
+516	36:46	And like this other friend that I knew was good with cameras.	Continue:add	Proof:personal story	-	amused	amused	1	this other friend ... good with cameras	guest (Hong Kong-based creator) speaking
+517	36:48	And like I'm I mean like we did make um we did make it work,	Agree:concede	Proof:personal story	-	matter-of-fact	informed	1	we did make it work	guest (Hong Kong-based creator) speaking
+518	36:53	but I ended up refunding half to my house because I was like, dude, I can't take the full price.	Reverse:reveal	Problem:mistake	specific number	vulnerable	surprised	3	I ended up refunding half	guest (Hong Kong-based creator) speaking
+519	37:00	I definitely have not lived up to the expectation that I set.	Continue:explain	Payoff:lesson	-	humble	moved	2	have not lived up to the expectation	guest (Hong Kong-based creator) speaking
+520	37:05	Um but I feel like those painful experiences like definitely	Judge:verdict	Payoff:lesson	-	sincere	validated	1	those painful experiences	guest (Hong Kong-based creator) speaking
+521	37:10	[>>] I think it is super inspiring in life yeah when you're around these people that you're like, you're charging what?	Agree:yes-and	Claim:generalization	direct you	sincere	motivated	2	you're charging what?	-
+522	37:14	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+523	37:15	[>>] How?	Continue:add	Aside:joke	-	amused	amused	1	How?	-
+524	37:15	Like I remember yeah the same thing like when I first got into yeah some consulting stuff.	Continue:example-of	Proof:personal story	-	matter-of-fact	curious	1	when I first got into consulting	-
+525	37:18	It's like I was you know you're thinking oh maybe I charge 200 or 300 and you you meet someone charging $5,000 an hour you're like, all right, interesting.	Escalate:bigger number	Proof:personal story	specific number	awed	surprised	2	someone charging $5,000 an hour	-
+526	37:25	And then I remember at one being at one point being like, okay, well, I'm going to charge $5,000 an hour.	Continue:add	Proof:personal story	specific number	confident	impressed	2	I'm going to charge $5,000 an hour	-
+527	37:29	If that guy's doing it,	Continue:explain	Proof:personal story	-	confident	motivated	1	If that guy's doing it	-
+528	37:32	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+529	37:32	[>>] I know I can do that.	Continue:add	Claim:assertion	-	confident	motivated	2	I know I can do that	-
+530	37:32	Um and then sure enough it's like holy [ __ ] this is actually working.	Answer:delivers a promise	Payoff:reveal	-	excited	impressed	3	this is actually working	-
+531	37:37	You know, I feel like so much pricing too sometimes is just it's like it's like a confidence thing.	Pivot:zoom out	Claim:generalization	-	sincere	informed	2	pricing ... is like a confidence thing	-
+532	37:42	It's almost like self-esteem.	Continue:explain	Claim:assertion	-	sincere	informed	1	almost like self-esteem	-
+533	37:42	It's like okay if you think you're worth $100,000 you're worth $100,000.	Continue:example-of	Claim:rule	specific number; direct you	confident	motivated	2	you think you're worth $100,000	-
+534	37:45	If you think you're worth $10 million you're worth $10 million.	Escalate:bigger number	Claim:rule	specific number; rule of three or repetition	confident	motivated	2	you're worth $10 million	-
+535	37:48	Like obviously like again you got to live up to that identity and live up to like obviously you know what you're like actually pitching, right?	Agree:concede	Teach:warning	-	sincere	informed	1	you got to live up to that identity	-
+536	37:55	So you're not refunding half of it each time.	Callback:returns to an earlier point	Aside:joke	-	amused	amused	2	not refunding half of it each time	-
+537	37:58	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+538	37:59	[>>] But	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	But	-
+539	37:59	[>>] exactly.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	exactly	back-channel by the guest (Hong Kong-based creator)
+540	37:59	[>>] but yeah I feel like so much of it is and that's I think the benefit of cities a lot of time when you're in places like this, you're just exposed to so much	Pivot:zoom out	Claim:assertion	-	sincere	informed	1	the benefit of cities	-
+541	38:07	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+542	38:08	[>>] big [ __ ] big thinking.	Continue:add	Claim:assertion	-	excited	motivated	2	big thinking	-
+543	38:08	Like the levels of wealth in these places is just like [ __ ] nuts.	Escalate:sharper claim	Claim:assertion	-	awed	impressed	2	the levels of wealth ... nuts	-
+544	38:13	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+545	38:15	Yeah. it is actually insane.	Agree:confirm	Claim:assertion	-	awed	validated	1	it is actually insane	guest (Hong Kong-based creator) speaking
+546	38:15	What kind of framework do you follow or use when you when you write?	Pivot:new topic	Setup:context	unanswered question	curious	curious	2	What kind of framework do you follow	guest (Hong Kong-based creator) asks Matt Gray
+547	38:19	Do you just kind of just go with the flow or do you uh like a couple	Continue:explain	Setup:context	-	curious	curious	1	just go with the flow	guest (Hong Kong-based creator) speaking
+548	38:25	[>>] like just writing anything like journaling or	Continue:explain	Setup:context	-	curious	curious	1	like journaling or	-
+549	38:27	[>>] Yeah, just like anything like journaling or ideas or	Agree:confirm	Setup:context	-	matter-of-fact	informed	1	anything like journaling	guest (Hong Kong-based creator) speaking
+550	38:31	[>>] I mean I think I didn't really know how to write for so much of my life.	Answer:closes a question	Connect:personal backstory	-	vulnerable	validated	2	I didn't really know how to write	-
+551	38:34	I always felt it was like like this like foreign language.	Continue:add	Connect:personal backstory	-	vulnerable	validated	1	like this foreign language	-
+552	38:38	And then when I was 30 I read that book The Artist Way by Julia Cameron and every week you read a like a seven pages.	Reverse:plot turn	Connect:personal backstory	named person or brand; specific number	sincere	curious	2	The Artist Way by Julia Cameron	-
+553	38:45	And then there's a bunch of questions at the that every morning you're supposed to write three pages unfiltered, just a stream of consciousness every morning.	Continue:explain	Solution:how it works	specific number	calm teacher	informed	1	write three pages unfiltered	-
+554	38:51	And the questions are really good.	Judge:praise	Claim:assertion	-	sincere	informed	1	the questions are really good	-
+555	38:53	It's like you're 80 looking back on your life, what are you most proud of?	Continue:example-of	Proof:example	direct you	calm teacher	moved	2	you're 80 looking back on your life	-
+556	38:58	Or you know um you know what are you know three things that if money wasn't a thing you would go and do for yourself this week?	Continue:example-of	Proof:example	direct you; specific number	calm teacher	curious	2	if money wasn't a thing	-
+557	39:07	[>>] Mm.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Mm	back-channel by the guest (Hong Kong-based creator)
+558	39:07	[>>] And then every week you're all supposed to go and take an artist day for yourself.	Continue:add	Solution:how it works	-	calm teacher	informed	1	take an artist day for yourself	-
+559	39:10	Like just something super random that would just be good for your soul.	Continue:explain	Solution:benefit	-	calm teacher	hopeful	1	good for your soul	-
+560	39:13	Whether it's like going to see a movie alone or going for a hike or I don't know, whatever whatever floats your boat.	Continue:example-of	Proof:example	-	calm teacher	informed	1	going to see a movie alone	-
+561	39:20	Maybe going to a bookstore and getting a favorite book, whatever.	Continue:example-of	Proof:example	-	calm teacher	informed	1	going to a bookstore	-
+562	39:23	Just kind of taking this these moments to yourself.	Continue:explain	Solution:benefit	-	calm teacher	hopeful	1	taking these moments to yourself	-
+563	39:24	So I feel like for me with journaling or writing it's like I the prompt can make it, you know?	Judge:verdict	Payoff:lesson	-	sincere	informed	2	the prompt can make it	-
+564	39:28	Like the right question can then stir up something you're like, "Okay, [ __ ] I've never thought about what I want my life to look like in 10 years," or "I haven't thought about, you know, this week, what is my heart really calling me to do versus what do I think I need to do in my head?" Or you know I haven't really looked back on the last year and reflected on the experiences that have meant the most to me and how I can architect my 2027 to lean into more moments like that.	Continue:example-of	Proof:example	specific number; direct you	sincere	moved	2	what is my heart really calling me to do	-
+565	39:56	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+566	39:57	[>>] But then you take a second to, like, with the right question, just free flow around it, and suddenly it brings up all these, like, things that maybe, you know, become insightful.	Continue:explain	Solution:benefit	-	sincere	hopeful	2	suddenly it brings up all these	-
+567	40:06	And I think it help you then kind of, maybe, architect little pieces that you can then bring into your daily life or, or even just surface things that you didn't even know you valued or that were important to you that now you're like, "Okay, [ __ ]	Escalate:sharper claim	Solution:benefit	direct you	sincere	moved	2	surface things that you didn't even know you valued	-
+568	40:19	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+569	40:19	[>>] I guess I really do want a family or I guess I really do um you know want to have a home base or whatever these bigger things are that you maybe don't think about life's bigger questions when you're just lost in the soup of it all.	Continue:example-of	Proof:example	-	vulnerable	moved	2	I guess I really do want a family	-
+570	40:32	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+571	40:33	[>>] How about you?	Pivot:new topic	Setup:context	unanswered question	curious	curious	1	How about you?	-
+572	40:34	[>>] Yeah, similar.	Agree:confirm	Setup:context	-	matter-of-fact	informed	1	Yeah, similar	guest (Hong Kong-based creator) speaking
+573	40:34	I usually like one really simple method that always really works for me is to just double tap.	Continue:add	Teach:framework name	-	calm teacher	curious	2	just double tap	guest (Hong Kong-based creator) speaking
+574	40:38	So I would say like ah you know you start with something basic.	Continue:explain	Teach:step	-	calm teacher	informed	1	you start with something basic	guest (Hong Kong-based creator) speaking
+575	40:42	For example like um you know what is one of the most meaningful moments that happened uh this year? you know, and then ah this happened.	Continue:example-of	Teach:step	-	calm teacher	informed	1	one of the most meaningful moments	guest (Hong Kong-based creator) speaking
+576	40:51	And it's like okay, why is it so meaningful?	Continue:add	Teach:step	-	calm teacher	informed	1	why is it so meaningful?	guest (Hong Kong-based creator) speaking
+577	40:53	Uh because of that.	Answer:answers own question	Teach:step	-	calm teacher	informed	1	because of that	guest (Hong Kong-based creator) speaking
+578	40:55	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	guest (Hong Kong-based creator) speaking
+579	40:55	Um and then and then and you know, you just keep kind of like continuing that cycle and you just keep writing and and and going deeper.	Continue:explain	Teach:step	-	calm teacher	informed	1	keep writing and going deeper	guest (Hong Kong-based creator) speaking
+580	41:05	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	-
+581	41:05	[>>] And that always like really really really helps me.	Judge:praise	Claim:assertion	rule of three or repetition	sincere	validated	1	really really really helps me	guest (Hong Kong-based creator) speaking
+582	41:08	Um it is a really nice way to understand things and I don't know.	Continue:add	Claim:assertion	-	humble	informed	1	a really nice way to understand things	guest (Hong Kong-based creator) speaking
+583	41:11	I feel like, in general, just uh, for me it's, it's over these last couple of years, one really big focus is (and I use writing a lot for this) is I try to just be really conscious of how I am, who I am, and, most importantly, how I show up in the relationships around me.	Pivot:zoom out	Connect:care or values	-	sincere	moved	2	how I show up in the relationships	guest (Hong Kong-based creator) speaking
+584	41:31	And the kind of main I'd say focus there is how can I become a better husband?	Continue:explain	Connect:care or values	-	sincere	moved	2	how can I become a better husband?	guest (Hong Kong-based creator) speaking
+585	41:36	How can I become a better leader?	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	a better leader	guest (Hong Kong-based creator) speaking
+586	41:38	How can I become a better friend?	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	a better friend	guest (Hong Kong-based creator) speaking
+587	41:40	How can I become a you know better like all these areas in life?	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	1	all these areas in life	guest (Hong Kong-based creator) speaking
+588	41:43	Um and I like I really really think about that a lot because I think uh the bigger also I build my my my companies and whatever it also you're just dealing with so many people.	Continue:explain	Claim:assertion	-	sincere	informed	1	dealing with so many people	guest (Hong Kong-based creator) speaking
+589	41:57	And I feel like that is just such an important part of it all.	Judge:verdict	Claim:assertion	-	sincere	informed	1	such an important part of it all	guest (Hong Kong-based creator) speaking
+590	42:01	And if you can't really you know maintain or show up in those relationships in a way where they get what they require it is you know it is um yeah I just feel like	Escalate:raise stakes	Stakes:cost of not acting	-	sincere	anxious or FOMO	2	can't really maintain or show up	guest (Hong Kong-based creator) speaking
+591	42:16	[>>] its cards.	Agree:yes-and	Aside:self-talk or meta	-	matter-of-fact	informed	1	its cards	Matt Gray finishing the guest's sentence; caption unclear
+592	42:17	[>>] Yeah, and I, and I also feel like there's been moments in time where I definitely like, like fumbled, um, you know, and and and and and like lost valuable relationships, or or messed up, or made mistakes because of certain I wouldn't say character flaws,	Continue:add	Connect:personal backstory	-	vulnerable	moved	2	lost valuable relationships	guest (Hong Kong-based creator) speaking
+593	42:33	but like just, yeah, you know, because of like mistakes, or yeah.	Disagree:correct	Connect:personal backstory	-	vulnerable	moved	2	because of like mistakes	guest (Hong Kong-based creator) speaking; corrects his own word character flaws
+594	42:40	[>>] Yeah I've been wanting to uh I'll be hosting one event next year where we go and do a the other time you should come along like a 12-day 10-day something like that like	Pivot:to offer or sponsor	Solution:reveal	tease of what's coming; specific number	excited	curious	2	I'll be hosting one event next year	-
+595	42:50	[>>] to dude.	Continue:add	Aside:self-talk or meta	-	excited	curious	1	to dude	guest (Hong Kong-based creator) interjecting; caption unclear
+596	42:51	[>>] Alta Via hike in the Dolomites.	Continue:explain	Solution:feature	named person or brand	excited	wanting	2	Alta Via hike in the Dolomites	-
+597	42:53	And just refugios every night.	Continue:add	Solution:feature	-	excited	wanting	1	refugios every night	-
+598	42:53	Just like yeah, grooving along.	Continue:add	Solution:feature	-	excited	wanting	1	grooving along	-
+599	42:58	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+600	42:58	[>>] Bucket list item.	Judge:praise	Solution:benefit	-	excited	wanting	2	Bucket list item	-
+601	42:58	And like, by the end of it, it's like wow, you have a crew of people that are just like lifelong friends.	Continue:add	Solution:benefit	-	sincere	wanting	2	lifelong friends	-
+602	43:04	I've been also wanting to do one that's more like I'll probably do this at one of our next ones, like maybe in May where it's like I went to like Esselen, like a retreat, like a couple years ago, and it was like an art retreat, and you kind of like picked out your own kind of [ __ ] and by the end of it, you had to like present your art project.	Continue:add	Proof:personal story	named person or brand	amused	curious	1	it was like an art retreat	-
+603	43:23	Right?	Continue:add	Aside:self-talk or meta	-	amused	curious	1	Right?	-
+604	43:23	So I like made this, like, got a piece of wood and made this mosaic with it, and then everyone then you're just kind of presenting it at the end, very, you know, whatever, and everyone's taking it so seriously in a funny way, like, over their five days there, just like their own random ass art projects, right?	Continue:explain	Proof:personal story	-	amused	amused	2	taking it so seriously in a funny way	-
+605	43:37	And you're kind of like it gives you just like this little side quest while it's going on.	Judge:verdict	Payoff:lesson	-	sincere	informed	1	this little side quest	-
+606	43:42	And kind of like this idea of like hey like whether you're going to write something or whether you want to go and create a long form piece of content, by the end of this we're going to do a little bit of like almost like a fun talent show like it's an adult camp.	Continue:add	Solution:how it works	-	excited	wanting	2	almost like a fun talent show	-
+607	43:54	[>>] Yeah, yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah, yeah	back-channel by the guest (Hong Kong-based creator)
+608	43:54	[>>] And between like over the course of this like little journey in the mountains and doing our thing the last night is going to be a talent show.	Continue:explain	Solution:feature	-	excited	wanting	1	the last night is going to be a talent show	-
+609	44:01	So you're able to either like read out the thing you wrote or you're able to show the thing you created.	Continue:add	Solution:feature	-	excited	wanting	1	read out the thing you wrote	-
+610	44:08	[>>] I like that.	Judge:praise	Aside:demo reaction	-	excited	validated	1	I like that	guest (Hong Kong-based creator) speaking
+611	44:09	[>>] And then along the way, like, we can create it together and we can jam together.	Continue:add	Solution:benefit	-	excited	wanting	1	we can jam together	-
+612	44:11	And if you want to come up to me, if I can be supportive in what you're doing, or if, you know, my team can be supportive in helping you film something or figure out the equipment on something, like, use your [ __ ] And we and like bring some supplies for them too, like, "Hey, we have extra cameras here, we have extra mics, like, we can show you how to set these things up so they're also learning from that project," like, "Oh, this is how I use my mic." Oh this is how I use the camera.	Continue:add	Solution:feature	direct you	sincere	wanting	2	my team can be supportive	-
+613	44:31	Oh there's these filters on things.	Continue:example-of	Solution:benefit	-	excited	informed	1	there's these filters on things	-
+614	44:33	Oh like like so we're doing the thing and that also then is instigating conversations naturally too where it's oh what are you creating?	Continue:explain	Solution:benefit	-	excited	wanting	1	instigating conversations naturally	-
+615	44:41	What are you making?	Continue:example-of	Solution:benefit	-	excited	informed	1	What are you making?	-
+616	44:41	Oh what's your idea for that?	Continue:example-of	Solution:benefit	-	excited	informed	1	what's your idea for that?	-
+617	44:43	Where'd you get that from?	Continue:example-of	Solution:benefit	rule of three or repetition	excited	informed	1	Where'd you get that from?	-
+618	44:44	And it's this kind of like hive of people creating something and presenting something in a fun way by the end of it.	Callback:recap	Payoff:conclusion	-	excited	wanting	2	this kind of like hive of people creating	-
+619	44:50	So	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	So	-
+620	44:51	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+621	44:51	[>>] Who might actually survive this?	Pivot:digression	Aside:tangent	pattern break	amused	amused	2	Who might actually survive this?	an unrelated scene or clip with other people; speakers unclear
+622	44:53	[>>] we made it.	Continue:add	Aside:tangent	-	amused	amused	1	we made it	an unrelated scene or clip with other people; speakers unclear
+623	44:53	Here you	Continue:add	Aside:tangent	-	amused	amused	1	Here you	an unrelated scene or clip with other people; speakers unclear
+624	44:54	[>>] go.	Continue:add	Aside:tangent	-	amused	amused	1	go	an unrelated scene or clip with other people; speakers unclear
+625	44:54	[>>] This is the guy with the best worst idea of the day.	Judge:verdict	Aside:joke	superlative	amused	amused	2	the best worst idea of the day	an unrelated scene or clip with other people; speakers unclear
+626	44:58	[>>] You got it?	Continue:add	Aside:tangent	-	amused	amused	1	You got it?	an unrelated scene or clip with other people; speakers unclear
+627	44:59	[>>] Yeah, yeah.	Agree:confirm	Aside:tangent	-	amused	amused	1	Yeah, yeah	an unrelated scene or clip with other people; speakers unclear
+628	44:59	I got it.	Agree:confirm	Aside:tangent	-	amused	amused	1	I got it	an unrelated scene or clip with other people; speakers unclear
+629	45:00	[>>] Okay.	Agree:confirm	Aside:tangent	-	amused	amused	1	Okay	an unrelated scene or clip with other people; speakers unclear
+630	45:01	Nailed it.	Judge:praise	Aside:demo reaction	-	amused	amused	1	Nailed it	an unrelated scene or clip with other people; speakers unclear
+631	45:04	Anything for the shop, man?	Continue:add	Aside:joke	-	amused	amused	1	Anything for the shop, man?	an unrelated scene or clip with other people; speakers unclear
+632	45:04	Anything for the shop?	Continue:add	Aside:joke	rule of three or repetition	amused	amused	1	Anything for the shop?	an unrelated scene or clip with other people; speakers unclear
+633	45:07	Including broken legs and paraplegics.	Escalate:sharper claim	Aside:joke	short punch line after a long one	amused	amused	2	Including broken legs and paraplegics	an unrelated scene or clip with other people; speakers unclear
+634	45:12	What's your uh any big goals just to finish the year strong?	Pivot:back to main topic	Setup:context	unanswered question	curious	curious	2	any big goals just to finish the year strong?	-
+635	45:18	[>>] In all honesty, bro, I feel like uh for me this year was all about just uh making it through.	Answer:closes a question	Connect:personal backstory	-	vulnerable	moved	2	this year was all about just making it through	guest (Hong Kong-based creator) speaking
+636	45:23	It was a bit of a tough year to be honest.	Continue:explain	Problem:pain	-	vulnerable	moved	2	a bit of a tough year	guest (Hong Kong-based creator) speaking
+637	45:24	I feel like uh I uh like really struggled with my health.	Continue:example-of	Problem:pain	-	vulnerable	moved	2	really struggled with my health	guest (Hong Kong-based creator) speaking
+638	45:33	Kind of, you know, took a hit mentally as well because of it.	Escalate:raise stakes	Problem:pain	-	vulnerable	moved	2	took a hit mentally	guest (Hong Kong-based creator) speaking
+639	45:38	Really felt like I couldn't show up.	Continue:add	Problem:pain	-	vulnerable	moved	2	couldn't show up	guest (Hong Kong-based creator) speaking
+640	45:38	I felt like I was holding on to a lot of baggage as well from all [ __ ] that accumulated over the last year.	Continue:add	Problem:pain	-	vulnerable	moved	2	holding on to a lot of baggage	guest (Hong Kong-based creator) speaking
+641	45:46	So dude, like the fact that I can like really end the year with a lot of good energy, motivation,	Reverse:twist	Payoff:reveal	-	sincere	hopeful	2	end the year with a lot of good energy	guest (Hong Kong-based creator) speaking
+642	45:56	[>>] Nice.	Judge:praise	Aside:demo reaction	-	sincere	validated	1	Nice	-
+643	45:56	[>>] clarity for 2027, I think is is is like uh is like the intention and that's going super well.	Continue:add	Claim:prediction	-	sincere	hopeful	2	clarity for 2027	guest (Hong Kong-based creator) speaking
+644	46:04	Um I really want to have the team ready for like uh for like a second run.	Continue:add	Claim:prediction	-	sincere	hopeful	1	have the team ready for a second run	guest (Hong Kong-based creator) speaking
+645	46:12	Um there's a few bullets that I haven't fired yet.	Continue:add	Re-hook:tease ahead	tease of what's coming; open loop	confident	curious	2	a few bullets that I haven't fired yet	guest (Hong Kong-based creator) speaking
+646	46:15	Um I want to um I've never really like done anything with the fact that I speak Chinese.	Answer:delivers a promise	Setup:context	-	confident	curious	2	the fact that I speak Chinese	guest (Hong Kong-based creator) speaking
+647	46:20	[>>] Mm.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Mm	-
+648	46:21	[>>] So I want to also bring on someone.	Continue:add	Claim:prediction	-	confident	informed	1	bring on someone	guest (Hong Kong-based creator) speaking
+649	46:21	Uh I'm also going to start making content in Chinese.	Continue:add	Claim:prediction	-	confident	curious	2	start making content in Chinese	guest (Hong Kong-based creator) speaking
+650	46:25	[>>] Mm.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Mm	-
+651	46:25	[>>] So I think that would be like a, you know, like uh	Continue:add	Claim:prediction	-	matter-of-fact	informed	1	that would be like a	guest (Hong Kong-based creator) speaking
+652	46:28	[>>] Yeah, that'll be something.	Agree:yes-and	Claim:prediction	-	confident	informed	1	that'll be something	-
+653	46:28	[>>] Yeah, and that dude like I can just	Continue:add	Claim:prediction	-	confident	informed	1	I can just	guest (Hong Kong-based creator) speaking
+654	46:30	[>>] market just triples overnight.	Escalate:bigger number	Claim:prediction	short punch line after a long one	confident	impressed	2	market just triples overnight	Matt Gray finishes the guest's sentence
+655	46:33	Just from sheer just sheer tam.	Continue:explain	Claim:assertion	-	confident	informed	1	sheer tam	-
+656	46:35	[>>] Yes, exactly.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yes, exactly	back-channel by the guest (Hong Kong-based creator)
+657	46:35	Yeah, and also I think, you know, like if you think about distribution, when I were to finally leverage that in like a smart way, dude, you can clip that up, just put some money behind it, and dude, it, it, I, I think it could be one of the most, um, effective clipping strategies to have ever been executed because it's like, you know, you've got the and the only reference that I have is is Xiao Ma, which is like another, um, white dude speaking Chinese.	Continue:explain	Claim:prediction	superlative; named person or brand	excited	impressed	3	one of the most effective clipping strategies	guest (Hong Kong-based creator) speaking
+658	47:06	And this guy just you know bro he bro he cleans up like billions of views bro.	Continue:example-of	Proof:case study	specific number	awed	impressed	3	cleans up like billions of views	guest (Hong Kong-based creator) speaking
+659	47:16	[>>] Oh really?	Doubt:disbelief	Aside:self-talk or meta	-	curious	surprised	1	Oh really?	-
+660	47:17	[>>] Yeah like it is insane.	Agree:confirm	Proof:case study	-	awed	impressed	2	it is insane	guest (Hong Kong-based creator) speaking
+661	47:17	So I'm you know I feel like if I were to really just like with you know get an amount of intention just like start doing that uh I think that would just super well on socials.	Continue:add	Claim:prediction	-	confident	hopeful	1	would just super well on socials	guest (Hong Kong-based creator) speaking
+662	47:29	[>>] Oh yeah that's awesome.	Judge:praise	Aside:demo reaction	-	excited	validated	1	that's awesome	-
+663	47:30	[>>] Because also like I feel like a lot of the interactions that I have in Chinese are super wholesome.	Continue:explain	Connect:care or values	-	sincere	moved	1	super wholesome	guest (Hong Kong-based creator) speaking
+664	47:35	Like they're really special you know because it's like wow no way you know like you can understand me and I'm like yeah I can.	Continue:explain	Connect:care or values	direct you	sincere	moved	2	you can understand me	guest (Hong Kong-based creator) speaking
+665	47:44	And then, you know, and and and then we just uh, like a really good example is just like this lady at the gas station this lady at the gas station that uh, that I, that I'm still in touch with, like she, um, I, I just met this lady at the, at the some random gas station, like on the way from Shanghai to Ningbo, in the middle of nowhere.	Continue:example-of	Proof:personal story	named person or brand	sincere	curious	2	this lady at the gas station	guest (Hong Kong-based creator) speaking
+666	48:07	She's she's almost 80.	Continue:add	Proof:personal story	specific number	sincere	moved	1	She's almost 80	guest (Hong Kong-based creator) speaking
+667	48:07	Um she she works there and she's never worked another job.	Continue:add	Proof:personal story	-	sincere	moved	1	she's never worked another job	guest (Hong Kong-based creator) speaking
+668	48:14	And um like the the sweetest lady ever and I just ended up staying in touch with her.	Continue:add	Proof:personal story	superlative	sincere	moved	2	the sweetest lady ever	guest (Hong Kong-based creator) speaking
+669	48:21	Added her on WeChat and you know every now and then I just give her a call and ask if she's good, she's healthy.	Continue:add	Proof:personal story	named person or brand	sincere	moved	2	ask if she's good, she's healthy	guest (Hong Kong-based creator) speaking
+670	48:28	And then like during Chinese New Year I always send her money and [ __ ] And she's like no like don't send me money.	Continue:add	Proof:personal story	-	sincere	moved	2	I always send her money	guest (Hong Kong-based creator) speaking
+671	48:34	And uh yeah.	Continue:add	Aside:self-talk or meta	-	sincere	moved	1	And uh yeah	guest (Hong Kong-based creator) speaking
+672	48:37	Like anyone like who's watched like my videos like will will quite literally know who I'm talking about.	Callback:to another video	Connect:personal backstory	-	sincere	curious	1	anyone who's watched my videos	guest (Hong Kong-based creator) speaking
+673	48:44	Like I honestly	Continue:add	Aside:self-talk or meta	-	sincere	informed	1	Like I honestly	guest (Hong Kong-based creator) speaking
+674	48:46	[>>] I think modeled the lenses too right?	Continue:add	Proof:personal story	-	amused	amused	1	modeled the lenses too right?	Matt Gray adds a detail; caption unclear
+675	48:48	[>>] Yeah yeah yeah yeah yeah yeah exactly yeah yeah.	Agree:confirm	Aside:self-talk or meta	rule of three or repetition	amused	validated	1	yeah yeah yeah exactly	guest (Hong Kong-based creator) speaking
+676	48:51	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+677	48:53	[>>] I and when I was in the Dolomites the one thing I learned it was a bit of like a I don't know like a challenge for myself I guess.	Pivot:new topic	Connect:personal backstory	named person or brand	sincere	curious	2	when I was in the Dolomites	-
+678	48:59	I was like, okay, I'm going to work for four days a week and then go into nature for three days and do those hut-to-huts.	Continue:explain	Proof:personal story	specific number	matter-of-fact	curious	2	work for four days a week	-
+679	49:04	And man, not only did I feel more grounded and all that, the business and everything was more way more successful.	Escalate:raise stakes	Proof:personal story	-	excited	impressed	2	way more successful	-
+680	49:09	We've had our best month ever.	Escalate:bigger number	Proof:personal story	superlative	excited	impressed	3	We've had our best month ever	-
+681	49:12	And I was based like not wasn't that I was just working four days a week, like you know, I'm so putzing around or being creative and whatever, right?	Agree:concede	Proof:personal story	-	matter-of-fact	informed	1	wasn't that I was just working four days	-
+682	49:18	But, but, being in nature that much like my nervous system's grounded out I feel amazing, I feel inspired, I'm way more decisive.	Continue:explain	Payoff:lesson	rule of three or repetition	sincere	motivated	2	my nervous system's grounded out	-
+683	49:27	Cuz I'm just, yeah, the nervous system thing we've been talking about, like you're just like chill and you just know what you can instantly tell if something's in alignment with what you want to do or if it's not.	Continue:explain	Payoff:lesson	direct you	sincere	informed	2	instantly tell if something's in alignment	-
+684	49:37	So yeah, I'll keep on doing that in LA.	Pivot:zoom in	Claim:prediction	-	matter-of-fact	informed	1	I'll keep on doing that in LA	-
+685	49:38	That's why I wanted to go there versus like say New York is like go to Joshua Tree, go to Big Sur, go to Yosemite, go to Channel Islands, go to Ojai.	Continue:explain	Proof:example	named person or brand; rule of three or repetition	excited	wanting	2	go to Joshua Tree, go to Big Sur	-
+686	49:45	And just every weekend do a different three-day little rip somewhere.	Continue:add	Claim:prediction	specific number	excited	wanting	1	every weekend do a different three-day	-
+687	49:50	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+688	49:52	[>>] And and then yeah, just kind of just I mean just keep the the health thing I got going.	Continue:add	Claim:prediction	-	matter-of-fact	informed	1	keep the health thing I got going	-
+689	49:57	I've been getting into trail running more, so just do do some of that and there's some good trail running.	Continue:example-of	Claim:prediction	-	matter-of-fact	informed	1	getting into trail running more	-
+690	50:02	[>>] trail running in Hong Kong.	Continue:add	Claim:assertion	named person or brand	excited	informed	1	trail running in Hong Kong	guest (Hong Kong-based creator) speaking
+691	50:04	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	-
+692	50:04	[>>] Like unreal trail paths.	Escalate:sharper claim	Claim:assertion	-	excited	informed	1	unreal trail paths	guest (Hong Kong-based creator) speaking
+693	50:06	[>>] Yeah. that's cool.	Judge:praise	Aside:demo reaction	-	excited	validated	1	that's cool	-
+694	50:08	[>>] Yeah, nice.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah, nice	guest (Hong Kong-based creator) speaking
+695	50:08	[>>] And yeah, other than that just kind of you know, find a wife, maybe have a kid, you know.	Pivot:new topic	Claim:prediction	-	amused	amused	2	find a wife, maybe have a kid	-
+696	50:14	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+697	50:14	[>>] New Year you're like, whoa, you're moving really fast.	Judge:verdict	Aside:joke	-	amused	amused	2	you're moving really fast	guest (Hong Kong-based creator) teasing Matt Gray (best inference)
+698	50:16	[>>] Yeah, yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah, yeah	back-channel by the guest (Hong Kong-based creator)
+699	50:18	I mean dude, I feel like for me personally when you do when you find someone and you know it's right, I move fast.	Continue:explain	Claim:assertion	-	confident	informed	2	when you find someone and you know it's right, I move fast	guest (Hong Kong-based creator) speaking
+700	50:26	[>>] Yeah, yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah, yeah	-
+701	50:26	No, I later in my life now that I'm so clear on what I want, it's just like	Agree:yes-and	Claim:assertion	-	sincere	informed	1	so clear on what I want	-
+702	50:30	[>>] Like	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Like	guest (Hong Kong-based creator) filler interjection
+703	50:31	[>>] I can see I can see that happening whereas earlier in my life I'd be like, no way, like I need to at least know the person for three, four years.	Continue:explain	Contrast:before/after	specific number	sincere	informed	2	at least know the person for three, four years	-
+704	50:35	Now it's like, no, I'm pretty clear on what I want.	Continue:add	Contrast:before/after	-	confident	informed	1	I'm pretty clear on what I want	-
+705	50:38	[>>] I got I got on one knee in in one year.	Escalate:sharper claim	Proof:personal story	specific number	confident	surprised	2	I got on one knee in one year	guest (Hong Kong-based creator) speaking
+706	50:41	[>>] Oh, wow.	Judge:praise	Aside:demo reaction	-	awed	surprised	1	Oh, wow	-
+707	50:42	[>>] Yeah, because I was just it was just like so okay, you know, like	Continue:explain	Proof:personal story	-	matter-of-fact	amused	1	it was just like so okay	guest (Hong Kong-based creator) speaking
+708	50:47	[>>] Let's just get this going.	Continue:add	Aside:joke	-	amused	amused	1	Let's just get this going	-
+709	50:48	[>>] it.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	it	guest (Hong Kong-based creator) speaking
+710	50:48	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+711	50:49	[>>] Nice.	Judge:praise	Aside:demo reaction	-	amused	validated	1	Nice	-
+712	50:50	[>>] Do you want to get a coffee at Arabica?	Pivot:new topic	Aside:tangent	named person or brand	matter-of-fact	amused	1	get a coffee at Arabica?	speaker unclear (likely Matt Gray or the guest)
+713	50:53	[>>] Yeah, yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah, yeah	back-channel by the guest (Hong Kong-based creator)
+714	50:53	[>>] A little espresso.	Continue:add	Aside:tangent	-	matter-of-fact	amused	1	A little espresso	guest (Hong Kong-based creator) speaking
+715	50:54	[>>] Have a good gym here you guys too?	Pivot:new topic	Aside:tangent	-	curious	curious	1	Have a good gym here	-
+716	50:57	[>>] Yeah, there's a few,	Answer:closes a question	Aside:tangent	-	matter-of-fact	informed	1	there's a few	guest (Hong Kong-based creator) speaking
+717	50:57	but I don't know, I feel like the I don't know, I feel like Hong Kong doesn't have like.	Reverse:twist	Claim:assertion	named person or brand	matter-of-fact	informed	1	Hong Kong doesn't have like	guest (Hong Kong-based creator) speaking
+718	51:05	Like really nice gyms.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	really nice gyms	guest (Hong Kong-based creator) speaking
+719	51:06	[>>] Yeah, I was surprised even when I was in Japan too like.	Agree:yes-and	Proof:personal story	named person or brand	amused	amused	1	when I was in Japan too	-
+720	51:09	[>>] Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	validated	1	Yeah	back-channel by the guest (Hong Kong-based creator)
+721	51:10	[>>] Like the worst gyms ever.	Escalate:sharper claim	Claim:assertion	superlative	amused	amused	2	the worst gyms ever	-
+722	51:11	[>>] Yeah, they just	Agree:confirm	Aside:self-talk or meta	-	amused	amused	1	they just	guest (Hong Kong-based creator) speaking
+723	51:12	[>>] And like their whole gym culture is just so [ __ ] [clears throat] I remember going there and they get so angry that you wear your outdoor shoes.	Continue:example-of	Proof:personal story	-	frustrated	amused	2	they get so angry that you wear your outdoor shoes	-
+724	51:17	And I was like I'm like renting shoes from the [ __ ] gym.	Continue:add	Proof:personal story	-	frustrated	amused	2	renting shoes from the gym	-
+725	51:22	You [ __ ] guys.	Judge:criticize	Aside:joke	short punch line after a long one	frustrated	amused	2	You guys	-
+726	51:22	I'd be working out and they stop me.	Continue:add	Proof:personal story	-	frustrated	amused	1	they stop me	-

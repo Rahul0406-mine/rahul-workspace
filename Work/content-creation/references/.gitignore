@@ -2,3 +2,4 @@
 shorts/**/*
 !shorts/**/
 !shorts/**/analysis.md
+!shorts/**/transcript.txt

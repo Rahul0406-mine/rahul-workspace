@@ -1,0 +1,237 @@
+{
+ "lines": {
+  "category": "Lines",
+  "canvas": [
+   1080,
+   760
+  ],
+  "words": [
+   "cold email copy",
+   "send more emails",
+   "571",
+   "lines read",
+   "124",
+   "notes kept",
+   "18 topics",
+   "17",
+   "notes each, top 3"
+  ]
+ },
+ "shapes": {
+  "category": "Shapes",
+  "canvas": [
+   1080,
+   720
+  ],
+  "words": [
+   "7",
+   "Pain research",
+   "3 videos in,",
+   "18 topics out"
+  ]
+ },
+ "marks": {
+  "category": "Marks and signs",
+  "canvas": [
+   1080,
+   720
+  ],
+  "words": [
+   "7 topics in all 3 videos",
+   "Pain research",
+   "Offer creation",
+   "Cold email copy",
+   "Your guesses",
+   "One creator",
+   "17 notes"
+  ]
+ },
+ "text": {
+  "category": "Text",
+  "canvas": [
+   1080,
+   720
+  ],
+  "words": [
+   "My idea bank test",
+   "3 videos in,",
+   "18 topics",
+   "Every line read and tagged by what it teaches.",
+   "124",
+   "notes kept",
+   "from 571 lines",
+   "one creator so far"
+  ]
+ },
+ "figures": {
+  "category": "Pictures and figures",
+  "canvas": [
+   1080,
+   720
+  ],
+  "words": [
+   "[large figure or object of your choice, about 640 high]",
+   "[small figure or object of your choice, about 330 high]",
+   "[round picture: one object of your choice]",
+   "cold email"
+  ]
+ },
+ "surface": {
+  "category": "Surface effects",
+  "canvas": [
+   1080,
+   790
+  ],
+  "words": [
+   "17",
+   "Pain research",
+   "17",
+   "Cold email copy",
+   "11",
+   "Offer creation",
+   "7",
+   "Results",
+   "7"
+  ]
+ },
+ "boxes": {
+  "category": "Boxes and labels",
+  "canvas": [
+   1080,
+   770
+  ],
+  "words": [
+   "Pain research",
+   "17 notes from 3 videos.",
+   "Start here before you write",
+   "a single cold email.",
+   "Cold email copy",
+   "7",
+   "571 lines",
+   "124 notes",
+   "18 topics",
+   "Limit",
+   "One creator so far, so it's one person's view."
+  ]
+ },
+ "groups": {
+  "category": "Text groups",
+  "canvas": [
+   1080,
+   770
+  ],
+  "words": [
+   "[round picture: one object of your choice]",
+   "Rahul on GTM",
+   "My idea bank test",
+   "What came up most",
+   "Four topics hold half of all 124 notes.",
+   "1.",
+   "Pain research",
+   "17",
+   "2.",
+   "Cold email copy",
+   "17",
+   "3.",
+   "Sending infrastructure",
+   "17",
+   "4.",
+   "Offer creation",
+   "11",
+   "so what does",
+   "pain",
+   "sound like?",
+   "Rahul on GTM",
+   "1 of 6"
+  ]
+ },
+ "numbers": {
+  "category": "Numbers and progress",
+  "canvas": [
+   1080,
+   760
+  ],
+  "words": [
+   "571",
+   "lines, each one tagged",
+   "Topics in all 3 videos",
+   "7 of 18",
+   "7 filled, 11 to go",
+   "39%",
+   "124",
+   "on"
+  ]
+ },
+ "charts": {
+  "category": "Chart pieces",
+  "canvas": [
+   1080,
+   770
+  ],
+  "words": [
+   "Pain research",
+   "17",
+   "Cold email copy",
+   "17",
+   "Sending setup",
+   "17",
+   "Offer creation",
+   "11",
+   "List building",
+   "9",
+   "Results",
+   "7",
+   "Videos",
+   "3",
+   "Notes",
+   "124",
+   "Topics",
+   "18"
+  ]
+ },
+ "connectors": {
+  "category": "Connectors",
+  "canvas": [
+   1080,
+   760
+  ],
+  "words": [
+   "Video 1",
+   "Video 2",
+   "Video 3",
+   "124",
+   "notes",
+   "Pain",
+   "Copy",
+   "Offer",
+   "Results",
+   "Research",
+   "Write",
+   "Send",
+   "what replies teach you"
+  ]
+ },
+ "screens": {
+  "category": "Screens and devices",
+  "canvas": [
+   1080,
+   770
+  ],
+  "words": [
+   "idea bank",
+   "Pain research",
+   "Cold email copy",
+   "Offer creation",
+   "Results",
+   "> read 3 videos",
+   "571 lines",
+   "124 notes",
+   "18 topics",
+   "Which topic first?",
+   "[round picture: one object of your choice]",
+   "Rahul on GTM",
+   "I turned 3 videos into a map of 18 topics.",
+   "My idea bank test"
+  ]
+ }
+}

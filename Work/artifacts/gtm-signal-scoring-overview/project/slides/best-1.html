@@ -1,0 +1,26 @@
+<section id="best-1" data-transition="fade" style="background:#F5F3EC; color:#16202B; font-family:'IBM Plex Sans', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:36px">
+<p style="font-size:24px; font-weight:600; letter-spacing:4px; text-transform:uppercase; color:#8A5A00">Best parts · 1 of 2 · Scoring and qualifying</p>
+<h2 style="font-size:60px; font-weight:600; line-height:1.1">Business rules stored as data, not buried in code</h2>
+<div style="display:flex; flex-direction:row; gap:32px">
+<div style="flex:1; display:flex; flex-direction:column; gap:14px; background:#FCFBF7; border:1px solid #DDD8CB; border-radius:16px; padding:36px">
+<p style="font-size:24px; font-family:'JetBrains Mono', monospace; color:#5F6B76">config/deepline/</p>
+<p style="font-size:30px; font-weight:600; font-family:'JetBrains Mono', monospace"><a href="https://github.com/getaero-io/gtm-signal-scoring/blob/9b89a18/config/deepline/icp-definitions.yaml"><span style="color:#8A5A00">icp-definitions.yaml</span></a></p>
+<p style="font-size:26px; line-height:1.35">ICP as weighted YAML: company fit 30, intent 30, reachability 20.</p>
+<p style="font-size:26px; line-height:1.35; color:#4B5866"><b>Why it helps:</b> change who counts as a good lead without touching code.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:14px; background:#FCFBF7; border:1px solid #DDD8CB; border-radius:16px; padding:36px">
+<p style="font-size:24px; font-family:'JetBrains Mono', monospace; color:#5F6B76">lib/outbound/engine/</p>
+<p style="font-size:30px; font-weight:600; font-family:'JetBrains Mono', monospace"><a href="https://github.com/getaero-io/gtm-signal-scoring/blob/9b89a18/lib/outbound/engine/qualifier.ts"><span style="color:#8A5A00">qualifier.ts</span></a></p>
+<p style="font-size:26px; line-height:1.35">368 lines. Reads a lead's website with an LLM and checks it against the ICP.</p>
+<p style="font-size:26px; line-height:1.35; color:#4B5866"><b>Why it helps:</b> a real example of AI qualification with a rules gate around it.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:14px; background:#FCFBF7; border:1px solid #DDD8CB; border-radius:16px; padding:36px">
+<p style="font-size:24px; font-family:'JetBrains Mono', monospace; color:#5F6B76">docs/</p>
+<p style="font-size:30px; font-weight:600; font-family:'JetBrains Mono', monospace"><a href="https://github.com/getaero-io/gtm-signal-scoring/blob/9b89a18/docs/SCORING_MODEL.md"><span style="color:#8A5A00">SCORING_MODEL.md</span></a></p>
+<p style="font-size:26px; line-height:1.35">107 lines. A 0 to 100 rule-based score where every point traces to a source.</p>
+<p style="font-size:26px; line-height:1.35; color:#4B5866"><b>Careful:</b> it does not match the code. See the trust slide.</p>
+</div>
+</div>
+<p style="position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; color:#5F6B76">Line counts and contents checked on disk · 4 / 10</p>
+<aside>Three files that show scoring as configuration. The SCORING_MODEL doc is worth reading for the idea of observed versus derived labels, but do not trust its weights, because the config the code reads describes a different score.</aside>
+</section>

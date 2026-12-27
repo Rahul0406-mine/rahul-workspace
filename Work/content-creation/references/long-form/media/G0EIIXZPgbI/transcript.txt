@@ -1,0 +1,168 @@
+[00:00] Clay released 10 brand new features in the last couple of months, and luckily for you, I have put all of them to the test over the last week
+[00:08] in preparation for filming this video especially for you. Spoiler alert, feature number nine is the biggest game changer for my audience and
+[00:17] for anyone that watches these kind of videos. So if you don't have the attention span to listen to the first eight features, the least you can do is just skip using
+[00:25] the timestamps to feature number nine using the timestamps down below.
+[00:29] But since we're super short on time for this video, let me jump into the first feature which is called workflows, and this feature completely changes the
+[00:37] way that you build inside of clay.com. So if before you had to open up a clay table and build it enrichment by enrichment, instead now
+[00:46] for the more visual flows that you want to build, for example, your inbound lead routing flows for instance, all you would need to do is navigate the
+[00:55] left of the sidebar into workflows, click on new over here, then describe the kind of workflow that you want built for you, and you can see a library of templates at
+[01:03] the very bottom over here where it says route and enrich MQLs or score and route PQLs or something of that sort.
+[01:10] And after prompting it to build something out for you, it would resemble an NA10 canvas or a make scenario, and it can basically build
+[01:18] out the entire flow for you just through you prompting your way through it.
+[01:23] So you will see that it looks something like this for an inbound form routing for instance, and then you can use the chat on the left hand side to basically ask it to build
+[01:31] this flow, and then you can test the data by basically just clicking into the test over here, inputting some test data, and then just basically playing around with
+[01:40] it. Again, I've already done a separate video explaining this feature in more detail.
+[01:44] If you're interested in that, just go check it out. I'll put it inside of the second link in the description down below underneath the video alongside all of the other resources that I mentioned throughout this
+[01:52] video. The way that you build lead lists inside of clay.com has completely changed.
+[01:57] So now if you go into clay and if you click on find let's say we're trying to build a people lead list.
+[02:02] If we click on people over here, we can now click on chats in the top right hand corner that is hiding over there, and we can ask it to combine different types
+[02:10] of filters. For example, we can say something like find me CFOs of law firms with three plus finance employees or
+[02:19] law firms hiring for CFOs. And after we prompt Sculptor, it's able to do the filtering for us, and it's able to combine
+[02:27] all of the different filters for us. So in this case, you can see that it does that instantly without us having to master the filters.
+[02:34] And we are able to combine job filters with company filters and people filters, which obviously helps us to segment the ICP a lot better.
+[02:42] And just a pro tip for you guys, where it says filters there, I don't know how long this will be available for, but if you click into this toggle where the code sign
+[02:51] is, and if you see this skill, you can click into agent skill, and it will basically download this Clay search query skill.
+[02:57] And you can use that inside of your LLM of choice. So for example, if I go into Claude, and if I drop this zip file, you can then save this as a skill for
+[03:06] lead list building going forward. And you can apply this to the way they use AI in order to build lead lists inside of platforms like Prospeo.
+[03:15] So simply put, all you would need to do is basically prompt Claude next time and say, hey, build me this lead list.
+[03:21] And because it has this Clay search query skill, it can basically create such programmatic advanced searches for you, combining the filtering criteria.
+[03:30] And long story short, just literally download this agent skill, and then feed it to Claude or ChatGPT, and then ask it how you can use
+[03:39] this going forward, and it will basically give you all the use cases. So you could basically build lead lists directly from Claude or ChatGPT going forward.
+[03:46] And again, I'll cover that later on in this video as well. For the time being, just count this as one of those little golden nuggets that I try to share throughout my video.
+[03:54] The third feature is fairly recent, and that is Clay's native integration within Claude and ChatGPT.
+[04:00] The way to connect Clay into your Clod account is pretty straightforward. Just head over, click on your name in the bottom left hand corner, click into settings, and inside of settings, click
+[04:09] into connectors in the bottom left hand corner. And then over here, if you click on Discover, you should be able to search for connectors.
+[04:16] In my case, I'm going to type in Clay. You can see that it's already connected on my side, so I can click on Disconnect.
+[04:21] And then we can then click on Connect to Clod, and then it will basically take me into my Clay account.
+[04:26] You'll ask me which Clay workspace I want to connect. I'm going to select this workspace, click on Authorize, and the authorization will be complete.
+[04:33] And that means that from now on, we can use Clay directly inside of Clod.
+[04:37] So we can basically say something like go and research Matt Williams from Wonder Talent, who's a great client of ours.
+[04:45] We got them about 30 leads in the last 30 days. Shout out to my colleague Marco, the head of GTM Engineering over at our agency.
+[04:52] If you want to work with us, one of the links down below gives you a free go-to-market system audit whereby we tear apart your existing tech stack, we
+[05:01] talk about your current tools that you're using, the kind of results that you're getting from your outbound campaigns.
+[05:06] And based on that, we prescribe you the right tech stack, the right kind of campaigns and copywriting to try out.
+[05:11] And if you will naturally choose to work with us for a 30-day pilot or a 90-day sprint, that's something we can organize as well.
+[05:18] Again, more information on working with our agency down below. So go check out one of the links in the description.
+[05:24] We can say go and research Matt Williams from Wonder Talent using the Clay MCP.
+[05:29] And if we click on the plus here, we should be able to see under connectors that Clay is connected.
+[05:32] And we should just make sure that this toggle is on. And then after we click on enter, we can see that it's used the Clay integration.
+[05:39] It found the person, and then Clay over here displays the contact information of the person right alongside the work history, all of the details like the LinkedIn profile, the
+[05:47] email address. We can even click on run to pull the email address and the mobile number, the job summary of where that this person worked in the past, any sort of thought leadership we
+[05:55] can research as well. Um and then on top of that, we can see on a company level where the prospect works and so on.
+[06:02] And more than that, we can then ask Clay to perform various other actions for us.
+[06:07] We can get it to enrich, qualify, research, personalize outreach copy, create a meeting brief ahead of a face-to-face meeting, for example.
+[06:14] Whatever it takes, Clay can basically do for us inside of Claude. By the way, if you want to know how to use the Clay integration inside of Claude and ChatGPT to
+[06:23] its full potential, it'll be inside of the swipe file down below in the in the third link in the description underneath the video, so go check it out in your
+[06:31] own time. But in the meantime, we're going to talk about Clay's CLI and we're going to be talking about Clay's agent plugin, which enables you
+[06:40] to build Clay tables and Clay workflows directly from Claude Code or Codex.
+[06:46] For the purpose of this, the way that it works is pretty straightforward. You can watch my separate video that I recorded on how to set up this CLI integration.
+[06:54] It literally takes a couple of minutes and on the back of that, you can open a new session and just say something like, build me a workflow inside of Clay
+[07:02] using the Clay CLI. Here is what I want you to do.
+[07:07] And then you can say something like, trigger is this, action is this, right?
+[07:11] And as long as you specify the kind of workflow or Clay table that you want built.
+[07:15] So in this case, you can see it basically builds out a Clay table and a workflow.
+[07:19] So in this case, it says that it's just rebuilt the workflow. This is an actual workflow that we built for our client using the CLI integration in the past.
+[07:26] And again, for the purpose of this, you can build something sophisticated like this, so an entire Clay workflow as long as you prompted it correctly in the first place, you can
+[07:34] basically build it out inside of Clay and then you can just look at it and admire your work and your prompting skills.
+[07:41] And more than that, you can click on chats on the left-hand side here to basically tell it what it can basically change for you.
+[07:46] Again, this kind of marries the two features that we talked about, the workflow's functionality that we already discussed and the CLI connection.
+[07:53] So inside of your Claude Code or Codex account or Cursor account or whatever it is, you can basically connect Clay.
+[08:00] Again, I'll make sure to drop a link to their CLI. You can literally just go into your existing Codex, Claude, or Cursor account and basically just
+[08:08] type in connect this Clay CLI and then basically just paste the CLI link, which I'll make sure to drop down below in the resources in
+[08:17] the third link in the description or wherever I'm putting all of the free resources. After you're prompted like that, you'll basically connect into Clay.
+[08:24] You will ask you to authorize your workspace access and you can build Clay tables and Clay workflows.
+[08:29] However, if I'm totally real with you guys, you should not use this integration unless you already spent 20 maybe 30 hours manually building
+[08:38] Clay tables in the past because only after doing this manually for 20 or 30 hours, only then are you in a position where you understand what enrichments
+[08:47] have to come first, which enrichments come second, which enrichments cost you the most, how you can save Clay credits, and the kind of stuff that I already teach you inside of
+[08:55] my unlock Clay course, which is a part of the unlock GTM engineering community that I run.
+[08:59] Again, all of the details will be in the description down below. Hate to say it, these kind of videos take some money to be edited.
+[09:05] So for that reason, I do need to plug my community and my resources. I know I do that quite a lot, but please bear with me.
+[09:12] And in the meantime, that's a very smooth transition into the fifth feature that Clay has announced, which is audiences.
+[09:18] And essentially all it is is an organized data layer as Clay calls it.
+[09:23] So it's Clay's CRM equivalent functionalities if you will, whereby you are able to basically pull in all of your people data, all of your company data
+[09:31] from your CRM for instance. You can do that by clicking on add data.
+[09:35] And then over here if you click on add source, you can basically just import a bunch of CSV files, Clay tables, any sort of lead lists that you've built, be it paid
+[09:44] ads lists from your marketing team or your lead lists from other databases or from like other places like Snowflake if you're a bigger company or Data Bricks for instance.
+[09:52] Put it into audiences. And the main idea behind audiences is that it's one centralized place, what your CRM used to be essentially, but
+[10:01] instead with one click of a button, you can then enrich all of this data so that you can find email addresses, mobile numbers, LinkedIn profiles.
+[10:09] You can then send them into various other places like workflows that you created or your sequences by clicking on export action over here.
+[10:17] You can even track your audience for signals, something that I believe I'll cover later in this video.
+[10:22] But for example, let's imagine that we have this segment over here, the directors that follow my competitors.
+[10:27] I can then click on add signal and I can select like job changes as a signal, right?
+[10:31] And that way we can run this on a recurring schedule to notify ourselves of any job changes or any relevant signals within my target segment.
+[10:38] So Clay is making a super big bet for sales teams to start using audiences.
+[10:43] It's a way for you to dump all of your data from all sorts of data sources.
+[10:46] Each different data source will be a different segment. So the way to think about it is instead of you relying on CSV files, SharePoint, Google Sheets, and
+[10:55] your CRM account, instead just connect all of them as sources over here into Clay and then you can basically either enrich them, scan them for signals, send them to
+[11:03] third-party tools, and that way you're literally a click away from enriching and keeping your data up-to-date, static and now data data that is likely sitting
+[11:12] inside of your CRM. This brings me really nicely into feature number six and that's the intent topics and signals.
+[11:20] For the purpose of this, if you're inside of audiences as I showed you earlier, if you navigate into people for example, you should be able to see signals over here and if you click on add
+[11:28] signal, Clay has recently added person topic intent which is in beta, hence it's so cheap.
+[11:34] That's another thing that I highly recommend for you guys. Look at their new feature announcements inside of their Slack community.
+[11:40] Most of their features come out as beta first. They're completely free to try out.
+[11:44] In fact, you can literally message support in the top right hand corner of your screen where that help button is and go into messages and ask a question and
+[11:52] you can ask support for access to specific beta features that are otherwise not available on your current plan.
+[11:58] Please don't tell the Clay support that I told you that you can do that, but I've done this in the past when I was on the cheaper Clay plans and essentially coming back to this, sixth feature
+[12:06] that I want to cover is intent topics and intent signals and essentially it scans for job changes, funding, tech installation, website visits,
+[12:15] competitor mentions. And all of this is pulled directly from Bombora and Intensify, which took me about six pronunciation
+[12:24] attempts to pronounce. So please make sure to like this video out of pure sympathy for me having to bear with that.
+[12:30] And essentially if you click on person topic intense as an example, we can click on add signal.
+[12:35] We can select the segments that we want to basically connect to this specific signal over here.
+[12:40] So which segments of our audience we want to track for this intent signal.
+[12:44] And then we can switch on the toggle over here so that we can basically run the relevant data provider waterfall.
+[12:49] So we go to one data provider. If it doesn't find that intense, then it goes to the next one.
+[12:54] And we can be notified, let's say if there is like a medium or high level of intent to do with a specific topic or category.
+[13:01] For the purpose of this, of course we need to select the type of intense that we're looking for.
+[13:04] So if I click on add topic or category, you can see the ones that are listed over here.
+[13:09] So in my case, I can just type in like new funding or something as boring as that.
+[13:13] And you can see that it basically comes up new funding and it basically AI generates the different topics.
+[13:17] So business funding, capital raised, business funding, business funding, funding and loans, infrastructure funds.
+[13:22] And based on that, basically AI generates a set list of intent topics. And then you can click on save and run.
+[13:27] And that way you scan your target segment or your entire audience across the signals and triggers inside of Clay.
+[13:33] Again, the biggest difference is that it now relies on Bombora's and Intensify's data, which rumor has it is very very good.
+[13:42] Now I will keep feature number seven very very brief. For the purpose of this one, I'll just let you know that there is the opportunity for you to finally build look
+[13:51] alikes list inside of Clay. So for context, all you need to do is go into find leads on the left of the sidebar, click on company look alikes.
+[13:58] You can then add some company URLs. This is especially good if you have a set list of current clients or ICP prospects that are currently in your pipeline that
+[14:07] you may want to use as social proof or if you want to find some similar looking companies and prospects, all you need to do is just type in the company URLs.
+[14:14] So for example, let's say you type in nike.com. Over here it will search for lookalikes.
+[14:18] It can take up to a minute, as it says, and based on that, it builds your lookalike list.
+[14:22] Again, you can do that on a company level and it will just basically find you a bunch of similar-looking accounts, which you can then import into a new clay table and reach out to.
+[14:30] Now, feature number eight is the new ads integration. For the purpose of this, again, you can just navigate to the left of the sidebar where it says ads and just go and
+[14:39] binge watch my longer deep dive into how you can connect clay to your ad platforms, be it Meta, LinkedIn, Google, or
+[14:47] Reddit, or even Vibe and Bing, which just recently appeared as well.
+[14:52] And long story short, if you run paid ads, you will increase your match rates using Clay's unique hashing algorithm.
+[15:00] And more than that, you can avoid the whole hustle of using different CSV files because you can centralize all of the data inside of audiences and with
+[15:08] one click of a button, send all of your custom audiences into the relevant ad platforms so that you can get better ROI on your ads.
+[15:16] Again, more of that inside of the other video that I already recorded.
+[15:20] I'll make sure to add it into the guide, which will be the second or the third link in the description down below.
+[15:25] Okay guys, remember how I hyped up one specific clay update the most and I told you to watch till the end of the video to find out what
+[15:33] it is. Well, finally I can tell you all about it.
+[15:37] What I'm talking about, of course, is the clay scholarship fund or the clay scholarship program whereby clay has just committed $1
+[15:46] million towards subsidizing GTM engineering scholarships for any aspiring students.
+[15:53] Long story short, all you need to do is just go and check out the clay scholarship program.
+[15:58] You should be able to enter your details and based on that, they can match you to the relevant learning program, be it clay cohorts, clay university, or
+[16:07] any of their partners. For example, right now we are in talks with clay over providing a cohort-based six-week training program whereby
+[16:16] we take on 20 students inside of my own unlocked GTME community, and we basically spend three hours on group calls every single week.
+[16:24] There is one-on-one calls included as well, and we basically teach tools like Clay, Claude Code, NA10 over the course of a six-week intense program.
+[16:33] Again, I'll make sure to drop the details of the scholarship program down below in the description underneath the video.
+[16:39] If you do secure a scholarship, it's 100% free to join any sort of cohort-based programs, and of course, is definitely worth trying your luck.
+[16:47] And if you do have a bit of a budget, of course, there are a bunch of new programs which will be announced in the coming weeks if they haven't been announced already.
+[16:54] Just so you know, I'm literally on holiday by the time that you're watching this video, so I'm not sure how much I can tell you.
+[17:00] But if you do drop me a question on LinkedIn or via email, I'll make sure to pop up my email address up here right now.
+[17:06] I can give you the latest updates on what's actually happening with the scholarship program, and also I can send you links to the various different programs that are running where it's
+[17:14] worth for you to try and apply for a scholarship. As the 10th feature, I'm going to talk about a feature that pretty much no one talks about, yet
+[17:23] I think it's so so underrated. And that feature is an absolute game changer for any total beginners to Clay, and specifically while we're talking about
+[17:32] for the purpose of this is Sculptor. Let's imagine you want to build a clay table.
+[17:37] You don't know where to start, you don't know how to import data. In this case, you click on Sculptor in the top right-hand corner, and you say, how do I import a
+[17:45] lead list? And we can click on analyze because this will basically give us answers, right?
+[17:49] And after you prompt it, it basically comes back to you and it tells you the same thing that I would otherwise have told you.
+[17:55] And you can see here it says add source, select import from CSV.
+[17:59] So here now I'm going to type on CSV and import from CSV, and we can just drag and drop the file.
+[18:04] That's the last feature that I want to talk about because in my opinion, Sculptor came quite a long way.
+[18:09] If you remember, six months ago I recorded a half an hour video of me trying to build out a clay table using Sculptor, and let's put it that way, it was definitely in beta
+[18:18] at the time. Now I think it's gone a long way, and over here we can still see that it's still in beta, but it is getting dangerously good and more
+[18:26] than that you can click on build and get it to build stuff for you as well.
+[18:30] So that's all of the 10 new features that you hopefully are now caught up on and if you stayed up until now, you're definitely
+[18:38] going to absolutely adore the hell out of the six hour free clay course that I have recorded.
+[18:46] It contains all of my clay learnings and everything that I wish I knew before using clay on a day-to-day basis.
+[18:53] So if you want to check out the free clay course, it'll be popping up on your screen right now and I'll see you in that video.

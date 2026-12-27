@@ -1,5 +1,10 @@
 # Secfix run 1: desk test of the riskiest assumption (2026-12-19)
 
+## FIXED (only Rahul changes this section)
+- Internal test only; hypothetical, nothing sent. (Rahul, Dec 22)
+- Tag every claim as evidence with its source or as assumption. (Rahul, Dec 19)
+- Do not even out counts. (Rahul, Dec 22)
+
 Belief: a specific customer or tender asking for a certificate is what makes these companies start.
 Threshold (set before the test): at least half of 20 accounts with a stated trigger name one.
 
@@ -27,6 +32,7 @@ Threshold (set before the test): at least half of 20 accounts with a stated trig
 - One reader coded each story once. Borderline: comstruct, videoclinic (counted as request), kolum, circus-se (counted as growth).
 - Kertos pages mostly carry short quotes and product text, so they add little.
 - Stories are undated or unchecked. Only page text served without a browser was read.
+- 2026-12-22: Second reader found 22 of 37 (59 percent); see bug B120 in handoffs/handoff-04.md. Gate 1 is Rahul's decision.
 
 ## Method
 Every story in the Secfix sitemap (27), every SECJUR and Kertos reference page that mentions ISO 27001, TISAX or SOC 2 (16 and 11; one Kertos company with two pages counted once). Codes: request (customer, partner or tender asks or requires), growth or trust (no request stated), other. No contact with anyone.

@@ -1,1 +1,4 @@
-media/
+# videos and intermediates stay local; transcripts are tracked (Dec 23)
+media/**
+!media/*/
+!media/*/transcript.txt

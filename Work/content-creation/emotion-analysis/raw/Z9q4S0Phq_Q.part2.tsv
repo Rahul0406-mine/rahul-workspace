@@ -1,0 +1,218 @@
+217	09:55	And mine was called image demo.	Continue:example-of	Setup:context	-	matter-of-fact	informed	1	mine was called image demo	-
+218	09:55	Yours will probably be different.	Continue:add	Teach:warning	direct you	calm teacher	informed	1	Yours will probably be different	-
+219	10:00	And then we'll put a colon and we'll tell it where it's going to be mounted inside the container.	Continue:add	Teach:step	-	calm teacher	informed	1	where it's going to be mounted	-
+220	10:00	And we'll make this /mnt/media and we'll say /usb.	Continue:add	Teach:step	-	calm teacher	informed	1	/mnt/media and we'll say /usb	-
+221	10:08	That's all we got to do.	Judge:verdict	Payoff:conclusion	-	confident	relieved	1	That's all we got to do	-
+222	10:08	This is it.	Continue:add	Payoff:conclusion	short punch line after a long one	confident	relieved	1	This is it	-
+223	10:08	Keeping in mind, GPU people, we're going to come back here later.	Pivot:digression	Re-hook:mid-video call-out	tease of what's coming; direct you	matter-of-fact	called out	2	GPU people, we're going to come back	-
+224	10:12	Control X, Y, enter to save, and we're ready to bring up image.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	ready to bring up image	-
+225	10:16	Are you ready?	Continue:add	Re-hook:best part coming	direct you	excited	curious	2	Are you ready?	-
+226	10:16	One command.	Continue:add	Solution:benefit	specific number; short punch line after a long one	excited	impressed	2	One command	-
+227	10:16	Docker compose up -d.	Answer:delivers a promise	Teach:step	-	confident	informed	1	Docker compose up -d	-
+228	10:21	Get your coffee stinking ready.	Continue:add	Aside:joke	signature phrase or ritual	amused	amused	2	Get your coffee stinking ready	-
+229	10:21	Go.	Continue:add	Proof:demo	short punch line after a long one	excited	curious	2	Go	-
+230	10:21	Now right now it's bringing in four images to create four containers, and it's done.	Continue:explain	Proof:demo	specific number	matter-of-fact	impressed	2	four containers, and it's done	-
+231	10:28	And some highlights here.	Continue:add	Setup:context	-	matter-of-fact	informed	1	some highlights here	-
+232	10:28	You have your image server, the actual app.	Continue:example-of	Solution:how it works	direct you	calm teacher	informed	1	your image server, the actual app	-
+233	10:28	You got your image Postgres database.	Continue:add	Solution:how it works	named person or brand	calm teacher	informed	1	image Postgres database	-
+234	10:32	Got your machine learning for fun AI stuff and some Redis for some quick memory things.	Continue:add	Solution:feature	named person or brand	amused	informed	1	machine learning for fun AI stuff	-
+235	10:36	Don't worry about it.	Continue:add	Viewer voice:permission	direct you	empathetic	relieved	1	Don't worry about it	-
+236	10:36	Now at this point, it's ready.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	at this point, it's ready	-
+237	10:36	We can log in.	Continue:add	Teach:step	-	calm teacher	informed	1	We can log in	-
+238	10:36	Let's go to the website.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's go to the website	-
+239	10:39	We're going to put in our IP address.	Continue:add	Teach:step	-	calm teacher	informed	1	put in our IP address	-
+240	10:39	Mine was 10.70.7.114 and it was port 2283.	Continue:example-of	Teach:step	specific number	matter-of-fact	informed	1	10.70.7.114 and it was port 2283	-
+241	10:46	Oh, we're so close.	Continue:add	Aside:self-talk or meta	-	excited	hopeful	2	we're so close	-
+242	10:46	Click on getting started.	Continue:add	Teach:step	-	calm teacher	informed	1	Click on getting started	-
+243	10:46	We'll set up our account and by default the first one will be the admin.	Continue:add	Teach:tip	-	calm teacher	informed	1	the first one will be the admin	-
+244	10:51	Click on sign up and then we'll have to log in again because I don't know why.	Continue:add	Aside:joke	-	amused	amused	1	because I don't know why	Line is mainly Teach:step (sign up, log in again); tagged by the jab that ends it.
+245	10:55	And we're here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	And we're here	-
+246	10:55	Now couple of things.	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1	couple of things	-
+247	10:55	Theme, dark mode obviously.	Continue:example-of	Teach:tip	-	confident	validated	1	dark mode obviously	-
+248	10:59	Language, English.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Language, English	-
+249	10:59	Server privacy.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Server privacy	-
+250	10:59	This is kind of what I love about image.	Judge:praise	Solution:benefit	-	sincere	curious	2	what I love about image	-
+251	11:03	It's like we're so private.	Continue:explain	Solution:benefit	-	amused	amused	1	we're so private	-
+252	11:03	Do you even want to include map data or version checks?	Continue:example-of	Proof:example	direct you	amused	impressed	1	include map data or version checks?	-
+253	11:07	I appreciate that, dude.	Judge:praise	Aside:demo reaction	-	sincere	amused	1	I appreciate that, dude	-
+254	11:07	I'm fine,	Continue:add	Teach:step	-	matter-of-fact	informed	1	I'm fine	-
+255	11:07	but I don't want Google Cast.	Disagree:rebut	Teach:tip	named person or brand	defiant	validated	2	I don't want Google Cast	-
+256	11:07	What the heck has Google in it?	Doubt:rhetorical really?	Aside:joke	named person or brand	sarcastic	amused	2	What the heck has Google in it?	-
+257	11:11	No.	Judge:verdict	Aside:self-talk or meta	short punch line after a long one	defiant	amused	2	No	-
+258	11:11	Storage template, year month date.	Pivot:back to main topic	Teach:step	-	matter-of-fact	informed	1	Storage template, year month date	-
+259	11:11	That's great.	Judge:praise	Aside:demo reaction	-	sincere	informed	1	That's great	-
+260	11:11	That's how your stuff's going to be uploaded and organized.	Continue:explain	Solution:how it works	direct you	calm teacher	informed	1	uploaded and organized	-
+261	11:16	And then it's like, hey, we appreciate you using image.	Continue:add	Setup:scene	-	amused	amused	1	we appreciate you using image	Creator paraphrases the app's onboarding screen.
+262	11:16	Have a good backup plan.	Continue:add	Teach:warning	-	matter-of-fact	informed	1	Have a good backup plan	Quotes the app's onboarding screen.
+263	11:16	We're going to cover that here in a moment.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	2	cover that here in a moment	-
+264	11:21	You can download the mobile app.	Continue:add	Solution:feature	direct you	matter-of-fact	informed	1	download the mobile app	-
+265	11:21	We'll do that here in a moment.	Continue:add	Re-hook:tease ahead	tease of what's coming; rule of three or repetition	confident	curious	1	We'll do that here in a moment	-
+266	11:21	And we're here and nothing's here.	Reverse:twist	Problem:obstacle	pattern break	amused	surprised	2	nothing's here	-
+267	11:25	It's kind of anticlimactic, right?	Judge:criticize	Viewer voice:empathy	direct you	amused	validated	2	kind of anticlimactic, right?	-
+268	11:25	It's like where's my stuff?	Continue:add	Viewer voice:voices an objection	unanswered question	amused	validated	2	where's my stuff?	-
+269	11:25	Like I know we're taking up space down here.	Continue:explain	Problem:obstacle	-	matter-of-fact	curious	1	we're taking up space down here	-
+270	11:31	There's 17 gigs being used or 18 gigs.	Continue:example-of	Proof:number	specific number	matter-of-fact	informed	1	17 gigs being used or 18 gigs	-
+271	11:31	Where they at?	Continue:add	Setup:rhetorical question	unanswered question	amused	curious	2	Where they at?	-
+272	11:31	Well, we have to tell it.	Answer:answers own question	Teach:tip	-	calm teacher	informed	1	we have to tell it	-
+273	11:34	Let's do that right now actually.	Continue:add	Teach:step	participation	excited	motivated	1	Let's do that right now	-
+274	11:34	I don't want to wait anymore.	Continue:explain	Aside:self-talk or meta	-	excited	amused	1	I don't want to wait anymore	-
+275	11:34	At the top right, you'll see your profile photo.	Pivot:back to main topic	Teach:step	direct you	calm teacher	informed	1	you'll see your profile photo	-
+276	11:39	Click on that and then click on administration.	Continue:add	Teach:step	-	calm teacher	informed	1	click on administration	-
+277	11:39	On the left here you'll see an option for external libraries.	Continue:add	Teach:step	direct you	calm teacher	informed	1	an option for external libraries	-
+278	11:43	Click on that and then you get this giant button in the middle.	Continue:add	Teach:step	-	calm teacher	informed	1	this giant button in the middle	-
+279	11:43	You want to click it to add an external library.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	add an external library	-
+280	11:48	We are the owner.	Continue:add	Teach:step	-	matter-of-fact	informed	1	We are the owner	-
+281	11:48	Create it.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Create it	-
+282	11:48	It's created.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	It's created	-
+283	11:48	Now we have to tell it what folders to look at.	Continue:add	Teach:step	-	calm teacher	informed	1	tell it what folders to look at	-
+284	11:48	This giant button right here.	Continue:explain	Teach:step	-	calm teacher	informed	1	This giant button right here	-
+285	11:52	Let's add a folder.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's add a folder	-
+286	11:52	Boom.	Continue:add	Aside:demo reaction	-	excited	informed	1	Boom	-
+287	11:52	Let's tell it the path.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's tell it the path	-
+288	11:52	This will be the path on that Docker container.	Continue:explain	Teach:tip	-	calm teacher	informed	1	the path on that Docker container	-
+289	11:57	So it's going to be /mnt/media.	Continue:explain	Teach:step	-	calm teacher	informed	1	/mnt/media	-
+290a	11:57	Having to try to think about it.	Continue:add	Aside:self-talk or meta	-	humble	amused	1	Having to try to think about it	Split from input line 290 (two sentences).
+290b	11:57	/USB.	Continue:add	Teach:step	-	calm teacher	informed	1	/USB	Split from input line 290 (two sentences).
+291	12:02	Now we don't have to add our upload folder.	Continue:add	Teach:tip	-	calm teacher	informed	1	don't have to add our upload folder	-
+292	12:02	That's considered like an internal folder.	Continue:explain	Setup:definition	-	calm teacher	informed	1	considered like an internal folder	-
+293	12:07	We're adding in another folder with the external option here.	Continue:explain	Teach:tip	-	calm teacher	informed	1	with the external option here	-
+294	12:07	Click on add and it should start finding some things for us.	Continue:add	Teach:step	-	calm teacher	informed	1	it should start finding some things	-
+295	12:12	No, it won't because I didn't click on scan, which is right here.	Disagree:correct	Problem:mistake	-	humble	amused	2	I didn't click on scan	-
+296	12:12	Let's go and click on scan, and now it's going to find things for us.	Continue:add	Teach:step	participation	calm teacher	informed	1	click on scan	-
+297	12:18	There we go.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	There we go	-
+298	12:18	25 photos, 57 videos, and I think it's still looking for stuff.	Continue:add	Proof:demo	specific number	matter-of-fact	impressed	1	25 photos, 57 videos	-
+299	12:22	Now, while we're here, I want to go over here to job queues.	Pivot:new topic	Teach:step	-	calm teacher	informed	1	over here to job queues	-
+300	12:22	Let's click on that.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's click on that	-
+301	12:22	And notice we have a bunch of active jobs going, like generating thumbnails, extracting metadata, facial recognition.	Continue:add	Solution:feature	rule of three or repetition; direct you	matter-of-fact	impressed	1	thumbnails, extracting metadata, facial recognition	-
+302	12:30	Clicking on that, we'll see it's actually running some jobs here.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	it's actually running some jobs	-
+303	12:30	Nine waiting, one active.	Continue:example-of	Proof:demo	specific number	matter-of-fact	informed	1	Nine waiting, one active	-
+304	12:34	And it's going to run through a bunch of these machine learning options to get our photos ready.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	machine learning options to get our photos ready	-
+305	12:37	I can hear the jet plane taking off over here.	Pivot:digression	Aside:joke	-	amused	amused	2	the jet plane taking off	-
+306	12:37	You want to hear it?	Continue:add	Aside:joke	direct you	amused	amused	1	You want to hear it?	-
+307	12:37	Yep, it's going.	Answer:answers own question	Aside:joke	-	amused	amused	1	Yep, it's going	-
+308	12:43	And now that it's doing some stuff, we can click on the image at the top left, and we'll start to see some stuff come in.	Pivot:back to main topic	Teach:step	-	calm teacher	curious	1	we'll start to see some stuff come in	-
+309	12:47	Look, photos!	Continue:add	Aside:demo reaction	-	excited	impressed	2	Look, photos!	-
+310	12:47	Ah!	Continue:add	Aside:demo reaction	-	excited	amused	2	Ah!	-
+311	12:47	We got some errors here because it's still processing things.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	We got some errors here	-
+312	12:51	It's actually going to use FFmpeg to create clean versions for us so we can play here easily.	Continue:explain	Solution:how it works	named person or brand	calm teacher	informed	1	use FFmpeg to create clean versions	-
+313	12:55	Let me refresh it just to get a clean version of this.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Let me refresh it	-
+314	12:55	And like watch this.	Continue:add	Re-hook:best part coming	direct you	excited	curious	2	like watch this	-
+315	12:59	I mean, look at this.	Continue:add	Aside:demo reaction	rule of three or repetition	excited	impressed	2	look at this	-
+316	12:59	This is so cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	This is so cool	-
+317	12:59	Now, it might seem like we only have a few things we can actually look at.	Pivot:new topic	Viewer voice:voices an objection	direct you	calm teacher	curious	1	we only have a few things	-
+318	13:07	Not true.	Disagree:myth-bust	Contrast:myth vs truth	short punch line after a long one	confident	surprised	2	Not true	-
+319	13:07	If we go over here on the top right again and go to account settings instead of administration, you can say things like, yeah, bring in my memories in the sidebar.	Continue:explain	Teach:step	-	calm teacher	informed	1	bring in my memories in the sidebar	-
+320	13:14	And for people, I want people to be in the sidebar.	Continue:add	Teach:step	-	calm teacher	informed	1	I want people to be in the sidebar	-
+321	13:14	And we'll click on save for that.	Continue:add	Teach:step	-	calm teacher	informed	1	click on save	-
+322	13:18	So when we get back to our main page, if they click on people, oh, it's already found some people.	Continue:add	Proof:demo	-	excited	surprised	2	oh, it's already found some people	-
+323	13:22	Look at that!	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Look at that!	-
+324	13:22	Yes.	Continue:add	Aside:demo reaction	-	excited	impressed	1	Yes	-
+325	13:22	It chooses the most cursed version.	Judge:criticize	Aside:joke	superlative	amused	amused	2	the most cursed version	-
+326	13:22	So there's me, there's Alex and Nick.	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	informed	1	there's me, there's Alex and Nick	-
+327	13:28	And when we click on them, it will show them.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	it will show them	-
+328	13:28	Of course, it's still processing things right now.	Agree:concede	Setup:context	-	matter-of-fact	informed	1	it's still processing things	-
+329	13:35	There's me back.	Continue:add	Proof:demo	-	amused	amused	1	There's me back	-
+330	13:35	It also finds things in videos, too.	Continue:add	Solution:feature	-	matter-of-fact	impressed	1	finds things in videos, too	-
+331	13:35	There's me back in my CBTNuggets days.	Continue:example-of	Proof:demo	named person or brand	amused	amused	1	my CBTNuggets days	-
+332	13:39	So it's going to pull in all this stuff,	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	pull in all this stuff	-
+333	13:39	but this is our old photos.	Disagree:correct	Problem:obstacle	-	matter-of-fact	curious	2	this is our old photos	-
+334	13:39	What about new ones?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	2	What about new ones?	-
+335	13:39	What about things we're constantly capturing?	Continue:add	Setup:rhetorical question	rule of three or repetition	curious	curious	2	things we're constantly capturing	-
+336	13:43	How do we add these?	Continue:add	Setup:rhetorical question	rule of three or repetition; unanswered question	curious	curious	2	How do we add these?	-
+337	13:43	Let's talk about that.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	1	Let's talk about that	-
+338	13:43	Okay, time to get the image app on our devices.	Pivot:new topic	Teach:step	-	matter-of-fact	informed	1	get the image app on our devices	-
+339	13:48	I have an iPad here.	Continue:add	Setup:scene	named person or brand	matter-of-fact	informed	1	I have an iPad here	-
+340	13:48	It's available across the board.	Continue:add	Solution:price or free or access	-	matter-of-fact	informed	1	available across the board	-
+341	13:48	And I'll go find it on the App Store, get it installed, and we're met with this.	Continue:add	Teach:step	named person or brand; rule of three or repetition	matter-of-fact	informed	1	find it on the App Store	-
+342	13:53	We have to point it at our server.	Continue:add	Teach:step	-	calm teacher	informed	1	point it at our server	-
+343a	13:53	And this is going to work on our local network as long as you're connected to it right here.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	as long as you're connected to it	Split from input line 343 (two sentences).
+343b	13:53	http:// colon whack whack your IP address.	Continue:add	Teach:step	direct you	calm teacher	informed	1	colon whack whack your IP address	Split from input line 343 (two sentences).
+344	13:58	And you will need to specify your port.	Continue:add	Teach:step	direct you	calm teacher	informed	1	specify your port	-
+345	14:02	So colon 2283.	Continue:explain	Teach:step	specific number	calm teacher	informed	1	colon 2283	-
+346	14:02	We'll click on next.	Continue:add	Teach:step	-	calm teacher	informed	1	click on next	-
+347	14:02	And if you get to this point, it did see your server.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	it did see your server	-
+348	14:07	Let's put our login information in, that same account you just created.	Continue:add	Teach:step	direct you	calm teacher	informed	1	that same account you just created	-
+349	14:07	Get logged in.	Continue:add	Teach:step	-	calm teacher	informed	1	Get logged in	-
+350	14:11	Now, we can allow full access here.	Continue:add	Teach:step	-	calm teacher	informed	1	allow full access here	-
+351	14:11	It doesn't mean that all of that stuff's going to be uploaded.	Disagree:correct	Contrast:expectation vs reality	-	calm teacher	relieved	1	It doesn't mean that all of that stuff's	-
+352	14:11	You're just kind of giving access to your photos right now.	Continue:explain	Teach:tip	direct you	calm teacher	relieved	1	just kind of giving access	-
+353	14:16	Now at this point, nothing's backing up,	Continue:add	Setup:context	-	matter-of-fact	informed	1	nothing's backing up	-
+354	14:16	but we can see everything that we already have.	Disagree:correct	Solution:feature	-	matter-of-fact	informed	1	we can see everything that we already have	-
+355	14:20	Let's back it up.	Continue:add	Teach:step	participation	calm teacher	motivated	1	Let's back it up	-
+356	14:20	At the top right, you'll see a cloud option.	Continue:add	Teach:step	direct you	calm teacher	informed	1	you'll see a cloud option	-
+357	14:20	Boom.	Continue:add	Aside:demo reaction	-	excited	informed	1	Boom	-
+358	14:20	We'll select the albums we want to back up.	Continue:add	Teach:step	-	calm teacher	informed	1	select the albums we want to back up	-
+359	14:25	I'm going to find one that I have here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	find one that I have here	-
+360	14:25	Actually, I'll just search for it.	Disagree:correct	Teach:step	-	matter-of-fact	informed	1	Actually, I'll just search for it	-
+361	14:25	There it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There it is	-
+362	14:28	I've selected it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I've selected it	-
+363	14:28	I'll go back.	Continue:add	Teach:step	-	matter-of-fact	informed	1	I'll go back	-
+364	14:28	I'll enable backup and that was it.	Continue:add	Payoff:conclusion	-	confident	relieved	1	enable backup and that was it	Ends a Teach:step (enable backup) with the conclusion that was it.
+365	14:32	It should be backing up right now.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	It should be backing up right now	-
+366	14:32	There it is.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There it is	-
+367	14:32	It's already there.	Continue:add	Proof:demo	-	excited	impressed	2	It's already there	-
+368	14:32	On the desktop, I should see him pop up here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I should see him pop up here	-
+369	14:38	There it is, very quick.	Judge:praise	Proof:demo	-	excited	impressed	2	There it is, very quick	-
+370	14:38	I took those yesterday.	Continue:add	Setup:context	-	matter-of-fact	informed	1	I took those yesterday	-
+371	14:38	I look so bad.	Judge:criticize	Aside:joke	-	vulnerable	amused	2	I look so bad	-
+372	14:38	That's so cringe.	Continue:add	Aside:joke	rule of three or repetition	amused	amused	2	That's so cringe	-
+373	14:42	Why did I do that?	Continue:add	Aside:self-talk or meta	rule of three or repetition	amused	amused	1	Why did I do that?	-
+374	14:42	And it's that easy.	Pivot:back to main topic	Payoff:conclusion	-	confident	impressed	2	it's that easy	-
+375	14:42	But again, this works great when we're here.	Callback:returns to an earlier point	Problem:obstacle	open loop	matter-of-fact	curious	2	this works great when we're here	-
+376	14:46	If I were to go off my Wi-Fi and connect to like cellular, for example, my phone here, it is not going to work like these videos I will not be able to play.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	it is not going to work	-
+377	14:54	Notice they have a cloud icon next to them and not local here.	Continue:example-of	Proof:demo	direct you	matter-of-fact	informed	1	a cloud icon next to them	-
+378	14:54	This is all just cached information from my previous connection.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	just cached information	-
+379	14:59	Now to solve that, we're going to use Tailscale.	Pivot:to offer or sponsor	Solution:sponsor read	named person or brand	confident	curious	2	to solve that, we're going to use Tailscale	Caption says Tailscale here and Twingate at line 421; the sponsor is likely Twingate, misheard in captions.
+380	14:59	Now check this up.	Continue:add	Re-hook:best part coming	direct you	excited	curious	2	Now check this up	-
+381	14:59	This is free and it shouldn't be.	Continue:add	Solution:price or free or access	-	excited	surprised	2	This is free and it shouldn't be	-
+382	15:03	It's crazy.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	It's crazy	-
+383	15:03	We're going to go out to tailscale.com/networkcheck.	Continue:add	CTA:link	named person or brand	matter-of-fact	informed	1	tailscale.com/networkcheck	Likely the sponsor's Network Chuck link, misheard in captions.
+384	15:03	Try for free.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Try for free	-
+385	15:09	It'll be free forever.	Escalate:sharper claim	Solution:price or free or access	superlative	confident	wanting	2	free forever	-
+386	15:09	We're doing home, two to four people.	Continue:add	Teach:step	specific number	matter-of-fact	informed	1	home, two to four people	-
+387	15:09	Who'd you hear it from?	Continue:add	Solution:sponsor read	direct you	amused	amused	2	Who'd you hear it from?	-
+388	15:13	Network Chuck, of course.	Answer:answers own question	Solution:sponsor read	named person or brand; signature phrase or ritual	amused	amused	2	Network Chuck, of course	-
+389	15:13	Now we'll get started.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Now we'll get started	-
+390	15:13	We'll name our network the Ranos.	Continue:add	Teach:step	-	matter-of-fact	informed	1	name our network the Ranos	-
+391	15:13	I just saw that movie as on the top of my head.	Pivot:digression	Aside:tangent	-	amused	amused	1	I just saw that movie	-
+392	15:18	We'll sign in with Google.	Pivot:back to main topic	Teach:step	named person or brand	matter-of-fact	informed	1	sign in with Google	-
+393	15:18	You can go through the onboarding.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	You can go through the onboarding	-
+394	15:18	I'm going to skip to admin console.	Continue:add	Teach:step	-	matter-of-fact	informed	1	skip to admin console	-
+395	15:18	Now to add my home network is a place I can access wherever I want to be.	Continue:explain	Solution:benefit	-	matter-of-fact	wanting	1	access wherever I want to be	-
+396	15:25	I'm going to add a remote network here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	add a remote network here	-
+397	15:25	Add remote network.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	Add remote network	-
+398	15:25	This is on premise.	Continue:add	Teach:step	-	matter-of-fact	informed	1	This is on premise	-
+399	15:25	I'll name it home.	Continue:add	Teach:step	-	matter-of-fact	informed	1	I'll name it home	-
+400	15:29	Add it.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Add it	-
+401	15:29	I'll deploy a connector and I'll use Docker and I'll simply run this command on that image server we have.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	deploy a connector and I'll use Docker	-
+402	15:36	And what this is doing is putting a secure resource inside your network that'll give you access to it from everywhere.	Continue:explain	Solution:how it works	direct you	calm teacher	informed	1	access to it from everywhere	-
+403	15:41	I can see it is connected.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it is connected	-
+404	15:41	I can now access my home from anywhere,	Continue:add	Solution:benefit	-	confident	impressed	2	access my home from anywhere	-
+405	15:41	but Tailscale is a zero trust thing, so it won't just unlock everything.	Disagree:correct	Solution:feature	named person or brand	calm teacher	informed	1	a zero trust thing	-
+406	15:47	It's not a VPN.	Continue:explain	Contrast:reframe	short punch line after a long one	confident	surprised	2	It's not a VPN	-
+407	15:47	You have to be very specific.	Continue:explain	Solution:how it works	direct you	matter-of-fact	informed	1	You have to be very specific	-
+408	15:47	It's very secure, so we're going to add a resource.	Continue:add	Teach:step	-	confident	informed	1	we're going to add a resource	Opens with praise (very secure); tagged by the step that ends it.
+409	15:51	Call this image.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Call this image	-
+410	15:51	Put in the IP address.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Put in the IP address	-
+411	15:51	I can even add an alias and call it photos.awesome.	Continue:add	Solution:feature	-	amused	informed	1	call it photos.awesome	-
+412	15:57	Create that resource.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Create that resource	-
+413	15:57	Give access to the everyone group for now, which I'm part of, and then we'll download the Tailscale app on this iPad.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	download the Tailscale app on this iPad	-
+414	16:04	Notice I'm still connected to cellular.	Pivot:zoom in	Proof:demo	direct you	matter-of-fact	informed	1	still connected to cellular	-
+415	16:04	I cannot go to that web page, nothing.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I cannot go to that web page, nothing	-
+416	16:04	But if I download Tailscale and sign into my Tailscale account, so now I'm going to go to photos.	Reverse:plot turn	Proof:demo	named person or brand	matter-of-fact	curious	2	But if I download Tailscale	-
+417	16:11	I'll do http photos.awesome, port 2283 and boom, I'm hitting image, which means the app should be working.	Answer:delivers a promise	Proof:demo	specific number	excited	impressed	2	boom, I'm hitting image	-
+418	16:19	There it goes.	Continue:add	Proof:demo	-	excited	impressed	1	There it goes	-
+419	16:19	The photo shows up.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	The photo shows up	-
+420	16:19	All the other stuff that I had in here that wasn't working before, like videos, are now working.	Escalate:sharper claim	Contrast:before/after	-	excited	impressed	2	wasn't working before, like videos, are now working	-
+421	16:25	This is all over TwinGate.	Continue:explain	Solution:sponsor read	named person or brand	matter-of-fact	informed	1	all over TwinGate	Names Twingate after earlier lines said Tailscale; likely a caption mishearing of the same sponsor.
+422	16:25	Makes it super easy.	Judge:praise	Solution:benefit	superlative	confident	wanting	2	Makes it super easy	-
+423	16:25	Okay, cool.	Judge:praise	Aside:demo reaction	-	excited	informed	1	Okay, cool	-
+424	16:25	Google Photos is replaced.	Callback:returns to the hook	Payoff:conclusion	named person or brand	confident	validated	2	Google Photos is replaced	-
+425	16:30	But how's the AI?	Pivot:new topic	Setup:rhetorical question	unanswered question	curious	curious	2	But how's the AI?	-
+426	16:30	Like can you actually search things?	Continue:add	Setup:rhetorical question	rule of three or repetition; direct you	curious	curious	2	can you actually search things?	-
+427	16:30	Can you find things?	Continue:add	Setup:rhetorical question	rule of three or repetition	curious	curious	1	Can you find things?	-
+428	16:30	Let's test it out.	Continue:add	Re-hook:tease ahead	participation	excited	curious	2	Let's test it out	-
+429	16:33	So here we are in our app.	Continue:add	Setup:scene	-	matter-of-fact	informed	1	here we are in our app	-
+430	16:33	And I'm going to search for Bear Cave.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	search for Bear Cave	-
+431	16:33	Now check this out.	Continue:add	Re-hook:best part coming	direct you	excited	curious	2	Now check this out	-
+432	16:38	It found a photo with text in it.	Answer:delivers a promise	Proof:demo	delayed reveal	excited	impressed	2	found a photo with text in it	-

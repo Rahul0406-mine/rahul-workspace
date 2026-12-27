@@ -1,0 +1,76 @@
+n	ts	move	function	devices	stance	feeling	intensity
+1	00:00:00	Start:-	Hook:bold claim	specific number	confident	impressed	3
+2	00:00:00	Continue:add	Hook:curiosity gap	open loop; delayed reveal	excited	curious	2
+3	00:00:00	Reverse:reveal	Hook:curiosity gap	named person or brand; short punch line after a long one	excited	surprised	3
+4	00:00:00	Continue:add	Hook:outcome promise	tease of what's coming; direct "you"	confident	wanting	2
+5	00:00:26	Continue:add	Hook:outcome promise	tease of what's coming	confident	hopeful	2
+6	00:00:26	Pivot:zoom in	Setup:definition	named person or brand	calm teacher	informed	1
+7	00:00:53	Continue:explain	Solution:how it works	direct "you"	calm teacher	informed	1
+8	00:00:53	Continue:add	Solution:feature	rule of three or repetition	calm teacher	impressed	1
+9	00:00:53	Pivot:zoom in	Re-hook:outcome promise	tease of what's coming; direct "you"	confident	motivated	2
+10	00:01:48	Pivot:digression	Viewer voice:permission	-	humble	relieved	2
+11	00:02:12	Disagree:rebut	Claim:assertion	-	confident	hopeful	1
+12	00:02:12	Continue:add	Claim:assertion	-	confident	hopeful	1
+13	00:02:12	Pivot:back to main topic	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1
+14	00:02:12	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+15	00:02:42	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1
+16	00:02:42	Continue:add	Solution:how it works	direct "you"	calm teacher	informed	1
+17	00:03:00	Continue:explain	Proof:demo	-	calm teacher	informed	1
+18	00:03:00	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1
+19	00:03:29	Continue:example-of	Proof:example	specific number	confident	impressed	2
+20	00:03:56	Continue:add	Solution:how it works	-	matter-of-fact	informed	1
+21	00:04:26	Judge:praise	Claim:assertion	short punch line after a long one	confident	informed	1
+22	00:04:26	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1
+23	00:04:26	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+24	00:04:26	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+25	00:04:26	Callback:returns to an earlier point	Aside:self-talk or meta	-	matter-of-fact	informed	1
+26	00:04:26	Continue:explain	Solution:how it works	-	confident	impressed	1
+27	00:04:54	Continue:add	Solution:feature	superlative	excited	impressed	2
+28	00:05:21	Continue:add	Proof:demo	specific number; named person or brand	excited	impressed	2
+29	00:05:46	Continue:explain	Claim:assertion	-	calm teacher	informed	1
+30	00:05:46	Judge:praise	Claim:assertion	-	excited	impressed	1
+31	00:06:12	Continue:add	Solution:how it works	-	confident	relieved	1
+32	00:06:12	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1
+33	00:06:39	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1
+34	00:06:39	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1
+35	00:06:39	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1
+36	00:06:39	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1
+37	00:06:39	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1
+38	00:07:06	Continue:explain	Proof:example	-	matter-of-fact	informed	1
+39	00:07:06	Judge:verdict	Teach:tip	direct "you"	calm teacher	informed	1
+40	00:07:06	Continue:add	Solution:feature	tease of what's coming	calm teacher	informed	1
+41	00:07:34	Continue:explain	Solution:benefit	direct "you"	confident	impressed	1
+42	00:08:02	Pivot:digression	Aside:self-talk or meta	-	matter-of-fact	informed	1
+43	00:08:02	Pivot:new topic	Re-hook:tease ahead	open loop	curious	curious	1
+44	00:08:02	Answer:answers own question	Proof:example	named person or brand	excited	informed	1
+45	00:08:02	Continue:explain	Proof:demo	direct "you"	calm teacher	informed	1
+46	00:08:31	Continue:add	Proof:case study	named person or brand	amused	amused	1
+47	00:08:31	Escalate:raise stakes	Problem:obstacle	named person or brand	confident	impressed	2
+48	00:08:57	Continue:add	Proof:case study	-	confident	impressed	2
+49	00:08:57	Continue:add	Proof:case study	direct "you"	matter-of-fact	informed	1
+50	00:08:57	Judge:praise	Aside:demo reaction	rule of three or repetition	excited	impressed	1
+51	00:09:25	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	sincere	curious	1
+52	00:09:25	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1
+53	00:09:52	Continue:add	Solution:benefit	direct "you"	calm teacher	informed	1
+54	00:09:52	Continue:example-of	Proof:demo	-	matter-of-fact	curious	1
+55	00:10:18	Continue:add	Proof:demo	unanswered question	amused	impressed	2
+56	00:10:18	Judge:praise	Aside:demo reaction	-	excited	informed	1
+57	00:10:42	Continue:add	Aside:demo reaction	-	excited	informed	1
+58	00:10:42	Pivot:digression	Teach:tip	named person or brand; direct "you"	matter-of-fact	informed	1
+59	00:10:42	Disagree:rebut	Aside:tangent	-	matter-of-fact	informed	1
+60	00:10:42	Continue:add	Aside:tangent	-	sincere	informed	1
+61	00:10:42	Judge:verdict	Payoff:conclusion	-	sincere	informed	1
+62	00:10:42	Pivot:zoom out	Payoff:conclusion	-	humble	informed	1
+63	00:10:42	Continue:explain	Payoff:conclusion	-	humble	validated	1
+64	00:10:42	Continue:add	Connect:care or values	named person or brand	humble	validated	1
+65	00:11:12	Continue:add	Payoff:conclusion	direct "you"	excited	hopeful	2
+66	00:11:12	Escalate:sharper claim	CTA:soft CTA	-	confident	anxious or FOMO	2
+67	00:11:37	Pivot:to CTA	CTA:comment	participation; direct "you"	sincere	motivated	2
+68	00:12:05	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	sincere	curious	1
+69	00:12:05	Continue:explain	Claim:assertion	named person or brand	confident	curious	1
+70	00:12:05	Continue:add	Re-hook:tease ahead	tease of what's coming	sincere	wanting	1
+71	00:12:05	Continue:add	CTA:comment	participation; direct "you"	sincere	wanting	1
+72	00:12:32	Pivot:new topic	Connect:sign-off	-	matter-of-fact	informed	1
+73	00:12:32	Pivot:to CTA	CTA:comment	participation; direct "you"	sincere	motivated	1
+74	00:12:32	Continue:add	Connect:sign-off	-	sincere	informed	1
+75	00:12:32	Continue:add	Connect:sign-off	-	sincere	informed	1

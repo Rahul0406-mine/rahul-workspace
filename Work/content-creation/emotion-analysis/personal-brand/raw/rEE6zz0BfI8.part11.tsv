@@ -1,0 +1,260 @@
+2581	2:27:29	And for the call to action, I'm going to set it to learn more like this and click next.	Continue:add	Teach:step	-	calm teacher	informed	1	set it to learn more	-
+2582	2:27:36	Now it's going to create a bunch of AI variations of this.	Continue:add	Solution:how it works	-	matter-of-fact	informed	1	create a bunch of AI variations	-
+2583	2:27:37	Like this one actually looks pretty good.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	actually looks pretty good	-
+2584	2:27:40	So let's click on this one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	let's click on this one	-
+2585	2:27:41	This might work.	Judge:verdict	Aside:demo reaction	-	matter-of-fact	informed	1	This might work	-
+2586	2:27:41	If there are some of them that's good inside of here, we can try them.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	we can try them	-
+2587	2:27:44	I think this one is good.	Judge:verdict	Aside:demo reaction	-	matter-of-fact	informed	1	I think this one is good	-
+2588	2:27:46	This one looks kind of like 3D.	Judge:verdict	Aside:demo reaction	-	matter-of-fact	informed	1	kind of like 3D	-
+2589	2:27:48	I think this is the same.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	I think this is the same	-
+2590	2:27:48	This one might work as well.	Judge:verdict	Aside:demo reaction	-	matter-of-fact	informed	1	might work as well	-
+2591	2:27:49	And then we click next.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we click next	-
+2592	2:27:51	All of this we just keep off.	Continue:add	Teach:step	-	matter-of-fact	informed	1	we just keep off	-
+2593	2:27:53	I don't like to add music on either.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	I don't like to add music	-
+2594	2:27:55	So, I'm going to remove that as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	remove that as well	-
+2595	2:27:56	That click done.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	That click done	-
+2596	2:27:56	And there we have our first ad.	Answer:delivers a promise	Payoff:conclusion	-	confident	informed	1	there we have our first ad	-
+2597	2:27:58	Look at this preview right here.	Pivot:zoom in	Proof:demo	direct you	matter-of-fact	curious	1	Look at this preview	-
+2598	2:28:01	Here's the harsh truth.	Continue:add	Proof:demo	-	matter-of-fact	curious	2	Here's the harsh truth	Reading the ad's own primary text aloud.
+2599	2:28:01	If you don't learn AI, you will get left behind.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	you will get left behind	Reading the ad's own primary text aloud.
+2600	2:28:03	But the good news is that gets people to click this see more button, which increases ad performance because it increases clicks.	Continue:explain	Claim:assertion	-	confident	informed	2	increases ad performance	-
+2601	2:28:09	That's why I make a hook right here.	Continue:explain	Teach:tip	-	calm teacher	informed	1	That's why I make a hook	-
+2602	2:28:11	And then I always have something that says but like read more.	Continue:add	Teach:tip	-	calm teacher	informed	1	but like read more	-
+2603	2:28:14	Something that gets people to click.	Continue:explain	Teach:tip	-	calm teacher	informed	1	Something that gets people to click	-
+2604	2:28:14	So read the rest of the copy as well.	Continue:explain	Teach:tip	-	calm teacher	informed	1	read the rest of the copy	-
+2605	2:28:16	An important thing that we need to make sure is off as well.	Pivot:new topic	Teach:warning	-	calm teacher	informed	2	An important thing that we need	-
+2606	2:28:19	Turned off is this right here is essential.	Continue:explain	Teach:warning	-	calm teacher	informed	2	is essential	-
+2607	2:28:22	This one is fine to keep on.	Continue:add	Teach:step	-	matter-of-fact	informed	1	fine to keep on	-
+2608	2:28:25	Enhance CTA.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Enhance CTA	Names a Meta ads setting on screen.
+2609	2:28:25	That's fine as well.	Continue:add	Teach:step	-	matter-of-fact	informed	1	That's fine as well	-
+2610	2:28:27	Relevant comments also fine.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Relevant comments also fine	-
+2611	2:28:29	This we can keep on this setting right here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	we can keep on	-
+2612	2:28:31	Optimize website destination.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Optimize website destination	-
+2613	2:28:33	It's very important that you have that off, especially if you're using a platform like school.	Escalate:sharper claim	Teach:warning	direct you; named person or brand	urgent	informed	2	very important that you have that off	-
+2614	2:28:37	The reason for that is that then they might send traffic to other communities instead of your own if you don't turn that off.	Continue:explain	Stakes:cost of not acting	-	calm teacher	anxious or FOMO	2	send traffic to other communities	-
+2615	2:28:42	So, make sure that's turned off.	Callback:returns to an earlier point	Teach:warning	rule of three or repetition	calm teacher	informed	2	make sure that's turned off	-
+2616	2:28:43	We don't need to turn this on.	Continue:add	Teach:step	-	matter-of-fact	informed	1	We don't need to turn this on	-
+2617	2:28:45	There we go.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	There we go	-
+2618	2:28:45	There we have it.	Continue:add	Aside:demo reaction	rule of three or repetition	matter-of-fact	informed	1	There we have it	-
+2619	2:28:47	Now we have created the first ad.	Answer:delivers a promise	Payoff:conclusion	-	confident	informed	1	created the first ad	-
+2620	2:28:48	We can also click on right here to see how the others look.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	see how the others look	-
+2621	2:28:50	These look good as well, I think.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	These look good as well	-
+2622	2:28:52	And now we just need to add a bunch of ads.	Pivot:new topic	Teach:step	-	matter-of-fact	informed	1	add a bunch of ads	-
+2623	2:28:53	We don't want too many ads in here.	Continue:explain	Teach:tip	-	calm teacher	informed	1	We don't want too many ads	-
+2624	2:28:56	So I'm probably going to choose some of the reds, some of the ping, some of this, and some of this to try out different formats.	Continue:example-of	Teach:step	-	matter-of-fact	informed	1	try out different formats	-
+2625	2:29:02	And basically based on these, we have a couple of campaigns that we can run.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	a couple of campaigns that we can run	-
+2626	2:29:05	I don't like to have more than like I'll say 10 ads in one adset.	Continue:explain	Teach:tip	specific number	calm teacher	informed	1	more than like I'll say 10 ads	-
+2627	2:29:07	The reason for that is that we might get budget constrainted, which means that we don't we're not spending enough.	Continue:explain	Problem:obstacle	-	calm teacher	informed	1	budget constrainted	-
+2628	2:29:12	If we're spending like $30 a day, we're not spending enough in order to show all of these hats and actually find the winning ones.	Continue:example-of	Problem:obstacle	specific number	calm teacher	informed	1	spending like $30 a day	-
+2629	2:29:18	So, I'm going to take four and five from these images and then I'm going to show you a trick right after I've done that.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct you	confident	curious	2	show you a trick right after	-
+2630	2:29:22	The fastest way to create a new ad is click on these three dots and then click quickly duplicate.	Answer:delivers a promise	Teach:tip	superlative	calm teacher	informed	2	The fastest way to create a new ad	-
+2631	2:29:27	That basically just creates another exact copy of this ad you have right now.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	another exact copy of this ad	-
+2632	2:29:31	And now we can call it campaign one, add two.	Continue:add	Teach:step	-	matter-of-fact	informed	1	call it campaign one, add two	-
+2633	2:29:33	Because now we can just go down into the creative.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	go down into the creative	-
+2634	2:29:35	We can delete this image that we have uploaded.	Continue:add	Teach:step	-	matter-of-fact	informed	1	delete this image	-
+2635	2:29:38	And now we can add another image.	Continue:add	Teach:step	-	matter-of-fact	informed	1	add another image	-
+2636	2:29:39	Let's see which one I want to add.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Let's see which one I want	-
+2637	2:29:41	I probably want two of the reds.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	two of the reds	-
+2638	2:29:44	I'm going to upload this one as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	upload this one as well	-
+2639	2:29:46	And then I'm going to take some of the others as well that I think is going to perform the best.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	going to perform the best	-
+2640	2:29:48	So, we add this one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we add this one	-
+2641	2:29:50	We click next.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We click next	-
+2642	2:29:50	You can see it has the exact same settings as we had before.	Continue:explain	Proof:demo	direct you	matter-of-fact	informed	1	exact same settings	-
+2643	2:29:54	We click next.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	We click next	-
+2644	2:29:54	Now, it's creating some images.	Continue:add	Solution:how it works	-	matter-of-fact	informed	1	it's creating some images	-
+2645	2:29:56	Let's see if it comes up with anything good.	Continue:add	Aside:self-talk or meta	-	curious	curious	1	Let's see if it comes up with anything good	-
+2646	2:29:58	If it doesn't, then we just continue.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	then we just continue	-
+2647	2:29:59	Don't really like this.	Judge:criticize	Aside:demo reaction	-	matter-of-fact	informed	1	Don't really like this	-
+2648	2:30:01	I don't like this creepy smile house in the background like this.	Judge:criticize	Aside:demo reaction	-	amused	amused	2	creepy smile house	-
+2649	2:30:05	Might be okay.	Agree:concede	Aside:demo reaction	-	matter-of-fact	informed	1	Might be okay	-
+2650	2:30:05	But again, doesn't look too good.	Judge:criticize	Aside:demo reaction	-	matter-of-fact	informed	1	doesn't look too good	-
+2651	2:30:08	So, I'm just going to click next.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	just going to click next	-
+2652	2:30:09	We're going to turn off all of these visual touch shots, add music, all of this.	Continue:add	Teach:step	-	matter-of-fact	informed	1	turn off all of these	-
+2653	2:30:13	Turn that off.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	Turn that off	-
+2654	2:30:13	Add overlays, text improvements, turn it off.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	turn it off	-
+2655	2:30:17	Done.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	Done	-
+2656	2:30:17	And now we have the second app set up.	Answer:delivers a promise	Payoff:conclusion	-	confident	informed	1	second app set up	"app" is likely a caption error for "ad".
+2657	2:30:19	Just like that.	Continue:add	Aside:demo reaction	short punch line after a long one	confident	impressed	1	Just like that	-
+2658	2:30:19	I'm just going to make sure turned off promotions, turned on, branding, website highlight.	Pivot:zoom in	Teach:step	-	matter-of-fact	informed	1	make sure turned off promotions	-
+2659	2:30:24	Don't think we want this branding.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	Don't think we want this branding	-
+2660	2:30:26	Important that you go through all of these settings because Meta really likes turning on things that you don't need.	Escalate:sharper claim	Teach:warning	named person or brand	calm teacher	informed	2	Meta really likes turning on things	-
+2661	2:30:31	So, I'm just going to turn this off.	Continue:add	Teach:step	-	matter-of-fact	informed	1	turn this off	-
+2662	2:30:32	You want reveal details over time.	Continue:add	Teach:step	direct you	matter-of-fact	informed	1	reveal details over time	-
+2663	2:30:34	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+2664	2:30:34	So now I'm just going to duplicate all of these and basically just add a couple of images that I think will be performing well.	Pivot:new topic	Teach:step	-	matter-of-fact	informed	1	duplicate all of these	-
+2665	2:30:40	I'm going to add like four or five images because then we're going to have like four or five images.	Continue:explain	Teach:step	specific number	matter-of-fact	informed	1	four or five images	-
+2666	2:30:45	We're going to have like four or five videos as well in the same campaign.	Continue:add	Teach:step	specific number	matter-of-fact	informed	1	four or five videos	-
+2667	2:30:48	So we have a variety of ads.	Continue:explain	Teach:tip	-	calm teacher	informed	1	a variety of ads	-
+2668	2:30:50	That's very important.	Judge:verdict	Teach:tip	-	confident	informed	2	That's very important	-
+2669	2:30:50	And then we are soon ready to launch our ad.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	1	soon ready to launch our ad	-
+2670	2:30:52	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+2671	2:30:52	So let's do this too.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	let's do this too	-
+2672	2:30:54	Remove this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Remove this	-
+2673	2:30:54	Add image.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Add image	-
+2674	2:30:56	Let's see which one of these I like the most.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	which one of these I like the most	-
+2675	2:30:58	This one I kind of like this one.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	I kind of like this one	-
+2676	2:31:01	Going to use this one right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	use this one right here	-
+2677	2:31:03	Make sure the music is turned off.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Make sure the music is turned off	-
+2678	2:31:05	Turns it on always by default.	Continue:explain	Teach:warning	-	matter-of-fact	informed	1	Turns it on always by default	-
+2679	2:31:05	There we have it.	Continue:add	Aside:demo reaction	rule of three or repetition	matter-of-fact	informed	1	There we have it	-
+2680	2:31:07	And I'm just going to add a couple of more and then I'll be right back.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	I'll be right back	-
+2681	2:31:10	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+2682	2:31:10	So, basically what I've done now is that I've added six different ads and different colors, different messaging on them.	Callback:recap	Payoff:conclusion	specific number	matter-of-fact	informed	1	added six different ads	-
+2683	2:31:14	All static ads, so all like images.	Continue:explain	Payoff:conclusion	-	matter-of-fact	informed	1	All static ads	-
+2684	2:31:16	And they all have the exact same settings, all have the exact same text, all have the exact same headlines.	Continue:add	Payoff:conclusion	rule of three or repetition	matter-of-fact	informed	1	all have the exact same text	-
+2685	2:31:22	Something I forgot to mention as well is that you see this headline right here.	Pivot:digression	Teach:tip	direct you	calm teacher	curious	2	Something I forgot to mention	-
+2686	2:31:26	The way that meta ads work is that the real headline, even though it isn't called headline, it's called primary text.	Continue:explain	Contrast:reframe	named person or brand	calm teacher	surprised	2	the real headline	-
+2687	2:31:31	This one right here is actually the first thing people see.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	actually the first thing people see	-
+2688	2:31:34	It's this text up here.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	this text up here	-
+2689	2:31:34	So, you should focus more time on the actual headline that people read first rather than this right here.	Continue:explain	Teach:tip	direct you	calm teacher	informed	2	focus more time on the actual headline	-
+2690	2:31:40	This right here actually works more than a call to action rather than a headline.	Continue:add	Contrast:reframe	-	calm teacher	surprised	2	works more than a call to action	-
+2691	2:31:43	Just so you remember that.	Continue:add	Aside:self-talk or meta	direct you	calm teacher	informed	1	Just so you remember that	-
+2692	2:31:45	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+2693	2:31:45	Next up, we're going to do the exact same thing,	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	Next up	-
+2694	2:31:47	but we're going to do it with videos.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	do it with videos	-
+2695	2:31:48	And we're going to take our exact post that we've already used.	Continue:add	Setup:context	-	matter-of-fact	informed	1	our exact post that we've already used	-
+2696	2:31:52	You can just click quickly duplicate.	Continue:add	Teach:tip	direct you	matter-of-fact	informed	1	click quickly duplicate	-
+2697	2:31:53	And then I'm going to duplicate this one right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	duplicate this one	-
+2698	2:31:54	And then we are going to call it video instead.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	call it video instead	-
+2699	2:31:58	So, I'm going to call this add seven.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	call this add seven	-
+2700	2:32:00	And then I'm just going to write like a parenthesis bit right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	write like a parenthesis	-
+2701	2:32:01	And then we're going to go down.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we're going to go down	-
+2702	2:32:03	We're going to click delete right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	click delete	-
+2703	2:32:04	And then usually you could either add a video ad like this.	Continue:add	Setup:context	-	matter-of-fact	informed	1	add a video ad like this	-
+2704	2:32:08	But we're actually going to use an existing post.	Disagree:correct	Teach:step	-	calm teacher	curious	2	use an existing post	-
+2705	2:32:10	So I can scroll up until I find add setup.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	find add setup	-
+2706	2:32:12	And then I can click use existing post.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click use existing post	-
+2707	2:32:14	This will open up a new setting right here where we can find our Instagram post.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	find our Instagram post	-
+2708	2:32:19	You see this right here.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	You see this right here	-
+2709	2:32:21	And then we click change post.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	click change post	-
+2710	2:32:22	And that was the reason to why we save these reels with the links and the captions because we can use this to find them.	Callback:returns to an earlier point	Payoff:reveal	-	calm teacher	informed	2	the reason to why we save these reels	-
+2711	2:32:28	So, I think this ad right here could be interesting.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	could be interesting	-
+2712	2:32:30	So, I'm going to search for the caption.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	search for the caption	-
+2713	2:32:31	Going to make sure we are on Instagram, best industries.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	on Instagram, best industries	-
+2714	2:32:35	Then, we want to set the date.	Continue:add	Teach:step	-	matter-of-fact	informed	1	set the date	-
+2715	2:32:37	I'm just going to set it like January 2024.	Continue:example-of	Proof:demo	specific number	matter-of-fact	informed	1	January 2024	-
+2716	2:32:38	Go all the way over to today.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	all the way over to today	-
+2717	2:32:41	So, basically set the time frame to be very long right here like this.	Continue:explain	Teach:tip	-	calm teacher	informed	1	set the time frame to be very long	-
+2718	2:32:44	Click update.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Click update	-
+2719	2:32:44	And basically what we can do now is that when we go back to our winning reels, let's say I want this one.	Callback:returns to an earlier point	Teach:step	-	matter-of-fact	informed	1	go back to our winning reels	-
+2720	2:32:49	You see this ID that's in the URL?	Continue:add	Proof:demo	direct you	matter-of-fact	curious	1	You see this ID that's in the URL?	-
+2721	2:32:52	I can copy that and then I can paste it in and search for it.	Continue:explain	Teach:tip	-	calm teacher	informed	1	copy that and then I can paste	-
+2722	2:32:54	Hit enter.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Hit enter	-
+2723	2:32:54	And you can see this will find this reel right here that I think will perform well.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	will find this reel right here	-
+2724	2:32:57	So I can click on this, click continue.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	click continue	-
+2725	2:33:01	This will now add this video as the ad as an Instagram post.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	add this video as the ad	-
+2726	2:33:03	And the great thing about this is all the social proof.	Judge:praise	Solution:benefit	-	excited	wanting	2	the great thing about this is all the social proof	-
+2727	2:33:06	So all the likes and all the saves will show on the ad.	Continue:explain	Solution:benefit	-	confident	impressed	2	all the likes and all the saves	-
+2728	2:33:08	So it will look like an ad that has been showed to a bunch of people already.	Continue:explain	Solution:benefit	-	confident	wanting	2	showed to a bunch of people already	-
+2729	2:33:11	It will already have a bunch of likes and it's also going to have a bunch of comments which basically just pushes and increases the trust of the post.	Continue:add	Solution:benefit	-	confident	wanting	2	increases the trust of the post	-
+2730a	2:33:19	Everything else we're just going to keep the same.	Continue:add	Teach:step	-	matter-of-fact	informed	1	keep the same	Split: two sentences in one caption line.
+2730b	2:33:19	you know, we need to make sure like we need to double check that side links are turned off, especially if you're working on a platform.	Callback:returns to an earlier point	Teach:warning	direct you	calm teacher	informed	2	double check that side links are turned off	-
+2731	2:33:25	And this can take a little bit of time cuz it's processing the ad.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	it's processing the ad	-
+2732	2:33:29	So, in the meantime, I'm just going to duplicate this ad.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	in the meantime	-
+2733	2:33:32	Click quickly duplicate.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Click quickly duplicate	-
+2734	2:33:32	Then going to change this to vid 8 like this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	change this to vid 8	-
+2735	2:33:34	The other one was vid 7.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	The other one was vid 7	-
+2736	2:33:36	This is vid 8.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	This is vid 8	-
+2737	2:33:36	And then we can go back and we can change the post right here cuz we don't want the same post on this one.	Continue:add	Teach:step	-	matter-of-fact	informed	1	change the post right here	-
+2738	2:33:42	We want another post.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	We want another post	-
+2739	2:33:44	And then we can take another one from our ad.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	take another one	-
+2740	2:33:46	For example, this one right here might be good.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	might be good	-
+2741	2:33:48	This one right here might be good as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	might be good as well	-
+2742	2:33:51	And we pasted the link both to get the idea,	Callback:returns to an earlier point	Payoff:reveal	-	calm teacher	informed	1	pasted the link both to get the idea	-
+2743	2:33:53	but also to go back and actually find the videos that we think could perform well.	Continue:add	Payoff:reveal	-	calm teacher	informed	1	actually find the videos	-
+2744	2:33:56	This one, for example, I think could perform as well.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	could perform as well	-
+2745	2:33:58	So, I'm going to copy the ID.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	copy the ID	-
+2746	2:33:59	Bit of a headache to have to go back always and just like set very far into the future,	Pivot:digression	Problem:obstacle	-	frustrated	validated	1	Bit of a headache	-
+2747	2:34:03	but with the post ID, we can find the videos pretty easily.	Disagree:correct	Solution:benefit	-	confident	relieved	1	find the videos pretty easily	-
+2748	2:34:06	Now, we choose this one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we choose this one	-
+2749	2:34:08	We click continue.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We click continue	-
+2750	2:34:08	And now, that's going to be uploading as well, just like the other one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	going to be uploading as well	-
+2751	2:34:12	It's now going to be processing that as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	processing that as well	-
+2752	2:34:13	And we can just go back to our video 7 to see, okay, now this is uploaded correctly as well.	Callback:returns to an earlier point	Proof:demo	-	matter-of-fact	informed	1	go back to our video 7	-
+2753	2:34:17	So now I'm just going to go through and I'm going to find all the ads that I think could perform well in a bunch of different formats.	Pivot:zoom out	Teach:step	-	matter-of-fact	informed	1	find all the ads	-
+2754	2:34:24	Like now I have one tier list video.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	one tier list video	-
+2755	2:34:26	So I'm not going to add another tier list video.	Continue:explain	Teach:tip	-	matter-of-fact	informed	1	not going to add another tier list video	-
+2756	2:34:27	Instead I'm going to add maybe a tutorial video, maybe a resource video.	Continue:add	Teach:tip	rule of three or repetition	matter-of-fact	informed	1	maybe a tutorial video, maybe a resource video	-
+2757	2:34:30	I'm basically going to add different things, different formats because you want a a variety of different formats.	Continue:explain	Teach:tip	rule of three or repetition; direct you	calm teacher	informed	2	a variety of different formats	-
+2758	2:34:36	So I'm going to do that and then I'm going to be right back.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	I'm going to be right back	-
+2759	2:34:38	And there we have it.	Continue:add	Aside:demo reaction	rule of three or repetition	matter-of-fact	informed	1	And there we have it	-
+2760	2:34:38	Now we have 10 ads in total, six images, four videos.	Continue:explain	Payoff:conclusion	specific number	confident	impressed	2	10 ads in total, six images, four videos	-
+2761	2:34:42	All the videos are based on already high performing videos on our social medias.	Continue:explain	Payoff:conclusion	-	confident	informed	1	already high performing videos	-
+2762	2:34:46	So, we've taken our organic content and basically just turned it into ads.	Callback:recap	Payoff:lesson	-	confident	informed	2	turned it into ads	-
+2763	2:34:49	And the great thing is that it's going to show, it doesn't show in the preview,	Continue:add	Solution:benefit	-	excited	informed	1	the great thing is	Sentence continues on the next caption line after "but".
+2764	2:34:53	but it's going to show all of the likes as well.	Continue:explain	Solution:benefit	-	confident	wanting	2	show all of the likes as well	-
+2765	2:34:54	So, all of the social proof.	Callback:repeats a phrase	Solution:benefit	rule of three or repetition	confident	wanting	2	all of the social proof	-
+2766	2:34:57	And of course, you're running it from your profile as well.	Continue:add	Solution:benefit	direct you	confident	informed	1	running it from your profile	-
+2767	2:35:00	So, people are going to go to your profile, too.	Continue:explain	Solution:benefit	-	confident	informed	1	go to your profile	-
+2768	2:35:01	It's going to help you get followers and they're also just going to convert naturally like organic content usually does.	Continue:add	Solution:benefit	direct you	confident	wanting	2	help you get followers	-
+2769	2:35:06	Then click on the campaign and then we're going to click publish campaign.	Pivot:back to main topic	Teach:step	-	matter-of-fact	informed	1	click publish campaign	-
+2770	2:35:09	You can also go back and then just making sure we have the campaign marked.	Continue:add	Teach:step	-	matter-of-fact	informed	1	making sure we have the campaign marked	-
+2771	2:35:12	Click review and publish.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Click review and publish	-
+2772	2:35:12	Click publish.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Click publish	-
+2773	2:35:14	And sometimes there's going to be some errors.	Continue:add	Teach:warning	-	matter-of-fact	informed	1	there's going to be some errors	-
+2774	2:35:16	But let's see if we run into errors here.	Continue:add	Proof:demo	open loop	matter-of-fact	curious	1	let's see if we run into errors	-
+2775	2:35:17	Nope.	Answer:closes a question	Aside:demo reaction	short punch line after a long one	matter-of-fact	relieved	2	Nope	-
+2776	2:35:17	10 ads were published correctly.	Continue:explain	Payoff:reveal	specific number	confident	relieved	2	10 ads were published correctly	-
+2777	2:35:19	If you have a brand new ad account, then it's going to take some time before it starts spending.	Pivot:zoom out	Teach:warning	direct you	calm teacher	informed	1	brand new ad account	-
+2778	2:35:24	Basically, what the ads does is that it's basically going to start processing like this.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	start processing like this	-
+2779	2:35:28	So, basically, Meta reviews all of the videos before they show them as ads.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	Meta reviews all of the videos	-
+2780	2:35:31	And after everything has been reviewed and everything is ready, then the ads will start running.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	the ads will start running	-
+2781	2:35:34	So, I'm going to update you guys throughout the entire process.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	sincere	hopeful	2	update you guys throughout the entire process	-
+2782	2:35:37	You can see how this works and then also how we decide what ads are the winners and how we scale ads.	Continue:explain	Re-hook:outcome promise	tease of what's coming; direct you	confident	wanting	2	how we decide what ads are the winners	-
+2783	2:35:42	I'm going to show you absolutely everything.	Escalate:sharper claim	Re-hook:outcome promise	superlative	confident	wanting	2	absolutely everything	-
+2784	2:35:44	So, it's going to be extremely valuable.	Escalate:sharper claim	Re-hook:best part coming	superlative	excited	wanting	3	extremely valuable	-
+2785	2:35:45	I'm dropping all the source.	Continue:add	Re-hook:best part coming	-	excited	wanting	2	I'm dropping all the source	-
+2786	2:35:46	Let's get into it.	Continue:add	Re-hook:tease ahead	signature phrase or ritual	excited	motivated	2	Let's get into it	-
+2787	2:35:46	And there we go.	Continue:add	Aside:demo reaction	-	excited	curious	1	And there we go	-
+2788	2:35:48	All of our ads are now live.	Answer:delivers a promise	Payoff:reveal	-	excited	hopeful	2	All of our ads are now live	-
+2789	2:35:48	It still says $0 spend.	Continue:add	Problem:obstacle	specific number	matter-of-fact	curious	1	It still says $0 spend	-
+2790	2:35:50	And that's because MEA takes some time before they start spending, even when it says that it's active.	Continue:explain	Setup:context	named person or brand	calm teacher	informed	1	takes some time before they start spending	"MEA" is a caption error for Meta.
+2791	2:35:55	Sometimes it can even like take half a day, maybe even sometimes a full day before it actually starts spending.	Escalate:bigger number	Setup:context	-	calm teacher	informed	1	maybe even sometimes a full day	-
+2792	2:36:00	So, just wait, be patient, and it's going to start spending now.	Continue:explain	Teach:tip	-	empathetic	relieved	2	just wait, be patient	-
+2793	2:36:02	And what we're going to be able to see is that these impressions in a second, these impressions right here will start going up.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	1	these impressions right here will start going up	-
+2794	2:36:08	We're going to be able to see hopefully some link clicks and hopefully some purchases.	Continue:add	Re-hook:tease ahead	tease of what's coming	sincere	hopeful	2	hopefully some purchases	-
+2795	2:36:11	The most important thing about this are the numbers behind it.	Pivot:zoom out	Claim:assertion	superlative	confident	informed	2	The most important thing about this are the numbers	-
+2796	2:36:13	So after we've seen how much each cost per result is, we are going to run through the numbers so you actually understand what's going on and how we can calculate our return on investment etc.	Continue:explain	Re-hook:outcome promise	tease of what's coming; direct you	confident	curious	2	run through the numbers	-
+2797	2:36:22	But so far so good.	Judge:verdict	Claim:assertion	-	confident	hopeful	1	so far so good	-
+2798	2:36:24	All right, because this ad account already has some reputation.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	already has some reputation	-
+2799	2:36:26	You can see that actually already started spending.	Continue:add	Proof:demo	direct you	excited	surprised	2	actually already started spending	-
+2800	2:36:29	You can see on the reach right here it says 553.	Continue:explain	Proof:number	specific number; direct you	matter-of-fact	informed	1	it says 553	-
+2801a	2:36:33	And what we can see is if we go inside of the ad level right here where we can see all of our ads, it has already now started spending on these two ads right here.	Pivot:zoom in	Proof:demo	-	matter-of-fact	informed	1	started spending on these two ads	Split: caption line holds two sentences.
+2801b	2:36:33	add one and two and we are getting a decent cost per thousand impressions and we actually already have a couple of link clicks which is really good and our clickthrough rate is pretty high as well.	Continue:add	Proof:number	-	excited	impressed	2	clickthrough rate is pretty high	-
+2802	2:36:52	I'll say anything over 1.5% is a good clickthrough rate which we have.	Continue:explain	Teach:tip	specific number	calm teacher	impressed	2	anything over 1.5% is a good clickthrough rate	-
+2803	2:36:55	So already now this looks pretty promising just based on these ads right here.	Judge:verdict	Payoff:conclusion	-	excited	hopeful	2	looks pretty promising	-
+2804	2:37:01	What's worth knowing is that the result this is what our goal is right a website purchase this will always be a bit delayed.	Continue:add	Teach:warning	-	calm teacher	informed	1	will always be a bit delayed	-
+2805	2:37:07	It's not always instant.	Continue:explain	Teach:warning	-	calm teacher	informed	1	It's not always instant	-
+2806	2:37:07	So, we're going to have to wait until the end of the day to see the real cost per result.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	wait until the end of the day	-
+2807	2:37:13	But so far, so good.	Callback:repeats a phrase	Claim:assertion	rule of three or repetition	confident	hopeful	1	so far, so good	-
+2808	2:37:13	It has started spending.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	It has started spending	-
+2809	2:37:15	It's going to spend $30 today.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	spend $30 today	-
+2810	2:37:17	It has spent $2 so far.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	spent $2 so far	-
+2811	2:37:17	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool	-
+2812	2:37:19	Let's talk about the next campaign because this campaign is just broad, right?	Pivot:new topic	Setup:context	-	matter-of-fact	curious	1	Let's talk about the next campaign	-
+2813	2:37:22	It's straight cold.	Continue:explain	Setup:definition	short punch line after a long one	matter-of-fact	informed	1	It's straight cold	-
+2814	2:37:22	People that have never heard about it before.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	People that have never heard about it	-
+2815	2:37:24	I'm going to show you an insane campaign that we're also going to set up, which is going to have a bunch of different ads that's going to go out directly to our followers.	Continue:add	Re-hook:tease ahead	tease of what's coming; superlative	excited	curious	2	an insane campaign	-
+2816	2:37:31	Let's set that up as well.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Let's set that up as well	-
+2817	2:37:33	Let's create the second campaign which in my opinion is the lowest hanging fruit there is for every single content creator out there.	Escalate:sharper claim	Claim:assertion	superlative	confident	wanting	3	the lowest hanging fruit there is	-
+2818	2:37:39	They can run ads directly to their audience which will have good conversion.	Continue:explain	Solution:benefit	-	confident	wanting	2	which will have good conversion	-
+2819	2:37:42	The way we do that, the way we run ads to our followers is that you go inside of audiences inside of the ads manager.	Continue:explain	Teach:step	-	calm teacher	informed	1	go inside of audiences	-
+2820	2:37:49	Then you go on create audience.	Continue:add	Teach:step	-	calm teacher	informed	1	go on create audience	-
+2821	2:37:49	Then you go on create audience and you go on custom audience.	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	custom audience	-
+2822	2:37:53	And then you're going to choose your Instagram profile.	Continue:add	Teach:step	direct you; named person or brand	calm teacher	informed	1	choose your Instagram profile	-
+2823	2:37:55	So I'm going to choose this one right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	choose this one right here	-
+2824	2:37:56	And we're going to say people who engage with this professional account.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	people who engage with this professional account	-
+2825	2:38:00	We're going to choose the one that says people who started following this professional account.	Continue:add	Teach:step	-	matter-of-fact	informed	1	people who started following	-
+2826	2:38:04	You can also create a campaign and it's the exact same method that I'm showing you right here with everyone who engaged with your professional account.	Pivot:digression	Teach:tip	direct you	calm teacher	informed	1	everyone who engaged with your professional account	-
+2827	2:38:11	This can be commenting or liking a video.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	commenting or liking a video	-
+2828	2:38:13	But for now, we're just going to go with people who started following this professional account.	Pivot:back to main topic	Teach:step	-	matter-of-fact	informed	1	people who started following	-
+2829	2:38:16	For the audience, I'm just going to call it Albert followers like this.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	call it Albert followers	-
+2830	2:38:18	And then we can click create audience.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	click create audience	-
+2831	2:38:21	There we go.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	There we go	-
+2832	2:38:23	Your custom audience was created.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Your custom audience was created	Reads the on-screen confirmation.
+2833	2:38:23	For now, we don't need to do anything.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	we don't need to do anything	-
+2834	2:38:25	It's now going to say populating.	Continue:add	Solution:how it works	-	matter-of-fact	informed	1	populating	-
+2835	2:38:26	And then it's going to take the entire audience.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	take the entire audience	-
+2836	2:38:30	As you can see right now, it says estimated audience size below a th00and,	Continue:add	Proof:demo	specific number	matter-of-fact	curious	1	estimated audience size below	"th00and" is a caption error for thousand.
+2837	2:38:33	but we have 300k followers on the page.	Disagree:correct	Proof:number	specific number	confident	impressed	2	we have 300k followers	-
+2838	2:38:35	So, it's going to say around 300k right here when the audience is done populating.	Answer:closes a question	Payoff:reveal	specific number	confident	informed	1	around 300k	-

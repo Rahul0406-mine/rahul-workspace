@@ -1,0 +1,268 @@
+517	28:33	So, just like we did before with the carousels, we can go to the search and we can find something that we think, okay, that's interesting.	Callback:returns to an earlier point	Teach:step	direct you	calm teacher	informed	1	just like we did before with the carousels	-
+518	28:39	That's a good theme.	Judge:praise	Aside:self-talk or meta	-	matter-of-fact	informed	1	That's a good theme	-
+519	28:39	For example, this video right here could be interesting.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	this video right here could be interesting	-
+520	28:42	It has 3,000 likes and it looks like this.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	It has 3,000 likes	-
+521	28:44	Let's see if there's anything else.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Let's see if there's anything else	-
+522	28:45	This could be interesting as well.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	This could be interesting as well	-
+523	28:47	This theme is pretty cool, too.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	This theme is pretty cool, too	-
+524	28:48	This one is also all right.	Judge:verdict	Aside:demo reaction	-	matter-of-fact	informed	1	This one is also all right	-
+525	28:48	This one is actually really cool.	Escalate:sharper claim	Aside:demo reaction	-	excited	curious	1	actually really cool	-
+526	28:50	So, what I can do is that I can just take some screenshots from this video.	Continue:explain	Teach:step	-	calm teacher	informed	1	just take some screenshots from this video	-
+527	28:53	So, I'll take this right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I'll take this right here	-
+528	28:55	Paste that in.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Paste that in	-
+529	28:55	And then we can let it run a little more.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	let it run a little more	-
+530	28:57	This right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	This right here	-
+531	29:00	Paste that in like this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Paste that in like this	-
+532	29:00	For example, include clean animations that come in from the bottom.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	clean animations that come in from the bottom	Creator dictating the prompt to Claude.
+533	29:04	Be creative.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Be creative	Creator dictating the prompt to Claude.
+534	29:06	And now this is also extremely cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	this is also extremely cool	-
+535	29:08	Please also include two B-roll videos that you create via the Hixfield MCP where it matches.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	B-roll videos ... via the Hixfield MCP	Creator dictating the prompt to Claude.
+536	29:14	Well, and that is all we need to do.	Continue:add	Claim:assertion	-	confident	relieved	1	that is all we need to do	-
+537	29:16	I can hit enter now.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I can hit enter now	-
+538	29:16	And Claude is going to edit this reel.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	Claude is going to edit this reel	-
+539	29:19	The way this skill works is that the first thing Claude does is that it transcribes the entire video.	Pivot:zoom in	Solution:how it works	-	calm teacher	informed	1	The way this skill works	-
+540	29:25	So, it transcribes your face and it transcribes your screen share.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	transcribes your face ... your screen share	-
+541	29:29	Then, it aligns the two clips with each other.	Continue:add	Solution:how it works	-	calm teacher	informed	1	aligns the two clips with each other	-
+542	29:31	So, the screen and the face, they match.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	the screen and the face, they match	-
+543	29:34	It then takes it frame by frame in the video and zooms in on things when you're talking about them.	Continue:add	Solution:how it works	-	calm teacher	informed	1	zooms in on things when you're talking	-
+544	29:41	This is specifically good when you're showing a tutorial of something on a computer.	Continue:explain	Solution:benefit	direct you	calm teacher	informed	1	specifically good when you're showing a tutorial	-
+545	29:43	However, later in this course, I'll also show you if you're only doing talking head, so only your face, how you can edit those videos as well and make them really, really cool.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct you	confident	hopeful	2	later in this course, I'll also show you	-
+546a	29:50	After it's done that, it basically plans out, okay, this is the storyboard of the video.	Pivot:back to main topic	Solution:how it works	-	calm teacher	informed	1	this is the storyboard of the video	-
+546b	29:50	this is what we should show here.	Continue:example-of	Solution:how it works	-	calm teacher	informed	1	this is what we should show here	-
+547	29:55	This is what we should show here.	Continue:add	Solution:how it works	rule of three or repetition	calm teacher	informed	1	This is what we should show here	-
+548	29:56	And it basically makes all the decisions for us.	Continue:add	Solution:benefit	-	confident	relieved	2	makes all the decisions for us	-
+549	29:59	It then creates animations using something called remotion that allows cl to create videos.	Continue:add	Solution:how it works	named person or brand	calm teacher	informed	1	something called remotion	-
+550	30:03	Again, you don't need to understand all of this exactly how it works.	Continue:add	Viewer voice:permission	direct you	empathetic	relieved	2	you don't need to understand all of this	-
+551	30:06	But it's good to know what tools it uses so you can tell it if you're creating your own seal in the future how to do it.	Disagree:correct	Teach:tip	direct you	calm teacher	informed	1	it's good to know what tools it uses	-
+552	30:11	It then also creates B-roll using the Hixfield MCP and inserts that in the video as well to make it even more engaging.	Pivot:back to main topic	Solution:how it works	named person or brand	calm teacher	informed	1	creates B-roll using the Hixfield MCP	-
+553	30:17	And at the end, it stitches everything together.	Continue:add	Solution:how it works	-	calm teacher	informed	1	it stitches everything together	-
+554	30:19	It renders the video and gives us a finished edited video.	Continue:add	Solution:how it works	-	matter-of-fact	informed	1	gives us a finished edited video	-
+555	30:22	However, usually we want to give it some kind of feedback, something that we should improve.	Disagree:correct	Teach:warning	-	calm teacher	informed	1	usually we want to give it some kind of feedback	-
+556	30:26	You always should expect a bit of back and forth exactly like you would usually have with your editor.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	exactly like you would usually have with your editor	-
+557	30:31	Because it's doing all of these steps, it takes a little longer than the carousel.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	it takes a little longer than the carousel	-
+558	30:35	This can sometimes take like 15 to 20 to even maybe 25, 30 minutes.	Escalate:bigger number	Problem:obstacle	specific number	matter-of-fact	informed	1	15 to 20 to even maybe 25, 30 minutes	-
+559	30:39	So, what I recommend that you do is that you start this skill, you do something else, you do some work while it's just running on the second monitor, running in the background of your computer.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	start this skill, you do something else	-
+560	30:46	It's very important specifically for this skill that it's running locally inside of Cloud Code.	Continue:add	Teach:warning	named person or brand	calm teacher	informed	2	very important ... running locally inside of Cloud Code	-
+561	30:50	Cool.	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1	Cool	-
+562	30:50	Let's see the result that it creates.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	Let's see the result that it creates	-
+563	30:52	I think you'll be surprised for how good it is.	Escalate:sharper claim	Re-hook:best part coming	direct you; tease of what's coming	confident	curious	2	you'll be surprised for how good it is	-
+564	30:53	While that is running, the great thing about this is that you can run as many video sessions as you want at the same time.	Pivot:zoom out	Solution:benefit	direct you	confident	hopeful	2	as many video sessions as you want at the same time	-
+565	31:01	So, let me show you something absolutely insane that we can also do with these skills.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; superlative	excited	curious	2	something absolutely insane	-
+566	31:04	Right here, I have a video with no screen share.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	a video with no screen share	-
+567	31:06	So, there's nothing in the video where I'm actually showing something on a screen.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	nothing in the video where I'm actually showing something	-
+568	31:09	I'm explaining something about how to write down a list.	Continue:add	Setup:context	-	matter-of-fact	informed	1	how to write down a list	-
+569	31:12	So, what I'll do is that I'll drag this video in.	Continue:add	Teach:step	-	calm teacher	informed	1	I'll drag this video in	-
+570	31:14	I still have my audio on the screen share.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	I still have my audio on the screen share	-
+571a	31:17	So, I'll just drag that in there, the audio only.	Continue:add	Teach:step	-	calm teacher	informed	1	drag that in there, the audio only	-
+571b	31:17	but it should not show this screen share.	Continue:explain	Teach:warning	-	calm teacher	informed	1	it should not show this screen share	-
+572	31:20	Now we can use the one that's called Albert real Y like this one and we can say I want you to edit this reel where you take the video from my face from one of the files and then you take the audio from the other file and you align them.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	take the audio from the other file and you align them	Creator dictating the prompt to Claude.
+573	31:34	And now again I can go in and I can take any theme or anything that I see inside of Instagram.	Continue:add	Teach:tip	named person or brand	calm teacher	informed	1	any theme or anything that I see inside of Instagram	-
+574	31:40	Another good place that you can do this is things like Pinterest or anywhere really.	Continue:add	Teach:tip	named person or brand	calm teacher	informed	1	Pinterest or anywhere really	-
+575	31:43	But for example, this editor here right here looks pretty good.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	this editor here right here looks pretty good	-
+576	31:46	So I can take a couple of images like this theme.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	take a couple of images like this theme	-
+577	31:48	Paste that in.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Paste that in	-
+578	31:48	So I can say I want you to do it in the theme of the pictures that I'm showing you.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	do it in the theme of the pictures	Creator dictating the prompt to Claude.
+579	31:52	Paste that in.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Paste that in	-
+580	31:54	And then let me restart this video so we can get the start as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	restart this video so we can get the start	-
+581	31:57	Cuz this is pretty cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	this is pretty cool	-
+582	31:57	This one I think we already inserted, right?	Pivot:digression	Aside:self-talk or meta	-	matter-of-fact	informed	1	I think we already inserted, right?	-
+583	32:00	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yeah	-
+584	32:01	Like this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Like this	-
+585	32:01	And then I'm going to say the theme that I give you in the pictures, the animations that you do, please make them in that theme.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	please make them in that theme	Creator dictating the prompt to Claude.
+586	32:07	That font, that color scheme, etc.	Continue:explain	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	That font, that color scheme, etc.	Creator dictating the prompt to Claude.
+587	32:09	And the animation shouldn't look like slop.	Continue:add	Proof:demo	-	matter-of-fact	amused	1	shouldn't look like slop	Creator dictating the prompt to Claude.
+588	32:11	And now we can start that with a new clip.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	start that with a new clip	-
+589	32:13	So another video.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	So another video	-
+590	32:15	They're working on two separate videos and they can run at the same time.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	they can run at the same time	-
+591	32:18	So now you can see if we look right here, we have these two reels running at the same time.	Continue:add	Proof:demo	-	matter-of-fact	impressed	1	two reels running at the same time	-
+592	32:22	Real one and reel two.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Real one and reel two	-
+593	32:23	And again, you can do whatever you want in the meantime.	Callback:repeats a phrase	Solution:benefit	direct you	calm teacher	relieved	1	you can do whatever you want in the meantime	-
+594	32:25	Just have this running on the side.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	Just have this running on the side	-
+595	32:26	I hope you start to see the power of having these clawed content creation skill.	Pivot:zoom out	Claim:assertion	direct you	confident	hopeful	2	I hope you start to see the power	-
+596	32:30	And if you don't so far, just wait till you see the result of these reels and you will be mind blown because content used to be a thing where you have to spend hours and hours and hours every single day on recording and in editing or you would need to hire like a $2,000 editor.	Escalate:raise stakes	Contrast:old way vs new way	tease of what's coming; specific number	excited	curious	3	you will be mind blown ... a $2,000 editor	Line also holds a Re-hook (best part coming: wait till you see the result); tagged by the old-way contrast that ends it.
+597	32:42	Now all you do is that you just record a video that takes you 20 minutes max.	Continue:add	Contrast:old way vs new way	specific number; direct you	confident	hopeful	2	record a video that takes you 20 minutes max	-
+598	32:47	Give it to Claude Skills and you have a carousel and a video ready every single day.	Continue:add	Solution:benefit	named person or brand	confident	wanting	2	a carousel and a video ready every single day	-
+599	32:51	So it really isn't hard anymore to post every single day.	Judge:verdict	Payoff:conclusion	-	confident	hopeful	2	it really isn't hard anymore to post every single day	-
+600	32:52	And if you don't believe me now, then wait until you see the result of these skills.	Callback:repeats a phrase	Re-hook:best part coming	tease of what's coming; direct you	confident	curious	2	wait until you see the result of these skills	-
+601	32:55	That took a little bit of time around like 45 minutes to an hour.	Pivot:back to main topic	Problem:obstacle	specific number	matter-of-fact	informed	1	around like 45 minutes to an hour	-
+602	32:59	So again, start this and then do work while you wait.	Callback:repeats a phrase	Teach:tip	direct you	calm teacher	informed	1	start this and then do work while you wait	-
+603	33:01	But then we end up with this.	Answer:delivers a promise	Payoff:reveal	delayed reveal	excited	curious	2	then we end up with this	-
+604	33:03	I hate to say it,	Continue:example-of	Proof:demo	-	confident	curious	2	I hate to say it	Playback of the edited reel (creator's own short).
+605	33:06	but AI is making you dump, broke, and unproductive.	Reverse:twist	Proof:demo	rule of three or repetition	defiant	called out	2	dump, broke, and unproductive	Playback of the edited reel (creator's own short).
+606	33:08	That is at least how most people are using it.	Continue:explain	Proof:demo	-	confident	validated	1	how most people are using it	Playback of the edited reel.
+607	33:10	Instead, take a piece of paper and write down all of the things that you do on a day-to-day all the way down to the five minutes that you spend checking email.	Disagree:correct	Proof:demo	direct you	calm teacher	informed	1	Instead, take a piece of paper	Playback of the edited reel.
+608	33:19	Now, create one ranking for how much time you spend on it every week and run and one ranking for how much money that actually makes you.	Continue:add	Proof:demo	direct you	calm teacher	informed	1	one ranking for how much money that actually makes you	Playback of the edited reel.
+609	33:27	Now, give this list to Claw together with this exact prompt and it will give you your hourly rate for each task and based on that plot will tell you exactly what you need to automate first.	Continue:add	Proof:demo	named person or brand	confident	informed	1	tell you exactly what you need to automate first	Playback of the edited reel.
+610	33:38	And what are you going to see?	Continue:add	Proof:demo	unanswered question	confident	curious	1	And what are you going to see?	Playback of the edited reel.
+611	33:40	Building a new AI slop website will not be on that list.	Answer:answers own question	Proof:demo	-	confident	amused	1	will not be on that list	Playback of the edited reel.
+612	33:42	And just because you see and just because you see in some Instagram re that AI can do something doesn't mean that you should do it.	Continue:add	Proof:demo	named person or brand	confident	called out	1	doesn't mean that you should do it	Playback of the edited reel.
+613	33:49	If you want the prompt, come and slob and I'll send it to you.	Pivot:to CTA	Proof:demo	-	matter-of-fact	wanting	1	come and slob and I'll send it to you	Playback of the edited reel; the reel's own comment-keyword CTA.
+614	33:52	That is pretty good.	Judge:praise	Aside:demo reaction	-	confident	impressed	1	That is pretty good	-
+615	33:54	I really like the animations.	Judge:praise	Aside:demo reaction	-	confident	impressed	1	I really like the animations	-
+616	33:56	There are some things that we need to tune, however.	Disagree:correct	Problem:mistake	-	matter-of-fact	informed	1	some things that we need to tune, however	-
+617	33:57	For example, the captions are all the way down here and won't be visible in the real.	Continue:example-of	Problem:mistake	-	matter-of-fact	informed	1	won't be visible in the real	-
+618	34:00	So, I'll go back and I'm going to say, well done.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I'm going to say, well done	Creator dictating feedback to Claude.
+619	34:02	We need to move the captions up.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We need to move the captions up	Creator dictating feedback to Claude.
+620	34:05	Ideally, maybe we can move them up to the Yaxis of where my mouth is and then to the left.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	the Yaxis of where my mouth is	Creator dictating feedback to Claude.
+621	34:12	There's some empty empty space right there.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	some empty empty space right there	Creator dictating feedback to Claude.
+622	34:14	Can you please uh move the captions up there?	Continue:add	Proof:demo	-	matter-of-fact	informed	1	move the captions up there?	Creator dictating feedback to Claude.
+623	34:15	And again, we can give it a lot of instructions in one prompt.	Pivot:zoom out	Teach:tip	direct you	calm teacher	informed	1	a lot of instructions in one prompt	-
+624	34:18	So, for example, what I'm saying is that we move the captions up here next to my mouth.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	move the captions up here next to my mouth	-
+625	34:22	Maybe I think that can look pretty cool.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	I think that can look pretty cool	-
+626	34:23	This is nice.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	This is nice	-
+627	34:23	Write down all of the things that you do on a dayto-day all the way down to the 5 minutes that you spend checking emails.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	all the way down to the 5 minutes	Playback of the edited reel.
+628	34:32	And then when I say all the way down to the five minutes I spend checking emails, I think we should have some B-roll there to make it even more engaging.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	some B-roll there to make it even more engaging	-
+629	34:38	So I'm going to say when I say all the way down to the five minutes that I check spending emails, add some B-roll using the Hicksfield MCP, that basically makes me look stressed checking emails.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	makes me look stressed checking emails	Creator dictating feedback to Claude.
+630	34:47	Can you do that, Van Go?	Continue:add	Proof:demo	-	amused	amused	1	Can you do that, Van Go?	Creator addressing Claude by a nickname in the dictated prompt.
+631	34:48	And what else do we want to fix?	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1	what else do we want to fix?	-
+632	34:48	Now create one ranking for how much time you spend on it every week and one and one ranking for how much money that actually makes you.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	one ranking for how much time you spend	Playback of the edited reel.
+633	34:57	Now give this actually makes you.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Now give this actually makes you	Playback of the reel while scrubbing.
+634	35:00	Now give how much money that actually makes you.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	how much money that actually makes you	Playback of the reel while scrubbing.
+635	35:02	Now money that actually makes you now give this list of claws every week and run and one ranking for and then when I say in one rank and one ranking I'm going to say also around 21 seconds into the video I say and one rank and then one ranking.	Continue:add	Proof:demo	-	matter-of-fact	confused	1	I say and one rank and then one ranking	Garbled mix of reel playback and creator dictating feedback.
+636	35:17	So I like kind of like say it twice.	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1	I like kind of like say it twice	-
+637	35:19	These uh remove the first one so it's more clear.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	remove the first one so it's more clear	Creator dictating feedback to Claude.
+638	35:23	One rank and then one ranking.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	One rank and then one ranking	Playback of the reel.
+639	35:23	The dictation got that.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	The dictation got that	-
+640	35:25	That's nice.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	That's nice	-
+641	35:25	How much money that actually makes you.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	How much money that actually makes you	Playback of the edited reel.
+642a	35:26	Now give this list to claw together with this exact prompt and it will give you your hourly rate for each task and based on that clause will tell you exactly what you need to automate first and what are your cool	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	exactly what you need to automate first	Playback of the edited reel.
+642b	35:26	and this automate first I don't like either.	Judge:criticize	Problem:mistake	-	matter-of-fact	informed	1	this automate first I don't like either	-
+643	35:41	So I'm going to say and when you write automate first instead of that big label that you put on do a line through emails and then the $12 like a green line like checking off the item do that instead.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	do a line through emails and then the $12	Creator dictating feedback to Claude.
+644	35:52	And what are you going to see?	Continue:add	Proof:demo	-	matter-of-fact	informed	1	And what are you going to see?	Playback of the edited reel.
+645	35:54	Building a new AI slop website.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Building a new AI slop website	Playback of the edited reel.
+646a	35:56	AI slop website will not be	Continue:add	Proof:demo	-	matter-of-fact	informed	1	AI slop website will not be	Playback of the edited reel.
+646b	35:56	we're going to add more B-roll.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we're going to add more B-roll	-
+647	35:59	When I say what are you going to see when I say what are you going to see?	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	when I say what are you going to see?	Creator dictating feedback to Claude.
+648	36:03	Then add B-roll there as well of some of me being surprised.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	B-roll there as well of some of me being surprised	Creator dictating feedback to Claude.
+649	36:07	You can see we can give it feedback.	Pivot:zoom out	Claim:assertion	direct you	confident	informed	1	we can give it feedback	-
+650	36:08	We can go back and forth with Claude and Claude can actually make quite good edits in our videos.	Escalate:sharper claim	Claim:assertion	named person or brand	confident	impressed	2	Claude can actually make quite good edits	-
+651	36:11	Building a new AI slop website will not be on that list.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	will not be on that list	Playback of the edited reel.
+652	36:16	And just because you see not be on that list.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	not be on that list	Playback of the reel while scrubbing.
+653	36:19	I think also we want to remove this list.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we want to remove this list	Creator dictating feedback to Claude.
+654	36:22	There is also some spacing after when I say not on the list.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	some spacing after	Creator dictating feedback to Claude.
+655	36:26	Remove that silence and let's see.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Remove that silence	Creator dictating feedback to Claude.
+656	36:30	And just because you see just because you see in some Instagram re that AI can do something doesn't mean that you should do it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	doesn't mean that you should do it	Playback of the edited reel.
+657	36:36	If you want the prompt come in slop and I'll send it to you.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	come in slop and I'll send it to you	Playback of the edited reel.
+658	36:37	I think that was all.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	I think that was all	-
+659	36:39	So let's try and run this right now and hit enter.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	run this right now and hit enter	-
+660	36:41	And that's basically going to edit this video.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	basically going to edit this video	-
+661	36:44	It's going to make cuts for us.	Continue:add	Solution:how it works	-	matter-of-fact	informed	1	make cuts for us	-
+662	36:45	So, it's very similar to having an actual editor where you give it feedback and go back and forth.	Continue:explain	Proof:analogy	-	matter-of-fact	informed	1	very similar to having an actual editor	-
+663	36:50	It's the exact same just with claw.	Escalate:sharper claim	Proof:analogy	named person or brand	confident	impressed	2	the exact same just with claw	-
+664	36:52	And again, what I would recommend that you do is that throughout your day, you just have this running on the side.	Callback:repeats a phrase	Teach:tip	direct you	calm teacher	informed	1	just have this running on the side	-
+665	36:56	So, now I do something else because this can also take maybe like 10 15 minutes to do, which for an AI is pretty bad.	Continue:explain	Problem:obstacle	specific number	sincere	informed	1	which for an AI is pretty bad	-
+666	37:02	But for compared to having a human actually editing, then this will take like multiple hours probably if they're doing something else.	Disagree:rebut	Contrast:old way vs new way	-	confident	informed	2	compared to having a human actually editing	-
+667	37:07	But do something in the meantime.	Callback:repeats a phrase	Teach:tip	direct you	calm teacher	informed	1	do something in the meantime	-
+668	37:09	We also had the other video.	Pivot:back to main topic	Setup:context	-	matter-of-fact	informed	1	We also had the other video	-
+669	37:10	Let's take a look at that too.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	1	Let's take a look at that too	-
+670	37:12	Here the captions are in a bit better spot.	Judge:verdict	Aside:demo reaction	-	matter-of-fact	informed	1	captions are in a bit better spot	-
+671	37:13	If you hate saving money, don't watch this because this one GitHub repo cut your cost with 95%.	Continue:example-of	Proof:demo	specific number	confident	curious	2	If you hate saving money, don't watch this	Playback of the second edited reel (creator's own short).
+672	37:17	It's called Omni Rob and it has 45,000 stars on GitHub.	Continue:add	Proof:demo	named person or brand; specific number	confident	impressed	1	45,000 stars on GitHub	Playback of the second edited reel.
+673	37:24	When you use tools like Claw Code or Cursor, every request goes directly to the company and you're paying full price for every single token.	Continue:add	Proof:demo	named person or brand	confident	informed	1	paying full price for every single token	Playback of the second edited reel.
+674	37:31	Omni Route fixes that.	Answer:delivers a promise	Proof:demo	short punch line after a long one	confident	relieved	2	Omni Route fixes that	Playback of the second edited reel.
+675	37:33	Instead of paying full price, it checks 290 AI providers every single time.	Continue:explain	Proof:demo	specific number	confident	informed	1	checks 290 AI providers every single time	Playback of the second edited reel.
+676	37:38	And it's it's completely free to use, open source, and it runs on your computer.	Continue:add	Proof:demo	rule of three or repetition	confident	wanting	1	completely free to use, open source	Playback of the second edited reel.
+677	37:42	It even takes your prom, compresses them, so they use less tokens.	Escalate:sharper claim	Proof:demo	-	confident	impressed	1	It even takes your prom, compresses them	Playback of the second edited reel.
+678	37:46	And then the setup takes like 2 minutes.	Continue:add	Proof:demo	specific number	confident	relieved	1	the setup takes like 2 minutes	Playback of the second edited reel.
+679	37:49	So unless you hate money, you need to set this up.	Callback:returns to the hook	Proof:demo	-	confident	called out	2	unless you hate money, you need to set this up	Playback of the second edited reel.
+680a	37:51	If you want the link, just comment Ralph and I'll send it to you completely for	Pivot:to CTA	Proof:demo	-	matter-of-fact	wanting	1	just comment Ralph and I'll send it to you	Playback of the second reel; the reel's own comment-keyword CTA.
+680b	37:51	Okay, so there's a bit more things that I want to fix that like the other video way better.	Judge:criticize	Problem:mistake	-	matter-of-fact	informed	1	a bit more things that I want to fix	-
+681	37:59	So what we're going to do is that we're going to do the exact same thing.	Callback:returns to an earlier point	Teach:step	-	calm teacher	informed	1	do the exact same thing	-
+682	38:01	I'm going to go through and I'm going to give it feedback.	Continue:explain	Teach:step	-	calm teacher	informed	1	I'm going to give it feedback	-
+683	38:03	If you hate saving money, for example, in the first one, if you hate saving money, I want a Hickfield B-roll clip.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	I want a Hickfield B-roll clip	Creator dictating feedback to Claude, mixed with playback.
+684	38:08	When I say you hate saving money in the hook, please insert a funny Hickfield B-roll clip of me burning money or something.	Continue:add	Proof:demo	named person or brand	amused	amused	1	me burning money or something	Creator dictating feedback to Claude.
+685	38:14	Maybe not burning money,	Disagree:correct	Proof:demo	-	amused	amused	1	Maybe not burning money	Creator dictating feedback to Claude.
+686	38:17	but throwing money off of a skyscraper.	Continue:explain	Proof:demo	-	amused	amused	1	throwing money off of a skyscraper	Creator dictating feedback to Claude.
+687	38:18	What you'll be able to see is that AI can edit pretty well,	Pivot:zoom out	Claim:assertion	-	confident	informed	1	AI can edit pretty well	-
+688	38:20	but when it comes to taste, that's where you as a human still needs to be involved.	Reverse:twist	Claim:assertion	direct you	sincere	validated	2	when it comes to taste ... you as a human	-
+689	38:26	One Git, Watch this, because this one GitHub repo cut your cost with 95%.	Pivot:back to main topic	Proof:demo	specific number	matter-of-fact	informed	1	cut your cost with 95%	Playback of the second edited reel.
+690	38:29	It's called Omni Ralph and it has 40.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	It's called Omni Ralph and it has 40	Playback of the reel while scrubbing.
+691	38:32	It's called Omni Ralph and it has 45,000 stars on GitHub.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	45,000 stars on GitHub	Playback of the second edited reel.
+692	38:38	When you use tools like and then this cursor icon right here, we need to fix it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	this cursor icon right here, we need to fix it	Playback then creator's comment.
+693	38:42	The cursor icon that you have shown is like an actual cursor.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	is like an actual cursor	Creator dictating feedback to Claude.
+694	38:44	You should find the actual cursor logo online.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	find the actual cursor logo online	Creator dictating feedback to Claude.
+695	38:48	Please find that code or cursor.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Please find that code or cursor	Creator dictating feedback to Claude.
+696	38:51	Every request goes directly to the company and you're paying full price for every single token.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	paying full price for every single token	Playback of the second edited reel.
+697	38:55	Omni Route fixes that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Omni Route fixes that	Playback of the second edited reel.
+698	38:57	Instead of paying full price, it checks 200 every single token.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it checks 200 every single token	Playback of the reel while scrubbing.
+699	38:59	Omni route fixes that.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Omni route fixes that	Playback of the reel while scrubbing.
+700	39:01	Instead of paying full price, it checks 290.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	it checks 290	Playback of the reel while scrubbing.
+701	39:03	This 290 is a bit delayed.	Judge:criticize	Problem:mistake	-	matter-of-fact	informed	1	This 290 is a bit delayed	-
+702	39:07	The 290 screen is a bit delayed.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	The 290 screen is a bit delayed	Creator dictating feedback to Claude.
+703	39:10	So, please fix that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	please fix that	Creator dictating feedback to Claude.
+704	39:10	I provide us every single time.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I provide us every single time	Playback of the reel (garbled caption).
+705a	39:12	And it's it's completely	Continue:add	Proof:demo	-	matter-of-fact	informed	1	And it's it's completely	Playback of the second edited reel.
+705b	39:12	and then I say I repeat myself.	Judge:criticize	Problem:mistake	-	matter-of-fact	informed	1	I repeat myself	-
+706	39:16	When I say it's completely free, I actually repeat myself.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	I actually repeat myself	Creator dictating feedback to Claude.
+707	39:18	So, please fix that.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	please fix that	Creator dictating feedback to Claude.
+708a	39:20	If you want the	Continue:add	Proof:demo	-	matter-of-fact	informed	1	If you want the	Playback of the second edited reel.
+708b	39:20	We're going to remove that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We're going to remove that	-
+709	39:22	Cut out the part where I say so unless you hate money, you need to set this up.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	Cut out the part	Creator dictating feedback to Claude.
+710	39:26	Just cut that part up.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Just cut that part up	Creator dictating feedback to Claude.
+711	39:27	And at the end with the CCA they need to comment route not comment omni route.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	comment route not comment omni route	Creator dictating feedback to Claude (CCA = CTA).
+712	39:30	So please fix that too.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	please fix that too	Creator dictating feedback to Claude.
+713a	39:33	Link just comment route and I'll send it to you completely for	Continue:add	Proof:demo	-	matter-of-fact	informed	1	just comment route and I'll send it to you	Playback of the second edited reel.
+713b	39:33	and then all the way at the end you cut off me saying and I'll send it for free.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	you cut off me saying and I'll send it for free	Creator dictating feedback to Claude.
+714	39:41	So just like yeah extend that a tiny bit.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	extend that a tiny bit	Creator dictating feedback to Claude.
+715	39:44	Hit enter on that as well and that will be a good video too.	Continue:add	Proof:demo	-	confident	informed	1	that will be a good video too	-
+716	39:45	But we had to give a bit more feedback here in order to get it real nice and smooth.	Agree:concede	Problem:obstacle	-	sincere	informed	1	we had to give a bit more feedback here	-
+717	39:50	But how insane is it that Claude can edit videos like this?	Judge:praise	Claim:assertion	named person or brand	awed	impressed	2	how insane is it that Claude can edit videos	-
+718	39:52	I'm not even sitting inside of a Capcot or a video editor right now.	Continue:explain	Claim:assertion	named person or brand	awed	impressed	2	I'm not even sitting inside of a Capcot	-
+719	39:56	Claude is doing absolutely everything.	Escalate:sharper claim	Claim:assertion	superlative	awed	impressed	2	Claude is doing absolutely everything	-
+720	39:57	This is absolutely nuts.	Judge:praise	Aside:demo reaction	superlative	awed	impressed	2	This is absolutely nuts	-
+721	39:59	So now both skills are running.	Pivot:back to main topic	Setup:context	-	matter-of-fact	informed	1	now both skills are running	-
+722	40:02	They're probably going to be running for like 10 to 15 minutes.	Continue:add	Problem:obstacle	specific number	matter-of-fact	informed	1	running for like 10 to 15 minutes	-
+723	40:03	It takes some time because it needs to rerender the entire video again before it can show it to us.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	it needs to rerender the entire video again	-
+724	40:07	But in the meantime, we can just do something else, which is what I'll do as well.	Callback:repeats a phrase	Teach:tip	direct you	calm teacher	informed	1	we can just do something else	-
+725	40:11	I think that took around 10 minutes.	Pivot:back to main topic	Setup:context	specific number	matter-of-fact	informed	1	that took around 10 minutes	-
+726	40:12	Let's take a look again.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	1	Let's take a look again	-
+727	40:14	I hate to say it,	Continue:example-of	Proof:demo	-	confident	curious	1	I hate to say it	Playback of the re-edited first reel.
+728	40:14	but AI is making you dump broke and unproductive.	Reverse:twist	Proof:demo	rule of three or repetition	defiant	called out	2	dump broke and unproductive	Playback of the re-edited first reel.
+729a	40:18	That is	Continue:add	Proof:demo	-	matter-of-fact	informed	1	That is	Playback of the re-edited first reel.
+729b	40:18	I think we still need like a more engaging hook.	Judge:criticize	Problem:mistake	-	matter-of-fact	informed	1	we still need like a more engaging hook	-
+730	40:20	So I'm going to say that again.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I'm going to say that again	-
+731	40:22	You want to think about when you make videos like this that all the engagement needs to be right in the start.	Pivot:zoom out	Teach:tip	direct you	calm teacher	informed	2	all the engagement needs to be right in the start	-
+732	40:27	So potentially adding some B-roll in the start as well could be really good.	Continue:add	Teach:tip	-	calm teacher	informed	1	adding some B-roll in the start as well	-
+733	40:30	So I'm going to say I want to make the hook even more engaging.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	make the hook even more engaging	Creator dictating feedback to Claude.
+734	40:34	So please right at the start when I say that it's dumb, broke, and unproductive.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	dumb, broke, and unproductive	Creator dictating feedback to Claude.
+735	40:38	Show B-roll of me that fits that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Show B-roll of me that fits that	Creator dictating feedback to Claude.
+736	40:41	And the Hixville MCP is so good that it can just like just from that instruction it will fix it.	Judge:praise	Solution:benefit	named person or brand	confident	impressed	2	the Hixville MCP is so good	-
+737	40:44	Okay, so we fixed that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	so we fixed that	-
+738	40:45	Let's see the captions.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Let's see the captions	-
+739	40:47	Hate to say it,	Continue:example-of	Proof:demo	-	confident	informed	1	Hate to say it	Playback of the re-edited first reel.
+740	40:47	but AI is making you dump, broke, and unproductive.	Continue:add	Proof:demo	rule of three or repetition	confident	informed	1	dump, broke, and unproductive	Playback of the re-edited first reel.
+741	40:50	I don't think the captions are that good here either.	Judge:criticize	Problem:mistake	-	matter-of-fact	informed	1	I don't think the captions are that good	-
+742	40:52	Id rather have them maybe like right here over my head.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	right here over my head	-
+743	40:55	So I'm going to say also I want you to add the captions right over my head instead.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	add the captions right over my head	Creator dictating feedback to Claude.
+744	40:59	It's okay that it overlaps a bit with the animation.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	okay that it overlaps a bit	Creator dictating feedback to Claude.
+745	41:01	I think it's going to look good in either way.	Continue:add	Proof:demo	-	confident	informed	1	it's going to look good in either way	Creator dictating feedback to Claude.
+746	41:03	So we give it that instruction as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we give it that instruction as well	-
+747	41:05	I think I say one right there as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I say one right there as well	-
+748	41:06	I also say and one and one twice.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	and one and one twice	Creator dictating feedback to Claude.
+749	41:08	So please fix that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	please fix that	Creator dictating feedback to Claude.
+750	41:11	So it like really nicely cut up that actually makes you now give this list to claw together with this.	Continue:add	Proof:demo	-	matter-of-fact	confused	1	really nicely cut up	Garbled mix of creator comment and reel playback.
+751	41:17	I think when I say claude, it's very important to insert the icon as well to make it even more engaging.	Continue:add	Teach:tip	named person or brand	calm teacher	informed	2	very important to insert the icon	-
+752	41:20	When I say claude, please add the icon to instead of the text.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	add the icon to instead of the text	Creator dictating feedback to Claude.
+753	41:24	This might be a little too crazy.	Doubt:disbelief	Aside:self-talk or meta	-	humble	amused	1	This might be a little too crazy	-
+754	41:26	I think will tell you exactly what you need to automate first.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	what you need to automate first	Playback of the re-edited first reel.
+755	41:30	And what are you going to see?	Continue:add	Proof:demo	-	matter-of-fact	informed	1	And what are you going to see?	Playback of the re-edited first reel.
+756	41:30	Building a new AI slot website will not be on that list.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	will not be on that list	Playback of the re-edited first reel.
+757a	41:34	And just because you see and just building a new AI,	Continue:add	Proof:demo	-	matter-of-fact	informed	1	And just because you see	Playback of the re-edited first reel.
+757b	41:34	maybe we just cut that out.	Judge:criticize	Proof:demo	-	matter-of-fact	informed	1	maybe we just cut that out	-
+758	41:38	So I say and when I say and what you'll see that part of it, please just cut that out of the video.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	please just cut that out of the video	Creator dictating feedback to Claude.
+759	41:43	I don't like it.	Judge:criticize	Proof:demo	-	matter-of-fact	informed	1	I don't like it	Creator dictating feedback to Claude.
+760	41:45	So it just skips.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	So it just skips	Creator dictating feedback to Claude.
+761	41:45	So next part Icelo website will not be on that list and just because you see and just because you see and we also have just because you see here twice and just because I see by the Instagram one it also being said twice.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	just because you see here twice	Mix of reel playback and creator dictating feedback.
+762	41:58	What is very important is that when you think about creating short form there should be nothing in that video that's not engaging or valuable.	Pivot:zoom out	Claim:rule	direct you	confident	informed	2	nothing in that video that's not engaging or valuable	-
+763	42:04	That's why people drop off.	Continue:explain	Claim:assertion	-	confident	informed	2	That's why people drop off	-
+764	42:06	If you have like 10 seconds of something that's not interesting, something that's not engaging, then people drop.	Continue:explain	Claim:assertion	specific number; direct you	confident	informed	1	10 seconds of something that's not interesting	-
+765	42:10	So as you do more and more short form, you kind of get that short form sense that things need to grow fast and things needs to be engaging.	Continue:add	Claim:prediction	direct you	calm teacher	hopeful	1	you kind of get that short form sense	-
+766	42:15	In some Instagram re that AI can do something doesn't mean that you should do it.	Pivot:back to main topic	Proof:demo	named person or brand	matter-of-fact	informed	1	doesn't mean that you should do it	Playback of the re-edited first reel.
+767	42:20	If you want the prompt comment slop and I'll send it to you.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	comment slop and I'll send it to you	Playback of the re-edited first reel.
+768	42:23	What are you going to see building a new AI slop website makes you?	Continue:add	Proof:demo	-	matter-of-fact	informed	1	What are you going to see	Playback of the reel while scrubbing.
+769	42:28	Now get all the way down to the five minutes that you spend checking email.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	the five minutes that you spend checking email	Playback of the reel while scrubbing.
+770	42:32	Now I hate to say it,	Continue:add	Proof:demo	-	confident	informed	1	I hate to say it	Playback of the re-edited first reel from the start.
+771	42:32	but AI is making you dumb, broke, and unproductive.	Reverse:twist	Proof:demo	rule of three or repetition	defiant	called out	2	dumb, broke, and unproductive	Playback of the re-edited first reel.
+772	42:37	That is at least how most people are using it.	Continue:explain	Proof:demo	-	confident	validated	1	how most people are using it	Playback of the re-edited first reel.
+773	42:39	Instead, take a piece of tape.	Disagree:correct	Proof:demo	-	calm teacher	informed	1	Instead, take a piece of tape	Playback of the re-edited first reel.
+774	42:42	I hate to say it,	Callback:repeats a phrase	Proof:demo	rule of three or repetition	confident	curious	1	I hate to say it	Playback of the reel restarting.

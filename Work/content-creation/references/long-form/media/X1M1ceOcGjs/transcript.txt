@@ -1,0 +1,134 @@
+[00:00] Google's really stepped up its design game and it's put out a set of skills that change how AI agents design by default.
+[00:06] Each one goes after the biggest mistakes agents make when they build stuff.
+[00:10] And they don't stop at how your site looks because a site can look great on your screen but still cause problems for the people who actually use it.
+[00:18] Google even tested these skills on Opus 5.5 and the results show how much the agent gets wrong when it builds on its own.
+[00:25] On top of that, Google took one of the best parts of its design tool Stitch and turned it into a skill so you can use it with other agents too.
+[00:32] If this is your first time, we're a software company and this is our channel AI Labs.
+[00:36] And by the end of this video, you'll know what each part of the kit does and how to make sure your agent actually uses it.
+[00:43] The first skill we're going to look at is called Gemini front end design and the whole idea behind it is that a good site should stick to one clear look.
+[00:50] That look comes from what the site is actually about and the fonts and colors carry it along with the pictures and motion, not extra decoration that's only there for the
+[00:58] sake of it. The skill also tells the agent to carry the one look it's decided on from the top of the page all the way to the bottom.
+[01:05] And to make sure it actually comes out that way, the agent has to take screenshots of the finished page and check its own work before calling the job done.
+[01:12] Its goal is to get better designs out of Gemini models, but the mistakes it tries to stop aren't just Geminis because every AI model makes them all the time.
+[01:21] It bans the colors these models keep going back to like beige with rusty orange or dark pages with a purple glow.
+[01:27] It also bans the little labels above headings, the row of stats under the main title, and filler words like seamless, which are the giveaways you see on a lot of the sites they
+[01:35] build. This skill comes from a GitHub repo that actually has two skills in it and we've linked it in the description.
+[01:41] The first one is the design skill we'll be using and the other one is a deep research skill.
+[01:46] The deep research skill sends out several sub agents at the same time so they can look through different sources at once.
+[01:52] It's kind of similar to the one that Claude Code already has. You can install both, but if you're only working on design, you just need the front end design skill.
+[02:00] When you scroll down to the install section, you'll see all the ways to install them.
+[02:04] It's available as a plugin for Claude code, cursor, and codex, but the plugin adds both skills at once.
+[02:10] So since we only wanted the design skill, we copied the command that installs just that one and pasted it into our terminal.
+[02:17] It starts running and asks you a few questions. The first one is where you want to install it, and we picked the project scope so it's only in this project.
+[02:24] Next, you need to pick the agents you want to install it for. By default, it picks the .agents folder, but you can choose whichever ones you use.
+[02:32] Once you go through all the steps, it adds the skill to your project. The whole skill is just one file called skill.md and everything it needs is inside it.
+[02:40] It tells the agent to stick to one look for the whole site and it covers every detail from the fonts to the sizes of things.
+[02:47] It also says how the first screen should work and how the images should look.
+[02:51] Since the skill targets Gemini models, it actually tells the agent how to use Gemini's image generation tool to make pictures that match the look of the site.
+[02:58] But if there's no image tool, it asks the agent to draw those pictures with code instead.
+[03:04] Then there's a list of all the patterns it has to avoid along with a checklist of everything that has to be there before the site counts as done.
+[03:11] With the skill installed, you just need to open Claude code or whichever agent you build with and run the skill/command.
+[03:18] Then you need to tell it what app you want to build and it loads the skill, picks one look, and starts building.
+[03:23] At the end, it checks how the site looks on both a laptop screen and a phone screen.
+[03:27] Once everything looks right, it marks the site as done and gives you a report of what it built.
+[03:31] So when you open the site, you'll see that it looks way different from what Claude usually puts out.
+[03:36] In the test app we ran, Claude drew all the flowers with code because it can't make pictures on its own.
+[03:42] There are also buttons that react when you hover over them and it picked the fonts well, so everything's easy to read.
+[03:48] Overall, it's a much better site than what Claude would normally put out.
+[03:51] When we asked plain Claude to build the same app, it went for the classic beige layout it always picks.
+[03:57] It also had all the patterns that giveaway that Claude designed it.
+[04:00] We also tried it on several other test sites and we found a problem.
+[04:04] Each site really matched the business it was made for, and it stuck to one look from top to bottom.
+[04:09] When we tested it with one demo app, the site was noticeably better, but once we tested it on more, we saw everything look the same with a huge headline in
+[04:17] the middle, and almost all of them used the same font too. This skill stops the slop, but if you want your site to really stand out, you still need to guide it with your
+[04:25] prompts. So we changed the skill a bit to push the agent to be more creative with the design.
+[04:30] If you want our version, you can get it in AI Labs Pro, which is our community.
+[04:34] So if you found value in what we do and want to support the channel, this is the best way to do it.
+[04:39] The links in the description. But the look isn't the only thing that matters. Even a site that looks good on our screen might not work for everyone who visits it.
+[04:47] Some problems only show up once lots of people start using the site and the agent can't spot those just by looking at the page.
+[04:53] That's why the next skill checks for exactly these things. But before we move to the next skill, let's have a word by our sponsor, Web Share.
+[05:00] If you're building agents that pull data from websites, you've probably hit this.
+[05:04] After a handful of requests, the site starts throwing four to nine rate limit errors and captures, or it just bans your IP.
+[05:11] That's because every request comes from the same machine, so the site spots it fast.
+[05:16] Web Share fixes that with proxies, so your requests go out through lots of different IPs and the site never sees one machine hammering it, and there's no infrastructure to
+[05:25] manage. In the dashboard, we picked a proxy type and a country, copied the proxy details and handed them to Claude Code.
+[05:31] It dropped them into our research agent and the same requests that were getting blocked went straight through.
+[05:36] Web Share is self-serve and quick to set up with data center, static residential, and rotating residential proxies depending on what you need.
+[05:45] There's also a free plan so you can test it before paying. Grab it with the link in the description and the pinned comment and use code AI Labs 20 for 20% off
+[05:54] your first purchase. The second one's called Modern Web Guidance, and it's basically up-to-date advice on how to build websites written by the people who make
+[06:02] the browsers. It goes after one of the biggest problems with how AI models build websites, and that comes down to how they were trained.
+[06:09] These models learned from a huge amount of old website code. So agents often build things the old way even when there's a better one now.
+[06:16] The old way usually means more code than the page needs, and it often makes the site harder to use.
+[06:21] The models also picked up habits from people's code that work well enough for a few users, but once lots of people start using the site, the problems start showing up.
+[06:30] So this skill gives the agent the right advice while it works, and the teams behind Edge and Firefox help the Chrome team keep it up to date.
+[06:38] This means the agent doesn't just build from what it learned in training. It follows guides that are kept up to date and show the right way to build.
+[06:45] That covers how the page looks as well, like text that's easy to read and no pop-ups jumping out the second you open a site.
+[06:51] These things might look small, but they make a huge difference in how people see your product.
+[06:56] Google also tested how much it actually helps, and they shared the results.
+[07:00] In their own tests, Claude Code got these details right 54% of the time without this skill installed.
+[07:06] Once the skill was added, that number went up to 94%. They ran these tests on Claude Code with Opus 5.5.
+[07:13] To install this skill, you just need to scroll down to the quick start section of its GitHub repo where you'll find the install command.
+[07:20] Then you need to copy that command and run it in your terminal. Just like the first skill, this command also asks you a few questions first, like where to install it and
+[07:28] which agents it's for. Once you go through the steps, it adds the skill and you can find it in your project folder.
+[07:34] This skill comes with a skill.md file and a guides folder that holds over 200 guides, each one about a different part of building a site.
+[07:42] The skill.md's description tells the agent to use it for anything the people visiting your site will see or use.
+[07:49] It lists all the areas it covers and the kinds of jobs that should start it right away.
+[07:54] So whenever the agent is working on the parts of a site people see, it should use this skill.
+[07:58] The file also has the main steps the agent needs to follow. The skill works through its own command line tool, so the agent first searches it with a few short
+[08:07] keywords to find the right advice. Once it finds the advice that fits, it pulls it up, applies it to the site, and then checks the work against it.
+[08:15] It also has a separate set of steps for checking a site you've already built.
+[08:18] In the guides that it has, it holds a huge amount of advice across lots of areas that includes making sites usable for everyone and fast to load, keeping
+[08:27] people's data private, and making them easy to use. So if you install the skill before you start building, the agent will use it on its own while it works.
+[08:35] But if you've already built an app like ours, you need to run the skills slash command and ask it to check the whole app or just the part you want.
+[08:43] It then runs its command line tool and searches for advice on each part of the page, like the buttons you pick options with and the drop down menus.
+[08:51] The first thing it does is run a quick scan before the agent looks at anything itself.
+[08:55] That scan isn't very deep because it only covers about a fifth of all the advice.
+[08:59] After that, the agent goes through the whole site on its own and gives you a report of everything that needs fixing.
+[09:05] In our case, it found some things that were too faint on the light background.
+[09:08] The biggest problem was that smaller screens didn't have any menu, so people on those screens would struggle to get around the site.
+[09:15] Then you can ask it to fix all of them or just the ones you pick and the agent starts working through them.
+[09:20] Once it's done, it checks its work a few times and gives you a review.
+[09:24] That review lists every fix it made, what each one changes, and the choices it made along the way.
+[09:29] When we opened the site again, it didn't look very different. Still, you'll definitely see a difference in the long term, especially in how easy things are to read.
+[09:37] But sometimes the agent doesn't reach for this skill on its own, even when it's installed.
+[09:41] In a test by a Google developer expert, Claude Code only used it in one out of three runs on a project that already existed.
+[09:48] Adding two short lines to the project's instructions fixed that and it used the skill in all three runs.
+[09:54] So you can add a line to your project's instructions file that tells the agent to check this skill before it changes anything on the site.
+[10:01] For most agents, that file is agents.md and on Claude Code, it's cloud.md.
+[10:06] But these fixes only make the site easier to use and they don't tell you how fast it shows up for someone.
+[10:12] A site can feel quick on a new laptop and still be slow on an older one or on a weak internet connection.
+[10:17] So to check that, there's another tool that hands the agent the testing tools that are built inside Chrome so it can measure your site the way a pro would.
+[10:25] But before that, it would be great if you subscribe to the channel and hit the hype button.
+[10:30] This small gesture of support goes a long way for us. The third one's called Chrome DevTools MCP and it basically lets the agent control the Chrome
+[10:38] browser along with all the tools built into it. So it's a lot more than the usual browser check where the agent just opens a page and takes a screenshot.
+[10:46] The agent opens your site, actually uses it the way a visitor would and records exactly how long each part of the page takes to show up.
+[10:54] And when something's slow, it finds what's causing it and fixes it.
+[10:57] It can even make Chrome act like a slower computer without leaving your own machine.
+[11:01] Google's own goal is for the main part of a page to show up in about two and a half seconds and anything that takes longer than that isn't counted as good.
+[11:09] This is how the agent checks whether your site makes it in time. On top of that, it checks your site for the basic things every good site should have.
+[11:16] To install this tool, you need to scroll down to the getting started section and copy the setup code there.
+[11:21] Then you need to give it to Claude Code and ask it to add the MCP for you.
+[11:25] It's also available as a plugin for most of the popular agents so you can install it with those commands as well if you'd rather use the plugin.
+[11:33] After that, you need to open a new Claude Code session and run the MCP command.
+[11:38] You'll see Chrome DevTools MCP in the list and you can look through all the tools it comes with.
+[11:43] Now with the MCP in place, you just need to ask the agent to use it to check how fast the app is and give you a full report.
+[11:49] It starts the app in the background and opens a Chrome window. Then it loads the app at different screen sizes to see how fast it shows up.
+[11:56] Whenever it finds a problem, it goes through the code to find out what's causing it.
+[12:00] After running a bunch of tests, it gives you the full report. That report tells you what it found along with the exact numbers the app should hit and how close it actually got
+[12:08] to each one. In our case, it said the animation we added could be making the site slower to start up and it gave us all its other findings as well.
+[12:16] Then you can run whichever fixes you need and you'll find it speeds up your whole site.
+[12:20] And if you already have a site whose look you like, there's one more skill that can copy that look for you.
+[12:25] It's [snorts] called extractdesign.md and instead of coming up with a new design, it copies the design of a site that already exists.
+[12:32] You just need to give it a link to any site and it opens that page in a browser on your own computer.
+[12:38] Then it reads the real colors and fonts from the page along with the spacing and button styles.
+[12:42] It writes all of that into a design.md file which holds every detail the agent needs to build new pages in that same look.
+[12:50] This helps when you have a site you like for inspiration and want to turn its look into something the agent can understand.
+[12:56] So instead of starting from a template someone else made, your design comes from the exact site you like.
+[13:01] It's also careful not to make anything up about the site's design. Some things just don't show up on one page like how a button changes when you hover over it.
+[13:09] So it marks those as unknown instead of guessing them. Before you build with the file, you can ask the agent to check it with a free tool called design.md lint.
+[13:18] It's made for agents to run and it gives them a list of anything that needs fixing like text that's too hard to read on its background or a missing main color.
+[13:27] Once the file is ready, you can use it with the design skill from the start of this video.
+[13:31] That skills rules tell it to stick to a project's own design when it finds one.
+[13:36] So your new pages come out in the look you copied. That brings us to the end of this video.
+[13:40] If you'd like to support the channel and help us keep making videos like this, you can do so by using the super thanks button below.
+[13:47] As always, thank you for watching and I'll see you in the next one.

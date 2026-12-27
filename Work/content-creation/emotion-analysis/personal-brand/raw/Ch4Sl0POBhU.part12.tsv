@@ -1,0 +1,266 @@
+2806	3:57:33	So if they are going to be messaging or interacting with the CEO in any manner I do think that the final interview should be the CEO.	Continue:explain	Teach:tip	-	matter-of-fact	informed	1	the final interview should be the CEO	-
+2807	3:57:39	However, if they're never going to interact with the CEO at all, CMO, director of brand, whatever is perfectly perfectly fine.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	perfectly perfectly fine	-
+2808	3:57:45	And usually the way this works is it's somebody with a lot of experience.	Continue:add	Setup:context	-	matter-of-fact	informed	1	somebody with a lot of experience	-
+2809	3:57:49	Okay?	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay?	Filler-only check-in kept because it is an input line.
+2810	3:57:49	So, they've hired a lot of people.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	they've hired a lot of people	-
+2811	3:57:51	They've hired a lot of the right people.	Continue:add	Setup:context	rule of three or repetition	matter-of-fact	informed	1	a lot of the right people	-
+2812	3:57:53	They've hired a lot of the wrong people.	Continue:add	Setup:context	rule of three or repetition	matter-of-fact	informed	1	a lot of the wrong people	-
+2813	3:57:54	And they're reviewing all the different interview notes from all the different interviews leading to this moment.	Continue:add	Setup:context	-	matter-of-fact	informed	1	reviewing all the different interview notes	-
+2814	3:58:00	They are the ones with the most context, both from their past history,	Continue:explain	Claim:assertion	-	confident	informed	1	the ones with the most context	-
+2815	3:58:04	but also the most context on this specific candidate.	Continue:add	Claim:assertion	rule of three or repetition	confident	informed	1	the most context on this specific candidate	-
+2816	3:58:06	And so it's their job to poke holes in any areas that were question marks from the previous interviews.	Continue:explain	Claim:rule	-	confident	informed	1	poke holes in any areas	-
+2817	3:58:14	If somebody thought they were hardworking but potentially weren't open to working on weekends and this role required every once in a while to work a Saturday or Sunday, the final interview is going to have to press into that and ensure that they're okay working on an occasional Saturday or Sunday.	Continue:example-of	Proof:example	-	calm teacher	informed	1	occasional Saturday or Sunday	-
+2818	3:58:30	You shouldn't leave the final interview with any additional questions.	Continue:add	Teach:tip	direct you	confident	informed	2	shouldn't leave with any additional questions	-
+2819	3:58:33	Everything should be finalized within that interview.	Continue:explain	Claim:rule	-	confident	informed	1	Everything should be finalized	-
+2820	3:58:36	Now, the same goes for the candidate.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	the same goes for the candidate	-
+2821	3:58:37	You give them on all of these,	Continue:explain	Teach:tip	direct you	matter-of-fact	informed	1	You give them on all of these	Garbled caption fragment (a word seems missing).
+2822	3:58:39	but especially the final interview, you want to give them the opportunity to ask you questions as well.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	give them the opportunity to ask you questions	-
+2823	3:58:44	In doing so, you're going to learn a lot about them.	Continue:explain	Stakes:gain	direct you	calm teacher	informed	1	you're going to learn a lot about them	-
+2824	3:58:46	If they have no questions to ask, probably not a good thing.	Continue:add	Teach:warning	-	matter-of-fact	informed	1	probably not a good thing	-
+2825	3:58:51	On the other hand, somebody who asks very strategic questions that make sure that they understand what is required, what's expected of them or they gain clarity on that.	Continue:add	Teach:tip	-	calm teacher	informed	1	asks very strategic questions	-
+2826	3:58:59	That is somebody who is very interesting because they are thoughtful and they make their decisions based on information and context, not just emotion and excitement.	Judge:praise	Claim:assertion	-	confident	informed	2	they are thoughtful	-
+2827	3:59:09	Now, here's a pro tip.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	confident	curious	2	here's a pro tip	-
+2828	3:59:09	Uh, what I just said is insane, right?	Judge:verdict	Aside:self-talk or meta	-	amused	amused	2	what I just said is insane	-
+2829	3:59:13	That's like so many different steps.	Continue:explain	Aside:self-talk or meta	-	amused	validated	1	so many different steps	-
+2830a	3:59:14	And you might be like, "Yo, homie, I am a oneperson team that's about to hire my first person."	Continue:add	Viewer voice:voices an objection	direct you	amused	called out	2	I am a oneperson team	-
+2830b	3:59:14	Then what I would encourage you to do is not skip any of these steps,	Answer:closes a question	Teach:tip	direct you	calm teacher	informed	2	not skip any of these steps	-
+2831	3:59:21	but maybe what you do is you combine them.	Continue:add	Teach:tip	-	calm teacher	relieved	2	you combine them	-
+2832	3:59:23	So instead of having six different steps in the process, maybe you have three different calls or two different calls that you do with this person or these candidates and you just chunk them together.	Continue:explain	Teach:tip	specific number	calm teacher	informed	1	you just chunk them together	-
+2833	3:59:33	So maybe the technical, maybe the screening and the technical occur in the same call.	Continue:example-of	Teach:step	-	calm teacher	informed	1	the technical occur in the same call	-
+2834	3:59:39	Maybe culture and final are same and you have the technical assessment in between.	Continue:add	Teach:step	-	calm teacher	informed	1	culture and final are same	-
+2835a	3:59:42	That would be a three-part process and you would be able to accomplish that with one person.	Continue:explain	Payoff:conclusion	specific number	matter-of-fact	relieved	1	a three-part process	-
+2835b	3:59:42	ultimately use what you got.	Continue:add	Payoff:lesson	short punch line after a long one	calm teacher	relieved	2	use what you got	-
+2836	3:59:48	Okay?	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay?	Filler-only check-in kept because it is an input line.
+2837	3:59:48	Like if you don't have a team of 20 people, yeah, you're not going to execute this.	Agree:concede	Viewer voice:empathy	specific number; direct you	empathetic	validated	2	you're not going to execute this	-
+2838	3:59:54	That's fine.	Agree:confirm	Viewer voice:permission	short punch line after a long one	empathetic	relieved	2	That's fine.	-
+2839	3:59:54	The other thing that I will say is sometimes there are individuals who you work with on a vendor like basis that they might be able to be part of the process.	Continue:add	Teach:tip	-	calm teacher	informed	1	on a vendor like basis	-
+2840	4:00:02	Say for example, you have a YouTube agency you're working with and you're hiring a YouTube editor.	Continue:example-of	Proof:example	named person or brand; direct you	matter-of-fact	informed	1	a YouTube agency you're working with	-
+2841	4:00:06	If you have a good relationship with this agency and you trust them and you've established what the timeline of your engagement will be, so they know you're eventually bringing it inhouse, maybe they can conduct the technical interview for the YouTube editor since they probably understand YouTube editing far more than you do.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	maybe they can conduct the technical interview	-
+2842	4:00:23	So, there's a lot of ways to be creative with this.	Continue:explain	Payoff:lesson	-	calm teacher	hopeful	1	a lot of ways to be creative	-
+2843	4:00:25	Don't write it off just because you don't have the headcount to be able to do such an extensive process.	Continue:add	Teach:warning	direct you	empathetic	motivated	2	Don't write it off	-
+2844	4:00:32	You want to be extensive.	Continue:add	Teach:tip	direct you; rule of three or repetition	confident	motivated	2	You want to be extensive.	-
+2845	4:00:34	You want to be detailed because you're bringing somebody in that is either going to raise the bar or lower the bar.	Continue:add	Stakes:cost of not acting	rule of three or repetition	confident	motivated	2	raise the bar or lower the bar	-
+2846	4:00:41	And all we want to do here is raise the bar.	Continue:explain	Payoff:lesson	rule of three or repetition	confident	motivated	2	all we want to do here is raise	-
+2847	4:00:43	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay.	Filler-only transition word kept because it is an input line.
+2848	4:00:43	So, why does this process actually work?	Pivot:zoom out	Setup:rhetorical question	unanswered question	calm teacher	curious	2	why does this process actually work?	-
+2849	4:00:45	Well, one, it removes bad hires early.	Answer:answers own question	Claim:assertion	list counter	confident	informed	2	it removes bad hires early	-
+2850	4:00:50	Especially the optional video.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	Especially the optional video.	-
+2851	4:00:50	This can filter out candidates who aren't taking the role serious, right?	Continue:explain	Solution:benefit	-	confident	informed	1	filter out candidates who aren't taking the role	-
+2852	4:00:54	They're applying to a hundred different role.	Continue:explain	Problem:status quo	specific number	matter-of-fact	informed	1	applying to a hundred different role	-
+2853	4:00:55	I mean, now using AI, they can automate applying to like a million different roles every day.	Escalate:bigger number	Problem:status quo	specific number	matter-of-fact	surprised	2	a million different roles every day	-
+2854	4:01:01	And so you can weed out who are the ones that are just mass applying versus the ones that are looking at this specific role within your specific organization or team and saying I'm a good fit for this.	Continue:explain	Solution:benefit	-	confident	informed	1	the ones that are just mass applying	-
+2855	4:01:14	Number two is we are actually ensuring that there's platform alignment here.	Continue:add	Solution:benefit	list counter	confident	informed	1	ensuring that there's platform alignment	-
+2856	4:01:19	Like we said at the top, we're trying to prioritize platforms and hire people accordingly, right?	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	Like we said at the top	-
+2857	4:01:22	And so we're using technical assessments to test the execution ability before hiring them for that specific platform.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	test the execution ability before hiring them	-
+2858	4:01:30	So, we get to see this YouTube editor.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	we get to see this YouTube editor	-
+2859	4:01:32	Are they a great editor or are they a great YouTube editor?	Continue:explain	Contrast:reframe	unanswered question	confident	curious	2	or are they a great YouTube editor	-
+2860	4:01:36	Number three is that it creates cultural fit.	Continue:add	Solution:benefit	list counter	confident	informed	1	it creates cultural fit	-
+2861	4:01:38	Culture interviews allow you to avoid hiring somebody who is highkilled but also a piece of Somebody who's not going to fit into your culture.	Continue:explain	Solution:benefit	-	confident	amused	2	highkilled but also a piece of	Profanity muted in the captions.
+2862a	4:01:48	And just because they don't fit in your culture doesn't mean they're a piece of	Disagree:correct	Claim:assertion	-	sincere	informed	1	doesn't mean they're a piece of	Profanity muted in the captions; Caleb correcting his own implication.
+2862b	4:01:48	But there are lots of pieces of out there that are great technically at what they do.	Reverse:twist	Claim:generalization	-	confident	amused	2	lots of pieces of out there	Profanity muted in the captions.
+2862c	4:01:48	and 6 months in you find out they're an absolute nightmare to have on the team.	Escalate:raise stakes	Problem:pain	specific number	confident	anxious or FOMO	2	an absolute nightmare to have on the team	-
+2863	4:02:03	And even though their performance is high, they drag everybody else's performance low and they're actually an anchor rather than a rocket.	Escalate:raise stakes	Contrast:reframe	-	confident	anxious or FOMO	2	an anchor rather than a rocket	-
+2864	4:02:07	And finally, this actually just speeds up the hiring process.	Continue:add	Solution:benefit	list counter	confident	informed	1	speeds up the hiring process	-
+2865	4:02:11	If you have a designed and intentional process that you follow, everybody whether it's you yourself and I or you and your team are on the same page and eliminates a lot of unnecessary back and forth and it can move people through the funnel a lot faster.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	eliminates a lot of unnecessary back and forth	-
+2866	4:02:29	Now, I'm also going to share with you a completely different funnel system,	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	confident	curious	2	a completely different funnel system	-
+2867	4:02:32	but it doesn't work for every single role.	Agree:concede	Teach:warning	-	matter-of-fact	informed	1	it doesn't work for every single role	-
+2868	4:02:34	I've typically found that it works best for editors, designers, and strategists.	Continue:explain	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	editors, designers, and strategists	-
+2869	4:02:37	It's a try out system or a try out funnel.	Answer:delivers a promise	Teach:framework name	delayed reveal	confident	informed	2	a try out system	-
+2870	4:02:40	And I'm just going to walk you through exactly how I do it.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct you	calm teacher	curious	1	walk you through exactly how I do it	-
+2871	4:02:44	What I did is on Monday, I announced that we were conducting tryyouts.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	on Monday, I announced	-
+2872	4:02:47	On Monday, I opened up registration for the tryyouts and closed registration by 12:00 p.m.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	closed registration by 12:00 p.m.	-
+2873	4:02:54	Pacific time on Thursday.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	Pacific time on Thursday	Caption fragment finishing the previous line's sentence.
+2874	4:02:54	So, they had a couple of days to be able to sign up.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	they had a couple of days	-
+2875	4:02:59	Thursday at 3 or maybe 5:00 p.m., we sent out an email to everyone who had registered.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	we sent out an email to everyone	-
+2876	4:03:05	And the email had the following.	Continue:add	Proof:personal story	tease of what's coming	matter-of-fact	curious	1	the email had the following	-
+2877	4:03:08	It had instructions on what we expected.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	instructions on what we expected	-
+2878	4:03:10	We want you to edit a 12 to 20 minute YouTube video using this raw footage.	Continue:example-of	Proof:personal story	specific number	matter-of-fact	informed	1	edit a 12 to 20 minute YouTube video	Caleb quoting the email's instructions.
+2879	4:03:17	We want you to create a thumbnail and title.	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	create a thumbnail and title	Caleb quoting the email's instructions.
+2880	4:03:20	And we want you to create a short form video that goes with it.	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	a short form video that goes with it	Caleb quoting the email's instructions.
+2881	4:03:24	We were asking for a lot,	Agree:concede	Claim:assertion	-	sincere	informed	1	We were asking for a lot	-
+2882	4:03:24	but ultimately that's what we're asking for in the day-to-day job.	Disagree:rebut	Claim:assertion	-	confident	informed	2	what we're asking for in the day-to-day job	-
+2883	4:03:28	And so we want to make sure that what the assessment is mirrors the job.	Continue:explain	Payoff:lesson	-	confident	informed	2	the assessment mirrors the job	-
+2884	4:03:32	And so what you're going to notice here is it's essentially the same funnel,	Callback:returns to an earlier point	Setup:context	direct you	calm teacher	informed	1	essentially the same funnel	-
+2885	4:03:36	but it's in a different order.	Reverse:twist	Contrast:old way vs new way	-	calm teacher	curious	2	in a different order	-
+2886	4:03:38	So we sent that email out.	Pivot:back to main topic	Proof:personal story	-	matter-of-fact	informed	1	we sent that email out	-
+2887	4:03:38	We linked them to the raw footage, and we gave them a due date.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	we gave them a due date	-
+2888	4:03:43	Again, this was sent out Thursday at 5:00 p.m., and the due date was Monday at 9:00 a.m.	Callback:repeats a phrase	Proof:personal story	specific number	matter-of-fact	informed	1	the due date was Monday at 9:00 a.m.	-
+2889	4:03:47	Just like I mentioned earlier for the technical assessment, we're measuring so many different things.	Callback:returns to an earlier point	Claim:assertion	-	matter-of-fact	informed	1	we're measuring so many different things	-
+2890	4:03:52	How do they manage their time?	Continue:example-of	Proof:example	rule of three or repetition	calm teacher	informed	1	How do they manage their time?	-
+2891	4:03:53	They have all these different tasks.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	all these different tasks	-
+2892	4:03:55	How do they prioritize?	Continue:add	Proof:example	rule of three or repetition	calm teacher	informed	1	How do they prioritize?	-
+2893	4:03:58	If somebody submits on time,	Continue:example-of	Proof:example	-	calm teacher	informed	1	If somebody submits on time	-
+2894	4:03:58	but they didn't submit everything, that might be okay because maybe we've identified that the short form video is the lowest priority and the thumbnail and title were just to see what their skills and knowledge were there.	Reverse:twist	Proof:example	-	calm teacher	surprised	2	that might be okay	-
+2895	4:04:10	And if they prioritized and executed on the long form video, maybe they win.	Continue:add	Proof:example	-	calm teacher	informed	1	maybe they win	-
+2896	4:04:13	Maybe we just have more insights that they're not capable of adding the ancillary benefits of packaging or short form content as well.	Continue:add	Proof:example	-	matter-of-fact	informed	1	ancillary benefits of packaging	-
+2897	4:04:23	And so you're able to evaluate candidates on a very granular level.	Continue:explain	Payoff:conclusion	-	confident	informed	1	evaluate candidates on a very granular level	-
+2898	4:04:25	You also get the benefit of they're all editing the same exact footage and you might be reviewing, you know, 10 different editors or in my case 200 different editors editing the same exact footage.	Continue:add	Solution:benefit	specific number	confident	impressed	2	200 different editors editing the same exact footage	-
+2899	4:04:39	So what we had is about, I think, 1500 different editors register for it.	Escalate:bigger number	Proof:number	specific number	matter-of-fact	impressed	2	1500 different editors register	-
+2900	4:04:43	Throughout the Thursday to Monday deadline, we had about 220 250 editors that actually submitted their work.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	about 220 250 editors that actually submitted	-
+2901	4:04:52	And so then came the screening time.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	then came the screening time	-
+2902	4:04:54	That was gnarly.	Judge:verdict	Aside:demo reaction	short punch line after a long one	amused	amused	2	That was gnarly.	-
+2903	4:04:54	I'll tell you, you get really bored of that footage very fast.	Continue:explain	Aside:joke	-	amused	amused	1	you get really bored of that footage	-
+2904	4:04:59	But the cool thing is is you're able to evaluate how every single person did the intro, how they did the outro, and the meat of the video.	Reverse:twist	Solution:benefit	rule of three or repetition	excited	impressed	2	the cool thing is	-
+2905	4:05:08	And so it's very easy to stack different editors against each other and evaluate who was the best.	Continue:explain	Solution:benefit	-	confident	informed	1	easy to stack different editors against each other	-
+2906	4:05:13	Now, what we did is we reviewed everything.	Pivot:back to main topic	Proof:personal story	-	matter-of-fact	informed	1	we reviewed everything	-
+2907	4:05:14	And the ones who passed the technical assessment, we then set up a screening interview.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	we then set up a screening interview	-
+2908	4:05:22	Then that went to a technical interview, then a culture, then final.	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	a technical interview, then a culture, then final	-
+2909	4:05:26	So essentially, we did the exact same funnel as we normally would,	Callback:returns to an earlier point	Payoff:conclusion	-	matter-of-fact	informed	1	the exact same funnel	-
+2910	4:05:28	but we moved the technical assessment up front.	Reverse:reveal	Contrast:old way vs new way	-	confident	informed	2	moved the technical assessment up front	-
+2911	4:05:33	That was a very interesting way to do it.	Judge:praise	Aside:demo reaction	-	confident	impressed	1	a very interesting way to do it	-
+2912	4:05:35	Now, this doesn't work for every single role.	Callback:repeats a phrase	Teach:warning	rule of three or repetition	matter-of-fact	informed	1	this doesn't work for every single role	-
+2913	4:05:37	As you can probably imagine, it would be almost impossible to do this with, say, a videographer.	Continue:example-of	Proof:example	direct you	matter-of-fact	informed	1	almost impossible to do this with	-
+2914	4:05:40	So the try out system only works from what I have gathered.	Continue:explain	Claim:assertion	-	humble	informed	1	from what I have gathered	Sentence finishes in line 2916.
+2915	4:05:46	And please, I would love to hear if any of you have used it for other roles.	Pivot:digression	CTA:comment	direct you	curious	curious	1	I would love to hear	-
+2916a	4:05:49	Like I'm very curious	Continue:explain	Aside:self-talk or meta	-	curious	informed	1	I'm very curious	-
+2916b	4:05:49	what I found success in just to remind you is designers, editors, and strategists.	Callback:recap	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	designers, editors, and strategists	-
+2917	4:05:55	Anything that you can provide one source piece that everyone can use versus you being the source piece and you can't scale to 100 different people, 200 people all across the world.	Continue:explain	Claim:rule	specific number	confident	informed	1	one source piece that everyone can use	-
+2918	4:06:07	And like I said earlier, I talked about hiring for culture rather than skills.	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	hiring for culture rather than skills	-
+2919	4:06:11	I actually want to make this an entire section here because it's that important.	Pivot:new topic	Re-hook:best part coming	-	sincere	curious	2	because it's that important	-
+2920	4:06:15	Think cultural fit over perfection.	Continue:add	Teach:framework name	-	confident	informed	2	cultural fit over perfection	-
+2921	4:06:18	I believe that you can teach anything,	Continue:explain	Claim:assertion	-	confident	informed	1	you can teach anything	-
+2922	4:06:20	but in a realistic amount of time, you can teach technical skills fairly easily.	Continue:explain	Claim:assertion	-	confident	surprised	2	technical skills fairly easily	-
+2923	4:06:27	I I cringe when I say that cuz I I know a lot of people are going to hate that I say that,	Agree:concede	Viewer voice:voices an objection	-	vulnerable	amused	2	a lot of people are going to hate	-
+2924	4:06:31	but I truly believe you can train technical skills pretty quick.	Disagree:rebut	Claim:assertion	rule of three or repetition	defiant	doubtful	2	I truly believe you can train technical skills	-
+2925	4:06:34	However, teaching hunger, empathy, adaptability, these are traits that are a lot harder to train, have years of pattern established in their life that you're going to have to overcome.	Continue:add	Claim:assertion	rule of three or repetition	confident	informed	2	hunger, empathy, adaptability	-
+2926	4:06:50	Is it doable?	Continue:explain	Setup:rhetorical question	unanswered question	confident	curious	2	Is it doable?	-
+2927	4:06:52	Yes.	Answer:answers own question	Claim:assertion	short punch line after a long one	confident	informed	2	Yes.	-
+2928	4:06:52	Is it worth your time and money?	Continue:add	Setup:rhetorical question	rule of three or repetition; direct you	confident	curious	2	Is it worth your time and money?	-
+2929	4:06:54	No.	Answer:answers own question	Claim:assertion	short punch line after a long one	confident	surprised	2	No.	-
+2930	4:06:54	And I truly believe that somebody who is highly proactive, they have high agency, they own everything, they're hungry, they're going to get a lot more done over a long period of time than somebody who is technically proficient but has less drive.	Continue:explain	Claim:generalization	-	sincere	informed	2	they're going to get a lot more done	-
+2931	4:07:09	And here's an amazing example.	Continue:example-of	Re-hook:tease ahead	tease of what's coming; superlative	excited	curious	2	here's an amazing example	-
+2932	4:07:11	There's an individual named Jason Leva.	Continue:explain	Proof:personal story	named person or brand	matter-of-fact	curious	1	Jason Leva	-
+2933	4:07:13	I love this man.	Judge:praise	Connect:care or values	-	sincere	moved	2	I love this man.	-
+2934	4:07:15	Uh he was one of the best hires I have ever made in my entire career.	Escalate:sharper claim	Proof:personal story	superlative	sincere	impressed	2	one of the best hires I have ever	-
+2935	4:07:17	And the crazy part is he wasn't that experienced.	Reverse:twist	Proof:personal story	topper	sincere	surprised	2	the crazy part is he wasn't that experienced	-
+2936	4:07:22	You know, Jason, if you're watching this, please hear this through uh all love and everything,	Pivot:digression	Connect:care or values	-	sincere	amused	1	Jason, if you're watching this	Caleb addressing Jason directly, not the viewer.
+2937	4:07:25	but I actually didn't think his edit was that great.	Reverse:reveal	Proof:personal story	-	sincere	surprised	2	didn't think his edit was that great	-
+2938	4:07:29	I thought it was good enough and he passed and went to the screening call.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	good enough and he passed	-
+2939	4:07:33	He actually went through that tryyout system.	Callback:returns to an earlier point	Proof:personal story	-	matter-of-fact	informed	1	went through that tryyout system	-
+2940	4:07:34	But what I noticed was he was so hungry to learn and so willing to figure out how to solve a problem.	Reverse:twist	Proof:personal story	-	sincere	impressed	2	so hungry to learn	-
+2941	4:07:41	He was a sponge.	Continue:add	Proof:personal story	short punch line after a long one	sincere	impressed	2	He was a sponge.	-
+2942a	4:07:44	Now, most directors would have written him off and saw the edit and been like, "Well, that wasn't in the top 10, so nah, we're not going to move forward."	Continue:add	Contrast:them vs us	-	confident	called out	2	most directors would have written him off	Ends with Caleb voicing a typical director.
+2942b	4:07:44	Sure, he passed the screening call,	Continue:add	Contrast:them vs us	-	sarcastic	amused	1	Sure, he passed the screening call	Caleb voicing a typical director.
+2943	4:07:55	but now that I'm doing the technical, ah, not a fit.	Continue:add	Contrast:them vs us	-	sarcastic	amused	1	ah, not a fit	Caleb voicing a typical director.
+2944	4:07:56	But what I noticed was that he was a sponge, and he took feedback unbelievably well.	Reverse:twist	Proof:personal story	rule of three or repetition	sincere	impressed	2	took feedback unbelievably well	-
+2945	4:08:05	I gave him very direct feedback on the interview, on his edit.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	very direct feedback	-
+2946	4:08:08	I told him what I really liked, and I told him what I didn't like.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	what I really liked	-
+2947a	4:08:12	I called out areas where he made mistakes, right?	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	areas where he made mistakes	-
+2947b	4:08:12	there was a dropped frame or there was, you know, a plugin missing or something like that.	Continue:example-of	Proof:personal story	-	matter-of-fact	informed	1	there was a dropped frame	-
+2948	4:08:20	And Jason took that feedback so graciously.	Continue:add	Proof:personal story	named person or brand	sincere	impressed	2	took that feedback so graciously	-
+2949	4:08:23	He was grateful for it.	Continue:add	Proof:personal story	rule of three or repetition	sincere	moved	1	He was grateful for it.	-
+2950	4:08:23	He thanked me for it on the call.	Escalate:sharper claim	Proof:personal story	rule of three or repetition	sincere	impressed	2	He thanked me for it on the call.	-
+2951	4:08:26	It was crazy.	Judge:verdict	Aside:demo reaction	short punch line after a long one	awed	surprised	2	It was crazy.	-
+2952	4:08:28	And so it was in that moment that I realized, okay, this is the kind of character that I want to bring onto the team because whether it's short form editing right now or eventually being a videographer later, this man is willing to do whatever it takes.	Continue:explain	Payoff:conclusion	-	sincere	moved	2	willing to do whatever it takes	-
+2953	4:08:40	And that's what I need more than somebody who is technically proficient but not adaptable and not willing to hear feedback.	Continue:explain	Payoff:lesson	-	confident	informed	2	not adaptable and not willing to hear feedback	-
+2954	4:08:47	Hire for mindset and train for execution.	Continue:explain	Payoff:lesson	short punch line after a long one	confident	motivated	3	Hire for mindset and train for execution.	-
+2955	4:08:49	A motivated member can grow into a role.	Continue:explain	Claim:rule	-	confident	hopeful	1	A motivated member can grow into a role.	-
+2956	4:08:56	However, a disengaged one will definitely stay stagnant.	Continue:add	Contrast:them vs us	-	confident	informed	2	will definitely stay stagnant	-
+2957	4:08:59	Now, the next section is prioritizing strengths that match the platform.	Pivot:new topic	Teach:framework name	-	matter-of-fact	informed	1	prioritizing strengths that match the platform	-
+2958	4:09:04	Every platform has a unique content style and requires a very specific type of creative thinking.	Continue:explain	Claim:generalization	-	matter-of-fact	informed	1	Every platform has a unique content style	-
+2959	4:09:09	If you hire the wrong person for the wrong platform, they might be really good at YouTube shorts and Instagram reels,	Continue:example-of	Problem:mistake	named person or brand; direct you	confident	informed	1	hire the wrong person for the wrong platform	-
+2960	4:09:16	but if you hire them to be a long form editor, you might kill your engagement and your success on YouTube.	Escalate:raise stakes	Stakes:cost of not acting	direct you	confident	anxious or FOMO	2	you might kill your engagement	-
+2961a	4:09:24	Now, we talked earlier about how all the platforms behave differently, right?	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	we talked earlier	-
+2961b	4:09:24	like you are yourself and you show up as you to all these different platforms.	Continue:explain	Claim:assertion	direct you	calm teacher	informed	1	you show up as you	-
+2962	4:09:34	But just like if I am here filming right now, then I go meet up with my mom and then have dinner and beers with the boys.	Continue:example-of	Proof:analogy	-	calm teacher	amused	1	dinner and beers with the boys	-
+2963	4:09:41	I'm myself,	Continue:explain	Proof:analogy	-	calm teacher	informed	1	I'm myself,	-
+2964	4:09:41	but I'm going to present slightly different given the context and scenario I'm in, right?	Continue:add	Proof:analogy	-	calm teacher	informed	1	present slightly different	-
+2965	4:09:46	We already discussed that.	Callback:returns to an earlier point	Aside:self-talk or meta	-	matter-of-fact	informed	1	We already discussed that.	-
+2966	4:09:48	And that's how the platforms behave.	Continue:explain	Payoff:conclusion	-	calm teacher	informed	1	that's how the platforms behave	-
+2967	4:09:50	You show up as yourself on LinkedIn just like you do on Tik Tok and Instagram,	Continue:explain	Claim:assertion	named person or brand; direct you	calm teacher	informed	1	You show up as yourself on LinkedIn	-
+2968	4:09:54	but you're going to talk about and emphasize different things based on the context of the platform you're in.	Continue:add	Claim:rule	direct you	calm teacher	informed	1	emphasize different things	-
+2969	4:10:00	You need to reverse engineer those needs into individuals and that's how you hire.	Continue:explain	Teach:tip	direct you	confident	informed	2	that's how you hire	-
+2970	4:10:05	Take Tik Tok and Instagram for example.	Pivot:zoom in	Proof:example	named person or brand	matter-of-fact	informed	1	Take Tik Tok and Instagram for example.	-
+2971	4:10:07	Uh these are short form and fast-paced traditionally platforms.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	short form and fast-paced	-
+2972	4:10:12	And so the best fit is going to be a creator who is immersed and understands trends and understands fast-paced editing or at least understands how to continue to open and close loops to retain attention.	Continue:explain	Teach:tip	-	confident	informed	1	open and close loops to retain attention	-
+2973	4:10:23	This is ideally somebody who lives, eats and breathes Tik Tok and Instagram.	Escalate:sharper claim	Teach:tip	rule of three or repetition	confident	informed	2	lives, eats and breathes Tik Tok	-
+2974	4:10:29	They need to understand really truly what is happening on the platform.	Continue:explain	Teach:tip	-	confident	informed	1	what is happening on the platform	-
+2975	4:10:35	What is the psychology and what are the viewers and consumers on that platform expecting and looking for?	Continue:add	Teach:tip	-	calm teacher	informed	1	What is the psychology	-
+2976	4:10:42	Ideally, the 2.0 version of that is they understand all of that and they're able to identify tiny little gaps in the market, maybe within your niche that currently exist, and they're able to provide you the direction of how to fill it.	Escalate:sharper claim	Teach:tip	-	confident	informed	2	the 2.0 version of that	-
+2977	4:10:58	Now, a very clear red flag for somebody on Tik Tok or Instagram that you're hiring is going to be if they are overly focused on high production value without understanding what it takes to attract attention, a strong hook.	Continue:add	Teach:warning	-	confident	called out	2	a very clear red flag	-
+2978	4:11:11	And ultimately understanding that high quality, as we discussed earlier, is not determined by us on the team.	Callback:returns to an earlier point	Claim:assertion	-	confident	surprised	2	not determined by us on the team	-
+2979	4:11:19	We don't subjectively determine what quality is.	Continue:explain	Claim:assertion	rule of three or repetition	confident	informed	1	We don't subjectively determine	-
+2980	4:11:22	The audience determines what quality is.	Continue:explain	Contrast:reframe	short punch line after a long one	confident	surprised	2	The audience determines what quality is.	-
+2981	4:11:25	And so if somebody is overemphasizing high production value and high quality content, well, that's based on their subjective definition of what quality is, not what the audience is.	Continue:explain	Claim:assertion	-	confident	informed	1	their subjective definition of what quality is	-
+2982	4:11:34	And that's not what we care about.	Judge:verdict	Claim:assertion	short punch line after a long one	confident	informed	2	not what we care about	-
+2983	4:11:36	Now, LinkedIn, if we're looking for somebody there, the best fit is probably somebody who thrives in long form writing, right?	Pivot:new topic	Teach:tip	named person or brand	matter-of-fact	informed	1	thrives in long form writing	-
+2984	4:11:44	They probably need to know some penmanship and have a little bit of abilities there.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	know some penmanship	-
+2985	4:11:48	But it's not going to be somebody that excels at writing long form articles necessarily.	Disagree:correct	Contrast:expectation vs reality	-	confident	informed	2	excels at writing long form articles necessarily	-
+2986	4:11:51	This is somebody who is able to take a couple of sentences and structure them together in a way that not only hooks attention but holds attention throughout the post.	Continue:explain	Teach:tip	-	confident	informed	1	hooks attention but holds attention	-
+2987	4:12:01	What's going to usually work here is a writer who is skilled in crafting high value concise content that sparks conversation.	Continue:explain	Teach:tip	-	confident	informed	1	content that sparks conversation	-
+2988	4:12:09	That last part is key.	Judge:verdict	Re-hook:best part coming	short punch line after a long one	confident	curious	2	That last part is key.	-
+2989a	4:12:09	You want to especially with how LinkedIn and we talked about it earlier	Callback:returns to an earlier point	Aside:self-talk or meta	-	matter-of-fact	informed	1	we talked about it earlier	False start before he restarts the point.
+2989b	4:12:09	but I'm just going to hit it again because LinkedIn is one of the ones that I'm most excited about this year.	Continue:explain	Claim:assertion	superlative; named person or brand	excited	curious	2	the ones that I'm most excited about	-
+2990	4:12:18	LinkedIn right now, if you get engagement on the platform, everyone sees.	Continue:explain	Claim:assertion	named person or brand	excited	surprised	2	everyone sees	-
+2991	4:12:22	It's crazy.	Judge:verdict	Aside:demo reaction	short punch line after a long one	awed	surprised	2	It's crazy.	-
+2992	4:12:22	It It literally is true virality.	Escalate:sharper claim	Claim:assertion	superlative	excited	wanting	2	true virality	-
+2993	4:12:25	And so what you want is somebody who understands not only how to provide value,	Continue:explain	Teach:tip	direct you	confident	informed	1	understands not only how to provide value	-
+2994	4:12:30	but how to provide value that sparks conversation in the comments.	Escalate:sharper claim	Teach:tip	-	confident	informed	2	sparks conversation in the comments	-
+2995	4:12:34	That is what is going to drive awareness beyond just your current following.	Continue:explain	Stakes:gain	-	confident	wanting	2	drive awareness beyond just your current following	-
+2996	4:12:38	And the red flag is somebody who is too focused on formal and corporate writing.	Continue:add	Teach:warning	-	confident	called out	2	too focused on formal and corporate writing	-
+2997	4:12:43	You would bet that that's what you want on LinkedIn, right?	Continue:explain	Viewer voice:voices an objection	direct you	confident	called out	2	You would bet that that's what you want	-
+2998a	4:12:47	It's a bunch of business people in suits and	Continue:explain	Viewer voice:voices an objection	-	sarcastic	amused	1	business people in suits	Profanity muted in the captions.
+2998b	4:12:47	No, that.	Disagree:rebut	Claim:assertion	short punch line after a long one; pattern break	defiant	amused	2	No, that.	Profanity muted in the captions.
+2999	4:12:48	That's the reason why you don't want that.	Continue:explain	Claim:assertion	-	confident	surprised	2	That's the reason why you don't want that.	-
+3000	4:12:52	Everybody does that.	Continue:explain	Problem:status quo	short punch line after a long one	confident	validated	2	Everybody does that.	-
+3001	4:12:52	Everybody sounds like they're in their elevator pitch, you know, in a interview with like a board full of like 10 different people trying to sound all stiff and proper.	Continue:explain	Problem:status quo	rule of three or repetition	sarcastic	amused	2	trying to sound all stiff and proper	-
+3002	4:13:04	Nobody gives a about that.	Judge:criticize	Claim:assertion	short punch line after a long one; pattern break	defiant	amused	3	Nobody gives a about that.	Profanity muted in the captions.
+3003	4:13:05	The more human and the more personable you are, actually, the more you will stand out on that platform.	Continue:explain	Claim:rule	-	confident	hopeful	2	the more you will stand out	-
+3004	4:13:09	And so you want to make sure it's somebody who if they're writing on your behalf is able to understand your personality and inject that into the content rather than taking it out.	Continue:explain	Teach:tip	direct you	confident	informed	1	inject that into the content	-
+3005	4:13:20	Now, if you're hiring for YouTube long form specifically, you're going to be looking for an editor who understands that your opening 15 to 30 seconds is the most crucial part of your entire video.	Pivot:new topic	Teach:tip	specific number; superlative	confident	informed	2	the most crucial part of your entire video	-
+3006	4:13:30	And if you don't nail that, the rest doesn't matter.	Escalate:raise stakes	Stakes:cost of not acting	direct you	confident	anxious or FOMO	2	the rest doesn't matter	-
+3007	4:13:31	They also need to be somebody who then understands that throughout the video they need to be creating tension, stakes, open loops, some sort of reason for the viewer to continue watching.	Continue:add	Teach:tip	rule of three or repetition	confident	informed	1	tension, stakes, open loops	-
+3008	4:13:46	They need to understand that if you do deliver all the value of the video in the opening 3 minutes, why would they remain for the next 10?	Continue:explain	Stakes:cost of not acting	specific number	confident	curious	2	why would they remain for the next 10?	-
+3009	4:13:52	So, they need to understand good storytelling and engaging editing,	Continue:explain	Teach:tip	-	confident	informed	1	good storytelling and engaging editing	-
+3010	4:13:55	but they also need to understand the subject matter enough that they are competent and aware of the subject matter so they can sprinkle the value throughout the video rather than giving it all in the upfront.	Continue:add	Teach:tip	-	confident	informed	1	sprinkle the value throughout the video	-
+3011	4:14:07	Because, as we talked about before, YouTube loves watch time.	Callback:returns to an earlier point	Claim:assertion	named person or brand	matter-of-fact	informed	1	YouTube loves watch time	-
+3012	4:14:11	And so, that's what you're going to want to look for in a YouTube editor.	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	what you're going to want to look for	-
+3013	4:14:14	Huge red flag here is if you're hiring a videographer for your YouTube, if it's somebody who overemphasizes very traditional styles of production.	Continue:add	Teach:warning	superlative	confident	called out	2	Huge red flag	-
+3014	4:14:22	Maybe you're a running gun operation doing more vlog style content and they want to stop every scene, every moment and ensure that the lighting is perfect, the composition is perfect.	Continue:example-of	Proof:example	rule of three or repetition	matter-of-fact	informed	1	the lighting is perfect, the composition is perfect	-
+3015	4:14:34	They want to they aren't willing to use zoom lenses.	Continue:add	Proof:example	-	matter-of-fact	informed	1	aren't willing to use zoom lenses	-
+3016	4:14:38	They only use primes.	Continue:add	Proof:example	short punch line after a long one	sarcastic	amused	1	They only use primes.	-
+3017	4:14:38	Not going to work, right?	Judge:verdict	Claim:assertion	short punch line after a long one	confident	validated	2	Not going to work, right?	-
+3018	4:14:41	You want to make sure that their technical skills align with the technical needs of the role.	Continue:explain	Payoff:lesson	-	calm teacher	informed	1	technical skills align with the technical needs	-
+3019	4:14:45	All right, the next section is start lean and grow intentionally.	Pivot:new topic	Teach:framework name	-	matter-of-fact	informed	1	start lean and grow intentionally	-
+3020	4:14:50	I laugh because uh this is a a huge problem that I see with media teams and then they have to do massive layoffs.	Continue:explain	Problem:pain	-	amused	called out	2	they have to do massive layoffs	-
+3021	4:14:57	Avoid overhiring too early.	Continue:add	Teach:warning	-	confident	informed	2	Avoid overhiring too early.	-
+3022	4:14:59	A small, high impact, nimble seal team six style team will accomplish so much more than a bloated inefficient team.	Continue:explain	Claim:assertion	named person or brand	confident	motivated	2	seal team six style team	-
+3023	4:15:08	I believe in hiring specialists,	Continue:add	Claim:assertion	-	confident	informed	1	I believe in hiring specialists	-
+3024	4:15:10	but early on these specialists need to be willing to be multifunctional, okay?	Continue:add	Teach:tip	-	confident	informed	2	willing to be multifunctional	-
+3025	4:15:16	They have to wear multiple hats.	Continue:explain	Teach:tip	-	confident	informed	1	wear multiple hats	-
+3026	4:15:16	You might have somebody who is specializing in YouTube long form editing,	Continue:example-of	Proof:example	direct you	matter-of-fact	informed	1	specializing in YouTube long form editing	-
+3027	4:15:20	but you're probably going to need them to cut some short clips and maybe even create some thumbnails.	Continue:add	Proof:example	-	matter-of-fact	informed	1	cut some short clips	-
+3028	4:15:25	That is okay.	Agree:confirm	Viewer voice:permission	short punch line after a long one	empathetic	relieved	2	That is okay.	-
+3029	4:15:25	In the beginning, that is what you're going to need.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	In the beginning	-
+3030	4:15:28	And so, you need to make sure that you emphasize that in the hiring process.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	emphasize that in the hiring process	-
+3031	4:15:32	Here's an example.	Continue:example-of	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	Here's an example.	-
+3032	4:15:32	If you're at the very beginning stages and you're limited on budget, you probably need a videographer and an editor,	Continue:explain	Proof:example	direct you	matter-of-fact	informed	1	limited on budget	-
+3033	4:15:39	but you might not be able to afford hiring both.	Continue:add	Problem:obstacle	-	empathetic	validated	1	might not be able to afford hiring both	-
+3034	4:15:42	And so, you're going to hire somebody who can do both.	Answer:closes a question	Teach:tip	-	confident	relieved	2	hire somebody who can do both	-
+3035	4:15:44	Somebody who can film and edit.	Continue:explain	Teach:tip	-	matter-of-fact	informed	1	Somebody who can film and edit.	-
+3036	4:15:48	You gain a lot of efficiencies in that.	Continue:add	Stakes:gain	-	confident	informed	1	a lot of efficiencies	-
+3037	4:15:50	Ultimately, down the road, you're going to want to send them down one path or the other so that they can be the specialist and you can get the most out of their skill set.	Continue:add	Teach:tip	-	calm teacher	informed	1	send them down one path or the other	-
+3038	4:15:58	But in the beginning, you have to have people wearing multiple hats.	Callback:repeats a phrase	Claim:rule	rule of three or repetition	confident	informed	1	wearing multiple hats	-
+3039	4:16:02	So again, if you need a videographer and editor and you have a very limited budget, I recommend hiring somebody who is skilled at both.	Callback:recap	Teach:tip	rule of three or repetition	confident	informed	1	hiring somebody who is skilled at both	-
+3040	4:16:11	Now, you need to make sure you identify which one is the priority.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	identify which one is the priority	-
+3041	4:16:12	If you prioritize really good filming and steady hand and all that great question asking.	Continue:example-of	Proof:example	-	calm teacher	informed	1	really good filming and steady hand	-
+3042	4:16:19	And maybe they're not as good at editing, maybe that is an okay concession to make at the stage you were currently at.	Continue:add	Viewer voice:permission	-	empathetic	relieved	1	an okay concession to make	-
+3043	4:16:25	Now, why does this actually matter?	Pivot:zoom out	Setup:rhetorical question	unanswered question	calm teacher	curious	2	why does this actually matter?	-
+3044	4:16:27	Like, why do we want to not overhire?	Continue:explain	Setup:rhetorical question	rule of three or repetition	calm teacher	curious	1	why do we want to not overhire?	-
+3045	4:16:29	I mean, it seems obvious,	Agree:concede	Viewer voice:empathy	-	matter-of-fact	validated	1	it seems obvious	-
+3046	4:16:32	but I'm going to run through just so that you really understand why you should avoid this.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct you	calm teacher	curious	1	so that you really understand why	-
+3047	4:16:35	Number one, you avoid unnecessary payroll expenses before proving the ROI on content.	Answer:answers own question	Stakes:gain	list counter	confident	informed	1	avoid unnecessary payroll expenses	-
+3048	4:16:40	I truly believe that anybody who does content correctly will get an ROI literally no matter what they do, even as an employee.	Continue:explain	Claim:assertion	superlative	confident	hopeful	2	literally no matter what they do	-
+3049	4:16:48	However, you might not be doing it good, and you might not be at the point where you can actually hire enough people or the right people to do it well.	Agree:concede	Problem:obstacle	direct you	confident	called out	2	you might not be doing it good	-
+3050	4:16:56	And if that's the case, then you might be putting out content that sucks and doesn't provide anything.	Escalate:raise stakes	Problem:pain	direct you	confident	called out	2	content that sucks	-
+3051	4:17:01	In which case, I don't know that I'd be scaling your team up from there.	Judge:verdict	Teach:tip	-	confident	informed	1	I'd be scaling your team	-
+3052	4:17:04	You're just going to be hiring more people that are not capable at actually driving awareness to your content, which means you're driving your ROI down because you're adding headcount and payroll,	Continue:explain	Stakes:cost of not acting	direct you	confident	anxious or FOMO	2	driving your ROI down	-
+3053	4:17:14	but you're not adding any profitability or revenue to the company from the content.	Escalate:raise stakes	Stakes:cost of not acting	-	confident	anxious or FOMO	2	not adding any profitability or revenue	-
+3054	4:17:21	If you keep the team smaller and don't hire too quickly, well, you also keep operations nimble, making it flexible, easy to pivot and move around as needed.	Continue:add	Stakes:gain	rule of three or repetition	confident	informed	1	keep operations nimble	-
+3055	4:17:31	I can't tell you how many times I've had to change process, priorities, everything, because one, platforms are constantly evolving and changing and requiring new things for you to win,	Continue:explain	Proof:personal story	-	sincere	validated	2	I can't tell you how many times	-
+3056	4:17:39	but also your client.	Continue:add	Claim:assertion	short punch line after a long one	matter-of-fact	informed	1	but also your client	-
+3057	4:17:42	If you're building a team for the CEO or founder, or if you are the CEO and founder yourself, your desired outcomes, your preferences are going to change.	Continue:explain	Claim:generalization	direct you	matter-of-fact	informed	1	your preferences are going to change	-
+3058	4:17:52	You might really enjoy doing vlogging for a while and then go into a season where things are stressful and you don't want to have a camera around all the time and you need to make more sit down direct to camera style content like this.	Continue:example-of	Proof:example	direct you	calm teacher	validated	1	a season where things are stressful	-
+3059	4:18:02	Well, you need a nimble team that is able to pivot and reverse engineer those needs.	Continue:explain	Payoff:lesson	direct you	confident	informed	2	you need a nimble team	-
+3060a	4:18:07	If you have a massive bloated team, oftentimes,	Continue:add	Problem:obstacle	direct you	matter-of-fact	informed	1	a massive bloated team	-
+3060b	4:18:07	I mean, think of it like, you know, if you're turning on a dime in a little speedboat, it's not going to be that difficult.	Continue:explain	Proof:analogy	-	calm teacher	informed	1	turning on a dime in a little speedboat	Chunk ends mid-analogy.

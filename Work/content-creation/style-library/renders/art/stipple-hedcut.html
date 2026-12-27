@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?display=block&family=Playfair+Display:wght@800&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#FBF9F3;color:#111;font-family:'Old Standard TT'}body>*{position:absolute}h1{left:60px;top:84px;width:960px;font:800 84px/88px 'Playfair Display';letter-spacing:-2px}
+.s{left:60px;width:330px;border-top:3px solid #111;padding-top:12px;font-size:37px;line-height:43px}.s b{display:block;font:800 46px/54px 'Playfair Display'}</style>
+<canvas id=c width=1080 height=1350 style="left:0;top:0"></canvas>
+<p style="left:60px;top:36px;font:italic 400 34px 'Old Standard TT'">Rahul on GTM</p>
+<h1>Find the buying signal before you write the email</h1>
+<div class=s style="top:420px"><b>Watch</b>A company posts its first sales job.</div>
+<div class=s style="top:690px"><b>Check</b>Is it a company you can help?</div>
+<div class=s style="top:960px"><b>Write</b>One email about that one change.</div>
+<script>
+const im=new Image;im.src='../../images/art/stipple-hedcut-3.jpg';document.fonts.ready;
+im.onload=()=>{
+// work at 1.5x photo size: W,H are page pixels of the portrait
+const S=1.12,W=667*S|0,H=1000*S|0,OX=372,OY=300;const o=document.createElement('canvas');o.width=W;o.height=H;const q=o.getContext('2d');q.drawImage(im,0,0,W,H);
+const d=q.getImageData(0,0,W,H).data,L=new Float32Array(W*H);for(let i=0;i<W*H;i++)L[i]=d[i*4]/255;
+// hand drawn mask round head and shoulders
+const P=[[590,150],[610,100],[650,60],[700,40],[760,36],[820,50],[870,90],[905,130],[925,200],[935,255],[962,265],[970,300],[955,340],[938,370],[962,430],[966,480],[950,530],[915,553],[930,592],[1012,622],[1012,754],[512,754],[512,612],[590,572],[655,572],[610,545],[587,490],[580,440],[602,400],[585,360],[572,310],[574,285],[590,272],[592,230],[583,190]].map(p=>[(p[0]-512)*1.334*S,(p[1]-4)*1.334*S]);
+q.fillStyle='#000';q.fillRect(0,0,W,H);q.fillStyle='#fff';q.beginPath();P.forEach((p,i)=>q[i?'lineTo':'moveTo'](...p));q.fill();const md=q.getImageData(0,0,W,H).data;
+const blur=(a,r)=>{let t=new Float32Array(W*H),u=new Float32Array(W*H);for(let y=0;y<H;y++){let s=0;for(let x=-r;x<W+r;x++){s+=a[y*W+Math.min(W-1,Math.max(0,x+r))]-(x>=0||1?a[y*W+Math.min(W-1,Math.max(0,x-r-1))]:0);if(x>=0&&x<W)t[y*W+x]=s/(2*r+1)}s=0}
+ for(let x=0;x<W;x++){let s=0;for(let k=-r;k<=r;k++)s+=t[Math.min(H-1,Math.max(0,k))*W+x];for(let y=0;y<H;y++){u[y*W+x]=s/(2*r+1);s+=t[Math.min(H-1,y+r+1)*W+x]-t[Math.max(0,y-r)*W+x]}}return u};
+const bl=(a,r)=>{const t=new Float32Array(W*H),u=new Float32Array(W*H);for(let y=0;y<H;y++){let s=0;for(let k=-r;k<=r;k++)s+=a[y*W+Math.min(W-1,Math.max(0,k))];for(let x=0;x<W;x++){t[y*W+x]=s/(2*r+1);s+=a[y*W+Math.min(W-1,x+r+1)]-a[y*W+Math.max(0,x-r)]}}for(let x=0;x<W;x++){let s=0;for(let k=-r;k<=r;k++)s+=t[Math.min(H-1,Math.max(0,k))*W+x];for(let y=0;y<H;y++){u[y*W+x]=s/(2*r+1);s+=t[Math.min(H-1,y+r+1)*W+x]-t[Math.max(0,y-r)*W+x]}}return u};
+const F=bl(L,1),B=bl(bl(L,30),30),C=bl(bl(L,7),7),M=bl(bl(Float32Array.from({length:W*H},(_,i)=>md[i*4]/255),5),5);
+// tone: local contrast plus overall level
+const D=new Float32Array(W*H);for(let i=0;i<W*H;i++){let v=F[i]+(F[i]-B[i])*.75+(F[i]-C[i])*1.5;D[i]=md[i*4]>128?Math.min(1,Math.max(0,1-(v-.02)/.7)+(M[i]<.86?.42:0)):0;if(D[i]>1)D[i]=1}
+// direction field: smoothed structure tensor, blended with the round form of the head
+const G=bl(L,2),xx=new Float32Array(W*H),xy=new Float32Array(W*H),yy=new Float32Array(W*H);
+for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++){const i=y*W+x,a=G[i+1]-G[i-1],b=G[i+W]-G[i-W];xx[i]=a*a;xy[i]=a*b;yy[i]=b*b}
+const X=bl(bl(xx,7),7),Y=bl(bl(xy,7),7),Z=bl(bl(yy,7),7),cx=258*1.334*S,cy=290*1.334*S,T=new Float32Array(W*H);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=y*W+x;let c2=X[i]-Z[i],s2=2*Y[i];const rx=(x-cx)/1,ry=(y-cy)/1.5,r=Math.hypot(rx,ry)+1,w=.0009;c2+=w*(rx*rx-ry*ry)/r/r;s2+=w*2*rx*ry/r/r;T[i]=.5*Math.atan2(s2,c2)+Math.PI/2}
+// evenly spaced lines through the field, dots strung along each line
+const sep=6.1,gs=sep,GW=Math.ceil(W/gs)+1,g=new Map(),key=(x,y)=>(x/gs|0)+(y/gs|0)*GW,near=(x,y,m,id)=>{const a=x/gs|0,b=y/gs|0;for(let j=-1;j<2;j++)for(let k=-1;k<2;k++){const l=g.get(a+k+(b+j)*GW);if(l)for(const p of l)if(p[2]!==id&&(p[0]-x)**2+(p[1]-y)**2<m*m)return 1}return 0},put=(x,y,id)=>{const k=key(x,y);g.has(k)||g.set(k,[]);g.get(k).push([x,y,id])};
+const x=c.getContext('2d');x.fillStyle='#111';let id=0;const seeds=[[cx,cy]];const inb=(a,b)=>a>2&&b>2&&a<W-2&&b<H-2;
+const dot=(a,b,t)=>{const v=D[(b|0)*W+(a|0)];if(v<.09)return;const r=.6+v**1.1*3.1;x.beginPath();if(v>.8){x.ellipse(a+OX,b+OY,r*1.25,r*.95,t,0,7)}else x.arc(a+OX,b+OY,r,0,7);x.fill()};
+const line=(sx,sy)=>{if(!inb(sx,sy)||near(sx,sy,sep*.93,-1))return;id++;const pts=[];for(const dir of[1,-1]){let a=sx,b=sy,pt=null,acc=dir>0?0:sep;for(let n=0;n<900;n++){let t=T[(b|0)*W+(a|0)],u=Math.cos(t),v=Math.sin(t);if(pt?(u*pt[0]+v*pt[1]<0):dir<0){u=-u;v=-v}pt=[u,v];if(n||dir>0){pts.push([a,b]);if(acc<=0){dot(a,b,t);acc=sep}}acc-=1.5;a+=u*1.5;b+=v*1.5;if(!inb(a,b)||near(a,b,sep*.62,id))break}}
+ for(let i=0;i<pts.length;i+=2)put(...pts[i],id);for(let i=0;i<pts.length;i+=4){const t=T[(pts[i][1]|0)*W+(pts[i][0]|0)];for(const k of[1,-1])seeds.push([pts[i][0]-Math.sin(t)*sep*k,pts[i][1]+Math.cos(t)*sep*k])}};
+for(let i=0;i<seeds.length;i++)line(...seeds[i]);for(let b=4;b<H;b+=5)for(let a=4;a<W;a+=5)line(a,b);
+};im.decode().then(()=>0)
+</script>

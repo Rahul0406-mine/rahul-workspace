@@ -1,0 +1,259 @@
+3826	5:23:28	There's so many different ways to do this,	Continue:add	Claim:generalization	-	matter-of-fact	informed	1	so many different ways to do this	-
+3827	5:23:31	but we all know the feeling when you are publicly recognized for something that you did well.	Continue:explain	Viewer voice:empathy	direct you	sincere	validated	2	we all know the feeling	-
+3828	5:23:37	It feels good and it makes you want to do more of it.	Continue:explain	Claim:generalization	direct you	sincere	validated	1	makes you want to do more of it	-
+3829	5:23:39	And number three, don't be the leader that says all this and does completely different.	Continue:add	Teach:warning	list counter; direct you	confident	called out	2	don't be the leader that says all this	-
+3830	5:23:44	Those are the worst.	Judge:criticize	Claim:assertion	short punch line after a long one; superlative	frustrated	validated	2	Those are the worst	-
+3831	5:23:45	They breed no trust and everyone eventually wants to leave that team because they know that they are part of horseshit.	Continue:explain	Problem:pain	-	frustrated	validated	2	They breed no trust	-
+3832	5:23:53	That's just the reality.	Judge:verdict	Claim:assertion	short punch line after a long one	confident	validated	1	That's just the reality	-
+3833	5:23:53	And there's a lot of these leaders out there.	Continue:add	Problem:status quo	-	matter-of-fact	validated	1	a lot of these leaders out there	-
+3834	5:23:56	The majority of people that lead a company preach these core values but don't actually uphold them themselves.	Escalate:sharper claim	Problem:status quo	-	frustrated	validated	2	preach these core values but don't actually uphold	-
+3835	5:24:03	Lead by example.	Continue:add	Teach:tip	short punch line after a long one	confident	motivated	2	Lead by example	-
+3836	5:24:03	I remember a really good story actually is um back in my uh church days, I was on a worship team.	Continue:example-of	Proof:personal story	-	sincere	curious	1	back in my uh church days	-
+3837	5:24:11	The worship team is like the band that plays the music before the sermon happens.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	like the band that plays the music	-
+3838	5:24:14	And I remember the youth pastor said something so powerful to me and it stuck and it it's how I've thought of myself in any leadership role to date.	Continue:add	Proof:personal story	open loop	sincere	curious	2	said something so powerful to me	-
+3839	5:24:23	Caleb, when you are up on stage playing bass in the worship team, everyone in the youth group is looking at you as an example.	Answer:delivers a promise	Proof:authority or quote	delayed reveal; named person or brand	sincere	moved	2	looking at you as an example	Caleb quoting what the youth pastor said to him.
+3840	5:24:30	And whatever you do, they're going to do 10 times.	Escalate:bigger number	Proof:authority or quote	specific number	sincere	surprised	2	they're going to do 10 times	Still the youth pastor's words as Caleb recalls them.
+3841	5:24:33	And how I apply that to leadership is if I am slow to respond, they're going to be slower to respond.	Continue:explain	Claim:rule	-	calm teacher	informed	1	they're going to be slower to respond	-
+3842	5:24:40	If I show up late to meetings, they're going to show up really late to meetings.	Continue:add	Claim:rule	rule of three or repetition	calm teacher	informed	1	show up really late to meetings	-
+3843	5:24:45	If we're a remote work environment and I show up on calls all the time in my PJs, guess what they're going to do?	Continue:add	Setup:rhetorical question	rule of three or repetition; direct you	amused	amused	2	guess what they're going to do	-
+3844	5:24:50	Show up in their PJs.	Answer:answers own question	Payoff:reveal	short punch line after a long one	amused	amused	2	Show up in their PJs	-
+3845	5:24:50	And maybe that's fine in your company culture,	Agree:concede	Viewer voice:permission	direct you	calm teacher	validated	1	maybe that's fine in your company culture	-
+3846	5:24:53	but maybe it's not.	Disagree:correct	Claim:assertion	short punch line after a long one	calm teacher	informed	1	but maybe it's not	-
+3847	5:24:53	Whatever you do, they're going to do times 10.	Callback:repeats a phrase	Claim:rule	rule of three or repetition; specific number	confident	motivated	2	they're going to do times 10	-
+3848	5:24:57	Lead by example.	Callback:repeats a phrase	Teach:tip	rule of three or repetition; short punch line after a long one	confident	motivated	2	Lead by example	-
+3849	5:24:57	If you have a team that is operating in a way that you do not like, take a look at yourself and how you're operating as the first point.	Continue:explain	Teach:tip	direct you	confident	called out	2	take a look at yourself	-
+3850	5:25:06	More than likely, you are leading them by example in the wrong way.	Escalate:sharper claim	Problem:mistake	direct you	confident	called out	2	leading them by example in the wrong way	-
+3851	5:25:08	And just because you're the leader doesn't mean that you can hold yourself to a different standard.	Continue:add	Claim:rule	direct you	confident	called out	2	hold yourself to a different standard	-
+3852	5:25:13	If anything, you need to be the one that holds the standard and sets it and maintains that bar as high as possible.	Escalate:sharper claim	Teach:tip	direct you; superlative	confident	motivated	2	maintains that bar as high as possible	-
+3853	5:25:19	So, for example, maybe contrary to some of the like, you know, hardcore examples I've been using here, Patagonia has a really beautiful team culture.	Continue:example-of	Proof:case study	named person or brand	sincere	curious	1	Patagonia has a really beautiful team culture	-
+3854	5:25:29	They prioritize environmental responsibility, integrity, and work life balance.	Continue:explain	Proof:case study	rule of three or repetition	matter-of-fact	informed	1	integrity, and work life balance	-
+3855	5:25:33	And guess what?	Continue:add	Setup:rhetorical question	delayed reveal	confident	curious	1	And guess what?	-
+3856	5:25:36	They actually do it.	Answer:answers own question	Payoff:reveal	short punch line after a long one	confident	impressed	2	They actually do it	-
+3857	5:25:36	So, here's how they reinforce those core values.	Pivot:zoom in	Setup:context	tease of what's coming	calm teacher	curious	1	here's how they reinforce those core values	-
+3858	5:25:39	They hire for alignment, right?	Continue:add	Proof:case study	-	matter-of-fact	informed	1	They hire for alignment	-
+3859	5:25:39	They prioritize candidates who are passionate about sustainability and outdoor activism.	Continue:explain	Proof:case study	-	matter-of-fact	informed	1	passionate about sustainability and outdoor activism	-
+3860	5:25:44	That's the DNA of the company and the brand.	Continue:explain	Claim:assertion	-	confident	informed	1	the DNA of the company and the brand	-
+3861	5:25:47	And so they want to make sure that the people that work on it also are in alignment with those values.	Continue:explain	Proof:case study	-	matter-of-fact	informed	1	in alignment with those values	-
+3862	5:25:54	Number two is they recognize and reward employees.	Continue:add	Proof:case study	list counter	matter-of-fact	informed	1	Number two is they recognize and reward	-
+3863	5:25:56	Employees who contribute to the environmental causes or develop innovative solutions for sustainability are actually publicly celebrated and even receive grants to further their initiatives whether it's within or outside of the organization.	Continue:explain	Proof:case study	-	matter-of-fact	impressed	1	even receive grants	-
+3864	5:26:09	And for leading by example, their founder sets the standard by literally running the company with the same principles that he lives by.	Continue:add	Proof:case study	-	sincere	impressed	1	the same principles that he lives by	-
+3865	5:26:18	Giving 1% of sales to the planet.	Continue:example-of	Proof:number	specific number	matter-of-fact	impressed	1	1% of sales to the planet	-
+3866	5:26:21	He even closes the office on powder days to give employees the opportunity to go serve or go skiing.	Escalate:sharper claim	Proof:example	-	sincere	surprised	2	closes the office on powder days	-
+3867	5:26:27	And he treats his work like it's a mission, not just an activity that he's doing to get a paycheck.	Continue:add	Contrast:reframe	-	sincere	motivated	2	like it's a mission, not just an activity	-
+3868	5:26:31	Now, the next point here is to be transparent about decisions.	Pivot:new topic	Teach:step	list counter	calm teacher	informed	1	be transparent about decisions	-
+3869	5:26:36	You're never going to have a scenario where everyone agrees with every decision that you make.	Continue:explain	Claim:generalization	direct you	calm teacher	validated	1	everyone agrees with every decision	-
+3870	5:26:39	That is okay.	Agree:concede	Viewer voice:permission	short punch line after a long one	empathetic	relieved	1	That is okay	-
+3871	5:26:41	But what I would recommend is trying your very best to provide them the understanding of why you made the decision.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	the understanding of why you made the decision	-
+3872	5:26:48	The quickest way that leaders lose trust is keeping their team in the dark when there's a lot of changes occurring.	Escalate:raise stakes	Stakes:cost of not acting	superlative	confident	anxious or FOMO	2	The quickest way that leaders lose trust	-
+3873	5:26:55	So, here's what transparency actually looks like in leadership.	Pivot:zoom in	Setup:context	tease of what's coming	calm teacher	curious	1	what transparency actually looks like	-
+3874	5:26:57	If a project gets canled, especially last minute, explain why and how it impacts the bigger picture.	Continue:example-of	Teach:step	direct you	calm teacher	informed	1	explain why and how it impacts	-
+3875	5:27:02	I remember one time having an editor who had been working 13 hours a day on a project for probably 5 or 6 days straight.	Continue:example-of	Proof:personal story	specific number	sincere	curious	1	working 13 hours a day	-
+3876	5:27:08	Huge edit.	Continue:add	Proof:personal story	short punch line after a long one	matter-of-fact	informed	1	Huge edit	-
+3877	5:27:08	She had put so much effort into it.	Continue:add	Proof:personal story	-	empathetic	informed	1	put so much effort into it	-
+3878	5:27:11	It was an incredible piece.	Judge:praise	Proof:personal story	-	sincere	informed	1	an incredible piece	-
+3879	5:27:14	But the person we were editing it for didn't like it.	Reverse:twist	Proof:personal story	-	matter-of-fact	surprised	2	didn't like it	-
+3880	5:27:16	But it sucked for this editor.	Continue:add	Problem:pain	-	empathetic	moved	1	it sucked for this editor	-
+3881	5:27:18	And instead of me just cancing the upload and not giving them the why, I explain to them how we want to create a an environment for the talent we're working with where they trust us.	Continue:explain	Proof:personal story	-	sincere	informed	1	not giving them the why	-
+3882	5:27:31	And the way that we earn that trust is if there is a piece of content that they don't like and they don't want to be put out, we abide by that.	Continue:explain	Claim:rule	-	sincere	informed	1	the way that we earn that trust	-
+3883	5:27:38	We honor that.	Continue:add	Connect:care or values	short punch line after a long one	sincere	informed	1	We honor that	-
+3884	5:27:38	If we do that, they are going to feel more comfortable opening up and revealing more and being more transparent and vulnerable with their emotions in future content because they know if they don't like it, it's not going to go out.	Continue:explain	Stakes:gain	-	sincere	informed	1	feel more comfortable opening up	-
+3885	5:27:51	But in that scenario, rather than just leaving her in the dark and being like, "Hey, I know you spent 6 days, 13 hours a day working on this and now last minute I'm coming in and cutting this." I explained the why of why we were cutting it and why this impacts future content and how it'll make our team more effective moving forward.	Callback:returns to an earlier point	Payoff:conclusion	-	sincere	informed	1	I explained the why	-
+3886	5:28:08	Number two is own your mistakes.	Continue:add	Teach:step	list counter	confident	informed	1	Number two is own your mistakes	Second item under transparency.
+3887	5:28:10	Man, if I could say this one like 20 times in a row, I would.	Escalate:raise stakes	Aside:self-talk or meta	superlative; specific number	confident	curious	2	like 20 times in a row	-
+3888	5:28:12	I can't tell you how many times that I've had leaders in my life that make a mistake and just brush it off or acknowledge it as it's like, "Oh, well, that was part of the plan.	Continue:explain	Problem:mistake	-	frustrated	validated	2	make a mistake and just brush it off	-
+3889	5:28:23	That was intentional.	Continue:add	Problem:mistake	rule of three or repetition	sarcastic	amused	2	That was intentional	Caleb mimicking a leader covering a mistake.
+3890a	5:28:23	We meant to do that all along."	Continue:add	Problem:mistake	rule of three or repetition	sarcastic	amused	2	We meant to do that all along	Caleb mimicking a leader covering a mistake.
+3890b	5:28:23	Everyone sees through your They already know that you weren't intentionally trying to make that mistake.	Disagree:rebut	Claim:assertion	direct you	frustrated	called out	2	Everyone sees through your	A word is censored out of the captions after "your".
+3891	5:28:32	That was not part of the plan.	Callback:repeats a phrase	Claim:assertion	rule of three or repetition	defiant	called out	2	That was not part of the plan	-
+3892	5:28:34	Don't around and try and make yourself posture yourself to be smarter than you are.	Escalate:sharper claim	Teach:warning	direct you	frustrated	called out	2	posture yourself to be smarter than you are	A censored word is missing after "Don't".
+3893	5:28:39	Just to own it when you're wrong.	Continue:add	Teach:tip	direct you	confident	motivated	2	own it when you're wrong	-
+3894	5:28:39	The amount of times that you're going to gain respect from people when you do that is zero.	Continue:explain	Stakes:cost of not acting	specific number	confident	called out	2	gain respect from people	"That" seems to mean brushing a mistake off, not owning it.
+3895	5:28:45	When you actually own your mistake and you admit it to the team, the amount of respect you gain is infinite.	Escalate:bigger number	Stakes:gain	superlative; direct you	confident	motivated	3	the amount of respect you gain is infinite	-
+3896	5:28:52	It's unmeasurable.	Continue:add	Stakes:gain	short punch line after a long one	confident	motivated	2	It's unmeasurable	-
+3897	5:28:52	I am not in any way perfect.	Pivot:zoom in	Connect:personal backstory	-	humble	validated	1	I am not in any way perfect	-
+3898	5:28:56	Very much flawed.	Continue:add	Connect:personal backstory	short punch line after a long one	vulnerable	validated	1	Very much flawed	-
+3899	5:28:56	But I really always try to do my best.	Continue:explain	Connect:care or values	-	sincere	validated	1	always try to do my best	-
+3900	5:28:58	When I something up, even when it's small, I immediately try to own it with the team.	Continue:example-of	Proof:personal story	-	sincere	informed	1	immediately try to own it with the team	A censored word is missing after "When I".
+3901	5:29:05	I try to be the first person to call it out because we've all been in the scenario where somebody messes something up and you're on a group call and you're all kind of like vaguely hinting at what happened,	Continue:explain	Viewer voice:empathy	direct you	sincere	validated	1	we've all been in the scenario	-
+3902	5:29:14	but not I want to be the person that immediately says, "No, I this up.	Disagree:correct	Contrast:them vs us	-	confident	motivated	2	I want to be the person	A censored word is missing in "I this up".
+3903	5:29:17	I can't believe I did it.	Continue:add	Proof:example	-	vulnerable	informed	1	I can't believe I did it	Caleb voicing what he says to his team.
+3904	5:29:19	It caused all these problems.	Continue:add	Proof:example	rule of three or repetition	vulnerable	informed	1	It caused all these problems	Caleb voicing what he says to his team.
+3905a	5:29:21	Here's how we're going to move forward."	Continue:add	Proof:example	rule of three or repetition	confident	informed	1	Here's how we're going to move forward	Caleb voicing what he says to his team.
+3905b	5:29:21	And lastly, I highly recommend communicate pivots as soon as you can.	Pivot:new topic	Teach:step	list counter; direct you	calm teacher	informed	1	communicate pivots as soon as you can	-
+3906	5:29:28	Don't wait until the last minute.	Continue:explain	Teach:warning	direct you	confident	informed	1	Don't wait until the last minute	-
+3907	5:29:28	A lot of leaders, I think, procrastinate on this conversation because they're afraid of how the team is going to respond.	Continue:explain	Problem:mistake	-	empathetic	validated	1	procrastinate on this conversation	-
+3908	5:29:35	If you have to make some big pivot in how the team is going to operate, in output, in process, in cadence, whatever, it's a freaky thing.	Continue:explain	Viewer voice:empathy	direct you; rule of three or repetition	empathetic	validated	1	it's a freaky thing	-
+3909	5:29:43	Like, humans get used to it.	Continue:explain	Claim:generalization	-	matter-of-fact	informed	1	humans get used to it	-
+3910	5:29:46	We're creatures of habit, right?	Continue:add	Claim:generalization	-	matter-of-fact	validated	1	We're creatures of habit	-
+3911a	5:29:46	And so, when you come in to the team and say, "We're going to do things completely differently."	Continue:example-of	Setup:scene	direct you	matter-of-fact	informed	1	We're going to do things completely differently	-
+3911b	5:29:46	It sucks.	Judge:criticize	Problem:pain	short punch line after a long one	empathetic	validated	2	It sucks	-
+3912	5:29:50	Do it immediately.	Judge:verdict	Teach:tip	short punch line after a long one	confident	motivated	2	Do it immediately	-
+3913	5:29:53	The sooner that you do it, the more time you give your team to be able to digest this and accept the fact that they're going to have five times the amount of videos needing to go out per week rather than telling them the week before that you're going to do it.	Continue:explain	Stakes:gain	specific number; direct you	calm teacher	informed	1	the more time you give your team	-
+3914	5:30:07	Ultimately, the theme you're noticing here is transparency.	Callback:recap	Payoff:lesson	-	calm teacher	informed	2	the theme you're noticing here is transparency	-
+3915	5:30:08	Be more transparent with your team.	Continue:add	Teach:tip	direct you	confident	motivated	1	Be more transparent with your team	-
+3916	5:30:10	Share more with them.	Continue:add	Teach:tip	rule of three or repetition	confident	motivated	1	Share more with them	-
+3917	5:30:12	The more that you trust them, the more that they will return the favor and trust you.	Continue:explain	Stakes:gain	rule of three or repetition	sincere	hopeful	2	return the favor and trust you	-
+3918	5:30:15	Another great thing that you can do as a leader is pay attention to what your team cares about.	Pivot:new topic	Teach:tip	direct you	calm teacher	informed	1	pay attention to what your team cares about	-
+3919	5:30:19	If somebody on your team mentions the fact that they love Legos, maybe you take note of that and on their birthday you send them the Millennium Falcon uh Lego set, right?	Continue:example-of	Proof:example	named person or brand	amused	amused	2	the Millennium Falcon uh Lego set	-
+3920	5:30:28	Like something absurd like that that shows that like you care about them outside of work and you pay attention to what they care about and are passionate about beyond just editing.	Continue:explain	Claim:assertion	-	sincere	informed	1	you care about them outside of work	-
+3921	5:30:39	For example, another thing that I love to do that I think is very contrary to the majority of leaders is if one of my team members mentions to me that they're sick, rather than being skeptical and not believing them and assuming that they're just trying to, you know, cash in the day, take the day off, I actually like to go a really far.	Continue:example-of	Proof:personal story	open loop	sincere	curious	2	very contrary to the majority of leaders	-
+3922	5:30:57	I like to send them soup and bread or a pack of juices from like Prest or something of that nature.	Answer:delivers a promise	Proof:personal story	named person or brand	sincere	surprised	2	send them soup and bread	"Prest" is likely Pret (caption error).
+3923	5:31:03	I want to show them that I care about them because I do.	Continue:explain	Connect:care or values	-	sincere	moved	2	I care about them because I do	-
+3924	5:31:07	It's not just an act.	Continue:add	Contrast:reframe	-	sincere	moved	1	It's not just an act	-
+3925	5:31:07	It's actually just taking what is in here in my heart and putting it external.	Continue:explain	Connect:care or values	-	sincere	moved	2	in here in my heart	-
+3926	5:31:11	And this is amazing because if they're truly sick, cool.	Judge:praise	Claim:assertion	-	confident	informed	1	this is amazing	-
+3927	5:31:16	You're helping them get better.	Continue:explain	Stakes:gain	direct you	sincere	informed	1	You're helping them get better	-
+3928	5:31:18	You show that they care and you give them the freedom to be able to take the day to relax and rest rather than being anxious the whole time.	Continue:add	Stakes:gain	direct you	sincere	informed	1	give them the freedom	-
+3929	5:31:25	And on the flip side, if they are that very unique individual that's lying, they're going to feel really guilty about it and probably not want to do it the next time.	Continue:add	Stakes:gain	-	amused	amused	2	they're going to feel really guilty	-
+3930	5:31:32	And so either way, you win.	Answer:closes a question	Payoff:conclusion	short punch line after a long one; direct you	confident	validated	2	either way, you win	-
+3931	5:31:32	And lastly, I believe that you inspire loyalty in your team by providing them opportunities to grow.	Pivot:new topic	Claim:assertion	list counter; direct you	calm teacher	informed	1	inspire loyalty in your team	-
+3932	5:31:41	We're humans.	Continue:explain	Claim:generalization	short punch line after a long one	matter-of-fact	informed	1	We're humans	-
+3933	5:31:43	We're selfish.	Escalate:sharper claim	Claim:generalization	rule of three or repetition	matter-of-fact	surprised	2	We're selfish	-
+3934	5:31:43	We want to look out for our self-interest and what we get out of it.	Continue:explain	Claim:generalization	rule of three or repetition	matter-of-fact	informed	1	look out for our self-interest	-
+3935	5:31:48	And that's okay.	Agree:concede	Viewer voice:permission	short punch line after a long one	empathetic	relieved	1	And that's okay	-
+3936	5:31:48	So, make sure that on your team, you provide individuals the ability to scratch their selfish itch and grow.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	scratch their selfish itch and grow	-
+3937	5:31:57	Ultimately, the best teams aren't just efficient, they're invested in the mission.	Pivot:zoom out	Contrast:reframe	superlative	confident	motivated	2	aren't just efficient, they're invested in the mission	-
+3938	5:32:01	And this only happens when people see a future for themselves within the organization.	Continue:explain	Claim:rule	-	matter-of-fact	informed	1	see a future for themselves	-
+3939	5:32:05	And they only see a future for themselves within the organization if they see continual growth.	Continue:explain	Claim:rule	rule of three or repetition	matter-of-fact	informed	1	if they see continual growth	-
+3940	5:32:11	So here are three different ways that you can help build a culture of growth.	Pivot:zoom in	Setup:context	specific number; tease of what's coming	calm teacher	curious	1	three different ways that you can help	-
+3941	5:32:16	Like I've previously said,	Callback:returns to an earlier point	Aside:self-talk or meta	-	matter-of-fact	informed	1	Like I've previously said	-
+3942	5:32:17	but I'm going to emphasize it right now.	Continue:add	Aside:self-talk or meta	-	confident	informed	1	I'm going to emphasize it right now	-
+3943	5:32:19	Make sure to tie what individuals are doing to how the company is growing.	Continue:add	Teach:step	direct you	calm teacher	informed	1	tie what individuals are doing	-
+3944	5:32:24	Make sure every single team member sees how their individual contributions lead to the company's growth.	Continue:explain	Teach:step	rule of three or repetition	calm teacher	informed	1	every single team member sees	-
+3945	5:32:31	Number two, check in regularly on their career goals and aspirations.	Continue:add	Teach:step	list counter	calm teacher	informed	1	check in regularly on their career goals	-
+3946	5:32:36	Ensure that they are actually growing.	Continue:explain	Teach:tip	-	calm teacher	informed	1	Ensure that they are actually growing	-
+3947	5:32:39	We talked about that earlier,	Callback:returns to an earlier point	Aside:self-talk or meta	-	matter-of-fact	informed	1	We talked about that earlier	-
+3948	5:32:39	but what's amazing about doing that is the byproduct is they are loyal as to you if you actually genuinely care.	Continue:add	Stakes:gain	direct you	sincere	hopeful	2	they are loyal	Caption seems garbled at "loyal as to you".
+3949	5:32:46	Why would they want to leave?	Continue:explain	Setup:rhetorical question	-	confident	validated	2	Why would they want to leave?	-
+3950	5:32:49	Why would they leave somebody who is experienced further in their career, understands a lot of the landmines they're going to have to navigate through their career, and that actually cares about their growth, and wants to see them reach their full potential and their goals.	Escalate:sharper claim	Setup:rhetorical question	rule of three or repetition	confident	hopeful	2	reach their full potential and their goals	-
+3951	5:33:04	Nobody's going to leave that.	Answer:answers own question	Payoff:conclusion	short punch line after a long one	confident	validated	2	Nobody's going to leave that	-
+3952	5:33:04	And thirdly, we haven't really touched on this.	Pivot:new topic	Setup:context	list counter	matter-of-fact	curious	1	we haven't really touched on this	-
+3953	5:33:07	Give people stretch opportunities.	Continue:add	Teach:step	-	confident	informed	1	Give people stretch opportunities	-
+3954	5:33:10	Push them.	Escalate:sharper claim	Teach:tip	short punch line after a long one; rule of three or repetition	confident	motivated	2	Push them	-
+3955	5:33:10	Make them uncomfortable.	Escalate:sharper claim	Teach:tip	rule of three or repetition	confident	motivated	2	Make them uncomfortable	-
+3956	5:33:10	Give them opportunities that they would not imagine on their own that they could accomplish.	Continue:explain	Teach:tip	-	confident	motivated	1	opportunities that they would not imagine	-
+3957	5:33:17	What this does is one, it gives them opportunity to grow.	Continue:explain	Stakes:gain	list counter	calm teacher	informed	1	it gives them opportunity to grow	-
+3958	5:33:20	Cool.	Judge:praise	Aside:demo reaction	short punch line after a long one	amused	amused	1	Cool	Short throwaway praise before a "but"; not a demo.
+3959	5:33:22	Amazing.	Judge:praise	Aside:demo reaction	rule of three or repetition	amused	amused	1	Amazing	Short throwaway praise before a "but"; not a demo.
+3960	5:33:22	But it also shows them that you trust them.	Escalate:raise stakes	Stakes:gain	topper; direct you	sincere	hopeful	2	it also shows them that you trust them	-
+3961	5:33:24	Trust begets trust.	Continue:explain	Claim:rule	short punch line after a long one; rule of three or repetition	confident	informed	2	Trust begets trust	-
+3962	5:33:24	When you show your team that you trust them, they will show you in return trust to you.	Continue:explain	Claim:rule	direct you	calm teacher	informed	1	they will show you in return trust	-
+3963	5:33:34	Like I've said, I try to ask every new hire on any team that I'm running, what do you want to accomplish in your career?	Callback:returns to an earlier point	Proof:personal story	-	sincere	informed	1	what do you want to accomplish	-
+3964	5:33:42	What is your career goal?	Continue:add	Proof:personal story	rule of three or repetition	sincere	informed	1	What is your career goal?	Caleb voicing the question he asks new hires.
+3965	5:33:42	And this isn't just blowing smoke.	Disagree:rebut	Contrast:reframe	-	sincere	informed	1	this isn't just blowing smoke	-
+3966	5:33:44	It's literally how we tailor projects and opportunities for the individual working on the team.	Continue:explain	Proof:personal story	-	sincere	informed	1	how we tailor projects and opportunities	-
+3967	5:33:50	This accelerates their growth, accelerates their loyalty, and it makes them want to contribute more and help other people on the team realize their goals as well.	Escalate:raise stakes	Stakes:gain	rule of three or repetition	confident	motivated	2	accelerates their growth, accelerates their loyalty	-
+3968	5:34:00	One element of building a strong team culture is building an effective culture.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	building an effective culture	-
+3969	5:34:06	Typically on creative teams, you have a lot of individuals that are individual contributors.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	individuals that are individual contributors	-
+3970	5:34:13	They're makers.	Continue:explain	Setup:definition	short punch line after a long one	matter-of-fact	informed	1	They're makers	-
+3971	5:34:13	And often times in organizations, those makers get because people set up random meetings throughout the day.	Continue:add	Problem:pain	-	frustrated	validated	2	random meetings throughout the day	A censored word is missing after "makers get".
+3972	5:34:22	For a lot of individuals, a meeting is no big deal.	Continue:explain	Contrast:them vs us	-	matter-of-fact	informed	1	a meeting is no big deal	-
+3973	5:34:27	You hop on and then you got the next meeting.	Continue:example-of	Setup:scene	direct you	matter-of-fact	informed	1	you got the next meeting	-
+3974	5:34:28	Maybe you have a 30-minute gap.	Continue:add	Setup:scene	specific number	matter-of-fact	informed	1	a 30-minute gap	-
+3975	5:34:30	Okay, cool.	Continue:add	Setup:scene	-	amused	amused	1	Okay, cool	Caleb voicing a manager's inner thought.
+3976	5:34:30	I'll do some like random little assa tasks, send some emails, whatever.	Continue:add	Setup:scene	rule of three or repetition	amused	amused	1	random little assa tasks, send some emails, whatever	Caleb voicing a manager's inner thought.
+3977	5:34:33	If you're a creator, you're a maker, that ruins everything because your whole goal is to get into the flow state.	Reverse:twist	Contrast:them vs us	direct you; superlative	confident	validated	2	that ruins everything	-
+3978	5:34:41	And if you get into the flow state and you're editing and time is nothing, it's non-existent and you're just killing it.	Continue:explain	Setup:scene	direct you	excited	validated	2	you're just killing it	-
+3979	5:34:47	And then all of a sudden, ding, that Google calendar notification says meeting in 10 minutes.	Reverse:twist	Problem:pain	pattern break; named person or brand	frustrated	validated	2	ding, that Google calendar notification	-
+3980	5:34:54	Well, boom, done.	Escalate:sharper claim	Problem:pain	short punch line after a long one	frustrated	amused	2	Well, boom, done	-
+3981	5:34:54	It's over.	Continue:add	Problem:pain	short punch line after a long one; rule of three or repetition	frustrated	validated	2	It's over	-
+3982	5:34:54	Then you hop onto the call.	Continue:add	Setup:scene	direct you	sarcastic	amused	1	you hop onto the call	-
+3983	5:34:56	Amazing.	Doubt:sarcasm	Aside:joke	short punch line after a long one	sarcastic	amused	1	Amazing	-
+3984	5:34:56	Awesome.	Doubt:sarcasm	Aside:joke	rule of three or repetition	sarcastic	amused	1	Awesome	-
+3985	5:34:58	Call happens.	Continue:add	Setup:scene	short punch line after a long one	matter-of-fact	informed	1	Call happens	-
+3986	5:34:58	And then you try and get back in the edit.	Continue:add	Setup:scene	direct you	matter-of-fact	informed	1	try and get back in the edit	-
+3987	5:35:00	It's going to take you 30 to 45, maybe even upwards of an hour to get back into that same state that you were in before.	Escalate:bigger number	Problem:pain	specific number	frustrated	validated	2	30 to 45, maybe even upwards	-
+3988	5:35:06	And so what I recommend you do for your team culture is implement what Paul Graham created which is the maker manager schedule.	Answer:closes a question	Solution:reveal	named person or brand	confident	hopeful	2	the maker manager schedule	-
+3989	5:35:15	And basically what it is is it identifies that there are two different types of individuals within an org.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	two different types of individuals	-
+3990	5:35:21	You have makers and managers.	Continue:explain	Setup:definition	-	calm teacher	informed	1	You have makers and managers	-
+3991	5:35:23	Managers are typically people that are managing teams and they get done by having meetings.	Continue:explain	Setup:definition	-	calm teacher	informed	1	they get done by having meetings	A censored word is missing in "get done".
+3992	5:35:31	Meetings actually are literally integral to their role.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	literally integral to their role	-
+3993	5:35:34	If they don't have meetings, they're not getting anything done.	Escalate:sharper claim	Claim:assertion	-	matter-of-fact	informed	1	not getting anything done	-
+3994	5:35:38	On the flip side, a maker, meetings are their enemy.	Continue:add	Contrast:them vs us	-	confident	validated	2	meetings are their enemy	-
+3995	5:35:40	All the editors and creatives watching this are like nodding their heads.	Continue:add	Viewer voice:empathy	-	amused	validated	2	nodding their heads	-
+3996	5:35:45	Their heads are going to roll off their neck right now.	Escalate:sharper claim	Aside:joke	-	amused	amused	2	heads are going to roll off their neck	-
+3997	5:35:47	They're like, "Yeah, meetings suck.	Continue:add	Viewer voice:empathy	-	amused	validated	2	Yeah, meetings suck	Caleb voicing editors and creatives.
+3998	5:35:49	Half the time I don't even contribute.	Continue:add	Viewer voice:empathy	-	amused	validated	1	Half the time I don't even contribute	Caleb voicing editors and creatives.
+3999a	5:35:51	I don't even get information that is necessary other than for 5 minutes of the call."	Continue:add	Viewer voice:empathy	specific number	amused	validated	1	other than for 5 minutes of the call	Caleb voicing editors and creatives.
+3999b	5:35:51	And then the other 25 minutes was completely unnecessary.	Escalate:bigger number	Viewer voice:empathy	specific number	amused	validated	2	the other 25 minutes was completely unnecessary	Continues the editors' gripe in Caleb's voice.
+4000	5:35:58	The issue is there's no problem with either.	Reverse:twist	Contrast:reframe	-	calm teacher	surprised	2	there's no problem with either	-
+4001	5:36:00	Neither one is right or wrong.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	Neither one is right or wrong	-
+4002	5:36:03	The problem is when either one tries to function within the other one's setup.	Continue:explain	Problem:obstacle	-	calm teacher	informed	1	function within the other one's setup	-
+4003	5:36:08	Okay?	Continue:add	Aside:self-talk or meta	-	calm teacher	informed	1	Okay?	-
+4004	5:36:08	So when a maker gets pulled into a manager schedule or when a manager gets pulled into a maker schedule.	Continue:example-of	Problem:obstacle	rule of three or repetition	calm teacher	informed	1	a maker gets pulled into a manager schedule	-
+4005	5:36:14	Now typically within organizations like I said you have both.	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	like I said you have both	-
+4006	5:36:18	It's not like you have a team only of makers or only of managers.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	only of makers or only of managers	-
+4007	5:36:22	Neither would be possible.	Continue:add	Claim:assertion	short punch line after a long one	matter-of-fact	informed	1	Neither would be possible	-
+4008	5:36:22	So what I recommend doing is creating maker manager schedule.	Callback:returns to an earlier point	Teach:tip	-	confident	informed	1	creating maker manager schedule	-
+4009	5:36:28	Now, the way that I typically like to operate, and you can mold this to whatever works best for you and your team,	Pivot:zoom in	Viewer voice:permission	direct you	calm teacher	informed	1	you can mold this to whatever works best	-
+4010	5:36:35	but the way that I operate is the first half of the day is your maker time.	Continue:explain	Teach:step	-	calm teacher	informed	1	first half of the day	-
+4011	5:36:39	So, for me, this looks like usually 7:00 a.m. to 12:00 p.m.	Continue:example-of	Proof:personal story	specific number	matter-of-fact	informed	1	7:00 a.m. to 12:00 p.m.	-
+4012	5:36:42	I'm in maker mode.	Continue:add	Proof:personal story	short punch line after a long one	matter-of-fact	informed	1	I'm in maker mode	-
+4013	5:36:45	This is when I am working on drafting things like this, or maybe I'm writing a script for a future video, or I'm reviewing a script for a client and giving them notes on how they could improve it.	Continue:explain	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	writing a script for a future video	-
+4014	5:36:58	That is my maker time.	Callback:repeats a phrase	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	That is my maker time	-
+4015	5:36:58	And I do my best to not interrupt anybody on my team and pull them into a meeting during maker time.	Continue:add	Proof:personal story	-	sincere	informed	1	not interrupt anybody on my team	-
+4016	5:37:05	That is reserved.	Continue:add	Claim:rule	short punch line after a long one	confident	informed	1	That is reserved	-
+4017	5:37:08	That is holy and sacred time for them to do their thing.	Escalate:sharper claim	Claim:rule	-	confident	informed	2	holy and sacred time	-
+4018	5:37:11	Now, you do need some manager time.	Agree:concede	Teach:tip	direct you	calm teacher	informed	1	you do need some manager time	-
+4019	5:37:14	Meetings, unfortunately, have to occur.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	Meetings, unfortunately, have to occur	-
+4020	5:37:16	I say unfortunately cuz I think now I'm in a season where I'm a little bit more in a a maker uh mode than manager as much,	Pivot:digression	Aside:self-talk or meta	-	humble	informed	1	I'm in a season	-
+4021	5:37:22	but they're important and they have to occur.	Pivot:back to main topic	Claim:assertion	-	matter-of-fact	informed	1	they're important and they have to occur	-
+4022	5:37:23	So, typically the way I run my schedule is 12 to 5 is my manager time.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	12 to 5 is my manager time	-
+4023	5:37:27	This is where I try to schedule all my meetings.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	schedule all my meetings	-
+4024	5:37:32	Now, do I hold to this perfectly?	Doubt:rhetorical really?	Setup:rhetorical question	-	humble	curious	1	do I hold to this perfectly?	-
+4025	5:37:32	No.	Answer:answers own question	Claim:assertion	short punch line after a long one	humble	amused	1	No.	-
+4026	5:37:34	One of our partners is in the UK and so because of that time difference, there's one day a week where I have a meeting at 8:00 a.m.	Continue:example-of	Proof:personal story	specific number; named person or brand	humble	informed	1	a meeting at 8:00 a.m.	-
+4027	5:37:40	But if you are intentional and you create this system, you empower the team to be able to follow that.	Pivot:back to main topic	Stakes:gain	direct you	confident	hopeful	2	you empower the team	-
+4028	5:37:46	You empower your editors, your designers, your strategists to be able to actually have five, six, seven hours of uninterrupted flow work.	Escalate:bigger number	Stakes:gain	rule of three or repetition; specific number	confident	wanting	2	five, six, seven hours of uninterrupted flow work	-
+4029	5:37:55	It's incredible the level of efficiency that you get.	Judge:praise	Stakes:gain	-	excited	wanting	2	It's incredible the level of efficiency	-
+4030	5:38:01	Also, the team loves it.	Continue:add	Stakes:gain	-	confident	wanting	1	the team loves it	-
+4031	5:38:01	They they prefer it so much.	Continue:add	Claim:assertion	-	confident	informed	1	they prefer it so much	-
+4032	5:38:03	And typically, what you'll find is they actually end up pushing you towards making one day a week an entire maker day.	Escalate:sharper claim	Claim:prediction	direct you	confident	surprised	2	an entire maker day	-
+4033	5:38:10	And what I like to do is I usually have Wednesdays be that day.	Continue:example-of	Proof:personal story	-	matter-of-fact	informed	1	I usually have Wednesdays be that day	-
+4034	5:38:14	So Monday would be a meeting day or a manager day and I would stack as many calls as I could on that day to try and have as few the rest of the week cuz once you're in that mode, you might as well just like suffer entirely.	Continue:explain	Proof:personal story	-	amused	amused	1	just like suffer entirely	-
+4035	5:38:26	But then on Tuesday, I would operate in the morning as my maker time.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	on Tuesday, I would operate in the morning	-
+4036	5:38:31	And then usually the back half, like 2 to 5 would be manager time.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	like 2 to 5 would be manager time	-
+4037	5:38:33	Wednesdays, I'd block entirely for maker time.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	I'd block entirely for maker time	-
+4038	5:38:37	And then Thursday would follow and Friday would follow the same exact schedule as Tuesday.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	the same exact schedule as Tuesday	-
+4039	5:38:42	There's probably an icon that's popped up that breaks this down.	Pivot:to CTA	CTA:soft CTA	-	matter-of-fact	informed	1	an icon that's popped up	Points to an on-screen icon for a resource.
+4040	5:38:44	We have a little playbook for you on this that'll walk you through how to build your maker and manager schedule.	Continue:add	Solution:price or free or access	direct you	matter-of-fact	wanting	1	a little playbook for you	-
+4041	5:38:50	I can't emphasize the importance of this enough.	Judge:verdict	Claim:assertion	superlative	urgent	motivated	2	I can't emphasize the importance of this enough	-
+4042	5:38:56	You will gain so much efficiency and your team will be much happier with their work if you operate this way.	Continue:explain	Stakes:gain	direct you	confident	motivated	2	your team will be much happier	-
+4043	5:39:00	So, we've talked a lot about hiring, onboarding, and culture.	Callback:recap	Setup:context	rule of three or repetition	matter-of-fact	informed	1	hiring, onboarding, and culture	-
+4044	5:39:03	Right now, one thing that we haven't discussed or touched on yet is the great debate that has basically started to take place in society since 2020.	Pivot:new topic	Re-hook:tease ahead	open loop; delayed reveal	confident	curious	2	the great debate	-
+4045	5:39:14	And that is remote work versus inerson or hybrid.	Answer:delivers a promise	Setup:context	rule of three or repetition	matter-of-fact	informed	1	remote work versus inerson or hybrid	-
+4046	5:39:18	And I think there are a lot of benefits and detractors to all three.	Continue:add	Claim:assertion	-	calm teacher	informed	1	benefits and detractors to all three	-
+4047	5:39:25	And so what I want to do is walk through a couple of different factors that you're going to be thinking about when deciding or determining whether or not you're going to be a remote work uh team, a hybrid team, or an in-person team.	Continue:add	Setup:context	tease of what's coming	calm teacher	informed	1	walk through a couple of different factors	-
+4048	5:39:40	And so we're going to walk through these different factors, and I'm going to give you just a couple of points on it.	Continue:add	Setup:context	rule of three or repetition	calm teacher	informed	1	just a couple of points on it	-
+4049	5:39:45	Again, this is a sheet that you can download.	Pivot:to offer or sponsor	Solution:price or free or access	direct you	matter-of-fact	wanting	1	a sheet that you can download	-
+4050	5:39:47	I think this will be very useful for you to use.	Continue:add	Solution:benefit	direct you	sincere	wanting	1	very useful for you to use	-
+4051	5:39:50	This is an important thing to get right.	Pivot:back to main topic	Claim:assertion	-	confident	informed	2	an important thing to get right	-
+4052	5:39:53	And when I say get right, I'm actually going to explain that a little bit more.	Continue:explain	Aside:self-talk or meta	tease of what's coming	calm teacher	curious	1	explain that a little bit more	-
+4053	5:39:56	It's not that there is a right or wrong way.	Disagree:correct	Contrast:reframe	-	calm teacher	surprised	2	not that there is a right	-
+4054	5:39:58	There's not.	Continue:add	Claim:assertion	short punch line after a long one	confident	informed	1	There's not	-
+4055	5:39:58	All of them work.	Continue:add	Claim:assertion	rule of three or repetition	confident	relieved	1	All of them work	-
+4056	5:39:58	All of them have downsides to it.	Continue:add	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	All of them have downsides	-
+4057	5:40:00	The key is to make sure that you are very intentional about how you go about doing this.	Answer:closes a question	Payoff:lesson	direct you	confident	informed	2	very intentional	-
+4058	5:40:07	The way you build culture remotely is far different than in person.	Continue:explain	Contrast:them vs us	-	matter-of-fact	informed	1	far different than in person	-
+4059	5:40:09	You have to be a lot more intentional and thoughtful remotely because as we all know, there's amazing moments in person when you're just walking through the office and you happen to pass by that employee and you just randomly embark on a 20-minute conversation where you learn a lot about them, right?	Continue:explain	Proof:example	specific number; direct you	sincere	validated	1	embark on a 20-minute conversation	-
+4060	5:40:25	You're able to pour into them, help answer or solve a problem they are encountering.	Continue:add	Proof:example	direct you	sincere	informed	1	pour into them	-
+4061	5:40:28	That doesn't really happen as much by accident remotely.	Continue:explain	Contrast:them vs us	-	matter-of-fact	informed	1	doesn't really happen as much by accident remotely	-
+4062	5:40:33	It's not like you're just like walking through the Zoom rooms and happen to stumble upon someone.	Continue:explain	Proof:example	named person or brand	amused	amused	1	walking through the Zoom rooms	-
+4063	5:40:37	Like that's not how it works.	Continue:add	Claim:assertion	short punch line after a long one	amused	amused	1	that's not how it works	-
+4064	5:40:39	And so you have to be more intentional with how you set up meetings, check-ins, etc.	Callback:repeats a phrase	Teach:tip	direct you; rule of three or repetition	calm teacher	informed	1	be more intentional	-
+4065	5:40:42	So factor number one is flexibility.	Pivot:zoom in	Setup:context	list counter	calm teacher	informed	1	factor number one is flexibility	-
+4066	5:40:45	Okay?	Continue:add	Aside:self-talk or meta	-	calm teacher	informed	1	Okay?	-
+4067	5:40:45	And for remote work, the flexibility is unbelievably high, right?	Continue:explain	Claim:assertion	superlative	confident	informed	2	unbelievably high	-
+4068	5:40:51	Employees can work from anywhere.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	work from anywhere	-
+4069	5:40:53	They're adaptable with their schedules.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	adaptable with their schedules	-
+4070	5:40:54	It allows the employee to be very flexible.	Continue:add	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	very flexible	-
+4071	5:40:57	This is viewed, in my opinion, as a benefit.	Judge:verdict	Claim:assertion	-	matter-of-fact	informed	1	as a benefit	-
+4072	5:41:00	By doing this, you actually in some instances can pay lower than typical market rates because this is a huge benefit for some individuals.	Continue:add	Stakes:gain	direct you	confident	surprised	2	pay lower than typical market rates	-
+4073	5:41:12	There's a lot of people out there that are parents that maybe have young ones and they want to be able to be home around their kids.	Continue:example-of	Proof:example	-	empathetic	informed	1	home around their kids	-
+4074	5:41:20	It doesn't mean that they're not working.	Disagree:myth-bust	Contrast:myth vs truth	-	empathetic	informed	1	doesn't mean that they're not working	-
+4075	5:41:21	It just means that if their kid, you know, starts puking or something like that, they can actually take care of it, right?	Continue:explain	Proof:example	-	empathetic	informed	1	they can actually take care of it	-
+4076	5:41:26	It also cuts down on commute costs for them.	Continue:add	Stakes:gain	-	matter-of-fact	informed	1	cuts down on commute costs	-
+4077	5:41:28	There's a whole lot of benefits that play out for the employee and the company.	Continue:add	Payoff:conclusion	-	matter-of-fact	informed	1	a whole lot of benefits	-
+4078	5:41:31	Now, for inperson, the flexibility is pretty low.	Continue:add	Contrast:them vs us	-	matter-of-fact	informed	1	the flexibility is pretty low	-
+4079	5:41:35	Let's be real.	Continue:add	Aside:self-talk or meta	-	confident	validated	1	Let's be real	-
+4080	5:41:35	These are typically fixed hours and a required location that you are working at.	Continue:explain	Claim:assertion	direct you	matter-of-fact	informed	1	fixed hours and a required location	-

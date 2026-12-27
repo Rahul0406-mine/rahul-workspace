@@ -1,0 +1,28 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@400;600&display=block" rel=stylesheet>
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#0d1a1c;position:relative;overflow:hidden;text-align:center;color:#e9cf95;font-family:'Josefin Sans',sans-serif}
+svg{position:absolute;inset:0}h1{position:absolute;left:0;width:1080px;top:612px;font:400 82px/1.04 Limelight;color:#f1dca8;text-transform:uppercase}h1 small{font-size:52px;display:block;letter-spacing:.12em;line-height:1.35}
+.s{position:absolute;top:1010px;width:250px;font-size:29px;line-height:1.2}.s b{display:block;font:400 40px/1.35 Limelight;text-transform:uppercase;color:#f1dca8}
+.f{position:absolute;left:0;width:1080px;top:1246px;font-size:30px;letter-spacing:.3em;text-indent:.3em;text-transform:uppercase}</style>
+<svg width=1080 height=1350 id=v></svg>
+<h1><small>Find the</small>Buying signal<small>before you write</small>the email</h1>
+<div class=s style="left:112px"><b>Watch</b>a company posts its first sales job</div>
+<div class=s style="left:415px"><b>Check</b>is it a company you can help?</div>
+<div class=s style="left:718px"><b>Write</b>one email about that one change</div>
+<div class=f>Rahul on GTM</div>
+<script>
+let o=`<defs><linearGradient id=g x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color="#8d6527"/><stop offset=.35 stop-color="#f4dfa6"/><stop offset=.6 stop-color="#c0934a"/><stop offset=1 stop-color="#f0d592"/></linearGradient><clipPath id=c><path d="M70 580V190H130V130H190V70H890V130H950V190H1010V580Z"/></clipPath></defs><g clip-path="url(#c)">`;
+const X=540,Y=560,n=36;for(let i=0;i<n;i++){const a=Math.PI+i*Math.PI/n,b=a+Math.PI/n,R=900;if(i%2)o+=`<path fill="${i%4==1?'url(#g)':'#1f5a58'}" d="M${X} ${Y}L${X+R*Math.cos(a)} ${Y+R*Math.sin(a)}L${X+R*Math.cos(b)} ${Y+R*Math.sin(b)}Z"/>`}
+for(const [r,f] of [[262,'#0d1a1c'],[250,'url(#g)'],[238,'#0d1a1c']])o+=`<circle cx=${X} cy=${Y} r=${r} fill="${f}"/>`;
+o+='</g>';
+// stepped tower with envelope
+const S='fill="#0d1a1c" stroke="url(#g)" stroke-width="5"';
+[[180,120],[140,190],[100,250]].forEach(([w,h])=>o+=`<rect x=${X-w} y=${Y-h} width=${2*w} height=${h} ${S}/>`);
+o+=`<rect x=${X-78} y=${Y-215} width=156 height=108 fill="url(#g)"/><path d="M${X-78} ${Y-215}L${X} ${Y-150}L${X+78} ${Y-215}" fill="none" stroke="#0d1a1c" stroke-width=6 />`;
+for(let k=-3;k<=3;k++)o+=`<rect x=${X+k*24-3} y=${Y-88} width=6 height=88 fill="url(#g)"/>`;
+for(let k=0;k<3;k++){o+=`<rect x=${X-168+k*14} y=${Y-100} width=5 height=100 fill="url(#g)"/><rect x=${X+163-k*14} y=${Y-100} width=5 height=100 fill="url(#g)"/>`}
+o+=`<rect x=70 y=${Y} width=940 height=6 fill="url(#g)"/><rect x=70 y=${Y+14} width=940 height=3 fill="url(#g)"/>`;
+// stepped frame
+const F=d=>`M${70+d} ${190+d}H${130+d}V${130+d}H${190+d}V${70+d}H${890-d}V${130+d}H${950-d}V${190+d}H${1010-d}V${1160-d}H${950-d}V${1220-d}H${890-d}V${1300-d}H${190+d}V${1220-d}H${130+d}V${1160-d}H${70+d}Z`;
+o+=`<path d="${F(0)}" fill=none stroke="url(#g)" stroke-width=7 /><path d="${F(-18)}" fill=none stroke="url(#g)" stroke-width=2.5 />`;
+o+=`<path d="M388 1010V1190M692 1010V1190" stroke="url(#g)" stroke-width=3 /><path d="M200 976H450M630 976H880" stroke="url(#g)" stroke-width=3 /><path d="M540 950l26 26l-26 26l-26-26z M484 964l12 12l-12 12l-12-12z M596 964l12 12l-12 12l-12-12z" fill="url(#g)"/>`;
+v.innerHTML=o</script>

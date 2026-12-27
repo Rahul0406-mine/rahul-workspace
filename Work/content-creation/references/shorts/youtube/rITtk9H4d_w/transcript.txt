@@ -1,0 +1,12 @@
+[  0.00-  4.80] UX designers are treating users as hamsters because they have no context about their nuanced
+[  4.80-  9.76] preferences, essentially forcing them to repeat the same gestures again and again and again.
+[ 10.12- 15.58] And what's worse is that an UX's success is defined by how fast the hamster could run on the
+[ 15.58- 20.08] wheel. Time on site, click-through rates, onboarding completion rates. But ever since
+[ 20.08- 24.54] the launch of ChatGPT and the likes, users are now expecting more from their interface.
+[ 24.80- 27.76] And that reminds me of something Mark Benioff from Salesforce said,
+[ 27.76- 32.36] every app will have agents and every agent will be conversational. And that's essentially what
+[ 32.36- 38.36] AX really is. It's a system that plans its own path by seeing, learning, and choosing actions
+[ 38.36- 43.90] that the original developers never even scripted, essentially allowing the AX system to build
+[ 43.90- 49.10] ongoing relationships with the user. That means an AX will remember that you're vegetarian,
+[ 49.62- 54.22] you hate early morning meetings, and you prefer aisle seats. It's like replacing a goldfish
+[ 54.22- 57.22] with a personal assistant that actually pays attention.

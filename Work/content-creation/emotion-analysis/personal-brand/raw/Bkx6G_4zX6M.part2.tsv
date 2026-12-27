@@ -1,0 +1,186 @@
+186	10:43	Okay, now we go into the human half.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	now we go into the human half	-
+187	10:43	Put yourself in the buyer's seat because this is the exact order their eyes move in.	Continue:explain	Teach:tip	direct you	calm teacher	curious	1	the exact order their eyes move	-
+188	10:51	Now, open your profile on your phone rather than desktop.	Continue:add	Teach:step	direct you; participation	calm teacher	informed	1	open your profile on your phone	-
+189	10:54	Scroll it top to bottom the way a stranger would after clicking your name from a comment.	Continue:add	Teach:step	participation	calm teacher	informed	1	the way a stranger would	-
+190	11:00	First, your photo, then your banner, then your headline.	Continue:explain	Setup:context	rule of three or repetition	matter-of-fact	informed	1	your photo, then your banner	-
+191	11:03	Those three decide whether they keep scrolling at all.	Escalate:raise stakes	Claim:assertion	-	confident	informed	2	decide whether they keep scrolling	-
+192	11:05	If they're still with you and they haven't bounced out, they will hit your about section next.	Continue:add	Setup:context	-	matter-of-fact	informed	1	they will hit your about section	-
+193	11:10	And those first two lines of your about section work exactly like a post hook because they need to press see more to be able to read the rest.	Continue:explain	Claim:assertion	-	confident	informed	1	work exactly like a post hook	-
+194	11:18	Your featured section, that's the destination the whole page is built around.	Continue:add	Claim:assertion	-	confident	curious	2	the destination the whole page is built	-
+195	11:22	But, we'll get into that later.	Continue:add	Re-hook:tease ahead	tease of what's coming; open loop	matter-of-fact	curious	1	we'll get into that later	-
+196	11:24	So, stop number one, your photo.	Pivot:zoom in	Setup:context	list counter	matter-of-fact	informed	1	stop number one, your photo	-
+197	11:24	Zoomed into your face, eyes visible, real smile, a contrasting background, a brand color behind you if you want to be recognizable in the feed.	Continue:explain	Teach:tip	rule of three or repetition; direct you	calm teacher	informed	1	eyes visible, real smile	-
+198	11:33	This thing becomes tiny in every comment you leave.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	becomes tiny in every comment	-
+199	11:38	So, if you do a waste up shot with a landscape behind you, it turns into a little smudge.	Continue:example-of	Problem:mistake	direct you	matter-of-fact	called out	2	turns into a little smudge	"waste up" is the caption's spelling of waist-up; kept as given.
+200	11:42	So, make sure to look at it before you commit and check if your expression still reads.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	check if your expression still reads	-
+201	11:46	I once told a genuinely respected SEO expert that I assumed he was an 18-year-old intern because of his photo.	Continue:example-of	Proof:personal story	specific number	amused	amused	2	assumed he was an 18-year-old intern	-
+202a	11:53	Three other people at that table were like, "Oh my god, I thought the same thing."	Continue:add	Proof:personal story	-	amused	amused	2	I thought the same thing	Split: the input line holds two sentences.
+202b	11:53	So, your picture is important.	Judge:verdict	Payoff:lesson	short punch line after a long one	confident	informed	2	your picture is important	-
+203	11:57	Stop number two, your banner.	Pivot:new topic	Setup:context	list counter	matter-of-fact	informed	1	Stop number two, your banner	-
+204	12:00	Your post stopped the scroll, the headline got the click, and the banner keeps them moving down the page.	Continue:explain	Claim:assertion	rule of three or repetition	confident	informed	2	the banner keeps them moving	-
+205	12:07	Four things worth putting in it.	Continue:add	Setup:context	specific number; open loop	matter-of-fact	curious	1	Four things worth putting in it	-
+206	12:09	One claim, what you do and who it's for in a single line.	Continue:add	Teach:tip	list counter	calm teacher	informed	1	what you do and who it's for	-
+207	12:12	If a stranger can't repeat it back after 2 seconds, cut it down.	Continue:explain	Teach:tip	specific number	confident	informed	2	can't repeat it back after 2 seconds	-
+208	12:16	One proof point, press logos, client names, a client count, a result, strong proofs, and a pointer, a line or an arrow that sends the eye toward your featured section.	Continue:add	Teach:tip	list counter	calm teacher	informed	1	One proof point	Holds list items two and three (proof point and pointer) in one sentence; not split.
+209	12:26	The banner should hand people to a next step instead of just dead ending there.	Continue:explain	Claim:rule	-	confident	informed	1	instead of just dead ending there	-
+210	12:30	This one is optional,	Continue:add	Viewer voice:permission	list counter	matter-of-fact	relieved	1	This one is optional	-
+211	12:33	but you can put your face.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	you can put your face	-
+212	12:33	When it matches your profile photo, the whole top of the page just reads as one brand and it looks nice.	Continue:explain	Stakes:gain	-	matter-of-fact	hopeful	1	reads as one brand	-
+213	12:38	One important layout know is that your profile photo covers the bottom left corner of the banner, so nothing important goes there or else they're not going to see it.	Continue:add	Teach:warning	-	calm teacher	informed	2	nothing important goes there	"layout know" is likely the caption for "layout note".
+214	12:46	Lara Cuesta's banner has all four working at once.	Continue:example-of	Proof:example	named person or brand	confident	curious	1	has all four working at once	-
+215	12:49	The claim, personal branding that moves the needle online and offline.	Continue:explain	Proof:example	list counter	matter-of-fact	informed	1	moves the needle online and offline	-
+216	12:52	The proof, number one UK female creator, number one LinkedIn program me, Forbes, University of Exeter, and LinkedIn news sitting right there.	Continue:add	Proof:example	superlative; named person or brand	matter-of-fact	impressed	2	number one UK female creator	-
+217	13:00	The pointer is subscribe to my YouTube link below, and her own face dead center tying the whole thing to a person.	Continue:add	Proof:example	list counter	matter-of-fact	informed	1	her own face dead center	-
+218	13:08	Your proof point will look nothing like mine, and that's fine, or like Lara Cuesta's.	Pivot:zoom out	Viewer voice:permission	direct you	empathetic	relieved	1	and that's fine	-
+219	13:11	Because I know you guys like it, let's get into the formula version.	Pivot:zoom in	Re-hook:tease ahead	direct you	sincere	curious	1	let's get into the formula version	-
+220	13:15	If you want it stripped down, one line naming what you do and who for, one number or name that proves it, and one arrow pointing at your featured section.	Callback:recap	Teach:framework name	rule of three or repetition	calm teacher	informed	1	one line, one number, one arrow	-
+221	13:24	Three elements, nothing else is fighting for that space.	Continue:explain	Claim:rule	short punch line after a long one; specific number	confident	informed	2	nothing else is fighting for that space	-
+222	13:28	Things like press logos as seen in Forbes, TechCrunch, Business Insider, Y Combinator, a client count or recognizable client names, trusted by 500 plus B2B software companies with like Notion, GitLab, Lemlist logos, a single hard number or a result, 30 million in risk resolved.	Continue:example-of	Proof:example	named person or brand; specific number	matter-of-fact	informed	1	trusted by 500 plus B2B software companies	-
+223	13:47	Press logos if you've got them, a client count if you don't, one number if that's all you have.	Continue:explain	Teach:tip	rule of three or repetition; direct you	calm teacher	relieved	1	one number if that's all you have	-
+224	13:54	Whatever it is, just put it there.	Continue:add	Teach:tip	direct you	confident	motivated	2	just put it there	-
+225	13:57	Nobody needs all three.	Continue:add	Viewer voice:permission	short punch line after a long one	empathetic	relieved	2	Nobody needs all three	-
+226	13:57	Photo and banner get people down the page.	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	get people down the page	-
+227	14:00	The next two sections are the ones that turn a visitor into a lead.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	confident	curious	2	turn a visitor into a lead	-
+228	14:03	And the second one is where I see almost everyone putting the wrong thing.	Escalate:sharper claim	Re-hook:tease ahead	open loop; tease of what's coming	confident	curious	2	almost everyone putting the wrong thing	-
+229	14:15	Okay, so now we're in stop three, your about section.	Pivot:new topic	Setup:context	list counter	matter-of-fact	informed	1	stop three, your about section	-
+230	14:17	One structure for you, hook, problem, solution, proof, CTA.	Continue:add	Teach:framework name	rule of three or repetition; direct you	calm teacher	informed	1	hook, problem, solution, proof, CTA	-
+231	14:23	Hook is the first two lines that anyone sees before they press see more, same job as a post hook, we spend it on our job title, don't do that.	Continue:explain	Teach:warning	direct you	confident	called out	2	our job title, don't do that	Defines the hook, then warns; tagged by the warning at the end.
+232	14:29	Problem, show them you understand the thing they are suffering.	Continue:add	Teach:step	list counter	calm teacher	informed	1	show them you understand	-
+233	14:34	That's what earns the next line.	Continue:explain	Claim:assertion	short punch line after a long one	confident	informed	1	That's what earns the next line	-
+234	14:36	Solution, position yourself as the person who fixes it.	Continue:add	Teach:step	list counter	calm teacher	informed	1	position yourself as the person who fixes it	-
+235	14:38	Proof, number, results, client names, the things where trust gets built, and CTA, tell them exactly what to do next.	Continue:add	Teach:step	list counter	calm teacher	informed	1	tell them exactly what to do next	Holds two list items (proof and CTA); tagged by the CTA item at the end.
+236	14:45	As you might start noticing, none of this is a strict rule.	Reverse:twist	Viewer voice:permission	direct you	calm teacher	relieved	2	none of this is a strict rule	-
+237	14:50	Anthony Perrys headline skips the proof point and runs on personality instead.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	runs on personality instead	-
+238	14:53	Cams profile does its own thing instead of what's expected.	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1	does its own thing	-
+239	14:56	Jake Ward's about section runs on personality and storytelling and it gets people curious.	Continue:add	Proof:example	named person or brand; rule of three or repetition	matter-of-fact	informed	1	it gets people curious	-
+240	15:02	Every field on this profile is space LinkedIn is handing you for free.	Pivot:zoom out	Claim:assertion	direct you	confident	hopeful	2	LinkedIn is handing you for free	-
+241	15:04	Your headline has room for more than most people put there.	Continue:example-of	Claim:assertion	-	confident	called out	1	more than most people put there	-
+242	15:08	Your banner has room for more.	Continue:add	Claim:assertion	rule of three or repetition	confident	informed	1	Your banner has room for more	-
+243	15:09	Your about section has even more.	Escalate:bigger number	Claim:assertion	rule of three or repetition	confident	informed	2	has even more	-
+244	15:11	Enough to actually tie what you do to what they need and tell them exactly where to go.	Continue:explain	Stakes:gain	-	confident	hopeful	1	tell them exactly where to go	-
+245	15:15	So, Deandra, do I have to do absolutely everything you told me?	Doubt:rhetorical really?	Viewer voice:voices an objection	pattern break	amused	validated	2	do I have to do absolutely everything	The creator speaks as a viewer addressing her by name; caption spells it Deandra.
+246	15:19	No, you are allowed to do less with that space.	Answer:closes a question	Viewer voice:permission	direct you	empathetic	relieved	2	you are allowed to do less	-
+247	15:22	But are you willing to take the consequences of what you choose not to use?	Reverse:twist	Stakes:cost of not acting	unanswered question; direct you	confident	called out	3	take the consequences	-
+248	15:26	Okay, back to the about section.	Pivot:back to main topic	Setup:context	-	matter-of-fact	informed	1	back to the about section	-
+249	15:29	Write it so it can be scanned in a few seconds.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	scanned in a few seconds	-
+250	15:31	Eye tracking studies show people read pages in Z and F patterns, hitting the left edge and the first few words of each line.	Continue:explain	Proof:authority or quote	-	matter-of-fact	informed	1	Eye tracking studies show	-
+251	15:38	You can get personal in here.	Continue:add	Viewer voice:permission	direct you	calm teacher	informed	1	You can get personal in here	-
+252	15:40	Just tie it back to them.	Continue:add	Teach:tip	short punch line after a long one	calm teacher	informed	1	tie it back to them	-
+253	15:40	Share the experience that connects to what they are dealing with.	Continue:explain	Teach:tip	-	calm teacher	informed	1	connects to what they are dealing with	-
+254	15:45	If you want the template version, two lines on the hook or outcome you deliver, two on the problem your buyer is sitting in, two on how you solve it, one line on proof, one line telling them what to do next.	Callback:returns to an earlier point	Teach:framework name	specific number; rule of three or repetition	calm teacher	informed	1	If you want the template version	-
+255	15:57	Those are 10 lines with five jobs.	Continue:explain	Payoff:conclusion	specific number; short punch line after a long one	confident	informed	1	10 lines with five jobs	The template listed adds up to 8 lines, not 10.
+256	16:01	And there's a little bonus I've mentioned already in the headline.	Callback:returns to an earlier point	Re-hook:tease ahead	topper	matter-of-fact	curious	1	a little bonus	-
+257	16:02	You can add one more line if it applies to you.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	add one more line	-
+258	16:05	If you want speaking invitations or brand partnership, say so directly with a separate way to reach you for it.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	say so directly	-
+259	16:11	Don't bury it inside your main CTA.	Continue:add	Teach:warning	short punch line after a long one	confident	informed	1	Don't bury it	-
+260	16:13	A clean second line, something people can screenshot and forward to whoever handles their event or copy and paste, works better than hoping someone reads between the lines of what you want to achieve.	Continue:explain	Contrast:old way vs new way	-	confident	informed	1	works better than hoping	-
+261	16:21	Stop four, your featured section.	Pivot:new topic	Setup:context	list counter	matter-of-fact	informed	1	Stop four, your featured section	Also pays off line 195 ("we'll get into that later").
+262	16:24	Every stop we've covered so far exists to get someone here.	Callback:recap	Claim:assertion	-	confident	curious	2	exists to get someone here	-
+263	16:28	Your photo gets them to stay, your banner keeps them moving, your headline tells them who you help, your about section builds the trust.	Continue:explain	Claim:assertion	rule of three or repetition	confident	informed	1	your about section builds the trust	-
+264	16:37	All of it is aimed to this one little space in your profile because this is the piece of real estate LinkedIn is actually giving us to pull someone out of their platform and into our world.	Escalate:sharper claim	Claim:assertion	-	confident	informed	2	pull someone out of their platform	-
+265	16:49	Think of it as a trampoline.	Continue:explain	Proof:analogy	short punch line after a long one	calm teacher	curious	2	Think of it as a trampoline	-
+266	16:53	Somewhere where they bounce off of LinkedIn and into your world.	Continue:explain	Proof:analogy	-	calm teacher	informed	1	bounce off of LinkedIn	-
+267	16:56	So if someone lands here and there's just a pinned post, the trampoline failed.	Continue:example-of	Problem:mistake	-	confident	called out	2	the trampoline failed	-
+268	17:01	Its job is to launch them somewhere you own.	Continue:explain	Claim:rule	direct you	confident	informed	1	launch them somewhere you own	-
+269	17:09	And a lot of people get this one backwards.	Judge:criticize	Problem:mistake	-	confident	called out	2	get this one backwards	-
+270	17:11	Its only job is to move someone out of LinkedIn's world and into yours.	Callback:repeats a phrase	Claim:rule	rule of three or repetition	confident	informed	2	Its only job	-
+271	17:15	A booking link, a newsletter sign up, a lead magnet, somewhere where you own the relationship because LinkedIn owns your followers, you don't.	Continue:example-of	Claim:assertion	rule of three or repetition; direct you	confident	anxious or FOMO	2	LinkedIn owns your followers, you don't	Lists three featured-section options, then the ownership claim; tagged by the claim at the end.
+272	17:21	Accounts get banned, shadow banned, or the algorithm shift under you.	Escalate:raise stakes	Stakes:fear	rule of three or repetition	urgent	anxious or FOMO	2	Accounts get banned, shadow banned	-
+273	17:24	I've watched people in my community and peers I know lose accounts with no clear reason.	Continue:example-of	Proof:personal story	-	sincere	anxious or FOMO	2	lose accounts with no clear reason	-
+274	17:28	An email address is yours.	Reverse:twist	Payoff:lesson	short punch line after a long one	confident	relieved	2	An email address is yours	-
+275	17:30	We'll fill this space with the best performing post just because it has a lot of likes and it makes us look good,	Pivot:back to main topic	Problem:mistake	-	matter-of-fact	called out	2	just because it has a lot of likes	-
+276	17:36	but a booking link or a newsletter will beat that every single time.	Disagree:correct	Contrast:old way vs new way	superlative	confident	informed	2	will beat that every single time	-
+277	17:41	And most people will pin that viral post because it looks good.	Callback:repeats a phrase	Problem:mistake	-	confident	called out	1	most people will pin that viral post	-
+278	17:45	Because it's the flex.	Continue:explain	Claim:assertion	short punch line after a long one	sarcastic	amused	2	it's the flex	-
+279	17:45	But a post that already got its view doesn't need a second life in your feature section.	Disagree:rebut	Claim:rule	-	confident	informed	2	doesn't need a second life	-
+280	17:48	It needs to be doing a job, getting someone onto your list, into a webinar, onto a call with you.	Continue:explain	Claim:rule	rule of three or repetition	confident	informed	1	It needs to be doing a job	-
+281	17:54	One clear option also beats four random scattered one.	Continue:add	Claim:rule	specific number	confident	informed	1	One clear option also beats four	-
+282	17:57	Or I've seen people with like seven or eight feature sections.	Continue:example-of	Problem:mistake	specific number	amused	called out	1	seven or eight feature sections	-
+283	18:01	You can have two or three when each one is catching a different temperature, cold, warm, hot.	Agree:concede	Teach:tip	rule of three or repetition	calm teacher	informed	1	cold, warm, hot	-
+284	18:07	Something for someone who just found you, something for someone warming up, and something for someone ready to talk right now.	Continue:explain	Teach:tip	rule of three or repetition	calm teacher	informed	1	someone ready to talk right now	-
+285	18:14	A case study and a booking link, a free tool or template, then a demo.	Continue:example-of	Proof:example	rule of three or repetition	matter-of-fact	informed	1	a case study and a booking link	-
+286	18:19	Get the ebook or join for free newsletter.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	join for free newsletter	-
+287	18:22	Same temperatures, different doors, and multiple other options.	Continue:explain	Payoff:conclusion	-	matter-of-fact	informed	1	Same temperatures, different doors	-
+288	18:27	Stop five, your custom button.	Pivot:new topic	Setup:context	list counter	matter-of-fact	informed	1	Stop five, your custom button	-
+289	18:29	The clickable link sitting right under your headline, we leave it blank or point it at a homepage that sells nothing.	Continue:explain	Problem:mistake	-	matter-of-fact	called out	2	a homepage that sells nothing	-
+290	18:35	Point it at the one action you want someone to take.	Disagree:correct	Teach:tip	direct you	confident	informed	1	the one action you want	-
+291	18:37	A booking page, a newsletter, a download.	Continue:example-of	Teach:tip	rule of three or repetition	matter-of-fact	informed	1	A booking page, a newsletter, a download	-
+292	18:41	Mine goes to my website.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	Mine goes to my website	-
+293	18:41	And one heads-up, it needs LinkedIn Premium.	Continue:add	Teach:warning	named person or brand	matter-of-fact	informed	1	it needs LinkedIn Premium	-
+294	18:43	So paying for LinkedIn Premium is worth it for two things.	Continue:explain	Claim:assertion	specific number	confident	curious	1	worth it for two things	-
+295	18:46	That button and being able to see who viewed your profile, which is a very decent warm outbound signal.	Answer:delivers a promise	Solution:benefit	-	confident	informed	1	a very decent warm outbound signal	-
+296	18:52	Someone who is snooping around and looked you up already is kind of already raising their hand.	Continue:explain	Claim:assertion	-	confident	informed	1	already raising their hand	-
+297	18:56	Stop number six, your services section.	Pivot:new topic	Setup:context	list counter	matter-of-fact	informed	1	Stop number six, your services section	-
+298	18:58	Back to that one I left open earlier.	Callback:returns to an earlier point	Aside:self-talk or meta	-	matter-of-fact	informed	1	that one I left open earlier	-
+299	19:01	I told you it's searchable, that's the small half.	Callback:returns to an earlier point	Re-hook:best part coming	open loop	confident	curious	2	that's the small half	-
+300	19:04	The bigger half is that it's a place where you can put in your profile words and phrases of other people vouching for you.	Answer:delivers a promise	Solution:feature	-	confident	informed	2	other people vouching for you	-
+301	19:12	In their words, with their face attached.	Continue:explain	Solution:benefit	short punch line after a long one	confident	wanting	2	with their face attached	-
+302	19:14	So, look at what that does.	Continue:add	Re-hook:tease ahead	direct you	matter-of-fact	curious	1	look at what that does	-
+303	19:16	Lara Costa is saying here her own profile is a case study for the work.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	her own profile is a case study	-
+304	19:20	Justin Wright with a 100k post.	Continue:add	Proof:example	named person or brand; specific number	matter-of-fact	impressed	1	with a 100k post	-
+305	19:20	So, what this does is it gave Jasmine a space where he isn't just talking about himself.	Continue:explain	Solution:benefit	named person or brand	matter-of-fact	informed	1	isn't just talking about himself	"Jasmine" is likely a caption error for the profile shown.
+306	19:26	Other people are.	Continue:add	Solution:benefit	short punch line after a long one	confident	informed	2	Other people are	-
+307	19:26	So, ask five past clients this week and you'll have more social proof on your page than anyone in your niche.	Continue:add	Teach:step	specific number; superlative	confident	motivated	2	ask five past clients this week	-
+308	19:32	So, you upload the testimonial graphics.	Continue:add	Teach:step	direct you	calm teacher	informed	1	upload the testimonial graphics	-
+309	19:34	You can design these, control the quote, crop the logo, make sure it looks nice.	Continue:explain	Teach:tip	rule of three or repetition	calm teacher	informed	1	control the quote, crop the logo	-
+310	19:39	Anthony Pierri runs three of them as the first thing you see.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	runs three of them	-
+311	19:43	A quote, a name, a job title, a company logo.	Continue:explain	Proof:example	rule of three or repetition	matter-of-fact	informed	1	A quote, a name, a job title	-
+312	19:45	You've read the three clients results before you've scrolled.	Continue:explain	Claim:assertion	-	confident	impressed	2	before you've scrolled	-
+313	19:50	One small little detail on the graphics.	Pivot:zoom in	Setup:context	-	matter-of-fact	curious	1	One small little detail	-
+314	19:52	If you look at the file under Anthony Pierri's, you'll see he has a few little names.	Continue:explain	Proof:example	named person or brand	matter-of-fact	informed	1	he has a few little names	-
+315	19:56	Those are visible on the page.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	visible on the page	-
+316	19:58	So, same thing as we talked about the carousel files, just make sure you've already done the hard part designing the assets, getting the logos, and uploading them.	Callback:returns to an earlier point	Teach:tip	-	calm teacher	informed	1	same thing as we talked about the carousel	-
+317	20:05	Just make sure you name those something that will look nice and that is SEO-friendly.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	SEO-friendly	-
+318	20:10	And at the bottom of that section, there's a request of services button.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	a request of services button	-
+319	20:13	Kind of like an inbound form you didn't have to build sitting on a page most people never set up.	Continue:explain	Solution:benefit	-	matter-of-fact	wanting	1	an inbound form you didn't have to build	-
+320	20:17	So, again, one more door that nobody uses.	Callback:repeats a phrase	Claim:generalization	rule of three or repetition	confident	wanting	2	one more door that nobody uses	-
+321	20:22	Fill it up with the right keywords.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	the right keywords	-
+322	20:22	Let me remind you, that's how a $20,000 a month client found me.	Callback:returns to an earlier point	Proof:personal story	specific number	confident	impressed	3	a $20,000 a month client found me	-
+323	20:26	Now, this one is good.	Pivot:new topic	Re-hook:best part coming	tease of what's coming	excited	curious	2	this one is good	-
+324	20:29	Your work history isn't just a resume where you talk about the things you did.	Continue:add	Contrast:reframe	direct you	confident	curious	2	isn't just a resume	-
+325	20:33	Every entry in your experience section can carry its own media and that media can be a link with its own headline and its own button.	Continue:explain	Solution:feature	-	matter-of-fact	informed	1	its own headline and its own button	-
+326	20:39	Jake does this on every single one of his roles.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	impressed	1	every single one of his roles	-
+327	20:44	Get an AI search visibility trial.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	AI search visibility trial	Reads the link text on Jake's profile.
+328	20:44	Get his programmatic SEO tool.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	his programmatic SEO tool	Reads the link text on Jake's profile.
+329	20:47	Each one of his companies of those roles is doing work for him today because there's a link that pushes people out of LinkedIn into his world, not just sitting there.	Continue:explain	Claim:assertion	-	confident	informed	1	is doing work for him today	-
+330	20:58	So, that experience section usually gets ignored because we think of this as like the boring part,	Continue:explain	Problem:status quo	-	matter-of-fact	called out	1	usually gets ignored	-
+331	21:02	but someone scrolling past your featured section that has already got this far in your profile and is still reading, will hit this next.	Disagree:rebut	Claim:assertion	-	confident	informed	2	will hit this next	-
+332	21:11	And right now, for most of us, it's a dead end.	Continue:add	Problem:status quo	short punch line after a long one	confident	called out	2	it's a dead end	-
+333	21:12	Add one link on your current role or current roles, pointed at whatever you already put in your featured section or somewhere else.	Continue:add	Teach:step	direct you	calm teacher	informed	1	Add one link on your current role	-
+334	21:18	It costs 5 minutes and gives you a second exit door most people don't know exist.	Continue:explain	Stakes:gain	specific number	confident	motivated	2	It costs 5 minutes	-
+335	21:30	Okay, so if you've got 20 minutes, this is the sequence.	Pivot:zoom out	Setup:context	specific number; direct you	matter-of-fact	curious	1	if you've got 20 minutes	-
+336	21:33	Headline first, it's the only field doing both jobs at once.	Callback:recap	Teach:step	list counter	confident	informed	1	Headline first	-
+337	21:38	Industry and title next, two drop-downs, two minutes, and they ride along with every post you publish.	Continue:add	Teach:step	specific number; list counter	calm teacher	informed	1	two drop-downs, two minutes	-
+338	21:42	The featured section and the custom button, that's where visitors actually convert.	Continue:add	Teach:step	-	calm teacher	informed	1	where visitors actually convert	-
+339	21:45	The about section, that section inside your profile that you have a lot of space to give information to your reader.	Continue:add	Teach:step	-	calm teacher	informed	1	a lot of space to give information	-
+340	21:53	Services section, make sure to have the right SEO keywords, and bonus, as we mentioned, put some testimonials there.	Continue:add	Teach:step	-	calm teacher	informed	1	put some testimonials there	-
+341	22:01	And then, your photo and banner.	Continue:add	Teach:step	-	calm teacher	informed	1	your photo and banner	-
+342	22:01	Because you usually need a designer or photographer, so this might take you a little bit longer,	Continue:explain	Viewer voice:empathy	-	empathetic	validated	1	this might take you a little bit longer	-
+343	22:07	but run the test, send your profile to someone who doesn't know what you do, give them the 10 seconds, ask them to tell you what you do and who it's for.	Continue:add	Teach:step	direct you; participation	calm teacher	motivated	2	run the test	-
+344	22:14	If they can't, fix it before you post anything else.	Escalate:raise stakes	Teach:warning	direct you	urgent	motivated	2	fix it before you post anything else	-
+345	22:17	And this is where a community like The LinkedIn Engine is very useful for you.	Pivot:to offer or sponsor	Solution:reveal	named person or brand	sincere	curious	1	The LinkedIn Engine	-
+346	22:23	We have weekly live Q&As with everyone inside the team.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	weekly live Q&As	-
+347	22:25	You can post your profile, get it roasted by not just myself and my team at The LinkedIn Diva,	Continue:add	Solution:feature	named person or brand	matter-of-fact	wanting	1	get it roasted	-
+348	22:33	but a whole community of people trying to grow on LinkedIn, helping each other out.	Escalate:sharper claim	Solution:benefit	-	sincere	wanting	1	a whole community of people	-
+349	22:36	That could easily roast your profile and tell you if you pass the test.	Callback:returns to an earlier point	Solution:benefit	-	matter-of-fact	wanting	1	tell you if you pass the test	-
+350	22:40	So, if you want to join a community of people trying to figure out together, with me by their side and my whole team at The LinkedIn Diva, this whole crazy LinkedIn world, then you can join The LinkedIn Engine.	Pivot:to CTA	CTA:soft CTA	named person or brand	sincere	wanting	2	you can join The LinkedIn Engine	-
+351	22:49	Hope to see you there.	Continue:add	CTA:soft CTA	-	sincere	wanting	1	Hope to see you there	-
+352	22:52	Okay, so we've followed the journey your next follower will take.	Callback:recap	Payoff:conclusion	-	calm teacher	informed	1	the journey your next follower will take	-
+353	22:56	They see your post, they click your name, they scan your headline, they go down, they check your feature section.	Callback:recap	Payoff:conclusion	rule of three or repetition	calm teacher	informed	1	they click your name, they scan	-
+354	23:03	That sequence is a funnel.	Continue:explain	Contrast:reframe	short punch line after a long one	confident	informed	2	That sequence is a funnel	-
+355	23:03	Every post you publish from here sends people into this profile.	Continue:explain	Claim:assertion	direct you	confident	informed	1	sends people into this profile	-
+356	23:08	So, optimize it with care, intention, and follow everything I've told you in this video to do so.	Continue:add	Teach:tip	rule of three or repetition	sincere	motivated	2	optimize it with care, intention	-
+357	23:13	Then lastly, don't forget the five fields for the algorithm.	Callback:recap	Teach:tip	specific number	calm teacher	informed	1	the five fields for the algorithm	-
+358	23:17	Six, also stop for the human.	Continue:add	Teach:tip	specific number	calm teacher	informed	1	also stop for the human	Caption likely garbled; probably "six stops for the human".
+359	23:19	Speak to the machine correctly, give people clarity, build trust, and move them to one step closer to your world.	Continue:explain	Payoff:lesson	rule of three or repetition	confident	motivated	2	Speak to the machine correctly	-
+360	23:26	That's the whole journey.	Continue:add	Payoff:conclusion	short punch line after a long one	confident	informed	1	That's the whole journey	-
+361	23:26	Just do the headline today.	Pivot:zoom in	Teach:step	direct you	urgent	motivated	2	Just do the headline today	-
+362	23:28	It's the shortest path between the work and the result.	Continue:explain	Claim:assertion	superlative	confident	motivated	2	the shortest path	-
+363	23:32	And if you want to see this whole thing done for you before you actually go in and touch your own profile, I built a profile optimizer.	Pivot:to offer or sponsor	Solution:reveal	-	confident	wanting	2	I built a profile optimizer	-
+364	23:39	Real headlines, banners, and about sections from people who get this right, the right rules and formats so that you can rewrite yours.	Continue:explain	Solution:feature	rule of three or repetition	matter-of-fact	wanting	1	Real headlines, banners, and about sections	-
+365	23:46	Links in the description.	Pivot:to CTA	CTA:link	-	matter-of-fact	wanting	1	Links in the description	-
+366	23:46	If you would like this done completely for you from teams managing some of the biggest LinkedIn accounts out there, that's The Styntiva, my content agency that does a complete done-for-you services from strategy, content, design, video editing, commenting, engaging, all completely done for you.	Pivot:to offer or sponsor	Solution:reveal	named person or brand; superlative	confident	wanting	2	all completely done for you	"The Styntiva" is likely the caption's spelling of the creator's agency name.
+367	24:06	And last but not least, like I mentioned, the LinkedIn Engine, my community.	Callback:returns to an earlier point	CTA:soft CTA	named person or brand	sincere	wanting	1	the LinkedIn Engine, my community	-
+368	24:10	Subscribe if this was useful.	Pivot:to CTA	CTA:subscribe	-	sincere	motivated	1	Subscribe if this was useful	-
+369	24:12	Every week I'm breaking down what's actually working for B2B on LinkedIn right now.	Continue:explain	Connect:greeting or series intro	series marker	confident	wanting	1	Every week I'm breaking down	-
+370	24:18	See you on the next one.	Continue:add	Connect:sign-off	signature phrase or ritual	sincere	informed	1	See you on the next one	-

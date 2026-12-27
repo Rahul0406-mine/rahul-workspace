@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&display=block" rel="stylesheet">
+<style>*{margin:0}body{width:1080px;height:1350px;background:#EFEBDF;position:relative;overflow:hidden;font-family:Archivo;font-weight:800;color:#111;text-transform:uppercase}
+i{position:absolute;display:block}svg{position:absolute}p{position:absolute;font-size:31px;line-height:36px}p b{display:block;font-size:46px;line-height:52px}</style>
+<div id=a></div>
+<p style="left:52px;top:962px;width:270px"><b>Watch</b>A company posts its first sales job</p>
+<p style="left:392px;top:962px;width:300px"><b>Check</b>Is it a company you can help?</p>
+<p style="left:392px;top:1176px;width:300px"><b>Write</b>One email about that one change</p>
+<p style="left:52px;top:1254px;font-size:31px;color:#EFEBDF">Rahul on GTM</p>
+<script>
+// every letter is built from bars on a 5 x 5 square, then stretched to fill the line
+const G={A:'11111 10001 11111 10001 10001',B:'11110 10010 11111 10001 11111',D:'11110 10001 10001 10001 11110',E:'11111 10000 11110 10000 11111',F:'11111 10000 11110 10000 10000',G:'11111 10000 10111 10001 11111',H:'10001 10001 11111 10001 10001',I:'1 1 1 1 1',L:'10000 10000 10000 10000 11111',M:'11111 10101 10101 10101 10101',N:'11111 10001 10001 10001 10001',O:'11111 10001 10001 10001 11111',R:'11111 10001 11110 10001 10001',S:'11111 10000 11111 00001 11111',T:'11111 00100 00100 00100 00100',U:'10001 10001 10001 10001 11111',W:'10101 10101 10101 10101 11111',Y:'10001 10001 11111 00100 00100'};
+G.D='11110 10011 10001 10011 11110';
+let h='';const bar=(x,y,w,hh,c='#111')=>h+=`<i style="left:${x}px;top:${y}px;width:${w}px;height:${hh}px;background:${c}"></i>`;
+// planes
+bar(720,0,360,300,'#D8261C');bar(0,560,214,330,'#F2C500');bar(720,1090,360,260,'#1F47A3');bar(0,1230,352,120,'#111');bar(720,912,168,160,'#fff');bar(906,912,174,160,'#F2C500');
+// bars, three thicknesses
+bar(702,0,18,300);bar(702,890,18,460);bar(0,300,1080,26);bar(0,890,1080,22);bar(352,890,18,460);bar(702,1072,378,18);bar(214,560,14,330);bar(888,912,18,160);bar(352,1140,350,14);bar(0,542,1080,18);
+function word(t,x,y,w,H,c='#111'){const g=[...t].map(l=>l===' '?{w:2.2}:{r:G[l].split(' '),w:G[l].split(' ')[0].length});const gap=.75;const tot=g.reduce((s,q)=>s+q.w,0)+gap*(g.length-1);const u=w/tot,v=H/5;let p=x;for(const q of g){if(q.r)q.r.forEach((r,j)=>{let k=0;while(k<r.length){if(r[k]==='1'){let e=k;while(r[e]==='1')e++;bar(p+k*u,y+j*v,(e-k)*u+.6,v+.6,c);k=e}else k++}});p+=(q.w+gap)*u}}
+word('FIND',52,52,600,196);word('THE',762,96,266,100,'#EFEBDF');word('BUYING',52,366,976,136);word('SIGNAL',268,600,760,170);
+a.innerHTML=h;
+</script>
+<p style="left:268px;top:800px;width:800px;font-size:47px;line-height:60px;letter-spacing:.3px">Before you write the email</p>

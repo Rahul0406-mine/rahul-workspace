@@ -1,0 +1,123 @@
+[
+ {
+  "Name": "Pablo Picasso",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Spanish painter (1881 to 1973) who kept changing style: sad blue pictures, then broken-up cubist faces, then bold line drawings.",
+  "How to spot it": "Color: Changes by period: cold blues #3E5C76, then brown and grey, later flat red, yellow and green<br />Type: Rough hand-painted capitals; pair with Bowlby One<br />Light: Very little real light, tone is used to split shapes apart<br />Shape: One face shown from the front and the side at once, thick black outlines, big simple hands",
+  "In a GTM post or video": "One buyer drawn with two faces in one head: what they say in the meeting and what they do after it.",
+  "Works well in": "Making a person feel complicated or upset with very few shapes.",
+  "Effort": 3,
+  "Recipe": "In Figma trace one front photo and one side photo of the same person. Join them along the nose line, delete small detail, fill with four flat colors and a 14 px black outline.",
+  "Prompt": "portrait of an office worker with the front view and side view of the face joined in one head, thick black outlines, flat areas of red, mustard and green, simplified hands, visible brush marks, plain background, oil on canvas, early 1900s cubist technique",
+  "Watch out": "His pictures are still under copyright, so use the idea of two views in one head and never redraw a real painting of his. A random messy face is only ugly, not cubist.",
+  "Pictures": [],
+  "Source and license": "No picture stored. Still in copyright. See the museum page; the Cubism entry has free pictures of the same idea by other painters.",
+  "See more": "https://www.moma.org/collection/works/79766",
+  "Style id": "picasso",
+  "Order": 182
+ },
+ {
+  "Name": "Vincent van Gogh",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Dutch painter (1853 to 1890) who built pictures from thick, moving strokes of strong color.",
+  "How to spot it": "Color: Chrome yellow #E8B923, cobalt blue #2C5AA0, green, orange next to blue<br />Type: Uneven brush lettering; pair with Caveat Brush<br />Light: Light is painted as strokes that travel around things<br />Shape: Short thick dashes that follow the form, curling skies, dark outlines",
+  "In a GTM post or video": "A plain laptop on a desk painted in thick yellow strokes, with the headline in the blue wall behind it.",
+  "Works well in": "Turning an ordinary thing, like a chair or a vase, into something full of feeling.",
+  "Effort": 3,
+  "Recipe": "In Krita use a thick bristle brush at full opacity. Lay flat color first, then add short strokes in the direction of each surface, with two close colors on the brush.",
+  "Prompt": "wooden desk with an open laptop and a coffee cup, oil painting with thick short brush strokes that follow each form, chrome yellow desk, cobalt blue wall with curling strokes, dark blue outlines, orange accents, heavy paint texture, daylight",
+  "Watch out": "Swirls on everything. In the real pictures only the sky or trees swirl and the rest is calm.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vincent_Willem_van_Gogh_127.jpg/960px-Vincent_Willem_van_Gogh_127.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Wheat-Field-with-Cypresses-%281889%29-Vincent-van-Gogh-Met.jpg/960px-Wheat-Field-with-Cypresses-%281889%29-Vincent-van-Gogh-Met.jpg"
+  ],
+  "Source and license": "Sunflowers, Vincent van Gogh, Public domain, https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg; Wheat Field with Cypresses, Vincent van Gogh, Public domain, https://commons.wikimedia.org/wiki/File:Wheat-Field-with-Cypresses-(1889)-Vincent-van-Gogh-Met.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+  "Style id": "van-gogh",
+  "Order": 183
+ },
+ {
+  "Name": "Claude Monet",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "French painter (1840 to 1926) who painted the same place again and again to catch the light of one moment.",
+  "How to spot it": "Color: Lilac #B9A7C9, pale blue, soft green, pink; almost no black<br />Type: Light thin serif; pair with Cormorant Garamond<br />Light: Broken daylight and reflections, shadows are blue or violet<br />Shape: No hard outlines, small loose dabs, water that takes half the picture",
+  "In a GTM post or video": "The same office window in morning, noon and evening light across three slides, to show how one account changes over a quarter.",
+  "Works well in": "Calm, fresh, open-air moods where a detail does not matter.",
+  "Effort": 2,
+  "Recipe": "In Krita paint over an out-of-focus photo with a small dry brush. Change every shadow from grey to blue or violet.",
+  "Prompt": "garden pond with floating leaves and reflected sky, loose oil dabs, lilac, pale blue and soft green, violet shadows, no black, no outlines, soft morning light, water filling most of the frame",
+  "Watch out": "Making it blurry all over. A few sharp light dabs are needed or it looks like a bad photo.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/960px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/960px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg"
+  ],
+  "Source and license": "Water Lilies, Claude Monet, Public domain, https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg; Woman with a Parasol, Madame Monet and Her Son, Claude Monet, Public domain, https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Claude_Monet",
+  "Style id": "monet",
+  "Order": 184
+ },
+ {
+  "Name": "Gustav Klimt",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Austrian painter (1862 to 1918) who placed soft realistic faces inside flat gold patterns.",
+  "How to spot it": "Color: Gold leaf #C9A227, black, cream, small spots of red, green and blue<br />Type: Thin tall decorative capitals; pair with Poiret One<br />Light: Gold shines evenly, only the skin has soft shading<br />Shape: Real face and hands, everything else flat: squares, circles, spirals, eyes",
+  "In a GTM post or video": "A customer's portrait inside a robe of tiny gold squares, each square standing for one closed deal.",
+  "Works well in": "Making one person look precious and important.",
+  "Effort": 4,
+  "Recipe": "Cut out a photo of a face and hands in Photopea. Build the robe in Figma from repeated squares and spirals, then lay a CC0 gold foil texture over it with Multiply.",
+  "Prompt": "portrait of a woman with a calm realistic face, robe made of flat gold leaf patterns with small black and white rectangles, spirals and circles, dark gold speckled background, only face and hands shaded, oil and gold leaf on canvas, square format",
+  "Watch out": "Shading the gold parts. They must stay flat, or the contrast with the soft face is lost.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/960px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Gustav_Klimt_046.jpg/960px-Gustav_Klimt_046.jpg"
+  ],
+  "Source and license": "The Kiss, Gustav Klimt, Public domain, https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg; Portrait of Adele Bloch-Bauer I, Gustav Klimt, Public domain, https://commons.wikimedia.org/wiki/File:Gustav_Klimt_046.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+  "Style id": "klimt",
+  "Order": 185
+ },
+ {
+  "Name": "Katsushika Hokusai",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "Japanese print artist (1760 to 1849) who turned waves, mountains and weather into clean, bold shapes.",
+  "How to spot it": "Color: Prussian blue #1F3F66, brick red #A3432F, pale sky, cream paper<br />Type: Brush style capitals or a clean serif set in a vertical strip; pair with Shippori Mincho<br />Light: No shadows, only a soft color fade at the top or bottom<br />Shape: One huge simple shape, clear outline, tiny people for size",
+  "In a GTM post or video": "One big red mountain labelled with the market size, and one tiny walker at the foot labelled \"you, today\".",
+  "Works well in": "Showing the size of something with almost no detail.",
+  "Effort": 2,
+  "Recipe": "In Figma draw one mountain with three color bands, add a linear fade to the sky only, repeat small cloud shapes in rows, and place a CC0 paper texture on Multiply.",
+  "Prompt": "single huge red mountain under a blue sky with thin rows of small white clouds, dark green forest line at the foot, flat colors with one soft fade, thin dark outline, woodblock print on cream paper, lots of empty space",
+  "Watch out": "Putting the famous wave on everything. It is overused; take the method and draw your own subject.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Red_Fuji_southern_wind_clear_morning.jpg/960px-Red_Fuji_southern_wind_clear_morning.jpg"
+  ],
+  "Source and license": "Red Fuji (Fine Wind, Clear Morning), Katsushika Hokusai, Public domain, https://commons.wikimedia.org/wiki/File:Red_Fuji_southern_wind_clear_morning.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Hokusai",
+  "Style id": "hokusai",
+  "Order": 186
+ },
+ {
+  "Name": "Henri Matisse",
+  "Group": "Art and illustration",
+  "Family": "Artist",
+  "What it is": "French painter (1869 to 1954) who made calm, joyful pictures from flat strong color, and later cut shapes straight from painted paper.",
+  "How to spot it": "Color: Deep blue #1F4E9E, coral red #D8432B, green, warm pink<br />Type: Loose hand-cut capitals; pair with Chango or your own cut letters<br />Light: No shadow at all, color does the work<br />Shape: Simple curving bodies and leaf shapes, wide empty areas between them",
+  "In a GTM post or video": "Five simple cut-out figures passing an envelope around a circle, each one a role in the buying team.",
+  "Works well in": "Joy and movement with very few parts.",
+  "Effort": 2,
+  "Recipe": "Cut shapes freehand from colored paper, photograph them flat by a window, and remove the background in Photopea. Keep the wobbly edges.",
+  "Prompt": "five simplified dancing figures holding hands in a ring, flat terracotta bodies, deep blue sky, green hill, thin dark outline, no shading, wide empty space, oil paint with visible brush direction",
+  "Watch out": "Adding detail inside the shapes. Also, his late paper cut-outs may still be protected in some countries, so cut your own shapes and do not trace his.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/La_Danse_II%2C_par_Henri_Matisse.jpg/960px-La_Danse_II%2C_par_Henri_Matisse.jpg"
+  ],
+  "Source and license": "Dance (II), Henri Matisse, Public domain, https://commons.wikimedia.org/wiki/File:La_Danse_II,_par_Henri_Matisse.jpg",
+  "See more": "https://www.moma.org/calendar/exhibitions/1429",
+  "Style id": "matisse",
+  "Order": 187
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "Name": "Embroidery",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Pictures and letters stitched in thread on cloth.",
+  "How to spot it": "Color: Thread red #A8322A, blue, green on linen<br />Type: Stitched block capitals; pair with a pixel font such as Pixelify Sans<br />Light: Thread catches a little light<br />Shape: Small crosses or satin stitches, slightly uneven, cloth weave visible",
+  "In a GTM post or video": "\"Just following up\" stitched as a grandmother's wall sampler with a flower border.",
+  "Works well in": "Warm, slow, personal messages, or a joke when the words are modern.",
+  "Effort": 3,
+  "Recipe": "Draw it in a free cross stitch editor or on a pixel grid, then replace each pixel with a small X tile in Figma over a linen photo.",
+  "Prompt": "cross stitch sampler with alphabet rows, small house, trees and birds, flower border, red, green and blue thread on natural linen, visible weave, slightly uneven stitches, old handmade cloth",
+  "Watch out": "Too small text. Each letter needs at least seven stitches in height.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/b/b1/Sampler_by_Elizabeth_Laidman%2C_1760.jpg"
+  ],
+  "Source and license": "Sampler, Elizabeth Laidman, Public domain, https://commons.wikimedia.org/wiki/File:Sampler_by_Elizabeth_Laidman,_1760.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Embroidery",
+  "Style id": "embroidery",
+  "Order": 236
+ },
+ {
+  "Name": "Kintsugi (gold repair)",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "A Japanese craft of repairing broken pottery with lacquer and gold powder, so the crack becomes the most beautiful part. It is a repair craft, not a drawing style, but its gold crack lines work well as a look.",
+  "How to spot it": "Color: Gold #C8A04A on dark glaze #24303A or plain white<br />Type: Quiet thin serif with lots of space; pair with Shippori Mincho<br />Light: Soft side light, only the gold shines<br />Shape: Branching crack lines that meet in one point, thicker where pieces join, everything else calm",
+  "In a GTM post or video": "A post about a lost deal: a plain dark card, cracked, with the lesson written along the gold line.",
+  "Works well in": "Saying that damage and repair are part of the value.",
+  "Effort": 2,
+  "Recipe": "In Figma draw 5 to 7 jagged lines from one hit point to the edges, 6 to 14 px wide, fill with a gold gradient, add small gold pools where lines meet.",
+  "Prompt": "dark blue grey ceramic bowl repaired with gold, branching gold seams meeting at one point, slightly raised shiny gold lines, matte glaze, soft side light, plain warm grey background, quiet still life, a lot of empty space",
+  "Watch out": "Cracks spread like a spider web, or gold on everything. Also be careful with the healing message: it is an old craft with trained makers, not a slogan for every small problem.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/TazzaKintsugiChiaraarte.jpg/960px-TazzaKintsugiChiaraarte.jpg",
+   "https://raw.githubusercontent.com/Rahul0406-mine/rahul-workspace/ebc27d3af556a8f1ef1d5e7a10c9ba76e407ae54/Work/content-creation/style-library/images/art/kintsugi-made.jpg"
+  ],
+  "Source and license": "Cup repaired with kintsugi, Chiara Lorenzetti Kintsugi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:TazzaKintsugiChiaraarte.jpg; Gold crack lines on a card, Style library, Made for this library",
+  "See more": "https://en.wikipedia.org/wiki/Kintsugi",
+  "Style id": "kintsugi",
+  "Order": 237
+ },
+ {
+  "Name": "Sumi-e (Japanese ink painting)",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Black ink painting where a few brush strokes and empty paper do everything.",
+  "How to spot it": "Color: Black ink #1B1B1B to pale grey on warm paper<br />Type: One small vertical line of text, brush or thin serif; pair with Yuji Syuku<br />Light: Mist, distance shown by paler ink<br />Shape: Dry brush edges, few strokes, more than half the page empty",
+  "In a GTM post or video": "Pine trees in mist, with the headline as the only sharp thing on the page.",
+  "Works well in": "Calm and focus. Good for one thought, not for a list.",
+  "Effort": 2,
+  "Recipe": "Use a soft brush and thinned ink on absorbent paper. Paint the same branch 20 times, keep one. Scan it and leave space around it.",
+  "Prompt": "pine trees in thick mist, black ink on pale paper, fast dry brush strokes, nearest trees dark and far trees almost invisible, more than half of the picture empty, Japanese ink painting on a folding screen",
+  "Watch out": "Red suns, fake Japanese letters and bamboo in one picture. Take the emptiness, not the tourist signs.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hasegawa_Tohaku_-_Pine_Trees_%28Sh%C5%8Drin-zu_by%C5%8Dbu%29_-_right_hand_screen.jpg/960px-Hasegawa_Tohaku_-_Pine_Trees_%28Sh%C5%8Drin-zu_by%C5%8Dbu%29_-_right_hand_screen.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Sesshu_-_Haboku-Sansui.jpg/960px-Sesshu_-_Haboku-Sansui.jpg"
+  ],
+  "Source and license": "Pine Trees, right screen, Hasegawa Tohaku, Public domain, https://commons.wikimedia.org/wiki/File:Hasegawa_Tohaku_-_Pine_Trees_(Sh%C5%8Drin-zu_by%C5%8Dbu)_-_right_hand_screen.jpg; Splashed-ink Landscape, Sesshu Toyo, Public domain, https://commons.wikimedia.org/wiki/File:Sesshu_-_Haboku-Sansui.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Ink_wash_painting",
+  "Style id": "sumi-e",
+  "Order": 238
+ },
+ {
+  "Name": "Rinpa gold screen",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Japanese folding screens with bold flat plants or gods on plain gold leaf.",
+  "How to spot it": "Color: Gold leaf #C9A64B, deep blue #1F3E7A, green, white<br />Type: Bold serif placed in the empty gold; pair with Shippori Mincho B1<br />Light: Gold ground, no shadows<br />Shape: One plant repeated in a rhythm, large empty gold, picture cut into tall panels",
+  "In a GTM post or video": "One field of blue flowers running across five slides on gold, one point per slide.",
+  "Works well in": "Luxury with very few elements. It also fits a carousel, because the screen is already split in panels.",
+  "Effort": 2,
+  "Recipe": "Draw one flower group in Figma, repeat it at different heights over a CC0 gold leaf texture, and split the wide image into slides.",
+  "Prompt": "row of deep blue iris flowers with green leaves repeated in a rhythm across a plain gold leaf background, no ground line, flat color, no shadows, six tall panels, Japanese folding screen",
+  "Watch out": "Filling the gold. Half of it stays empty.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/KORIN-Irises-R.jpg/960px-KORIN-Irises-R.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Fujinraijin-tawaraya.jpg/960px-Fujinraijin-tawaraya.jpg"
+  ],
+  "Source and license": "Irises, right screen, Ogata Korin, Public domain, https://commons.wikimedia.org/wiki/File:KORIN-Irises-R.jpg; Wind God and Thunder God, Tawaraya Sotatsu, Public domain, https://commons.wikimedia.org/wiki/File:Fujinraijin-tawaraya.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Rinpa_school",
+  "Style id": "rinpa-gold-screen",
+  "Order": 239
+ },
+ {
+  "Name": "Sashiko and boro stitching",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Japanese running stitch in white thread on indigo cloth, and the patched clothes it kept alive.",
+  "How to spot it": "Color: Indigo #26355D, white thread, faded blues<br />Type: Simple dashed letters; pair with a plain sans<br />Light: Flat cloth, small stitch shadows<br />Shape: Even dashes in a geometric grid (sashiko), overlapping patches in many blues (boro)",
+  "In a GTM post or video": "A 90-day streak drawn as rows of white stitches on indigo, missed days left open.",
+  "Works well in": "Care, repair, steady work.",
+  "Effort": 1,
+  "Recipe": "In Figma draw overlapping circles, set stroke to dash 14 gap 8 with round ends, white on #26355D, add a CC0 cotton texture.",
+  "Prompt": "white running stitch forming overlapping circles on dark indigo cotton, even small dashes, slightly irregular handmade line, visible weave, soft daylight, close view",
+  "Watch out": "Boro came from poor farming families who could not waste cloth. Say that when you use it, do not sell it as a trend.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/5/58/Shipp%C5%8D-tsunagi_sashiko_pattern.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Boro_textile_from_Japan%2C_with_sashiko.jpg/960px-Boro_textile_from_Japan%2C_with_sashiko.jpg"
+  ],
+  "Source and license": "Shippo-tsunagi sashiko pattern, Fae, cropped by skierpage, Public domain, https://commons.wikimedia.org/wiki/File:Shipp%C5%8D-tsunagi_sashiko_pattern.jpg; Boro textile from Japan, with sashiko, Karl Zetterstrom, Statens museer for varldskultur, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Boro_textile_from_Japan,_with_sashiko.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Sashiko",
+  "Style id": "sashiko-boro",
+  "Order": 240
+ },
+ {
+  "Name": "Origami",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Folded paper figures: flat sides, sharp folds, one sheet.",
+  "How to spot it": "Color: One flat paper color per object, light and dark side<br />Type: Clean geometric sans; pair with Josefin Sans<br />Light: Each side has its own flat tone, small soft shadow below<br />Shape: Triangles and sharp folds, no curves, no cuts",
+  "In a GTM post or video": "A flat cold email folds step by step into a bird and flies to one person.",
+  "Works well in": "Turning something plain into something clever. Also a natural animation: fold and unfold.",
+  "Effort": 2,
+  "Recipe": "Fold it, shoot each step from above with the same light, and play the photos as a short stop motion in CapCut.",
+  "Prompt": "three folded paper cranes in red, white and blue paper, sharp folds, each side a different flat tone, soft shadow on a plain light table, daylight, clean and simple",
+  "Watch out": "Impossible folds. People who know origami will see that it could never be one sheet.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Cranes_made_by_Origami_paper.jpg/960px-Cranes_made_by_Origami_paper.jpg"
+  ],
+  "Source and license": "Cranes made from origami paper, Laitche, Public domain, https://commons.wikimedia.org/wiki/File:Cranes_made_by_Origami_paper.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Origami",
+  "Style id": "origami",
+  "Order": 241
+ }
+]
