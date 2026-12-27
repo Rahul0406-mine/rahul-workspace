@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Graphic elements</title>
+<meta name="claude:search" content="A visual parts list for infographics: every line, shape, label, card, chart and diagram seen in a set of creators' videos and posts, each shown as a small drawing with its count. Filter by level, family, creator or still and moving, search, and open one to see the smaller parts it is made of and where it is used. Like a component library or a design system for charts.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#e9f1fa);--soft:light-dark(#4b5c72,#a9bacd);--panel:light-dark(#fff,#13243a);--line:light-dark(#d3dde8,#2a3f5a);--wash:light-dark(#eef6fc,#101f33);--band:light-dark(#4fb3e8,#14527a);--blue:light-dark(#4fb3e8,#4fb3e8);--key:#ff7a1a;--keyt:light-dark(#b84a00,#ff9a52);--mut:light-dark(#c3d0dd,#41566f);--grn:light-dark(#1f9d63,#3cc487);--yel:light-dark(#ffd95e,#c79a1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Outfit,Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+.in{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--band);padding:34px 0 30px}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+h1{font-size:clamp(32px,5vw,50px);letter-spacing:-.01em}
+header p{margin:14px 0 0;max-width:52ch}
+.nums{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}.nums b{display:block;font:600 36px/1 Outfit,sans-serif}
+.hero{background:var(--panel);border-radius:14px;padding:8px}.hero svg{display:block;width:100%;height:auto}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row+.row{margin-top:8px}
+button,select,input{font:inherit;color:inherit}
+.seg button,select,input[type=search]{height:44px;border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:0 13px;cursor:pointer}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search]{flex:1 1 180px;max-width:320px;cursor:text;font-size:16px}select{font-size:16px;max-width:100%}
+:focus-visible{outline:3px solid var(--key);outline-offset:2px}
+#say{color:var(--soft);font-size:14px;margin:18px 0 0}
+main section{padding:22px 0 6px}
+.lvl{font-size:30px;padding-top:14px}.lvl+p{margin:6px 0 0;color:var(--soft);max-width:66ch}
+h3{font-size:19px;margin:22px 0 10px}h3 span{color:var(--soft);font:400 14px Inter,sans-serif;margin-inline-start:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.it{display:flex;flex-direction:column;text-align:start;border:1px solid var(--line);border-radius:11px;background:var(--panel);padding:0;cursor:pointer;overflow:hidden;width:100%}
+.it:hover{border-color:var(--ink)}
+.it .pic{background:var(--wash);display:block;padding:8px}.it svg,.pt svg{display:block;width:100%;height:auto}
+.it .tx{padding:9px 11px 11px;display:block;font-weight:500;font-size:15px;line-height:1.3}
+.it small{display:block;font-weight:400;font-size:13px;color:var(--soft);margin-top:4px}
+.s{stroke:var(--ink);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg text{font-family:Inter,sans-serif;fill:var(--ink)}
+dialog{border:0;border-radius:16px;background:var(--panel);color:var(--ink);width:min(880px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:auto}
+dialog::backdrop{background:rgba(5,14,26,.62)}
+.dl{padding:22px 24px 26px}.top{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px}
+.top .pic{background:var(--wash);border-radius:12px;padding:14px;align-self:start}.top .pic svg{display:block;width:100%}
+dialog h2{font-size:28px}dialog h4{font:600 16px Outfit,Inter,sans-serif;margin:22px 0 9px}
+.kind{color:var(--soft);font-size:14px;margin:0 0 6px}.x{float:inline-end;width:44px;height:44px;border:1px solid var(--line);border-radius:9px;background:none;cursor:pointer;font-size:20px;line-height:1}
+.pts{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.pt{border:1px solid var(--line);background:none;border-radius:9px;padding:6px;cursor:pointer;font-size:13px;line-height:1.25;text-align:center}.pt:hover{border-color:var(--ink)}.pt svg{background:var(--wash);border-radius:6px;margin-bottom:5px}
+.who div{display:grid;grid-template-columns:132px 1fr 34px;gap:10px;align-items:center;font-size:14px;margin:5px 0}.who i{display:block;height:12px;border-radius:3px;background:var(--blue)}
+ul{margin:0;padding-inline-start:19px}li{margin:4px 0}
+.end{background:var(--wash);margin-top:40px;padding:34px 0 44px}.end h2{font-size:27px;margin-bottom:8px}.end p{max-width:70ch}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;margin-top:34px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin-top:10px}td,th{text-align:start;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}td:last-child,th:last-child{white-space:nowrap;text-align:end;padding-inline-end:0}
+.mine{border:2px dashed var(--ink);border-radius:12px;padding:16px 18px}
+.no{border:1px dashed var(--soft);border-radius:11px;background:var(--panel);overflow:hidden}.no .tx{padding:9px 11px 12px;font-size:14px;line-height:1.35}.no b{display:block;font-weight:600;font-size:15px}.no svg{display:block;width:100%;padding:8px}
+.none{padding:40px 0;color:var(--soft)}
+@media(max-width:820px){header .in,.top{grid-template-columns:minmax(0,1fr)}.top .pic{max-width:320px}.bar{position:static}}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}input[type=search]{max-width:none}}
+</style></head><body>
+<header><div class="in"><div>
+<h1>{{CORE}} small parts are enough to build all {{L3}} infographics</h1>
+<p>This is every kind of graphic element I saw in the videos, boards and posts of the creators you studied. The other {{REST}} parts are extras, like underlines and emoji. Open any element to see its smaller parts.</p>
+<div class="nums"><div><b>{{L1}}</b>parts</div><div><b>{{L2}}</b>groups of parts</div><div><b>{{L3}}</b>whole infographics</div></div>
+</div><div class="hero" id="hero"></div></div></header>
+<div><div class="bar"><div class="in"><div class="row">
+<div class="seg" id="lev" role="group" aria-label="Level"><button data-v="0">All</button><button data-v="1">Parts</button><button data-v="2">Groups</button><button data-v="3">Whole infographics</button></div>
+<input type="search" id="q" placeholder="Search, like arrow or funnel" aria-label="Search the elements">
+</div><div class="row">
+<select id="who" aria-label="Creator"></select>
+<select id="mov" aria-label="Still or moving"><option value="">Still and moving</option><option value="m">Seen moving</option><option value="s">Seen only still</option></select>
+<select id="sort" aria-label="Order"><option value="n">Most used first</option><option value="a">A to Z</option></select>
+</div></div></div>
+<main class="in"><p id="say" aria-live="polite"></p><div id="list"></div></main></div>
+<div class="end"><div class="in">
+<h2>Not seen, but useful for new charts</h2>
+<p>None of these were in the pictures I looked at. They are my suggestions, so they are not in any count.</p>
+<div class="grid" id="nots"></div>
+<div class="two"><div><h2>What was counted</h2>
+<p>I found {{ALL}} graphics and looked at every one but the one with no picture. {{USED}} are counted. A count is the number of graphics that use the element, on its own or inside a group.</p>
+<table id="src"></table></div>
+<div><h2>What to know about the counts</h2><ul>
+<li>Counts are the lowest safe number. For video parts I tagged the one graphic each saved entry is about, not everything else on screen.</li>
+<li>Greg's boards come from five videos, so one board can count more than once at different zooms.</li>
+<li>For AI LABS, Jordan Pulmano, Tim Yakubson, Andres Vidoza and NetworkChuck there are only written notes, no saved pictures. They are not in here.</li>
+<li>Nick's own tool has 54 templates, and 41 were never on screen long enough to copy. Names I could read but not see properly include Leaderboard swap, Hidden work iceberg and Balance scale.</li>
+<li>All drawings here are plain redraws. No creator's picture is on this page.</li></ul></div>
+<div><h2>Rahul's fixed section</h2><div class="mine">Empty for now. Only you decide what goes here, and Claude does not change it unless you ask.</div></div></div>
+</div></div>
+<dialog id="dlg" aria-labelledby="dt"><div class="dl" id="det"></div></dialog>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>{
+const S=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const V=n=>'var(--'+n+')',INK=V('ink');
+const F={b:V('blue'),k:V('key'),m:V('mut'),f:INK,h:V('yel'),g6:V('grn')};
+const PAL=['#cfe6f5','#9fd0ee','#5db4e2','#2d83b8','#155a86'];
+function st(c,shape){
+ c=c||'';
+ if(F[c])return `fill="${F[c]}"`;
+ if(c==='w')return shape==='l'?'stroke="#fff" stroke-width="2"':`fill="${V('panel')}" stroke="${INK}" stroke-width="2"`;
+ if(c==='b5')return `fill="${F.b}" fill-opacity=".35"`; if(c==='k5')return `fill="${F.k}" fill-opacity=".35" stroke="${F.k}" stroke-width="2"`;
+ if(c==='b5b')return `fill="${F.b}" fill-opacity=".35" stroke="${F.b}" stroke-width="2"`; if(c==='g5')return `fill="${V('grn')}" fill-opacity=".25" stroke="${V('grn')}" stroke-width="2"`;
+ if(c==='k1'||c==='k2')return `fill="${F.k}" fill-opacity="${c==='k1'?.18:.35}"`;
+ if(/^c\d/.test(c))return `fill="${PAL[c[1]-1]}"`;
+ if(c==='G')return 'fill="url(#gr)"'; if(c==='B')return `fill="${F.b}" fill-opacity=".6" filter="url(#bl)"`;
+ if(c==='d')return 'class="s" stroke-dasharray="6 5"'; if(c==='od')return `fill="none" stroke="${F.k}" stroke-width="2.5" stroke-dasharray="6 4"`;
+ if(c==='g')return `fill="none" stroke="${V('mut')}" stroke-width="2"`;
+ const m=/^([okbmg])(\d)$/.exec(c); if(m)return `fill="none" stroke="${{o:F.k,k:F.k,b:F.b,m:F.m,g:V('grn')}[m[1]]}" stroke-width="${m[2]}" stroke-linecap="${m[2]>5?'butt':'round'}" stroke-linejoin="round"`;
+ return 'class="s"';
+}
+const TX={T:'18;600',X:'34;700',L:'12;500',LW:'12;600;w',LK:'13;700;k',TW:'17;700;w',TK:'18;700;k',S:'10;500',H:'20;700',M:'12;500;;ui-monospace,monospace',MW:'11;500;w;ui-monospace,monospace',M2:'18;600;w;ui-monospace,monospace',I:'19;500;;Georgia,serif',W:'24;600;;Caveat,cursive',W2:'17;600;;Caveat,cursive'};
+function svg(d){
+ let o='';
+ for(let c of d.split(';')){c=c.trim();if(!c)continue;const a=c.split(/ +/),k=a[0],z=a.slice(1),n=z.map(Number);
+  if(k==='r'){const h=z[4]!==undefined&&!isNaN(n[4]);o+=`<rect x="${z[0]}" y="${z[1]}" width="${z[2]}" height="${z[3]}" rx="${h?z[4]:4}" ${st(h?z[5]:z[4])}/>`}
+  else if(k==='c')o+=`<circle cx="${z[0]}" cy="${z[1]}" r="${z[2]}" ${st(z[3])}/>`;
+  else if(k==='e')o+=`<ellipse cx="${z[0]}" cy="${z[1]}" rx="${z[2]}" ry="${z[3]}" ${st(z[4])}/>`;
+  else if(k==='l')o+=`<line x1="${z[0]}" y1="${z[1]}" x2="${z[2]}" y2="${z[3]}" ${st(z[4],'l')}/>`;
+  else if(k==='a'){const g=Math.atan2(n[3]-n[1],n[2]-n[0]),q=t=>`${(n[2]-8*Math.cos(g+t)).toFixed(1)},${(n[3]-8*Math.sin(g+t)).toFixed(1)}`;o+=`<path class="s" d="M${z[0]},${z[1]} L${z[2]},${z[3]} M${q(.55)} L${z[2]},${z[3]} L${q(-.55)}"/>`}
+  else if(k==='p')o+=`<path d="${z[0].replace(/_/g,' ')}" ${st(z[1])}/>`;
+  else if(k==='x'||k==='X'){const w=z[3]==='w'?'#fff':z[3]==='k'?F.k:k==='X'?INK:V('mut');o+=`<rect x="${z[0]}" y="${z[1]}" width="${z[2]}" height="${k==='X'?6:4}" rx="2" fill="${w}"/>`}
+  else if(k==='t'){const[t,w,f,ff]=(TX[z[3]]||TX.L).split(';');o+=`<text x="${z[0]}" y="${z[1]}" text-anchor="middle" font-size="${t}" font-weight="${w}" style="${f?`fill:${f==='w'?'#fff':V('keyt')};`:''}${ff?`font-family:${ff};`:''}${z[3]==='I'?'font-style:italic':''}">${E(z[2].replace(/_/g,' '))}</text>`}
+  else if(k==='q'||k==='qh'){for(let y=0;y<(k==='q'?10:7);y++)for(let x=0;x<(k==='q'?10:14);x++)o+=k==='q'?`<rect x="${26+x*7}" y="${5+y*7}" width="5.5" height="5.5" rx="1" fill="${y*10+x<63?F.b:F.m}"/>`:`<rect x="${11+x*7}" y="${15+y*7}" width="5.5" height="5.5" rx="1" fill="${PAL[(x*7+y*5+x*y)%5]}"/>`}
+ }
+ return `<svg viewBox="0 0 120 80" aria-hidden="true">${o}</svg>`;
+}
+document.body.insertAdjacentHTML('afterbegin','<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gr"><stop stop-color="#4fb3e8"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient><filter id="bl"><feGaussianBlur stdDeviation="3"/></filter></defs></svg>');
+const by={};S.k.forEach(k=>by[k.i]=k);
+const LN=['','Parts','Groups of parts','Whole infographics'],LS=['','The smallest pieces. They cannot be split into other kinds on this page.','Two or more parts that travel together and are used again inside bigger pictures.','Complete pictures or layouts that carry a message on their own.'];
+const one=['','part','group','whole infographic'];
+const CR=[...S.main,'LinkedIn posts'];
+$('who').innerHTML='<option value="">All creators</option>'+CR.map((c,i)=>`<option value="${i}">${E(c)}${i===5?` (${S.st.posters} people)`:''}</option>`).join('');
+let L=0;
+const cnt=(k,w)=>w===''?k.c:k.by[w];
+function draw(){
+ const q=$('q').value.trim().toLowerCase(),w=$('who').value,mo=$('mov').value,so=$('sort').value;
+ const hit=S.k.filter(k=>(!L||k.l===L)&&cnt(k,w)>0&&(!mo||(mo==='m'?k.mv>0:k.mv===0))&&(!q||(k.n+' '+k.f+' '+k.u).toLowerCase().includes(q)));
+ let h='';
+ for(const l of[1,2,3]){const a=hit.filter(k=>k.l===l);if(!a.length)continue;h+=`<section><h2 class="lvl">${LN[l]}</h2><p>${LS[l]}</p>`;
+  for(const f of[...new Set(S.k.filter(k=>k.l===l).map(k=>k.f))]){const b=a.filter(k=>k.f===f).sort((x,y)=>so==='a'?x.n.localeCompare(y.n):cnt(y,w)-cnt(x,w)||x.n.localeCompare(y.n));if(!b.length)continue;
+   h+=`<h3>${E(f)}<span>${b.length} ${b.length===1?'kind':'kinds'}</span></h3><div class="grid">`+b.map(k=>`<button class="it" data-k="${k.i}"><span class="pic">${svg(k.d)}</span><span class="tx">${E(k.n)}<small>${cnt(k,w)} ${cnt(k,w)===1?'graphic':'graphics'}${k.mv?', seen moving':', still only'}</small></span></button>`).join('')+'</div>'}
+  h+='</section>'}
+ $('list').innerHTML=h||'<p class="none">Nothing fits these filters. Try another word or all creators.</p>';
+ $('say').textContent=`${hit.length} of ${S.k.length} kinds shown`;
+ document.querySelectorAll('#lev button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===L));
+}
+const chip=i=>`<button class="pt" data-k="${i}">${svg(by[i].d)}${E(by[i].n)}</button>`;
+function open(i){
+ const k=by[i],mx=Math.max(...k.by),up=S.k.filter(x=>x.p.includes(i));
+ $('det').innerHTML=`<button class="x" id="cl" aria-label="Close">×</button><div class="top"><div class="pic">${svg(k.d)}</div><div><p class="kind">${E(k.f)}, ${one[k.l]}</p><h2 id="dt">${E(k.n)}</h2><p>${E(k.u)}.</p><p><b>Seen in ${k.c} ${k.c===1?'graphic':'graphics'}:</b> ${k.c-k.mv} still, ${k.mv} moving.<br><b>How it moves:</b> ${E(k.m)}.</p></div></div>`+
+ (k.p.length?`<h4>Made of these parts</h4><div class="pts">${k.p.map(chip).join('')}</div>`:'')+
+ (up.length?`<h4>Used to build</h4><div class="pts">${up.map(x=>chip(x.i)).join('')}</div>`:'')+
+ `<div class="two" style="gap:24px;margin-top:0"><div class="who"><h4>Who uses it</h4>${CR.map((c,j)=>k.by[j]?`<div><span>${E(c)}</span><i style="width:${Math.max(3,k.by[j]/mx*100)}%"></i><span>${k.by[j]}</span></div>`:'').join('')}</div><div><h4>Where to look</h4><ul>${k.x.map(x=>`<li>${E(x[0])}: ${E(x[1])} <span style="color:var(--soft)">(${E(x[2])})</span></li>`).join('')}</ul></div></div>`;
+ const d=$('dlg');if(!d.open)d.showModal();d.scrollTop=0;$('cl').onclick=()=>d.close();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)open(b.dataset.k);else if(e.target===$('dlg'))$('dlg').close()});
+const H={0:'',1:'parts',2:'groups',3:'whole'};
+$('lev').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;L=+b.dataset.v;history.replaceState(null,'',L?'#'+H[L]:'#all');draw()});
+const route=()=>{const h=location.hash.slice(1);L=+(Object.keys(H).find(k=>H[k]&&H[k]===h)||0);draw()};
+addEventListener('hashchange',route);
+for(const i of['who','mov','sort'])$(i).addEventListener('change',draw);$('q').addEventListener('input',draw);
+$('nots').innerHTML=S.not_.map(n=>`<div class="no">${svg(n.d)}<div class="tx"><b>${E(n.n)}</b>${E(n.u)}.</div></div>`).join('');
+const s=S.st.sets,R=[['Long video graphics, five creators',s.long],['Short video graphics, four creators',s.short],['Greg Isenberg boards',s.board],['LinkedIn posts on GTM',s.gtm],['LinkedIn posts, widely shared',s['viral-broad']]];
+$('src').innerHTML='<tr><th>Source</th><th>Counted of found</th></tr>'+R.map(r=>`<tr><td>${r[0]}</td><td>${r[1][1]} of ${r[1][0]}</td></tr>`).join('')+`<tr><td>Left out: ${S.st.photo} posts that are only a photo or a clip still, ${S.st.dup} repeated pictures, ${S.st.moveonly} entries that are only a scene change, ${S.st.nopic} with no picture</td><td>${S.st.photo+S.st.dup+S.st.moveonly+S.st.nopic}</td></tr>`;
+const lab=(x,y,t,a='start')=>`<text x="${x}" y="${y}" font-size="15" font-weight="500" text-anchor="${a}">${t}</text>`;
+$('hero').innerHTML=`<svg viewBox="0 0 640 330" role="img" aria-label="A column chart taken apart into columns, axes, a target line and labels"><g><path class="s" d="M40,60 V260 H250"/><rect x="62" y="190" width="34" height="70" rx="3" fill="${F.m}"/><rect x="110" y="160" width="34" height="100" rx="3" fill="${F.m}"/><rect x="158" y="128" width="34" height="132" rx="3" fill="${F.b}"/><rect x="206" y="80" width="34" height="180" rx="3" fill="${F.k}"/><line x1="40" y1="112" x2="258" y2="112" class="s" stroke-dasharray="7 6"/>${lab(223,70,'91','middle')}${lab(145,292,'One chart','middle')}</g><path class="s" d="M284,170 H326 M316,161 L327,170 L316,179"/><g transform="translate(366 0)"><rect x="0" y="100" width="24" height="54" rx="3" fill="${F.m}"/><rect x="34" y="74" width="24" height="80" rx="3" fill="${F.b}"/><rect x="68" y="40" width="24" height="114" rx="3" fill="${F.k}"/>${lab(46,178,'columns','middle')}<path class="s" d="M150,40 V150 H250"/>${lab(200,178,'axes','middle')}<line x1="0" y1="232" x2="94" y2="232" class="s" stroke-dasharray="7 6"/>${lab(46,262,'target line','middle')}<text x="200" y="244" font-size="34" font-weight="700" text-anchor="middle">91</text>${lab(200,262,'number label','middle')}${lab(124,306,'Four pieces you can use again','middle')}</g></svg>`;
+route();
+}</script></body></html>

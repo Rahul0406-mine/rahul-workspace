@@ -1,0 +1,114 @@
+n	ts	move	function	devices	stance	feeling	intensity
+1	00:00:00	Start:-	Hook:result first	specific number	confident	impressed	3
+2	00:00:00	Pivot:zoom in	Problem:obstacle	-	matter-of-fact	validated	2
+3	00:00:00	Answer:answers own question	Hook:outcome promise	tease of what's coming; direct "you"	confident	wanting	3
+4	00:00:00	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+5	00:00:00	Callback:returns to the hook	Proof:number	specific number	matter-of-fact	impressed	2
+6	00:00:00	Escalate:sharper claim	Proof:authority or quote	superlative; participation	confident	impressed	2
+7	00:00:26	Pivot:zoom out	Claim:assertion	-	calm teacher	informed	1
+8	00:00:26	Continue:add	Teach:framework name	rule of three or repetition	calm teacher	informed	1
+9	00:00:26	Continue:explain	Proof:example	-	calm teacher	informed	1
+10	00:00:55	Continue:explain	Claim:assertion	short punch line after a long one	confident	informed	2
+11	00:00:55	Continue:explain	Contrast:before/after	rule of three or repetition	confident	informed	1
+12	00:00:55	Continue:add	Teach:tip	direct "you"; rule of three or repetition	calm teacher	informed	1
+13	00:01:18	Continue:explain	Solution:benefit	direct "you"	calm teacher	hopeful	2
+14	00:01:18	Answer:closes a question	Payoff:conclusion	short punch line after a long one	matter-of-fact	informed	1
+15	00:01:18	Pivot:zoom in	Problem:obstacle	rule of three or repetition	sincere	informed	2
+16	00:01:45	Disagree:rebut	Solution:reveal	tease of what's coming	calm teacher	hopeful	2
+17	00:01:45	Continue:add	Solution:reveal	tease of what's coming; direct "you"	confident	curious	2
+18	00:01:45	Pivot:digression	Connect:personal backstory	specific number	sincere	curious	2
+19	00:02:12	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1
+20	00:02:12	Continue:example-of	Proof:example	-	matter-of-fact	informed	1
+21	00:02:12	Continue:add	Proof:example	-	matter-of-fact	informed	1
+22	00:02:12	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1
+23	00:02:41	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+24	00:02:41	Continue:add	Proof:demo	-	confident	informed	1
+25	00:02:41	Continue:add	Proof:demo	-	confident	informed	1
+26	00:02:41	Continue:add	Proof:demo	direct "you"	confident	informed	1
+27	00:02:41	Continue:add	Proof:demo	specific number	confident	impressed	1
+28	00:02:41	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+29	00:02:41	Pivot:back to main topic	Payoff:lesson	list counter	confident	informed	2
+30	00:02:41	Continue:add	Payoff:lesson	list counter	sincere	informed	1
+31	00:03:07	Continue:explain	Proof:number	specific number	excited	impressed	2
+32	00:03:07	Continue:add	Proof:number	specific number	humble	informed	1
+33	00:03:07	Reverse:plot turn	Setup:context	tease of what's coming; specific number	matter-of-fact	curious	2
+34	00:03:26	Continue:explain	Teach:framework name	named person or brand	calm teacher	curious	2
+35	00:03:26	Continue:add	Teach:step	-	calm teacher	informed	1
+36	00:03:26	Continue:explain	Teach:step	-	matter-of-fact	informed	1
+37	00:03:26	Continue:add	Solution:how it works	-	matter-of-fact	informed	1
+38	00:03:54	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1
+39	00:04:04	Continue:add	Payoff:conclusion	-	calm teacher	informed	1
+40	00:04:04	Continue:add	Proof:personal story	named person or brand	matter-of-fact	informed	1
+41	00:04:04	Continue:add	Aside:self-talk or meta	named person or brand	sincere	informed	1
+42	00:04:04	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	informed	1
+43	00:04:34	Pivot:zoom in	Aside:self-talk or meta	named person or brand	sincere	informed	1
+44	00:04:34	Continue:add	Setup:context	-	matter-of-fact	informed	1
+45	00:04:34	Pivot:new topic	Teach:step	direct "you"	calm teacher	informed	1
+46	00:05:02	Continue:add	Teach:step	-	calm teacher	informed	1
+47	00:05:02	Continue:add	Teach:step	direct "you"	calm teacher	informed	1
+48	00:05:02	Continue:explain	Teach:step	-	calm teacher	informed	1
+49	00:05:29	Continue:add	Solution:how it works	-	matter-of-fact	informed	1
+50	00:05:29	Continue:add	Solution:how it works	direct "you"	calm teacher	informed	1
+51	00:05:29	Pivot:zoom in	Aside:self-talk or meta	named person or brand	matter-of-fact	informed	1
+52	00:05:29	Continue:add	Solution:how it works	-	calm teacher	informed	1
+53	00:05:29	Continue:add	Solution:feature	-	matter-of-fact	curious	1
+54	00:05:56	Continue:explain	Solution:feature	rule of three or repetition	calm teacher	informed	1
+55	00:05:56	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+56	00:05:56	Continue:add	Teach:step	direct "you"	calm teacher	informed	1
+57	00:06:24	Continue:explain	Solution:how it works	-	calm teacher	informed	1
+58	00:06:24	Continue:add	Proof:demo	tease of what's coming	calm teacher	informed	1
+59	00:06:24	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1
+60	00:06:24	Continue:add	Proof:example	-	matter-of-fact	informed	1
+61	00:06:24	Continue:add	Solution:feature	-	humble	informed	1
+62	00:06:54	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1
+63	00:06:54	Continue:explain	Proof:demo	tease of what's coming	calm teacher	curious	2
+64	00:07:20	Continue:add	Setup:context	specific number	matter-of-fact	informed	1
+65	00:07:20	Continue:add	Aside:self-talk or meta	-	calm teacher	informed	1
+66	00:07:20	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+67	00:07:20	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+68	00:07:20	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+69	00:07:48	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+70	00:07:48	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+71	00:07:48	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+72	00:07:48	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+73	00:07:48	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+74	00:08:16	Pivot:digression	Proof:demo	-	matter-of-fact	informed	1
+75	00:08:16	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+76	00:08:16	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+77	00:08:16	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1
+78	00:08:16	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+79	00:08:45	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+80	00:08:45	Continue:add	Aside:joke	-	amused	amused	1
+81	00:08:45	Disagree:correct	Teach:warning	direct "you"	calm teacher	informed	2
+82	00:09:07	Pivot:back to main topic	Proof:demo	rule of three or repetition	confident	impressed	2
+83	00:09:07	Continue:explain	Payoff:reveal	direct "you"	confident	impressed	2
+84	00:09:07	Escalate:bigger number	Claim:assertion	specific number; rule of three or repetition	excited	motivated	3
+85	00:09:34	Pivot:new topic	Setup:context	-	calm teacher	curious	1
+86	00:09:34	Answer:answers own question	Teach:warning	direct "you"; named person or brand	confident	informed	2
+87	00:09:34	Continue:explain	Problem:status quo	-	matter-of-fact	informed	1
+88	00:09:34	Continue:add	Proof:personal story	specific number	sincere	informed	1
+89	00:09:56	Continue:add	Teach:tip	list counter	calm teacher	informed	1
+90	00:09:56	Continue:explain	Teach:tip	list counter	calm teacher	informed	1
+91	00:09:56	Continue:add	Setup:context	direct "you"	calm teacher	informed	1
+92	00:10:22	Continue:explain	Teach:tip	-	calm teacher	informed	1
+93	00:10:22	Disagree:rebut	Problem:obstacle	-	matter-of-fact	informed	1
+94	00:10:22	Continue:add	Contrast:reframe	-	calm teacher	informed	1
+95	00:10:42	Continue:explain	Claim:rule	-	calm teacher	informed	1
+96	00:10:42	Continue:add	Claim:assertion	-	matter-of-fact	informed	1
+97	00:10:42	Continue:add	Teach:tip	direct "you"	calm teacher	informed	2
+98	00:10:42	Continue:example-of	Proof:example	-	calm teacher	informed	1
+99	00:11:09	Continue:add	Proof:example	-	matter-of-fact	informed	1
+100	00:11:09	Continue:add	Proof:example	-	matter-of-fact	informed	1
+101	00:11:09	Continue:add	Teach:step	-	calm teacher	informed	1
+102	00:11:09	Pivot:new topic	Setup:context	tease of what's coming	calm teacher	curious	1
+103	00:11:09	Continue:add	Setup:context	specific number; list counter	calm teacher	informed	1
+104	00:11:09	Continue:explain	Solution:how it works	list counter	calm teacher	informed	1
+105	00:11:09	Continue:example-of	Proof:example	-	matter-of-fact	informed	1
+106	00:11:09	Continue:add	Proof:example	-	matter-of-fact	informed	1
+107	00:11:37	Continue:add	Solution:how it works	list counter	calm teacher	informed	1
+108	00:11:37	Continue:add	Solution:how it works	-	calm teacher	informed	1
+109	00:11:37	Continue:add	Solution:how it works	list counter	calm teacher	informed	1
+110	00:11:37	Judge:verdict	Teach:tip	rule of three or repetition; superlative	confident	relieved	2
+111	00:12:05	Escalate:sharper claim	Claim:assertion	direct "you"	defiant	amused	2
+112	00:12:05	Pivot:to CTA	CTA:link	direct "you"	matter-of-fact	wanting	1
+113	00:12:05	Continue:add	CTA:watch next video	direct "you"; specific number	matter-of-fact	curious	1

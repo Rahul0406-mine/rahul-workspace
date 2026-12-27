@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@700&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#bbb}svg{display:block}text{font-family:'Saira Stencil One'}</style><svg width="1080" height="1350" viewBox="0 0 1080 1350"><defs>
+<filter id="wall" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".09 .11" numOctaves="4" seed="12"/><feDiffuseLighting surfaceScale="1.5" lighting-color="#e9e3d6"><feDistantLight azimuth="230" elevation="58"/></feDiffuseLighting></filter>
+<filter id="grit" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .1 0 0 0 0 .1 0 0 0 1.4 -.72"/></filter>
+<filter id="sp" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5" result="n"/><feGaussianBlur in="SourceAlpha" stdDeviation="16" result="b"/><feComposite in="b" in2="n" operator="arithmetic" k1="2.6" k2="0" k3="0" k4="-.62" result="m"/><feFlood flood-color="#151515"/><feComposite in2="m" operator="in" result="mist"/><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="3" seed="2" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="5" result="e"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5 4.1" result="k"/><feComposite in="e" in2="k" operator="in" result="body"/><feMerge><feMergeNode in="mist"/><feMergeNode in="body"/></feMerge></filter>
+<filter id="spr" x="-25%" y="-25%" width="150%" height="150%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/><feGaussianBlur in="SourceAlpha" stdDeviation="14" result="b"/><feComposite in="b" in2="n" operator="arithmetic" k1="2.6" k4="-.6" result="m"/><feFlood flood-color="#D11E1E"/><feComposite in2="m" operator="in" result="mist"/><feMerge><feMergeNode in="mist"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1080" height="1350" fill="#cfc8ba"/><rect width="1080" height="1350" filter="url(#wall)"/><rect width="1080" height="1350" filter="url(#grit)" opacity=".5"/>
+<path d="M0 1180h1080v170H0z" fill="#6d675d" opacity=".55"/><path d="M0 1180h1080" stroke="#3b3731" stroke-width="5" opacity=".6"/>
+<!-- concrete panels -->
+<defs><filter id="st" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".004 .0025" numOctaves="4" seed="9"/><feColorMatrix values="0 0 0 0 .3 0 0 0 0 .27 0 0 0 0 .22 0 0 0 2.4 -1.05"/></filter></defs><rect width="1080" height="1180" filter="url(#st)" opacity=".45"/>
+<g fill="none"><path d="M0 330H1080M0 1010H1080" stroke="#7d7668" stroke-width="6" opacity=".55"/><path d="M0 335H1080M0 1015H1080" stroke="#fff" stroke-width="3" opacity=".5"/></g>
+<g fill="#6d675d" opacity=".75"><circle cx="40" cy="380" r="13"/><circle cx="1036" cy="380" r="13"/><circle cx="40" cy="960" r="13"/><circle cx="1036" cy="960" r="13"/></g>
+<!-- pigeon -->
+<g filter="url(#sp)" fill="#151515" transform="translate(0 10)">
+<path d="M330 560C300 500 330 430 400 420C460 412 500 450 506 500C512 560 560 600 640 640C560 650 500 640 460 610C430 590 400 580 366 588Z"/>
+<path d="M316 520L262 548L322 560Z"/>
+<path d="M372 606C410 600 440 618 480 640C560 676 650 670 730 690C700 760 640 812 560 820C460 826 380 770 366 690C360 660 362 630 372 606Z"/>
+<path d="M600 630C700 580 800 470 860 330C880 420 870 500 830 566C900 520 940 470 960 420C966 520 930 610 850 670C800 690 740 676 690 664C660 656 630 644 600 630Z"/>
+<path d="M752 706L960 742L940 780L760 760L900 812L870 846L700 780Z"/>
+<path d="M500 836L520 920L486 950H560L542 920L532 836ZM590 830L616 912L586 944H656L640 912L622 822Z"/></g>
+<circle cx="404" cy="490" r="15" fill="#d8d1c3"/><circle cx="404" cy="490" r="7" fill="#151515"/>
+<g stroke="#d3ccbe" stroke-width="9" fill="none" stroke-linecap="round" opacity=".95"><path d="M690 610C760 560 810 490 836 420M740 636C800 600 846 556 872 516M430 700C480 740 560 750 620 730M460 750C500 776 550 780 590 770"/></g>
+<!-- envelope in beak, red -->
+<g filter="url(#spr)"><g transform="rotate(-10 190 610)" fill="#D11E1E"><path d="M96 552h188v14L190 628 96 566zM96 584l58 40-58 52zM284 584v92l-58-52zM168 634l22 14 22-14 62 54H106z"/></g></g>
+<g fill="#D11E1E"><path d="M130 690q3 90 5 128 4 8 7 0 0-60 2-128zM222 680q2 40 4 62 4 6 6 0l2-62z"/></g>
+<g filter="url(#sp)" fill="#151515"><text x="70" y="176" font-size="112">FIND THE SIGNAL</text><text x="74" y="256" font-size="56">BEFORE YOU WRITE THE EMAIL</text><text x="74" y="1126" font-size="46">RAHUL ON GTM</text></g>
+</svg>

@@ -1,0 +1,268 @@
+1033	56:58	10 minutes, not 10 days.	Continue:example-of	Proof:demo	specific number; short punch line after a long one	confident	curious	2	10 minutes, not 10 days	Likely the generated IG story's own voiceover or an inserted ad clip, not the creator's narration
+1034	56:58	That's how long an AI agent takes.	Continue:explain	Proof:demo	-	confident	informed	1	how long an AI agent takes	Story or clip voice, not the main creator
+1035	56:59	Now, the same build used to eat your whole week.	Continue:add	Proof:demo	-	confident	informed	1	used to eat your whole week	Story or clip voice, not the main creator
+1036	57:02	Nobody told the people still charging by the day.	Escalate:sharper claim	Proof:demo	-	confident	called out	2	Nobody told the people	Story or clip voice, not the main creator
+1037	57:04	Stuck in the build.	Continue:add	Proof:demo	short punch line after a long one	confident	informed	1	Stuck in the build	Story or clip voice, not the main creator
+1038	57:04	LA see it takes these images that I have in my camera roll of myself and places I've been.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	takes these images	Main creator narrating over the demo; 'LA see' likely mis-captioned 'Let's see'
+1039	57:12	And it creates this full IG story.	Continue:add	Proof:demo	-	matter-of-fact	impressed	1	creates this full IG story	-
+1040	57:15	It is three steps.	Continue:add	Proof:demo	specific number	confident	informed	1	It is three steps	Story or clip voice, not the main creator
+1041	57:15	Now, describe what the agent should do.	Continue:add	Proof:demo	list counter	confident	informed	1	describe what the agent should do	Story or clip voice, not the main creator
+1042	57:16	Connect the air tools.	Continue:add	Proof:demo	list counter	confident	informed	1	Connect the air tools	Story or clip voice; 'air tools' likely 'AI tools'
+1043	57:17	Hit deploy and hand it to the client.	Continue:add	Proof:demo	list counter; rule of three or repetition	confident	informed	1	Hit deploy and hand it	Story or clip voice, not the main creator
+1044	57:19	Agent self or la.	Continue:add	Proof:demo	-	confident	informed	1	Agent self or la	Garbled caption of the story or clip text
+1045	57:19	Who's this for?	Continue:add	Proof:demo	unanswered question	confident	curious	1	Who's this for?	Story or clip voice, not the main creator
+1046	57:21	DM me agent.	Answer:closes a question	Proof:demo	-	confident	wanting	2	DM me agent	The story's own DM-keyword call to action, shown as demo output
+1047	57:21	I will show you the first agent live.	Continue:explain	Proof:demo	-	confident	wanting	1	show you the first agent live	Story or clip voice, not the main creator
+1048	57:23	15 minutes.	Continue:add	Proof:demo	specific number; short punch line after a long one	confident	informed	1	15 minutes	Story or clip voice, not the main creator
+1049	57:23	No pitch, no slides.	Continue:add	Proof:demo	rule of three or repetition	confident	informed	1	No pitch, no slides	Story or clip voice, not the main creator
+1050	57:24	Only if you already sold to clients.	Continue:add	Proof:demo	-	confident	called out	1	Only if you already sold	Story or clip voice, not the main creator
+1051	57:26	You see, this might not be the best product to create an Instagram story for,	Agree:concede	Aside:self-talk or meta	-	humble	informed	1	might not be the best product	-
+1052	57:29	but you can literally do this with any product that you have.	Disagree:rebut	Claim:generalization	direct you	confident	hopeful	2	literally do this with any product	-
+1053	57:31	You can also optimize this.	Continue:add	Solution:feature	direct you	matter-of-fact	informed	1	You can also optimize this	-
+1054	57:33	You can tell it to add logos.	Continue:example-of	Solution:feature	direct you	matter-of-fact	informed	1	tell it to add logos	-
+1055	57:35	You can tell it to remove things.	Continue:add	Solution:feature	rule of three or repetition	matter-of-fact	informed	1	tell it to remove things	-
+1056	57:37	It's fully customizable with Claude.	Continue:add	Solution:benefit	named person or brand	confident	wanting	1	fully customizable with Claude	-
+1057	57:38	One skill creates IG stories like this.	Callback:recap	Payoff:conclusion	-	confident	impressed	2	One skill creates IG stories	-
+1058	57:41	Pretty cool.	Judge:praise	Aside:demo reaction	-	amused	impressed	1	Pretty cool	-
+1059	57:41	But we are not even halfway through this video.	Escalate:sharper claim	Re-hook:best part coming	topper	excited	curious	2	not even halfway through this video	-
+1060	57:43	But what do you actually do when someone DMs you?	Pivot:new topic	Setup:rhetorical question	direct you; open loop	curious	curious	2	what do you actually do	-
+1061	57:46	Because we've used this call to action of getting a DM in our carousels and our reels and in our IG stories.	Continue:explain	Setup:context	rule of three or repetition	matter-of-fact	informed	1	carousels and our reels	-
+1062	57:50	How do you actually set that up?	Continue:add	Setup:rhetorical question	open loop	curious	curious	1	How do you actually set that up?	-
+1063	57:53	So when someone DMs your agent that you then send them something and how do you do it without having to pay an insane amount for the software?	Escalate:raise stakes	Setup:rhetorical question	direct you	curious	curious	2	without having to pay an insane amount	-
+1064	57:59	Well, let me show you.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	2	let me show you	-
+1065	58:01	Let's talk about something very, very important, which is that most creators actually suck at monetizing.	Pivot:new topic	Problem:mistake	rule of three or repetition	confident	called out	3	most creators actually suck at monetizing	-
+1066	58:05	They might know how to get views.	Agree:concede	Setup:context	-	matter-of-fact	informed	1	They might know how to get views	-
+1067	58:07	They might know how to get followers.	Continue:add	Setup:context	rule of three or repetition	matter-of-fact	informed	1	They might know how to get followers	-
+1068	58:09	But when it comes to actually monetizing their audience, they absolutely suck at it.	Callback:repeats a phrase	Problem:mistake	rule of three or repetition	confident	called out	2	they absolutely suck at it	-
+1069	58:13	Here's how you fix it.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	hopeful	2	Here's how you fix it	-
+1070	58:15	You need to think about content like a funnel.	Answer:delivers a promise	Teach:framework name	direct you	calm teacher	informed	2	think about content like a funnel	-
+1071	58:16	And it doesn't matter what kind of content you're doing.	Continue:add	Claim:generalization	-	calm teacher	informed	1	doesn't matter what kind of content	-
+1072	58:20	If the goal is to monetize, then you need to think about your content as the top of funnel.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	content as the top of funnel	-
+1073	58:24	So content is what is letting people know about your stuff, things that you're offering the world.	Continue:explain	Setup:definition	-	calm teacher	informed	1	letting people know about your stuff	-
+1074	58:30	Let me show you an example of what not to do.	Continue:example-of	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	2	what not to do	-
+1075	58:32	This video right here is my most liked video ever.	Continue:example-of	Proof:example	superlative	confident	curious	2	my most liked video ever	-
+1076	58:34	It has 115,000 likes and an insane amount of comments as well.	Continue:add	Proof:number	specific number	confident	impressed	2	115,000 likes	-
+1077	58:39	Guess how many followers this reel got me.	Continue:add	Setup:rhetorical question	participation; unanswered question	curious	curious	2	Guess how many followers	-
+1078	58:41	It got me 2,000 followers, which yeah, it's really good for one reel,	Answer:closes a question	Proof:number	specific number	matter-of-fact	surprised	2	It got me 2,000 followers	-
+1079	58:46	but I think this video has like 3 million views.	Disagree:correct	Proof:number	specific number	matter-of-fact	surprised	2	like 3 million views	-
+1080	58:48	And 3 million views into 2,000 followers.	Continue:add	Contrast:expectation vs reality	specific number	matter-of-fact	surprised	2	3 million views into 2,000 followers	-
+1081	58:50	That is not good numbers.	Judge:verdict	Payoff:conclusion	short punch line after a long one	confident	surprised	2	That is not good numbers	-
+1082	58:52	Then we have this one right here that has half the amount of likes and also around half the amount of views.	Continue:add	Proof:example	-	matter-of-fact	curious	1	half the amount of likes	-
+1083	58:58	But can you guess how many followers this reel got me of me just showing how to build an agent?	Continue:add	Setup:rhetorical question	participation; unanswered question	curious	curious	2	can you guess how many followers	-
+1084	59:02	It got me 25,000 followers, which is over 10 times the amount of followers.	Answer:closes a question	Proof:number	specific number; superlative	excited	surprised	3	25,000 followers	-
+1085	59:07	And something that's even worse is that the followers that followed me from this page right here are non-engaged followers that don't even know what my face looks like.	Escalate:raise stakes	Problem:pain	topper	frustrated	surprised	2	something that's even worse	-
+1086	59:16	So step one of a funnel is to find out, okay, what kind of audience do I actually want to attract?	Pivot:back to main topic	Teach:step	list counter	calm teacher	informed	2	step one of a funnel	-
+1087	59:20	And this, if you mess this up, then nothing else that you do in this entire course will matter.	Escalate:raise stakes	Stakes:cost of not acting	direct you	urgent	anxious or FOMO	2	nothing else that you do	-
+1088a	59:26	If you don't attract the right audience, then there's no point.	Continue:add	Stakes:cost of not acting	direct you	urgent	anxious or FOMO	2	there's no point	Split: line held two sentences
+1088b	59:26	and you're going to get people that are not qualified to buy at the end of the day anyways.	Continue:explain	Stakes:cost of not acting	-	matter-of-fact	anxious or FOMO	1	not qualified to buy	-
+1089	59:32	Then we have step two, which is that you want to nurture the audience.	Continue:add	Teach:step	list counter	calm teacher	informed	1	step two	-
+1090a	59:36	Usually, people watch your content over and over and over again before they say, "Okay, now I'm ready to think about buying."	Continue:explain	Setup:context	rule of three or repetition	calm teacher	informed	1	over and over and over again	Split: line held two sentences
+1090b	59:36	So, you need to keep posting.	Continue:add	Teach:tip	direct you	calm teacher	motivated	2	you need to keep posting	-
+1091	59:44	You need to keep showing up every single day before people want to buy from you.	Escalate:sharper claim	Teach:tip	direct you	urgent	motivated	2	every single day	-
+1092	59:48	And we're going to talk about this later as well, the difference between short form and long form,	Pivot:digression	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	talk about this later as well	-
+1093	59:51	but it takes a lot of hours before someone is ready to buy from you, which means that you need to nurture your audience.	Pivot:back to main topic	Claim:generalization	-	calm teacher	informed	1	it takes a lot of hours	-
+1094	59:57	For example, if you're on short form, they need to see a lot of short form videos before they're ready to buy from you.	Continue:example-of	Proof:example	direct you	calm teacher	informed	1	they need to see a lot	-
+1095	1:00:02	Step three is that you find some way to get leads.	Continue:add	Teach:step	list counter	calm teacher	informed	1	Step three	-
+1096	1:00:04	And I'm going to show you later in this course how you can set up automations.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	1	show you later in this course	-
+1097	1:00:10	Think mini channel automations, think follow automations, all of that.	Continue:example-of	Solution:feature	named person or brand; rule of three or repetition	matter-of-fact	informed	1	mini channel automations	'mini channel' likely 'ManyChat'
+1098	1:00:12	I'm going to show you the great setup that you need no matter what kind of brand and content you're doing.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct you	confident	wanting	2	the great setup that you need	-
+1099	1:00:17	And then step four, you of course need them to convert.	Continue:add	Teach:step	list counter	calm teacher	informed	1	step four	-
+1100	1:00:20	You need to think about this as a whole funnel and things that align with each other.	Callback:returns to an earlier point	Teach:tip	direct you	calm teacher	informed	1	think about this as a whole funnel	-
+1101	1:00:24	Because if you any of these stages up, that means that you create a blocker right here and then you have absolutely zero leads that actually ends up converting.	Escalate:raise stakes	Stakes:cost of not acting	superlative	urgent	anxious or FOMO	2	absolutely zero leads	Caption drops a word ('if you [mess] any of these stages up')
+1102	1:00:32	And it doesn't matter where it is in the funnel.	Continue:add	Claim:rule	-	matter-of-fact	informed	1	doesn't matter where it is	-
+1103	1:00:34	If you don't have the right automations in place, then this will still block the funnel.	Continue:example-of	Stakes:cost of not acting	direct you	matter-of-fact	anxious or FOMO	1	still block the funnel	-
+1104	1:00:38	So, you won't have any leads.	Continue:add	Stakes:cost of not acting	short punch line after a long one	matter-of-fact	anxious or FOMO	1	you won't have any leads	-
+1105	1:00:40	And if you plug it down here, this will still block the funnel.	Continue:add	Stakes:cost of not acting	rule of three or repetition	matter-of-fact	anxious or FOMO	1	this will still block the funnel	-
+1106	1:00:41	You won't have any good leads.	Continue:add	Stakes:cost of not acting	rule of three or repetition	matter-of-fact	anxious or FOMO	1	won't have any good leads	-
+1107	1:00:42	And if you plug it at the top, of course, there's nothing that comes in the funnel.	Continue:add	Stakes:cost of not acting	rule of three or repetition	matter-of-fact	anxious or FOMO	1	nothing that comes in the funnel	-
+1108	1:00:45	So, we're going to talk about the exact right setup for your Instagram, how you figure it out, and I'm going to show you my exact setup for creating automations.	Callback:recap	Re-hook:tease ahead	tease of what's coming; named person or brand	confident	wanting	2	my exact setup for creating automations	-
+1109	1:00:52	And if you're not trying to build your own personal brand,	Pivot:new topic	Re-hook:mid-video call-out	direct you	matter-of-fact	called out	2	if you're not trying to build	-
+1110	1:00:55	but you're watching this course in order to build someone else's personal brand, then this part right here with automations is also one of the parts where you are the most valuable.	Continue:add	Re-hook:mid-video call-out	superlative	confident	hopeful	2	where you are the most valuable	-
+1111	1:01:03	When you have this experience and these skills, you can sell them to other creators that don't know this.	Continue:explain	Claim:assertion	direct you	confident	hopeful	1	sell them to other creators	-
+1112	1:01:06	And there are a lot of people making a lot of money with that.	Escalate:sharper claim	Claim:generalization	rule of three or repetition	confident	wanting	2	a lot of people making a lot of money	-
+1113	1:01:09	Let me show you an example.	Continue:example-of	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	Let me show you an example	-
+1114	1:01:10	This right here is Marvin from our community.	Continue:example-of	Proof:case study	named person or brand	matter-of-fact	curious	1	Marvin from our community	-
+1115	1:01:13	We basically have a school community where we help people a little more onetoone.	Pivot:digression	Setup:context	-	matter-of-fact	informed	1	a school community	-
+1116	1:01:15	And he joined the 1% without knowing anything about AI and got to $30,000 in a month.	Pivot:back to main topic	Proof:case study	specific number	excited	impressed	3	$30,000 in a month	-
+1117	1:01:19	And guess how he did that?	Continue:add	Setup:rhetorical question	unanswered question; participation	curious	curious	2	guess how he did that?	-
+1118	1:01:21	He sold to creators with the exact same systems that I'm about to show you later in this course as well.	Answer:closes a question	Proof:case study	tease of what's coming	confident	wanting	2	the exact same systems	-
+1119	1:01:27	By the way, if you're interested in knowing more about this community right here, then I'll leave a link in the description.	Pivot:to offer or sponsor	CTA:link	direct you	matter-of-fact	informed	1	leave a link in the description	-
+1120	1:01:31	So, let's talk about the full setup for how you either monetize your own audience when you build it or how you help someone else monetize their audience.	Pivot:back to main topic	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	the full setup	-
+1121	1:01:38	Let's get into it.	Continue:add	Re-hook:tease ahead	signature phrase or ritual	excited	curious	1	Let's get into it	-
+1122	1:01:38	Before I show you my setup, let's talk about the three ways you can actually monetize an audience.	Pivot:zoom in	Teach:framework name	specific number	calm teacher	curious	2	three ways you can actually monetize	-
+1123	1:01:44	Method one is brand deals.	Continue:add	Setup:definition	list counter	calm teacher	informed	1	Method one is brand deals	-
+1124	1:01:46	Companies will pay influencers and creators to promote their products.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	Companies will pay influencers	-
+1125	1:01:49	So, here you're promoting other people's products.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	promoting other people's products	-
+1126	1:01:52	What does this mean?	Continue:add	Setup:rhetorical question	-	calm teacher	curious	1	What does this mean?	-
+1127	1:01:52	Well, this means that you get paid x amount of dollars upfront.	Answer:answers own question	Setup:definition	-	matter-of-fact	informed	1	paid x amount of dollars upfront	-
+1128	1:01:56	Sometimes there's also like CPM deals, which means that you basically get paid the amount of views that you're getting,	Continue:add	Setup:definition	-	matter-of-fact	informed	1	CPM deals	-
+1129	1:02:01	but usually it's like x amount of dollars up front or you on a retainer,	Disagree:correct	Setup:definition	-	matter-of-fact	informed	1	usually it's like x amount	-
+1130	1:02:04	but you're basically paid to post about a specific product.	Callback:recap	Setup:definition	-	matter-of-fact	informed	1	paid to post about a specific product	-
+1131	1:02:06	This also means that you have zero revenue share and 0% ownership.	Continue:add	Claim:assertion	specific number	matter-of-fact	informed	2	zero revenue share and 0% ownership	-
+1132	1:02:10	You don't own any stake in the company.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	don't own any stake	-
+1133	1:02:12	Then we have the second way which is that you become an affiliate for someone.	Continue:add	Setup:definition	list counter	calm teacher	informed	1	become an affiliate	-
+1134	1:02:16	Again, here you're promoting other people's products.	Callback:returns to an earlier point	Setup:definition	rule of three or repetition	matter-of-fact	informed	1	Again, here you're promoting	-
+1135	1:02:19	But here you get usually nothing upfront.	Continue:add	Setup:definition	-	matter-of-fact	informed	1	nothing upfront	-
+1136	1:02:21	And then you get usually anywhere between 20 to 40% revenue share depending on the company.	Continue:add	Setup:definition	specific number	matter-of-fact	informed	1	20 to 40% revenue share	-
+1137	1:02:27	And then you also usually have 0% ownership.	Continue:add	Setup:definition	specific number	matter-of-fact	informed	1	0% ownership	-
+1138	1:02:30	And now comes the third way.	Continue:add	Re-hook:best part coming	list counter; tease of what's coming	excited	curious	2	now comes the third way	-
+1139	1:02:31	And this is my favorite, which is that you can build your own products.	Answer:delivers a promise	Solution:reveal	superlative	excited	curious	2	this is my favorite	-
+1140	1:02:33	Instead of promoting other people's products, you're now promoting your own products.	Continue:explain	Contrast:old way vs new way	-	matter-of-fact	informed	1	Instead of promoting other people's products	-
+1141	1:02:39	But again, you're paid nothing upfront.	Agree:concede	Problem:obstacle	rule of three or repetition	matter-of-fact	informed	1	you're paid nothing upfront	-
+1142	1:02:41	You're posting for free.	Continue:add	Problem:obstacle	rule of three or repetition	matter-of-fact	informed	1	You're posting for free	-
+1143	1:02:41	You're not being paid anything to post.	Continue:add	Problem:obstacle	rule of three or repetition	matter-of-fact	informed	1	not being paid anything	-
+1144	1:02:42	You're not getting any revenue share,	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	not getting any revenue share	-
+1145	1:02:44	but you have ownership.	Reverse:twist	Payoff:reveal	short punch line after a long one	confident	impressed	3	but you have ownership	-
+1146	1:02:47	And just maybe like a side tangent,	Pivot:digression	Aside:tangent	-	matter-of-fact	curious	1	a side tangent	-
+1147	1:02:49	but every rich person that you know, Elon Musk, Mark Zuckerberg, every billionaire has made their money not from a revenue share, not from a salary, they've made it from ownership.	Continue:add	Claim:generalization	named person or brand; superlative	confident	motivated	2	every billionaire	-
+1148	1:02:58	So if you want to make a lot of money like you can live good on these one and two but a lot of money is always made from having ownership from having shares from having equity in a company.	Continue:explain	Claim:rule	rule of three or repetition	confident	motivated	2	shares, from having equity	-
+1149	1:03:08	However I would say the sweet spot is to do all three.	Reverse:twist	Payoff:conclusion	-	confident	relieved	2	the sweet spot is to do all three	-
+1150	1:03:10	If you have a good brand deal on the table definitely do that.	Continue:explain	Teach:tip	-	calm teacher	informed	1	definitely do that	-
+1151	1:03:13	If you have a good affiliate deal on the table definitely do that but also build your own products.	Continue:add	Teach:tip	rule of three or repetition; direct you	calm teacher	informed	1	also build your own products	-
+1152	1:03:18	That is what we have done when we are promoting build my agent to our audience.	Continue:example-of	Proof:personal story	named person or brand	matter-of-fact	informed	1	build my agent	-
+1153	1:03:21	It's also what we have done with our school community.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	our school community	-
+1154	1:03:22	You build your own products where you also retain 100% of the money.	Continue:explain	Claim:assertion	specific number	confident	wanting	2	retain 100% of the money	-
+1155	1:03:27	Why are we going over this?	Pivot:zoom out	Setup:rhetorical question	unanswered question	calm teacher	curious	1	Why are we going over this?	-
+1156	1:03:29	Well, this becomes very important when you think about, okay, the audience that you're trying to target.	Answer:answers own question	Claim:assertion	-	calm teacher	informed	1	this becomes very important	-
+1157	1:03:32	If you're going heavy on brand deals and affiliate deals, which a lot of people are doing as well, there's nothing wrong with that.	Continue:explain	Viewer voice:permission	-	empathetic	validated	1	there's nothing wrong with that	-
+1158	1:03:38	Then you probably want a wide audience.	Continue:add	Teach:tip	-	calm teacher	informed	1	you probably want a wide audience	-
+1159	1:03:40	You want as many views as possible and as many eyes on you as possible.	Continue:explain	Teach:tip	rule of three or repetition	calm teacher	informed	1	as many eyes on you	-
+1160	1:03:44	However, if you have a very niche product, you probably don't want everyone to watch your content.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	a very niche product	-
+1161	1:03:47	You only want people to watch your content that are actually qualified for your exact product.	Continue:explain	Teach:tip	-	calm teacher	informed	1	actually qualified for your exact product	-
+1162	1:03:52	So, you need to know before you start how you're going to monetize your audience, why you're building a brand in the first place because for the rest of the funnel, this becomes crucial.	Callback:recap	Payoff:lesson	direct you	confident	informed	2	this becomes crucial	-
+1163	1:03:58	Nice.	Judge:praise	Aside:self-talk or meta	-	matter-of-fact	informed	1	Nice	Likely an edit transition word
+1164	1:04:00	Let me show you my entire setup from new viewer all the way down to the conversion, the automation setup I've set up.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	excited	wanting	2	my entire setup	-
+1165	1:04:06	I'm going to show you absolutely everything.	Escalate:sharper claim	Re-hook:outcome promise	superlative	excited	wanting	2	absolutely everything	-
+1166	1:04:08	There's going to be some crazy source.	Escalate:sharper claim	Re-hook:best part coming	-	excited	curious	2	some crazy source	'source' likely 'sauce'
+1167	1:04:09	Let's get into it.	Continue:add	Re-hook:tease ahead	signature phrase or ritual	excited	curious	1	Let's get into it	-
+1168	1:04:09	In order to build a funnel that actually works, you need to do this.	Pivot:zoom in	Claim:rule	direct you	confident	curious	2	you need to do this	-
+1169	1:04:12	And if you don't do this, you would be losing out on so much revenue.	Escalate:raise stakes	Stakes:cost of not acting	direct you	urgent	anxious or FOMO	2	losing out on so much revenue	-
+1170	1:04:16	So, there's two big opportunities, of course.	Continue:add	Stakes:gain	-	confident	hopeful	1	two big opportunities	-
+1171	1:04:18	Either you can do it for yourself or you can find creators that don't know how to set this up and set it up for them.	Continue:explain	Stakes:gain	direct you	matter-of-fact	hopeful	1	set it up for them	-
+1172	1:04:23	Let me explain to you the full content setup checklist that you need to have in place in order to maximize how good your funnel actually is.	Pivot:back to main topic	Teach:framework name	tease of what's coming	calm teacher	curious	1	full content setup checklist	-
+1173	1:04:31	The first one is obvious.	Continue:add	Teach:step	list counter	matter-of-fact	informed	1	The first one is obvious	-
+1174	1:04:33	You of course need to link to your product.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	link to your product	-
+1175	1:04:35	The thing that you're actually selling, you need to link that in your bio.	Continue:explain	Teach:step	-	calm teacher	informed	1	link that in your bio	-
+1176	1:04:38	And I would recommend having a resource that is free initially.	Continue:add	Teach:tip	-	calm teacher	informed	1	a resource that is free initially	-
+1177	1:04:41	For example, we have our school group that has a 7-day free trial.	Continue:example-of	Proof:personal story	specific number	matter-of-fact	informed	1	7-day free trial	-
+1178	1:04:45	So basically in my videos I tell people that you can go in and you can grab a free resource inside of our community.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	grab a free resource	-
+1179	1:04:50	Most creators also skip this.	Judge:criticize	Problem:mistake	-	confident	called out	2	Most creators also skip this	-
+1180	1:04:52	You can see people look at the URL as well and they think free group.	Continue:explain	Claim:generalization	-	matter-of-fact	informed	1	they think free group	-
+1181	1:04:54	Okay that's free.	Continue:add	Viewer voice:empathy	-	amused	validated	1	Okay that's free	Creator voices the viewer's inner thought
+1182	1:04:55	I'm going to see what this says.	Continue:add	Viewer voice:empathy	-	amused	validated	1	I'm going to see what this says	Creator voices the viewer's inner thought
+1183	1:04:57	So if you can if you're using something like Linkree or if you're using your own domain it's a really really good idea to have something with free if it's a free resource of course included in the URL.	Continue:add	Teach:tip	rule of three or repetition	calm teacher	informed	2	a really really good idea	-
+1184	1:05:06	So we need to have the link set up in our profile.	Callback:recap	Teach:tip	-	calm teacher	informed	1	link set up in our profile	-
+1185	1:05:08	In my experience, links will drive the majority of their traffic, around like 70% of it.	Continue:add	Proof:number	specific number	confident	informed	2	around like 70% of it	-
+1186	1:05:15	The rest comes from what I'm about to show you now, which is that you can set up automations.	Pivot:new topic	Solution:reveal	tease of what's coming	confident	curious	2	you can set up automations	-
+1187	1:05:19	However, if you set up this the wrong way, you would end up paying $500 to maybe even $1,000 a month if your page all of a sudden blows up.	Escalate:raise stakes	Stakes:cost of not acting	specific number	urgent	anxious or FOMO	2	$500 to maybe even $1,000 a month	-
+1188	1:05:27	So, I'm going to show you the best setup, and I'm going to show it in two different softwares.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	hopeful	1	I'm going to show you the best setup	-
+1189	1:05:29	The first one is Go High Level.	Continue:add	Solution:reveal	named person or brand; list counter	matter-of-fact	informed	1	Go High Level	-
+1190	1:05:32	You can connect your Instagram account to a GoHighle account, and then you can set up automations.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	connect your Instagram account	-
+1191	1:05:35	I'm going to show you what automations I'm talking about in just a second.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	in just a second	-
+1192	1:05:38	And the second one you've probably heard about before is called Minihat.	Continue:add	Solution:reveal	named person or brand; list counter	matter-of-fact	informed	1	called Minihat	'Minihat' is ManyChat (caption error)
+1193	1:05:41	Inside of here, you can also set automations.	Continue:explain	Solution:feature	-	matter-of-fact	informed	1	you can also set automations	-
+1194	1:05:43	The problem is that Minihat scales on contacts.	Judge:criticize	Problem:obstacle	named person or brand	matter-of-fact	informed	2	Minihat scales on contacts	-
+1195	1:05:47	So when you start blowing up, you're going to be paying a lot for Minihat.	Escalate:raise stakes	Stakes:cost of not acting	direct you	matter-of-fact	anxious or FOMO	1	paying a lot for Minihat	-
+1196	1:05:51	However, Minihat has one automation that is extremely crucial.	Reverse:twist	Solution:feature	superlative; open loop	confident	curious	2	extremely crucial	-
+1197	1:05:52	So let's talk about what automations we actually need.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	what automations we actually need	-
+1198	1:05:56	There are three different automations that you should have.	Continue:add	Teach:framework name	specific number	calm teacher	informed	1	three different automations	-
+1199	1:05:58	The first one is the most used and this is the comment automation.	Continue:add	Teach:step	list counter; superlative	calm teacher	informed	1	the comment automation	-
+1200	1:06:02	For example, you can see in one of my post, I say comment free to stay up to date.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	comment free to stay up to date	-
+1201	1:06:06	And a lot of people, you can see 65 people on this post, this is on my second page, has commented free on this post, right?	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	65 people	-
+1202	1:06:11	So that's interested leads.	Judge:verdict	Payoff:conclusion	short punch line after a long one	confident	informed	1	that's interested leads	-
+1203	1:06:13	What you set up is that when someone comments a word, you then send them some kind of resource or some valuable thing that they want.	Continue:explain	Solution:how it works	direct you	matter-of-fact	informed	1	when someone comments a word	-
+1204	1:06:22	Let me show you how to set this up in both minihat and go high level.	Continue:add	Re-hook:tease ahead	tease of what's coming; named person or brand	matter-of-fact	curious	1	both minihat and go high level	-
+1205	1:06:24	In go high level, you do it like this.	Answer:delivers a promise	Teach:step	named person or brand	calm teacher	informed	1	you do it like this	-
+1206	1:06:26	You do it via a workflow.	Continue:explain	Teach:step	-	calm teacher	informed	1	via a workflow	-
+1207	1:06:28	So you create a workflow inside of go highle where the initial trigger is this action right here Instagram comments on post and then you choose what page it is.	Continue:explain	Teach:step	named person or brand	calm teacher	informed	1	Instagram comments on post	-
+1208	1:06:37	Right now I haven't connected my page but you connect your page.	Continue:add	Teach:step	direct you	matter-of-fact	informed	1	you connect your page	-
+1209	1:06:40	I'll show you how to do that in just a second.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	in just a second	-
+1210	1:06:42	And then you basically write post type is a publish post and it contains phrase and for example the word right here that people are commenting is 1%.	Continue:add	Teach:step	specific number	calm teacher	informed	1	contains phrase	-
+1211	1:06:48	Save that trigger and when someone comments 1% we have the Instagram DM action right here that just says get a completely free guide in our free community.	Continue:add	Teach:step	-	calm teacher	informed	1	Save that trigger	-
+1212	1:06:58	Check it out here. yada yada yada.	Continue:add	Teach:step	-	amused	informed	1	yada yada yada	Reads out the DM text from the workflow
+1213	1:07:00	So, this post obviously said, "If you want a free guide, just comment 1% and I'll send it to you." And you can see how many people have commented there.	Callback:returns to an earlier point	Proof:example	-	matter-of-fact	informed	1	just comment 1%	-
+1214	1:07:06	6,500 and we have a bunch of other keywords like agent and AI that has 3,600 and 1,000 people that have commented.	Escalate:bigger number	Proof:number	specific number	confident	impressed	2	6,500	-
+1215	1:07:14	This is an extremely important automation to set up because if I didn't set this up, only a fraction of the people that have commented here would actually go to the community.	Continue:explain	Stakes:cost of not acting	superlative	confident	informed	2	extremely important automation	-
+1216	1:07:23	That's how you set it up inside of Go Highle.	Callback:recap	Payoff:conclusion	-	matter-of-fact	informed	1	That's how you set it up	-
+1217	1:07:24	Let me show you how to do it with Manyhat as well.	Pivot:zoom in	Re-hook:tease ahead	named person or brand	matter-of-fact	curious	1	with Manyhat as well	-
+1218	1:07:26	If you're using that inside of ManyHat, go to the automation tab, click new automation, and then this one right here, auto DM links from comments.	Answer:delivers a promise	Teach:step	named person or brand	calm teacher	informed	1	go to the automation tab	-
+1219	1:07:33	It's a standard template.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	a standard template	-
+1220	1:07:35	Now, you can choose what post you want to do it for.	Continue:add	Teach:step	-	calm teacher	informed	1	choose what post	-
+1221	1:07:37	I recommend that you just do it on any post, a real, and then you write in the word.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	I recommend that you	-
+1222	1:07:40	So, this would be 1% for example.	Continue:example-of	Teach:step	specific number	calm teacher	informed	1	this would be 1%	-
+1223	1:07:42	And then I would recommend turning this off.	Continue:add	Teach:tip	-	calm teacher	informed	1	recommend turning this off	-
+1224	1:07:44	These reply to that comments under the post.	Continue:explain	Teach:step	-	calm teacher	informed	1	reply to that comments	-
+1225	1:07:47	It adds comments to the the post so it looks like the post has more comments than it actually does.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	looks like the post has more comments	-
+1226	1:07:51	But I wouldn't recommend having it on cuz right now Meta is doing some weird things with these automations.	Disagree:correct	Teach:warning	named person or brand	matter-of-fact	informed	2	Meta is doing some weird things	-
+1227	1:07:56	Some pages are getting restricted based on these.	Escalate:raise stakes	Stakes:fear	-	urgent	anxious or FOMO	2	pages are getting restricted	-
+1228	1:07:58	So I would recommend turning that off and then clicking save.	Continue:add	Teach:step	-	calm teacher	informed	1	turning that off	-
+1229	1:08:01	Then you have the opening DM.	Continue:add	Teach:step	-	calm teacher	informed	1	the opening DM	-
+1230	1:08:02	I'd recommend writing something like this.	Continue:add	Teach:tip	-	calm teacher	informed	1	writing something like this	-
+1231	1:08:04	Click below to receive the resource and then an arrow like this.	Continue:example-of	Teach:step	-	calm teacher	informed	1	Click below to receive	-
+1232	1:08:10	And then we have send me the link.	Continue:add	Teach:step	-	calm teacher	informed	1	send me the link	-
+1233	1:08:11	And then this is a key feature that Minihat has which is extremely useful is asking in a DM for a follow before they get the link.	Continue:add	Solution:feature	superlative; named person or brand	excited	wanting	2	a key feature that Minihat has	-
+1234	1:08:18	And I usually write something like this resource is meant for followers only.	Continue:example-of	Teach:tip	-	calm teacher	informed	1	meant for followers only	-
+1235	1:08:22	Follow the page and then click below like this.	Continue:add	Teach:step	-	calm teacher	informed	1	Follow the page	-
+1236	1:08:25	And then instead of following write yes I am following.	Continue:add	Teach:step	-	calm teacher	informed	1	yes I am following	-
+1237	1:08:31	Click save.	Continue:add	Teach:step	short punch line after a long one	calm teacher	informed	1	Click save	-
+1238	1:08:31	This will now check if the user is actually following.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	check if the user is actually following	-
+1239	1:08:35	And only give them the resource if they're actually following.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	Only give them the resource	-
+1240	1:08:36	And this is a follower farm.	Judge:verdict	Solution:benefit	-	confident	wanting	2	this is a follower farm	-
+1241	1:08:38	It gets so many followers where you give a resource in exchange for a follow.	Escalate:sharper claim	Solution:benefit	superlative	excited	wanting	2	gets so many followers	-
+1242	1:08:41	And then when they then follow and they click yes I'm following.	Continue:explain	Teach:step	-	calm teacher	informed	1	click yes I'm following	-
+1243	1:08:45	You can write here is the resource. this community is free as a trial etc.	Continue:add	Teach:step	-	calm teacher	informed	1	here is the resource	-
+1244a	1:08:50	And then I will insert my large school community like this for example right and then click set live	Continue:add	Teach:step	-	calm teacher	informed	1	click set live	Split: line held four thoughts
+1244b	1:08:50	and now if anyone comments 1% they're going to receive that follow flow	Continue:explain	Solution:how it works	specific number	matter-of-fact	informed	1	receive that follow flow	-
+1244c	1:08:50	you want to do this the right way however cuz there are some restrictions now that me is doing if you're sending too many DMs	Disagree:correct	Teach:warning	direct you	matter-of-fact	anxious or FOMO	2	there are some restrictions now	'me' likely 'Meta'
+1244d	1:08:50	but I'll talk about that later in the course.	Pivot:digression	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	talk about that later in the course	-
+1245	1:09:07	So that is how you set up the comment automation in both Minihat and in go high level.	Callback:recap	Payoff:conclusion	named person or brand	matter-of-fact	informed	1	how you set up the comment automation	-
+1246	1:09:10	By the way if you want to try these softwares usually they have a 14-day free trial.	Pivot:to offer or sponsor	Solution:price or free or access	specific number	matter-of-fact	informed	1	14-day free trial	-
+1247	1:09:14	However, if you sign up with my affiliate link, then you get a 30-day free trial.	Escalate:bigger number	Solution:price or free or access	specific number; direct you	confident	wanting	2	30-day free trial	-
+1248	1:09:18	So, I've left the link right below in the video.	Continue:add	CTA:link	-	matter-of-fact	informed	1	left the link right below	-
+1249	1:09:21	I'm not sponsored by Many Shadow or Go High Level.	Continue:add	Connect:care or values	named person or brand	sincere	informed	1	I'm not sponsored	-
+1250	1:09:23	I just generally like the products and I use them every day.	Continue:explain	Connect:care or values	-	sincere	validated	1	I use them every day	-
+1251	1:09:24	And of course, those affiliate links also give me a bit of kickback.	Agree:concede	Connect:care or values	-	sincere	informed	1	a bit of kickback	-
+1252	1:09:27	The second automation that you need to set up is a DM automation.	Pivot:back to main topic	Teach:step	list counter	calm teacher	informed	1	The second automation	-
+1253	1:09:30	Basically, what this does is that when someone DMs you a word, it's very similar, then you either start a conversation or you send them a resource.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	when someone DMs you a word	-
+1254	1:09:39	And we're going to talk more about this automation.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	talk more about this automation	-
+1255	1:09:40	You need to set this up because for our stories that we're going to talk a bit about how you can monetize through stories.	Continue:explain	Teach:tip	tease of what's coming	calm teacher	informed	1	monetize through stories	Caption garbled mid-sentence
+1256	1:09:45	This automation is absolutely crucial.	Escalate:sharper claim	Claim:assertion	superlative	confident	informed	2	absolutely crucial	-
+1257	1:09:46	You create that inside of go high level.	Pivot:zoom in	Teach:step	named person or brand	calm teacher	informed	1	You create that inside of go high level	-
+1258	1:09:48	Let me create a new workflow and click start from scratch.	Continue:add	Teach:step	-	calm teacher	informed	1	start from scratch	-
+1259	1:09:52	In go high level, the way you can set it up is like this.	Continue:add	Teach:step	-	calm teacher	informed	1	set it up is like this	-
+1260	1:09:55	Basically where the trigger looks like this.	Continue:explain	Teach:step	-	calm teacher	informed	1	the trigger looks like this	-
+1261	1:09:57	It's customer reply and then the reply channel is Instagram and the message body contains and then these keywords right here.	Continue:explain	Teach:step	-	calm teacher	informed	1	message body contains	-
+1262	1:10:02	Go high level is a bit harder to set up than Minihat in my opinion.	Judge:verdict	Claim:assertion	named person or brand	matter-of-fact	informed	1	a bit harder to set up	-
+1263	1:10:06	But we're going to talk about the difference between those two platforms in just a second.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	in just a second	-
+1264a	1:10:08	So when someone DMs us the word for example 1% then we send them the first message which is yo this is not for everyone only for small percent of serious people that actually wants to build and scale an AI agency is this even for you	Continue:example-of	Proof:example	-	matter-of-fact	curious	1	this is not for everyone	Split: run-on line; reads out their own DM script
+1264b	1:10:08	we get people to reply basically we wait 10 minutes for them to reply to the message	Continue:explain	Proof:example	specific number	matter-of-fact	informed	1	we wait 10 minutes	-
+1264c	1:10:08	if they don't reply we send them a follow-up message like this and if they reply then we ask them a couple of questions and then send them the link.	Continue:add	Proof:example	-	matter-of-fact	informed	1	ask them a couple of questions	-
+1265	1:10:32	This is a bit of an advanced flow,	Judge:verdict	Claim:assertion	-	matter-of-fact	informed	1	a bit of an advanced flow	-
+1266	1:10:32	but what I would recommend that you do just in the start is that if someone DMs you a specific keyword, then you can, for example, send them a message with the actual resource, right?	Disagree:correct	Teach:tip	direct you	calm teacher	relieved	2	just in the start	-
+1267	1:10:41	So, it's similar to this one right here with when a word gives you a resource.	Callback:returns to an earlier point	Solution:how it works	-	matter-of-fact	informed	1	similar to this one right here	-
+1268	1:10:44	This is set up so it starts conversations as well.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	starts conversations as well	-
+1269	1:10:46	We'll talk a bit about having an appointment set in just a second,	Pivot:digression	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	in just a second	-
+1270	1:10:49	but for now, this automation you also need.	Pivot:back to main topic	Teach:tip	-	calm teacher	informed	1	this automation you also need	-
+1271	1:10:51	And then we have the last automation, which is also crucial to set up, which is send resource to followers.	Continue:add	Teach:step	list counter; superlative	calm teacher	informed	1	send resource to followers	-
+1272	1:10:58	This is a kind of new automation that's possible to do now and it's only some accounts that are reputable that have this feature.	Continue:explain	Solution:feature	-	confident	impressed	2	only some accounts that are reputable	-
+1273	1:11:05	But basically the way it works is that when someone follows you then you can also send them a resource and this feature is a minihat only feature.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	a minihat only feature	-
+1274	1:11:14	So this is not possible inside of go high level.	Continue:add	Solution:feature	named person or brand	matter-of-fact	informed	1	not possible inside of go high level	-
+1275	1:11:16	It's a feature that only minihat has gotten access to from meta from Instagram and from Facebook.	Escalate:sharper claim	Solution:feature	named person or brand	confident	impressed	2	only minihat has gotten access	-
+1276a	1:11:22	The way you turn it on is that inside of settings you then go to Instagram and then you can see right here say hi to new followers still in beta.	Continue:add	Teach:step	named person or brand	calm teacher	informed	1	say hi to new followers	Split: run-on line into four thoughts
+1276b	1:11:22	a onetime welcome DM sent through message official API yada yada yada the moment they follow we can click set up and here you can see an opening DM	Continue:explain	Teach:step	-	calm teacher	informed	1	a onetime welcome DM	-
+1276c	1:11:22	basically the way you can say is like hey there thanks for the follow we have a community of 165 AI founders if you are interested in joining that as well should I send over the link	Continue:example-of	Teach:tip	specific number	calm teacher	informed	1	hey there thanks for the follow	-
+1276d	1:11:22	and then the response can be yes send it over and then you can say this is our community you can test it for free and Then we can put in the link of our community right here and paste that in just like this and then click go live.	Continue:add	Teach:step	-	calm teacher	informed	1	then click go live	-
+1277	1:12:05	Basically what's going to happen now is that anytime someone follows you, they're going to get this message.	Continue:explain	Solution:how it works	direct you	matter-of-fact	informed	1	anytime someone follows you	-
+1278	1:12:09	Hey there, thanks for the follow.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	thanks for the follow	Reads out the automated message text
+1279	1:12:11	And if they are interested, they're going to click yes, send it over, and then they get the link to the community, which again just nurturing the audience with these automations driving more traffic into the bucket to whatever product you have down here.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	driving more traffic into the bucket	-
+1280	1:12:23	These are the three type of automations that you need to set up in order to maximize the amount of traffic that you're getting from your content.	Callback:recap	Payoff:conclusion	specific number	confident	informed	2	three type of automations	-
+1281	1:12:28	But in this guide of setting it up, I've shown both highle and minihat.	Callback:recap	Setup:context	named person or brand	matter-of-fact	informed	1	both highle and minihat	-
+1282	1:12:31	So what would I actually recommend if you're just starting out?	Pivot:zoom in	Setup:rhetorical question	unanswered question	curious	curious	2	what would I actually recommend	-
+1283	1:12:35	Well, let's first talk about the pricing.	Pivot:zoom in	Setup:context	-	calm teacher	informed	1	first talk about the pricing	-
+1284	1:12:36	Go high level is by default $97 a month, which is fairly expensive.	Continue:add	Solution:price or free or access	specific number	matter-of-fact	informed	1	$97 a month	-
+1285	1:12:41	That is for free sub accounts.	Continue:explain	Solution:price or free or access	-	matter-of-fact	informed	1	free sub accounts	'free' likely 'three'
+1286	1:12:43	So three different Instagram accounts that you can have.	Continue:explain	Solution:price or free or access	specific number	matter-of-fact	informed	1	three different Instagram accounts	-
+1287	1:12:44	If you want unlimited sub accounts, then it's $297 a month.	Escalate:bigger number	Solution:price or free or access	specific number	matter-of-fact	informed	1	$297 a month	-
+1288	1:12:48	Many chats starts a lot lower.	Continue:add	Contrast:them vs us	named person or brand	matter-of-fact	informed	2	starts a lot lower	-
+1289	1:12:51	It's I think it's $20 a month if I remember correctly.	Continue:explain	Solution:price or free or access	specific number	humble	informed	1	$20 a month	-
+1290	1:12:53	It is $17 a month.	Disagree:correct	Solution:price or free or access	specific number	matter-of-fact	informed	1	It is $17 a month	Self-correction of the previous line

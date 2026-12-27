@@ -1,0 +1,10 @@
+1	00:00	If you take notes, Claude just became your best thinking partner.	Start:-	Hook:call-out	direct you; named person or brand	confident	curious	3	If you take notes	-
+2	00:03	But first, you need to download this free note-taking tool called Obsidian.	Pivot:zoom in	Teach:step	named person or brand; delayed reveal	calm teacher	informed	2	But first, you need to download	-
+3	00:07	It links all your notes as .md files in one place called a vault.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	links all your notes	-
+4	00:11	Say your project notes connect to your meeting notes or your ideas connect to your goals.	Continue:example-of	Proof:example	direct you	matter-of-fact	informed	1	project notes connect to your meeting notes	-
+5	00:15	Next, simply connect this to Claude code using the Obsidian CLI and it will build an entire web of how you actually think.	Continue:add	Teach:step	named person or brand	calm teacher	impressed	2	an entire web of how you actually think	-
+6	00:22	After that, ask Claude to build you custom commands.	Continue:add	Teach:step	-	calm teacher	informed	1	ask Claude to build you custom commands	-
+7a	00:25	That falls into two categories.	Continue:explain	Teach:framework name	specific number	calm teacher	informed	1	two categories	-
+7b	00:25	daily operations like a today command that pulls your calendar tasks and recent notes into a one day prioritize plan	Continue:example-of	Teach:tip	-	calm teacher	informed	1	a today command	-
+7c	00:25	then there's thinking commands say an emerge command that surfaces ideas you've been circling for months but never actually named	Continue:add	Teach:tip	direct you	calm teacher	wanting	2	ideas you've been circling for months	-
+7d	00:25	and that's how Claude connects the dots for you	Callback:returns to the hook	Payoff:conclusion	named person or brand	confident	impressed	2	that's how Claude connects the dots	-

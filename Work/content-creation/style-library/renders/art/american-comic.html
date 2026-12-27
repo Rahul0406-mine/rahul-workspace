@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#F6EBCF}svg{display:block}.b{font-family:Bangers}.c{font-family:'Comic Neue';font-weight:700}</style>
+<svg id="s" width="1080" height="1350" viewBox="0 0 1080 1350"></svg><script>
+const hal=(id,c,r,s=12)=>`<pattern id="${id}" width="${s}" height="${s}" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="${c}"/></pattern>`;
+let h=`<defs>${hal('cy','#2E8FC4',4.2)}${hal('rd','#D8352A',3.6)}${hal('or','#E98A2B',3.8)}${hal('bk','#1a1a1a',2.6,9)}${hal('sk','#D98A5B',3)}
+<clipPath id="p1"><path d="M40 190H1040V590L40 640Z"/></clipPath><clipPath id="p2"><path d="M40 664L520 640V1040H40Z"/></clipPath><clipPath id="p3"><path d="M544 639L1040 614V1040H544Z"/></clipPath><clipPath id="p4"><path d="M40 1064H1040V1300H40Z"/></clipPath>
+<filter id="pp"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/><feColorMatrix values="0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .15 0 0 0 .55 -.18"/></filter></defs><rect width="1080" height="1350" fill="#F6EBCF"/>`;
+h+=`<text class="b" x="40" y="150" font-size="124" fill="#D8352A" stroke="#141414" stroke-width="12" paint-order="stroke" letter-spacing="4">THE BUYING SIGNAL!</text>`;
+// panel 1 night city
+h+=`<g clip-path="url(#p1)"><rect x="40" y="180" width="1000" height="470" fill="#8CCBE8"/><rect x="40" y="180" width="1000" height="470" fill="url(#cy)"/><circle cx="820" cy="330" r="110" fill="#FFE35A" stroke="#141414" stroke-width="6"/>
+<path d="M40 640V420h90v-50h70v90h60v-130h110v90h50V640zM900 640V400h60v-60h80v300z" fill="#1E3C78" stroke="#141414" stroke-width="6"/><path d="M40 640V500h60v140zM200 640V520h50v120zM960 640V480h90v160z" fill="#141414"/>
+<path d="M430 640L460 250L640 220L700 262V640z" fill="#D8352A" stroke="#141414" stroke-width="8"/><path d="M640 220L700 262V640H640z" fill="#141414"/>`;
+for(let r=0;r<6;r++)for(let k=0;k<3;k++)h+=`<path d="M${478+k*54-r*2} ${290+r*58-k*7}l36-5v34l-36 5z" fill="${(r+k)%3==1?'#FFE35A':'#F6EBCF'}" stroke="#141414" stroke-width="5"/>`;
+h+=`<g transform="rotate(-5 800 480)"><rect x="668" y="420" width="270" height="110" fill="#141414" transform="translate(9 9)"/><rect x="668" y="420" width="270" height="110" fill="#FFE35A" stroke="#141414" stroke-width="7"/><text class="b" x="803" y="503" text-anchor="middle" font-size="80" fill="#D8352A" letter-spacing="3">HIRING</text></g>
+<rect x="58" y="208" width="356" height="96" fill="#FFE35A" stroke="#141414" stroke-width="5"/><text class="c" x="76" y="247" font-size="31"><tspan x="76">ACROSS TOWN, A FIRM</tspan><tspan x="76" dy="38">POSTS A SALES JOB...</tspan></text></g>`;
+// panel 2: phone in hand PING
+let ray='';for(let i=0;i<28;i++){const a=i/28*6.283,b=a+.11;ray+=`M280 850L${280+600*Math.cos(a)} ${850+600*Math.sin(a)}L${280+600*Math.cos(b)} ${850+600*Math.sin(b)}Z`}
+h+=`<g clip-path="url(#p2)"><rect x="40" y="630" width="490" height="420" fill="#FFE35A"/><path d="${ray}" fill="url(#or)"/><path d="${ray}" fill="#E98A2B" opacity=".45"/>
+<path d="M120 1060q10-120 80-170l200-20q70 60 60 190z" fill="#1E5FB0" stroke="#141414" stroke-width="7"/>
+<path d="M186 960q-20-110 24-150l170-10q40 60 10 170-90 60-204-10z" fill="#F0AE82" stroke="#141414" stroke-width="7"/>
+<g transform="rotate(-8 290 830)"><rect x="205" y="690" width="170" height="270" rx="20" fill="#141414"/><rect x="220" y="712" width="140" height="222" fill="#DDF3FF"/><path d="M220 850h140v84H220z" fill="url(#cy)"/><path d="M246 756h88v62h-88zl44 36 44-36" fill="#fff" stroke="#141414" stroke-width="6"/></g>
+<g fill="#F0AE82" stroke="#141414" stroke-width="7"><path d="M352 812q56-24 66 4 0 22-60 28z"/><path d="M362 858q56-20 62 6 0 22-58 26z"/><path d="M366 904q48-16 52 8 0 20-52 22z"/><path d="M212 930q-36-50-24-130 22-26 40 0 0 70 26 104z"/></g><path d="M190 950q-6-30-6-70l20 60z" fill="url(#rd)"/>
+<path d="M66 770l50-16-20-46 56 20 16-52 36 42 40-46 14 54 54-30-14 50" fill="none"/><g transform="rotate(-10 160 740)"><text class="b" x="62" y="764" font-size="112" fill="#D8352A" stroke="#141414" stroke-width="14" paint-order="stroke">PING!</text></g></g>`;
+// panel 3: eyes/figure silhouette w speech
+h+=`<g clip-path="url(#p3)"><rect x="544" y="600" width="500" height="450" fill="#8CCBE8"/><rect x="544" y="600" width="500" height="450" fill="url(#rd)" opacity=".5"/>
+<g transform="translate(0 42)"><path d="M640 1060q0-120 90-140l130-6q110 20 130 150z" fill="#D8352A" stroke="#141414" stroke-width="8"/><path d="M880 916q96 24 110 146h-80q0-90-30-146z" fill="#141414"/><path d="M756 916l40 60 46-62z" fill="#fff" stroke="#141414" stroke-width="6"/><path d="M786 966l12-6 14 6 6 90h-36z" fill="#1E5FB0" stroke="#141414" stroke-width="5"/>
+<path d="M716 800q-6-110 84-112 92 4 84 112-4 100-60 126-26 12-50 0-50-26-58-126z" fill="#F0AE82" stroke="#141414" stroke-width="8"/><path d="M836 700q54 30 46 110-6 90-60 116 30-60 26-120-2-60-12-106z" fill="url(#sk)"/>
+<path d="M706 800q-20-150 100-146 104 0 90 146l-16-10q0-54-30-76-60 24-110 0-24 30-22 84z" fill="#141414"/><path d="M740 676q50-24 96-4" stroke="#2E8FC4" stroke-width="8" fill="none"/>
+<path d="M738 790l44 12M862 790l-44 12" stroke="#141414" stroke-width="11"/><path d="M746 814q18-12 34 2-16 12-34-2zM822 816q18-14 34-2-18 14-34 2z" fill="#fff" stroke="#141414" stroke-width="5"/><circle cx="766" cy="815" r="7"/><circle cx="836" cy="815" r="7"/><path d="M802 812l-8 48 16 2" stroke="#141414" stroke-width="6" fill="none"/><path d="M774 890q26-14 54 0" stroke="#141414" stroke-width="7" fill="none"/></g></g>`;
+// panel 4
+let sp='';for(let i=0;i<30;i++){const y=1064+i*8;sp+=`M40 ${y}L${420+((i*73)%240)} ${y+((i*13)%5)}l-380 4z`}
+h+=`<g clip-path="url(#p4)"><rect x="40" y="1064" width="1000" height="236" fill="#D8352A"/><path d="${sp}" fill="#FFE35A"/><g transform="translate(800 1186) rotate(-12)"><path d="M-170-90h300v180h-300z" fill="#141414" transform="translate(12 12)"/><path d="M-170-90h300v180h-300z" fill="#fff" stroke="#141414" stroke-width="9"/><path d="M-170-90l150 104 150-104" fill="none" stroke="#141414" stroke-width="9"/><path d="M-170 90h300v-60z" fill="url(#cy)"/></g><rect x="66" y="1090" width="420" height="96" fill="#fff" stroke="#141414" stroke-width="5"/><text class="c" x="86" y="1129" font-size="32"><tspan x="86">ONE EMAIL. ABOUT THAT</tspan><tspan x="86" dy="38">ONE CHANGE. SENT!</tspan></text></g>`;
+h+=`<g fill="none" stroke="#141414" stroke-width="9"><path d="M40 190H1040V590L40 640Z"/><path d="M40 664L520 640V1040H40Z"/><path d="M544 639L1040 614V1040H544Z"/><path d="M40 1064H1040V1300H40Z"/></g>
+<path d="M560 640h440v106H770l-20 40-22-40H560z" fill="#fff" stroke="#141414" stroke-width="6"/><text class="c" x="780" y="684" text-anchor="middle" font-size="32"><tspan x="780">CAN I HELP THEM?</tspan><tspan x="780" dy="40">THEN I WRITE. NOW!</tspan></text>
+<text class="c" x="1036" y="1336" text-anchor="end" font-size="29">RAHUL ON GTM</text><rect width="1080" height="1350" filter="url(#pp)" opacity=".5"/>`;
+s.innerHTML=h</script>

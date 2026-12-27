@@ -1,0 +1,415 @@
+[00:00] You need to learn Git right now. It's that game save feature you need for all the code you're putting out there with AI.
+[00:05] You know, so you can actually keep track of what you're doing, all the features you're adding. And so you can go back in time and fix the stuff you're inevitably [music] going to break, or your AI is.
+[00:12] But it's not just for code. I use Git to track everything. From my harness to my health, I track it all.
+[00:17] So get your coffee ready. It's time for you to get good. And by the end of this video, you'll know Git better than your AI agent so it can't pull anything over on you.
+[00:23] Let's go. Now first, I got to correct you on something.
+[00:27] Git is not GitHub. Git is its own thing. Get this in your head.
+[00:33] And yes, there will be more puns like that. Buckle up. Git, however, is the open source technology that powers GitHub.
+[00:39] They work hand in hand. And what that means we'll cover later in this video. Around right here.
+[00:44] Now as far as the Git origin story, Linus Torvalds made it.
+[00:47] Yeah, that Linux guy. He essentially made it as the game save feature for code.
+[00:51] It makes you think of Resident Evil. I'm playing the newest one, Requiem, which is amazing. And right before I go into a really scary area, I save my game on that typewriter.
+[00:59] That's what Git is. And that's what we're about to do with all that code your AI agent writes. And also your life.
+[01:03] Now this is not going to be one of those passive videos. You're going to be doing this. That's why I said get that coffee ready.
+[01:08] It's required. Everything in IT requires coffee. I didn't know I had this mug.
+[01:12] I'm going to walk you through everything and it's actually really fun. Hey real quick, time for a coffee break.
+[01:16] This coffee break is sponsored by Codecademy. And I love it because it matches this video perfectly cuz you're about to learn about something called PRs or a [music] pull request.
+[01:23] Essentially when you or AI writes a bunch of code, it's that moment where you're like add the code to the main [music] thing, to the app.
+[01:30] Now the problem we have now is that nine times out of 10 AI is writing those PRs and [music] all that code.
+[01:35] And in a production environment, when you click merge, that's a big deal. That's on you.
+[01:40] Like my app right here, GutenType. By the way, this is a real app I'm building. It's not out yet, but it's very cool.
+[01:44] I've got a massive PR with a bunch [music] of code I'm going to add to it the AI wrote for me.
+[01:48] 43 files, 4,000 lines of code. I'm not going to read that, but I know it's going to make a big impact on my app.
+[01:54] That's where Codecademy comes in. I pointed Codecademy at it and I said, hey, you do it.
+[01:57] And he started eating his carrot and going to town. It read every single stinking file and it told me that it would normally take a human two hours to review this.
+[02:05] Check this out. Notice Code Rabbit broke right inside my GitHub and I can click on, hey, explain the change.
+[02:11] First it gives me a really great overview like, hey, what this change is, what are all the features it's messing with, what needs my attention before I read a single line of code.
+[02:18] Found some security issues. Then if I click on layers, check this out. GitHub's going to hand you 43 files in alphabetical order.
+[02:24] Change stack puts them in order so you can actually see them. [music] So like sign in validation and confirmation.
+[02:29] Let's see what that is. I found a denial of service vulnerability here.
+[02:32] It even gives you a prompt for your AI agents. That's so cool. And a proposed direction.
+[02:36] This is actually pretty sick. Let's try security blast radius. Look at this.
+[02:40] You get a bird's eye view of what your code's going to impact. I can click any function to see what it does.
+[02:44] So like this check sign in rate that has that stuff going on. You can also talk it out with Code Rabbit with agentic chat.
+[02:51] AI can write your code. It probably should be writing your code at this point, but you have to trust it.
+[02:55] [music] Do you trust it? Code Rabbit can help. Check out the link below. Start a 14 day free trial, no credit card.
+[03:00] It's a two click setup. Now we're not wasting any time. It's time to get init. Now, first of all, you can install git anywhere.
+[03:06] In fact, on most systems it comes pre-installed. Let's see if you have it. Here on my Mac I'll type in git dash dash version.
+[03:11] I'm good. If you see something like this, you're solid. If not, use these applicable commands and you'll be good to go.
+[03:16] The first thing we'll do is create a project that we're actually going to track. So right here in our terminal, type in mkdir for make directory and we'll call this git good, just
+[03:25] like that. And we'll jump in there. cd git good. And we'll create two files real quick.
+[03:29] nano index.html. This will be a basic website we're going to kind of track.
+[03:33] Hit enter to say, hey, it's a website. Control X, Y, enter to save.
+[03:38] And then one more. nano zombie story dot md.
+[03:42] Hey, it's a zombie story. Control X, Y, enter to save. Not super important what you add here, but if you want to do the same, follow along, that's fine.
+[03:49] If you type in ls, we can see our two files there. Perfect. And before we get this ready, we're going to change three global configuration settings for git.
+[03:57] Very easy, very quick. Ready? First we'll set our username with git config dash dash global user dot name and then in parentheses your name.
+[04:05] Network. Hit enter and done. Next one will be user. email.
+[04:09] Put your email in and this one's a little weird. Git config dash dash global init.defaultBranch main.
+[04:16] I'll have all these commands below so you can copy and paste. And what these two right here are doing is telling git who you are so that when you're making changes to your code and you're about to do all the crazy stuff
+[04:24] we're about to do, it knows that it's you. It's like signing your name. Now it's time.
+[04:29] We're going to turn this folder we're in, this git good folder into a git repo or git repository.
+[04:35] To do that it's going to be one command. Git init and go.
+[04:40] Kind of anti-climactic, right? It has officially initialized an empty git repository.
+[04:45] Wait, what? It's empty? Yeah. I'll show you why here in a second. But if we type in ls -la so we can see hidden files inside this directory, you can see right
+[04:53] here we have a new hidden folder .git. We'll get in there in a second.
+[04:58] But all the stuff we're doing is going to be inside there. Now let's get our bearings. Type in this command.
+[05:03] Git status. Couple of things here to know. First we're on branch main.
+[05:08] That'll be important here in a moment. There are no commits yet and those two files we made, they are untracked, meaning they're not quite part of git yet.
+[05:15] They only live here in our local folder. So let's start tracking them right now.
+[05:19] To start tracking these bad boys we'll use the git add command. Git add.
+[05:23] Now we can add one file at a time like git add index.html. Boom.
+[05:28] Or we can add all the files in this directory with git add and then just a dot, a space and a dot.
+[05:34] Now what this just did right here is it moved these two files into kind of like a git limbo because we didn't really add them to anything.
+[05:40] They're kind of in like this staging area. We're getting ready to add them.
+[05:45] Like you've written a letter, you put in the envelope, you put the stamp on, but we haven't quite put it in the mailbox yet.
+[05:49] Let's put it in the mailbox. And real quick I do want to type in git status once more.
+[05:53] Git status. And notice, hey, it's green. Green makes me feel a bit better about things, but it's like, hey, we have two new files and they're to be committed.
+[06:01] What does that mean? Let's try it. And this is going to be your first commit. Big Type in git commit and we'll type in -m to leave a message of like what we're doing.
+[06:10] This is my first commit. Put that message in between parentheses. We're going to hit enter and watch what happens.
+[06:14] And boom. What just happened is our files went from staging to committed.
+[06:19] They're live. They're part of it. The letter's in the mailbox now. Two files changed, two insertions, create mode.
+[06:25] Just a lot of terms here. All that means is the files are now part of our repo.
+[06:29] Now type in this command. Git log. This is a log of what we've done.
+[06:32] Got a nice view here. Here's the author information, the stuff we just made, the date when this actually happened, the message.
+[06:38] Hey, it's my first commit. And then let's actually type in this command. Git log and we'll do dash dash one line for a very simple nice view.
+[06:45] Now we're going to come back here in a moment, but first let's make some changes. Let's watch git in action.
+[06:49] And this is going to be your like light bulb moment like, oh, I see why this is cool.
+[06:53] So we're going to make some changes to our stuff. First our story, so nano zombie story.
+[06:58] I'll just add in some details. It was a dark stormy night in Resident Evil land.
+[07:04] Oh, and also we'll take one thing away. We'll take this comma away. No more comma.
+[07:08] Control X Y enter to save. And we'll do the same thing with our website. Nano index.html.
+[07:14] This will be a document of why we love zombies.
+[07:18] I don't know. And then also for our website we'll take away that comma. Control X Y enter to save.
+[07:22] Now we changed our files and they're being tracked. Git is going to know. It's going to get you.
+[07:27] Sorry. How can we tell? With this command. Type in git diff.
+[07:33] Look at this. First notice it's like, hey, hey, there's something different.
+[07:38] There is a comma removed. And then it's like, hey, you added a space and you added this new line of text.
+[07:43] Same thing goes for the website. So currently, right now in git land, these changes, while they are being tracked, they're not live.
+[07:50] The only place these changes actually live are just inside the local files. If we want to actually commit them and make them live as part as the official record of the git repo,
+[07:59] we have to stage the changes and commit them. Let's do it. Remember how we do it?
+[08:02] Git add. We can add one file at at time. We can add one file and its changes or we can add them all.
+[08:08] So, we'll just do git add dot. Now, watch when I type in git diff. It's not there anymore.
+[08:12] That's because those files, those changes, have been moved to the staging area. So, we have to type in git diff dash dash stage dot.
+[08:20] There they are. So, now with them staged, let's commit it. Git commit, do our message.
+[08:24] Hey, it's our first change. Hit enter, and they're changed.
+[08:28] Or rather, they've been committed. They are part of the official record. And now this command's going to become a lot more cool.
+[08:33] Type in git log dash dash one line. Look at that.
+[08:37] We now have two commits or two save points in our game. The first one, the OG, and then this commit right here, our first change.
+[08:45] And in case you're wondering, this right here where it's like head pointing at main, what does that mean?
+[08:49] What that means, when you see head like this, it's like the you are here on a map at the mall.
+[08:54] It's just telling you where you are. You're on this commit. And by the way, these hashes right here, these do identify the commit, which you'll see later.
+[09:00] Now, let's say we get in there and make a change. Let's go to our zombie story. And let's say we removed the line it was dark.
+[09:06] Ctrl X Y enter to save. Now our story's broken. But we know we have a save point.
+[09:11] It's this one right here. And if we type in the command git restore zombie story dot md, it takes the last save point and restores us.
+[09:19] Let's get in there and see what happened. Ah, we're back to normal. Now let's make one more change just for fun to practice what we did.
+[09:25] So, nano zombie story. I'm just going to add one line at the end. I hate this change.
+[09:30] Ctrl X Y enter to save. We'll do the same thing to index dot html. I hate this change.
+[09:36] We'll stage it, git add dot, and we'll commit it. Git commit dash m, I hate this change.
+[09:42] And it's live. Type in git log dash dash one line.
+[09:47] Not one line, one line. We now have three commits and we are here.
+[09:52] But what if we're like, man, I hate this change. I wonder what it was like on our first commit.
+[09:57] I wish I could go back in time. We can. Watch this. This is so cool.
+[10:01] Type in the command git checkout. Like the checkout of a book out of the library.
+[10:04] What book? This book right here, our first commit. And we're going to grab this hash.
+[10:09] And we're going to get copy it, paste it right here, and some weird stuff happened.
+[10:14] Lot of words, but pay attention right here. The head is now at blah blah blah, my first commit.
+[10:19] The you are here arrow on the map is now pointing us back in time.
+[10:23] We got into our DeLorean, man. Let's prove it. And we are literally back in time.
+[10:27] We can't even see the other commits. This is the only commit we have. We are here.
+[10:31] But as we look at our story, we're like, you know what? I like those changes anyway.
+[10:35] I like the way they were. I want to go back, back to the present. Let's get back into our DeLorean, get back into it.
+[10:40] Get switch, and we're going to switch back to the main branch.
+[10:45] And by the way, yeah, that is called the main branch. What our live repo is.
+[10:48] It'll make sense here in a moment. But anyways, back in our DeLorean, Doc Brown, here we come.
+[10:53] Woo! What a ride. Just so you know, all those changes, all that stuff happening, LS dash AL, all of it is in here.
+[10:59] If I were to list that directory, all this stuff, folders and files, is what helps us maintain our time machine.
+[11:06] It's the plutonium. Now I want to give you another word for main right here. This is our sacred timeline.
+[11:11] About to get weird, analogy central. But what if we wanted to branch off of this sacred timeline?
+[11:17] Let's draw a tree. This is the worst tree ever. I know.
+[11:20] We may want to make some crazy changes or hand our code over to an agent and say, just do some stuff.
+[11:25] Or even another coder and say, just figure something out. But I don't want you to touch my main.
+[11:29] All these commits, all these things are just the way I want it. You go do your crazy thing.
+[11:32] And this alternate dimension I'm going to make for you. This branch off of the sacred timeline is called a branch.
+[11:38] Sorry, that that's all I got. That's what it's called. A safe place to break things and change things that don't affect the sacred timeline.
+[11:44] In fact, main, the sacred timeline is also called a branch. It's the main branch. But we can branch off of main with a branch.
+[11:49] I've said branch too much. I'll see you in the next part. Here we have our sacred timeline. If we type in get branch, cuz now we're talking about branches, we can see our one branch, the sacred timeline.
+[11:58] Do you want to create another dimension, an alternate reality? Let's do it. To create our branch, we'll type in get branch, and we'll call it, I don't know, zombie attack.
+[12:06] That's it. We did it. It felt very like, aren't we sure we did it?
+[12:10] Let's type in get branch. There it is, our alternate reality. And notice currently our asterisk is on main, we're on the sacred timeline.
+[12:17] Let's go to this other dimension. Type in git switch zombie attack.
+[12:21] We are now on the branch zombie attack. Type in git branch. There we are.
+[12:25] If we type in ls, all the files are there. If we type in git log - - one line, it has the same commits.
+[12:32] It's an exact copy, but notice it does call out the other dimension.
+[12:36] It's like, hey, this commit, it's where the zombie attack branches and the main branches.
+[12:41] Both realities match up. But let's make a change on this alternate reality. Let's add to our story, nano zombie story.
+[12:48] I'll actually take away, I hate this change. I'll add a story beat to this.
+[12:52] Control X, Y, enter to save. Git diff. We can see the differences.
+[12:57] Let's stage it. Git add . Let's commit. Git commit - m new story beat.
+[13:04] Changed, saved, now officially part of this alternate reality.
+[13:08] And watch this. Git log - - one line. Look at that. This is so crazy.
+[13:13] I love this stuff. Here's the sacred timeline, and then here's our alternate reality.
+[13:16] We're actually ahead. We have a different commit. The story is now different.
+[13:20] Now what's cool about this is that we can switch back to the other timeline. Git switch main.
+[13:26] We're back in main. If we jump into our story, same, just like it was before.
+[13:30] And if we do git log one line, even that other commit is not part of this timeline.
+[13:34] It's a completely different dimension. And then we'll switch back to zombie attack.
+[13:39] Git log one line, different dimension. I just it's so cool. Now what if this story that we added or the story beat we love and we want that to be part
+[13:47] of the sacred timeline? And that's kind of the point of doing another branch is like you want to make some changes and if you like them, if they're good, you'll want to make them part of the main story or
+[13:56] the main code. To do that, we have to merge it. That's what it's called.
+[13:59] So real quick, I want to get back to main. Git switch main. We're on the main branch.
+[14:03] I want to type in git merge zombie attack. Ready, set, merge.
+[14:08] And that zombie story just got added to the sacred timeline. Notice it even said fast forward because the sacred timeline was actually behind zombie attack.
+[14:16] We fast-forwarded to a future commit. If I type in git branch, I can see that main and zombie attack are still there, and we're on main.
+[14:23] But if I type in git log one line once more, I can see now that both dimensions, sacred timeline and zombie attack, are lined up.
+[14:31] Same commit. We are here. Isn't that cool? By the way, this is what your agent is doing a lot when you ask them to code and make changes.
+[14:39] Now, we don't probably want to keep zombie attack around. Typing in git branch once once more.
+[14:44] It's just sitting there. It's the same. Why do we need it? We can delete it. Git branch -d zombie attack, and it's gone.
+[14:50] So now if I type in git branch once more, just our main sacred timeline.
+[14:54] Now, are you finally ready to put the git in GitHub? We're going to take our git repo and get it up there.
+[14:59] Git it somewhere else. Let's get it. Git her done. Sorry.
+[15:03] I warned you. I'm done. We'll get to the next section. Little coffee break, you and me, right now.
+[15:07] Let's sip. Cheers. I just staged that and committed it.
+[15:12] Okay. Let's go. Now, what's crazy is that all the things we've been doing so far have just been local, like on our computer.
+[15:18] All that history, all that interdimensional travel, just inside that one folder on our computer.
+[15:24] Nothing touching the cloud or another service. But if you do want to back your code up or your stories up or you want to share your code with others or show it off or
+[15:33] invite other people to code with you, you want to put that in a public place. And that is where GitHub comes in.
+[15:39] It's going to be your remote git. Let's get into it. Now, just so you know, GitHub is not the only player out there.
+[15:46] By far the most famous one, yes. But there's also GitLab, Bitbucket. These are both cloud-based, but you can also self-host, which we'll cover in a later video.
+[15:53] It's my personal favorite. Actually, it might already be out, so check it out somewhere around here.
+[15:56] But for now, we'll stick with the big boy because it's a great place to learn. Everyone knows it.
+[16:00] And while GitHub isn't itself a website, we can interact with it via the CLI, you better believe that's where we're going to stay.
+[16:05] Now, to actually interact with GitHub in the CLI, we'll need to install GitHub CLI.
+[16:09] You can head out to this website right here and install it with pretty much any option.
+[16:13] And once you have it installed, type in gh --version to make sure you got it.
+[16:18] That's it. So you've got GitHub CLI, but you'll also need a GitHub account, completely free, if you don't already have one.
+[16:23] Once you got these two things, boom boom, we can continue. First thing we got to do is get our GitHub CLI logged into our GitHub account.
+[16:29] We'll do that with the command gh auth login. Where do we use GitHub?
+[16:33] github.com. We'll log in with https and we will log in with our credentials and we'll log in with the web browser.
+[16:39] And what that should do is open up this web page or just copy and paste it from here.
+[16:43] Go to your web browser and throw in this one-time code that I gave you.
+[16:46] It should tell us we're all set. We're good. Cool. The next thing we'll do is we're going to create a remote repo.
+[16:52] So you know, right now we're inside git good. This is our local repo. We're going to create a remote repo on GitHub.
+[16:58] gh repo create. We'll call it git good and even though this is on a public website, we can actually make it a private repo with the dash dash private
+[17:07] switch and this will create an empty repo on GitHub ready set go.
+[17:11] Done. And actually there is the web page right now. If I were to take this, copy and paste it up into my browser, there it is, ready to go, waiting for us.
+[17:19] Now one thing we want to do before we throw anything up to GitHub, sometimes inside your repo, you might have things you don't want to go public.
+[17:27] For example, if we created a, let's do it right now together, a .env file, you might throw passwords, password 1 2 3, or secret keys, things
+[17:35] that your code might use. Control x y enter to save. If I type in ls -al, there it is.
+[17:40] So to make sure that a file like that does not get spit up to GitHub, we can create what's called a git ignore file.
+[17:47] So nano .gitignore. And all this is is a file inside your repo that will tell GitHub what files to ignore and it will not
+[17:55] upload those. So we'll say, you know, don't put in .env. Cool.
+[17:59] You might have other files, but we only have one right now. So control x y enter to save. So git should ignore it.
+[18:04] Now we're ready to push all our stuff to the cloud, to our remote git. We'll first tell our repo using git, hey, you have a remote place.
+[18:11] You have a vacation home in Cabo. Sorry, I don't know. That's just what came to mind.
+[18:15] So to do that, we'll say git remote add. We'll name it origin.
+[18:19] That's what we're naming the remote place and then we'll tell it where that remote place is.
+[18:23] It'll be the URL of your Git repo. Now, we created that earlier. It spit it out for us, but I'm going to go grab this URL.
+[18:30] It will be this right here, and your URL will end in .git, not .bit, .git.
+[18:34] Boom. Now let's type in git remote -v, kind of giving us a status of our remote stuff, our remote situation here.
+[18:40] And now let's push our code up there. Push it. Git push -u origin main.
+[18:47] Now, what is this? What's happening here? Well, right here we're telling it, hey, we want the main branch to go up there.
+[18:53] Up where? To that remote place, origin, that we just specified right here.
+[18:58] -u we'll explain in a second. Ready for this? Ready, set, go. I'm already logged in.
+[19:03] Why is it asking for my username? I think maybe something I messed up. You may not hit this, but if I do gh auth setup - git, that might fix it for me.
+[19:11] I'm going to try it one more time now. Okay, that worked. So now let's go look at GitHub, see if it's up there.
+[19:14] Refresh. There they are. There's the files. We can see the four commits right here.
+[19:20] [laughter] It's so many actually seeing what we do in the command line show up in like a web browser.
+[19:25] I don't know why. Now it's also cool is we can now do this. Let's just CD to our root directory.
+[19:30] Just type in CD and space. And now we can use command git clone, and we can just paste in our repo URL.
+[19:40] Where it has to end in .git. Oh, it's the same name.
+[19:46] Let's make a new directory, call it test git good, and we'll jump in there.
+[19:50] And we'll run that git clone command inside that directory because it's it was the same name.
+[19:54] And it just downloaded that entire thing. LS. There it is. Let's jump in there.
+[19:58] And if I type in git log one line, there it all is.
+[20:02] This is a separate folder. Now let's go back to our main repo that we were we were working in.
+[20:06] CD tilde git good. And now we're going to make a change just push it up there, right?
+[20:11] Cuz now we can. Let's change our story again. And it was a zombie story. No, Chuck reached into his beard and pulled out another cup of coffee.
+[20:20] Let's leave it at that. Control X, Y, enter to save. Git diff. We have differences.
+[20:24] Let's add it, commit it. And now that commit just made it live in our local repo, but the remote repo it doesn't know about it yet.
+[20:31] We got to do git push. Git push. Now remember earlier when I'm like, hey, I'll explain that git -u thing.
+[20:38] All that did for us was it helped us to be able to just be able to type in git push without having to specify the origin and all that stuff.
+[20:44] Just git push and we're good. Now if we go to GitHub, if I refresh, I can see, hey, zombie story updated now.
+[20:51] Let's go look at it. There's our line. Also, I forgot to mention this earlier.
+[20:55] When we pushed, what do you not see here? .env cuz it's in our .gitignore file.
+[20:59] So that file itself is not here. Now what if we did the opposite? What if we jumped into zombie story and we edited this?
+[21:06] He sipped the coffee and gave him zombie fighting power powers. And we commit these changes.
+[21:11] We're committing directly to the main branch. Now if we get back to our terminal in our local repo, we can pull down those changes.
+[21:19] Git. So instead of push, we're pulling. Git pull. And boom, we got our remote changes.
+[21:25] We are fast forwarding. So git log one line. We actually have some new stuff we haven't talked about yet.
+[21:31] Here's our local main branch. We're on this commit hash, this comment.
+[21:35] And the remote, which is named origin, is on the main branch and that's also where the head is at.
+[21:39] Now a lot of this your agent does for you. And you normally don't have to worry about it, but now you know what's happening behind the scenes.
+[21:45] But now we're about to get your agents involved because GitHub has a to-do list.
+[21:49] It has a list of things that you can assign out to your agents, to other people.
+[21:53] It's one of the best ways to think about new features you have or, hey, I found this problem.
+[21:58] How do I let my agent know in a very organized way? This is the way to do it.
+[22:01] Built into GitHub, it's awesome. Coffee break. I'll see you in the next part.
+[22:06] It's finally time to start using an agent. Agent time. And we're going to do it in the form of giving it tasks, things to do.
+[22:12] Here you go, buddy. Do this, do that. And that's going to come in the form of issues.
+[22:17] Now just so you know, issues is not a git thing. You won't find this inside git.
+[22:21] It's a GitHub or remote hub thing thing.
+[22:25] Easy for me to say. So most of the remote repos out there have the idea of issues.
+[22:29] And also traditionally they have been a to-do list for coders, right?
+[22:33] Hey, add this new feature. Hey, this thing isn't working. Or even open source.
+[22:36] You might create an issue on a project cuz you realized this button isn't working or something.
+[22:41] So, let's create one. We're going to use the GitHub CLI once more with the GH command.
+[22:45] Command will be GH issue create. We'll give it a title, add a line, and we'll do dash dash body to give it a body, kind of like here's what you're going to do.
+[22:52] Add one line, just one more line to our scary story in zombiestory.md.
+[22:59] Ready, set, create the issue. There it is. If we do GH issue list, there it is, our first issue, issue number one.
+[23:07] We got issues. We get issue. Get got. Now let's create another issue. I want to show you one more thing, two more things actually.
+[23:13] GH issue create. Title, Japanese. Body, create translate zombiestory.md into Japanese in
+[23:22] another file. That's going to be fun to see. We can also apply a label with dash dash label saying like, I don't know, feature.
+[23:27] You can also do, you know, things like bug or don't work, I don't know.
+[23:31] [laughter] It's your label. Let's label it feature. And you can also do assignee if you want to assign it to somebody or assign it to an agent, like assign Claude.
+[23:38] And it can actually automatically work that for you. I'm not going to do the feature or I'm not going to do the assignee part.
+[23:43] I'll just create the issue. Done. Oh, we don't have the labels on that. Guess you have to add labels.
+[23:46] Didn't know that. Learned that right now with you. Get issue list. Oh, sorry.
+[23:50] GH issue list. Oh, I couldn't create the issue because of that dumb label. Well, let's just not do a label.
+[23:55] Now we can list and we have two issues there. Cool. We have our to-do list. Now it's time to assign this task to our agent.
+[24:00] Now you can do this in whatever way you want. Um, but let's pretend that the agent is in another computer.
+[24:05] And we'll simulate that by going to that other directory that we cloned earlier. Remember if we went to CD dot dot forward slash, what did I call Oh, test it good.
+[24:14] And we'll get into test it good. Remember I git cloned our repo into another folder.
+[24:18] So, it's essentially another copy of our repo. And I'll do a git pull to make sure everything's accurate.
+[24:25] And I'll start an agent right here. And I'll tell my agent, hey, work issue number one.
+[24:30] Put it, do that work in a branch. That's it. Ready, set, go.
+[24:34] Now, keep in mind that my agent has access to everything. Notice he's pulling in the the issue cuz he's being launched from the same place I am.
+[24:41] Same directory, same tools, same GitHub CLI, same git. Look, there he goes.
+[24:45] [laughter] I can see he added a line right there. That's fun. Notice he's using all the tools that we've been using, and he's done.
+[24:51] Let's uh get out of there. If I type in, let me actually make this bigger so we all see it.
+[24:56] If I type in git branch, hey, there's another branch. He created that for us. We're actually in it right now.
+[25:01] Let's LS Nano Zombie Story. [laughter] There it is, the Zombie Grown.
+[25:05] And Network Chuck swung his coffee cup like a bat. [laughter] I love it.
+[25:09] Oh, I forgot to tell him to push it. So push it. Cool.
+[25:15] The branch is on GitHub. And whoa, he's getting way ahead of himself.
+[25:19] Don't look at that yet. Don't look at that yet. We're going to cover that here in a moment. Okay, he's done.
+[25:23] Let's go take a look at GitHub cuz I want you to see this. Looking at our home page of our repo, notice we got a new branch here.
+[25:28] We can actually go to main right here and switch branches just like we did in the command line.
+[25:32] Getting back to the command line, which is our happy place, by typing git branch, I can see it right there.
+[25:37] Remember, this is the agent's computer or at least our simulation of it, right?
+[25:41] It's a different folder. Let's go back to the folder we were working in. So CD Tilda git good.
+[25:46] I type in git branch here, it's not there. The agent's work is in a different branch.
+[25:50] I don't even have that branch right now, but I can do this. New command time. Type in git fetch.
+[25:54] Ready, set, fetch. It fetched that new branch, which is kind of like a dog.
+[25:58] Go get it. And it fetched it. It hasn't merged or anything. It's not part of our stuff, our main stuff yet, the sacred timeline.
+[26:04] It just grabbed the branch so we can take a look at it. Now, if I type in git branch, it's not there.
+[26:08] But try this one. Git branch -a. It is there because we grabbed a remote branch.
+[26:13] -a is for all. Now, what do you say we go into another dimension? We can switch to that branch right now and go, what did this agent do?
+[26:18] So just real quick, if I cat my Zombie Story, I can see it's still at he sipped the coffee and gave him zombie fighting powers.
+[26:25] But I can do git switch, switching to another branch. What was the name again?
+[26:30] I don't remember. Git branch dash A. There it is. Git switch. And I think I should just get my use the name of the branch right here.
+[26:40] Yeah, there it is. Now if I cat zombie. There's that new line right there.
+[26:45] Boom. Now I can type in get branch. And it's like we're in that dimension.
+[26:49] It's so crazy. I love git. And like when you really understand it, it becomes fun.
+[26:53] If I type in git log dash dash one line, I can see the history. Noticing that we are right here on this branch, which is matching up to the remote branch,
+[27:01] but we're ahead of everything else. We're not on the sacred timeline. Now I like the add to the story.
+[27:06] Let's add it to the sacred timeline. Let's add it to our main thing. But we're not going to do it in the traditional merge way.
+[27:11] We're going to do it in the GitHub way. And you'll see this used a lot actually.
+[27:15] It's called a PR or a pull request. Similar to issues, this is not a git feature.
+[27:20] It's part of remote repo stuff like GitHub, Git T, GitLab.
+[27:25] GitLab actually calls it a merge request because that's essentially what you're doing. You're requesting to merge, requesting a pull.
+[27:30] And we're essentially asking permission to merge this branch, this dimension with the sacred timeline.
+[27:36] Can we fuse these realities? Makes me think of Spider-Man. I should
+[27:45] have made a lot more Spider-Man analogies here. Moving on. Now I'm going to switch back to main.
+[27:49] Get switch main. We're back on the sacred timeline. And actually what I'm going to do right now is switch back to the agent's computer, which was this directory.
+[27:55] Test it good, get good. And we'll talk to our agent once more. I'll resume that conversation.
+[28:01] And I'll tell him to create a PR. Go ahead and create a PR for me.
+[28:05] And he's actually doing the uh teaching for me right now. Notice what he did. GH PR create.
+[28:10] And he's adding a lot more command line options than we might want to add. And there we go. The PR number three is open.
+[28:16] Not sure why it's number three. Let's get out of here. We can do GH PR view three.
+[28:20] There it is. Notice the details about it. It's like hey, um it's going to add this one line.
+[28:25] It's going to close issue number one. And that's kind of the the way that people do it now.
+[28:29] You start with the issue. You create a branch and work the issue. And with the issue fixed, you then create a PR, pull request, saying, hey, I fixed this.
+[28:36] Can we add it to the sacred timeline? And I do want to see it in GitHub. Let's just take a look.
+[28:40] There it is. And notice, we do have the option to merge it right here inside GitHub.
+[28:44] I know you're tempted. Don't do it yet because we're getting back to command line. I do want to show you one cool thing before we merge this.
+[28:50] You might see this term a lot actually. We're going to get back to our main repo, which was git-good.
+[28:54] Earlier we used git-fetch to take a look at that alternate reality, but with the PR already created, we can also use the command GH PR checkout.
+[29:02] We can check out a PR like checking out a book at the library, except not like that at all.
+[29:05] And it was number three, right? Three. And what that did is it grabbed that state of our code.
+[29:11] It's doing the same thing we just did with git-fetch, but it fetched it and now we're switched into it.
+[29:15] If I do git log - - one line, here's where we currently are like Kappa Zombie Story.
+[29:20] It has the new line. Now let's get back to the main branch. Git switch main.
+[29:23] And it's time to merge this PR. And I want to do that from the web because it's it's just a fun way to do it.
+[29:28] So here we are at the pull request. Add a line to the Zombie Story number three. And then we'll click on merge pull request.
+[29:33] The message is fine. Confirm merge. And it's doing it. And it's done.
+[29:37] Pull request successfully merged and closed. And the issue one add a line branch can be safely deleted.
+[29:43] Now let's delete it. Delete the branch. And now if we go back to our main page, everything's good.
+[29:48] If we look at Zombie Story, has that new line. And if we get back to our CLI, obviously Zombie Story currently does not have the newest one because we haven't pulled it down yet.
+[29:56] Let's do a git pull. Now it does. If we do a git log one line, we made it.
+[30:02] All of our changes are now on the sacred timeline. That PR has been merged.
+[30:06] Now real quick, I'm going to have it do issue number two. We'll switch back to our main thing. We'll switch back to the agent's workspace.
+[30:12] Work issue two. On a branch. Create a PR.
+[30:17] Now this is the Zombie Japanese one. Oh, I love it. Let's get back to our main repo where we work.
+[30:22] Let's say the agent just told us, hey, the PR is good. Think it was number four. Let do a GH PR checkout.
+[30:26] That was number four. Let's LS. There's that new Zombie Story. Let's cat it.
+[30:31] So cool. Awesome. So let's say we like it. We want to merge it.
+[30:34] Let's get back to main. And we can actually merge it via the GitHub CLI. So gh pr merge this four and we'll do dash dash merge.
+[30:42] Ready, set, done. Type in ls. It's not there because we merged it remotely.
+[30:48] We refresh up it up here. Cool. Zombie story's part of the main timeline.
+[30:52] Main. Then if we get pull down here to pull down the latest stuff from GitHub, we now have it.
+[30:57] Get log one line. We're on the main timeline, the sacred timeline. Now you've seen Spider-Man, you've seen Loki.
+[31:03] When you get alternate universes, different dimensions, things can go wrong.
+[31:07] What happens when things go wrong here? What happens when there's a conflict? And a conflict conflicts do happen.
+[31:11] Let's create one. So back in our repo, we are in the main local repo that we started in.
+[31:16] But let's switch to the agents repo, his computer where he works. We'll make sure it's up to date with the git pull.
+[31:22] And we'll create a new issue. We'll make a change to our zombie website. Cool. Created our issue.
+[31:26] We'll have our agent work issue number five on a new branch and create a new PR. Go.
+[31:31] So the agent created a new branch that solved the issue and it's now PR number six.
+[31:34] That's ready to be merged, assuming we like it. But now at the same time on our computer, we're going to get back to it, the repo we're working in.
+[31:40] Let's say we make some changes. Let's make a change to our website. We'll just say the best zombie website ever.
+[31:46] And that's it. Just something simple. We'll stage it, commit it, and then push it.
+[31:51] Now what I just did there is I pushed that to main. That change is now on the sacred timeline, but this is the time travel issue we just [laughter] are experiencing right now because
+[31:59] watch this. Let's do git fetch. We're going to fetch that branch. Type in git branch dash a.
+[32:05] There it is. We can actually look at it. Let's switch to that branch and see what he did.
+[32:09] Okay. [laughter] It's done a lot of stuff. Let's get a visual on it actually. I'm curious. Open index.html.
+[32:17] [laughter] Here it is. Read the story. Hey, this is actually pretty sick. It's nice.
+[32:22] We're getting distracted. We have a problem here, a problem in the timeline. Timeline cops, Loki, help us.
+[32:28] Okay, let's get back to main. Git switch main. Time travel. And now let's try and merge this.
+[32:33] Merge six dash dash merge. Should merge in no problem, right?
+[32:37] No. We got a timeline crime. It's not mergeable. Quick recap of why this is a timeline crime.
+[32:42] We were at main, the sacred timeline. We asked our agent to make a change over here on his computer, who is also at main.
+[32:48] He branched off of main, which is essentially is just making a copy of it, and he made his zombie website changes.
+[32:53] This PR, ready to go, can be merged with this main, no problem.
+[32:57] But there is a problem. We broke the timeline. While he was making changes, we also made a change, and we committed those changes to the main timeline, the sacred timeline.
+[33:05] Zombie web can merge with the previous main, but the new main? No. That's a commit ahead.
+[33:10] It has changes he doesn't know about. There's conflicts. How do we solve that? Conflict resolution.
+[33:14] Let's do it. It's actually not that bad. Actually, I want to show you this from GitHub. We go to our site, and we go to up here where it says pull request.
+[33:21] We can see our open pull request. This is the one our agent just made. We can see Zombie Story website sitting right there for us to review.
+[33:27] Let's click on it, and notice it has a check. It's like, dude, this branch has conflicts.
+[33:31] They have to be resolved. And we could resolve them right here. Click on resolve conflicts, and what will it do?
+[33:35] It's actually going to take us to the editor, and we will choose what we want to keep. If we scroll down a little bit here, we'll see that we have the current change for issue five zombie website, and
+[33:43] it's all the website goodness that it designed for us. And at the very bottom, we have that one little change we made on main, the best zombie website ever.
+[33:51] That's also an incoming change. And we and we have the option to click. Do I want to accept the current change, accept the incoming change, or accept both changes?
+[33:57] The current change is this website. I like that one, so I'm going to accept the current change.
+[34:01] And that edited it to where it's just the website, not our thing we did. We could have merged both.
+[34:05] And actually, can I just refresh that and do it again? I want to do both.
+[34:11] Accept both changes. And now it keeps both in there. And we have the best zombie website ever at the bottom.
+[34:15] And we can say mark as resolved at the top right and commit the merge. No conflicts with base branch.
+[34:21] Now we can merge the pull request. Go. Confirm merge. So now we can safely get back to our repo, get pull it.
+[34:27] We have the latest stuff. Let do git log one line. It's getting pretty busy on this timeline, and we are on the latest commit from the merge pull request for number six, the network
+[34:35] check zombie website. Now hold on. What if that website's terrible? What if it's bad?
+[34:39] What if it's you hate it? How do you undo it? We can undo the merge. Don't worry.
+[34:43] It's fine. Why are you freaking out? We can go to our our pull request in GitHub.
+[34:47] Remove the filter so we can see all of them. We'll filter off of closed.
+[34:51] There's that merge. And right here we can actually click on revert. This will create a new pull request to revert the changes.
+[34:59] I'll merge it. Confirm merge. And now that change has been reverted.
+[35:06] And it's just a basic website again. And if we get pull down here, we can see a lot was removed.
+[35:11] And our website is back to normal. We just covered a ton about Git.
+[35:15] And not only Git, but like GitHub. You're a Git master. Now you get it.
+[35:20] Sorry. That's all I got. Part two of this is coming where we're not going to rely on GitHub.
+[35:24] GitHub always goes down. We're going to self-host our sucker with Git T. And that's actually what I use for my organization.
+[35:30] It's amazing. All right, I'll get you guys next time. Hey, you made it to the end of my video.
+[35:34] At the end of my videos, I like to pray for you, my audience. I know it's weird.
+[35:37] Just go with it. You made it to the end. 1 2 3 pray. God, I thank you for the person on the other side of the screen.
+[35:44] Thank you for who they are. And I ask them right now that you or asking your name that you bless them right now.
+[35:49] That you feel them with your presence. You feel them with your spirit. And as they're learning about Git right now, as they're um learning a foundational skill in IT, that I think those
+[35:58] things still matter, that you just encourage them in that. That you would um let it give them ideas for their jobs, for their life.
+[36:08] And just equip them to be able to do things well. In the age of AI, there's so much opportunity.
+[36:14] And we can be tempted to take shortcuts and not do the right things.
+[36:19] Git is one of those things that will make your code better, make your projects better.
+[36:23] So God, just equip them with this. Help them to master it. And let this turn into an amazing job for them.
+[36:29] Or amazing opportunities, amazing businesses. God, bless them indeed right now.
+[36:35] Bless their families. And if they're dealing with any hurt or pain or frustration right now or just they're depressed, I ask your the that you lift
+[36:43] this them right now, Jesus. It's in your holy name I pray. Amen.
+[36:48] Hey, thank you for letting me do that. I'll catch you guys next time.

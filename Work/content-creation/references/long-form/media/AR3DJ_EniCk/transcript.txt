@@ -1,0 +1,104 @@
+[00:00] This video is sponsored by Amazon. Listen, I've always thought that tablets had a bit of an identity crisis.
+[00:05] We all have our phones, right? We have our laptops, and somehow, when you think about it, tablets are supposed to live somewhere in between.
+[00:13] But just like Android phones, when you think about it, Android tablets open up a whole new world of proper computing.
+[00:23] And this this right here is Amazon's [music] response to that.
+[00:28] Amazon is bringing its own approach to the table with the new Amazon Alexa Tablet 12 Pro.
+[00:34] And this is very much the fastest tablet Amazon has ever made.
+[00:39] [music] It comes from Panos Panay's team at Amazon, which is the same guy who was responsible [music] at Microsoft for the Surface for years,
+[00:48] actually. This is an all-new lineup with all-new hardware.
+[00:52] So [music] you kind of know that the hardware was going to be like a big focus. But that's not really what caught my attention after [music] using it for a few days.
+[01:00] It's actually how many things Amazon is trying to make this thing do.
+[01:08] [music] [music]
+[01:22] [music] Actually,
+[01:31] I unboxed this like a like a week ago, and I have been using it ever since, especially for things like keeping up with my server.
+[01:39] It's pretty cool. As you guys can see, I'm like using the Unify app and just like making sure that my network and and everything is working properly.
+[01:45] This is literally like my little server tablet, especially because with File Manager Plus, which man, Android file system is so much
+[01:54] better than the competition. But with a proper file management system, I am literally connected to the at the office.
+[02:01] Look at this and I can take a look at all the stuff I kind of need to take a look while I'm not at the office.
+[02:06] Sadly, I wasn't able to make it to the New York release. I had to send Jan for that because I had personal stuff to take care of like this this thing right here.
+[02:14] But anyways, I'm very happy that now this is kind of my home tablet for networking stuff and work.
+[02:21] Okay, look, right out of the box, there's actually a lot I'm enjoying here.
+[02:25] Starting with this 12-in display, it's an aluminum body, very well crafted, and it's only 6.5 mm thin.
+[02:33] Plus, you add the keyboard and the pen and it starts looking more like a little computer than a tablet, which I really enjoy.
+[02:40] And going back to the display, well, you guys will realize that this has a nano matte display.
+[02:45] At least my unit has one. And if you guys have been watching the channel, you guys know that I enjoy these type of matte displays.
+[02:52] Instead of a coating on top, Amazon etches the texture at the pixel level.
+[02:58] So technically, you get less glare, deeper blacks, more accurate colors, and text that almost looks printed on the glass.
+[03:06] And you will notice it. You will notice it. It's also got 280 pixels per inch, 120 Hz display.
+[03:14] Yeah, pretty nice with a 3x2 aspect ratio, making it obviously great for like reading, multitasking with multiple windows, which is what
+[03:22] I've been doing with this, or getting work done with a keyboard, which I'll talk about in a bit.
+[03:28] Plus, I really like the fact that look, when you have all your apps, okay, properly set up within landscape mode, right?
+[03:35] And you actually take the tablet and you rotate it, the same layout pretty much stays.
+[03:42] I really like that. It's like I always have the same workflow out of the box no matter what.
+[03:50] Honestly, I just I just love Android. Now, obviously Amazon, they know a thing or two about e-readers.
+[03:56] I'm sure you guys know about that. When you open Kindle, the whole screen kind of transforms with it.
+[04:02] >> So >> you got this entire Kindle animation right in front of you.
+[04:05] You see that? Check this up. Let me click on it again. Bam.
+[04:10] That is so freaking cool. And the matte display just helps a lot like a ton.
+[04:16] It is incredible really. With the Nano matte display it almost starts feeling like this giant Kindle and and the pen makes
+[04:25] a lot of sense here when you think about it because you can highlight, underline, leave sticky notes [music] and it all syncs to your Kindle library
+[04:33] and Kindle Scribe. Dynamic tab brings together Prime Video, Kindle, Audible, Amazon Music and Amazon Luna based on what you're actually
+[04:42] into. This I find kind of really nice because I'm a big Amazon Prime guy.
+[04:47] I'm really into their platform. So, for me this is definitely like a big feature.
+[04:52] Now, Amazon obviously they want [music] you to use this to work on it.
+[04:57] You guys know me, right? I am primarily an Android user. I know what I need.
+[05:02] I know what I like and I know how to use this to make it work for me.
+[05:07] For example, I have WireGuard to connect to my network at the office from anywhere really.
+[05:12] I also have File Manager Plus which to me is the best file manager for Android.
+[05:18] I use it to connect to my servers so I can sort footage, assets, photos and whatnot.
+[05:24] I also have this app that allows me to send like files, [music] send texts, send photos from any device and vice versa.
+[05:31] It's actually pretty cool. And so having the Pro keyboard snap on magnetically with that in mind [music] makes all of this like
+[05:39] a great addition to my workflow. And the keyboard has like no Bluetooth, no pairing, no setup required.
+[05:46] Plus it's almost like a full-sized keyboard with [music] a trackpad. It genuinely makes me feel like I can carry this anywhere I go without me
+[05:55] being glued to a laptop. And check this up. Parsec.
+[05:59] I can literally use Parsec to connect to any machine I need to operate within our network.
+[06:06] It's amazing. So, if I need to edit in DaVinci, right? With like saved footage I transfer from my phone to the tablet using WireGuard
+[06:15] and then File Manager Plus, I can quickly hop on a machine and literally edit from there.
+[06:21] For emails, writing, planning, this is way more than enough.
+[06:25] It really is. Plus, unlike previous models, you've got access to the full Google Play Store.
+[06:32] So, that's nice. It actually just opens up a whole new world of possibilities.
+[06:36] I feel like this very much needed that. And for taking notes, I mean, there's the Pro Pen, right?
+[06:43] With 4,096 levels of pressure sensitivity, tilt detection, and it docks magnetically to charge, which is
+[06:51] good because I would lose this thing immediately. However, there's like this app they have.
+[06:57] It's called Find My Pen, which allows for the pen to beep in order for you to find it.
+[07:04] It's actually pretty cool. And Amazon says that the 12 Pro has nearly three times faster CPU and nine times faster GPU performance
+[07:13] than the previous generation. And for the most part, that performance, well, comes through in everyday use.
+[07:19] I'd say the experience generally feels fluid, although I will say there are still a few areas in the UI that I'd love to see refined for
+[07:28] a more consistent experience across the board. It's a really promising start though, and I'm interested to see how the experience continues to evolve with future
+[07:37] software updates. Listen, desktop mode, this is so freaking cool.
+[07:42] This is what makes this thing feel like a little computer with all the apps that you can open and all the windows you can open within this same screen.
+[07:51] Also, with the keyboard folded, as you guys can see, I'm clicking and clacking on the keyboard and nothing's happening, so that works really well.
+[07:58] And desktop mode works really well if we flip this. You see? That's pretty freaking nice.
+[08:03] Now, very important, okay, disclaimer, this is not a review. This is an overview of this device and what it's capable of doing.
+[08:10] I would still have to spend quite a lot of time with it in order for me to like deliver a proper review.
+[08:16] If that's something that you guys want, let me know. This looks very promising and I feel like it could just be the tablet for the house, especially for
+[08:25] the tinkering I like doing with servers and stuff. Okay, so this guys, it's called the Alexa tablet for a reason.
+[08:32] And that reason is because well, Alexa Plus is now embedded into the tablet itself instead of being a separate app.
+[08:40] Alexa Plus can actually understand what's on your screen when you ask it for help.
+[08:46] You know what? Let me actually show you a proper demo. >> Can you summarize the article?
+[08:50] >> Micron stock was trading at $878.84 down about 5.6% that day.
+[08:57] >> So there's a possibility that the stock goes up because of this buyback.
+[09:01] >> You're right. That's a real possibility. A buyback can lift a stock by shrinking the share count, boosting earnings per share.
+[09:07] >> It's cool because like I didn't have to explain what I was reading or copy paste or anything like that.
+[09:12] It already had the context when I asked it as long as on screen intelligence is enabled and Alexa is engaged.
+[09:19] And from there, you can keep talking to Alexa without repeating [music] the wake word.
+[09:24] And it's cool. It's not confusing at all because an on screen indicator will let you know that Alexa is kind of with you and she's taking a look at what's going
+[09:33] on on your screen. This is what Amazon means when they say that they're trying to make this tablet more personal.
+[09:41] Listen, I know we've been doing lots of [music] workflows that primarily target working, but at the end of the day when you think about it, well, this is a tablet.
+[09:49] Sometimes you just want to like take up the keyboard, throw on a show and enjoy that 12 inch display.
+[09:54] That's like [music] absolutely normal. You can also jump into a game on Amazon Luna and with quad speakers and that 120 Hz screen, it's
+[10:03] just a really nice way to chill on a sofa. >> Battery life,
+[10:16] I feel like it's super hard to judge with an overview. This does have a 9,000 milliamp hour battery [music] rated up to 16 hours
+[10:25] of video playback. So far with more or less the workflow I have, you know, work and some video consumption, I get about 12-ish hours
+[10:34] of battery life. This is how I personally use my tablets and devices, but obviously usage will differ from person to person, [music] but at least I guess it
+[10:42] gives you more or less a baseline of what you can expect, right?
+[10:47] I just want to say there's also Alexa Tablet 8 and the Alexa Tablet 11 and while this is obviously the 12 Pro, they start at 229, 329,
+[10:57] 499, and obviously 549.99 for the 12 Pro matte version.
+[11:03] That's really what Amazon is going for here, a tablet built for practically everything.
+[11:10] And so I would say it's kind of the one thing I keep reaching for around the house and the studio now that I have it.
+[11:18] I can get work done with a keyboard and pen, read, watch something, or ask Alexa Plus for help whether I'm on the go or just using it around the house,
+[11:26] you know. This time you've got the whole Google Play Store and if you're already into Kindle, Prime Video, Audible, and Alexa [music] Plus, this
+[11:34] thing kind of feels like it was just built around you.
+[11:38] So is this the everything tablet? For me, it's pretty close, although it doesn't [music] replace my phone, but you guys know me.
+[11:44] I like to tinker with tech a lot, especially, you know, the networking projects I have going on and the server-sided stuff, which I feel like this is able to control very
+[11:53] well. Link is down below if you want to give it a try. Let me know what you guys think and I'll see you in the next one.

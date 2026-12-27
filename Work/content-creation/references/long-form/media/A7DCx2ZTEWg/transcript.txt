@@ -1,0 +1,158 @@
+[00:00] Lydia Hallie from Anthropic's Claude code team says the way you've been using Claude code is wrong and it's actually holding it back, and the fix is a simple change, but
+[00:08] it's the opposite of what most people are doing right now. So Anthropic put out a guide that goes through every part of it, and they shared the exact prompts for each part.
+[00:16] They also give five questions that tell you if your setup is ready. If you're new here, we're AutoMeta, and this is our channel, AI Labs.
+[00:24] We work with AI agents on both our own products and on our clients as well, and this channel is where we share what actually holds up.
+[00:30] And in this video, we're going to go through each part of it, the prompt behind it, and how to set it up so your agent gives you the work just the way you want.
+[00:38] And one thing before we begin, even though we show everything in Claude code, the same ideas work with other agents too.
+[00:44] So before we get to what they say, why would Anthropic want you to change your way of using agents that's been doing just fine all this time?
+[00:51] When you worked with older models, you had to keep telling the agent what to do because they weren't good enough to handle big tasks.
+[00:58] That was the right way back then because models couldn't figure out each step on their own, so they needed you to guide them.
+[01:04] But that's not the case anymore. Models are now much better at handling longer tasks, and they don't need you to walk them through every step.
+[01:11] That's why Anthropic says the best way to work with them has moved from your prompt to your setup.
+[01:15] The idea is that every job you stop doing yourself has to be done by something else.
+[01:20] That's either the model, which leads the work based on what you mean, the agent, which decides which steps are allowed and which aren't, or the computer it runs on.
+[01:28] So you need to change the way you work with agents because you're holding back a model that could do so much more.
+[01:33] But there are still steps you need to take to make sure it does what you want, and the first one you need to take is deciding the finish line.
+[01:39] It comes first because of the biggest problem with agents, which is that they hand you work they think is finished, but it isn't actually.
+[01:45] So why does that keep happening? It's because the agent has no idea what you mean by done, so it decides on its own when it's finished.
+[01:52] Lydia tested a task by giving it to an agent three times, and each time it came back with a different result, and the agent thought all of were right.
+[02:00] That's why Boris Cherny, who made Claude code, says the most important thing is giving the model a way to check its own work.
+[02:06] He says that makes the result two to three times better, but done has to be something the model can check, and it has to be set before the work starts.
+[02:13] The easiest place to set it is your prompt. Lydia says to tell the model what done looks like and ask it for proof since you weren't watching it work the whole time.
+[02:22] But a model can skip a line in a prompt, so done needs to be written down somewhere it stays.
+[02:27] Lydia shares a prompt for exactly that, and you can use it on your own project too.
+[02:31] It starts by having the agent write tests before it changes anything.
+[02:35] Writing them first means the agent decides what done means at the start, and it can't change that later.
+[02:40] Then it tells the agent to look for things that could look fine but still be wrong.
+[02:44] That points the tests at real mistakes. It also asks for tests that use the app the way a person would, because that's where you see the problems people would run into.
+[02:53] Next, it tells the model every test will be checked and asks it to keep the list short.
+[02:57] Knowing its work will be checked makes it more careful, and a short list keeps the tests on track.
+[03:03] The key line asks it to show which tests failed today and why, and then stop.
+[03:07] A test that already passes isn't testing anything, and the stop means the model builds nothing until you've gone through them.
+[03:13] So before anything gets built, you've said yes to a short list of checks that spell out what done means.
+[03:18] But agents have a habit that can turn into a bigger problem. Your agent can change any file in your project, so Lydia says that it can also change the tests to
+[03:26] make its own work easier. Once you're happy with the tests, you need to lock them so the agent can't do that.
+[03:32] Lydia's fix is to commit the tests to Git first, which saves that exact copy of them.
+[03:36] You can also ask your agent to add an edit rule that stops it from changing your tests folder.
+[03:41] So now the agent knows exactly what done means, and it can't change that just to make its own work easier.
+[03:47] But before we move to the next step, it would be great if you subscribe to the channel and hit the hype button.
+[03:53] This small gesture of support goes a long way for us. The tests are locked, but they only check what they were written to check.
+[03:59] Passing the tests doesn't mean something works the way you wanted. The only way to know is to open the app and try it the way a real person would.
+[04:06] And the agent can do that too. Claude Code's verify command does this with no setup.
+[04:11] After a change, it starts the app and goes through what changed, but you'd have to remember to run it every time.
+[04:16] So Lydia shares a prompt that makes the check stay. The prompt has the agent write a Claude code skill that saves the steps for using your project like a person would,
+[04:25] from starting it up to adding test data. For every change, the agent tries the part that changed and something that should fail and then shows you what happened.
+[04:32] It also tries those steps in a fresh copy first and fixes any that don't work.
+[04:37] Once that skill is saved, your agent reminds the model to run it before every commit, so it comes back with proof instead of just saying it's done.
+[04:44] But that's only a reminder and the model still decides for itself when it's finished.
+[04:48] Telling it not to stop doesn't fix that because Lydia says a prompt doesn't make sure a model will follow it.
+[04:54] Lydia points to Claude Code's goal command instead. You just need to type it with what finished looks like.
+[04:59] After every turn, a second model checks whether that's true or not, so the agent keeps going until it really is.
+[05:05] But for checks that make sure the agent doesn't slack off, you need something even stricter.
+[05:10] The goal command still isn't enough because a model can get it wrong.
+[05:14] To make sure the agent doesn't stop early, Claude Code has hooks.
+[05:17] They run by themselves at set moments, so the agent doesn't have to remember to check anything.
+[05:22] The one you need here is a stop hook. It runs your checks every time the agent tries to finish and sends it back with whatever failed.
+[05:29] But a check that can never pass would keep the agent trying again and again, and that's why Lydia's hook gives up after three tries.
+[05:36] So your checks decide when the agent is done and it can't go around in circles forever.
+[05:40] To set it up, Lydia's short prompt puts all your checks into one command for the hook to run.
+[05:45] Her tip is to break one test on purpose and watch the hook send the agent back.
+[05:49] Even with all that, your checks only catch what you wrote them for, and the agent that did the work thinks it got it right.
+[05:55] So a fresh chat should look over every change and other agents should double check each bug it finds.
+[06:01] You can set up your own checking agents the same way with Lydia's prompt.
+[06:04] It hands the changes to a subagent that hasn't seen the work, and a second subagent checks what the first one finds.
+[06:10] Then the main agent fixes the real problems since it knows the work best.
+[06:14] The key line says one round is enough because one of her team's changes went through more than 50 rounds of tiny style fixes overnight.
+[06:21] So this way, an agent can't call a job done until it really is.
+[06:25] Now, bad [snorts] work can't get through anymore, but some mistakes do their damage the moment they happen.
+[06:30] Most aren't like that since you can undo them by asking the agent or with the rewind command, but some can't be undone at all, like deleting your data or leaking a
+[06:38] password. You could warn the agent in your prompt not to make changes like these until you've said yes, but that warning can get lost in a long chat.
+[06:45] So for the rules that cost a lot, Lydia's test is whether you can undo something if the agent gets it wrong once.
+[06:51] If you can't, it needs a hard block and not just an instruction. That's because an instruction can still be ignored or forgotten, and a block is the only way
+[06:59] to be sure the agent never does it. Lydia shares a prompt for that.
+[07:03] It asks the model to list everything in your project that can't be undone.
+[07:07] Then it asks for a block for each one. Its key line asks which other ways of doing that same thing the block wouldn't catch because a block only matches the
+[07:15] exact words. It also tells the model not to run any of them and to only give you the list.
+[07:20] So you get everything that can't be undone, a block for each one and the gaps without the agent changing anything.
+[07:26] Then you can set up the blocks it gives you. But before we move forward, let's have a word from our sponsor, Unstoppable Code.
+[07:32] Most AI coding tools ask you to trust a black box with your whole codebase.
+[07:36] You can't see what's actually running your agents and you can't change it if you don't like how it works.
+[07:41] Unstoppable Code has now open sourced the entire app under the MIT license.
+[07:46] The full repo is GitHub synced every night with automatic releases, so you can read it, fork it, and run it yourself.
+[07:53] Go and give it a star while you're there. Then we opened the desktop app on our Mac and gave it two tasks on the same project, one for Claude and one for Codex.
+[08:01] Each task got its own git work tree so they couldn't collide and we didn't have to re-explain our codebase to each one.
+[08:08] Before anything ran, it showed us the plan, and nothing landed until we approved it.
+[08:12] It's free to use with no card needed, so trying it costs you 5 minutes.
+[08:17] Download the desktop app or grab the repo. Both links are in the description.
+[08:21] [snorts] Now, before you leave the agent running on its own, Anthropic gives a list of five questions to ask first.
+[08:27] The first one is whether the agent knows what done looks like. The second is whether it can check its own work.
+[08:32] The third is what the agent is allowed to use. Because nobody's watching, it can reach anything you didn't block off.
+[08:38] That includes anything private that could do damage in the wrong hands.
+[08:41] Your app's keys are one example because, as Lydia puts it, an agent can use them for anything they allow.
+[08:47] The fourth is what stops the agent, since a run that gets stuck can keep going until it's used up your plan.
+[08:52] And the last is who says yes to the result, because something has to stand between the agent's work and your live app.
+[08:58] If you can answer all five, you can leave it running. The first four are already covered by your tests, your checks, your blocks, and the three try limit.
+[09:06] That leaves who says yes, and that's you. Lydia's advice from there is to give the agent bigger jobs and let it run.
+[09:12] But when you hand the agent a bigger job and walk away, you won't be there to answer anything it gets stuck on.
+[09:18] So Lydia shares a prompt for exactly this. The prompt starts with what needs to happen, why, and what it shouldn't touch, because knowing why helps the
+[09:26] model make good choices. Then it says the model is done when every check passes, not when it thinks so.
+[09:31] Its key line tells it to solve the real problem and not just the cases the tests cover.
+[09:36] Since you won't be around, the agent can make the small choices itself so it doesn't sit there waiting.
+[09:41] It also commits to Git as it goes, so every commit is a point you can go back to.
+[09:46] And if it gets stuck, it tells you what's stopping it instead of trying to get around it.
+[09:50] So when you come back, it's written you a report that explains everything since you weren't there to see it.
+[09:55] It shows how the agent tested the work and what it chose, along with what could go wrong and how to undo it.
+[10:00] The prompt's last line leaves the merge to you. That's where the work goes into your main project, and it's the one step you can't take back.
+[10:07] That works for one job, but some jobs are too big for chat.
+[10:10] For those, Lydia's team has a main chat split up the work and start a new agent for each part, so you talk to one chat instead of eight.
+[10:18] Lydia suggests a model that's good at judging, like fable for the lead, and one that's good at doing the work, like opus for the other agents.
+[10:25] But every agent works in the same project folder, so the lead has to be told how to split the work or two agents end up changing the same thing.
+[10:32] Lydia shares two prompts that do this. The first one is a single line with the goal and the reason for it, what done means as a check, and what's off limits.
+[10:40] The lead is told to remember that line for later. The second prompt makes a plan first and gives each task its reason and its own check.
+[10:48] The lead says how it would split the work and waits for you to say go.
+[10:52] Then it runs three tasks at a time at most, and never two that change the same files.
+[10:56] Its key line says if an agent comes back without the result of its check, the lead sends it back.
+[11:02] So now even a job that's too big for one chat can run without you.
+[11:05] With that [snorts] much happening without you, the instructions your agent reads are worth a second look.
+[11:10] They live in your agent's instructions file, like Claude. md in Claude code, and it reads that file every time it starts.
+[11:18] Anthropic says the instructions in it are now holding the model back.
+[11:21] Lydia shows how instructions hold a model back with a rule in capitals telling it to always use one helper for logging people in.
+[11:29] Today's models take that so seriously that they use the helper everywhere, even where it isn't needed.
+[11:34] That's why rules in capitals should become normal sentences. Notes about your folders can go too, since the agent looks through your project anyway.
+[11:42] Steps you repeat fit better in a skill, and fixes for older models aren't needed.
+[11:47] One line worth adding asks the agent to tell you whenever something surprises it, and that shows you where your project confuses it.
+[11:54] Everything else should be what the agent can't find out for itself with a reason for each rule.
+[11:59] You don't have to find the lines to cut yourself. Claude code's doctor prompt audit command finds the ones to cut, and it doesn't change anything until you say so.
+[12:06] It's worth running again on every new model, but some rules really can never be broken.
+[12:11] And Lydia says a never or an in your instructions file is still up to the model.
+[12:15] So she shares a prompt that turns those rules into real blocks. The prompt finds every never, always, must, and don't.
+[12:22] Then it sorts each rule into a block, a hook, or an instruction where the model has to use its own thinking.
+[12:28] It also points out rules that only matter for one skill since a block works everywhere, and its key line keeps one plain sentence about each rule in your instructions
+[12:37] file, too. So your hard rules become real blocks or stay instructions, and the ones that can't be broken no longer depend on the agent remembering them.
+[12:45] Now the [snorts] agent should be able to keep going on its own, but it still stops and waits for you to say yes.
+[12:50] And that comes down to how auto mode works. Auto mode is on from the start now, and it lets the agent keep working while a second model checks anything risky.
+[12:58] Lydia says it's way better than people at catching dangerous actions, even though it doesn't catch every single one.
+[13:04] But at the start, auto mode only trusts the project folder you're in.
+[13:07] If it blocks something three times in a row, it asks you instead, and you're back to saying yes to every step by hand.
+[13:14] So auto mode keeps pulling you back in because it doesn't know what you trust, and you have to tell it.
+[13:19] You can tell it in plain English with four lists, like in Lydia's example.
+[13:22] The first is what you trust, like her company's account on GitHub. The second is what's fine to do, like putting the app on a test site that resets every night.
+[13:31] The third is what to block unless you ask, like putting the app on the live site.
+[13:34] And the last is what to block even if you ask, like sending your project to outside checking services.
+[13:40] You don't have to write these lists by hand because the auto mode setup command writes a first version from your project.
+[13:45] You just need to read it before you say yes since the lists count for every project on your computer.
+[13:51] So auto mode now lets through what you have and blocks what you wouldn't.
+[13:54] If it still blocks something that's fine, you can let the agent try it again from the permissions command.
+[13:59] But there's one more way things get past auto mode without being checked.
+[14:03] Every time you clicked yes and don't ask again, Claude Code saved a rule that lets that action skip auto mode's check.
+[14:09] You can clear the ones you don't need in the permissions command, too. Once those are gone, everything risky gets checked again, and auto mode only lets through what's safe or
+[14:18] what you've told it you trust. That's a lot of setup, but Lydia's last prompt does it all for you.
+[14:22] It checks what you already have, then asks you one question at a time with its best guess.
+[14:27] After that, it fixes the riskiest gaps first and tells you what each change keeps you safe from.
+[14:32] One line says, a small setup you understand is better than a complete one.
+[14:36] And you can add a line telling it to set everything up for your own computer.
+[14:40] Her closing advice is to watch where your agent still gets stuck or needs you because that's the next thing to hand over to it.
+[14:47] Now, if you want the skills and other workflows that we build and show you in our videos, you can get them in AI Labs Pro, which is our community.
+[14:54] So if you've found value in what we do and want to support the channel, this is the best way to do it.
+[14:59] The link's in the description. That brings us to the end of this video. If you'd like to support the channel and help us keep making videos like this, you can do so by using the
+[15:07] super thanks button below. As always, thank you for watching and I'll see you in the next one.

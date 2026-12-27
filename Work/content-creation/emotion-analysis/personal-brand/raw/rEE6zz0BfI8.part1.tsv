@@ -1,0 +1,269 @@
+1	00:00	I saw Kylie Jenner become a billionaire when she was 20.	Start:-	Hook:story drop-in	named person or brand; specific number	matter-of-fact	curious	3	Kylie Jenner become a billionaire	-
+2	00:03	[>>] Kylie Jenner has become the youngest self-made billionaire of all time.	Agree:confirm	Proof:authority or quote	superlative; named person or brand	matter-of-fact	impressed	2	youngest self-made billionaire of all time	Speaker change: likely a news clip anchor
+3	00:12	[>>] She is way richer than I am.	Continue:add	Claim:assertion	-	amused	amused	2	way richer than I am	Speaker change back to the creator (Albert Olgaard)
+4	00:12	And so it means that she's doing something different than I am.	Continue:explain	Claim:assertion	-	matter-of-fact	curious	1	doing something different than I am	-
+5	00:15	And she had a personal brand.	Answer:closes a question	Payoff:reveal	delayed reveal	confident	informed	2	she had a personal brand	-
+6	00:17	[>>] We don't even live in social media anymore.	Pivot:new topic	Hook:contrarian	pattern break	confident	surprised	3	don't even live in social media anymore	Speaker change: likely a clip of another speaker (possibly Gary Vaynerchuk)
+7	00:20	We now live in interest media.	Continue:explain	Contrast:reframe	-	confident	curious	2	We now live in interest media	Likely the same clip speaker as line 6
+8	00:22	5 years ago, you got content from people you followed.	Continue:explain	Contrast:old way vs new way	specific number	matter-of-fact	informed	1	5 years ago ... people you followed	Likely the same clip speaker
+9a	00:24	Even if you didn't give a what your cousin was doing today,	Continue:add	Contrast:old way vs new way	direct you	amused	amused	1	what your cousin was doing today	Likely the same clip speaker; caption cut mid-sentence
+9b	00:24	I started a Tik Tok account.	Pivot:new topic	Hook:story drop-in	-	matter-of-fact	curious	2	I started a Tik Tok account	Speaker unclear, likely a different clip spliced in
+10	00:28	The first post of that account with zero followers got 8.2 million organic views.	Continue:add	Proof:number	specific number	awed	impressed	3	zero followers got 8.2 million organic views	Likely a clip speaker
+11	00:33	You better understand that every one of you now live in an AI world.	Pivot:zoom out	Claim:assertion	direct you	urgent	called out	2	every one of you now live in an AI world	Likely a clip speaker (style suggests Gary Vaynerchuk)
+12	00:37	This is only going to compound dramatically.	Escalate:raise stakes	Claim:prediction	-	urgent	anxious or FOMO	2	only going to compound dramatically	Likely a clip speaker
+13	00:40	Your third Tik Tok can fundamentally change the course of your career.	Continue:example-of	Stakes:gain	direct you	confident	hopeful	2	third Tik Tok can fundamentally change	Likely a clip speaker
+14	00:45	This, my friends, is about adaptability.	Judge:verdict	Payoff:lesson	-	sincere	motivated	2	This, my friends, is about adaptability	Likely a clip speaker
+15	00:47	This is being prepared for the moment.	Continue:add	Payoff:lesson	rule of three or repetition	sincere	motivated	1	being prepared for the moment	Likely a clip speaker
+16	00:52	There's one thing that's proven to not be replaced by AI on social media.	Pivot:new topic	Hook:curiosity gap	open loop	confident	curious	2	one thing that's proven to not be replaced	Likely back to the creator
+17	00:56	People like to listen to people.	Answer:closes a question	Payoff:reveal	short punch line after a long one	confident	validated	2	People like to listen to people	-
+18	00:56	No one wants to hear experiences from a robot.	Continue:add	Claim:assertion	-	confident	validated	1	No one wants to hear experiences from a robot	-
+19	01:02	And that's why knowing how to get attention on social media is, in my opinion, the greatest asset that you can have in 2026.	Continue:explain	Claim:assertion	superlative	confident	motivated	2	the greatest asset that you can have in 2026	-
+20	01:08	And in this course, I'm teaching you every single thing that I know about it.	Continue:add	Re-hook:outcome promise	superlative	confident	hopeful	2	teaching you every single thing that I know	-
+21	01:12	This right here is my Instagram.	Pivot:new topic	Setup:credential	named person or brand	matter-of-fact	informed	1	This right here is my Instagram	-
+22	01:14	And at the time of recording, we have 317,000 followers.	Continue:add	Proof:number	specific number	confident	impressed	2	317,000 followers	-
+23	01:18	And this, you probably know, this is my YouTube.	Continue:add	Setup:credential	named person or brand	matter-of-fact	informed	1	this is my YouTube	-
+24	01:20	And at the time of recording this, we have 75,000 subscribers.	Continue:add	Proof:number	specific number	confident	impressed	2	75,000 subscribers	-
+25	01:23	Come with a guess.	Continue:add	Setup:rhetorical question	participation	amused	curious	1	Come with a guess	-
+26	01:26	How long do you think it took me to grow this audience?	Continue:explain	Setup:rhetorical question	participation; unanswered question	amused	curious	2	How long do you think it took me	-
+27	01:28	I'm not sure what you guessed,	Continue:add	Aside:self-talk or meta	-	amused	curious	1	I'm not sure what you guessed	-
+28	01:30	but it took me only a little over 1 year.	Answer:answers own question	Payoff:reveal	delayed reveal; specific number	confident	surprised	3	only a little over 1 year	-
+29	01:31	But what happens when all of that is stripped from you?	Reverse:twist	Setup:rhetorical question	open loop	sincere	curious	3	all of that is stripped from you	-
+30	01:36	I can tell you because 3 months ago, Meta decided to completely remove my Instagram from the face of the earth.	Answer:answers own question	Problem:pain	named person or brand; specific number	vulnerable	surprised	3	Meta decided to completely remove my Instagram	-
+31	01:41	They gave me no reason.	Continue:add	Problem:pain	-	frustrated	moved	2	They gave me no reason	-
+32a	01:41	I still to this day don't know why.	Continue:add	Problem:pain	-	frustrated	moved	1	still to this day don't know why	-
+32b	01:41	and all the work that I had done over the past year was erased overnight.	Escalate:raise stakes	Problem:pain	-	vulnerable	anxious or FOMO	2	erased overnight	-
+33	01:48	It took some time.	Continue:add	Connect:personal backstory	-	vulnerable	moved	1	It took some time	-
+34	01:50	However, I realized that this was a chance to prove something to myself.	Reverse:twist	Connect:personal backstory	-	defiant	hopeful	2	a chance to prove something to myself	-
+35	01:52	I could prove that I could do it again.	Continue:explain	Connect:personal backstory	-	defiant	motivated	2	I could do it again	-
+36	01:56	So, I started a new Instagram.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	I started a new Instagram	-
+37	01:56	I posted over 150 times and got hundreds of thousands of views and gained over 4,000 followers from a completely dead account.	Continue:add	Proof:number	specific number	confident	impressed	2	over 4,000 followers from a completely dead account	-
+38	02:05	And luckily enough, I also got in contact with Meta and the account was reinstated.	Continue:add	Connect:personal backstory	named person or brand	matter-of-fact	relieved	1	the account was reinstated	-
+39	02:10	But it's safe to say that I know a thing or two about social media.	Judge:verdict	Setup:credential	-	confident	impressed	1	I know a thing or two about social media	-
+40	02:14	And the only reason to why I could grow a completely cold new account to over 4,000 followers and post 150 times in a month, by the way, that's five times a day, is because I could use AI.	Continue:explain	Payoff:reveal	specific number	confident	wanting	2	is because I could use AI	-
+41	02:25	And in this course, I'm showing you absolutely everything about how I did it.	Continue:add	Re-hook:outcome promise	-	confident	wanting	2	showing you absolutely everything	-
+42	02:28	No gatekeeping.	Continue:add	Re-hook:outcome promise	short punch line after a long one	confident	wanting	2	No gatekeeping	-
+43	02:28	So, who's this course for?	Pivot:new topic	Setup:rhetorical question	-	matter-of-fact	curious	1	who's this course for?	-
+44	02:31	Well, you're one of two people.	Answer:answers own question	Setup:context	list counter; direct you	matter-of-fact	curious	1	you're one of two people	-
+45	02:33	One, you don't want to grow your audience yourself,	Continue:add	Re-hook:mid-video call-out	list counter; direct you	matter-of-fact	called out	1	you don't want to grow your audience yourself	-
+46	02:34	but you want to offer services to content creators.	Continue:add	Re-hook:mid-video call-out	direct you	matter-of-fact	called out	1	offer services to content creators	-
+47a	02:36	If you want to do that, then this will be massively valuable for you.	Continue:explain	Stakes:gain	direct you	confident	hopeful	2	massively valuable for you	-
+47b	02:36	or two, you want to build your own online presence for either yourself or your product, then this course will also be probably the most valuable thing that you've ever watched.	Continue:add	Re-hook:mid-video call-out	list counter; superlative	confident	called out	2	the most valuable thing that you've ever watched	-
+48	02:48	If you think that this will be easy and a get-richqu thing, then you might as well click off this video.	Disagree:myth-bust	Re-hook:mid-video call-out	direct you; pattern break	defiant	called out	3	might as well click off this video	-
+49	02:52	This video isn't for you.	Continue:add	Re-hook:mid-video call-out	short punch line after a long one	defiant	called out	2	This video isn't for you	-
+50	02:53	However, if you're willing to put in the work, then you're going to look back at this and you're going to realize that watching this video was the best decision that you have ever made.	Reverse:twist	Stakes:gain	superlative; direct you	confident	motivated	3	the best decision that you have ever made	-
+51	03:00	Let's not waste any more time.	Pivot:back to main topic	Aside:self-talk or meta	-	urgent	motivated	1	Let's not waste any more time	-
+52	03:02	Let's get into it.	Continue:add	Aside:self-talk or meta	signature phrase or ritual	excited	motivated	1	Let's get into it	-
+53	03:02	Most people get this one thing wrong.	Pivot:new topic	Problem:mistake	open loop	confident	curious	2	Most people get this one thing wrong	-
+54	03:03	They're focusing all their attention on the wrong thing.	Continue:explain	Problem:mistake	-	confident	called out	2	focusing all their attention on the wrong thing	-
+55	03:07	And it's honestly pretty simple when you think about it.	Continue:add	Claim:assertion	-	calm teacher	curious	1	honestly pretty simple	-
+56	03:09	Take a look at this graph right here.	Pivot:zoom in	Setup:context	direct you	calm teacher	informed	1	Take a look at this graph	-
+57	03:10	On the x-axis, we have time.	Continue:add	Setup:context	-	calm teacher	informed	1	On the x-axis, we have time	-
+58	03:13	On the y-axis, we have money that it takes in order to start a company.	Continue:add	Setup:context	-	calm teacher	informed	1	money that it takes in order to start a company	-
+59	03:18	So, we can call this the barrier to entry when it comes to a business.	Continue:explain	Setup:definition	-	calm teacher	informed	1	the barrier to entry	-
+60	03:19	And the best example for this is software.	Continue:example-of	Setup:context	-	matter-of-fact	informed	1	the best example for this is software	-
+61	03:24	In order to start a software company like 15 to 20 years ago, you need to hire a very, very expensive developer.	Continue:explain	Problem:status quo	specific number	matter-of-fact	informed	1	hire a very, very expensive developer	-
+62	03:30	Some of them going for multiple hundreds of thousands of dollars in yearly payroll.	Escalate:bigger number	Problem:obstacle	specific number	matter-of-fact	informed	2	multiple hundreds of thousands of dollars	-
+63	03:34	The barrier to entry was extremely high.	Judge:verdict	Problem:obstacle	-	matter-of-fact	informed	1	barrier to entry was extremely high	-
+64	03:36	It was almost impossible if you were not technical to start a software company.	Escalate:sharper claim	Problem:obstacle	-	matter-of-fact	informed	2	almost impossible	-
+65	03:40	And what happened?	Continue:add	Setup:rhetorical question	open loop	matter-of-fact	curious	1	And what happened?	-
+66	03:41	Well, all of a sudden, Chat GBT was released and this barrier to entry absolutely crashed.	Answer:answers own question	Contrast:before/after	named person or brand	excited	surprised	2	barrier to entry absolutely crashed	-
+67	03:46	In the start, AI wasn't very good.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	AI wasn't very good	-
+68	03:48	So, it's still very hard to start a software business.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	still very hard to start a software business	-
+69	03:50	But as the AI models improved, the barrier to entry is dropping like crazy.	Reverse:twist	Contrast:before/after	-	excited	informed	2	dropping like crazy	-
+70	03:54	And we are at a point right now in time where anyone can start a software company.	Escalate:sharper claim	Claim:assertion	-	confident	hopeful	2	anyone can start a software company	-
+71	04:03	Now, literally, all it takes is a $20 a month subscription.	Continue:add	Proof:number	specific number	confident	surprised	2	$20 a month subscription	-
+72	04:05	Why am I telling you this?	Pivot:zoom out	Setup:rhetorical question	-	matter-of-fact	curious	1	Why am I telling you this?	-
+73	04:07	Well, think about it.	Continue:add	Aside:self-talk or meta	direct you	calm teacher	curious	1	think about it	-
+74	04:07	This is not only in software.	Answer:answers own question	Claim:generalization	-	confident	informed	2	not only in software	-
+75	04:09	It's actually in any industry, any business that you think about starting.	Escalate:sharper claim	Claim:generalization	-	confident	informed	2	any industry, any business	-
+76	04:14	When you don't know the answer to something, when you get stuck in business, where you would usually have to hire consultants that were worth hundreds of thousands of dollars, you can now just ask AI.	Continue:example-of	Contrast:old way vs new way	specific number; direct you	confident	hopeful	2	you can now just ask AI	-
+77	04:22	And don't get me wrong, it differs for what industry we are talking about.	Agree:concede	Claim:assertion	-	calm teacher	informed	1	don't get me wrong, it differs	-
+78	04:26	Some businesses are still very, very hard to start, specifically physical businesses, because we don't have good enough robots that can go around the world yet.	Continue:example-of	Problem:obstacle	-	matter-of-fact	informed	1	specifically physical businesses	-
+79	04:34	However, what's true for all of them is that the barrier to entry is dropping.	Callback:returns to an earlier point	Claim:generalization	-	confident	informed	2	the barrier to entry is dropping	-
+80	04:38	If it becomes easier and easier to create a product for a business now, anyone can find out, okay, how do I do a supplement brand?	Continue:explain	Claim:hypothetical	-	matter-of-fact	informed	1	how do I do a supplement brand?	-
+81	04:45	If the barrier to entry drops, then everyone is going to be creating a product because all of a sudden they can do that.	Continue:explain	Claim:prediction	-	confident	informed	1	everyone is going to be creating a product	-
+82	04:50	And the market, no matter what industry you're in, is going to be flooded with products, new businesses popping up left and right.	Escalate:raise stakes	Claim:prediction	-	confident	anxious or FOMO	2	flooded with products	-
+83	04:57	So, what will actually matter in the future?	Continue:add	Setup:rhetorical question	open loop	matter-of-fact	curious	2	what will actually matter in the future?	-
+84	04:59	Well, if you have a bunch of products that are flooded to the market, the product won't matter to the same degree, what will really matter is the distribution to that product, which basically means, can you get attention to the product you're selling?	Answer:answers own question	Contrast:reframe	-	confident	validated	3	what will really matter is the distribution	-
+85	05:09	And guess what?	Continue:add	Re-hook:tease ahead	open loop	excited	curious	1	And guess what?	-
+86	05:11	A lot of the things that you're going to be learning in this course are things like human psychology.	Continue:add	Re-hook:outcome promise	-	confident	curious	1	things like human psychology	-
+87	05:14	It's things like attention spans, and it's things like brand associations.	Continue:add	Re-hook:outcome promise	rule of three or repetition	confident	curious	1	attention spans ... brand associations	-
+88	05:18	Because, and you're going to learn way more about this later in this course, what all the algorithms want from you on social media platforms as a creator is to get their users to stay on the platform.	Continue:explain	Claim:assertion	tease of what's coming	confident	informed	2	get their users to stay on the platform	-
+89	05:29	And guess what?	Continue:add	Aside:self-talk or meta	rule of three or repetition	excited	curious	1	And guess what?	-
+90	05:31	These things that determine this will be there with AI or not.	Continue:explain	Claim:prediction	-	confident	relieved	2	will be there with AI or not	-
+91	05:33	Because of distribution, I built my software company, built my agent to over $700,000 in revenue the last year.	Pivot:zoom in	Proof:personal story	specific number	confident	impressed	2	over $700,000 in revenue	-
+92	05:40	And all my businesses in total are doing way over seven figures a year.	Escalate:bigger number	Proof:number	specific number	confident	impressed	2	way over seven figures a year	-
+93a	05:43	And guess what fuels all of that?	Continue:add	Setup:rhetorical question	open loop	excited	curious	1	guess what fuels all of that?	-
+93b	05:43	distribution, content, knowing the social media platforms.	Answer:answers own question	Payoff:conclusion	rule of three or repetition	confident	validated	2	distribution, content, knowing the social media platforms	-
+94	05:50	In this course, I'm gatekeeping absolutely nothing.	Callback:repeats a phrase	Re-hook:outcome promise	-	confident	wanting	2	gatekeeping absolutely nothing	-
+95	05:51	I'm showing you all of the tips and tricks I've used on Instagram to grow to over 300,000 followers.	Continue:add	Re-hook:outcome promise	specific number; named person or brand	confident	wanting	2	grow to over 300,000 followers	-
+96	05:57	And I'm showing you the tips and tricks for YouTube that I use to triple my subscribers in the last 3 months.	Continue:add	Re-hook:outcome promise	specific number	confident	wanting	2	triple my subscribers in the last 3 months	-
+97	06:02	On top of that, I'm even going to give you the claw skills that I use to keep up an insane amount of volume on all platforms.	Escalate:sharper claim	Re-hook:best part coming	topper; named person or brand	excited	wanting	3	even going to give you the claw skills	"claw skills" is likely a caption error for Claude skills
+98	06:08	I post four times a day on Instagram, and I also keep up a pretty good cadence on YouTube.	Continue:add	Proof:number	specific number	confident	impressed	2	four times a day on Instagram	-
+99	06:12	And I'll show you the secret for how I can do that while running my businesses on the side.	Continue:add	Re-hook:tease ahead	open loop	confident	wanting	2	the secret for how I can do that	-
+100	06:17	And I'm even going to show you how I take my YouTube videos and my Instagram reels and I repurpose those on Twitter and LinkedIn and threads to get even more impressions and build an even bigger audience.	Continue:add	Re-hook:outcome promise	named person or brand; topper	excited	wanting	2	repurpose those on Twitter and LinkedIn and threads	-
+101	06:27	This is the complete course.	Judge:verdict	Payoff:conclusion	-	confident	motivated	2	This is the complete course	-
+102	06:30	Let's get into the good stuff.	Continue:add	Aside:self-talk or meta	signature phrase or ritual	excited	motivated	1	Let's get into the good stuff	-
+103	06:31	And if you can do me a favor, then when you have watched a bit of this video, go down, leave a comment, and tell other people if this course is worth watching.	Pivot:to CTA	CTA:comment	direct you	sincere	motivated	1	leave a comment	-
+104	06:39	I read absolutely every comment.	Continue:add	Connect:care or values	-	sincere	validated	1	I read absolutely every comment	-
+105	06:39	So, if you have any feedback or any questions, make sure to drop them in the comments as well.	Continue:add	CTA:comment	direct you	sincere	motivated	1	drop them in the comments	-
+106	06:43	And while you're at it, you probably won't sit through this in one sitting.	Continue:add	Viewer voice:empathy	direct you	empathetic	validated	1	you probably won't sit through this	-
+107	06:46	So, make sure to subscribe and save the video so you can find it again and continue watching.	Continue:add	CTA:save	direct you	sincere	motivated	1	subscribe and save the video	Two CTAs: subscribe and save; tagged the last (save)
+108	06:50	It's time.	Pivot:back to main topic	Aside:self-talk or meta	short punch line after a long one	excited	motivated	1	It's time	-
+109	06:50	Let's get into the real source.	Continue:add	Aside:self-talk or meta	signature phrase or ritual	excited	curious	1	Let's get into the real source	"source" likely a caption error for "sauce"
+110	06:51	You can do everything right and you can get results and you can get followers,	Pivot:new topic	Setup:context	direct you	matter-of-fact	hopeful	1	you can do everything right	-
+111	06:55	but if you get them on the wrong platform, then it doesn't matter at the end.	Reverse:twist	Problem:mistake	direct you	confident	anxious or FOMO	2	on the wrong platform	-
+112	06:59	You have wasted all that work.	Escalate:raise stakes	Stakes:cost of not acting	short punch line after a long one	urgent	anxious or FOMO	2	wasted all that work	-
+113	07:00	Let's talk about what platform you should actually start on.	Pivot:new topic	Setup:context	-	matter-of-fact	curious	1	what platform you should actually start on	-
+114	07:04	We are going to split them up in three categories.	Continue:add	Teach:framework name	specific number	calm teacher	informed	1	split them up in three categories	-
+115	07:06	I'm going to have one I call long form.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	one I call long form	-
+116	07:08	Then I'm going to have one that I call short form and the last one I call textbased.	Continue:add	Teach:framework name	rule of three or repetition	calm teacher	informed	1	short form and the last one I call textbased	-
+117	07:12	And don't worry, I'll explain exactly what I mean in just a second.	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	relieved	1	I'll explain exactly what I mean	-
+118	07:16	The long form platforms are of course things like YouTube, right?	Answer:delivers a promise	Setup:definition	named person or brand	calm teacher	informed	1	long form platforms ... YouTube	-
+119	07:20	Things where you post longer videos like 10 minute plus videos where people actually sit down and watch a full video.	Continue:explain	Setup:definition	specific number	calm teacher	informed	1	10 minute plus videos	-
+120	07:25	Then we have short forms and a lot of channels actually has short form content.	Continue:add	Setup:definition	-	calm teacher	informed	1	Then we have short forms	-
+121	07:29	This these are things like Instagram and Tik Tok,	Continue:example-of	Setup:definition	named person or brand	calm teacher	informed	1	Instagram and Tik Tok	-
+122	07:31	but it's also things like YouTube shorts and there are also short form on platforms like Twitter,	Continue:add	Setup:definition	named person or brand	matter-of-fact	informed	1	YouTube shorts ... Twitter	-
+123	07:36	but I'm going to still place that because it's mainly textbased.	Disagree:correct	Setup:definition	-	matter-of-fact	confused	1	because it's mainly textbased	Caption wording garbled; he still places Twitter under text based
+124	07:39	That's what I mean, right?	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	That's what I mean, right?	-
+125	07:39	Text based is things like X and it's things like Instagram threads.	Continue:add	Setup:definition	named person or brand	calm teacher	informed	1	X ... Instagram threads	-
+126	07:43	It's also things like Facebook and Facebook also has short form content.	Continue:add	Setup:definition	named person or brand	matter-of-fact	informed	1	Facebook also has short form content	-
+127	07:47	All right, so what platform do you choose to post from?	Pivot:zoom in	Setup:rhetorical question	-	calm teacher	curious	1	what platform do you choose	-
+128	07:51	Well, it depends on who you're trying to distribute to.	Answer:answers own question	Teach:tip	direct you	calm teacher	informed	1	who you're trying to distribute to	-
+129	07:54	There's a bit of a fancy term called ICP.	Continue:add	Setup:definition	-	calm teacher	informed	1	a fancy term called ICP	-
+130	07:56	And I don't like to use fancy terms on this channel.	Continue:add	Connect:care or values	-	sincere	validated	1	I don't like to use fancy terms	-
+131	07:58	This basically means ideal customer persona,	Continue:explain	Setup:definition	-	calm teacher	informed	1	ideal customer persona	-
+132	08:04	but I'm going to delete that and we're just going to call it your ideal customer.	Continue:explain	Contrast:reframe	-	calm teacher	relieved	1	just going to call it your ideal customer	-
+133	08:07	When you decide what platforms you want to start on, you need to think about, okay, where does your ideal customer hang out?	Continue:add	Teach:step	direct you	calm teacher	informed	1	where does your ideal customer hang out?	-
+134	08:11	I can see another channel very important that I just missed is of course LinkedIn.	Pivot:digression	Setup:context	named person or brand	matter-of-fact	informed	1	I just missed is of course LinkedIn	-
+135	08:14	The reason I remember this is because, well, let's say that your ideal customer is very B2B.	Continue:example-of	Proof:example	-	calm teacher	informed	1	your ideal customer is very B2B	-
+136	08:20	They're interested in business.	Continue:explain	Proof:example	-	matter-of-fact	informed	1	interested in business	-
+137	08:21	They're very professional, like they are lawyer or an accountant.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	lawyer or an accountant	-
+138	08:23	If your ideal customer is very professional, they're very like B2B SAS focused, then where they might hang out is probably platforms like LinkedIn, maybe Facebook for personal use,	Continue:explain	Proof:example	named person or brand	calm teacher	informed	1	probably platforms like LinkedIn	-
+139	08:34	but they're probably not spending that much time on Tik Tok and they're probably not spending that much time on YouTube shorts either.	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1	not spending that much time on Tik Tok	-
+140	08:39	They might still watch long form YouTube videos.	Agree:concede	Proof:example	named person or brand	matter-of-fact	informed	1	might still watch long form YouTube	-
+141	08:43	So, you should basically go through all the platforms and think about, okay, where is my ideal client hanging out?	Continue:explain	Teach:step	direct you	calm teacher	informed	1	go through all the platforms	-
+142	08:48	If my ideal client is a 50year-old person, where do they hang out?	Continue:example-of	Teach:step	specific number	calm teacher	informed	1	a 50year-old person	-
+143	08:52	If they are in tech, it might also be on X.	Continue:add	Teach:tip	named person or brand	calm teacher	informed	1	it might also be on X	-
+144	08:54	So think about, okay, who are you actually trying to attract?	Continue:add	Teach:step	direct you	calm teacher	informed	1	who are you actually trying to attract?	-
+145	08:56	Or if you're doing this on behalf of someone else, then again, think about, okay, who are they trying to attract?	Continue:add	Teach:step	direct you	calm teacher	informed	1	on behalf of someone else	-
+146	09:01	Who is their ideal customer?	Continue:add	Teach:step	-	calm teacher	informed	1	Who is their ideal customer?	-
+147	09:03	And then basically just write up this list and then just highlight all of the platforms that your customer is located on.	Continue:add	Teach:step	direct you	calm teacher	informed	1	write up this list	-
+148	09:07	Again, this is so crucial that you do this correctly because if you start posting on Tik Tok and you're trying to attract lawyers, that might be quite hard.	Escalate:raise stakes	Teach:warning	named person or brand	urgent	anxious or FOMO	2	so crucial ... trying to attract lawyers	-
+149	09:16	Don't get me wrong, there will still be lawyers on Tik Tok.	Agree:concede	Claim:assertion	named person or brand	matter-of-fact	informed	1	there will still be lawyers on Tik Tok	-
+150	09:19	However, there's going to be way fewer lawyers than on a platform like LinkedIn or personally Facebook.	Disagree:rebut	Claim:assertion	named person or brand	confident	informed	1	way fewer lawyers	-
+151	09:22	In the next part of the module, we're going to talk about another thing that either makes or breaks your entire content strategy.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	confident	curious	2	either makes or breaks your entire content strategy	-
+152	09:30	Let's get into it.	Continue:add	Aside:self-talk or meta	signature phrase or ritual	excited	motivated	1	Let's get into it	-
+153	09:30	There's another thing that either holds you back from growing on socials or that pushes you a lot in the right direction.	Callback:repeats a phrase	Re-hook:tease ahead	open loop	confident	curious	2	either holds you back ... or that pushes you	-
+154	09:36	There are a lot of beginners when they start and they try posting on socials, they then think, "Okay, great.	Pivot:zoom in	Problem:mistake	-	matter-of-fact	called out	1	a lot of beginners	-
+155a	09:41	I'm trying to promote my company and I'm going to start a page that's called maybe your agency name and you're going to start posting content from that."	Continue:explain	Problem:mistake	-	matter-of-fact	called out	2	a page that's called maybe your agency name	Voices a beginner's thinking
+155b	09:41	And don't get me wrong, this still works.	Agree:concede	Claim:assertion	-	matter-of-fact	relieved	1	this still works	-
+156	09:50	However, however, the way I look at it is either like a tailwind or a headwind.	Reverse:twist	Contrast:reframe	-	confident	curious	2	either like a tailwind or a headwind	-
+157	09:54	Let me explain what I mean.	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	Let me explain what I mean	-
+158	09:57	If we go to X and we search up Elon Musk, look at how many followers he has on his personal account.	Continue:example-of	Proof:demo	named person or brand; direct you	matter-of-fact	curious	1	search up Elon Musk	-
+159	10:03	241 million followers.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	241 million followers	-
+160	10:05	If we then go to Tesla's page, they have only 25 million followers.	Continue:example-of	Proof:number	specific number; named person or brand	matter-of-fact	surprised	2	Tesla's page ... only 25 million	-
+161	10:12	Well, generally speaking, in most industries across all of social media, personal profiles will always get more traction, more likes, more follows because people like to hear opinions from other people.	Answer:delivers a promise	Claim:generalization	rule of three or repetition	confident	validated	2	personal profiles will always get more traction	-
+162	10:22	People like to follow along in other people's life.	Continue:add	Claim:generalization	rule of three or repetition	matter-of-fact	validated	1	People like to follow along	-
+163	10:24	It's why it's called social media.	Continue:explain	Claim:assertion	short punch line after a long one	confident	validated	2	why it's called social media	-
+164	10:25	So, the tailwind here, the thing that makes everything easier is creating a personal account.	Callback:returns to an earlier point	Payoff:conclusion	-	confident	informed	2	the tailwind ... creating a personal account	-
+165	10:31	And the thing that makes everything harder would be starting a company page and only posting on that.	Continue:add	Contrast:them vs us	-	confident	informed	1	starting a company page and only posting on that	-
+166	10:37	Let's make this green and company page red.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Let's make this green	-
+167	10:39	So, you remember the best thing you can do.	Continue:explain	Payoff:lesson	-	calm teacher	informed	1	the best thing you can do	-
+168	10:41	And that's what everyone on social media does already is that they post mainly on their personal account.	Continue:add	Proof:example	-	confident	validated	1	what everyone on social media does already	-
+169	10:47	They get a bunch of traction and I'll show you how later in this course.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	1	I'll show you how later in this course	-
+170	10:49	And then they funnel a lot of that traffic to their company and their company page.	Continue:add	Teach:tip	-	calm teacher	informed	1	funnel a lot of that traffic to their company	-
+171	10:54	And that is perfectly fine to do because then people like you for you and they're interested in what you have built and that also creates the most engaged audience.	Agree:confirm	Claim:assertion	superlative	confident	validated	2	creates the most engaged audience	-
+172	11:02	We just had to get those things out the way.	Pivot:new topic	Aside:self-talk or meta	-	matter-of-fact	relieved	1	get those things out the way	-
+173	11:03	Now comes the insanely valuable source, my claw skill.	Pivot:new topic	Re-hook:best part coming	superlative; named person or brand	excited	wanting	3	insanely valuable source, my claw skill	"source" likely "sauce" and "claw" likely "Claude" (caption errors)
+174	11:08	How I keep up with posting four times every single day.	Continue:explain	Re-hook:outcome promise	specific number	confident	wanting	2	posting four times every single day	-
+175	11:10	This next part of the course will be insanely valuable.	Continue:add	Re-hook:best part coming	rule of three or repetition	excited	wanting	2	insanely valuable	-
+176	11:11	Let's get into it.	Continue:add	Aside:self-talk or meta	signature phrase or ritual	excited	motivated	1	Let's get into it	-
+177	11:13	Congratulations.	Pivot:new topic	Connect:care or values	pattern break	excited	validated	2	Congratulations	-
+178	11:13	Most people that start a course like this don't even get to this point in the video.	Continue:explain	Claim:generalization	-	confident	validated	2	don't even get to this point	-
+179	11:19	Yeah, I know it's crazy.	Agree:confirm	Aside:self-talk or meta	-	amused	amused	1	I know it's crazy	-
+180	11:19	And you are already in the top 50%.	Continue:add	Proof:number	specific number; direct you	excited	validated	2	already in the top 50%	-
+181a	11:21	I just asked Claude, "What percentage of content creators get to 100K followers?"	Continue:add	Proof:authority or quote	named person or brand	matter-of-fact	curious	1	I just asked Claude	-
+181b	11:21	And the short answer was roughly 1%.	Answer:closes a question	Proof:number	specific number	matter-of-fact	surprised	2	roughly 1%	-
+182	11:29	So, you're not quite there yet,	Continue:explain	Claim:assertion	direct you	amused	called out	1	you're not quite there yet	-
+183	11:31	but we're getting closer.	Reverse:twist	Connect:care or values	-	empathetic	hopeful	1	we're getting closer	-
+184	11:33	The other 50% that's not watching this video right now is probably consuming some Brain Rod content.	Continue:add	Contrast:them vs us	specific number	amused	amused	2	consuming some Brain Rod content	"Brain Rod" likely a caption error for "brain rot"
+185	11:37	So, I'm proud of you for making it this far.	Judge:praise	Connect:care or values	direct you	sincere	validated	2	I'm proud of you	-
+186	11:39	And the reason I say this is because of this next thing that's crucial to understand.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	crucial to understand	-
+187	11:43	Because let's get one thing straight.	Continue:add	Re-hook:tease ahead	open loop	confident	curious	1	let's get one thing straight	-
+188	11:44	Nothing worthwhile in life is easy or comes easy.	Answer:delivers a promise	Claim:rule	-	sincere	motivated	2	Nothing worthwhile in life is easy	-
+189	11:47	And if you're expecting a get-rich quick scheme, then I already told you in the intro, you might as well get off this video.	Callback:returns to the hook	Re-hook:mid-video call-out	direct you	defiant	called out	2	I already told you in the intro	Refers back to the intro call-out (line 48)
+190	11:54	It's not for you.	Continue:add	Re-hook:mid-video call-out	short punch line after a long one; rule of three or repetition	defiant	called out	2	It's not for you	-
+191	11:54	And specifically when it comes to building an audience online, it is by nature the way the algorithms are made harder when you're starting out.	Pivot:zoom in	Problem:obstacle	-	matter-of-fact	informed	2	harder when you're starting out	-
+192	12:02	Let's take a look at something pretty interesting.	Continue:example-of	Re-hook:tease ahead	tease of what's coming	curious	curious	1	something pretty interesting	-
+193a	12:03	My videos on Instagram are getting a decent amount of views on my main account.	Continue:add	Setup:context	-	matter-of-fact	informed	1	a decent amount of views on my main account	-
+193b	12:03	when my account was temporarily removed from meta and I started posting on this one.	Pivot:zoom in	Setup:context	named person or brand	matter-of-fact	informed	1	my account was temporarily removed	Fragment that runs into line 194
+194	12:12	Guess how many views I got on a new account.	Continue:add	Setup:rhetorical question	participation; unanswered question	curious	curious	2	Guess how many views	-
+195	12:14	Well, we can go back and we can take a look.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	we can take a look	-
+196	12:16	When I had grown in the account a little bit, you can see some of the videos got like 2, 3, 30k views.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	2, 3, 30k views	-
+197	12:21	But if we go all the way back to the first post that I made, look at this.	Reverse:twist	Proof:demo	delayed reveal; direct you	matter-of-fact	curious	2	look at this	-
+198	12:25	All of them got under 200 views.	Answer:delivers a promise	Payoff:reveal	specific number	matter-of-fact	surprised	3	All of them got under 200 views	-
+199	12:25	Why is that?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	2	Why is that?	-
+200	12:27	I should be an expert, right?	Doubt:rhetorical really?	Viewer voice:voices an objection	-	sarcastic	curious	2	I should be an expert, right?	-
+201	12:27	My first rule should go viral.	Continue:add	Viewer voice:voices an objection	-	sarcastic	amused	2	My first rule should go viral	"rule" likely a caption error for "reel"
+202	12:29	Well, that's not how the platforms they work because you always need to think about, okay, what does the platform actually want?	Disagree:rebut	Teach:tip	direct you	calm teacher	informed	2	what does the platform actually want?	-
+203	12:36	Well, the platform wants users.	Answer:answers own question	Claim:assertion	-	matter-of-fact	informed	1	the platform wants users	-
+204	12:36	They want people to be on the platform because then they can show them advertisements.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	show them advertisements	-
+205	12:42	And that's how these companies make money.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	how these companies make money	-
+206	12:43	In order to get users, they need good content that is relevant to the user.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	good content that is relevant to the user	-
+207	12:47	That's what the algorithm is trying to do.	Continue:add	Claim:assertion	-	calm teacher	informed	1	what the algorithm is trying to do	-
+208	12:49	It's trying to match the user with the content that they are interested in.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	match the user with the content	-
+209	12:53	And think about it, how does Instagram or YouTube determine if you're doing good content?	Continue:add	Setup:rhetorical question	named person or brand	calm teacher	curious	1	how does Instagram or YouTube determine	-
+210	12:58	Well, it's all a trust game.	Answer:answers own question	Claim:assertion	short punch line after a long one	confident	informed	2	it's all a trust game	-
+211	12:58	Before Instagram or YouTube wants to service your videos to people, they first need to make sure that they trust you and that you do good content because that is what results in more users on the platform.	Continue:explain	Claim:assertion	named person or brand	calm teacher	informed	1	they trust you	-
+212	13:10	And even the best content creators in the world, we can take an example Mr.	Continue:example-of	Proof:example	superlative; named person or brand	calm teacher	curious	1	the best content creators in the world	Caption breaks the name "Mr. Beast" across lines 212 and 213
+213	13:14	Beast, their curve when they started, if we have time on the x-axis and we have views on the y-axis.	Continue:explain	Proof:example	-	calm teacher	informed	1	time on the x-axis ... views on the y-axis	-
+214	13:18	When they started, that curve was flat for the longest time.	Continue:add	Proof:example	-	matter-of-fact	surprised	2	flat for the longest time	-
+215	13:23	There's an interview with Mr.	Continue:add	Proof:authority or quote	named person or brand	matter-of-fact	curious	1	There's an interview with Mr.	Caption breaks the name "Mr. Beast" across lines 215 and 216
+216	13:25	Beast where he said he posted a 100 videos before the first one got some traction.	Continue:add	Proof:authority or quote	specific number	matter-of-fact	surprised	2	posted a 100 videos	-
+217	13:29	I think I had to post 94 times before my first video went viral.	Continue:add	Proof:personal story	specific number	humble	validated	2	post 94 times	-
+218	13:31	So, it seems like the magic number is around 100.	Judge:verdict	Payoff:conclusion	specific number	confident	informed	2	the magic number is around 100	-
+219	13:35	And guess what happens?	Continue:add	Re-hook:tease ahead	open loop	excited	curious	1	And guess what happens?	-
+220	13:35	All of a sudden, you find a form and create a video that's good and you've built up the trust with the platform over time.	Answer:closes a question	Payoff:reveal	-	confident	hopeful	2	built up the trust with the platform	"form" likely a caption error for "format"
+221	13:43	This initial point right here is only to build trust with the platform.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	only to build trust with the platform	-
+222	13:45	When the platform trust you, now it's going to push out your content more and more.	Continue:explain	Claim:assertion	-	calm teacher	hopeful	1	push out your content more and more	-
+223	13:48	And that is all of a sudden when you get that viral video.	Continue:add	Payoff:reveal	-	excited	hopeful	2	you get that viral video	-
+224	13:52	And after that, when the platform trusts you, it's going to keep pushing out your video.	Continue:add	Claim:assertion	-	confident	hopeful	1	keep pushing out your video	-
+225	13:55	But guess what?	Continue:add	Re-hook:tease ahead	open loop	confident	curious	1	But guess what?	-
+226	13:57	To everyone else, that looks like an overnight success.	Reverse:reveal	Contrast:expectation vs reality	-	confident	surprised	2	looks like an overnight success	-
+227	13:59	But everyone doesn't see the time it takes to build up your skills for the videos and to build trust with the platforms.	Continue:explain	Contrast:expectation vs reality	-	sincere	validated	2	everyone doesn't see the time	-
+228	14:05	That's why almost every single time when you drop a new video on a platform, it's going to get like 200 views because the platform doesn't trust you yet.	Continue:explain	Claim:generalization	specific number	calm teacher	informed	2	it's going to get like 200 views	-
+229	14:12	Why am I telling this?	Pivot:zoom out	Setup:rhetorical question	-	matter-of-fact	curious	1	Why am I telling this?	-
+230	14:14	Well, you need to understand the game that you're getting into.	Answer:answers own question	Teach:tip	direct you	sincere	informed	2	understand the game that you're getting into	-
+231	14:17	The problem with a lot of videos online is that they give you the wrong expectations.	Continue:explain	Problem:status quo	-	frustrated	validated	2	give you the wrong expectations	-
+232	14:20	They tell you that you can make 10K a month the next month.	Continue:example-of	Problem:status quo	specific number	frustrated	validated	1	make 10K a month the next month	-
+233	14:22	Then you set your expectations.	Continue:add	Problem:mistake	direct you	matter-of-fact	called out	1	you set your expectations	-
+234	14:24	Okay, this is the success. this is what I want to be doing.	Continue:add	Viewer voice:voices an objection	-	matter-of-fact	called out	1	this is what I want to be doing	-
+235a	14:27	And when you haven't even made a single dollar after 30 days, you think, "Okay, this doesn't work."	Continue:add	Viewer voice:voices an objection	specific number; direct you	empathetic	called out	2	haven't even made a single dollar after 30 days	-
+235b	14:27	But you need to know the game that you're playing, you need to know, okay, it takes a lot of trust and a lot of time with the platform before it starts pushing you out.	Disagree:rebut	Teach:tip	rule of three or repetition	sincere	motivated	2	you need to know the game that you're playing	-
+236	14:38	So, if you're only here and you give up, well, someone didn't set your expectations right from the start.	Continue:explain	Stakes:cost of not acting	direct you	empathetic	called out	2	if you're only here and you give up	-
+237	14:41	And that's why I'm taking some extra time to go over this with you because it's crucial for your success with this.	Continue:add	Connect:care or values	-	sincere	validated	1	crucial for your success	-
+238	14:45	A bunch of people then give up right here and they say, "Well, this concept thing doesn't work.	Continue:example-of	Problem:mistake	-	matter-of-fact	called out	1	this concept thing doesn't work	"concept" likely a caption error for "content"
+239	14:50	Everyone else was lucky." yada yada yada. up.	Continue:add	Problem:mistake	-	sarcastic	amused	1	Everyone else was lucky	Line ends with a garbled caption fragment ("up.")
+240	14:52	The reason they do this is because they don't know the game that they got into.	Continue:explain	Problem:mistake	-	confident	informed	1	they don't know the game	-
+241	14:56	And I'm going to warn you because now you think, "Okay, let's go.	Pivot:zoom in	Teach:warning	direct you	calm teacher	curious	2	I'm going to warn you	-
+242	14:59	I just got the right expectation.	Continue:add	Viewer voice:voices an objection	-	amused	called out	1	I just got the right expectation	-
+243a	15:01	I just need to post a 100 times and then I'll go viral."	Continue:add	Viewer voice:voices an objection	specific number	amused	called out	1	post a 100 times and then I'll go viral	-
+243b	15:01	But now I'm going to warn you because listening to this, you probably got excited.	Reverse:twist	Teach:warning	direct you	calm teacher	called out	2	you probably got excited	-
+244	15:05	You think, "Let's go.	Continue:add	Viewer voice:voices an objection	-	amused	called out	1	Let's go	-
+245a	15:07	Okay, now I have the plan."	Continue:add	Viewer voice:voices an objection	rule of three or repetition	amused	called out	1	now I have the plan	-
+245b	15:07	I've shown this quite a bit on the channel,	Callback:to another video	Setup:context	-	matter-of-fact	informed	1	I've shown this quite a bit on the channel	-
+246	15:10	but it's called the excitement curve.	Continue:add	Teach:framework name	-	calm teacher	curious	1	the excitement curve	-
+247	15:11	On the x-axis, we have time.	Continue:add	Setup:context	-	calm teacher	informed	1	On the x-axis, we have time	-
+248	15:13	On the y-axis, we have how excited are you about the business that you're in.	Continue:add	Setup:context	-	calm teacher	informed	1	how excited are you about the business	-
+249	15:17	And what's going to happen is that you watch this course, you watch the entire thing, and you are super duper excited.	Continue:explain	Claim:prediction	direct you	amused	validated	1	you are super duper excited	-
+250	15:22	You think, "Let's go.	Continue:add	Viewer voice:voices an objection	-	amused	amused	1	You think, "Let's go.	-
+251	15:22	I'm going to start posting.	Continue:add	Viewer voice:voices an objection	-	amused	amused	1	I'm going to start posting	-
+252a	15:23	I'm going to use these crazy claw skills that Albert is going to give me and I'm going to become famous."	Escalate:sharper claim	Viewer voice:voices an objection	named person or brand	amused	amused	2	I'm going to become famous	-
+252b	15:23	Then you go into the trust period, which is really tough, not going to lie.	Reverse:twist	Problem:obstacle	-	sincere	anxious or FOMO	2	the trust period, which is really tough	-
+253	15:31	And your excitement is going to drop.	Continue:explain	Problem:obstacle	-	empathetic	anxious or FOMO	2	your excitement is going to drop	-
+254	15:33	It's going to drop very, very far down.	Escalate:sharper claim	Problem:obstacle	rule of three or repetition	empathetic	anxious or FOMO	2	very, very far down	-
+255	15:35	And this right here, you can probably guess it, is where most people give up.	Continue:explain	Problem:mistake	direct you	confident	called out	2	where most people give up	-
+256	15:39	However, in order to succeed, you have to make it through this valley right here.	Reverse:twist	Teach:tip	-	sincere	motivated	2	make it through this valley	-
+257	15:44	And you need to slowly start grinding away.	Continue:add	Teach:step	-	calm teacher	motivated	1	slowly start grinding away	-
+258	15:46	And this curve is not steep,	Continue:explain	Setup:context	-	calm teacher	informed	1	this curve is not steep	Line is cut at the end of this chunk

@@ -1,0 +1,12 @@
+[  0.00-  3.72] All the hilarious Jensen memes aside, his exit from NVIDIA could actually crash the entire
+[  3.72-  8.30] economy. Because NVIDIA didn't just sell AI's chips, it was the bank. It promised $105 billion
+[  8.30- 12.90] for an open AI data center. So when Jensen left, NVIDIA's stock dropped to about 4%. But the
+[ 12.90- 17.52] companies renting out its chips actually fell up to 19%. Because when the bank wobbles, everyone it
+[ 17.52- 21.54] funded also wobbles. And here's the part that a lot of people aren't thinking about. Economists
+[ 21.54- 26.32] estimate that AI spending now drives up to a third of US growth. So if that money slows,
+[ 26.32- 30.02] the entire economy feels that. Now that doesn't mean that your AI tools are going to change
+[ 30.02- 34.88] tomorrow, but the AI boom rode on basically one company and your automations probably ride on one
+[ 34.88- 39.12] model. So run them all through open router instead. It's basically one API key for hundreds of models
+[ 39.12- 42.52] from every major lab. And you can also turn on fallbacks. So if one model goes down,
+[ 42.70- 46.14] it automatically switches to the next model. So just comment back up and I'll send you my guide
+[ 46.14- 46.84] to set it all up.

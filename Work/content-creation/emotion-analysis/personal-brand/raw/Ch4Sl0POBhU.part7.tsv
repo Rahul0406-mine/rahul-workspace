@@ -1,0 +1,269 @@
+1531	2:08:43	They also change people's perspectives.	Continue:add	Claim:assertion	-	confident	informed	1	change people's perspectives	-
+1532	2:08:46	They allow the individual to see maybe a similar concept or a similar circumstance that they've been dealing with from a whole new perspective.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	from a whole new perspective	-
+1533	2:08:52	But they also keep people hooked.	Continue:add	Claim:assertion	-	confident	informed	1	they also keep people hooked	-
+1534	2:08:56	I mean, attention is the greatest asset right now in today's age, right?	Continue:explain	Claim:generalization	superlative	confident	validated	2	attention is the greatest asset	-
+1535	2:09:00	It's what everyone is looking for.	Continue:explain	Claim:generalization	-	matter-of-fact	informed	1	what everyone is looking for	-
+1536	2:09:02	And storytelling does keep people hooked.	Callback:repeats a phrase	Claim:assertion	rule of three or repetition	confident	informed	1	storytelling does keep people hooked	-
+1537	2:09:04	It does retain attention.	Continue:add	Claim:assertion	rule of three or repetition	confident	informed	1	It does retain attention	-
+1538	2:09:06	Stories also create an emotional connection between you and your audience.	Continue:add	Claim:assertion	-	sincere	informed	1	create an emotional connection	-
+1539	2:09:10	They allow you to provide more depth and round out the concept or principle that you are sharing.	Continue:explain	Claim:assertion	direct you	calm teacher	informed	1	round out the concept or principle	-
+1540	2:09:16	People have a harder time remembering facts,	Continue:add	Claim:generalization	-	matter-of-fact	informed	1	harder time remembering facts	-
+1541	2:09:18	but what they do remember is the stories that you tell them and the new perspective they were able to gain because of the story.	Reverse:twist	Claim:assertion	-	confident	validated	2	what they do remember is the stories	-
+1542	2:09:23	Here is a storytelling framework that you can use in your content.	Pivot:zoom in	Teach:framework name	direct you	calm teacher	curious	2	Here is a storytelling framework	-
+1543	2:09:28	But please do not operate off of this framework like it's something rigid.	Continue:add	Teach:warning	-	sincere	relieved	2	do not operate off of this framework	-
+1544	2:09:33	It is not written in concrete.	Continue:explain	Teach:warning	rule of three or repetition	calm teacher	relieved	1	not written in concrete	-
+1545	2:09:35	It's not in stone.	Continue:add	Teach:warning	rule of three or repetition	calm teacher	relieved	1	It's not in stone	-
+1546	2:09:35	This is a guide for you.	Continue:explain	Viewer voice:permission	direct you	empathetic	relieved	1	This is a guide for you	-
+1547	2:09:38	You now have the rules.	Continue:add	Claim:assertion	direct you	confident	motivated	1	You now have the rules	-
+1548	2:09:41	Feel free to break the rules.	Reverse:twist	Viewer voice:permission	direct you; short punch line after a long one	confident	motivated	2	Feel free to break the rules	-
+1549	2:09:41	Like move things around.	Continue:example-of	Viewer voice:permission	-	calm teacher	relieved	1	move things around	-
+1550	2:09:43	Like whatever you find is working most effectively for you.	Continue:add	Viewer voice:permission	direct you	calm teacher	relieved	1	whatever you find is working	-
+1551	2:09:45	Please use this in a fluid way rather than a rigid way.	Callback:recap	Teach:tip	-	sincere	informed	1	fluid way rather than a rigid way	-
+1552	2:09:51	What we're going to go over is the hook, the problem, the journey, the lesson, and then the call to action.	Continue:explain	Teach:framework name	tease of what's coming	calm teacher	informed	1	the hook, the problem, the journey, the lesson	-
+1553	2:09:57	First, the hook.	Continue:add	Teach:step	list counter	calm teacher	informed	1	First, the hook	-
+1554	2:09:57	We have to get attention fast.	Continue:explain	Teach:tip	-	urgent	informed	2	We have to get attention fast	-
+1555	2:09:59	We are living in a world where you're competing with everything.	Continue:explain	Problem:obstacle	direct you	matter-of-fact	anxious or FOMO	2	you're competing with everything	-
+1556	2:10:04	You're competing with all the other creators, all of their friends, everyone on social media that is making content.	Continue:example-of	Problem:obstacle	direct you	matter-of-fact	anxious or FOMO	1	competing with all the other creators	-
+1557	2:10:09	You're also competing with the dog that's barking at them.	Continue:example-of	Problem:obstacle	pattern break	amused	amused	2	the dog that's barking at them	-
+1558	2:10:11	I mean, there is so much going on in people's lives that you're competing for their attention for.	Continue:explain	Problem:obstacle	direct you	matter-of-fact	informed	1	so much going on in people's lives	-
+1559	2:10:17	And so, you have to get their attention immediately.	Callback:returns to an earlier point	Teach:tip	direct you	urgent	motivated	2	get their attention immediately	-
+1560	2:10:20	Depending on the platform that you're making content on, some of them you only have like a second or two to get that attention.	Continue:explain	Claim:assertion	specific number	matter-of-fact	informed	1	only have like a second or two	-
+1561	2:10:27	If we're talking Instagram, Tik Tok, Facebook reels, YouTube shorts, LinkedIn video tab, any sort of short form video, you have about two or three seconds to get their attention.	Continue:example-of	Claim:assertion	named person or brand; specific number	matter-of-fact	informed	1	about two or three seconds	-
+1562	2:10:35	If you do not do that, guess what they're doing?	Escalate:raise stakes	Setup:rhetorical question	unanswered question; direct you	confident	curious	2	guess what they're doing?	-
+1563	2:10:39	Not consuming the rest cuz they've already scrolled five posts further down.	Answer:answers own question	Stakes:cost of not acting	specific number	confident	anxious or FOMO	2	already scrolled five posts further down	-
+1564	2:10:42	Now, for YouTube long form, what a lot of the industry experts like to say is that 30 seconds, you have 30 seconds to capture attention.	Continue:add	Setup:context	specific number	matter-of-fact	informed	1	you have 30 seconds to capture attention	-
+1565	2:10:48	I don't really agree with that.	Disagree:rebut	Contrast:myth vs truth	short punch line after a long one	confident	surprised	2	I don't really agree with that	-
+1566	2:10:50	I think you have about 15 to 20 seconds max to capture attention.	Continue:explain	Claim:assertion	specific number	confident	surprised	2	about 15 to 20 seconds max	-
+1567	2:10:54	And really what they're looking for is like one, is this video actually what I clicked on, right?	Continue:explain	Claim:generalization	list counter	calm teacher	informed	1	is this video actually what I clicked on	-
+1568	2:10:57	The the packaging, or am I getting, for those of you that remember back in the day, the Rick Rald thing, am I getting Rick rolled, right?	Continue:explain	Aside:joke	pattern break	amused	amused	2	am I getting Rick rolled	-
+1569	2:11:04	Or is this actually what I'm looking for?	Callback:returns to an earlier point	Claim:generalization	-	matter-of-fact	informed	1	is this actually what I'm looking for	-
+1570	2:11:06	Two, is this the person that I want to listen to telling me this information?	Continue:add	Claim:generalization	list counter	calm teacher	informed	1	is this the person that I want	-
+1571	2:11:10	For a strong hook, I recommend starting with a very bold statement, potentially a contrarian view, something that is uh different that you see differently than your counterparts or industry experts in your field.	Continue:add	Teach:tip	-	calm teacher	informed	1	starting with a very bold statement	-
+1572	2:11:23	This can also be an unexpected fact,	Continue:add	Teach:tip	-	calm teacher	informed	1	an unexpected fact	-
+1573	2:11:25	although I I do think that those are kind of getting a little tiresome at this point.	Judge:criticize	Teach:warning	-	skeptical	informed	1	getting a little tiresome	-
+1574	2:11:28	But I think that no matter what, if you say something that most people believe to be true and you claim it to be false and give an alternative take, you're almost always going to catch people's attention.	Callback:returns to an earlier point	Claim:rule	-	confident	informed	2	claim it to be false	-
+1575	2:11:40	Here's two examples for you.	Continue:example-of	Re-hook:tease ahead	tease of what's coming; specific number	calm teacher	curious	1	Here's two examples for you	-
+1576	2:11:41	Subscribers, views, likes don't matter.	Continue:example-of	Proof:example	pattern break	confident	surprised	2	Subscribers, views, likes don't matter	Spoken as a sample contrarian hook, not as the creator's own claim here.
+1577a	2:11:44	What actually matters is	Continue:add	Proof:example	open loop	confident	curious	1	What actually matters is	Caption runs the sample hook into the commentary; the sample is cut off here.
+1577b	2:11:44	that is an example of a contrarian statement.	Judge:verdict	Setup:definition	-	calm teacher	informed	1	an example of a contrarian statement	-
+1578	2:11:49	A lot of counterparts, a lot of the industry experts within online content creation would say the opposite of what I just said there.	Continue:explain	Contrast:them vs us	-	confident	informed	1	would say the opposite	-
+1579	2:11:56	A lot of them are pushing for those metrics and that hook would catch attention because it is different than what the majority of other content creators are saying.	Continue:explain	Claim:assertion	-	confident	informed	1	different than what the majority	-
+1580	2:12:06	Thus, it stands out.	Judge:verdict	Payoff:conclusion	short punch line after a long one	confident	informed	1	Thus, it stands out	-
+1581	2:12:08	Another great example of a good hook is a pattern interrupt.	Continue:add	Teach:tip	-	calm teacher	informed	1	a good hook is a pattern interrupt	-
+1582	2:12:10	So, one of the top performing clips I ever made for Gary Vaynerchuk was uh the blueberry clip.	Continue:example-of	Proof:personal story	named person or brand; superlative	confident	curious	2	top performing clips I ever made	-
+1583a	2:12:15	And he literally starts it off by he's like chomping on some blueberries and he goes, "I eat blueberries like it's my job."	Continue:explain	Proof:personal story	pattern break	amused	amused	2	I eat blueberries like it's my job	Quotes Gary Vaynerchuk inside the story.
+1583b	2:12:15	And then the next thing he says is, "You missed the first 30 I ate."	Continue:add	Proof:personal story	short punch line after a long one; specific number	amused	amused	2	You missed the first 30 I ate	Quotes Gary Vaynerchuk inside the story.
+1583c	2:12:15	And this was like such a such a pattern interrupt for a lot of people.	Judge:verdict	Payoff:conclusion	-	confident	informed	1	such a pattern interrupt	-
+1584	2:12:31	This was one of at the time it was his most viral clip at that time.	Continue:add	Proof:personal story	superlative	confident	impressed	2	his most viral clip	-
+1585	2:12:33	And so basically what you want to do is you want to either provide a contrarian point of view, a pattern interrupt.	Callback:recap	Teach:tip	-	calm teacher	informed	1	contrarian point of view, a pattern interrupt	-
+1586	2:12:40	You want to ask a thoughtprovoking question, something that is going to be a thumbs stopper that is going to cause them to have to watch the rest of the video because they're so interested.	Continue:add	Teach:tip	-	calm teacher	informed	1	ask a thoughtprovoking question	-
+1587	2:12:51	Next, we have the problem.	Continue:add	Teach:step	list counter	calm teacher	informed	1	Next, we have the problem	-
+1588	2:12:53	This is where you're going to set up the stakes.	Continue:explain	Teach:step	-	calm teacher	informed	1	set up the stakes	-
+1589	2:12:54	Here, you're going to introduce a conflict or some sort of emotional investment.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	introduce a conflict	-
+1590	2:12:58	And this doesn't have to be a massive conflict or anything like ultra dramatic or anything.	Agree:concede	Viewer voice:permission	-	empathetic	relieved	1	doesn't have to be a massive conflict	-
+1591	2:13:04	Essentially, what you want is some sort of problem or thing that the main character has to overcome in some way, shape, or form.	Continue:explain	Teach:step	-	calm teacher	informed	1	the main character has to overcome	-
+1592	2:13:13	Now, ideally, you want to make the problem specific and relatable.	Continue:add	Teach:tip	-	calm teacher	informed	1	specific and relatable	-
+1593	2:13:17	So, ideally, this is something that your audience is going to be like, well, yeah, I've gone through something similar.	Continue:explain	Teach:tip	-	calm teacher	informed	1	I've gone through something similar	-
+1594	2:13:22	They're going to be able to see themselves in that problem.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	see themselves in that problem	-
+1595	2:13:26	They maybe have recently encountered something very similar.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	recently encountered something very similar	-
+1596	2:13:28	An example might be, I was working 14 hours a day for my hero, Gary Vaynerchuk,	Continue:example-of	Proof:example	named person or brand; specific number	sincere	curious	1	working 14 hours a day for my hero	-
+1597	2:13:32	but I still felt stuck.	Reverse:twist	Problem:pain	short punch line after a long one	vulnerable	validated	2	but I still felt stuck	Part of a sample story the creator is modelling.
+1598	2:13:35	This creates stakes.	Judge:verdict	Payoff:lesson	short punch line after a long one	calm teacher	informed	1	This creates stakes	-
+1599	2:13:35	It shows you how much I care and that I love working for Gary and that he is my hero,	Continue:explain	Proof:example	named person or brand	sincere	informed	1	he is my hero	-
+1600	2:13:41	but that I was in this inner turmoil of feeling stuck as an example.	Reverse:twist	Problem:pain	-	vulnerable	validated	2	inner turmoil of feeling stuck	-
+1601	2:13:45	Next, we have the journey.	Continue:add	Teach:step	list counter	calm teacher	informed	1	Next, we have the journey	-
+1602	2:13:48	This is how we overcome it, right?	Continue:explain	Setup:definition	-	calm teacher	informed	1	This is how we overcome it	-
+1603	2:13:49	In the traditional like storytelling mantra, this is how the prince slays the dragon to rescue the princess.	Continue:example-of	Proof:analogy	-	calm teacher	amused	1	the prince slays the dragon	-
+1604	2:13:58	Now, one thing to note is people resonate with progress, not perfection.	Pivot:zoom in	Contrast:reframe	-	confident	validated	2	progress, not perfection	-
+1605	2:14:01	And so, if you're sharing this journey, I would encourage you to not just share the highlights.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	not just share the highlights	-
+1606	2:14:06	Share the low lightss, right?	Continue:add	Teach:tip	short punch line after a long one	sincere	validated	2	Share the low lightss	-
+1607	2:14:09	The low points where you've made mistakes.	Continue:explain	Teach:tip	-	sincere	validated	1	where you've made mistakes	-
+1608	2:14:11	In the example of I was working 14 hours a day for my hero Gary Vaynerchuk,	Callback:returns to an earlier point	Proof:example	named person or brand; specific number	calm teacher	informed	1	14 hours a day for my hero	-
+1609	2:14:15	but I still felt stuck.	Callback:repeats a phrase	Proof:example	rule of three or repetition	vulnerable	validated	1	but I still felt stuck	-
+1610	2:14:17	I would then go on to tell the story of how I got unstuck through a sequence of victories and losses.	Continue:explain	Proof:example	-	calm teacher	informed	1	a sequence of victories and losses	-
+1611	2:14:23	Okay?	Continue:add	Aside:self-talk or meta	-	calm teacher	informed	1	Okay?	-
+1612	2:14:23	It wouldn't necessarily just all be roses because that's not what life is.	Continue:explain	Claim:generalization	-	sincere	validated	1	that's not what life is	-
+1613	2:14:28	And people resonate and connect and relate to your struggles, I would argue, more than your successes.	Escalate:sharper claim	Claim:assertion	-	confident	validated	2	struggles, I would argue, more than your successes	-
+1614	2:14:36	And I encourage you, show the messy middle.	Continue:add	Teach:tip	direct you	sincere	motivated	2	show the messy middle	-
+1615	2:14:38	Show where you're doubting yourself, where you're doubting the opportunity you're in.	Continue:explain	Teach:tip	-	empathetic	validated	2	where you're doubting yourself	-
+1616	2:14:42	Maybe you're building a business right now and you can share how you're like unsure how this is going to actually go.	Continue:example-of	Proof:example	direct you	empathetic	validated	1	unsure how this is going to actually go	-
+1617	2:14:49	Is this going to build into some big business?	Continue:example-of	Viewer voice:empathy	rule of three or repetition	empathetic	validated	1	build into some big business?	-
+1618	2:14:52	Is it going to be successful?	Continue:add	Viewer voice:empathy	rule of three or repetition	empathetic	validated	1	Is it going to be successful?	-
+1619	2:14:52	Am I going to be able to provide for my family?	Escalate:raise stakes	Viewer voice:empathy	rule of three or repetition	empathetic	anxious or FOMO	2	be able to provide for my family?	-
+1620	2:14:53	Or am I going to have to go back and get a real normal job, a 9 to-5?	Escalate:raise stakes	Viewer voice:empathy	specific number	empathetic	anxious or FOMO	2	get a real normal job, a 9 to-5?	-
+1621	2:14:58	If you're a musician, maybe what you end up doing is you're putting out tracks and you're trying a new style of music.	Continue:example-of	Proof:example	direct you	calm teacher	informed	1	If you're a musician	-
+1622	2:15:06	Maybe you've traditionally done more rock and roll and you're entering the country music world and you're uncertain if that audience is going to resonate with it.	Continue:example-of	Proof:example	-	empathetic	informed	1	uncertain if that audience is going to resonate	-
+1623	2:15:13	I think that your audience is going to resonate more with you explaining why you're trying this new thing and the fact that you're not certain of how it's going to go.	Continue:explain	Claim:assertion	-	confident	validated	1	not certain of how it's going to go	-
+1624	2:15:23	I mean, that's what I've been doing probably throughout this course.	Pivot:zoom in	Proof:personal story	-	sincere	curious	1	that's what I've been doing	-
+1625	2:15:26	Maybe you've noticed it,	Continue:add	Aside:self-talk or meta	direct you	sincere	curious	1	Maybe you've noticed it	-
+1626	2:15:26	but like there's been times where I'm indicating I think this is going to be a powerful project.	Continue:explain	Proof:personal story	-	sincere	informed	1	this is going to be a powerful project	-
+1627	2:15:30	I think this is going to affect a lot of people and I think it'll lead to a lot of good outcomes for Rston, my consulting firm.	Continue:add	Proof:personal story	named person or brand	sincere	informed	1	good outcomes for Rston, my consulting firm	-
+1628	2:15:35	But I don't know.	Reverse:twist	Proof:personal story	short punch line after a long one	vulnerable	surprised	2	But I don't know	-
+1629	2:15:37	I have no idea.	Continue:add	Proof:personal story	rule of three or repetition	vulnerable	moved	2	I have no idea	-
+1630	2:15:37	I'm investing a lot of money, at least for me, and a lot of time and effort into this, right?	Continue:explain	Proof:personal story	-	vulnerable	informed	1	investing a lot of money	-
+1631	2:15:43	Like, we've been filming all day yesterday, all day today, and we'll film again tomorrow.	Continue:example-of	Proof:personal story	rule of three or repetition	sincere	informed	1	filming all day yesterday, all day today	-
+1632	2:15:47	And like, I'm exhausted.	Escalate:sharper claim	Proof:personal story	short punch line after a long one	vulnerable	moved	2	I'm exhausted	-
+1633	2:15:49	I'm investing a lot into this and I have no idea if it's going to turn out.	Continue:add	Proof:personal story	rule of three or repetition	vulnerable	moved	2	no idea if it's going to turn out	-
+1634	2:15:53	I think it will,	Continue:add	Proof:personal story	-	sincere	hopeful	1	I think it will	-
+1635	2:15:53	but I don't know.	Reverse:twist	Proof:personal story	rule of three or repetition; short punch line after a long one	vulnerable	moved	2	but I don't know	-
+1636	2:15:55	And I think that me sharing that, more than likely, you resonate with that.	Pivot:zoom out	Viewer voice:empathy	direct you	empathetic	validated	2	you resonate with that	-
+1637	2:15:57	At some point in your life, you have also too had a moment where you invested a lot into a project.	Continue:explain	Viewer voice:empathy	direct you	empathetic	validated	1	invested a lot into a project	-
+1638	2:16:03	Maybe it was back in fifth grade when you were working on that volcano for science and it was like you put a lot into it but you didn't know if it was going to actually erupt for Mrs.	Continue:example-of	Proof:example	named person or brand	amused	amused	2	working on that volcano for science	-
+1639	2:16:11	Fields, right?	Continue:add	Proof:example	named person or brand	amused	amused	1	Fields, right?	Finishes the teacher's name split across caption lines.
+1640	2:16:11	Like I don't know.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Like I don't know	-
+1641	2:16:13	So I really truly believe in your storytelling framework this is the key.	Judge:verdict	Payoff:conclusion	-	sincere	validated	2	this is the key	-
+1642	2:16:19	We want to share the transparency.	Continue:explain	Teach:tip	rule of three or repetition	sincere	informed	1	share the transparency	-
+1643	2:16:19	We want to share these moments.	Continue:add	Teach:tip	rule of three or repetition	sincere	informed	1	share these moments	-
+1644	2:16:21	We want the audience to see themsself through you in some way.	Continue:add	Teach:tip	rule of three or repetition	sincere	validated	2	see themsself through you	-
+1645	2:16:26	An example of this could be I realized I was burning out because I was trying to do everything and that's when I realized that I could do blank.	Continue:example-of	Proof:example	-	calm teacher	informed	1	I realized I was burning out	-
+1646	2:16:32	That is an example obviously very concise version of it but that is an example of giving an insight to the journey a mistake that I had made.	Continue:explain	Aside:self-talk or meta	-	calm teacher	informed	1	very concise version of it	-
+1647	2:16:40	I was trying to do everything and I realized that I was burning out.	Callback:repeats a phrase	Proof:example	rule of three or repetition	calm teacher	informed	1	I was trying to do everything	-
+1648	2:16:45	Now for the lesson this is where you make it useful for your audience.	Continue:add	Teach:step	-	calm teacher	informed	1	make it useful for your audience	-
+1649	2:16:50	Every story that you tell is going to give them a new perspective and a shift.	Continue:explain	Claim:assertion	-	confident	hopeful	1	a new perspective and a shift	-
+1650	2:16:55	It's going to open them up to new possibilities and new realities.	Escalate:sharper claim	Claim:assertion	-	confident	hopeful	2	new possibilities and new realities	-
+1651	2:16:58	So, this is the moment when you give them the lesson, the takeaway, the thing that they can act on.	Continue:explain	Teach:step	rule of three or repetition	calm teacher	informed	1	the lesson, the takeaway, the thing	-
+1652	2:17:05	Otherwise, it's just they're being entertained.	Continue:explain	Stakes:cost of not acting	-	matter-of-fact	informed	1	they're being entertained	-
+1653	2:17:07	You're just telling a story, and they're like, "Oh, cool.	Continue:explain	Stakes:cost of not acting	-	sarcastic	amused	1	Oh, cool.	Voices an unmoved viewer.
+1654a	2:17:09	Great story."	Continue:add	Stakes:cost of not acting	short punch line after a long one	sarcastic	amused	1	Great story.	Voices an unmoved viewer.
+1654b	2:17:09	If you give them the lesson, the takeaway, and you make it easy for them to take action on that by giving them step-by-step instructions, chunking it down, making it as easy as possible for them to change what they do.	Reverse:twist	Teach:tip	-	calm teacher	informed	1	step-by-step instructions, chunking it down	-
+1655	2:17:22	Then, what you're doing is you are providing value to your audience.	Answer:delivers a promise	Payoff:conclusion	-	confident	informed	2	you are providing value	-
+1656	2:17:24	Cuz ultimately when people say provide value, that's all providing value is something that is useful, something that the audience can take and immediately put into action.	Continue:explain	Setup:definition	-	confident	informed	1	that's all providing value is	-
+1657	2:17:36	That is what valuable content within the education space is.	Continue:explain	Setup:definition	-	confident	informed	1	valuable content within the education space	-
+1658	2:17:41	Now, an example of how I might transition to this is here's what I learned from that season of my career and here are three ways that you can apply these learnings in your career so that you avoid the mistakes that I made.	Continue:example-of	Proof:example	specific number	calm teacher	informed	1	three ways that you can apply	-
+1659	2:17:54	Ideally, what you want to do is tie this lesson back into what your expertise is and really ideally back into what your offer is.	Continue:add	Teach:tip	-	calm teacher	informed	1	back into what your offer is	-
+1660	2:18:00	Because ultimately, we are trying to either build our business, build our craft, build our art, whatever it is that we are offering the world, we want to make people aware of that.	Continue:explain	Claim:assertion	rule of three or repetition	sincere	informed	1	build our business, build our craft	-
+1661	2:18:09	And so, every time that we can tie our lessons, our stories back to that, the better.	Continue:explain	Payoff:conclusion	-	calm teacher	informed	1	the better	-
+1662	2:18:15	And lastly, we have the CTA or the call to action.	Continue:add	Teach:step	list counter	calm teacher	informed	1	lastly, we have the CTA	-
+1663a	2:18:18	Now, immediately when I say that, 99% of you immediately thought it was something like, "Now, if you want to learn more about things like this, go to my website and buy my offer or pay for my course or whatever shit."	Continue:explain	Viewer voice:voices an objection	specific number; direct you	amused	called out	2	99% of you immediately thought	-
+1663b	2:18:18	That's not necessarily the case.	Disagree:myth-bust	Contrast:myth vs truth	short punch line after a long one	confident	surprised	2	That's not necessarily the case	-
+1664	2:18:33	A call to action just literally means telling people to take action.	Continue:explain	Setup:definition	-	calm teacher	informed	1	telling people to take action	-
+1665	2:18:36	It doesn't mean that you have to sell them something.	Continue:add	Contrast:myth vs truth	-	confident	relieved	1	doesn't mean that you have to sell	-
+1666a	2:18:40	I would argue that your best content is not going to be pushing and selling	Escalate:sharper claim	Claim:assertion	superlative	confident	surprised	2	best content is not going to be pushing	-
+1666b	2:18:40	If anything, the 2.0, 3.0, 4.0 0 version of this once you have bigger budgets is you just retarget those individuals who paid.	Pivot:digression	Teach:tip	-	matter-of-fact	curious	1	retarget those individuals	-
+1667	2:18:51	That's a totally another video.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	curious	1	totally another video	-
+1668	2:18:52	We'll do that one other day.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	We'll do that one other day	-
+1669	2:18:54	The call to action can be a very simple thing of comment below on what your biggest takeaway was and how you're going to apply it to your life moving forward.	Pivot:back to main topic	Teach:tip	-	calm teacher	informed	1	comment below on what your biggest takeaway	Sample CTA wording, not a real CTA to this video's viewers.
+1670	2:19:02	That can be a very simple call to action.	Continue:add	Claim:assertion	-	calm teacher	informed	1	a very simple call to action	-
+1671	2:19:04	It drives engagement.	Continue:explain	Solution:benefit	short punch line after a long one	confident	informed	1	It drives engagement	-
+1672	2:19:06	It causes the viewer to think and actually probably identify what they are going to actually do and then increases the likelihood that they will change their actions.	Continue:add	Solution:benefit	-	confident	informed	1	increases the likelihood	-
+1673	2:19:14	So, an example of this is if you're struggling with trying to do everything yourself and burning out, try delegating and training your team.	Continue:example-of	Proof:example	direct you	calm teacher	informed	1	try delegating and training your team	-
+1674	2:19:22	Please, what I would love to hear from you, comment below, tell me which of these tactics you're going to use in training your team and delegating some of the tasks that you currently have on your plate so that you no longer are the one trying to do everything so you don't burn out.	Continue:example-of	Proof:example	direct you	sincere	informed	1	comment below, tell me which of these tactics	Sample CTA wording inside the lesson, not a real CTA.
+1675	2:19:35	Now, ultimately, what this does is it bridges the gap between engagement and viewership and actually taking action.	Continue:explain	Payoff:conclusion	-	confident	informed	1	bridges the gap	-
+1676	2:19:44	And that's the ultimate goal of educational content.	Escalate:sharper claim	Payoff:lesson	superlative	confident	informed	2	the ultimate goal of educational content	-
+1677	2:19:46	Now, we have two more sections here on story.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; specific number	matter-of-fact	curious	1	two more sections here on story	-
+1678	2:19:48	And then right after that, I am going to go very in-depth on what I believe educational content is, what its purpose is, and how you should go about making it.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	2	go very in-depth	-
+1679	2:19:57	But first, we're going to dive a little bit deeper into more around storytelling, which brings us to the best types of stories to tell.	Pivot:back to main topic	Setup:context	superlative	calm teacher	curious	1	the best types of stories to tell	-
+1680	2:20:06	Not all stories work equally as well in content.	Continue:add	Claim:assertion	-	confident	curious	1	Not all stories work equally	-
+1681	2:20:08	The best ones fall into these categories.	Continue:explain	Teach:framework name	tease of what's coming	calm teacher	curious	1	fall into these categories	-
+1682	2:20:10	The first one is origin stories.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	The first one is origin stories	-
+1683	2:20:12	Uh people love this one.	Judge:praise	Claim:assertion	-	confident	informed	1	people love this one	-
+1684	2:20:15	Now, if you start your journey of making content and you do this for several years, I promise you, you're going to get bored of your origin story and you're going to get to the point where you start telling your content team, "Stop cutting that.	Continue:explain	Claim:prediction	direct you	confident	called out	2	you're going to get bored	-
+1685a	2:20:25	Stop including that."	Continue:add	Claim:prediction	rule of three or repetition	amused	called out	1	Stop including that	Voices the creator talking to their own content team.
+1685b	2:20:25	Do not do that.	Disagree:correct	Teach:warning	short punch line after a long one; direct you	urgent	called out	2	Do not do that	-
+1686	2:20:28	You need to treat your content like you're always trying to reach a cold audience because that's what you're trying to do.	Continue:explain	Teach:tip	-	confident	informed	2	always trying to reach a cold audience	-
+1687	2:20:36	And guess what's so unique about a cold audience?	Continue:explain	Setup:rhetorical question	unanswered question	confident	curious	2	guess what's so unique	-
+1688	2:20:37	They don't know your origin story.	Answer:answers own question	Payoff:reveal	short punch line after a long one	confident	validated	2	They don't know your origin story	-
+1689	2:20:39	Origin stories are what people resonate with, in my opinion, the most.	Escalate:sharper claim	Claim:assertion	superlative	confident	informed	2	in my opinion, the most	-
+1690	2:20:44	It's how you got to where you are.	Continue:explain	Setup:definition	-	calm teacher	informed	1	how you got to where you are	-
+1691	2:20:47	It's the thing that you're going to tell that is going to be the most relatable for the audience watching.	Continue:explain	Claim:assertion	superlative	confident	informed	1	the most relatable	-
+1692	2:20:50	The thing that's not relatable is where you're at right now.	Continue:add	Contrast:before/after	-	confident	surprised	2	not relatable is where you're at right now	-
+1693	2:20:54	Let's say you're a very successful businesswoman and you've built a massive business and you have, you know, your $500 million net worth.	Continue:example-of	Proof:example	specific number	calm teacher	curious	1	$500 million net worth	-
+1694	2:21:02	You're huge.	Continue:add	Proof:example	short punch line after a long one	amused	amused	1	You're huge.	-
+1695a	2:21:02	You're on the cover of Forbes, all this crazy	Continue:add	Proof:example	named person or brand	amused	amused	1	on the cover of Forbes	A word after "crazy" looks dropped from the captions.
+1695b	2:21:02	That is not relatable.	Judge:verdict	Claim:assertion	short punch line after a long one	confident	surprised	2	That is not relatable	-
+1696	2:21:06	But how you went from being a barista at Starbucks, barely making ends meet, all the way to that point, that is what we, the audience, are going to resonate with.	Reverse:twist	Contrast:before/after	named person or brand	sincere	hopeful	2	from being a barista at Starbucks	-
+1697	2:21:15	So really, please lean into your origin story.	Continue:explain	Teach:tip	-	sincere	motivated	2	lean into your origin story	-
+1698	2:21:18	This tells the audience why you are doing what you're doing.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	why you are doing what you're doing	-
+1699	2:21:23	Okay?	Continue:add	Aside:self-talk or meta	-	calm teacher	informed	1	Okay?	-
+1700	2:21:23	This gives us the understanding, right?	Continue:explain	Claim:assertion	-	calm teacher	informed	1	gives us the understanding	-
+1701	2:21:26	This is the Peter Parker getting bit by the spider.	Continue:example-of	Proof:analogy	named person or brand	calm teacher	informed	1	Peter Parker getting bit by the spider	-
+1702	2:21:28	This is Batman encountering the terrible situation with his parents.	Continue:add	Proof:analogy	named person or brand	calm teacher	informed	1	Batman encountering the terrible situation	-
+1703	2:21:33	This also gives insight to pivotal moments that shaped your career and shaped who you are as a person.	Continue:add	Claim:assertion	-	calm teacher	informed	1	pivotal moments that shaped your career	-
+1704	2:21:40	We are a collective of everything that has happened in our life up to this point.	Pivot:zoom out	Claim:generalization	-	sincere	informed	1	a collective of everything that has happened	-
+1705	2:21:44	And if you don't share that with your audience, they're not going to truly understand why you do what you do, why you say things the way you say them, why you act the way you act.	Continue:explain	Stakes:cost of not acting	rule of three or repetition	sincere	informed	2	not going to truly understand	-
+1706	2:21:53	So this is me right now committing to you guys.	Pivot:zoom in	Connect:care or values	direct you	sincere	hopeful	2	me right now committing to you guys	-
+1707	2:21:55	I am going to continue to dive deeper and deeper over the next year into my origin story, into why I operate and think the way that I think.	Continue:explain	Re-hook:tease ahead	tease of what's coming	sincere	curious	2	dive deeper and deeper over the next year	-
+1708	2:22:04	For example, we talked about how we shape the environment for filming.	Callback:returns to an earlier point	Proof:example	-	calm teacher	informed	1	how we shape the environment for filming	-
+1709	2:22:06	There are a lot of things that occurred in my life leading up to working on set that allowed me to have a completely different perspective and insight into how to make talent feel comfortable.	Continue:explain	Connect:personal backstory	-	sincere	curious	1	things that occurred in my life	-
+1710	2:22:21	Another example is the first video that we put out on YouTube talking about my career journey, right?	Callback:to another video	Proof:example	-	matter-of-fact	informed	1	the first video that we put out	-
+1711	2:22:24	I literally tell you in that video how at 15 years old, Sean Kel gave me the book Crush It by Gary Vaynerchuk.	Continue:explain	Connect:personal backstory	named person or brand; specific number	sincere	informed	1	the book Crush It by Gary Vaynerchuk	-
+1712	2:22:31	I read it and forever changed how I viewed my career.	Continue:add	Connect:personal backstory	-	sincere	moved	2	forever changed how I viewed my career	-
+1713	2:22:34	I all of a sudden realized I could do video content.	Continue:add	Connect:personal backstory	-	sincere	informed	1	I could do video content	-
+1714a	2:22:38	And so it gives you insight to so many different things.	Continue:explain	Payoff:conclusion	-	calm teacher	informed	1	gives you insight	-
+1714b	2:22:38	why I chose this career path, how I've navigated it, why I've overemphasized social media even at the time when the majority of marketers and my counterparts were talking about how it was a fad.	Continue:example-of	Connect:personal backstory	rule of three or repetition	confident	informed	1	talking about how it was a fad	-
+1715	2:22:50	You also gain insight on probably why I referenced Gary so much throughout this course in a lot of different speeches and podcasts that I do because Gary has had such a huge impact on my life.	Continue:add	Connect:personal backstory	named person or brand	sincere	informed	1	such a huge impact on my life	-
+1716	2:22:59	But if you didn't know the fact that I read his book when I was 15 years old in high school and decided to completely change the trajectory and course of my life, you'd be like, "Wow, this guy references Gary a lot.	Continue:explain	Viewer voice:voices an objection	named person or brand; specific number	amused	amused	1	this guy references Gary a lot	Imagined viewer's thought.
+1717	2:23:10	It's kind of interesting.	Continue:add	Viewer voice:voices an objection	-	amused	amused	1	kind of interesting	Imagined viewer's thought.
+1718	2:23:12	It's kind of weird.	Escalate:sharper claim	Viewer voice:voices an objection	rule of three or repetition	amused	amused	1	kind of weird	Imagined viewer's thought.
+1719a	2:23:14	Why does he like Gary so much?"	Continue:add	Viewer voice:voices an objection	unanswered question; named person or brand	amused	amused	1	Why does he like Gary so much?	Imagined viewer's thought.
+1719b	2:23:14	And this gives insight as to why.	Answer:closes a question	Payoff:conclusion	-	calm teacher	informed	1	this gives insight as to why	-
+1720	2:23:16	The next one that people really relate to is failure stories.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	failure stories	-
+1721	2:23:21	I think most humans have one thing in common, which is we fail.	Continue:explain	Claim:generalization	short punch line after a long one	sincere	validated	2	which is we fail	-
+1722	2:23:24	By telling failure stories, what you do is you become relatable to your audience and you build more trust with them.	Continue:explain	Claim:assertion	-	confident	informed	1	build more trust with them	-
+1723	2:23:32	People trust vulnerability more than they trust success.	Escalate:sharper claim	Claim:generalization	-	confident	surprised	2	trust vulnerability more than they trust success	-
+1724	2:23:35	They trust failure more than they trust wins.	Continue:add	Claim:generalization	rule of three or repetition	confident	surprised	2	trust failure more than they trust wins	-
+1725	2:23:38	If you do tell these stories, don't only talk about what went wrong.	Continue:add	Teach:warning	direct you	calm teacher	informed	1	don't only talk about what went wrong	-
+1726	2:23:42	Don't make it just a sob story.	Continue:explain	Teach:warning	short punch line after a long one	calm teacher	informed	1	Don't make it just a sob story	-
+1727	2:23:44	You hopefully gained lessons and insights from that failure, from that loss, from those mistakes.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	gained lessons and insights	-
+1728	2:23:50	And what you can do is not only did you learn from it,	Continue:add	Teach:tip	-	calm teacher	informed	1	not only did you learn from it	-
+1729	2:23:55	but you can help others learn from it and avoid having to make the investment of time, money, whatever that you did and lost in your mistake.	Escalate:sharper claim	Teach:tip	-	sincere	motivated	2	help others learn from it	-
+1730	2:24:04	And so ultimately you are servicing your audience or providing value, usefulness, so that they can then make different decisions and avoid that pitfall altogether.	Continue:explain	Payoff:conclusion	-	sincere	informed	1	servicing your audience or providing value	-
+1731	2:24:14	For example, referencing the career video again because at the time of recording this, it's the only video that I've put out on YouTube.	Callback:to another video	Proof:personal story	-	matter-of-fact	curious	1	referencing the career video again	-
+1732	2:24:19	I share the story of how I thought I was a hot shot, big shot.	Continue:explain	Proof:personal story	-	amused	amused	1	I was a hot shot, big shot	-
+1733	2:24:24	I signed two I502 legal cannabis companies in Washington state and I had tripled my income and I was like, I was the big man.	Continue:add	Proof:personal story	specific number	amused	impressed	2	I had tripled my income	-
+1734a	2:24:32	I was hot	Continue:add	Proof:personal story	short punch line after a long one	amused	amused	1	I was hot	A word after "hot" looks dropped from the captions.
+1734b	2:24:32	And then that same client cut my monthly compensation in half and I had to go fire three friends that I had hired.	Reverse:plot turn	Proof:personal story	pattern break; specific number	vulnerable	surprised	3	cut my monthly compensation in half	-
+1735	2:24:43	Again, Mr. big shot immediately brought down to low very very disappointed little Caleb.	Judge:verdict	Proof:personal story	-	vulnerable	amused	2	very very disappointed little Caleb	-
+1736	2:24:51	It was brutal.	Escalate:sharper claim	Proof:personal story	short punch line after a long one	vulnerable	moved	2	It was brutal	-
+1737	2:24:51	And I shared that story.	Continue:add	Proof:personal story	-	sincere	informed	1	I shared that story	-
+1738	2:24:53	But not only did I share the story, I shared what I learned and how I will never make that mistake again.	Continue:add	Payoff:lesson	topper	sincere	informed	1	never make that mistake again	-
+1739	2:24:59	And what I tried to do is articulate in a very clear way how you, the viewer, can avoid the same mistake in your craft, in your career, in your business.	Continue:explain	Payoff:lesson	direct you; rule of three or repetition	sincere	hopeful	1	how you, the viewer, can avoid	-
+1740	2:25:09	Now, as much as I think sharing the losses and the failure stories are very important, it's also extremely important to emphasize your success stories.	Continue:add	Teach:tip	-	confident	informed	1	emphasize your success stories	-
+1741	2:25:17	Otherwise, people will just think that you are a failure constantly learning.	Continue:explain	Stakes:cost of not acting	-	amused	amused	1	a failure constantly learning	-
+1742	2:25:20	And that's not what we want.	Continue:add	Stakes:cost of not acting	short punch line after a long one	matter-of-fact	informed	1	that's not what we want	-
+1743	2:25:22	We want to actually create the association between you and the success that you have had.	Continue:explain	Teach:tip	-	calm teacher	informed	1	association between you and the success	-
+1744	2:25:27	More on that in a little bit.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	More on that in a little bit	-
+1745	2:25:29	But what you want to do is show before and after transformations.	Pivot:back to main topic	Teach:tip	-	calm teacher	informed	1	show before and after transformations	-
+1746	2:25:32	Okay?	Continue:add	Aside:self-talk or meta	-	calm teacher	informed	1	Okay?	-
+1747	2:25:32	So ideally, these success stories end up being the proof that validates that you are the right person to be listening to on this subject matter.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	the proof that validates	-
+1748	2:25:40	And when you validate that you are the right person to listen to on the subject matter, what you're doing is increasing trust in the viewer.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	increasing trust in the viewer	-
+1749	2:25:47	And if you increase trust in the viewer, a lot of magical things happen.	Escalate:raise stakes	Stakes:gain	open loop	confident	curious	2	a lot of magical things happen	-
+1750	2:25:52	And if you start to highlight small wins that became big results, this starts to build on your credibility.	Continue:add	Teach:tip	-	calm teacher	informed	1	small wins that became big results	-
+1751	2:25:59	For example, I like to reference as often as possible how I worked with Gary to grow his Tik Tok from 300,000 followers to 3.5 million in just 3 months.	Continue:example-of	Proof:number	specific number; named person or brand	confident	impressed	3	300,000 followers to 3.5 million	-
+1752	2:26:10	And by doing this, I am providing you with credibility or proof that what I'm about to say is valid because I have had success in this realm.	Continue:explain	Claim:assertion	-	confident	informed	1	providing you with credibility or proof	-
+1753	2:26:21	Another one is customer and client success.	Continue:add	Teach:framework name	-	calm teacher	informed	1	customer and client success	-
+1754	2:26:23	This is more proof that not only can you execute something for yourself,	Continue:explain	Claim:assertion	-	calm teacher	informed	1	execute something for yourself	-
+1755a	2:26:27	but you can do it for others.	Escalate:sharper claim	Claim:assertion	-	confident	informed	1	you can do it for others	-
+1755b	2:26:27	you can replicate this success.	Continue:explain	Claim:assertion	-	confident	informed	1	you can replicate this success	-
+1756	2:26:29	And if you can replicate this success, then why would you, the viewer, not believe that you could do the same thing?	Escalate:sharper claim	Setup:rhetorical question	direct you	confident	hopeful	2	why would you, the viewer, not believe	Rhetorical question left for the viewer to answer.
+1757	2:26:37	This is another moment where you get to let the audience see themselves in your content.	Continue:explain	Claim:assertion	-	calm teacher	hopeful	1	see themselves in your content	-
+1758	2:26:43	Ideally, they see themselves in your success story and then they go and take action and get that same success.	Continue:explain	Stakes:gain	-	sincere	hopeful	1	get that same success	-
+1759	2:26:48	An example would be I met with an agency owner about 2 years ago.	Continue:example-of	Proof:case study	specific number	calm teacher	curious	1	met with an agency owner	-
+1760	2:26:52	They were asking me, "How do I get more out of my editors?	Continue:explain	Proof:case study	-	matter-of-fact	curious	1	get more out of my editors?	Quotes the agency owner.
+1761a	2:26:55	How do I get them to be better and up to speed?"	Continue:add	Proof:case study	-	matter-of-fact	curious	1	better and up to speed?	Quotes the agency owner.
+1761b	2:26:55	And I shared with him a very very simple tactic and it comes from the principle of let them know what you like so they do more of it.	Answer:closes a question	Teach:tip	-	calm teacher	informed	2	let them know what you like	-
+1762	2:27:04	And what I told him is I said instead of only leaving comments on frame of all the things that you want your editor to do differently, spend at least the same amount of time leaving comments on reinforcing what you want them to continue doing.	Continue:explain	Teach:tip	-	calm teacher	informed	1	spend at least the same amount of time	-
+1763	2:27:19	Because editors, if you only get notes on what you should change, well, you don't know if the client liked what you did on, you know, minute 1313.	Continue:explain	Problem:obstacle	-	empathetic	informed	1	you don't know if the client liked	-
+1764	2:27:28	And so then they have to spend energy on the next edit wondering, should I continue doing subtitles that way?	Continue:explain	Problem:obstacle	-	empathetic	informed	1	should I continue doing subtitles that way?	-
+1765	2:27:34	Should I still do transitions in the same way?	Continue:add	Problem:obstacle	rule of three or repetition	empathetic	informed	1	Should I still do transitions	-
+1766	2:27:36	They don't know.	Continue:add	Problem:obstacle	short punch line after a long one	matter-of-fact	informed	1	They don't know	-
+1767	2:27:36	And they have to expend effort in guessing what you liked.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	expend effort in guessing	-
+1768	2:27:40	So call it what you like equally, if not more than what you want changed.	Callback:recap	Teach:tip	-	confident	informed	2	call it what you like equally	-
+1769	2:27:44	And he texted me about a year after that and told me it was the greatest insight that he had ever heard in training a team.	Continue:add	Proof:case study	superlative	confident	impressed	2	the greatest insight that he had ever heard	-
+1770	2:27:51	And his output and quality, and by quality, I mean the performance of the content increased and went better for his clients.	Continue:add	Proof:case study	-	confident	impressed	1	the performance of the content increased	-
+1771	2:27:58	And his client retention increased because one of the common problems that a lot of agencies experience is high client churn due to poor editors.	Escalate:raise stakes	Proof:case study	-	confident	impressed	1	his client retention increased	-
+1772	2:28:07	Well, this changed how he trained his editors and it changed his agency forever.	Escalate:sharper claim	Payoff:conclusion	-	confident	impressed	2	changed his agency forever	-
+1773	2:28:12	There's an example of me sharing a client success story.	Judge:verdict	Aside:self-talk or meta	-	matter-of-fact	informed	1	an example of me sharing	-
+1774	2:28:16	The final one that I'm going to share with you is industry stories.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	The final one	-
+1775a	2:28:17	Now, I like to take a contrarian view to this because what you don't want to do is just be another person that's agreeing with everybody else and regurgitating all the same	Continue:explain	Claim:assertion	-	defiant	informed	2	regurgitating all the same	A word after "same" looks dropped from the captions.
+1775b	2:28:17	So, if you have the same opinion as other people, ah, I mean, yeah, sure, make the content, put your opinion out there,	Agree:concede	Viewer voice:permission	direct you	matter-of-fact	informed	1	yeah, sure, make the content	-
+1776	2:28:31	but I don't think that you're going to find that is as effective at catching attention and sparking conversation.	Reverse:twist	Claim:assertion	-	confident	informed	2	as effective at catching attention	-
+1777	2:28:37	And so what I would encourage you to do is look at what the people in your industry are talking about.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	look at what the people in your industry	-
+1778	2:28:42	And when you have a differing opinion, put it out respectfully, of course.	Continue:add	Teach:step	-	calm teacher	informed	1	put it out respectfully	-
+1779	2:28:46	Don't be talking and naming names and stuff,	Continue:add	Teach:warning	-	calm teacher	informed	1	naming names	-
+1780	2:28:49	but share the industry trope that everybody touts as gospel.	Continue:add	Teach:step	-	confident	informed	1	everybody touts as gospel	-
+1781	2:28:50	And then share your contrary belief or your view on it.	Continue:add	Teach:step	-	calm teacher	informed	1	share your contrary belief	-
+1782	2:28:56	An example here is maybe you call out the fact that a lot of people are encouraging content creators to make heavy calls to action for their offer in their organic content.	Continue:example-of	Proof:example	-	calm teacher	informed	1	heavy calls to action for their offer	-
+1783	2:29:07	And maybe you believe differently like I do.	Continue:add	Contrast:them vs us	-	confident	curious	1	believe differently like I do	-
+1784	2:29:08	Maybe you start the video off by saying never tell your audience about your offer in your organic content.	Continue:example-of	Proof:example	pattern break	confident	surprised	2	never tell your audience about your offer	-
+1785	2:29:14	And then you expand on it.	Continue:add	Teach:step	-	calm teacher	informed	1	you expand on it	-

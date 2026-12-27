@@ -1,0 +1,23 @@
+[
+ {
+  "Name": "Papel picado",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Mexican tissue paper banners cut into lace-like pictures, hung over streets for feasts.",
+  "How to spot it": "Color: Hot pink #E5398B, orange, turquoise, purple, yellow<br />Type: Letters cut out of the sheet; pair with a stencil font such as Allerta Stencil<br />Light: Sky or light shines through the holes<br />Shape: Mirrored left and right, all parts connected, zigzag lower edge, string on top",
+  "In a GTM post or video": "A row of paper flags for a launch, each flag one new feature cut out of the paper.",
+  "Works well in": "Parties, launches and good news.",
+  "Effort": 2,
+  "Recipe": "Fold tissue paper twice, cut, unfold and photograph against the sky. In Figma subtract shapes from a rectangle and mirror it.",
+  "Prompt": "row of colorful tissue paper banners on a string against blue sky, each cut with a symmetrical pattern of flowers and birds, light shining through, zigzag bottom edge, slight movement in the wind",
+  "Watch out": "Parts that float free. In real paper every piece must hang on another. Skulls belong to Day of the Dead, so leave them for that time and explain them.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Adorno_de_papel_picado_en_la_calle_Carranza_de_Aguascalientes_02.jpg/960px-Adorno_de_papel_picado_en_la_calle_Carranza_de_Aguascalientes_02.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/b/bc/Romero%27s_papel_picado.jpg"
+  ],
+  "Source and license": "Papel picado over Carranza street, Aguascalientes, Luis Alvaz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Adorno_de_papel_picado_en_la_calle_Carranza_de_Aguascalientes_02.jpg; Papel picado, Herminia Albarran Romero, Public domain, https://commons.wikimedia.org/wiki/File:Romero's_papel_picado.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Papel_picado",
+  "Style id": "papel-picado",
+  "Order": 266
+ }
+]

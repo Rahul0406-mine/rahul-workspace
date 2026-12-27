@@ -1,0 +1,20 @@
+1	00:00	You should be asking this model significantly more questions and kind of prompts you give.	Start:-	Hook:bold claim	direct you	confident	called out	3	asking this model significantly more questions	Caption garbled ("and kind of prompts you give", likely "than prompts").
+2	00:04	You should be leaning on it to have the taste now and to have the ideas and to do the brainstorming itself.	Continue:explain	Claim:rule	direct you; rule of three or repetition	confident	curious	2	to have the taste now	-
+3	00:10	Say you're a basketball player and you get a day to spend with Michael Jordan.	Continue:example-of	Proof:analogy	direct you; named person or brand	calm teacher	curious	2	a day to spend with Michael Jordan	-
+4	00:16	Do you go there and just like tell Michael Jordan what to do, how to teach you things?	Continue:add	Setup:rhetorical question	named person or brand	calm teacher	curious	2	just like tell Michael Jordan what to do	-
+5	00:20	You go, hey, MJ, show me how to shoot.	Continue:example-of	Proof:analogy	named person or brand	amused	amused	1	hey, MJ, show me how to shoot	Acts out the wrong approach.
+6	00:20	Okay, MJ, show me how to dribble.	Continue:add	Proof:analogy	rule of three or repetition	amused	amused	1	MJ, show me how to dribble	-
+7	00:20	You go there and you ask Michael Jordan, what should I be learning?	Answer:answers own question	Contrast:old way vs new way	named person or brand	confident	informed	2	what should I be learning?	-
+8	00:25	What's the best way for me to learn this?	Continue:example-of	Proof:analogy	rule of three or repetition	calm teacher	informed	1	What's the best way for me to learn this?	-
+9	00:25	How do I get better at this?	Continue:add	Proof:analogy	rule of three or repetition	calm teacher	informed	1	How do I get better at this?	-
+10	00:30	If I want to dominate my team, what should I be doing?	Continue:add	Proof:analogy	-	calm teacher	informed	1	If I want to dominate my team	-
+11	00:30	And you ask him more questions than like commands you give him, right?	Callback:returns to the hook	Payoff:lesson	-	calm teacher	validated	2	more questions than like commands	-
+12	00:35	And it's the same way with Asterix 6-3.	Pivot:back to main topic	Claim:assertion	named person or brand	confident	informed	2	it's the same way with Asterix 6-3	Model name is garbled in the captions ("Asterix 6-3").
+13	00:35	You're now dealing with an intelligence, which I think is now above everything else, right?	Escalate:sharper claim	Claim:assertion	superlative	awed	impressed	2	above everything else	-
+14	00:42	Genius level stuff.	Continue:add	Claim:assertion	short punch line after a long one	awed	impressed	2	Genius level stuff	-
+15	00:47	You don't go and you just kind of prompt it like you normally do.	Continue:explain	Teach:warning	direct you	calm teacher	called out	2	prompt it like you normally do	-
+16a	00:47	You go, you ask way more questions	Continue:explain	Contrast:old way vs new way	direct you	confident	informed	2	you ask way more questions	-
+16b	00:47	you say hey if i want to build this game what's the best way for me to make it triple a	Continue:example-of	Proof:example	-	calm teacher	informed	1	what's the best way for me to make it triple a	-
+16c	00:47	what's the best way for me to make the gameplay engaging	Continue:add	Proof:example	rule of three or repetition	calm teacher	informed	1	make the gameplay engaging	-
+16d	00:47	if you're building a sas you don't go hey build an engaging onboarding where the user can get through quickly and they learn everything you don't know	Continue:example-of	Teach:warning	direct you	calm teacher	called out	1	you don't go hey build an engaging onboarding	"you don't know" at the end is a caption stutter, kept in the line.
+16e	00:47	you go what's the best way to build an onboarding that will keep the user engaged 10 years from now.	Continue:explain	Teach:tip	specific number	confident	motivated	2	keep the user engaged 10 years from now	Script ends here with no CTA.

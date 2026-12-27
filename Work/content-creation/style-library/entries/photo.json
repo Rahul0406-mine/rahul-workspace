@@ -1,0 +1,2036 @@
+[
+ {
+  "id": "window-light",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Window light portrait",
+  "oneLine": "A person lit by one ordinary window from the side, soft and calm, the oldest and cheapest good light there is.",
+  "recognize": {
+   "color": "Quiet and natural: real skin, muted room colors, pale daylight on one side and gentle grey shadow on the other.",
+   "type": "A calm serif such as Lora or a light sans such as Inter, small, placed in the dark side of the room.",
+   "light": "One window at 45 to 90 degrees to the face. Large and close, so shadow edges are soft and slide slowly from light to dark. No second lamp.",
+   "shape": "Head and shoulders or waist up, eye level, 50 mm look (2x on a phone). Often the window frame or curtain is in view."
+  },
+  "usedWell": "Vermeer's The Milkmaid is the painted model for it: one window on the left, everything else falls off. Works for founder portraits, interviews and calm talking videos.",
+  "gtm": "Rahul sits side on to a window reading a printed job post with one line circled. Caption beside him: 'Find the buying signal first'.",
+  "effort": {
+   "score": 1,
+   "why": "One window and a chair. Mark the spot with tape and repeat it in five minutes, but only in daylight."
+  },
+  "prompt": "Waist-up portrait of a person seated beside a large window, soft daylight from camera left, gentle shadow across the far cheek, plain dim room behind, thin white curtain at the frame edge, relaxed face looking toward the glass, eye-level 50mm view, natural skin texture, quiet and thoughtful mood, no other lamps.",
+  "recipe": "Turn off all room lights. Sit about 1 m from the window with your shoulder toward it, then turn your nose 45 degrees back to the glass. Phone on a stand 1.5 m away at eye height, 2x lens, 10 second timer with burst. Camera: f/2.8, 1/125 s, ISO 400. If the far side is too dark, stand white card 50 cm away on that side. If sun hits you directly, tape baking paper or a thin curtain over the glass.",
+  "watchOut": "Leaving the ceiling lamp on. It adds yellow light from above and kills the soft side shadow.",
+  "related": [
+   "environmental-portrait",
+   "rembrandt-light",
+   "split-light",
+   "low-key-portrait"
+  ],
+  "links": [
+   {
+    "label": "The Milkmaid, Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2344"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/window-light-1.jpg",
+    "kind": "real",
+    "title": "WINDOW LIGHT PORTRAIT",
+    "author": "oihanabidart",
+    "date": "",
+    "source": "https://www.flickr.com/photos/144045944@N07/31476119036",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "One window from the side, soft shadow across the far cheek, plain wall."
+   },
+   {
+    "file": "images/photo/window-light-2.jpg",
+    "kind": "real",
+    "title": "Looking Out The Car Window (Unsplash)",
+    "author": "João Silas joaosilas",
+    "date": "2017-03-21",
+    "source": "https://commons.wikimedia.org/wiki/File:Looking_Out_The_Car_Window_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Daylight through a car window falls on the face, the inside stays dark."
+   }
+  ]
+ },
+ {
+  "id": "environmental-portrait",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Environmental portrait",
+  "oneLine": "A portrait of someone in the place where they work or live, so the room tells you who they are.",
+  "recognize": {
+   "color": "Whatever the place really has: wood, metal, paper, screens. The clothes stay plainer than the room.",
+   "type": "A sturdy sans such as Work Sans, with name and role set small like a magazine caption.",
+   "light": "Light that belongs to the place, usually a window or a work lamp from the side, soft to medium hard. The face is a little brighter than the room.",
+   "shape": "Person takes a third to a half of the frame, tools and space around them sharp enough to read. 24 to 35 mm view, eye level, subject looking at the camera."
+  },
+  "usedWell": "Arnold Newman's 1946 portrait of Igor Stravinsky at a grand piano is the classic. August Sander's portraits of German tradespeople do the same job. Good for about pages and first posts.",
+  "gtm": "Rahul at his own desk, looking at the camera, with a wall of sticky notes behind him that map one outreach system from signal to email.",
+  "effort": {
+   "score": 2,
+   "why": "The room is already there. The work is tidying the frame and choosing three objects that say something."
+  },
+  "prompt": "Environmental portrait of a person standing in their small workshop, looking calmly at the camera, tools and shelves clearly visible around them, side light from a window on the left, 35mm eye-level view, subject filling the middle third, real clutter arranged in clean layers, honest and proud mood, natural skin and surfaces.",
+  "recipe": "Pick three objects that explain your work and remove everything else that is bright or branded. Use the main 1x phone lens, 2 m away, chest height. Window at your side, laptop or lamp as a small second glow. Camera: 35 mm, f/4 so the room stays readable, 1/100 s, ISO 800. Tape an X on the floor, set a 10 second timer with burst, and shoot three poses: standing, leaning, hands busy.",
+  "watchOut": "The room swallows the person. If you cannot find the face in one second on a phone, step closer or darken the background.",
+  "related": [
+   "documentary-photo",
+   "hands-and-detail",
+   "desk-and-workspace",
+   "window-light"
+  ],
+  "links": [
+   {
+    "label": "Arnold Newman, official archive",
+    "url": "https://arnoldnewman.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/environmental-portrait-1.jpg",
+    "kind": "real",
+    "title": "Indian man standing in doorway (Unsplash)",
+    "author": "Abhas Mishra abhas1108",
+    "date": "2016-10-27",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_man_standing_in_doorway_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A man stands in a painted doorway, clothes and place tell who he is."
+   }
+  ]
+ },
+ {
+  "id": "desk-and-workspace",
+  "group": "photo",
+  "family": "Everyday and story",
+  "name": "Desk and workspace",
+  "oneLine": "The working table as the picture: laptop, notebook, cup and lamp, showing the job without showing a face.",
+  "recognize": {
+   "color": "Two or three material colors such as wood, white and black, plus one small accent object.",
+   "type": "A neat sans such as Inter or a mono such as JetBrains Mono, set on the empty part of the table or wall.",
+   "light": "A window from the side or one desk lamp from above left. Soft daylight looks fresh, a single lamp at night looks focused.",
+   "shape": "Shot from sitting eye height or a 45 degree angle above the table. Straight edges, laptop turned slightly, clear space on one side."
+  },
+  "usedWell": "The Workspaces newsletter is built on photos of people's desks. It also suits build logs, tool lists and article covers.",
+  "gtm": "A laptop with a simple hand-drawn flow on screen, a notebook with 'Watch, Check, Write' in pen, and empty wood on the right for the post title.",
+  "effort": {
+   "score": 1,
+   "why": "The desk is already set up. Wipe it, move four things, take the picture."
+  },
+  "prompt": "Tidy wooden work desk seen from a 45 degree angle, open laptop with a plain blurred screen, paper notebook with a pen, ceramic cup, small desk lamp, soft window light from the left, long gentle shadows, empty table space on the right for text, 35mm view, calm focused morning mood, realistic materials.",
+  "recipe": "Clear the desk, then put back only laptop, notebook, pen and one personal object. Window on the left, room lights off. Phone at 45 degrees, 80 cm away, 2x lens to avoid bent edges. Turn on the grid and line the table edge up with it. Lower screen brightness to about 40 percent so it does not glow white. Camera: f/4, 1/60 s on a stand, ISO 400. For video, hang the phone from a lamp arm and film your hands typing.",
+  "watchOut": "Looking like a stock photo: spotless white desk, plant, latte. Keep one true mess such as crossed-out notes. Hide private data on the screen.",
+  "related": [
+   "hands-and-detail",
+   "flat-lay-photo",
+   "behind-the-scenes",
+   "environmental-portrait"
+  ],
+  "links": [
+   {
+    "label": "Workspaces newsletter",
+    "url": "https://www.workspaces.xyz/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/desk-and-workspace-1.jpg",
+    "kind": "real",
+    "title": "Laptop on a desk",
+    "author": "Radek Grzybowski",
+    "date": "2016-02-19",
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Laptop, lamp and notebook at night, one warm lamp doing most of the work."
+   },
+   {
+    "file": "images/photo/desk-and-workspace-2.jpg",
+    "kind": "real",
+    "title": "Desktop Workspace (Unsplash)",
+    "author": "Carl Heyerdahl carlheyerdahl",
+    "date": "2016-12-29",
+    "source": "https://commons.wikimedia.org/wiki/File:Desktop_Workspace_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Bright daylight desk with a large screen, keyboard and plants, no person."
+   }
+  ]
+ },
+ {
+  "id": "clean-studio-headshot",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Clean studio headshot",
+  "oneLine": "A sharp, friendly head and shoulders portrait on a plain backdrop, the standard profile picture.",
+  "recognize": {
+   "color": "One flat backdrop, usually mid grey, white or a single soft color. Plain dark or mid-tone clothes.",
+   "type": "A clear sans such as Inter or Poppins next to the cut-out head, never on the face.",
+   "light": "One large soft light slightly above and to the side of the camera, with a reflector or second soft light lifting the shadows. Small bright dot in both eyes.",
+   "shape": "Cropped from mid chest to just above the hair, eyes on the upper third, 85 mm look, shoulders turned a little, face to the camera."
+  },
+  "usedWell": "Company team pages, speaker cards and LinkedIn profile photos. Portrait photographer Peter Hurley is well known for this kind of tight, bright headshot.",
+  "gtm": "Rahul's head and shoulders on flat grey as the fixed picture in every post cover, with the title 'Find the buying signal' on the empty side.",
+  "effort": {
+   "score": 2,
+   "why": "One session gives months of pictures. Setting a wall, a window and a lamp takes about an hour."
+  },
+  "prompt": "Studio headshot of a person in a plain dark shirt, head and shoulders, smooth mid-grey background, large soft light just above and left of the camera, gentle fill from the right, small catchlights in both eyes, 85mm view, sharp eyes, slight natural smile, clean edges, open and trustworthy mood.",
+  "recipe": "Stand 1.5 m in front of a plain wall so your shadow misses it. Face a window straight on, turned about 30 degrees. Put the LED lamp behind baking paper on the darker side, low power. Phone at eye height, 2 m away, 2x or 3x lens, never the wide lens. Camera: 50 mm or longer, f/4, 1/125 s, ISO 400. Use the timer with burst and shoot 40 frames: chin slightly forward and down, breathe out before each one. Remove the background in Canva or Photopea if you want a flat color.",
+  "watchOut": "Wide lens held at arm's length. It makes the nose big and the ears small. Heavy skin smoothing looks just as cheap.",
+  "related": [
+   "high-key-portrait",
+   "rembrandt-light",
+   "window-light",
+   "shallow-depth-of-field"
+  ],
+  "links": [
+   {
+    "label": "Peter Hurley",
+    "url": "https://peterhurley.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/clean-studio-headshot-1.jpg",
+    "kind": "real",
+    "title": "Gray-haired man portrait (Unsplash)",
+    "author": "Foto Sushi fotosushi",
+    "date": "2016-08-25",
+    "source": "https://commons.wikimedia.org/wiki/File:Gray-haired_man_portrait_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Plain grey backdrop with a soft glow, even light on the face, simple shirt."
+   },
+   {
+    "file": "images/photo/clean-studio-headshot-2.jpg",
+    "kind": "real",
+    "title": "Young Woman Headshot in Black and White For Resume",
+    "author": "Richard's Photography San Antonio",
+    "date": "",
+    "source": "https://www.flickr.com/photos/7587144@N04/39101514312",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "Black and white version: head and shoulders, smile, plain dark backdrop, soft light."
+   }
+  ]
+ },
+ {
+  "id": "behind-the-scenes",
+  "group": "photo",
+  "family": "Everyday and story",
+  "name": "Behind the scenes",
+  "oneLine": "A picture of the making, with camera, lights, cables or half-built work in view, so people trust the result.",
+  "recognize": {
+   "color": "Mixed and unplanned: black gear, bright screens, a lit set against a darker room.",
+   "type": "Handwriting such as Caveat with arrows, or a plain mono label naming each tool.",
+   "light": "The set light seen from outside: one bright pool where the work happens, dim surroundings, often from the side or back.",
+   "shape": "Wide view from behind or beside the action. The camera, stand or screen is in the foreground and the subject is smaller beyond it."
+  },
+  "usedWell": "Magnum photographers' pictures from the set of The Misfits in 1960 are famous examples. Today it suits build in public posts and video extras.",
+  "gtm": "A second phone shows Rahul's filming corner: taped script, lamp on books, laptop with the outreach flow. Title: 'How this post was made'.",
+  "effort": {
+   "score": 1,
+   "why": "A second phone on a shelf records while you do the real job."
+  },
+  "prompt": "Behind the scenes photo of a small home filming setup, phone on a tripod in the foreground, one person at a desk lit by a single soft lamp beyond it, cables and handwritten notes visible, dim room around the bright pool of light, 24mm wide view from the side, candid and honest mood, unposed.",
+  "recipe": "Put a second phone or webcam 2 to 3 m from your setup, off to the side, 1x or 0.5x lens. Keep the working lamp on and the rest of the room off, so the set is the brightest spot. Tap to focus on the person and lower exposure by one step. Shoot a video of the whole session at 4K, then pull stills from it, which means no timer. Camera: 24 mm, f/2.8, 1/60 s, ISO 1600.",
+  "watchOut": "Staging it so neatly that it reads as an ad for your gear. Show the problem you were solving, not the lamp.",
+  "related": [
+   "documentary-photo",
+   "desk-and-workspace",
+   "hands-and-detail",
+   "environmental-portrait"
+  ],
+  "links": [
+   {
+    "label": "Magnum Photos",
+    "url": "https://www.magnumphotos.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/behind-the-scenes-1.jpg",
+    "kind": "real",
+    "title": "Filming with an iPhone in Downtown Las Vegas (Unsplash)",
+    "author": "NeONBRAND neonbrand",
+    "date": "2016-12-20",
+    "source": "https://commons.wikimedia.org/wiki/File:Filming_with_an_iPhone_in_Downtown_Las_Vegas_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A camera operator with the full rig on the shoulder, so the tool is the subject, not the finished film."
+   },
+   {
+    "file": "images/photo/behind-the-scenes-2.jpg",
+    "kind": "real",
+    "title": "Film Director and Crew",
+    "author": "AiClassEland at English Wikibooks",
+    "date": "7 June 2007 (original upload date)",
+    "source": "https://commons.wikimedia.org/wiki/File:Film_Director_and_Crew.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "shows": "A film crew around a camera outdoors, gear and people in full view."
+   }
+  ]
+ },
+ {
+  "id": "shallow-depth-of-field",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "Shallow depth of field",
+  "oneLine": "One thin slice is sharp and everything else melts into soft blur, so the eye has only one place to go.",
+  "recognize": {
+   "color": "Background turns into smooth patches of color. Small lamps become round glowing discs.",
+   "type": "A clean white sans such as Inter in the blurred area, where nothing competes with it.",
+   "light": "Any light works. Small lamps or sun through leaves far behind the subject make the round discs.",
+   "shape": "Long lens and wide open aperture, subject close to the camera, background far. Often something blurred in the foreground too."
+  },
+  "usedWell": "Phone portrait mode made this look common after the iPhone 7 Plus in 2016. It is standard for interviews, food and product details.",
+  "gtm": "Only the words 'first sales job' are sharp on a printed job post, the rest of the page and Rahul's desk are blur.",
+  "effort": {
+   "score": 2,
+   "why": "Phone portrait mode does it in one tap. A real lens looks better but needs careful focus on yourself."
+  },
+  "prompt": "Close portrait with very shallow depth of field, eyes in crisp focus, ears already soft, evening street behind dissolved into round glowing discs of light, blurred leaf edge in the foreground, 85mm view at f/1.4, gentle side light on the face, intimate and quiet mood, natural skin detail.",
+  "recipe": "Place yourself 1 m from the camera and at least 4 m from the background. Phone: portrait mode at 2x, set the blur slider to f/2.8 or f/4, not the maximum. Camera: 50 mm at f/1.8, 1/200 s, ISO 100 to 400. To focus alone, stand a broom where your face will be, focus on it, lock focus, then step in with a 10 second timer. For objects use the phone's 2x or 3x lens as close as it will focus.",
+  "watchOut": "Fake blur that eats hair, glasses or fingers. Zoom in and check the edges, or lower the blur.",
+  "related": [
+   "macro-photo",
+   "hands-and-detail",
+   "golden-hour-photo",
+   "widescreen-cinematic-still"
+  ],
+  "links": [
+   {
+    "label": "Shallow focus, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shallow_focus"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/shallow-depth-of-field-1.jpg",
+    "kind": "real",
+    "title": "Cup of Bokeh anyone? (Unsplash lWHzv HT zM)",
+    "author": "Clem Onojeghuo clemono2",
+    "date": "2016-12-17",
+    "source": "https://commons.wikimedia.org/wiki/File:Cup_of_Bokeh_anyone%3F_(Unsplash_lWHzv_HT_zM).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "The mug and fingers are sharp, the forest behind is only soft green."
+   },
+   {
+    "file": "images/photo/shallow-depth-of-field-2.jpg",
+    "kind": "real",
+    "title": "Light over linear bokeh. (Unsplash)",
+    "author": "Christopher James Scheller cjscheller",
+    "date": "2017-05-27",
+    "source": "https://commons.wikimedia.org/wiki/File:Light_over_linear_bokeh._(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "The bulb is sharp and the room behind melts into blur."
+   }
+  ]
+ },
+ {
+  "id": "hands-and-detail",
+  "group": "photo",
+  "family": "Everyday and story",
+  "name": "Hands and detail",
+  "oneLine": "A tight view of hands doing something, so the viewer sees skill and care without a face.",
+  "recognize": {
+   "color": "Skin and one material, such as clay, paper, wood or keys. Dark or plain surroundings.",
+   "type": "A warm serif such as Source Serif, short and small, like a caption under the action.",
+   "light": "One light from the side or slightly behind, low angle, so wrinkles, tools and texture throw small shadows.",
+   "shape": "Close crop at hand height, 50 to 100 mm look, hands fill half the frame, faces cut off, soft background."
+  },
+  "usedWell": "Alfred Stieglitz photographed Georgia O'Keeffe's hands as portraits in their own right. Used today for craft brands and cooking videos.",
+  "gtm": "Rahul's hand crosses out the first line of a printed cold email and writes a better one above it.",
+  "effort": {
+   "score": 1,
+   "why": "No face, no outfit, no big room. One lamp and a phone on a stand."
+  },
+  "prompt": "Close view of two hands writing on a sheet of paper with a black pen, side light from a low window showing skin texture and paper grain, dark soft background, face out of frame, 85mm view, shallow focus on the pen tip, slow careful mood, natural color, small shadows under the fingers.",
+  "recipe": "Put the phone on a stand at table height, 40 cm from your hands, 2x or 3x lens. LED lamp or window low on the opposite side from the camera, so light skims across. Lock focus on the paper where the pen will be. Film a one minute 4K video of the real action and pull stills. Camera: 50 mm, f/2.8, 1/125 s, ISO 800. Clean nails, roll sleeves up, take off a bright watch.",
+  "watchOut": "Fake actions. Hands hovering over a keyboard or pointing at nothing look like stock.",
+  "related": [
+   "macro-photo",
+   "desk-and-workspace",
+   "documentary-photo",
+   "shallow-depth-of-field"
+  ],
+  "links": [
+   {
+    "label": "Alfred Stieglitz, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alfred_Stieglitz"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/hands-and-detail-1.jpg",
+    "kind": "real",
+    "title": "Black and white pottery (Unsplash)",
+    "author": "Quino Al quinoal",
+    "date": "2016-06-11",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_pottery_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Close view of wet hands on clay, side light picking out skin and grooves."
+   },
+   {
+    "file": "images/photo/hands-and-detail-2.jpg",
+    "kind": "real",
+    "title": "Making pottery (Unsplash)",
+    "author": "Jared Sluyter jaredsluyter",
+    "date": "2017-03-29",
+    "source": "https://commons.wikimedia.org/wiki/File:Making_pottery_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Hands and spinning clay from above, no face, the circle holds the eye."
+   }
+  ]
+ },
+ {
+  "id": "flat-lay-photo",
+  "group": "photo",
+  "family": "Objects and places",
+  "name": "Flat lay",
+  "oneLine": "Objects arranged on a surface and shot from straight above, like a tidy map of a topic.",
+  "recognize": {
+   "color": "One plain surface color and a limited set of object colors, two or three at most.",
+   "type": "A simple sans such as DM Sans, or small numbered labels beside each object.",
+   "light": "Large soft window light from one side. Every object throws a short, soft shadow the same way.",
+   "shape": "Camera exactly parallel to the table, no perspective. Items in a grid at right angles with even gaps, or in a loose balanced cluster."
+  },
+  "usedWell": "The right-angle version is called knolling, a word Andrew Kromelow coined in 1987 and artist Tom Sachs made known. Common for tool lists, recipes and packing posts.",
+  "gtm": "Six printed cards on a table, one per step of an outreach system, squared up from above with a pen pointing at 'Check'.",
+  "effort": {
+   "score": 2,
+   "why": "Easy light, but lining things up and keeping the camera level takes half an hour."
+  },
+  "prompt": "Top-down flat lay on a pale plain table, notebook, pen, phone, printed cards and glasses arranged at right angles with even gaps, soft window light from the left, short soft shadows all falling right, camera exactly overhead, no perspective, clear empty area in the upper part for a title, orderly and calm mood.",
+  "recipe": "Use a table, bed sheet or a 70 x 100 cm sheet of card next to a window. Fix the phone overhead with a lamp arm, or a wooden stick held down by books on a shelf, lens facing straight down at about 1 m. Turn on the phone's level cross and match both marks. 2x lens, f/5.6 on a camera, 1/60 s, ISO 400. Square items with a ruler and leave equal gaps of about 3 cm. Shoot with a timer or voice command so the arm does not shake.",
+  "watchOut": "A slight tilt. Lines lean and the whole thing looks careless. Also too many props that have nothing to do with the topic.",
+  "related": [
+   "desk-and-workspace",
+   "studio-product",
+   "negative-space-photo",
+   "aerial-top-down"
+  ],
+  "links": [
+   {
+    "label": "Tom Sachs",
+    "url": "https://www.tomsachs.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/flat-lay-photo-1.jpg",
+    "kind": "real",
+    "title": "Camera keys notebook coffee (Unsplash)",
+    "author": "Melinda Pack melindapack",
+    "date": "2017-04-06",
+    "source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Keyboard, phone, glasses, camera and coffee from straight above on white, with space between them."
+   },
+   {
+    "file": "images/photo/flat-lay-photo-2.jpg",
+    "kind": "real",
+    "title": "Clothing flatlay (Unsplash)",
+    "author": "NordWood Themes nordwood",
+    "date": "2016-11-13",
+    "source": "https://commons.wikimedia.org/wiki/File:Clothing_flatlay_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Boots, belt, watch and folded clothes laid out in a tidy grid on white boards."
+   }
+  ]
+ },
+ {
+  "id": "lifestyle-candid",
+  "group": "photo",
+  "family": "Everyday and story",
+  "name": "Lifestyle candid",
+  "oneLine": "People doing normal things and not looking at the camera, bright, easy and a bit tidied up.",
+  "recognize": {
+   "color": "Light clothes, daylight, clear mid-tones. Nothing very dark.",
+   "type": "A friendly rounded sans such as Nunito or a light serif, over sky, wall or table.",
+   "light": "Big soft daylight: a bright room, open shade or low sun behind the group. Few hard shadows.",
+   "shape": "35 mm view at chest height, two or more people, natural gaps and overlaps, laughter or talk caught mid action."
+  },
+  "usedWell": "Kinfolk magazine built a whole look on calm versions of it. Common on brand websites, hiring pages and travel posts.",
+  "gtm": "Rahul and a friend at a cafe table, laughing over a printed email with red pen all over it. Title: 'We rewrote it five times'.",
+  "effort": {
+   "score": 2,
+   "why": "Needs another person and a good place. Once there, a hundred frames take ten minutes."
+  },
+  "prompt": "Candid lifestyle photo of two friends talking and laughing at a cafe table by a large window, neither looking at the camera, soft bright daylight, cups and a notebook between them, 35mm view at chest height, slight movement in the hands, relaxed and warm mood, everyday clothes, natural skin.",
+  "recipe": "Choose a table by a big window, before noon, with the light on your faces and not behind the camera. Lean the phone on a cup or small stand 2 m away, 1x lens, at chest height. Start a 4K video or an interval timer (one frame every 2 seconds) and have the real talk. Pick frames where hands move and mouths are half open. Camera: 35 mm, f/2.8, 1/250 s, ISO 400. Ask people around you before they appear in frame.",
+  "watchOut": "Posed fun: everybody pointing at one laptop and laughing. Talk about something real and let the camera run.",
+  "related": [
+   "documentary-photo",
+   "golden-hour-photo",
+   "film-snapshot",
+   "street-photo"
+  ],
+  "links": [
+   {
+    "label": "Kinfolk",
+    "url": "https://www.kinfolk.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/lifestyle-candid-1.jpg",
+    "kind": "real",
+    "title": "Men laughing by green valley (Unsplash)",
+    "author": "Matheus Ferrero matheusferrero",
+    "date": "2017-03-26",
+    "source": "https://commons.wikimedia.org/wiki/File:Men_laughing_by_green_valley_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Four friends from behind looking at a view, nobody poses for the camera."
+   },
+   {
+    "file": "images/photo/lifestyle-candid-2.jpg",
+    "kind": "real",
+    "title": "Friends talking over tea (Unsplash)",
+    "author": "Matthew Henry matthewhenry",
+    "date": "2016-04-25",
+    "source": "https://commons.wikimedia.org/wiki/File:Friends_talking_over_tea_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Two people with drinks in soft daylight, relaxed hands, no look at the camera."
+   }
+  ]
+ },
+ {
+  "id": "golden-hour-photo",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "Golden hour light",
+  "oneLine": "The last or first hour of sun, when light is low, warm and long, and almost everyone looks good in it.",
+  "recognize": {
+   "color": "Warm light on skin and edges, cooler shadows, pale glowing sky. The warmth comes from the sun, not from a filter.",
+   "type": "A light serif such as Cormorant or a plain white sans, set in the sky.",
+   "light": "Sun 0 to 10 degrees above the horizon, from behind or the side. Glowing hair edge, long shadows, sometimes haze or flare across the lens.",
+   "shape": "Open places, subject between camera and sun, 50 to 85 mm look, low camera, plenty of sky."
+  },
+  "usedWell": "Terrence Malick's film Days of Heaven (1978) is known for scenes shot at this time of day. Works for personal stories, travel and closing shots.",
+  "gtm": "Rahul walks home with a bag over one shoulder, sun behind him. Text in the sky: 'What I learned from my first system'.",
+  "effort": {
+   "score": 2,
+   "why": "Free and flattering, but you get about 40 minutes and the weather decides."
+  },
+  "prompt": "Person standing in an open field shortly before sunset, low sun behind them outlining hair and shoulders, soft warm light wrapping the cheek, long shadows toward the camera, light haze and a faint flare, 85mm view from chest height, wide pale sky, hopeful and unhurried mood, natural skin.",
+  "recipe": "Look up sunset time and arrive 60 minutes earlier. Stand with the sun behind you at about 45 degrees. Phone on a stand at chest height, 3 m away, 2x lens. Tap your face and raise exposure one step, the sky may go pale. Camera: 50 mm, f/2.8, 1/500 s, ISO 100. White card or a light wall in front of you lifts the face. Use the timer with burst, or film while walking toward the camera and take stills.",
+  "watchOut": "Turning warmth up in editing until skin is orange. If the sun was not low, no filter will fake the long shadows.",
+  "related": [
+   "silhouette-and-rim-light",
+   "blue-hour-photo",
+   "lifestyle-candid",
+   "shallow-depth-of-field"
+  ],
+  "links": [
+   {
+    "label": "Days of Heaven, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Days_of_Heaven"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/golden-hour-photo-1.jpg",
+    "kind": "real",
+    "title": "Man with bible sunset (Unsplash)",
+    "author": "Priscilla Du Preez artographybyp",
+    "date": "2016-11-21",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_with_bible_sunset_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Low sun behind a person in a field, warm haze and a pale gold horizon."
+   },
+   {
+    "file": "images/photo/golden-hour-photo-2.jpg",
+    "kind": "real",
+    "title": "Golden Hour With Some Ponies (Unsplash)",
+    "author": "Elijah Hail elijahhail",
+    "date": "2016-12-30",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Hour_With_Some_Ponies_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Low sun from behind gives the horse and the flowers a glowing edge."
+   }
+  ]
+ },
+ {
+  "id": "documentary-photo",
+  "group": "photo",
+  "family": "Everyday and story",
+  "name": "Documentary and photojournalism",
+  "oneLine": "Real events shown as they happened, with enough context to understand who, where and why.",
+  "recognize": {
+   "color": "True color or plain black and white. No styling of the scene.",
+   "type": "Newspaper pairing: a serif such as Source Serif for the caption with place and date.",
+   "light": "Whatever is there: daylight, office tubes, a street lamp. Direction and hardness are not controlled, only chosen by where you stand.",
+   "shape": "28 to 35 mm view, close to the action, layers from front to back, all important faces and hands visible, no odd tilts."
+  },
+  "usedWell": "Dorothea Lange's Migrant Mother (1936) and Gordon Parks's work for Life magazine. Good for event reports, client visits and work diaries.",
+  "gtm": "A meetup room mid talk: speaker's hand up, people writing notes, Rahul's own notebook in the front corner. Caption: place, date, one thing learned.",
+  "effort": {
+   "score": 2,
+   "why": "No setup at all, but you must be somewhere real and wait for the moment."
+  },
+  "prompt": "Documentary photograph of volunteers unloading crates from a small truck in a busy market street, faces and hands visible at three distances, overcast natural light, 28mm view from close by at eye level, unposed, true colors, everyday clothes, a sense of work under way, honest and serious mood.",
+  "recipe": "Go to one real event. Phone on the 1x lens, stand 1 to 2 m from people, after asking the host. Shoot five frames of each scene: whole room, group, one face, hands, one object. Camera: 28 or 35 mm, f/5.6, 1/250 s, ISO auto up to 3200. For your own work, set the phone on a shelf with an interval timer (one frame every 10 seconds) for an hour. Write a caption with who, where and when. Do not move or remove things.",
+  "watchOut": "Staging a scene and calling it real. If you set it up, say so.",
+  "related": [
+   "street-photo",
+   "behind-the-scenes",
+   "environmental-portrait",
+   "high-contrast-black-and-white"
+  ],
+  "links": [
+   {
+    "label": "Migrant Mother, Library of Congress guide",
+    "url": "https://guides.loc.gov/migrant-mother"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/documentary-photo-1.jpg",
+    "kind": "real",
+    "title": "BLM fired up at the People's Climate March (Unsplash)",
+    "author": "Vlad Tchompalov tchompalov",
+    "date": "2017-05-07",
+    "source": "https://commons.wikimedia.org/wiki/File:BLM_fired_up_at_the_People%27s_Climate_March_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A speaker in the middle of a real march, flags and other people left in the frame for context."
+   },
+   {
+    "file": "images/photo/documentary-photo-2.jpg",
+    "kind": "real",
+    "title": "Marching in Cusco (Unsplash)",
+    "author": "Peter Hershey peterhershey",
+    "date": "2016-12-20",
+    "source": "https://commons.wikimedia.org/wiki/File:Marching_in_Cusco_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A row of trumpet players caught in the act, daylight as it was, nobody posing."
+   }
+  ]
+ },
+ {
+  "id": "street-photo",
+  "group": "photo",
+  "family": "Everyday and story",
+  "name": "Street photography",
+  "oneLine": "Unplanned moments in public places, where timing and arrangement turn an ordinary street into a picture.",
+  "recognize": {
+   "color": "City colors as found, often one bright coat, sign or car against dull walls. Often black and white.",
+   "type": "A plain bold sans such as Archivo, kept off the picture or in a thin border.",
+   "light": "Natural and often hard: sun between buildings making bright strips and deep shadow, or flat grey daylight.",
+   "shape": "28 to 50 mm view, full figures, strong shapes such as stairs, doors and shadows, one person at the exact right spot."
+  },
+  "usedWell": "Henri Cartier-Bresson's Behind the Gare Saint-Lazare (1932) and Vivian Maier's pictures of Chicago and New York.",
+  "gtm": "A person passes a shop with a 'now hiring' sign. Overlay: 'Signals are everywhere. This one is taped to a door.'",
+  "effort": {
+   "score": 3,
+   "why": "Costs nothing, but one good frame can take a long walk and many misses."
+  },
+  "prompt": "Street photograph of a single person in a dark coat walking through a bright strip of sun between tall buildings, long hard shadow on the pavement, blank wall behind, 35mm view from across the street, full figure caught mid step, strong simple shapes, quiet and watchful mood, realistic city detail.",
+  "recipe": "Find the light first: a sunny patch next to deep shadow, or a plain wall with a sign. Stand 4 to 6 m away and wait for someone to walk in. Phone at 1x, lower exposure one step so shadows go dark, hold the button for a burst. Camera: 35 mm, f/8, 1/500 s, ISO 400, focus set to 3 m. To be in it yourself, put the phone on a ledge you can see, film 4K and walk through. Check local rules, and avoid clear faces of strangers in posts that sell something.",
+  "watchOut": "Random backs of people. Without light, shape or a moment it is only a photo of a street.",
+  "related": [
+   "documentary-photo",
+   "high-contrast-black-and-white",
+   "neon-night-portrait",
+   "lifestyle-candid"
+  ],
+  "links": [
+   {
+    "label": "Vivian Maier, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vivian_Maier"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/street-photo-1.jpg",
+    "kind": "real",
+    "title": "Crosswalk in Sapporo (Unsplash)",
+    "author": "JJ Ying jjying",
+    "date": "2017-02-28",
+    "source": "https://commons.wikimedia.org/wiki/File:Crosswalk_in_Sapporo_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "People crossing a wide road in hard daylight, each caught mid step."
+   },
+   {
+    "file": "images/photo/street-photo-2.jpg",
+    "kind": "real",
+    "title": "Crosswalk (Unsplash)",
+    "author": "Redd Angelo reddangelo16",
+    "date": "2017-03-30",
+    "source": "https://commons.wikimedia.org/wiki/File:Crosswalk_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A dark crowd waits under one red signal, an ordinary moment arranged by timing."
+   }
+  ]
+ },
+ {
+  "id": "high-contrast-black-and-white",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "High contrast black and white",
+  "oneLine": "No color, few greys: deep blacks and bright whites that turn a scene into shapes.",
+  "recognize": {
+   "color": "Black, white and only a little grey between. Shadows may hold no detail at all.",
+   "type": "Heavy sans such as Archivo Black or a newspaper serif, white on the black areas.",
+   "light": "Hard light from one side or behind: midday sun, a bare bulb, one street lamp. Clear shadow edges.",
+   "shape": "Strong shapes, stripes, stairs, faces cut by shadow. Little clutter. Often some grain."
+  },
+  "usedWell": "Daido Moriyama's Stray Dog (1971) and Bill Brandt's London pictures. Strong for quotes, opinions and covers that must stop a scroll.",
+  "gtm": "Half of Rahul's face in white light, the rest pure black, with one line set in the black: 'Stop writing to strangers with no reason'.",
+  "effort": {
+   "score": 1,
+   "why": "Any phone can shoot it. It also hides mixed lamp colors and messy rooms."
+  },
+  "prompt": "High contrast black and white photograph of a person climbing outdoor stairs, hard midday sun from the right, diagonal black shadow bands across the steps, deep empty blacks and bright whites, 35mm view from below, one small figure against large simple shapes, fine grain, tense and graphic mood.",
+  "recipe": "Set the phone camera to a black and white filter while shooting, so you judge light and not color. Use direct sun through a window or one bare LED lamp 1 m to the side. Lower exposure one to two steps until shadows go black. Camera: monochrome preview, f/5.6, 1/250 s, ISO 400. For yourself: lamp at 90 degrees, dark wall 2 m behind, 10 second timer with burst. In Photopea use Curves: pull the dark end down, push the light end up.",
+  "watchOut": "Turning a flat, dull color picture grey and calling it dramatic. The contrast has to be in the light first.",
+  "related": [
+   "low-key-portrait",
+   "split-light",
+   "street-photo",
+   "silhouette-and-rim-light"
+  ],
+  "links": [
+   {
+    "label": "Daido Moriyama, official site",
+    "url": "https://www.moriyamadaido.com/en/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/high-contrast-black-and-white-1.jpg",
+    "kind": "real",
+    "title": "Friends 1 (Unsplash)",
+    "author": "Joel Mwakasege joelmwakasege",
+    "date": "2016-10-04",
+    "source": "https://commons.wikimedia.org/wiki/File:Friends_1_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Hard light carves half a laughing face out of pure black."
+   },
+   {
+    "file": "images/photo/high-contrast-black-and-white-2.jpg",
+    "kind": "real",
+    "title": "Black and white portrait (Unsplash)",
+    "author": "A. Xromatik axromatik",
+    "date": "2017-03-18",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_portrait_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Hard sun and branch shadows break the face into black and white patches."
+   }
+  ]
+ },
+ {
+  "id": "direct-flash",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Direct flash",
+  "oneLine": "A small flash fired straight from the camera, giving the raw, awake look of party pictures and fashion snapshots.",
+  "recognize": {
+   "color": "Bright, plain colors on the subject, near black or dim background, shiny skin.",
+   "type": "Loud and simple: Helvetica style bold such as Inter Black, or a date stamp in the corner.",
+   "light": "One tiny hard source right beside the lens. Flat face, sharp dark shadow close behind the subject, shine on skin and glass, fast fall into darkness.",
+   "shape": "Close and a bit rough, 28 to 35 mm view, often tilted or cropped at the head."
+  },
+  "usedWell": "Weegee's New York night pictures in the 1940s and Martin Parr's close, flashed color photos of ordinary life.",
+  "gtm": "Rahul against a plain wall at night holding a printed email up to the camera, flash bouncing off the paper: 'This got deleted in two seconds'.",
+  "effort": {
+   "score": 1,
+   "why": "Turn on the phone flash and stand near a wall."
+  },
+  "prompt": "Direct on-camera flash photo of a person laughing against a plain wall at night, hard sharp shadow right behind them, bright flat face, shiny highlights on skin and jacket, dark corners, 28mm view from close by, slightly tilted frame, party snapshot energy, raw and playful mood, true colors.",
+  "recipe": "Phone: set flash to On, not Auto. Stand 30 to 50 cm in front of a plain wall for a crisp shadow, or 3 m in front of darkness for a black background. Camera 1 to 1.5 m away on a shelf at eye height, 1x lens, 3 second timer. With a camera and small flash: f/8, 1/125 s, ISO 400, flash pointed straight ahead. Wipe the lens and dab your forehead if you want less shine. Move while it fires.",
+  "watchOut": "Half flash, half room light gives a dull office photo. Go dark around you and let the flash do everything. Glasses reflect, so tilt them down.",
+  "related": [
+   "film-snapshot",
+   "neon-night-portrait",
+   "high-key-portrait"
+  ],
+  "links": [
+   {
+    "label": "Martin Parr",
+    "url": "https://www.martinparr.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/direct-flash-1.jpg",
+    "kind": "real",
+    "title": "House Party, Montclair Film Festival",
+    "author": "Tony Turner / Montclair Film",
+    "date": "2017-05-05 10:55",
+    "source": "https://commons.wikimedia.org/wiki/File:0061-House_Party-Tony_Turner-0062-House_Party-Tony_Turner-Anthony_Turner_-_MFF_2017_TT-5842_(34547547065).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "A smiling man lit from the front, with the room behind him falling to near black."
+   },
+   {
+    "file": "images/photo/direct-flash-2.jpg",
+    "kind": "real",
+    "title": "House Party, Montclair Film Festival",
+    "author": "Tony Turner / Montclair Film",
+    "date": "2017-05-05 11:31",
+    "source": "https://commons.wikimedia.org/wiki/File:0100-House_Party-Tony_Turner-0101-House_Party-Tony_Turner-Anthony_Turner_-_MFF_2017_TT-6129_(33704870354).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "A laughing woman with shine on her skin; the flash fades before it reaches the crowd."
+   }
+  ]
+ },
+ {
+  "id": "low-key-portrait",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Low key portrait",
+  "oneLine": "A mostly dark picture where only a small part of the person is lit, serious and focused.",
+  "recognize": {
+   "color": "Around three quarters of the frame is black or very dark. Skin is the only bright area. Dark clothes.",
+   "type": "A thin elegant serif such as Playfair Display, or a small wide-spaced sans, white in the dark area.",
+   "light": "One small or narrow light from the side or above at 60 to 90 degrees, no fill. Light falls off quickly.",
+   "shape": "Head and shoulders or profile, 85 mm look, body disappears into the background."
+  },
+  "usedWell": "Yousuf Karsh's 1941 portrait of Winston Churchill has this dark, weighty feel, and Caravaggio's paintings use the same idea. Good for serious topics and essay covers.",
+  "gtm": "Rahul's face lit by the laptop side only, black room. Title in the dark half: 'The email nobody answered'.",
+  "effort": {
+   "score": 2,
+   "why": "One lamp and a dark room. Finding the right lamp angle on yourself takes a few tries."
+  },
+  "prompt": "Low key portrait of a person in a dark sweater against a black background, one narrow light from high left touching the forehead, cheek and one hand, everything else falling into deep shadow, no fill light, 85mm view, head and shoulders, serious and concentrated mood, realistic skin texture.",
+  "recipe": "Wait for night, lights off. Stand 2 m in front of a dark wall or a hung blanket. LED lamp 1 m to the side, slightly above eye height, narrowed with a tube of black paper around the head. Phone 1.5 m away, 2x lens, tap the bright cheek and lower exposure two steps. Camera: f/2.8, 1/100 s, ISO 400, set by the skin and not by the room. Timer 10 seconds with burst, turning your head slightly between shots.",
+  "watchOut": "Simply underexposed. The lit part must be properly bright, or the picture just looks like a mistake on a phone screen.",
+  "related": [
+   "rembrandt-light",
+   "split-light",
+   "moody-still-life",
+   "high-key-portrait"
+  ],
+  "links": [
+   {
+    "label": "Yousuf Karsh, official site",
+    "url": "https://karsh.org/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/low-key-portrait-1.jpg",
+    "kind": "real",
+    "title": "Alamsyah Rauf",
+    "author": "Alamsyah Rauf",
+    "date": "2009-12-29 21:56:19",
+    "source": "https://commons.wikimedia.org/wiki/File:Alamsyah_Rauf.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Mostly black frame, narrow light on face edges, shoulders and camera."
+   },
+   {
+    "file": "images/photo/low-key-portrait-2.jpg",
+    "kind": "real",
+    "title": "Albert watson photo",
+    "author": "Christopher Michel",
+    "date": "2016-08-02",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_watson_photo.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Only face and hands are lit, dark clothes vanish into black."
+   }
+  ]
+ },
+ {
+  "id": "rembrandt-light",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Rembrandt light",
+  "oneLine": "Side light that leaves a small bright triangle on the darker cheek, named after the painter's portraits.",
+  "recognize": {
+   "color": "Dark, quiet background, warm or neutral skin, plain clothes. More visible detail than low key.",
+   "type": "A classic serif such as EB Garamond, small, to the darker side.",
+   "light": "One light about 45 degrees to the side and 45 degrees above the eyes. Nose shadow meets cheek shadow and leaves a lit triangle under the far eye.",
+   "shape": "Head and shoulders, 85 mm look, face turned slightly from the light. The triangle is no wider than the eye."
+  },
+  "usedWell": "Rembrandt's self portraits show it, and film makers used the name from the 1910s on. A dependable setup for talking videos and serious portraits.",
+  "gtm": "The fixed look for Rahul's talking videos: triangle on the cheek, dark shelf behind, captions at chest level.",
+  "effort": {
+   "score": 2,
+   "why": "One lamp. Once you mark the lamp and chair positions, it repeats exactly."
+  },
+  "prompt": "Portrait of a person with classic Rembrandt lighting, one soft-edged lamp high to the camera left, small bright triangle on the shadowed cheek below the eye, dark brown background, plain dark clothing, 85mm view, head and shoulders, eyes toward the camera, thoughtful and steady mood, realistic skin.",
+  "recipe": "Sit 1.5 m in front of a dark wall. LED lamp 1 m away, 45 degrees to your left and about 40 cm above eye height, with baking paper 10 cm in front of it. Use the front camera or a mirror and turn your nose slowly away from the lamp until the triangle appears on the far cheek. Mark floor and chair with tape. Then the back camera, 2x lens, 1.5 m away, exposure one step down. Camera: f/2.8, 1/100 s, ISO 800. Timer with burst.",
+  "watchOut": "Lamp too low or too far round: the triangle is gone and you have plain side light. Lamp too high: eyes turn into dark holes.",
+  "related": [
+   "split-light",
+   "low-key-portrait",
+   "window-light",
+   "clean-studio-headshot"
+  ],
+  "links": [
+   {
+    "label": "Rembrandt self portrait, Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4050"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/rembrandt-light-1.jpg",
+    "kind": "real",
+    "title": "Red Sweater 2",
+    "author": "phil41dean",
+    "date": "",
+    "source": "https://www.flickr.com/photos/27073653@N04/8415236367",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "One main light from the side, shadow on the far side of nose and cheek with a lit patch under the eye. A mild version."
+   },
+   {
+    "file": "images/photo/rembrandt-light-2.jpg",
+    "kind": "real",
+    "title": "Rembrandt Lighting",
+    "author": "Jacopo188",
+    "date": "2013-03-24 13:47:16",
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Lighting.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shows": "Darker version: strong side light, the far cheek mostly in shadow with light under the eye."
+   }
+  ]
+ },
+ {
+  "id": "split-light",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Split light",
+  "oneLine": "Light from exactly one side, so half the face is bright and half is dark.",
+  "recognize": {
+   "color": "Two tones: lit skin and near black. Works in color or black and white.",
+   "type": "Tall narrow sans such as Oswald or Bebas Neue, sitting on the dark half.",
+   "light": "One lamp or window at 90 degrees to the nose, at eye height, no fill. The line between light and dark runs down the middle of the face.",
+   "shape": "Front view, face straight to the camera, tight crop, symmetrical."
+  },
+  "usedWell": "Robert Freeman's cover for With the Beatles (1963) lit four faces from the side by a hotel window. Fits two-sided stories and before and after posts.",
+  "gtm": "Rahul's face split in two. Bright side: 'Watch for a reason'. Dark side: 'Send to everyone'.",
+  "effort": {
+   "score": 1,
+   "why": "The easiest dramatic light: one lamp at your shoulder."
+  },
+  "prompt": "Front portrait of a person looking straight into the camera, one hard-edged light exactly from the left at eye height, left half of the face bright, right half in deep shadow, clear line down the nose, black background, tight symmetrical crop, 85mm view, tense and direct mood, real skin texture.",
+  "recipe": "Lights off, dark wall 1.5 m behind you. Put the LED lamp level with your ear, 80 cm away, straight out to the side. Face the camera squarely. If light spills on the far cheek, move the lamp a hand's width back. By day, stand side on in a doorway next to a window. Phone 1.5 m away, 2x lens, exposure one step down. Camera: f/4, 1/100 s, ISO 400. Timer with burst.",
+  "watchOut": "It can look like a villain. Use it when the topic has two sides, not for a welcome post.",
+  "related": [
+   "rembrandt-light",
+   "low-key-portrait",
+   "two-color-gel-light",
+   "high-contrast-black-and-white"
+  ],
+  "links": [
+   {
+    "label": "With the Beatles, official page",
+    "url": "https://www.thebeatles.com/beatles"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/split-light-1.jpg",
+    "kind": "real",
+    "title": "Rembrandt",
+    "author": "Powderruns",
+    "date": "",
+    "source": "https://www.flickr.com/photos/99913448@N00/423363523",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "One side of the face is lit and the other drops into black."
+   }
+  ]
+ },
+ {
+  "id": "silhouette-and-rim-light",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Silhouette and rim light",
+  "oneLine": "Light comes from behind, so the person becomes a dark shape or a dark body with a bright outline.",
+  "recognize": {
+   "color": "Bright background with a black figure, or a black background with one glowing edge.",
+   "type": "Bold simple sans such as Montserrat, inside the bright area for silhouettes.",
+   "light": "Main light behind the subject, facing the camera. Nothing on the front. For rim light, the lamp hides just out of frame or behind the head.",
+   "shape": "Clear profile or full figure with arms and legs apart from the body, low camera, plain background."
+  },
+  "usedWell": "Apple's iPod ads from 2003 used dancing silhouettes. The bicycle and moon shot in E.T. is another. Good for openings and when you do not want to show a face.",
+  "gtm": "Rahul as a black shape at a bright window, reading his phone. Text on the glass: 'Someone just posted their first sales job'.",
+  "effort": {
+   "score": 1,
+   "why": "A bright window or sunset and lower exposure are enough."
+  },
+  "prompt": "Silhouette of a person standing in profile against a large bright sky after sunset, body completely dark, clean outline of face and hands, thin glowing edge along the hair, low camera angle, 50mm view, plain horizon, much empty sky above, still and reflective mood, no light on the front.",
+  "recipe": "Silhouette: stand in front of a window or evening sky, turn sideways, room lights off. Tap the bright background to set exposure. Rim light: dark room, LED lamp 1 m behind you, just above head height, pointing at your neck and hidden by your body, dark wall behind. Phone 2 to 3 m away, 1x or 2x, exposure two steps down. Camera: f/5.6, 1/250 s for sky; f/2.8, 1/100 s, ISO 800 for the lamp. Timer with burst.",
+  "watchOut": "Arms glued to the body or facing the camera: the shape turns into a blob. Turn sideways and leave gaps.",
+  "related": [
+   "golden-hour-photo",
+   "low-key-portrait",
+   "negative-space-photo",
+   "blue-hour-photo"
+  ],
+  "links": [
+   {
+    "label": "Silhouette, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Silhouette"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/silhouette-and-rim-light-1.jpg",
+    "kind": "real",
+    "title": "Man standing beach silhouette (Unsplash)",
+    "author": "Arnaud Mesureur tbzr",
+    "date": "2016-12-05",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_standing_beach_silhouette_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A person as a plain dark shape against an evening sky."
+   },
+   {
+    "file": "images/photo/silhouette-and-rim-light-2.jpg",
+    "kind": "real",
+    "title": "Mercedes minimal silhouette (Unsplash)",
+    "author": "Samuele Errico Piccarini samuele_piccarini",
+    "date": "2017-01-24",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_minimal_silhouette_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Rim light only: a thin bright line draws a black car on black."
+   }
+  ]
+ },
+ {
+  "id": "high-key-portrait",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "High key portrait",
+  "oneLine": "Almost everything is white or very light, with hardly any shadow, open and optimistic.",
+  "recognize": {
+   "color": "White or near white background, pale clothes, only eyes, hair and lips are dark.",
+   "type": "A light modern sans such as Outfit in dark grey or one bright color.",
+   "light": "Large soft light from the front plus a separately lit bright background. Shadows are faint or missing.",
+   "shape": "Simple cut-out feel, lots of empty white, head and shoulders or full figure, 50 to 85 mm look."
+  },
+  "usedWell": "Richard Avedon's In the American West series sets people against plain white. Apple's Get a Mac ads used the same empty white space.",
+  "gtm": "Rahul on pure white, pointing up to three short lines that appear one by one: Watch, Check, Write.",
+  "effort": {
+   "score": 3,
+   "why": "White walls turn grey easily, so the background needs its own light."
+  },
+  "prompt": "High key portrait of a smiling person in a pale shirt against a pure white background, large soft frontal light, almost no shadows, bright even skin, dark eyes and hair as the only strong tones, 85mm view, head and shoulders with wide empty white space on the left, fresh and open mood.",
+  "recipe": "Stand facing a big window, 1 m away, with a white wall 1.5 m behind you. Aim the LED lamp at that wall from the floor, hidden behind you, so it goes brighter than your face. White card or bed sheet at waist height throws light up under the chin. Phone between you and the window, 2x lens, raise exposure one to one and a half steps. Camera: f/4, 1/125 s, ISO 400. Timer with burst. Clean the last grey corners in Photopea with Levels.",
+  "watchOut": "Grey, dirty looking wall, or a face so bright it loses the nose. Skin should still show shape.",
+  "related": [
+   "clean-studio-headshot",
+   "negative-space-photo",
+   "low-key-portrait",
+   "studio-product"
+  ],
+  "links": [
+   {
+    "label": "The Richard Avedon Foundation",
+    "url": "https://www.avedonfoundation.org/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/high-key-portrait-1.jpg",
+    "kind": "real",
+    "title": "Camilla Rose Henley (6313353430)",
+    "author": "Lies Thru a Lens ",
+    "date": "2011-01-22 13:39",
+    "source": "https://commons.wikimedia.org/wiki/File:Camilla_Rose_Henley_(6313353430).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "White shirt, white background and pale skin, only eyes, lips and hair keep any depth."
+   },
+   {
+    "file": "images/photo/high-key-portrait-2.jpg",
+    "kind": "real",
+    "title": "3234595hkb",
+    "author": "Osi",
+    "date": "2007-09",
+    "source": "https://commons.wikimedia.org/wiki/File:3234595hkb.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shows": "Two faces on pure white with almost no skin shadow, hair and lips carry the color."
+   }
+  ]
+ },
+ {
+  "id": "negative-space-photo",
+  "group": "photo",
+  "family": "Objects and places",
+  "name": "Negative space minimal",
+  "oneLine": "One small subject and a lot of nothing around it, which leaves room for words and calm.",
+  "recognize": {
+   "color": "One or two flat tones, such as pale sky, white wall, still water or sand. The subject is the only contrast.",
+   "type": "A light sans such as Jost or a small serif, placed in the empty area with wide margins.",
+   "light": "Even, soft light: fog, overcast sky, open shade. Almost no visible shadows, or a single long one.",
+   "shape": "Subject takes less than a tenth of the frame, near a corner or a third line. Straight horizon, nothing touching the edges."
+  },
+  "usedWell": "Hiroshi Sugimoto's Seascapes and Michael Kenna's snow landscapes. Very handy for quote cards and article headers.",
+  "gtm": "A single paper plane on a wide pale table, bottom right. The full post title fits in the empty space above it.",
+  "effort": {
+   "score": 1,
+   "why": "Needs one object and an empty surface. The hard part is leaving things out."
+  },
+  "prompt": "Minimal photograph with one small red paper boat near the lower right corner of a vast pale grey surface, soft even overcast light, tiny soft shadow, no horizon, no other objects, camera slightly above, 50mm view, wide empty space filling most of the frame, silent and clear mood.",
+  "recipe": "Tape a large sheet of white or colored card to the wall and let it curve onto the table. Place one object in a lower corner. Window to the side, 1 m away, with a thin curtain. Phone 1.5 m back, 2x lens, grid on, raise exposure one step so white stays white. Camera: f/5.6, 1/60 s on a stand, ISO 200. For yourself: stand small in front of a blank outside wall on a cloudy day, phone 8 m away, 10 second timer.",
+  "watchOut": "Empty without intention: a boring subject in the exact middle. The object must mean something for the text.",
+  "related": [
+   "minimal-architecture-photo",
+   "flat-lay-photo",
+   "high-key-portrait",
+   "aerial-top-down"
+  ],
+  "links": [
+   {
+    "label": "Michael Kenna",
+    "url": "https://www.michaelkenna.com/"
+   },
+   {
+    "label": "Hiroshi Sugimoto, Seascapes",
+    "url": "https://www.sugimotohiroshi.com/seascapes-1"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/negative-space-photo-1.jpg",
+    "kind": "real",
+    "title": "Lonely woman at beach (Unsplash)",
+    "author": "Jean Gerber the_gerbs1",
+    "date": "2015-09-29",
+    "source": "https://commons.wikimedia.org/wiki/File:Lonely_woman_at_beach_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "One seated person low on the right, empty sea and sky around them."
+   },
+   {
+    "file": "images/photo/negative-space-photo-2.jpg",
+    "kind": "real",
+    "title": "Lone ear of wheat (Unsplash)",
+    "author": "Jez Timms jeztimms",
+    "date": "2014-11-09",
+    "source": "https://commons.wikimedia.org/wiki/File:Lone_ear_of_wheat_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A single stem on a smooth beige sky, most of the frame free for words."
+   }
+  ]
+ },
+ {
+  "id": "widescreen-cinematic-still",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "Widescreen cinematic still",
+  "oneLine": "A very wide picture that looks paused from a film: someone is in the middle of something and you want to know what.",
+  "recognize": {
+   "color": "Dark and medium tones with one lit area. Lamps, windows or signs in the picture explain the light.",
+   "type": "Small centered subtitle in white or yellow sans, or a wide-spaced title such as Montserrat Light.",
+   "light": "Light appears to come from something in the scene, a lamp, window or car. From the side or behind, soft, rarely from the front.",
+   "shape": "2.39 to 1 shape, person off center and not looking at the lens, foreground, middle and background all used, 35 to 50 mm view."
+  },
+  "usedWell": "Gregory Crewdson's Beneath the Roses photographs are staged like films. Roger Deakins's work on Blade Runner 2049 is a modern film example.",
+  "gtm": "Wide shot: Rahul alone at a lit desk in a dark flat, seen through the doorway. Subtitle: 'It was the third version of that email.'",
+  "effort": {
+   "score": 3,
+   "why": "Light, clothes, place and gesture all have to agree. Allow an hour or two."
+  },
+  "prompt": "Widescreen film still, 2.39 to 1, a lone person sitting at a kitchen table at night seen through a dark doorway, warm table lamp as the only light, cool dim window behind, person off center looking down, 40mm view, foreground door frame out of focus, quiet unresolved tension, natural detail.",
+  "recipe": "Write one sentence: who wants what right now. Shoot through a doorway, 4 m back. LED lamp beside or inside a real table lamp so the light has a reason, all else off. Phone on a stand at chest height, 1x lens, 4K video at 24 frames per second, act the scene and pull a still. Camera: 35 mm, f/2.8, 1/50 s, ISO 1600. Crop in Canva to 1920 x 804, or place that strip on a black 1080 x 1350 page.",
+  "watchOut": "Black bars on a normal selfie. The story and the side light make it cinematic, not the bars.",
+  "related": [
+   "low-key-portrait",
+   "neon-night-portrait",
+   "shallow-depth-of-field",
+   "window-light"
+  ],
+  "links": [
+   {
+    "label": "Gregory Crewdson at Gagosian",
+    "url": "https://gagosian.com/artists/gregory-crewdson/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/widescreen-cinematic-still-1.jpg",
+    "kind": "real",
+    "title": "Man in car sunset (Unsplash)",
+    "author": "Avel Chuklanov chuklanov",
+    "date": "2015-05-15",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_in_car_sunset_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A driver lit by low sun through the window, looks like a paused film. The frame is not extra wide, crop it to 2.39 to 1."
+   },
+   {
+    "file": "images/photo/widescreen-cinematic-still-2.jpg",
+    "kind": "real",
+    "title": "Man with burnt out car (Unsplash)",
+    "author": "Romain Lours loursbarbu",
+    "date": "2016-09-07",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_with_burnt_out_car_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A lone person in a dark room, muted color, lots of black. Crop it to 2.39 to 1 for the full look."
+   }
+  ]
+ },
+ {
+  "id": "studio-product",
+  "group": "photo",
+  "family": "Objects and places",
+  "name": "Studio product",
+  "oneLine": "One object on a clean background with controlled light, so shape and material are easy to read.",
+  "recognize": {
+   "color": "Plain sweep of white, grey or one color. The object owns the strongest color.",
+   "type": "A precise sans such as Inter or Manrope, one short line and maybe thin pointer lines.",
+   "light": "One large soft light from the side or top, a reflector on the other side, a long clean highlight along the edges. Soft contact shadow under the object.",
+   "shape": "Object in the center or on a third, camera slightly above or level with it, 70 to 100 mm look, everything sharp."
+  },
+  "usedWell": "Apple's product pages and Irving Penn's still life pictures for Clinique. Works for templates, books and anything you give away.",
+  "gtm": "A printed 'signal checklist' standing on a colored sweep like a real product. Text: 'Free. One page.'",
+  "effort": {
+   "score": 3,
+   "why": "The setup is cheap, but dust, reflections and edges need patience."
+  },
+  "prompt": "Studio product photograph of a plain ceramic mug on a seamless pale grey background, large soft light from the upper left, long clean highlight along the edge, white reflector on the right, soft contact shadow, camera slightly above, 85mm view, everything sharp, precise and calm mood, no logos.",
+  "recipe": "Tape a large sheet of card to the wall and curve it onto the table. Window or LED lamp behind baking paper at the left, 50 cm from the object. White card on the right, 20 cm away. Black card just outside the frame if a glass edge vanishes. Phone 1 m back, 2x or 3x lens, grid on, exposure up half a step. Camera: 50 mm, f/8, 1/15 s on a stand, ISO 100. 2 second timer against shake. Wipe dust with a dry brush first.",
+  "watchOut": "Dust, fingerprints and the reflection of your own lamp or phone. Zoom in before you pack away.",
+  "related": [
+   "flat-lay-photo",
+   "moody-still-life",
+   "macro-photo",
+   "high-key-portrait"
+  ],
+  "links": [
+   {
+    "label": "The Irving Penn Foundation",
+    "url": "https://www.irvingpenn.org/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/studio-product-1.jpg",
+    "kind": "real",
+    "title": "Casio Edifice WR100M, 1811051918, ako",
+    "author": "Ansgar Koreng",
+    "date": "2018-11-05 19:18",
+    "source": "https://commons.wikimedia.org/wiki/File:Casio_Edifice_WR100M,_1811051918,_ako.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "A watch on black with its reflection, long clean highlights on metal and strap."
+   },
+   {
+    "file": "images/photo/studio-product-2.jpg",
+    "kind": "real",
+    "title": "Bartool22",
+    "author": "Jan Lehnen",
+    "date": "2015-09-27 18:01:31",
+    "source": "https://commons.wikimedia.org/wiki/File:Bartool22.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "A copper colored bottle on a dark plain background, one long highlight shows the round shape."
+   }
+  ]
+ },
+ {
+  "id": "film-snapshot",
+  "group": "photo",
+  "family": "Everyday and story",
+  "name": "Film snapshot (disposable camera)",
+  "oneLine": "The happy, careless picture from a throwaway film camera: flash, a bit soft, never perfect.",
+  "recognize": {
+   "color": "Simple bright colors, dark corners, visible grain, now and then an orange light leak.",
+   "type": "Orange date stamp in a digital clock font such as DSEG, or a marker pen note on a white border.",
+   "light": "Tiny built-in flash from the front at 1 to 3 m, or plain daylight. Hard, uneven, weak at a distance.",
+   "shape": "Around 30 mm view, 3 to 2 shape, arm's length or group shots, tilted, cut-off heads, soft plastic lens."
+  },
+  "usedWell": "Fujifilm's QuickSnap, sold since 1986, is the best known camera for it. Common at weddings, on tours and in relaxed diary posts.",
+  "gtm": "Ten snapshots from Rahul's month in one swipe post: first call, bad draft, late food, first reply. Each has a handwritten line.",
+  "effort": {
+   "score": 1,
+   "why": "Buy one camera or use an old phone with flash. The mistakes belong to the look."
+  },
+  "prompt": "Snapshot from a cheap disposable film camera, two friends grinning at a night street food stall, small hard flash from the camera, soft plastic lens, visible grain, dark corners, slightly tilted, one head partly cropped, 3 to 2 frame, careless happy mood, everyday clothes, no posing.",
+  "recipe": "Real way: disposable camera, stay 1 to 3 m away, always use the flash indoors, have the film scanned. Phone way: flash On, 1x lens, 1.5 m away, shoot fast without checking. Use the timer from a table and accept the tilt. Later in Photopea: blur 0.7 px, Add Noise 6 percent, darken corners a little, add a date in orange #FF8A2A at the lower right. Keep only the pictures with life in them.",
+  "watchOut": "Fake dust, frames and light leaks stacked on a sharp, posed phone picture. The moment has to be loose first.",
+  "related": [
+   "direct-flash",
+   "lifestyle-candid",
+   "documentary-photo"
+  ],
+  "links": [
+   {
+    "label": "Fujifilm QuickSnap",
+    "url": "https://www.fujifilm.com/us/en/consumer/films/quicksnap"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/film-snapshot-1.jpg",
+    "kind": "real",
+    "title": "Beach strip, San Diego, California",
+    "author": "Exploratorium efimeros",
+    "date": "2018-06-22 14:02:21",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_strip,_San_Diego,_California.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Shot on a Diana F+ plastic toy camera: heavy grain, dark corners and an orange light leak. Daylight, no flash."
+   }
+  ]
+ },
+ {
+  "id": "two-color-gel-light",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Two-color gel light",
+  "oneLine": "Two lamps with different colored sheets, one from each side, painting the face in two strong colors.",
+  "recognize": {
+   "color": "Two clear opposites, such as pink #FF2D78 and blue #1E5BFF, with a dark or dyed background. No white light.",
+   "type": "Wide bold sans such as Syne or Space Grotesk in white.",
+   "light": "Two sources at about 90 degrees left and right, medium hard. Colors meet in a narrow line or mix on the nose.",
+   "shape": "Tight portrait, face front or three quarter, dark plain background, 50 to 85 mm look. Controlled studio, no street visible."
+  },
+  "usedWell": "Dario Argento's film Suspiria (1977) is remembered for its strong red, blue and green light. Common for music covers, tech and gaming channels.",
+  "gtm": "Blue on one cheek for 'bad email', orange on the other for 'good email', Rahul turns his head as each example appears.",
+  "effort": {
+   "score": 2,
+   "why": "Two lights and two colored sheets. A color-changing bulb and a phone screen can do it."
+  },
+  "prompt": "Studio portrait of a person against a dark background, saturated pink light from the left and deep blue light from the right, colors meeting along the nose, no white light, glossy highlights on the skin, 85mm view, tight three quarter crop, electric and confident mood, crisp eyes.",
+  "recipe": "Dark room. Tape colored cellophane or a clear plastic folder over the LED lamp, 10 cm from the bulb so it does not melt. Second light: a laptop or tablet at full brightness showing a plain color, 40 cm from the other cheek. Both level with your ears. Wall 2 m behind. Phone 1.2 m away, 2x lens, white balance fixed on daylight if the app allows, exposure one step down. Camera: f/2, 1/80 s, ISO 1600. Timer with burst.",
+  "watchOut": "Too close to the wall, both colors mix into purple mud. Also skin in pure red loses all detail, so keep it dimmer.",
+  "related": [
+   "neon-night-portrait",
+   "split-light",
+   "low-key-portrait"
+  ],
+  "links": [
+   {
+    "label": "Color gel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Color_gel"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/two-color-gel-light-1.jpg",
+    "kind": "real",
+    "title": "Guitarist on stage with blue and red lights (Unsplash)",
+    "author": "William White wrwhite3",
+    "date": "2015-11-17",
+    "source": "https://commons.wikimedia.org/wiki/File:Guitarist_on_stage_with_blue_and_red_lights_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Blue from one side and red from the other on a guitarist. Stage light, same idea as two gel lamps."
+   },
+   {
+    "file": "images/photo/two-color-gel-light-2.jpg",
+    "kind": "real",
+    "title": "House Party, Montclair Film Festival",
+    "author": "Tony Turner / Montclair Film",
+    "date": "2017-05-05 10:50",
+    "source": "https://commons.wikimedia.org/wiki/File:0055-House_Party-Tony_Turner-0056-House_Party-Tony_Turner-Anthony_Turner_-_MFF_2017_TT-5814_(34547554885).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "A dancing couple at a party, lit magenta on one side and blue on the other. Stage light, not a studio setup."
+   }
+  ]
+ },
+ {
+  "id": "neon-night-portrait",
+  "group": "photo",
+  "family": "Portrait and light",
+  "name": "Neon night portrait",
+  "oneLine": "A person outside at night, lit only by shop signs, screens and wet reflections.",
+  "recognize": {
+   "color": "Dark surroundings with glowing pink, green, blue or red signs. Sign color spills onto cheeks and hair.",
+   "type": "Rounded glowing lettering such as Tilt Neon, used once, or a plain small white sans.",
+   "light": "Existing signs and shop windows from the side or front, small to medium, colored. Black sky, reflections on wet ground or glass.",
+   "shape": "35 to 50 mm view, person near a sign or window, blurred lights behind. The city is visible, unlike a studio gel portrait."
+  },
+  "usedWell": "Liam Wong's Tokyo night book TO:KY:OO and Wong Kar-wai's film Chungking Express. Fits evening stories and tech topics.",
+  "gtm": "Rahul under a shop sign at night, phone lighting his chin: '11 pm. A company I follow just posted its first sales job.'",
+  "effort": {
+   "score": 3,
+   "why": "You need a good street, a wet evening helps, and dim light makes blurry frames common."
+  },
+  "prompt": "Night portrait of a person in a dark jacket standing close to a glowing pink and blue shop sign, colored light on one cheek, wet street reflecting signs behind, background lights in soft blur, 50mm view at f/1.8, eye level, lonely but electric city mood, realistic skin and grain.",
+  "recipe": "Go out just after rain. Stand 50 to 100 cm from a large bright shop window or sign, face turned toward it. Put the phone on a railing or mini stand 1.5 m away, 1x lens (it is the brightest), tap the sign, then lower exposure until its letters are readable. Hold still for one second. Camera: f/1.8, 1/80 s, ISO 1600 to 3200. 10 second timer with burst. No good sign nearby: play a colored sign video on a TV and stand beside it.",
+  "watchOut": "Sign burned out to white and face black. Get closer to the sign and expose for the letters.",
+  "related": [
+   "two-color-gel-light",
+   "street-photo",
+   "blue-hour-photo",
+   "direct-flash"
+  ],
+  "links": [
+   {
+    "label": "Liam Wong",
+    "url": "https://www.liamwong.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/neon-night-portrait-1.jpg",
+    "kind": "real",
+    "title": "Man red neon window display (Unsplash)",
+    "author": "Timothy Paul Smith timothypaulsmith",
+    "date": "2017-01-02",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_red_neon_window_display_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A hooded person in front of pink and yellow signs, the signs are the only light."
+   },
+   {
+    "file": "images/photo/neon-night-portrait-2.jpg",
+    "kind": "real",
+    "title": "Man in Cafe by Neon Lights (Unsplash)",
+    "author": "Clem Onojeghuo clemono2",
+    "date": "2017-02-07",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_in_Cafe_by_Neon_Lights_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Orange sign glow through a window touches a person in a dark room."
+   }
+  ]
+ },
+ {
+  "id": "macro-photo",
+  "group": "photo",
+  "family": "Objects and places",
+  "name": "Macro",
+  "oneLine": "Extremely close pictures that show what the eye misses, such as threads, ink dots or insect eyes.",
+  "recognize": {
+   "color": "Colors look rich and simple because only one small patch is in view. Background is a smooth tone.",
+   "type": "A small clean sans or a mono label such as IBM Plex Mono, like a museum note.",
+   "light": "Soft light very near the subject, usually from the side to bring out texture, or from behind for leaves and drops.",
+   "shape": "Subject at life size or larger, sharp zone a few millimeters deep, everything else blurred. No familiar scale."
+  },
+  "usedWell": "Karl Blossfeldt's enlarged plant studies in Urformen der Kunst (1928) and Levon Biss's insect project Microsculpture. Good for surprise openings.",
+  "gtm": "Opening shot: ink dots of the printed word 'hiring', so close it is unreadable. Pull back and the job post appears.",
+  "effort": {
+   "score": 2,
+   "why": "Phones with a close-up mode do it quickly. Shake and tiny focus depth cost retries."
+  },
+  "prompt": "Macro photograph of water drops on a green leaf, each drop showing a tiny upside-down reflection, soft side light, leaf veins crisp in one thin band, everything else melting into smooth green, no scale reference, camera a few centimeters away, still and curious mood, very fine natural detail.",
+  "recipe": "Phone: switch on macro mode, or clip on a cheap close-up lens, 3 to 5 cm from the object. Lay the phone on a book stack and move the object, not the phone. LED lamp 20 cm away at the side, baking paper between. 2 second timer so your touch does not shake it. Camera: extension ring or macro lens, f/8, 1/60 s on a stand, ISO 400. Turn off fans, tape the object down, and take 10 frames while shifting focus a hair each time.",
+  "watchOut": "The phone's own shadow falls on the subject. Move back a little and zoom to 2x.",
+  "related": [
+   "hands-and-detail",
+   "shallow-depth-of-field",
+   "studio-product"
+  ],
+  "links": [
+   {
+    "label": "Microsculpture by Levon Biss",
+    "url": "https://microsculpture.net/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/macro-photo-1.jpg",
+    "kind": "real",
+    "title": "Droplets on a maple leaf (Unsplash)",
+    "author": "Sander Smeekes sandersmeekes",
+    "date": "2015-05-18",
+    "source": "https://commons.wikimedia.org/wiki/File:Droplets_on_a_maple_leaf_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Water drops standing on a leaf, dark background, every vein visible."
+   },
+   {
+    "file": "images/photo/macro-photo-2.jpg",
+    "kind": "real",
+    "title": "Colorful Insect (Unsplash)",
+    "author": "Mahdi Shakhesi mahdishakhesi",
+    "date": "2017-01-30",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorful_Insect_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A small red and black insect fills the focus, purple leaves blur around it."
+   }
+  ]
+ },
+ {
+  "id": "blue-hour-photo",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "Blue hour",
+  "oneLine": "The short time after sunset or before sunrise when the sky is deep blue and lamps are already on.",
+  "recognize": {
+   "color": "Blue sky and shadows with small warm yellow windows and street lights. Sky and lamps are about equally bright.",
+   "type": "White or pale yellow sans such as Figtree, in the clean sky.",
+   "light": "The whole sky is one huge soft light with no sun and no hard shadows. Lamps add small warm spots.",
+   "shape": "City views, houses with lit windows, bridges, water. Steady camera, 24 to 50 mm view."
+  },
+  "usedWell": "Property and city photographers use it as a standard. The hilltop dance scene in La La Land plays in this kind of light. Good for end of day thoughts.",
+  "gtm": "Rahul's window from outside at dusk, one warm lamp and his shape at the desk. Text in the sky: 'One more signal before I stop'.",
+  "effort": {
+   "score": 2,
+   "why": "Free, but it lasts 20 to 30 minutes and needs a stand."
+  },
+  "prompt": "City street at blue hour, deep blue sky just after sunset, warm yellow light in windows and street lamps, wet pavement with soft reflections, no direct sun, 35mm view from eye level, long clean lines, one small figure walking, peaceful and slightly melancholic mood, sharp natural detail.",
+  "recipe": "Arrive at sunset and set up. Best light starts about 15 minutes later. Phone on a stand or wall, 1x lens, night mode at 1 to 3 seconds, tap a lit window and lower exposure half a step. Camera: f/8, 2 to 8 s, ISO 100 on a stand, 2 second timer. To be in it: stand under a lamp or beside a window, stay completely still, f/2.8, 1/15 s, ISO 1600. Set white balance to daylight so blue stays blue.",
+  "watchOut": "Too late: the sky is black and lamps burn out. Automatic white balance can also turn the blue grey.",
+  "related": [
+   "golden-hour-photo",
+   "light-trails",
+   "neon-night-portrait"
+  ],
+  "links": [
+   {
+    "label": "Blue hour, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blue_hour"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/blue-hour-photo-1.jpg",
+    "kind": "real",
+    "title": "Cowboy at Twilight (Unsplash)",
+    "author": "Priscilla Du Preez artographybyp",
+    "date": "2016-12-28",
+    "source": "https://commons.wikimedia.org/wiki/File:Cowboy_at_Twilight_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Deep blue sky, a dark figure and one small warm lantern."
+   },
+   {
+    "file": "images/photo/blue-hour-photo-2.jpg",
+    "kind": "real",
+    "title": "Helicopter and city at dusk (Unsplash)",
+    "author": "Austin Neill arstyy",
+    "date": "2017-01-12",
+    "source": "https://commons.wikimedia.org/wiki/File:Helicopter_and_city_at_dusk_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Blue evening air over a city with the lamps already on, seen from a helicopter cockpit."
+   }
+  ]
+ },
+ {
+  "id": "moody-still-life",
+  "group": "photo",
+  "family": "Objects and places",
+  "name": "Moody still life",
+  "oneLine": "Objects on a table coming out of darkness, like an old Dutch painting.",
+  "recognize": {
+   "color": "Dark brown, black or deep green surroundings with a few glowing objects: fruit, metal, glass, paper.",
+   "type": "Old style serif such as Cormorant Garamond, small, cream #EFE6D2 on dark.",
+   "light": "One window or lamp from the side or slightly behind, narrow and soft. Highlights on rims, long dark shadows, no fill.",
+   "shape": "Table level or slightly above, overlapping objects in a triangle, dark wall behind, 50 to 85 mm look."
+  },
+  "usedWell": "Seventeenth century Dutch painters such as Willem Kalf and Pieter Claesz. Common in food magazines and on book covers.",
+  "gtm": "A pen, a pile of printed unread emails, a cup gone cold. Title in cream: 'All these emails, no reason to reply'.",
+  "effort": {
+   "score": 2,
+   "why": "One window and dark cloth. Arranging the objects takes the time."
+  },
+  "prompt": "Dark still life on an old wooden table, pears, a pewter jug, a folded linen cloth and a half full glass, single soft light from a small window on the left, glowing edges, deep brown shadows, no fill light, 70mm view just above table height, quiet, heavy, thoughtful mood.",
+  "recipe": "Pick the darkest corner next to a window. Hang dark cloth behind the table and lay another on it. Cover most of the window with card, leaving a gap about 30 cm wide. Put tall objects at the back, small ones in front, and let them overlap. Black card on the side away from the window deepens shadows. Phone on a stand 1 m away, 2x lens, exposure one and a half steps down. Camera: 50 mm, f/5.6, 1/8 s on a stand, ISO 200, 2 second timer.",
+  "watchOut": "Too many fake antique props. Three real objects with a link to the topic are enough. Shiny plastic breaks it.",
+  "related": [
+   "low-key-portrait",
+   "studio-product",
+   "window-light"
+  ],
+  "links": [
+   {
+    "label": "Willem Kalf, Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-199"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/moody-still-life-1.jpg",
+    "kind": "real",
+    "title": "Still Life at Casal Moinho 2 (Unsplash)",
+    "author": "Filipa Campos filipanoscampos",
+    "date": "2016-12-06",
+    "source": "https://commons.wikimedia.org/wiki/File:Still_Life_at_Casal_Moinho_2_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Vegetables on a plate come out of the dark, side light on the rims."
+   },
+   {
+    "file": "images/photo/moody-still-life-2.jpg",
+    "kind": "real",
+    "title": "Wine and grapes from above (Unsplash)",
+    "author": "Roberta Sorge robertina",
+    "date": "2016-09-24",
+    "source": "https://commons.wikimedia.org/wiki/File:Wine_and_grapes_from_above_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Fruit and a glass against black, one soft light, painting-like color."
+   }
+  ]
+ },
+ {
+  "id": "minimal-architecture-photo",
+  "group": "photo",
+  "family": "Objects and places",
+  "name": "Minimal architecture",
+  "oneLine": "Buildings cut down to a few planes, lines and shadows, almost like an abstract drawing.",
+  "recognize": {
+   "color": "Two to four flat areas: white or concrete wall, clear sky, one shadow, perhaps one painted color.",
+   "type": "Geometric sans such as Jost or Outfit, lined up with an edge of the building.",
+   "light": "Clear sun from the side for sharp shadow shapes, or even grey sky for pure surfaces.",
+   "shape": "Straight lines, tight crop, no street, no cars, repetition of windows or stairs. 50 to 100 mm look from a distance."
+  },
+  "usedWell": "Lucien Hervé's cropped pictures of Le Corbusier's buildings and Hélène Binet's work. Useful as quiet covers and section backgrounds.",
+  "gtm": "Plain stairs with one shadow line. Three steps carry the words Watch, Check and Write.",
+  "effort": {
+   "score": 2,
+   "why": "Any town has walls and stairs. Finding the crop and the hour of sun takes a walk."
+  },
+  "prompt": "Minimal architecture photograph, corner of a smooth white building against a clear deep sky, one sharp diagonal shadow across the wall, single small square window, no people, no street, perfectly straight vertical lines, 85mm view from a distance, flat simple planes, cool and orderly mood.",
+  "recipe": "Walk on a sunny morning or late afternoon. Look for one wall, one edge, one shadow. Stand far back and use the 2x or 3x lens so lines stay straight. Grid on, hold the phone upright and level, not tilted up. Lower exposure half a step to keep the wall from burning out. Camera: 85 mm, f/8, 1/500 s, ISO 100. Straighten verticals in Snapseed with Perspective. For scale, set a 10 second timer and walk through as a small figure.",
+  "watchOut": "Leaning lines, wires and signs at the edges. If you need to explain what is nice about it, crop tighter.",
+  "related": [
+   "negative-space-photo",
+   "aerial-top-down",
+   "high-contrast-black-and-white"
+  ],
+  "links": [
+   {
+    "label": "Hélène Binet",
+    "url": "https://www.helenebinet.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/minimal-architecture-photo-1.jpg",
+    "kind": "real",
+    "title": "Bright white building facade (Unsplash)",
+    "author": "Matthew Hamilton thatsmrbio",
+    "date": "2017-02-03",
+    "source": "https://commons.wikimedia.org/wiki/File:Bright_white_building_facade_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A white window grid against plain blue sky, only repeated blocks and shadow."
+   },
+   {
+    "file": "images/photo/minimal-architecture-photo-2.jpg",
+    "kind": "real",
+    "title": "Curve in white marble stairs (Unsplash)",
+    "author": "Daniel von Appen daniel_von_appen",
+    "date": "2017-06-03",
+    "source": "https://commons.wikimedia.org/wiki/File:Curve_in_white_marble_stairs_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "One curved stair in pale stone, nearly no color, just line and plane."
+   }
+  ]
+ },
+ {
+  "id": "motion-blur-photo",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "Motion blur",
+  "oneLine": "A slow shutter lets moving things smear while something else stays sharp, so a still picture shows speed.",
+  "recognize": {
+   "color": "Colors stretch into bands. Bright clothes and lights leave the clearest streaks.",
+   "type": "Slanted or wide sans such as Barlow Condensed Italic.",
+   "light": "Medium or low light helps: overcast day, evening, indoor stations. Flat and soft is fine.",
+   "shape": "Two types: the camera follows the subject and the background becomes stripes, or the camera stands still and people become ghosts."
+  },
+  "usedWell": "Ernst Haas's color pictures of bullfights and athletes from the 1950s. Used in sport, travel and city stories.",
+  "gtm": "Rahul stands perfectly still in a station while the crowd smears past. Text: 'Everyone is sending. Who is watching?'",
+  "effort": {
+   "score": 3,
+   "why": "Easy settings, many failed frames. Standing still for a second is harder than it sounds."
+  },
+  "prompt": "One person standing completely still and sharp in a busy train station while commuters around them blur into soft streaks, one second exposure look, even indoor light, camera fixed at chest height, 35mm view, person slightly off center, calm inside rush, realistic clothing and floor reflections.",
+  "recipe": "Still person, moving crowd: phone on a stand, long exposure effect on iPhone Live Photos, or a free slow shutter app at 1 s. Lean on a pillar and hold your breath. Camera: f/11, 1/2 to 1 s, ISO 100, 10 second timer. Following a cyclist: 1/30 s, f/11, ISO 100, stand 5 m from the road, turn your hips with the rider and keep shooting. In very bright sun hold sunglasses over the lens or wait for evening.",
+  "watchOut": "Everything blurred. Without one sharp part it looks like shaky hands.",
+  "related": [
+   "light-trails",
+   "wide-angle-pov",
+   "street-photo"
+  ],
+  "links": [
+   {
+    "label": "Ernst Haas Estate",
+    "url": "https://ernst-haas.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/motion-blur-photo-1.jpg",
+    "kind": "real",
+    "title": "BlurryUnderground",
+    "author": "Anna Dziubinska",
+    "date": "2013-07-08",
+    "source": "https://commons.wikimedia.org/wiki/File:BlurryUnderground.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Walking crowd smears while the station and stairs stay sharp."
+   },
+   {
+    "file": "images/photo/motion-blur-photo-2.jpg",
+    "kind": "real",
+    "title": "Blurry bus in motion (Unsplash)",
+    "author": "Scott Webb scottwebb",
+    "date": "2016-01-14",
+    "source": "https://commons.wikimedia.org/wiki/File:Blurry_bus_in_motion_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A passing tram becomes a streak of light beside a sharp, still stop."
+   }
+  ]
+ },
+ {
+  "id": "light-trails",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "Long exposure light trails",
+  "oneLine": "The shutter stays open for seconds, and moving lamps draw lines through the night.",
+  "recognize": {
+   "color": "Red and white lines from cars, dark blue or black surroundings. Hand-drawn light can be any color.",
+   "type": "Thin line sans such as Exo 2 Light, or handwriting that follows the line.",
+   "light": "Darkness plus moving light sources. Buildings and road are lit only by street lamps.",
+   "shape": "Fixed camera, sharp surroundings, curves leading into the distance. 24 to 35 mm view from a bridge or roadside."
+  },
+  "usedWell": "Gjon Mili's 1949 pictures of Picasso drawing in the air with a small light. City traffic versions are common on tech covers.",
+  "gtm": "Rahul draws an arrow in the air with a small light, from the word 'signal' to the word 'email', in a dark room.",
+  "effort": {
+   "score": 3,
+   "why": "Needs a stand, darkness and patience, then it is mostly counting seconds."
+  },
+  "prompt": "Long exposure night photograph from a bridge above a curved city road, continuous red and white light lines from cars flowing into the distance, buildings sharp and still, deep blue sky, camera fixed, 24mm view, starbursts on street lamps, smooth fast energy, clean dark areas for text.",
+  "recipe": "Traffic: stand on a footbridge at dusk, phone on a stand, slow shutter or light trail mode for 10 to 20 s. Camera: f/11, 15 s, ISO 100, 2 second timer. Drawing with light: dark room, dark clothes, phone stand 3 m away, 1x lens, f/8, 15 s, ISO 100. Turn on a small LED, draw facing the camera, cover it with your thumb to end a line. Letters come out mirrored, so flip the picture afterwards. Stay out of the road.",
+  "watchOut": "Wobbly stand or a bright room: soft buildings and pale lines. Too many lines turn into a white mess.",
+  "related": [
+   "motion-blur-photo",
+   "blue-hour-photo",
+   "double-exposure-photo"
+  ],
+  "links": [
+   {
+    "label": "Gjon Mili and Picasso, LIFE",
+    "url": "https://www.life.com/arts-entertainment/behind-the-picture-picasso-draws-with-light/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/light-trails-1.jpg",
+    "kind": "real",
+    "title": "Lines of Night Traffic (Unsplash)",
+    "author": "Caleb George seemoris",
+    "date": "Taken on 29 May 2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Lines_of_Night_Traffic_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Car lights drawn as long red and white lines along a curved road."
+   },
+   {
+    "file": "images/photo/light-trails-2.jpg",
+    "kind": "real",
+    "title": "Cityscape and traffic light trails (Unsplash)",
+    "author": "Thaddaeus Lim _th4d_",
+    "date": "2015-10-19",
+    "source": "https://commons.wikimedia.org/wiki/File:Cityscape_and_traffic_light_trails_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "White and red traffic lines bend in front of a sharp city skyline."
+   }
+  ]
+ },
+ {
+  "id": "wide-angle-pov",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "Wide angle point of view",
+  "oneLine": "The camera sees what you see, very wide and very close, often with your own hands in the picture.",
+  "recognize": {
+   "color": "Whatever the place has. Big sky, bright outdoors or a full desk.",
+   "type": "Chunky sans such as Rubik Bold with an outline, or simple captions in the middle.",
+   "light": "Available light, usually daylight. The shadow of the person or camera may be visible.",
+   "shape": "14 to 20 mm view, bent edges, large hands or feet in front, strong lines running into the distance, camera at eye, chest or ground level."
+  },
+  "usedWell": "GoPro's sports videos made it familiar. The film Hardcore Henry (2015) is shot almost entirely this way. Good for 'come with me' videos.",
+  "gtm": "View from Rahul's eyes: his hands type, a job post opens, he circles one line. Three short words appear in the center, one at a time.",
+  "effort": {
+   "score": 2,
+   "why": "Phone on the head or chest and you go. Keeping it steady and tidy takes practice."
+  },
+  "prompt": "First person view from a cyclist's eyes, both hands on the handlebar large at the bottom of the frame, narrow city street rushing toward the center, very wide 16mm view with curved edges, bright daylight, everything in focus, slight blur at the sides, fast and free mood, natural detail.",
+  "recipe": "Use the 0.5x lens. For hands at the desk, hang the phone from a neck holder or a lamp arm just above and in front of your head, tilted down 45 degrees. For walking, hold it at chest height with both hands and stabilization on. Keep hands 30 to 40 cm from the lens. Camera: 16 mm, f/8, 1/250 s outdoors, ISO auto. For stills, film 4K and pull frames. For a low hero view, set the phone on the floor, timer 10 seconds, and step toward it.",
+  "watchOut": "Wide lens for faces: noses grow and heads bend at the edges. Use it for hands and places. Shaky video makes people sick.",
+  "related": [
+   "motion-blur-photo",
+   "hands-and-detail",
+   "behind-the-scenes"
+  ],
+  "links": [
+   {
+    "label": "GoPro",
+    "url": "https://gopro.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/wide-angle-pov-1.jpg",
+    "kind": "real",
+    "title": "Feet dangling from a building (Unsplash)",
+    "author": "Jake Ingle ingle_jake",
+    "date": "2016-04-14",
+    "source": "https://commons.wikimedia.org/wiki/File:Feet_dangling_from_a_building_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Own legs and shoes hang over a street far below, seen through the person's eyes."
+   },
+   {
+    "file": "images/photo/wide-angle-pov-2.jpg",
+    "kind": "real",
+    "title": "Bicycle handlebars (Unsplash)",
+    "author": "Markus Spiske markusspiske",
+    "date": "2016-09-01",
+    "source": "https://commons.wikimedia.org/wiki/File:Bicycle_handlebars_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Handlebar and front wheel from the rider's own view."
+   }
+  ]
+ },
+ {
+  "id": "double-exposure-photo",
+  "group": "photo",
+  "family": "Time and lens",
+  "name": "Double exposure",
+  "oneLine": "Two pictures in one frame, often a face filled with trees, city or handwriting, so one idea sits inside another.",
+  "recognize": {
+   "color": "Pale background, dark areas filled by the second picture. Usually one color family.",
+   "type": "Thin serif or sans such as Raleway Light, off to the side.",
+   "light": "First picture lit from behind or against white for a clear dark shape. The second picture shows best in the dark parts.",
+   "shape": "Profile or head and shoulders with clean outline, texture inside, edges fading out."
+  },
+  "usedWell": "Title sequence of True Detective's first season (2014) and Harry Callahan's pictures of his wife Eleanor. Suits topics about thinking and change.",
+  "gtm": "Rahul's side profile filled with lines of job posts. Only one line is bright: 'Hiring first sales lead'.",
+  "effort": {
+   "score": 3,
+   "why": "Two simple photos plus 30 minutes of layering in a free editor."
+  },
+  "prompt": "Double exposure portrait, dark side profile of a person against a pale empty sky, the head and shoulders filled with a misty pine forest, tree tops fading out through the hair, clear outline of nose and chin, soft even light, single muted tone family, dreamy and thoughtful mood, wide empty space beside the face.",
+  "recipe": "Picture one: stand sideways 1 m in front of a bright window or a white wall lit by the lamp, no front light, phone 1.5 m away, 2x lens, timer. Set exposure so the background is white and you are dark. Camera: f/5.6, 1/200 s, ISO 200. Picture two: trees, streets or text with strong contrast. In Photopea put picture two on top, set blend mode to Screen, scale it to the head, add a layer mask and brush softly over the edges. Some cameras can do it in the menu.",
+  "watchOut": "Grey soup when both pictures are busy. One must be a plain shape.",
+  "related": [
+   "silhouette-and-rim-light",
+   "negative-space-photo",
+   "light-trails"
+  ],
+  "links": [
+   {
+    "label": "Harry Callahan, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Harry_Callahan_(photographer)"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/double-exposure-photo-1.jpg",
+    "kind": "real",
+    "title": "Guitarist in double exposure (Unsplash)",
+    "author": "Ana Grave anagrave",
+    "date": "2016-10-31",
+    "source": "https://commons.wikimedia.org/wiki/File:Guitarist_in_double_exposure_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A guitarist appears twice in one grey frame, the two shapes overlapping and see-through."
+   },
+   {
+    "file": "images/photo/double-exposure-photo-2.jpg",
+    "kind": "real",
+    "title": "(Portrait of Stan Kenton and Buddy Childers, Richmond, Va., 1947 or 1948) (LOC) (5020405288)",
+    "author": "The Library of Congress",
+    "date": "1947",
+    "source": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Stan_Kenton_and_Buddy_Childers,_Richmond,_Va.,_1947_or_1948)_(LOC)_(5020405288).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "A trumpet player appears several times over himself, see-through, beside a second man in one frame."
+   }
+  ]
+ },
+ {
+  "id": "aerial-top-down",
+  "group": "photo",
+  "family": "Objects and places",
+  "name": "Aerial top down",
+  "oneLine": "The ground seen from straight above, where roads, fields and people become patterns.",
+  "recognize": {
+   "color": "Large areas of one natural color, such as sand, water, forest or asphalt, with small bright dots.",
+   "type": "Map style sans such as Barlow, with thin lines and small labels.",
+   "light": "Sun from the side in early or late hours gives long shadows that show height. Midday or cloud gives flat pattern.",
+   "shape": "Camera pointing straight down, no horizon, lines and grids, tiny people or cars for scale."
+  },
+  "usedWell": "Yann Arthus-Bertrand's Earth from the Air and the Daily Overview project. Good for 'step back and see the pattern' topics.",
+  "gtm": "Crossroads from above. One car gets a drawn circle: 'This one just changed direction. Write to that one.'",
+  "effort": {
+   "score": 4,
+   "why": "Needs a drone and permission, or a high window. Free licensed pictures are the weekly option."
+  },
+  "prompt": "Aerial photograph looking straight down at a road crossing green fields, one small red car, long tree shadows from low sun, no horizon, strong diagonal line, camera 100 meters up, everything sharp, flat pattern like a map, calm and curious mood, realistic textures.",
+  "recipe": "Without a drone: shoot from a high window, bridge or parking deck with the 2x or 3x lens, phone parallel to the ground, wrist strap on. Early or late sun. Camera: f/5.6, 1/500 s, ISO 200. Table version: scatter small objects or draw roads on paper and use the flat lay setup. With a drone, check local rules first, camera pointing straight down, 60 to 100 m up, 1/500 s. Otherwise take a free picture from Wikimedia Commons and credit it.",
+  "watchOut": "A normal high view with horizon is not this. Also do not fly over people or private gardens.",
+  "related": [
+   "flat-lay-photo",
+   "minimal-architecture-photo",
+   "negative-space-photo"
+  ],
+  "links": [
+   {
+    "label": "Daily Overview",
+    "url": "https://www.over-view.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/aerial-top-down-1.jpg",
+    "kind": "real",
+    "title": "Aerial view of a forest road (Unsplash)",
+    "author": "Aaron Burden aaronburden",
+    "date": "16 October 2016 (according to Exif data)",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_forest_road_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Straight down view of a road cutting a forest in two, autumn trees turned into dots of color."
+   },
+   {
+    "file": "images/photo/aerial-top-down-2.jpg",
+    "kind": "real",
+    "title": "Drone view of road on beach (Unsplash 11tyGpWHDYM)",
+    "author": "Aaron Burden aaronburden",
+    "date": "2017-04-11",
+    "source": "https://commons.wikimedia.org/wiki/File:Drone_view_of_road_on_beach_(Unsplash_11tyGpWHDYM).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Straight down view of sea, white sand and a road, three plain bands with no horizon."
+   }
+  ]
+ },
+ {
+  "id": "infrared-photo",
+  "group": "photo",
+  "family": "Classic process",
+  "name": "Infrared",
+  "oneLine": "Photos made with light we cannot see: leaves turn white or pink and the sky goes dark.",
+  "recognize": {
+   "color": "White, pink or red leaves, dark sky and water, pale smooth skin.",
+   "type": "Light wide-spaced sans such as Josefin Sans, or a 1970s style serif.",
+   "light": "Strong direct sun, because green leaves reflect infrared strongly. Midday works well for once.",
+   "shape": "Landscapes, trees, parks and old buildings, wide 24 to 35 mm view, clouds standing out sharply."
+  },
+  "usedWell": "Richard Mosse's pictures from eastern Congo on Kodak Aerochrome film. The US cover of Are You Experienced (1967) used infrared film as well.",
+  "gtm": "White trees under a black sky as an article cover: 'Signals most people do not see'.",
+  "effort": {
+   "score": 4,
+   "why": "Needs a filter or a converted camera and sun. It can be faked, but it shows."
+  },
+  "prompt": "Infrared landscape photograph, bright white tree leaves and grass under a very dark sky with crisp white clouds, still black lake with reflection, strong midday sun, slight glow around the leaves, 28mm wide view, no people, strange dreamlike silence, fine detail.",
+  "recipe": "Cheap real way: a 720 nm infrared filter in front of an older camera. Test first: point a TV remote at the lens and press, a visible dot means the camera sees infrared. Focus before adding the filter. Stand, midday sun, f/8, 5 to 30 s, ISO 200 to 400, 2 second timer, no wind. Set white balance on grass. For yourself in the picture: sit still and shorten to 2 s with higher ISO. Convert to black and white in Photopea.",
+  "watchOut": "Just swapping green for pink in an app. Shadows and sky do not change, so it looks like a mistake.",
+  "related": [
+   "high-contrast-black-and-white",
+   "tintype-wet-plate",
+   "double-exposure-photo"
+  ],
+  "links": [
+   {
+    "label": "Richard Mosse",
+    "url": "https://www.richardmosse.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/infrared-photo-1.jpg",
+    "kind": "real",
+    "title": "24 June 2012 Infrared HDR Colorado Springs (7434067314)",
+    "author": "David from Colorado Springs, United States",
+    "date": "2012-06-24 12:05",
+    "source": "https://commons.wikimedia.org/wiki/File:24_June_2012_Infrared_HDR_Colorado_Springs_(7434067314).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "Trees turn white under a deep blue sky, false color infrared."
+   },
+   {
+    "file": "images/photo/infrared-photo-2.jpg",
+    "kind": "real",
+    "title": "2023-06-04 16-57-57 Dom St. Peter, Worms",
+    "author": "Norbert Rau",
+    "date": "2023-06-04 16:57:57",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-06-04_16-57-57_Dom_St._Peter,_Worms.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Leaves glow pale gold around a dark church, normal greens are gone."
+   }
+  ]
+ },
+ {
+  "id": "tintype-wet-plate",
+  "group": "photo",
+  "family": "Classic process",
+  "name": "Tintype and wet plate",
+  "oneLine": "Nineteenth century portraits made on metal or glass plates coated by hand, sharp eyes and stained edges.",
+  "recognize": {
+   "color": "Grey brown silver tones, dark skin tones, milky highlights. No color.",
+   "type": "Old wood type or serif such as IM Fell English, or a name scratched by hand.",
+   "light": "Large soft window or skylight from the side, very long exposure. Blue light counts most, so freckles and lines appear darker.",
+   "shape": "Stiff front or three quarter pose, eyes sharp and ears already soft, dark plain background, drips, fingerprints and uneven borders."
+  },
+  "usedWell": "Frederick Scott Archer published the wet plate method in 1851. Victoria Will made tintypes of actors at the Sundance festival in 2014. Good for a one-off series.",
+  "gtm": "Rahul as a stern 1860s salesman. Title: 'Cold outreach has not changed much'. A joke post, not a weekly look.",
+  "effort": {
+   "score": 5,
+   "why": "The real process needs chemicals, a darkroom and a teacher. A light imitation is possible but limited."
+  },
+  "prompt": "Tintype portrait look of a person in a plain dark wool coat, sharp piercing eyes, ears and shoulders falling out of focus, soft window light from the side, silvery grey brown tones without color, dark background, uneven black borders with chemical drips and small scratches, still and solemn mood.",
+  "recipe": "Best: book one session with a local wet plate photographer. Imitation: sit beside a large window, dark cloth behind, dark clothes without logos, stare calmly. Phone 1 m away, 2x portrait mode at f/2, or camera 50 mm, f/1.8, 1/60 s, ISO 200, focus on the eyes, 10 second timer. In Photopea use Black and White with blue at 120 and red at minus 20, then lay a free photo of an empty old plate on top with Multiply. Say that it is an imitation.",
+  "watchOut": "A brown filter with fake scratches. Modern clothes, smiles and even sharpness give it away.",
+  "related": [
+   "infrared-photo",
+   "window-light",
+   "high-contrast-black-and-white"
+  ],
+  "links": [
+   {
+    "label": "Victoria Will",
+    "url": "https://www.victoriawill.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/tintype-wet-plate-1.jpg",
+    "kind": "real",
+    "title": "Bust portrait, young girl, cap with tassel. Cased tintype, ninth plate",
+    "author": "Beinecke Library",
+    "date": "2008-06-17 18:01:14",
+    "source": "https://commons.wikimedia.org/wiki/File:Bust_portrait,_young_girl,_cap_with_tassel._Cased_tintype,_ninth_plate.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "Dark metal plate portrait with brown grey tones in its old case, still pose and soft edges."
+   }
+  ]
+ }
+]

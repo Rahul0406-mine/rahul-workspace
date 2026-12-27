@@ -1,0 +1,267 @@
+1807	1:42:54	And what this skill does is that it basically opens computer.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	it basically opens computer	-
+1808	1:42:57	So you need to have enabled cloud computer.	Continue:add	Teach:step	direct you	matter-of-fact	informed	1	you need to have enabled cloud computer	-
+1809	1:42:59	The way you do that is that you just go inside of settings and then you enable cloud browser right here.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	go inside of settings	-
+1810	1:43:04	And you also enable computer use which basically allows claw to take action and open stuff on your computer.	Continue:add	Teach:step	-	calm teacher	informed	1	also enable computer use	-
+1811	1:43:09	As you can see, it's using claw in Chrome right now.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	using claw in Chrome right now	-
+1812	1:43:11	Basically, what it's doing is that it's opening up a new tab right here.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	opening up a new tab	-
+1813	1:43:14	So, it's basically checking my analytics live for me.	Continue:explain	Solution:benefit	-	matter-of-fact	impressed	2	checking my analytics live for me	-
+1814	1:43:16	The reason we do this instead of doing it through something like the YouTube API is because some things you can't get through the API, like the CTR on a thumbnail, you won't be able to get through the API.	Continue:explain	Contrast:old way vs new way	named person or brand	calm teacher	informed	1	you can't get through the API	-
+1815	1:43:26	So, this basically gets all of the data from your YouTube channel.	Continue:add	Solution:benefit	-	matter-of-fact	informed	1	gets all of the data	-
+1816	1:43:30	And when it's finished, it gives you a full report like this one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	gives you a full report	-
+1817	1:43:34	Albert Algots shows the date right here.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	shows the date right here	-
+1818	1:43:37	And then it says, "One video is carrying the entire channel and it's decays the whole trend.	Continue:add	Proof:demo	-	matter-of-fact	curious	2	One video is carrying the entire channel	Creator reads out the report Claude produced in the demo.
+1819	1:43:40	The three uploads since haven't picked up the same amount of views." It shows the amount of views that we've gotten this period.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	three uploads since haven't picked up	Reading Claude's report aloud.
+1820	1:43:44	It says, "This video is the one that has performed the best." And it basically takes all of these stats and give you a full report of what you need to do.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	a full report of what you need to do	-
+1821	1:43:50	And then what you can then do after it has created you this, you can say, "All right, so what are my next steps?	Continue:add	Proof:demo	-	matter-of-fact	curious	1	what are my next steps?	Demo dialogue: creator typing a prompt to Claude.
+1822	1:43:56	What uh what is the next video I should create?	Continue:add	Proof:demo	-	matter-of-fact	curious	1	the next video I should create	Demo dialogue: creator's prompt to Claude.
+1823	1:44:00	What should I create it about?	Continue:add	Proof:demo	-	matter-of-fact	curious	1	What should I create it about?	Demo dialogue: creator's prompt to Claude.
+1824	1:44:00	I heard there's just like a new GLM model that just came out.	Continue:add	Proof:demo	named person or brand	matter-of-fact	curious	1	a new GLM model	Demo dialogue: creator's prompt to Claude.
+1825	1:44:03	GLM 5.2 max.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	GLM 5.2 max	Demo dialogue: creator's prompt to Claude.
+1826	1:44:03	Would that be a good video?	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Would that be a good video?	Demo dialogue: creator's prompt to Claude.
+1827	1:44:05	Hit enter.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Hit enter	-
+1828	1:44:05	And based on the real statistics, the real data from your YouTube channel, Claude can now coach you.	Continue:explain	Solution:benefit	direct you	confident	hopeful	2	Claude can now coach you	-
+1829	1:44:11	Claude can now be your second brain in okay, what is the next video that you should create.	Escalate:sharper claim	Solution:benefit	rule of three or repetition	excited	wanting	2	Claude can now be your second brain	-
+1830	1:44:14	Now, Claude, based on real data, gives me an honest answer.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	gives me an honest answer	-
+1831	1:44:19	You can see it says GLM 5.2 not new enough, not the same as the other video you created.	Answer:closes a question	Proof:demo	specific number	matter-of-fact	surprised	2	not new enough	Reads Claude's answer to the GLM question asked in the demo.
+1832	1:44:23	What you should do instead is focus on Deep Seek Harness and then launch this.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	focus on Deep Seek Harness	Reading Claude's answer.
+1833	1:44:27	How to use the number one free claude alternative step-by-step setup.	Continue:add	Proof:demo	superlative	matter-of-fact	informed	1	the number one free claude alternative	Reading Claude's suggested title.
+1834	1:44:30	This video would 100% perform well.	Escalate:sharper claim	Proof:demo	superlative	confident	impressed	2	100% perform well	Reading Claude's answer.
+1835	1:44:32	Two things worth saying.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	Two things worth saying	Reading Claude's answer.
+1836	1:44:34	You missed this by one day.	Continue:add	Proof:demo	-	matter-of-fact	amused	1	You missed this by one day	Reading Claude's answer.
+1837	1:44:36	Honest drop, yada yada yada.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	yada yada yada	-
+1838	1:44:36	You get the point.	Continue:add	Aside:self-talk or meta	direct you	amused	informed	1	You get the point	-
+1839	1:44:38	Now Claude can coach us in real time and help us make decisions about what our next video should be about.	Pivot:zoom out	Payoff:conclusion	-	confident	impressed	2	coach us in real time	-
+1840	1:44:41	So, not only can Claude in these skills like I've just showed you, edit our videos, create B-roll for our videos, create the thumbnail, create the packaging, they can also look at our real data from our YouTube channel through the YouTube studio, get every data there is inside of the YouTube studio, and then coach us and they help us make decisions.	Callback:recap	Payoff:conclusion	rule of three or repetition	excited	impressed	2	edit our videos, create B-roll	-
+1841	1:44:59	Okay, what should we post next?	Continue:example-of	Payoff:conclusion	-	matter-of-fact	informed	1	what should we post next?	Voices the question the creator asks Claude; not a viewer question.
+1842	1:45:00	This is the way that you build a personal brand in 2026.	Escalate:sharper claim	Claim:assertion	specific number	confident	motivated	3	the way that you build a personal brand in 2026	-
+1843	1:45:04	You look at the data.	Continue:explain	Teach:tip	direct you	confident	informed	2	You look at the data	-
+1844	1:45:04	You look at, okay, what's performing right now?	Continue:add	Teach:tip	rule of three or repetition	confident	informed	1	what's performing right now?	-
+1845	1:45:06	And the content creator that uses this system compared to someone that just does it the oldfashioned way will out compete absolutely everyone else.	Escalate:raise stakes	Contrast:old way vs new way	superlative	confident	anxious or FOMO	3	out compete absolutely everyone else	-
+1846	1:45:13	In the next module, I'll show you the secret to how I grew so fast the last 3 months specifically because I figured out two formats that work extremely well.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; open loop	confident	curious	3	the secret to how I grew so fast	-
+1847	1:45:21	Let's get into it.	Continue:add	Re-hook:tease ahead	-	excited	motivated	1	Let's get into it	-
+1848	1:45:23	If you don't understand this next thing, then it's basically like trying to build a personal brand and creating content while blind.	Pivot:new topic	Stakes:cost of not acting	direct you; open loop	urgent	anxious or FOMO	3	creating content while blind	-
+1849	1:45:28	And that one thing that I'm talking about is understanding what makes a winning video.	Answer:delivers a promise	Payoff:reveal	delayed reveal	confident	curious	2	understanding what makes a winning video	-
+1850	1:45:35	What actually is it?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	1	What actually is it?	-
+1851	1:45:35	How does YouTube calculate if it's a winning video or not?	Continue:explain	Setup:rhetorical question	named person or brand	curious	curious	2	How does YouTube calculate	-
+1852	1:45:38	If you should get 100,000 views or if you should get 10 views.	Continue:add	Setup:rhetorical question	specific number	curious	curious	2	100,000 views or if you should get 10 views	-
+1853	1:45:42	YouTube uses a couple of different numbers to calculate if it's a good video or if it's not a good video.	Answer:answers own question	Claim:assertion	-	matter-of-fact	informed	1	a couple of different numbers	-
+1854	1:45:47	And the first number that it uses to calculate it on is the click-through rate.	Continue:add	Teach:framework name	list counter	calm teacher	informed	2	the first number	-
+1855	1:45:53	That is what the CTR means.	Continue:explain	Setup:definition	-	calm teacher	informed	1	what the CTR means	-
+1856	1:45:53	It's called the clickthrough rate like this.	Continue:explain	Setup:definition	-	calm teacher	informed	1	It's called the clickthrough rate	-
+1857	1:45:58	But what is a clickthrough rate?	Continue:add	Setup:rhetorical question	unanswered question	calm teacher	curious	1	what is a clickthrough rate?	-
+1858	1:45:58	Well, a clickthrough rate is basically what percentage of people that see your thumbnail.	Answer:answers own question	Setup:definition	-	calm teacher	informed	1	what percentage of people that see your thumbnail	-
+1859	1:46:06	So, people see the title, they see the thumbnail of the video.	Continue:explain	Setup:definition	-	calm teacher	informed	1	they see the thumbnail	-
+1860	1:46:08	The clickthrough rate is what percentage of people click on your video.	Continue:explain	Setup:definition	-	calm teacher	informed	1	what percentage of people click	-
+1861	1:46:11	And this is of course the first metric that YouTube takes a look at.	Continue:add	Claim:assertion	list counter	matter-of-fact	informed	1	the first metric	-
+1862	1:46:14	Because if no one clicks on your video, you're going to get no views.	Continue:explain	Stakes:cost of not acting	direct you	matter-of-fact	anxious or FOMO	2	you're going to get no views	-
+1863	1:46:17	So, the CTR is usually determined by how good is your packaging and also the idea that you have, the thing that you're making a video about.	Continue:explain	Claim:rule	-	calm teacher	informed	1	how good is your packaging	-
+1864	1:46:25	Is that actually a good idea?	Continue:add	Teach:tip	unanswered question	calm teacher	informed	1	Is that actually a good idea?	Questions for the viewer to ask about their own idea.
+1865	1:46:25	Are people interested in that thing?	Continue:add	Teach:tip	rule of three or repetition	calm teacher	informed	1	Are people interested in that thing?	-
+1866	1:46:27	Do they want to know more about it?	Continue:add	Teach:tip	rule of three or repetition	calm teacher	informed	1	Do they want to know more	-
+1867	1:46:29	But what is a good click-through rate?	Pivot:zoom in	Setup:rhetorical question	unanswered question	calm teacher	curious	2	what is a good click-through rate?	-
+1868	1:46:31	Well, in order to know what a good click-through rate is, we need to know what a bad clickthrough rate is as well.	Continue:explain	Setup:context	-	calm teacher	curious	1	know what a bad clickthrough rate is	-
+1869	1:46:35	And a bad clickthrough rate, I would say, is anything under 5%, that is a bad click-through rate.	Answer:answers own question	Claim:rule	specific number	confident	informed	2	anything under 5%	-
+1870	1:46:41	So, if you have a click-through rate on like 3%, or 4%, when you push it out, it's not going to get a lot of views.	Continue:example-of	Stakes:cost of not acting	specific number	matter-of-fact	anxious or FOMO	2	not going to get a lot of views	-
+1871	1:46:48	And that's because YouTube then thinks, well, this video is not interested for the audience.	Continue:explain	Claim:assertion	named person or brand	matter-of-fact	informed	1	this video is not interested for the audience	-
+1872	1:46:52	No one wants to watch this, so we're not going to push it further.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	not going to push it further	-
+1873	1:46:55	YouTube is of course interested in having as good content on their platform as possible because that gets people to stay on the platform longer so they can service more ads so they can make more money.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	so they can make more money	-
+1874	1:47:05	It's important to know the incentive from YouTube.	Judge:verdict	Teach:tip	-	calm teacher	informed	1	important to know the incentive	-
+1875a	1:47:06	And if they see that you have a low clickthrough rate, they think, "Okay, this video is not good, so we're not going to service it to a lot of people."	Callback:returns to an earlier point	Claim:assertion	-	matter-of-fact	informed	1	not going to service it	-
+1875b	1:47:06	This also means that you can have the best video in the world,	Escalate:sharper claim	Claim:generalization	superlative	confident	surprised	2	the best video in the world	-
+1876	1:47:15	but if it has a bad clickthrough rate, it doesn't matter.	Reverse:twist	Contrast:expectation vs reality	-	confident	surprised	3	it doesn't matter	-
+1877	1:47:19	It's not going to get serviced and it's not going to go viral.	Continue:add	Stakes:cost of not acting	rule of three or repetition	confident	anxious or FOMO	2	not going to go viral	-
+1878	1:47:20	Let me show you a video that has a good clickthrough rate that performs well and a video that has a bad clickthrough rate that doesn't perform as well.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	2	Let me show you	-
+1879	1:47:26	Let's take a look at this video right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	this video right here	-
+1880	1:47:28	I told AI to make me a 10K video.	Continue:add	Proof:example	specific number	matter-of-fact	curious	1	make me a 10K video	Reads the title of his own video.
+1881	1:47:30	It actually worked.	Continue:add	Proof:example	-	matter-of-fact	informed	1	It actually worked	Second half of the video title being read.
+1882	1:47:32	If I click on this and go to analytics, then you can see that the click-through rate on this video right here is 2.8%.	Continue:add	Proof:number	specific number	matter-of-fact	informed	2	2.8%	-
+1883	1:47:38	Which means that if this video is shown to 100 people, only 2.8% of those people would actually click it.	Continue:explain	Proof:number	specific number	calm teacher	informed	1	only 2.8% of those people	-
+1884	1:47:45	And that's why it instantly kind of just died this video.	Continue:explain	Proof:case study	-	matter-of-fact	surprised	2	instantly kind of just died	-
+1885	1:47:47	It doesn't matter if the video is actually good.	Continue:add	Claim:rule	-	confident	surprised	2	doesn't matter if the video is actually good	-
+1886	1:47:49	This packaging right here did not hit with the audience, which means the video just died.	Continue:explain	Proof:case study	-	matter-of-fact	informed	2	the video just died	-
+1887	1:47:54	We can take a look at another video like this one right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	another video like this one	-
+1888	1:47:56	I told Claw to find me clients and it's better than me.	Continue:add	Proof:example	named person or brand	matter-of-fact	curious	1	find me clients and it's better than me	Reads the title of his own video.
+1889	1:48:00	And you can see that the CTR on that is over double.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	over double	-
+1890	1:48:02	It's almost 7% which means that it got pushed out to a lot more.	Escalate:bigger number	Proof:number	specific number	matter-of-fact	impressed	2	almost 7%	-
+1891	1:48:06	You can see 17,000 views.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	1	17,000 views	-
+1892	1:48:06	So that is the first thing that YouTube ranks your video on.	Callback:recap	Payoff:conclusion	list counter	calm teacher	informed	1	the first thing that YouTube ranks	-
+1893	1:48:10	It's how good of a click-through rate do you actually have.	Continue:explain	Payoff:conclusion	-	calm teacher	informed	1	how good of a click-through rate	-
+1894	1:48:13	And if it's under 5%, it usually will not be pushed out.	Callback:repeats a phrase	Claim:rule	specific number	confident	informed	1	under 5%	-
+1895	1:48:16	What is worth knowing though is that one of my most viral videos, which is this one right here, only has a click-through rate only of 5.4%.	Reverse:twist	Contrast:expectation vs reality	specific number; superlative	matter-of-fact	surprised	2	only of 5.4%	-
+1896	1:48:23	The reason that it's not as high as the other one that only got 16K views,	Continue:explain	Setup:context	specific number	calm teacher	curious	1	only got 16K views	-
+1897	1:48:28	but still has way more views is because when it gets pushed out, it's automatically going to drop in click-through rate.	Answer:closes a question	Claim:rule	-	calm teacher	informed	2	automatically going to drop in click-through rate	-
+1898	1:48:33	The way that YouTube works is that it initially shows it to a little pool of people and then a larger pool of people and then it like slowly gets pushed out more and more, right, to a larger group of people.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	a little pool of people and then a larger pool	-
+1899	1:48:41	Initially, it shows it to a concentrated audience.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	a concentrated audience	-
+1900	1:48:43	All of this audience is interested in the Kimmy model for example.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	the Kimmy model	-
+1901	1:48:48	If we take this example, this video right here,	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	this video right here	-
+1902	1:48:49	but as it gets pushed out, it tries a larger and larger audience.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	a larger and larger audience	-
+1903	1:48:53	And in that audience, the concentration of people that are actually interested in what we're talking about will of course also go down.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	will of course also go down	-
+1904	1:49:00	And that's normal.	Agree:confirm	Viewer voice:permission	-	empathetic	relieved	1	that's normal	-
+1905	1:49:00	So the click-through rate, as the video is actually going viral, will actually go down.	Continue:explain	Claim:rule	-	confident	surprised	2	as the video is actually going viral, will actually go down	-
+1906	1:49:05	And that's why this video right here, even though it performs very very well, the clickthrough rate slowly declines.	Continue:example-of	Proof:case study	-	matter-of-fact	informed	1	the clickthrough rate slowly declines	-
+1907	1:49:09	You can see it right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	You can see it right here	-
+1908	1:49:09	It started on like 7.5%.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	7.5%	-
+1909	1:49:11	And as it got pushed out, it slowly decreased to like 4.7, 4.3, 4.6.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	4.7, 4.3, 4.6	-
+1910	1:49:16	Just saying this so you are aware of that.	Continue:add	Aside:self-talk or meta	direct you	sincere	informed	1	so you are aware of that	-
+1911	1:49:19	You can have a winning video that's still under 5%,	Callback:returns to an earlier point	Payoff:lesson	specific number	calm teacher	relieved	2	a winning video that's still under 5%	-
+1912	1:49:20	but usually it needs to start at like 7, 8, 9, maybe even 10% clickthrough rate in order to go viral.	Continue:add	Claim:rule	specific number	confident	informed	2	7, 8, 9, maybe even 10%	-
+1913	1:49:27	The next metric is also crucial to understand because you can have a good click-through rate,	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; list counter	confident	curious	2	The next metric is also crucial	-
+1914	1:49:31	but if this next metric isn't there, it doesn't matter.	Reverse:twist	Stakes:cost of not acting	open loop	urgent	anxious or FOMO	2	it doesn't matter	-
+1915	1:49:35	Your video is still going to flop.	Escalate:raise stakes	Stakes:fear	short punch line after a long one	urgent	anxious or FOMO	3	still going to flop	-
+1916	1:49:36	Let's get into that.	Continue:add	Re-hook:tease ahead	-	excited	curious	1	Let's get into that	-
+1917	1:49:36	All right.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	All right	Filler transition between sections.
+1918	1:49:37	So, when you nailed the clickthrough rate, now comes the next important thing, which is the average watch time.	Answer:delivers a promise	Payoff:reveal	list counter	calm teacher	informed	2	the average watch time	-
+1919	1:49:42	This is in the word.	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1	This is in the word	-
+1920	1:49:42	So, how long does people on average watch your video for?	Continue:explain	Setup:definition	direct you	calm teacher	informed	1	how long does people on average watch	-
+1921	1:49:46	You can find that by going into one of your videos and then going to analytics and then you can see the watch time right here.	Continue:add	Teach:step	direct you	calm teacher	informed	1	going to analytics	-
+1922	1:49:53	And if you go to the engagement tab and scroll down, then you can find the average view duration right here, 2 minutes, and the average percentage viewed of the entire video.	Continue:add	Teach:step	specific number	calm teacher	informed	1	average view duration right here	-
+1923	1:50:04	These two statistics are of course extremely important because this tells YouTube if people actually like what they see.	Judge:verdict	Claim:assertion	-	confident	informed	2	extremely important	-
+1924	1:50:09	If you have a low average view duration, it means that people click your video, they like your packaging, and usually you make some kind of promise in your packaging that people are going to get something.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	some kind of promise in your packaging	-
+1925	1:50:18	If they then start watching your video and they don't get that reward or that thing that you promise them in the thumbnail, that is where the average watch time drops.	Continue:explain	Problem:mistake	direct you	calm teacher	called out	2	they don't get that reward	-
+1926	1:50:26	And of course, this metric right here for how much of the video, what percentage of people watch also, of course, matters a lot.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	what percentage of people watch	-
+1927a	1:50:35	And 17% is honestly quite low.	Judge:criticize	Proof:number	specific number	sincere	informed	2	17% is honestly quite low	-
+1927b	1:50:35	this video didn't perform that well because if you have a very long video like 4 hours or something then of course your average watch time is going to be higher but your average percentage viewed is going to be lower.	Continue:explain	Claim:rule	specific number	calm teacher	informed	1	your average percentage viewed is going to be lower	-
+1928	1:50:48	So how do you actually fix your average watch time and increase it?	Pivot:zoom in	Setup:rhetorical question	unanswered question	calm teacher	curious	2	how do you actually fix your average watch time	-
+1929	1:50:52	Well, it's very connected to your packaging.	Answer:answers own question	Claim:assertion	-	confident	informed	1	very connected to your packaging	-
+1930	1:50:54	You need to in the first 30 seconds make sure that you give the reward of the thumbnail or at least get people hooked then that's what a hook is for and tell them what they're getting in this video.	Continue:explain	Teach:tip	specific number; direct you	calm teacher	informed	2	in the first 30 seconds	-
+1931	1:51:06	So, if you are in the thumbnail showing some top five tips of something, then when people start watching a video, you need to tell them again and hook them in again and tell them that in this video, they're going to find out this, this, and this to keep them watching.	Continue:example-of	Teach:tip	direct you; rule of three or repetition	calm teacher	informed	1	this, this, and this	-
+1932	1:51:18	Another thing, and we've already talked a bit about that, is the rehooks.	Callback:returns to an earlier point	Teach:tip	-	calm teacher	informed	1	the rehooks	-
+1933	1:51:21	So, when we script our content, all of these rehooks, this next skill will literally save you 2K a month.	Continue:add	Re-hook:tease ahead	specific number	excited	wanting	2	this next skill will literally save you 2K a month	Sentence breaks off and quotes a sample rehook line from his own scripts; tagged by the quoted rehook.
+1934	1:51:26	They remind people why they're watching the video.	Continue:explain	Setup:definition	-	calm teacher	informed	1	remind people why they're watching	-
+1935	1:51:28	And you need to rehook people again and again and again, ideally every like 2 minutes in the video.	Continue:add	Teach:tip	rule of three or repetition; specific number	confident	informed	2	again and again and again	-
+1936	1:51:34	Those two things you really need to focus on because you can have a really high click-through rate,	Continue:add	Teach:tip	direct you	confident	informed	2	you really need to focus on	-
+1937	1:51:39	but if people don't keep watching, then YouTube thinks, okay, we are servicing this video to someone, they don't like the video, we're not going to push it out anymore.	Reverse:twist	Stakes:cost of not acting	-	confident	anxious or FOMO	2	we're not going to push it out anymore	-
+1938	1:51:45	Another thing that you can do is that you can look at the retention curve.	Pivot:new topic	Teach:tip	direct you	calm teacher	informed	1	look at the retention curve	-
+1939	1:51:49	So, this curve basically shows throughout the entire video where people are dropping off.	Continue:explain	Setup:definition	-	calm teacher	informed	1	where people are dropping off	-
+1940	1:51:53	And what you can see is that people are dropping in the hook right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	dropping in the hook	-
+1941	1:51:57	Only 47% of viewers are still watching around the 30% mark.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	Only 47% of viewers	-
+1942	1:51:59	And that is also why this video got around.	Continue:explain	Proof:case study	-	matter-of-fact	informed	1	why this video got around	-
+1943	1:52:03	It has 23,000 views.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	23,000 views	-
+1944	1:52:03	If I then go to another video like this one right here and compare it, you can see this one has 190,000 views.	Continue:add	Proof:case study	specific number	matter-of-fact	impressed	2	190,000 views	-
+1945	1:52:10	And the reason why it has so many more views is that the retention curve looks a lot more flat.	Continue:explain	Proof:case study	-	calm teacher	informed	2	retention curve looks a lot more flat	-
+1946	1:52:15	You can see it's not as steep down of a curve.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	not as steep down of a curve	-
+1947	1:52:17	It even has one point right here where people go back and rewatch this part right here.	Escalate:sharper claim	Proof:demo	-	matter-of-fact	surprised	2	people go back and rewatch	-
+1948	1:52:23	This is the tutorial part where I show people how to do something.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	the tutorial part	-
+1949	1:52:27	They go back and rewatch it.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	go back and rewatch it	-
+1950	1:52:27	That's why the curve goes up.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	That's why the curve goes up	-
+1951	1:52:28	People are not dropping off.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	People are not dropping off	-
+1952	1:52:29	They're actually going back and re-watching that part.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	re-watching that part	-
+1953	1:52:31	And you can see 55% of viewers are still watching around the 30% mark.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	55% of viewers	-
+1954	1:52:34	So there's a bit higher.	Continue:explain	Proof:number	-	matter-of-fact	informed	1	a bit higher	-
+1955	1:52:36	People are still dropping in the start.	Agree:concede	Proof:demo	-	matter-of-fact	informed	1	still dropping in the start	-
+1956	1:52:37	That's inevitable with when it comes to a YouTube video,	Continue:explain	Claim:generalization	-	calm teacher	relieved	1	That's inevitable	-
+1957	1:52:39	but more people are watching throughout the entire part.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	more people are watching	-
+1958	1:52:42	And if you look at the average view duration, the videos are about the same length.	Continue:add	Proof:number	-	matter-of-fact	informed	1	about the same length	-
+1959	1:52:44	I think the other one was actually 17 minutes.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	17 minutes	-
+1960	1:52:46	But this one has almost twice the average view duration.	Escalate:bigger number	Proof:number	-	matter-of-fact	impressed	2	almost twice the average view duration	-
+1961	1:52:50	And the other one was 17%.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	17%	-
+1962	1:52:52	This is 27% duration viewed by default.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	27% duration viewed	-
+1963	1:52:56	And that really makes the difference.	Judge:verdict	Payoff:conclusion	-	confident	informed	2	really makes the difference	-
+1964	1:52:57	You can see the other one got 20k views.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	20k views	-
+1965	1:52:59	This one has almost 200,000 views.	Escalate:bigger number	Proof:number	specific number	confident	impressed	2	almost 200,000 views	-
+1966	1:52:59	So it 10xes the reach of the video.	Escalate:bigger number	Payoff:conclusion	superlative	confident	impressed	3	10xes the reach	-
+1967	1:53:01	So in order to get a good video, these are the two things that you need to focus on.	Callback:recap	Payoff:lesson	-	calm teacher	informed	2	these are the two things	-
+1968	1:53:05	If you get these two things right, you will get viral videos.	Escalate:sharper claim	Claim:prediction	direct you	confident	motivated	3	you will get viral videos	-
+1969	1:53:09	However, there's a third thing as well which is crucial when it comes to getting a winning video.	Pivot:new topic	Re-hook:best part coming	list counter; tease of what's coming	confident	curious	2	there's a third thing	-
+1970	1:53:14	And I've seen video be pushed out like crazy because of this one thing.	Continue:add	Re-hook:tease ahead	open loop	confident	curious	2	pushed out like crazy because of this one thing	-
+1971	1:53:18	Let's look into that.	Continue:add	Re-hook:tease ahead	-	excited	curious	1	Let's look into that	-
+1972	1:53:18	The third thing that can also absolutely blow up a video.	Callback:repeats a phrase	Re-hook:best part coming	list counter	excited	curious	2	absolutely blow up a video	-
+1973	1:53:21	I actually multiple things combined into one, which is the like, comment, and sub rate that you're getting.	Answer:delivers a promise	Payoff:reveal	rule of three or repetition	matter-of-fact	informed	2	like, comment, and sub rate	-
+1974	1:53:26	I want to show you something quite interesting.	Continue:add	Re-hook:tease ahead	tease of what's coming	curious	curious	2	something quite interesting	-
+1975	1:53:28	This video right here that is my most viewed video, the 4-hour course that I've made has almost 900,000 views.	Continue:example-of	Proof:case study	specific number; superlative	matter-of-fact	impressed	2	almost 900,000 views	-
+1976	1:53:34	And what you'll see is that the average view duration is 4 minutes and 40 seconds, which isn't that long.	Continue:add	Proof:number	specific number	matter-of-fact	surprised	1	which isn't that long	-
+1977	1:53:38	The average percentage views is 2.1% and that's because it is such of a long course.	Continue:explain	Proof:number	specific number	matter-of-fact	informed	1	2.1%	-
+1978	1:53:43	The clickthrough rate is pretty good, especially considering it has 7.4 million impressions.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	1	7.4 million impressions	-
+1979	1:53:46	Like 8% clickthrough rate is really good.	Judge:praise	Proof:number	specific number	confident	impressed	1	8% clickthrough rate is really good	-
+1980	1:53:48	But what really pushed this video out is how many likes this video has gotten.	Reverse:reveal	Payoff:reveal	-	confident	surprised	3	what really pushed this video out	-
+1981	1:53:51	You can see usually likes versus dislikes.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	likes versus dislikes	-
+1982	1:53:55	That's one of the things that YouTube calculates.	Continue:explain	Claim:assertion	named person or brand	matter-of-fact	informed	1	YouTube calculates	-
+1983	1:53:56	It has 99% likes to dislikes where my channel average is like 98.5.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	99% likes to dislikes	-
+1984	1:54:02	But if we look at how many people are subscribing, like this one video got me 22,000 subscribers, the rate of subscribers are pretty insane.	Escalate:bigger number	Proof:number	specific number	excited	impressed	3	22,000 subscribers	-
+1985	1:54:07	And you can also see it has almost 40,000 likes as well and it has 872 comments.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	almost 40,000 likes	-
+1986	1:54:12	So if you can get people to like the video and comment on the video and sub to your channel, that's another sign to YouTube that your video is actually good.	Continue:explain	Payoff:lesson	direct you	calm teacher	informed	2	another sign to YouTube	-
+1987	1:54:21	And that's also why I usually in my videos have a segment where I say if you like videos like this then you can show YouTube by liking, commenting, and subscribing to the channel.	Continue:example-of	Proof:personal story	rule of three or repetition	sincere	informed	1	liking, commenting, and subscribing	-
+1988	1:54:29	That tells YouTube that you want more of those videos.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	you want more of those videos	-
+1989	1:54:31	All right, back to the video.	Pivot:back to main topic	Aside:self-talk or meta	-	amused	amused	1	back to the video	Probably the end of his quoted in-video CTA segment, said as in his usual videos.
+1990	1:54:32	You can see I did it right here.	Continue:add	Proof:demo	-	amused	amused	1	I did it right here	-
+1991	1:54:32	But basically what this does is that it gets people to like the video, comment, subscribe, etc.	Continue:explain	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	like the video, comment, subscribe	-
+1992	1:54:37	Just reminds them, which lets YouTube know that, okay, this is actually a good video.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	Just reminds them	-
+1993	1:54:41	We should service this to more people even if the CTR and the average watch time isn't there.	Escalate:sharper claim	Claim:assertion	-	confident	surprised	2	even if the CTR and the average watch time isn't there	-
+1994	1:54:45	All right, now you know what to focus on.	Callback:recap	Payoff:conclusion	direct you	confident	informed	1	now you know what to focus on	-
+1995	1:54:48	But how would I actually scale a brand new YouTube channel?	Pivot:new topic	Setup:rhetorical question	unanswered question	curious	curious	2	scale a brand new YouTube channel	-
+1996	1:54:49	What formats would I focus on?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	1	What formats would I focus on?	-
+1997	1:54:51	I just showed you this video right here with 900,000 views that I posted two months ago and it's still climbing.	Callback:returns to an earlier point	Proof:case study	specific number	confident	impressed	2	900,000 views	-
+1998	1:54:56	So, it's definitely going to go to a million.	Escalate:bigger number	Claim:prediction	specific number	confident	impressed	2	going to go to a million	-
+1999	1:54:57	What's crazy about this video is that it got me 22,000 subscribers, which is absolutely insane.	Continue:add	Proof:number	specific number; superlative	excited	impressed	3	absolutely insane	-
+2000	1:55:03	It's the by far the most viewed video, most subscribed video that I've ever had.	Escalate:sharper claim	Proof:number	superlative	excited	impressed	2	by far the most viewed video	-
+2001	1:55:06	And when I posted this video, I completely changed my strategy for how I'm going to be posting.	Continue:add	Proof:personal story	-	sincere	curious	2	completely changed my strategy	-
+2002	1:55:10	And it's exactly what I'm doing in this video as well.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	exactly what I'm doing in this video	-
+2003	1:55:13	Basically, what I'm going to be doing is that I'm going to be posting around two of these short videos every week around like 10 to 20 minutes or so.	Continue:explain	Proof:personal story	specific number	matter-of-fact	informed	1	two of these short videos every week	-
+2004	1:55:19	And then once a month or so, I'm going to make a long course like the one that I've made right here.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	once a month or so	-
+2005	1:55:23	I also made a 7 and 1/2 hour AI agents full course of me actually closing a real client that has 80,000 views.	Continue:example-of	Proof:example	specific number	matter-of-fact	impressed	1	has 80,000 views	-
+2006	1:55:29	And then we have the 4hour course here as well.	Continue:add	Proof:example	specific number	matter-of-fact	informed	1	the 4hour course	-
+2007	1:55:31	You can see posted two months ago, posted one month ago.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	posted two months ago	-
+2008	1:55:35	I'm trying to get these courses out like around once a month.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	around once a month	-
+2009	1:55:36	And if you're starting a brand new YouTube channel, I would say that's the exact same way that you should be scaling a YouTube channel as well because when you drop an actual valuable long course, people really like that and that gets them to subscribe, like you and they keep watching your videos over and over again when you post next time as well.	Pivot:zoom out	Teach:tip	direct you	confident	motivated	2	the exact same way that you should be scaling	-
+2010	1:55:52	But I must warn you that posting long videos like this take an immense amount of effort.	Reverse:twist	Teach:warning	direct you	sincere	anxious or FOMO	2	an immense amount of effort	-
+2011	1:55:56	They're probably like 20 to 30 hours of actual video recording in a long course like this with all the preparation, all the things that happens when I'm not recording. it takes so much time to create these kind of courses.	Escalate:bigger number	Problem:obstacle	specific number	sincere	anxious or FOMO	2	20 to 30 hours	-
+2012	1:56:08	So, if you don't have that time, and that's kind of been the theme for this video, that you can actually build a personal brand without investing more than 1 hour a day.	Callback:returns to the hook	Viewer voice:empathy	specific number; direct you	empathetic	relieved	2	without investing more than 1 hour a day	-
+2013	1:56:15	What you can do is that you can create individual videos like this that are connected, and then later down the line, I can say, "Okay, I'm going to take all of these Clawude videos right here.	Continue:explain	Teach:tip	direct you	calm teacher	hopeful	2	create individual videos like this that are connected	-
+2014	1:56:23	I'm going to combine them into one video that's going to be a longer video.	Continue:add	Teach:step	-	calm teacher	informed	1	combine them into one video	-
+2015a	1:56:26	I'm not going to call it a Clawed Masterclass, for example."	Continue:example-of	Teach:step	named person or brand	matter-of-fact	informed	1	Clawed Masterclass	Captions likely mean "now going to call it"; he is naming the combined course.
+2015b	1:56:26	That's a strategy that a bunch of YouTubers are using, and it's working extremely well.	Judge:verdict	Claim:generalization	-	confident	motivated	2	working extremely well	-
+2016	1:56:34	An example is Charlie Morgan.	Continue:example-of	Proof:case study	named person or brand	matter-of-fact	curious	2	Charlie Morgan	-
+2017	1:56:34	He's absolutely crushing it.	Judge:praise	Proof:case study	-	awed	impressed	2	absolutely crushing it	-
+2018	1:56:35	You can see one of his longest videos.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	one of his longest videos	-
+2019	1:56:37	It's like a 22-hour video.	Escalate:bigger number	Proof:number	specific number	awed	surprised	2	22-hour video	-
+2020	1:56:38	It's called Beginner to Millionaire Guide in 2025.	Continue:add	Proof:example	specific number	matter-of-fact	informed	1	Beginner to Millionaire Guide	-
+2021	1:56:40	13X Outlier.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	13X Outlier	-
+2022	1:56:43	And that's just like 22 hours of his previous content.	Continue:explain	Proof:case study	specific number	matter-of-fact	informed	1	22 hours of his previous content	-
+2023	1:56:45	And people just watch that entire thing.	Continue:add	Proof:case study	-	awed	surprised	2	watch that entire thing	-
+2024	1:56:46	And it's a free upload because it just cuts the things together.	Continue:explain	Proof:case study	-	matter-of-fact	informed	1	it's a free upload	-
+2025	1:56:50	And you can see it's his fifth most watched video.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	1	his fifth most watched video	-
+2026	1:56:51	And my guess is it's also one of his highest converting videos because it's such a long video.	Continue:add	Claim:prediction	-	matter-of-fact	informed	1	one of his highest converting videos	-
+2027	1:56:57	It is so much strategy.	Continue:explain	Claim:assertion	-	confident	informed	1	so much strategy	-
+2028	1:56:57	So, I would highly recommend that you take the industry you're in and that you create long courses like this.	Continue:add	Teach:tip	direct you	confident	motivated	2	highly recommend	-
+2029	1:57:02	It's definitely worth the time.	Judge:verdict	Claim:assertion	-	confident	motivated	1	definitely worth the time	-
+2030	1:57:04	But if you don't have the time, take shorter videos on the same subject, put them together in one long course and call it a cla masterass or whatever subject that they are about, mindset masterclass or, you know, whatever, whatever your industry is.	Agree:concede	Teach:tip	direct you	empathetic	hopeful	2	put them together in one long course	-
+2031	1:57:15	Do that and let me know in the comments.	Pivot:to CTA	CTA:comment	direct you	sincere	motivated	2	let me know in the comments	-
+2032	1:57:18	Come back to this video and tell me how it went.	Continue:add	CTA:soft CTA	direct you	sincere	motivated	1	Come back to this video	-
+2033a	1:57:20	This next tip is also pretty insane.	Pivot:new topic	Re-hook:best part coming	superlative	excited	curious	2	This next tip is also pretty insane	-
+2033b	1:57:20	that has gotten me a lot of views because you can also post shorts on the YouTube channel and I'll highly recommend doing that as well	Continue:explain	Teach:tip	named person or brand	confident	informed	2	post shorts on the YouTube channel	-
+2033c	1:57:20	because that also just grows the channel and especially when you have a subscriber base it shows people your face over and over and over again on shorts as well which just builds that audience builds that connection	Continue:explain	Stakes:gain	rule of three or repetition	confident	hopeful	2	over and over and over again	-
+2033d	1:57:20	and you can see some of my shorts have like a million views 85k 50k you get the point	Continue:example-of	Proof:number	specific number	confident	impressed	2	a million views 85k 50k	-
+2033e	1:57:20	but you can actually use shorts to get more views on your videos as well	Escalate:sharper claim	Re-hook:tease ahead	open loop	excited	curious	2	use shorts to get more views on your videos	-
+2033f	1:57:20	let me show you how to do that	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	let me show you how to do that	-
+2033g	1:57:20	when you go to upload a short on your phone and You click this plus right here and you make sure that you are on short and you click upload.	Answer:delivers a promise	Teach:step	direct you	calm teacher	informed	1	You click this plus right here	-
+2034	1:57:54	Let's take this new video that I want to upload.	Continue:add	Teach:step	-	matter-of-fact	informed	1	this new video that I want to upload	-
+2035	1:57:57	This one right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	This one right here	-
+2036	1:57:57	There we go.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	There we go	-
+2037	1:57:59	Now I add a caption.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Now I add a caption	-
+2038	1:57:59	I usually write something like full video above.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	full video above	-
+2039	1:58:02	And then I link it like this.	Continue:add	Teach:step	-	matter-of-fact	informed	1	I link it like this	-
+2040	1:58:05	Should be above the video.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	Should be above the video	-
+2041	1:58:07	And I'm going to show you why in just a second.	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	show you why in just a second	-
+2042	1:58:08	Now we go down to select audience.	Continue:add	Teach:step	-	matter-of-fact	informed	1	select audience	-
+2043	1:58:10	I say no, it's not made for kids.	Continue:add	Teach:step	-	matter-of-fact	informed	1	it's not made for kids	-
+2044	1:58:12	Show more.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Show more	-
+2045	1:58:12	And then you can click on this one right here, related video.	Continue:add	Teach:step	direct you	matter-of-fact	informed	1	related video	-
+2046	1:58:15	Because what this does is that this links to another video that you have made.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	links to another video that you have made	-
+2047	1:58:19	So, for example, what I'm talking about right here is my content skills, which are from this video right here.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	my content skills	-
+2048	1:58:24	So, I can link this video.	Continue:add	Teach:step	-	matter-of-fact	informed	1	I can link this video	-
+2049	1:58:24	So, it says related video, and I'll show you how that looks in a second.	Continue:add	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	show you how that looks in a second	-
+2050	1:58:27	We of course make sure that it's set to public.	Continue:add	Teach:step	-	matter-of-fact	informed	1	set to public	-
+2051	1:58:29	We don't need to add more of a description, and we've already added title, location.	Continue:add	Teach:step	-	matter-of-fact	informed	1	don't need to add more of a description	-
+2052	1:58:34	We don't need to add or we don't need to add anything else.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	don't need to add anything else	-
+2053	1:58:36	And now, we click upload short because I'll show you how this looks on a short in just a second.	Continue:add	Teach:step	tease of what's coming	matter-of-fact	curious	1	click upload short	-
+2054	1:58:41	I can do that by going to one of my other reels like this one right here.	Answer:delivers a promise	Proof:demo	-	matter-of-fact	informed	1	one of my other reels	-
+2055	1:58:43	We can now see the real links on the video like how to use the number one open source model.	Continue:add	Proof:demo	superlative	matter-of-fact	impressed	1	the real links on the video	-
+2056	1:58:49	I can click this and this then links to the long form video and on the new one that we just created.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	links to the long form video	-
+2057	1:58:53	You see it also links to the video right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	also links to the video	-
+2058	1:58:57	And what this basically does is that it just sends more views to your long form videos which again shows YouTube that people like this stuff and it's again a way to build a bigger audience and you should be posting on Instagram and YouTube.	Continue:explain	Stakes:gain	direct you	confident	motivated	2	sends more views to your long form videos	-
+2059	1:59:08	So you might as well just take the reels that you're doing on Instagram and then making them on YouTube as well.	Continue:add	Teach:tip	named person or brand; direct you	confident	informed	1	take the reels	-
+2060	1:59:12	Just wanted to show you that strategy because it has gotten me a lot of views.	Callback:recap	Aside:self-talk or meta	-	sincere	informed	1	Just wanted to show you that strategy	-
+2061	1:59:16	It doesn't necessarily get a lot of subscribers right off the bat,	Agree:concede	Claim:assertion	-	sincere	informed	1	doesn't necessarily get a lot of subscribers	-
+2062	1:59:20	but it gets people to get to know you and when they then see a YouTube video of you, they then click on it and they stay for longer.	Reverse:twist	Stakes:gain	-	confident	hopeful	2	people to get to know you	-
+2063	1:59:25	So again, a way to build the audience.	Callback:recap	Payoff:lesson	-	calm teacher	informed	1	a way to build the audience	-
+2064	1:59:27	There's one thing that absolutely blows up your business when you're doing content and that one thing that we haven't really talked about so far is ads.	Pivot:new topic	Re-hook:best part coming	open loop; delayed reveal	confident	curious	3	absolutely blows up your business	-

@@ -35,6 +35,8 @@ Don’t report bugs already in section 13, whatever their status; add new eviden
 
 Approved by the owner on Dec 20.
 
+Owner note, Dec 22: where the auditor cannot edit files, "fix" means exact before and after text, applied by the session that ran the audit.
+
 ## 3. FIXED: owner rules for this task
 
 The owner’s rules and decisions for this task. Changes come only from the owner: either he edits this section, or the writer records a change he stated, quoting his words and the date. The round 0 writer copies the rules in from the sources. For each rule: an ID, the rule (his words where possible), the reason (or “reason not given”), the source (owner’s own words, relayed brief, standing workspace rule, or owner-approved decision) and where it was recorded, saying if the wording is not his verbatim, the date, and which work items it applies to (or all). A replaced rule stays in place, struck through, with the date and the ID of the rule that replaced it. Inferred rules do not belong here; they go in section 11 as assumptions.

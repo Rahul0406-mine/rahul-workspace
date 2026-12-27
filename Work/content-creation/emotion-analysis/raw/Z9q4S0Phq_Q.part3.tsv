@@ -1,0 +1,217 @@
+433	16:38	So it's using OCR.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	it's using OCR	-
+434	16:38	Fantastic.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	Fantastic	-
+435	16:42	If we go back to people, we should have more people here now.	Callback:returns to an earlier point	Proof:demo	-	matter-of-fact	informed	1	go back to people	-
+436	16:42	We got Anthony.	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	informed	1	We got Anthony	-
+437	16:42	Let's click on Anthony and see where he's at.	Continue:add	Proof:demo	participation	matter-of-fact	curious	1	see where he's at	-
+438	16:46	Okay, got him in all these photos here.	Answer:closes a question	Proof:demo	-	matter-of-fact	impressed	1	got him in all these photos	-
+439	16:46	Let's find me.	Continue:add	Proof:demo	participation	amused	curious	1	Let's find me	-
+440	16:46	There's me in all these photos.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	There's me in all these photos	-
+441	16:46	Let's search for, I don't know, Raspberry Pi.	Continue:add	Proof:demo	named person or brand	matter-of-fact	curious	1	search for, I don't know, Raspberry Pi	-
+442	16:52	It found that in a video.	Answer:closes a question	Proof:demo	-	matter-of-fact	impressed	1	It found that in a video	-
+443	16:52	It found the video where I was teaching my daughter how to use a Raspberry Pi computer.	Continue:explain	Proof:demo	named person or brand	matter-of-fact	impressed	1	teaching my daughter	-
+444	16:58	There's the 500, I think.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	There's the 500, I think	Unclear what "the 500" refers to; likely an on-screen item.
+445	16:58	QR code.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	QR code	-
+446	16:58	Let's search for me with the QR code.	Continue:add	Proof:demo	participation	curious	curious	1	search for me with the QR code	-
+447	17:02	Fold it up.	Continue:add	Proof:demo	-	matter-of-fact	confused	1	Fold it up	Unclear caption; possibly a search term or caption error.
+448	17:02	That's great.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	That's great	-
+449	17:02	I want to add some more photos from my NAS.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	more photos from my NAS	-
+450	17:02	I want to test some stuff here.	Continue:add	Setup:context	-	curious	curious	1	test some stuff here	-
+451	17:06	So for you NAS folks, it's pretty easy.	Continue:explain	Re-hook:mid-video call-out	direct you	calm teacher	relieved	1	for you NAS folks, it's pretty easy	-
+452	17:06	You just got to mount your NAS.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	just got to mount your NAS	-
+453	17:06	I'm not going to walk through every step.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	not going to walk through every step	-
+454	17:10	I'm just going to show you the commands real quick.	Continue:add	Aside:self-talk or meta	direct you	matter-of-fact	informed	1	show you the commands real quick	-
+455	17:10	I'll have a detailed walkthrough below.	Continue:add	CTA:link	-	matter-of-fact	relieved	1	detailed walkthrough below	-
+456	17:10	It's kind of the same steps except for you're connecting to something over the network.	Continue:explain	Teach:tip	-	calm teacher	informed	1	same steps except	-
+457	17:16	Keep in mind, if you want to add more volumes, you will have to edit your Docker Compose file and make sure they show up.	Continue:add	Teach:warning	direct you; named person or brand	calm teacher	informed	1	Keep in mind	-
+458	17:26	And I'll bring my containers down and then back up and then select it in my external library.	Continue:add	Teach:step	-	matter-of-fact	informed	1	bring my containers down and then back up	-
+459	17:30	Add a new path.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Add a new path	-
+460	17:30	Those ingestions actually taking a long time because I have a lot of stuff.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	taking a long time	-
+461	17:36	This might be a perfect time to enable GPU.	Pivot:new topic	Solution:feature	-	excited	curious	1	perfect time to enable GPU	-
+462	17:36	So I'm actually going to do that.	Continue:add	Setup:context	-	matter-of-fact	informed	1	actually going to do that	-
+463	17:36	I'm going to stop my containers, bring it down.	Continue:add	Teach:step	-	matter-of-fact	informed	1	stop my containers, bring it down	-
+464	17:43	Now this is for you GPU people.	Pivot:zoom in	Re-hook:mid-video call-out	direct you	calm teacher	validated	1	this is for you GPU people	-
+465	17:43	I'm going to be quick though.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	going to be quick though	-
+466	17:43	First we need to install NVIDIA drivers.	Continue:add	Teach:step	named person or brand	calm teacher	informed	1	install NVIDIA drivers	-
+467	17:48	We'll do a reboot.	Continue:add	Teach:step	-	matter-of-fact	informed	1	do a reboot	-
+468	17:48	We'll link up the NVIDIA container runtime setup so we can have our containers actually see the GPU.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	NVIDIA container runtime	-
+469	17:58	Get it hooked in the Docker, restart Docker, make sure it worked.	Continue:add	Teach:step	rule of three or repetition; named person or brand	matter-of-fact	informed	1	restart Docker, make sure it worked	-
+470	17:58	It did.	Answer:closes a question	Proof:demo	short punch line after a long one	matter-of-fact	relieved	1	It did	-
+471	18:03	And then download some special things from image to make sure our GPU works.	Continue:add	Teach:step	-	matter-of-fact	informed	1	make sure our GPU works	"image" in the captions is Immich (caption error), here and below.
+472	18:07	And edit our Docker Compose file to make sure it's going to use all that stuff.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	edit our Docker Compose file	-
+473	18:15	And then bring everything back up.	Continue:add	Teach:step	-	matter-of-fact	informed	1	bring everything back up	-
+474	18:15	And very quickly, back in image, I'm going to make sure that when I go into administration, I go to settings, video transcoding settings, make sure we're using hardware acceleration.	Continue:add	Teach:step	-	calm teacher	informed	1	using hardware acceleration	-
+475	18:24	Save that.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Save that	-
+476	18:24	And then while we're here, under settings and machine learning settings, under smart search, we've got this model that works pretty well,	Continue:add	Setup:context	-	matter-of-fact	informed	1	this model that works pretty well	-
+477	18:24	but we can do a better model.	Escalate:sharper claim	Claim:assertion	-	confident	curious	1	we can do a better model	-
+478	18:32	And they have options here.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	they have options here	-
+479	18:32	Let's open a new tab.	Continue:add	Teach:step	participation	matter-of-fact	informed	1	Let's open a new tab	-
+480	18:32	I'm going to grab this bigger one, which does require a bigger GPU.	Continue:add	Teach:warning	-	calm teacher	informed	1	does require a bigger GPU	Holds a step plus a caveat; tagged the caveat (last).
+481	18:39	Just going to grab that model name and paste that in here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	grab that model name and paste	-
+482	18:49	And it's going, man.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	it's going, man	-
+483	18:49	Look at the NVIDIA-SMI.	Continue:add	Proof:demo	direct you; named person or brand	excited	impressed	1	Look at the NVIDIA-SMI	-
+484	18:49	All right, it did some work and ingested everything, and now it's using the smarter searching.	Answer:delivers a promise	Proof:demo	-	matter-of-fact	informed	1	now it's using the smarter searching	-
+485	18:56	So I can search for things like FIFA.	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	curious	1	search for things like FIFA	-
+486	18:56	And it finds a lot of things with FIFA from like texts to contacts.	Continue:explain	Proof:demo	-	matter-of-fact	impressed	1	from like texts to contacts	-
+487	19:01	Search for soccer ball.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Search for soccer ball	-
+488	19:01	Soccer ball.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Soccer ball	Creator repeats the search term as he types it.
+489	19:01	Search for glasses.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Search for glasses	-
+490	19:01	Yeah, there's got glasses, glasses, glasses.	Answer:closes a question	Proof:demo	rule of three or repetition	excited	impressed	1	glasses, glasses, glasses	-
+491	19:06	Perfect.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	Perfect	-
+492	19:06	Let's see a blue shirt.	Continue:add	Proof:demo	participation	curious	curious	1	Let's see a blue shirt	-
+493	19:06	I mean, it does a fantastic job.	Judge:verdict	Payoff:conclusion	-	excited	impressed	2	it does a fantastic job	-
+494a	19:11	I wonder if it will find furry.	Continue:add	Proof:demo	-	curious	curious	1	I wonder if it will find furry	Input line 494 split into two sentences; [gasps] marker dropped.
+494b	19:11	That's fun.	Judge:praise	Aside:demo reaction	-	amused	amused	1	That's fun	-
+495	19:20	Mike hated this.	Continue:add	Aside:joke	named person or brand	amused	amused	1	Mike hated this	Mike and Austin are not introduced in this chunk; likely team members.
+496	19:20	Austin loved it.	Continue:add	Aside:joke	named person or brand; short punch line after a long one	amused	amused	1	Austin loved it	-
+497	19:20	But just sit back and think about this for a moment.	Pivot:zoom out	Setup:context	direct you; pattern break	sincere	curious	2	sit back and think about this	-
+498	19:24	Like this is all happening on this laptop behind me.	Continue:explain	Claim:assertion	-	awed	impressed	2	all happening on this laptop behind me	-
+499	19:24	All that power, all that searching ability, no cloud.	Escalate:sharper claim	Claim:assertion	rule of three or repetition	awed	impressed	3	all that searching ability, no cloud	-
+500	19:30	And for the longest time, like that was something I was so amazed at with Google Photos.	Continue:add	Contrast:old way vs new way	named person or brand	sincere	validated	2	so amazed at with Google Photos	-
+501	19:30	We're doing it right here.	Escalate:sharper claim	Contrast:old way vs new way	short punch line after a long one	confident	impressed	2	We're doing it right here	-
+502	19:35	Now I got a confession.	Pivot:new topic	Re-hook:tease ahead	open loop	amused	curious	2	I got a confession	-
+503	19:35	This is not my main system.	Reverse:reveal	Payoff:reveal	delayed reveal	matter-of-fact	surprised	2	This is not my main system	-
+504	19:35	This is not where I'm running Image.	Continue:add	Payoff:reveal	rule of three or repetition	matter-of-fact	surprised	1	not where I'm running Image	-
+505	19:40	Probably already guessed that cuz it's all demo stuff.	Agree:concede	Viewer voice:empathy	direct you	amused	validated	1	Probably already guessed that	-
+506	19:40	My main family stuff is actually this one.	Answer:closes a question	Payoff:reveal	-	matter-of-fact	curious	1	My main family stuff is actually this one	-
+507	19:45	You want to see it?	Continue:add	Re-hook:tease ahead	direct you	excited	curious	2	You want to see it?	-
+508	19:45	Check it out.	Answer:closes a question	Proof:demo	direct you	excited	curious	1	Check it out	-
+509	19:45	Now this is my box that I'm running here at my house.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	my box that I'm running here	-
+510	19:49	This is also a spare gaming PC I had.	Continue:add	Setup:context	-	matter-of-fact	informed	1	spare gaming PC	-
+511	19:49	Used to belong to an editor,	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1	Used to belong to an editor	-
+512	19:49	but we replaced those with Macs, so I had this laying around and a 3090.	Continue:explain	Connect:personal backstory	named person or brand	matter-of-fact	informed	1	replaced those with Macs	-
+513	19:55	Now why am I doing that?	Continue:add	Setup:rhetorical question	-	curious	curious	1	why am I doing that?	-
+514	19:55	It's kind of overkill because obviously we did that with a laptop.	Agree:concede	Viewer voice:voices an objection	-	matter-of-fact	validated	1	kind of overkill	-
+515	19:55	The laptop was doing some amazing stuff.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	doing some amazing stuff	-
+516	19:59	Why this?	Callback:repeats a phrase	Setup:rhetorical question	-	curious	curious	1	Why this?	-
+517	19:59	Because we're going to be doing some crazy stuff in part two.	Answer:answers own question	Re-hook:tease ahead	tease of what's coming; open loop	excited	curious	2	crazy stuff in part two	-
+518	19:59	But anyways, check this out.	Pivot:back to main topic	Re-hook:tease ahead	direct you	excited	curious	1	anyways, check this out	-
+519	20:03	I've got 19 terabytes of stuff here.	Continue:add	Claim:assertion	specific number	matter-of-fact	impressed	2	19 terabytes of stuff	-
+520	20:03	Memories that span back to 2006.	Continue:add	Claim:assertion	specific number	sincere	impressed	1	span back to 2006	-
+521	20:08	Oh man, look at my senior photos.	Continue:example-of	Aside:demo reaction	direct you	amused	amused	1	look at my senior photos	-
+522	20:08	Oh no.	Continue:add	Aside:demo reaction	-	amused	amused	1	Oh no	-
+523	20:08	Now you'll notice that I'm called Daddy.	Pivot:zoom in	Setup:context	direct you	amused	curious	1	I'm called Daddy	-
+524	20:14	It's because our family shares everything.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	our family shares everything	-
+525	20:14	Now I do want to point this out.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	I do want to point this out	-
+526	20:17	Image does support multiple users.	Continue:add	Solution:feature	named person or brand	matter-of-fact	informed	1	support multiple users	-
+527	20:17	So you could have a user with their own account, separate photos, separate upload, and no other people could see it.	Continue:explain	Solution:feature	rule of three or repetition	matter-of-fact	informed	1	separate photos, separate upload	-
+528	20:26	So you can support multiple users.	Callback:repeats a phrase	Solution:feature	rule of three or repetition	matter-of-fact	informed	1	support multiple users	-
+529	20:26	Now the problem for me is that not everyone could see those photos unless you shared the photos.	Reverse:twist	Problem:obstacle	-	matter-of-fact	informed	2	the problem for me	-
+530	20:30	And I wanted to have a joint family pot.	Continue:add	Setup:context	-	matter-of-fact	informed	1	a joint family pot	"pot" as captioned; likely means one shared pool.
+531	20:30	Also, the faces that you decide are people, that you label, that's all unique between each person, each user account.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	unique between each person	-
+532	20:38	So I wanted one family pot.	Callback:repeats a phrase	Setup:context	rule of three or repetition	matter-of-fact	informed	1	one family pot	-
+533	20:38	So I created a a shared family account that we all log into and all of our photos back up to.	Answer:closes a question	Solution:how it works	-	matter-of-fact	informed	1	created a a shared family account	-
+534	20:44	Now like watch what I can search here.	Pivot:back to main topic	Re-hook:tease ahead	direct you	excited	curious	2	watch what I can search here	-
+535	20:44	This is so crazy,	Escalate:sharper claim	Re-hook:best part coming	-	excited	curious	2	This is so crazy	-
+536	20:44	but I can say daddy riding a bike.	Continue:example-of	Proof:demo	-	excited	curious	1	daddy riding a bike	-
+537	20:51	Again, I'm daddy.	Callback:returns to an earlier point	Aside:joke	-	amused	amused	1	Again, I'm daddy	-
+538	20:51	And I mean, look at this.	Continue:add	Proof:demo	direct you	excited	curious	1	look at this	-
+539	20:51	The first thing is me legit riding a bike in New York.	Answer:closes a question	Proof:demo	-	excited	impressed	2	legit riding a bike in New York	-
+540	20:56	I can search mommy at Christmas.	Continue:example-of	Proof:demo	-	excited	curious	1	mommy at Christmas	-
+541	20:56	My mom, wow, she's going to hate this.	Continue:add	Aside:joke	-	amused	amused	1	she's going to hate this	-
+542	21:01	And my wife's mom and Abby.	Continue:add	Proof:demo	named person or brand	amused	amused	1	my wife's mom and Abby	-
+543	21:01	But like are you seeing this?	Judge:praise	Aside:demo reaction	direct you	excited	impressed	2	are you seeing this?	-
+544	21:05	How cool is this?	Judge:praise	Aside:demo reaction	rule of three or repetition	excited	impressed	2	How cool is this?	-
+545	21:05	Oh, there's my mama.	Continue:add	Proof:demo	-	amused	amused	1	there's my mama	-
+546	21:05	She doesn't like photos.	Continue:add	Aside:joke	-	amused	amused	1	doesn't like photos	-
+547	21:05	Memories are the thing that's coolest.	Pivot:new topic	Solution:feature	superlative	excited	curious	2	Memories are the thing that's coolest	-
+548	21:10	Like look at this.	Continue:add	Proof:demo	direct you	excited	curious	1	look at this	-
+549	21:10	Take a trip down memory lane.	Continue:explain	Solution:benefit	direct you	sincere	wanting	1	trip down memory lane	-
+550	21:10	The map.	Continue:add	Solution:feature	-	excited	curious	1	The map	-
+551	21:10	The map is fun.	Judge:praise	Aside:demo reaction	rule of three or repetition	amused	amused	1	The map is fun	-
+552	21:14	Got all my stuff here in Japan.	Continue:example-of	Proof:demo	-	excited	informed	1	all my stuff here in Japan	-
+553	21:14	All of our adventures.	Continue:add	Connect:personal backstory	-	sincere	moved	1	All of our adventures	-
+554	21:14	That was all of us asleep on the plane.	Continue:example-of	Connect:personal backstory	-	amused	amused	1	asleep on the plane	-
+555	21:19	Oh, that was Addie, my second oldest daughter trying to make an exit eight movie.	Continue:example-of	Connect:personal backstory	named person or brand	amused	amused	1	Addie, my second oldest daughter	-
+556	21:23	She's getting frustrated.	Continue:add	Aside:joke	-	amused	amused	1	She's getting frustrated	-
+557	21:23	But now I have control.	Pivot:zoom out	Solution:benefit	short punch line after a long one	confident	validated	2	now I have control	-
+558	21:23	But it is also kind of scary cuz now if you're in charge of your photos, you're in charge of like if something goes down, if your hard drives fail, and they they can fail.	Reverse:twist	Stakes:fear	direct you	sincere	anxious or FOMO	2	kind of scary	-
+559	21:32	The one saving grace of having your stuff in Google Photos or Apple or whatever is that they have multiple servers and I I assume they're backing up your stuff.	Agree:concede	Contrast:old way vs new way	named person or brand	matter-of-fact	informed	1	The one saving grace	-
+560	21:41	They don't want to lose your stuff.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	don't want to lose your stuff	-
+561	21:41	They want to keep you paying as long as you can.	Escalate:sharper claim	Claim:assertion	direct you	skeptical	validated	2	keep you paying as long as you can	-
+562	21:44	So the backup's on you.	Judge:verdict	Payoff:conclusion	direct you; short punch line after a long one	confident	called out	2	the backup's on you	-
+563	21:44	What do you do?	Continue:add	Setup:rhetorical question	direct you	curious	curious	1	What do you do?	-
+564	21:44	So for me right now, this is my strategy.	Answer:answers own question	Setup:context	-	calm teacher	informed	1	this is my strategy	-
+565	21:48	I have my main NAS that has all my family photos and this is where image is running.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	main NAS that has all my family photos	-
+566	21:52	Actually, that's my gaming PC is connected to it.	Disagree:correct	Aside:self-talk or meta	-	matter-of-fact	informed	1	Actually, that's my gaming PC	-
+567	21:52	And my, you know, right now 20 terabytes of stuff is stored there.	Continue:add	Proof:personal story	specific number	matter-of-fact	informed	1	20 terabytes of stuff	-
+568	21:58	So I have a backup that runs to my studio, which is where I'm recording this video right now.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	a backup that runs to my studio	-
+569	22:02	And it's backing up to more storage I have here.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	more storage I have here	-
+570	22:02	That's my second backup.	Continue:add	Proof:personal story	list counter	matter-of-fact	informed	1	my second backup	-
+571	22:02	And then I also back up to the cloud.	Continue:add	Proof:personal story	pattern break	matter-of-fact	surprised	2	back up to the cloud	-
+572	22:06	Now I know you're like, Chuck, the cloud, you're you're letting your stuff be stolen again.	Doubt:disbelief	Viewer voice:voices an objection	direct you	amused	doubtful	2	you're letting your stuff be stolen again	-
+573	22:10	No.	Disagree:rebut	Claim:assertion	short punch line after a long one	confident	curious	2	No	-
+574	22:10	It's not what you think.	Continue:add	Contrast:expectation vs reality	direct you	confident	curious	2	not what you think	-
+575	22:10	I'm backing up to Backblaze, Backblaze B2.	Answer:closes a question	Solution:reveal	named person or brand	matter-of-fact	informed	1	Backblaze, Backblaze B2	-
+576	22:10	It's a cloud storage option.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	a cloud storage option	-
+577	22:15	One of the cheaper options, so I'm not breaking the bank here.	Continue:add	Solution:price or free or access	-	matter-of-fact	relieved	1	not breaking the bank	-
+578	22:15	But I 'm also using Arq to back it up, which encrypts my stuff.	Answer:closes a question	Solution:feature	named person or brand	confident	relieved	2	which encrypts my stuff	Answers the "stolen" objection from line 572.
+579	22:21	Now I do this because again, my family's videos and my memories, that's one of the most things I have.	Continue:explain	Connect:care or values	-	sincere	moved	2	my family's videos and my memories	-
+580	22:27	So please, if you gain anything from this video, it's just that, you know what?	Pivot:zoom out	Payoff:lesson	direct you	sincere	motivated	2	if you gain anything from this video	-
+581	22:27	Have another external hard drive with your stuff saved.	Answer:delivers a promise	Teach:tip	direct you	sincere	motivated	2	Have another external hard drive	-
+582	22:32	Put that at your parents' house or your friends' house.	Continue:explain	Teach:tip	direct you	sincere	motivated	1	your parents' house or your friends' house	-
+583	22:32	Like have an offsite backup.	Continue:explain	Teach:tip	direct you	sincere	motivated	1	have an offsite backup	-
+584	22:32	You always want to be prepared to have your stuff protected.	Continue:add	Claim:rule	direct you	sincere	motivated	2	always want to be prepared	-
+585	22:38	Now, there's one thing that's super fun about Immich, and it's that it has an API key, which means it opens up so many things like, hey, give the API key to one of your local AI agents and it can talk to stuff.	Pivot:new topic	Solution:feature	named person or brand	excited	curious	2	super fun about Immich	-
+586	22:51	Not going to show you that right now,	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Not going to show you that right now	-
+587	22:51	but another thing you can do is once you get the API key enabled, you can build that into any anything you're doing.	Continue:add	Solution:benefit	direct you	excited	hopeful	1	build that into any anything	-
+588	22:57	So now me, I have a family portal.	Continue:example-of	Proof:personal story	-	excited	curious	1	I have a family portal	-
+589	22:57	Let me show you what I'm talking about.	Continue:add	Re-hook:tease ahead	direct you	excited	curious	1	Let me show you	-
+590	22:57	It's a portal that we use to like share our our prayers.	Continue:explain	Connect:care or values	-	sincere	informed	1	share our our prayers	-
+591	23:02	We can pray for each other.	Continue:add	Connect:care or values	-	sincere	moved	1	pray for each other	-
+592	23:02	We have built-in music, Home Assistant kind of tied into this.	Continue:add	Proof:personal story	named person or brand	matter-of-fact	informed	1	built-in music, Home Assistant	-
+593	23:05	I'm not going to show you too much of this cuz it's going to be another video.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	going to be another video	-
+594	23:05	But one thing we did bake in is Immich.	Pivot:back to main topic	Proof:personal story	named person or brand	matter-of-fact	informed	1	one thing we did bake in is Immich	-
+595	23:11	So every day when we come into our shared portal, we have, hey, on this day, I call it the pensive.	Continue:explain	Proof:demo	-	excited	curious	1	I call it the pensive	-
+596	23:17	On this day, what happened?	Continue:add	Proof:demo	-	curious	curious	1	On this day, what happened?	Creator reads the portal's on-screen prompt.
+597	23:17	Daniel Miesler and me talked this day in 2025.	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	informed	1	Daniel Miesler and me	-
+598	23:21	2020 we went to LA, I think it was.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	2020 we went to LA	-
+599	23:21	In 2020 I was on a vacation with my kids, I guess.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	on a vacation with my kids	-
+600	23:26	Oh my gosh, that little kid.	Continue:add	Aside:demo reaction	-	amused	moved	1	that little kid	-
+601	23:26	But it's just incredibly cool to be able to do this, build into my stuff.	Judge:praise	Solution:benefit	-	excited	impressed	2	incredibly cool to be able to do this	-
+602	23:31	So I can search crocodile.	Continue:example-of	Proof:demo	-	excited	curious	1	search crocodile	-
+603	23:31	Found a crocodile, look at that.	Answer:closes a question	Proof:demo	direct you	excited	impressed	1	Found a crocodile, look at that	-
+604	23:31	Or family, Japan, bikes.	Continue:example-of	Proof:demo	rule of three or repetition	matter-of-fact	curious	1	family, Japan, bikes	-
+605	23:36	And we rode bikes a lot while we were in Kyoto.	Continue:explain	Connect:personal backstory	-	sincere	informed	1	rode bikes a lot	-
+606	23:36	This is so cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	This is so cool	-
+607	23:36	And just this morning I came into the kitchen and the kids were like looking at all our old old photos and like found mine and my wife's like wedding photos and like, oh my gosh, dad, you look so crazy.	Continue:add	Proof:personal story	-	sincere	moved	2	dad, you look so crazy	-
+608	23:45	Like it's so fun.	Judge:praise	Aside:demo reaction	-	excited	moved	1	it's so fun	-
+609	23:49	And now we have control and we can do a bunch of fun things with it.	Callback:returns to an earlier point	Payoff:conclusion	-	confident	hopeful	2	now we have control	-
+610	23:49	So what do you think?	Pivot:to CTA	CTA:comment	direct you	curious	curious	1	what do you think?	-
+611	23:49	Are you going to install Immich?	Continue:add	CTA:soft CTA	direct you; named person or brand	sincere	motivated	2	Are you going to install Immich?	-
+612	23:55	It's not that crazy, not that hard.	Continue:add	Viewer voice:voices an objection	rule of three or repetition	empathetic	relieved	1	not that crazy, not that hard	-
+613	23:55	You do have to do a few things, a few steps,	Agree:concede	Viewer voice:voices an objection	direct you	matter-of-fact	informed	1	a few things, a few steps	-
+614	23:55	but I think it's worth it for what you get.	Judge:verdict	Payoff:conclusion	-	sincere	motivated	2	worth it for what you get	-
+615	24:00	It's incredibly powerful.	Escalate:sharper claim	Claim:assertion	superlative	confident	impressed	2	incredibly powerful	-
+616	24:00	And in part two, I'm going to unlock some pretty crazy things with local AI, which is why I have that GPU on there, that 3090.	Callback:returns to an earlier point	Re-hook:tease ahead	tease of what's coming; series marker	excited	curious	2	in part two	-
+617	24:08	It does the great things it already does with machine learning,	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	the great things it already does	-
+618	24:08	but I'm going to unlock some AI edit.	Escalate:sharper claim	Re-hook:tease ahead	tease of what's coming	excited	curious	2	unlock some AI edit	-
+619	24:13	Meaning I could say things like, you know what?	Continue:explain	Claim:hypothetical	-	excited	curious	1	I could say things like	-
+620	24:13	Listen AI, can you edit together a montage of the last seven Christmases or the last seven birthdays of my middle child?	Continue:example-of	Claim:hypothetical	specific number	excited	wanting	2	montage of the last seven Christmases	Imagined prompt to a future AI, not a live demo.
+621	24:22	Or hey, we went to the zoo on Friday.	Continue:example-of	Claim:hypothetical	-	excited	wanting	1	we went to the zoo on Friday	-
+622	24:22	Can you put together a a vlog of that so we can put it on our personal media here.	Continue:add	Claim:hypothetical	-	excited	wanting	1	put together a a vlog	-
+623	24:28	Like just, the possibilities.	Judge:praise	Stakes:gain	-	awed	wanting	2	the possibilities	-
+624	24:28	All right, that's it.	Pivot:new topic	Connect:sign-off	-	matter-of-fact	informed	1	that's it	-
+625	24:28	That's all I got.	Continue:add	Connect:sign-off	-	matter-of-fact	informed	1	That's all I got	-
+626	24:28	I'll catch you guys next time.	Continue:add	Connect:sign-off	signature phrase or ritual	matter-of-fact	informed	1	catch you guys next time	-
+627	24:33	You made it to the end of the video.	Reverse:twist	Connect:care or values	pattern break; signature phrase or ritual	sincere	surprised	2	You made it to the end	-
+628	24:33	At the end of my videos, I like to pray for you, my audience.	Continue:explain	Connect:care or values	signature phrase or ritual; direct you	sincere	moved	2	I like to pray for you	-
+629	24:33	And uh it is weird,	Agree:concede	Viewer voice:empathy	-	humble	validated	1	it is weird	-
+630	24:33	but you're here, so why not stay?	Disagree:rebut	CTA:soft CTA	direct you	sincere	amused	1	why not stay?	-
+631	24:41	Yeah, so let's pray.	Continue:add	Connect:care or values	participation	sincere	moved	1	let's pray	-
+632	24:41	God, I thank you for this person on the other side of the screen.	Continue:add	Connect:gratitude	-	sincere	moved	2	thank you for this person	Prayer addressed to God.
+633	24:45	I thank you that they're here learning about memories, how to capture them and keep them and and keep them secure.	Continue:add	Connect:gratitude	-	sincere	moved	2	keep them secure	-
+634	24:53	And also just like I'm hoping that through this video they will be able to look back on their lives and just be filled with gratitude for where they've come.	Continue:add	Connect:care or values	-	sincere	moved	2	filled with gratitude	-
+635	25:08	Like God, you've been so good to so many of us.	Continue:add	Connect:gratitude	-	sincere	moved	2	you've been so good	-
+636	25:08	Uh all the blessings that we we often forget.	Continue:explain	Connect:gratitude	-	sincere	moved	1	blessings that we we often forget	-
+637	25:15	Like our brains are forgetting machines,	Continue:explain	Claim:generalization	-	sincere	validated	1	our brains are forgetting machines	-
+638	25:15	but God, I pray that these memories will flood into our mind as we look back on where you brought us.	Reverse:twist	Connect:care or values	-	sincere	moved	2	memories will flood into our mind	-
+639	25:23	And let them encourage us and inspire us for the steps forward that we're going to take.	Continue:add	Connect:care or values	-	sincere	moved	2	encourage us and inspire us	-
+640	25:30	Fill us with gratitude today.	Continue:add	Connect:care or values	-	sincere	moved	1	Fill us with gratitude	-
+641	25:30	Thank you, Lord, for everything.	Continue:add	Connect:gratitude	-	sincere	moved	1	Thank you, Lord	-
+642	25:37	You're so good.	Continue:add	Connect:gratitude	-	sincere	moved	1	You're so good	-
+643	25:37	In your name I pray.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	In your name I pray	-
+644	25:37	Amen.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	Amen	-
+645	25:41	Hey, thank you for letting me do that.	Pivot:new topic	Connect:gratitude	direct you	sincere	validated	1	thank you for letting me do that	-
+646	25:41	I hope you get this set up.	Continue:add	CTA:soft CTA	direct you	sincere	motivated	1	I hope you get this set up	-
+647	25:41	I'm so excited to hear what you think about it.	Continue:add	CTA:comment	direct you	excited	motivated	1	excited to hear what you think	-
+648	25:46	I'll catch you guys next time.	Callback:repeats a phrase	Connect:sign-off	signature phrase or ritual; rule of three or repetition	sincere	informed	1	catch you guys next time	-

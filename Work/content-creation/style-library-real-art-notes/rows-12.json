@@ -1,0 +1,127 @@
+[
+ {
+  "Name": "Kalighat painting",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Quick, bold paintings sold near the Kalighat temple in Kolkata in the 1800s, many of them jokes about city life.",
+  "How to spot it": "Color: Few colors: red, blue, yellow, brown on plain paper<br />Type: Hand-painted Bengali style letters; pair with Galada<br />Light: Thick soft shading along the edge of each form<br />Shape: One or two big figures, fast curved brush lines, empty background",
+  "In a GTM post or video": "A buyer chasing a pushy sales rep with a broom, one line of text under it.",
+  "Works well in": "Social jokes. It was the meme of its time.",
+  "Effort": 3,
+  "Recipe": "In Krita use a wide watercolor brush: one stroke for the edge shadow, one thin line on top. No background.",
+  "Prompt": "woman raising a broom at a man on his knees, two large figures on plain paper, fast sweeping brush outlines, soft dark shading along the edges, red, blue and yellow, empty background, 1800s Kolkata bazaar painting",
+  "Watch out": "Many of these pictures show gods. For jokes and brands, use the city life scenes only.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/e/ec/Kalighat_Painting_Calcutta_19th_Century_-_Woman_Striking_Man_With_Broom.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/India%2C_Calcutta%2C_Kalighat_painting%2C_19th_century_-_%22Rai_Raja%22_-_2003.123_-_Cleveland_Museum_of_Art.jpg/960px-India%2C_Calcutta%2C_Kalighat_painting%2C_19th_century_-_%22Rai_Raja%22_-_2003.123_-_Cleveland_Museum_of_Art.jpg"
+  ],
+  "Source and license": "Woman Striking Man with Broom, Unknown artist, Public domain, https://commons.wikimedia.org/wiki/File:Kalighat_Painting_Calcutta_19th_Century_-_Woman_Striking_Man_With_Broom.jpg; Rai Raja, Unknown artist, Cleveland Museum of Art, CC0, https://commons.wikimedia.org/wiki/File:India,_Calcutta,_Kalighat_painting,_19th_century_-_%22Rai_Raja%22_-_2003.123_-_Cleveland_Museum_of_Art.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Kalighat_painting",
+  "Style id": "kalighat",
+  "Order": 248
+ },
+ {
+  "Name": "Pattachitra",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Cloth and palm leaf painting from Odisha and Bengal with rich borders and long eyes.",
+  "How to spot it": "Color: Red ground #A32020, white, yellow, black, blue green<br />Type: Decorated hand letters; pair with Yatra One<br />Light: None<br />Shape: Side-view faces with long eyes, fine black line, flower border on all sides",
+  "In a GTM post or video": "A customer story as five framed scenes on one red page.",
+  "Works well in": "Long stories told in framed scenes.",
+  "Effort": 4,
+  "Recipe": "Make one border tile in Inkscape and repeat it on four sides. Draw figures in side view with one thin black line and flat color.",
+  "Prompt": "procession of figures in side view with long eyes, flat red background, fine black outline, white and yellow ornaments, thick flower border on all four sides, natural pigments on cloth, Odisha scroll painting",
+  "Watch out": "Painters in villages such as Raghurajpur live from this, and most themes are religious. Buy or commission real work, credit the painter, and keep gods out of ads.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Odisha_Pattachitra_DSCN1052_04.jpg/960px-Odisha_Pattachitra_DSCN1052_04.jpg"
+  ],
+  "Source and license": "Odisha Pattachitra, Sumita Roy Dutta (photo), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Odisha_Pattachitra_DSCN1052_04.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Pattachitra",
+  "Style id": "pattachitra",
+  "Order": 249
+ },
+ {
+  "Name": "Kolam and rangoli",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Patterns drawn fresh each morning in front of homes, mostly by women: a grid of dots with one line looping around them.",
+  "How to spot it": "Color: White rice flour on dark ground, or bright powder colors<br />Type: Rounded thin sans; pair with Comfortaa<br />Light: None<br />Shape: Dot grid, closed loops, the same on all sides",
+  "In a GTM post or video": "A daily posting habit drawn as one loop that closes around 30 dots, one dot per day.",
+  "Works well in": "Welcome, daily habit and a good start. The dot and loop system is lovely in motion.",
+  "Effort": 2,
+  "Recipe": "In Figma place a 7 by 7 dot grid. Draw arcs that turn at the edge and never touch a dot. Animate the stroke in Canva or CapCut.",
+  "Prompt": "white line looping around a grid of dots in a symmetrical closed pattern, drawn with rice flour on dark swept ground, slightly powdery edges, seen from above, morning light",
+  "Watch out": "It is a daily living practice and often a blessing. Use it as a welcome, and do not print it where people must step on it or throw it away.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Rangoli_kolam_image.jpg/960px-Rangoli_kolam_image.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Rangoli%2Ckolam%2Cchennai%2CTamil_Nadu382.jpg/960px-Rangoli%2Ckolam%2Cchennai%2CTamil_Nadu382.jpg"
+  ],
+  "Source and license": "Kolam, KIRUTHIKA OFF, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rangoli_kolam_image.jpg; Kolam in Chennai, Tamil Nadu, Balaji.B, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Rangoli,kolam,chennai,Tamil_Nadu382.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Kolam",
+  "Style id": "kolam-rangoli",
+  "Order": 250
+ },
+ {
+  "Name": "Indian block print",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Cotton printed by hand with carved wooden stamps, again and again across the cloth.",
+  "How to spot it": "Color: Madder red #9E3B2C, indigo, cream cotton<br />Type: Sturdy serif; pair with Yeseva One<br />Light: None<br />Shape: One flower repeated in rows, tiny gaps and overlaps, border strip",
+  "In a GTM post or video": "Your own small symbol as a stamp, repeated as the background of every slide.",
+  "Works well in": "Backgrounds, packaging and quiet brand patterns.",
+  "Effort": 1,
+  "Recipe": "Cut a stamp from a potato or rubber, print it 12 times, scan, and make a repeat tile in Inkscape. Keep the uneven ink.",
+  "Prompt": "small red flower with green leaves repeated in even rows on cream cotton, hand block print, tiny gaps and overlaps, slightly uneven ink, border strip with leaves, natural dyes",
+  "Watch out": "A perfect digital repeat. Shift some stamps by 2 to 4 px. Printing towns such as Bagru and Sanganer still live from this, so do not call a digital copy handmade.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Textile_%28India%29%2C_late_18th%E2%80%93early_19th_century_%28CH_18443143%29.jpg/960px-Textile_%28India%29%2C_late_18th%E2%80%93early_19th_century_%28CH_18443143%29.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Textile_%28India%29%2C_late_18th%E2%80%93early_19th_century_%28CH_18443145%29.jpg/960px-Textile_%28India%29%2C_late_18th%E2%80%93early_19th_century_%28CH_18443145%29.jpg"
+  ],
+  "Source and license": "Textile, India, Cooper Hewitt collection, maker unknown, Public domain, https://commons.wikimedia.org/wiki/File:Textile_(India),_late_18th%E2%80%93early_19th_century_(CH_18443143).jpg; Textile, India, second piece, Cooper Hewitt collection, maker unknown, Public domain, https://commons.wikimedia.org/wiki/File:Textile_(India),_late_18th%E2%80%93early_19th_century_(CH_18443145).jpg",
+  "See more": "https://en.wikipedia.org/wiki/Woodblock_printing_on_textiles",
+  "Style id": "indian-block-print",
+  "Order": 251
+ },
+ {
+  "Name": "South Asian truck art",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Trucks in Pakistan and India painted like palaces: birds, eyes, flowers, poems and mirrors.",
+  "How to spot it": "Color: Hot pink, orange, green, sky blue, all at full strength<br />Type: Fat shaded sign painter letters; pair with Shrikhand<br />Light: Painted shine on every shape<br />Shape: Mirrored left and right, frames in frames, no quiet place",
+  "In a GTM post or video": "Your brand name as a truck back panel with the line \"Horn OK, spam not OK\".",
+  "Works well in": "Joy, noise and pride in your work.",
+  "Effort": 3,
+  "Recipe": "Draw the left half in Figma and mirror it. Use one font only, with a two-step shadow. Fill the corners with roses.",
+  "Prompt": "back panel of a truck fully painted with a peacock, roses and eyes, symmetrical ornament frames, hot pink, orange, green and sky blue, shaded sign painter lettering, shiny metal edges",
+  "Watch out": "Mixing it with clean modern type. It is all or nothing. Commission a truck painter for real use, many are easy to find in Rawalpindi or Karachi and across India.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pakistani_truck_art_%281015798781%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/1/1e/Truck_Art_02.jpg"
+  ],
+  "Source and license": "Pakistani truck art, Murtaza Imran Ali, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pakistani_truck_art_(1015798781).jpg; Truck Art 02, Obaid Raza, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Truck_Art_02.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Truck_art_in_South_Asia",
+  "Style id": "truck-art",
+  "Order": 252
+ },
+ {
+  "Name": "Mosaic",
+  "Group": "Art and illustration",
+  "Family": "World tradition",
+  "What it is": "Pictures made of thousands of small stone or glass pieces, best known from Roman floors and Byzantine churches.",
+  "How to spot it": "Color: Gold, deep blue #1F3A6E, green, white, dark gaps<br />Type: Wide roman capitals; pair with Cinzel<br />Light: Each piece catches light at another angle<br />Shape: Small squares set in curved rows around each form, visible gaps",
+  "In a GTM post or video": "A face built from hundreds of small customer logos or message tiles, set in curved rows.",
+  "Works well in": "Many small parts that make one big thing.",
+  "Effort": 2,
+  "Recipe": "Lay small square tiles along curved guide lines in Inkscape with the pattern along path effect. Vary each tile color by 5 percent.",
+  "Prompt": "front view portrait made of small square glass tiles, tiles set in curved rows around the face, gold background, deep blue and green clothes, dark thin gaps, light glittering on single tiles, old church wall",
+  "Watch out": "Tiles on a straight grid. That is a pixel filter; here the rows follow the form.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/960px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Theodora_mosaic_-_Basilica_San_Vitale_%28Ravenna%29.jpg/960px-Theodora_mosaic_-_Basilica_San_Vitale_%28Ravenna%29.jpg"
+  ],
+  "Source and license": "Emperor Justinian, San Vitale, Ravenna, Petar Milosevic (photo), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg; Empress Theodora, San Vitale, Ravenna, Petar Milosevic (photo), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Theodora_mosaic_-_Basilica_San_Vitale_(Ravenna).jpg",
+  "See more": "https://en.wikipedia.org/wiki/Mosaic",
+  "Style id": "mosaic",
+  "Order": 253
+ }
+]

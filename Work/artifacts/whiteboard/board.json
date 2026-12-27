@@ -1,0 +1,105 @@
+{
+ "title": "Whiteboard",
+ "order": [
+  "mxychqbf-0219u",
+  "mxychyfr-03hbs",
+  "mxycibnn-0k29y",
+  "mxycie5v-0pdwg",
+  "mxycinwz-1mp19",
+  "mxycivpt-1nlas",
+  "mxycj2w4-258xg",
+  "mxycjnxr-3jhb7"
+ ],
+ "elements": [
+  {
+   "id": "mxychqbf-0219u",
+   "type": "text",
+   "text": "so this is how i can make it happen",
+   "color": "ink",
+   "size": "body",
+   "x": 232.859375,
+   "y": 247.234375
+  },
+  {
+   "id": "mxychyfr-03hbs",
+   "type": "note",
+   "text": "",
+   "author": "Rahul",
+   "color": "#f49090",
+   "size": "body",
+   "x": 68.234375,
+   "y": 298.78125,
+   "w": 180,
+   "h": 180
+  },
+  {
+   "id": "mxycibnn-0k29y",
+   "type": "shape",
+   "kind": "rect",
+   "text": "",
+   "color": "white",
+   "size": "body",
+   "x": 278.65625,
+   "y": 300.453125,
+   "w": 200,
+   "h": 96
+  },
+  {
+   "id": "mxycie5v-0pdwg",
+   "type": "shape",
+   "kind": "queue",
+   "text": "",
+   "color": "white",
+   "size": "body",
+   "x": 72.453125,
+   "y": 13.53125,
+   "w": 240,
+   "h": 160
+  },
+  {
+   "id": "mxycinwz-1mp19",
+   "type": "container",
+   "text": "",
+   "color": "white",
+   "x": 423.625,
+   "y": 23.77734375,
+   "w": 564.6828447265614,
+   "h": 175.6640625
+  },
+  {
+   "id": "mxycivpt-1nlas",
+   "type": "shape",
+   "kind": "cloud",
+   "text": "",
+   "color": "white",
+   "size": "body",
+   "x": 513.8508134765614,
+   "y": 367.4453125,
+   "w": 213.50781249999997,
+   "h": 131.328125
+  },
+  {
+   "id": "mxycj2w4-258xg",
+   "type": "arrow",
+   "color": "ink",
+   "dash": false,
+   "from": "mxycivpt-1nlas",
+   "fromSide": "right",
+   "head": "end",
+   "to": "mxycinwz-1mp19",
+   "toSide": "bottom"
+  },
+  {
+   "id": "mxycjnxr-3jhb7",
+   "type": "shape",
+   "kind": "document",
+   "text": "",
+   "color": "white",
+   "size": "body",
+   "x": 842.1281572265614,
+   "y": 647.34765625,
+   "w": 240,
+   "h": 160
+  }
+ ]
+}

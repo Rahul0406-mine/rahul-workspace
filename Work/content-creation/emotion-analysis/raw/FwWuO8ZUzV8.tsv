@@ -1,0 +1,17 @@
+1	00:00	So the biggest bank in America went down for hours, and people on X are convinced that it was an AI hack.	Start:-	Hook:story drop-in	superlative; named person or brand	curious	curious	3	convinced that it was an AI hack	-
+2	00:04	In five days, Microsoft went down, every flight in America got grounded, and Chase broke.	Escalate:raise stakes	Setup:context	rule of three or repetition; specific number	urgent	anxious or FOMO	3	every flight in America got grounded	-
+3	00:08	Microsoft says that it was a network upgrade that had gone wrong.	Continue:explain	Proof:authority or quote	named person or brand	matter-of-fact	informed	1	Microsoft says... network upgrade	Starts walking back the AI-hack idea one outage at a time.
+4	00:11	The flights traced back to one brand new router that a contractor plugged in at a radio site in Arkansas.	Continue:add	Proof:example	specific number	matter-of-fact	surprised	1	one brand new router that a contractor plugged in	-
+5	00:16	And then Chase says that it was just a software bug, not a cyber attack.	Continue:add	Proof:authority or quote	named person or brand	matter-of-fact	informed	1	just a software bug, not a cyber attack	-
+6	00:19	So apparently AI didn't hack the banks.	Answer:closes a question	Payoff:conclusion	short punch line after a long one	skeptical	relieved	2	apparently AI didn't hack the banks	-
+7	00:21	But earlier this year, Anthropic gave a model called Mythos to companies like JPMorgan Chase, and they found over 10,000 serious security flaws with the model.	Reverse:twist	Claim:assertion	named person or brand; specific number	matter-of-fact	surprised	3	found over 10,000 serious security flaws	-
+8	00:29	And now what happens is banks are racing to patch decade-old legacy systems.	Continue:explain	Problem:obstacle	-	urgent	anxious or FOMO	2	racing to patch decade-old legacy systems	-
+9	00:33	Bank of America themselves hired a thousand extra contractors just to help patch up all those bugs.	Escalate:bigger number	Proof:example	named person or brand; specific number	matter-of-fact	surprised	2	hired a thousand extra contractors	-
+10	00:38	So nobody has actually confirmed that's what broke Chase,	Agree:concede	Claim:assertion	-	sincere	doubtful	1	nobody has actually confirmed	-
+11	00:41	but push that much change into that much old tech and stuff is going to break.	Disagree:rebut	Claim:generalization	-	confident	validated	2	stuff is going to break	-
+12	00:44	Public company like Chase would have to disclose if they were actually under some sort of cyber attack or they'd be in trouble with the SEC.	Continue:add	Claim:rule	named person or brand	matter-of-fact	informed	1	they'd be in trouble with the SEC	Reason against the cyber-attack theory, not against line 11.
+13	00:49	So I don't think it's that,	Judge:verdict	Claim:assertion	-	confident	informed	2	I don't think it's that	-
+14	00:49	but AI is definitely involved here.	Reverse:twist	Payoff:conclusion	short punch line after a long one	confident	surprised	3	AI is definitely involved here	-
+15	00:52	And I'm sure we're going to be seeing a lot more of stuff like this happen.	Continue:add	Claim:prediction	-	confident	anxious or FOMO	2	a lot more of stuff like this	-
+16	00:55	So what do you guys think?	Pivot:to CTA	CTA:comment	direct you	curious	motivated	2	what do you guys think?	-
+17	00:56	Was this an AI hack?	Callback:returns to the hook	CTA:comment	unanswered question	curious	curious	2	Was this an AI hack?	Ends on the hook's question, so it also works as a loop back to start.

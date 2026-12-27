@@ -1,0 +1,223 @@
+441	17:29	All right, we just added Leon as collaborator.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we just added Leon as collaborator	-
+442	17:29	PR is open.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	PR is open	-
+443	17:29	There's URL.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	There's URL	-
+444	17:33	Let's actually open it from here.	Continue:add	Proof:demo	participation	matter-of-fact	informed	1	Let's actually open it from here	-
+445	17:33	And just like on GitHub, I mean this looks pretty familiar, we can merge it right here.	Continue:explain	Solution:feature	named person or brand	matter-of-fact	informed	1	just like on GitHub	-
+446	17:38	Let's merge the commit.	Continue:add	Proof:demo	participation	matter-of-fact	informed	1	Let's merge the commit	-
+447	17:38	Merge it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Merge it	-
+448	17:38	And it has been merged and closed.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	merged and closed	-
+449	17:38	If we go to our stuff, let me actually get out of Git.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	let me actually get out of Git	-
+450	17:45	So, I can go to our stuff.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I can go to our stuff	-
+451	17:45	And if we go to our code, Zombie Story MD was updated 2 minutes ago.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	updated 2 minutes ago	-
+452	17:50	And there's our new line.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	there's our new line	-
+453	17:50	No, it's more than that.	Disagree:correct	Proof:demo	-	amused	surprised	1	No, it's more than that	-
+454	17:50	The zombie stumbled dazed and dropped to his knees.	Continue:example-of	Proof:demo	-	amused	amused	1	The zombie stumbled dazed	Creator reading the story text the agent wrote.
+455	17:56	Nower chucked leaned over and asked have you tried turning it off and on again?	Continue:add	Proof:demo	named person or brand	amused	amused	2	tried turning it off and on again	Creator reading the story text the agent wrote.
+456	17:56	The zombie groaned, shuffled into a corner and rebooted itself.	Continue:add	Proof:demo	-	amused	amused	2	rebooted itself	Creator reading the story text the agent wrote.
+457	18:04	That's so statement.	Judge:praise	Aside:demo reaction	-	amused	amused	1	That's so statement	Caption looks garbled.
+458	18:04	Good job Haiku.	Judge:praise	Aside:demo reaction	named person or brand	amused	impressed	1	Good job Haiku	-
+459	18:07	Now I'm going to create another issue and see if local AI can do this for us.	Pivot:new topic	Re-hook:tease ahead	open loop	curious	curious	2	see if local AI can do this	-
+460	18:07	Let's create another one.	Continue:add	Proof:demo	participation	matter-of-fact	informed	1	Let's create another one	-
+461	18:12	New issue.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	New issue	-
+462	18:12	Horrific ending.	Continue:add	Proof:demo	-	amused	amused	1	Horrific ending	Creator typing the issue title.
+463	18:12	Add a horrific, terrifying, crazy twist ending to Zombie Story .md.	Continue:add	Proof:demo	rule of three or repetition	amused	amused	2	horrific, terrifying, crazy twist ending	Demo dialogue: creator writing the issue for the agent.
+464	18:20	Okay, the issue, issue number three, and let's open up some local AI.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	let's open up some local AI	-
+465	18:25	You can actually launch a local model through clackode.	Continue:explain	Solution:feature	named person or brand; direct you	matter-of-fact	informed	1	launch a local model through clackode	Caption "clackode" is likely Claude Code.
+466	18:25	So I'm going to do that with this command here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	do that with this command here	-
+467	18:29	Launching Gemma 431B.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	Launching Gemma 431B	Model name likely Gemma 4 31B, caption run together.
+468	18:29	I want you to work issue number three for get good on Gitea.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	work issue number three	Demo dialogue: creator prompting the local model.
+469	18:38	Create it on a new branch and create APR.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	create it on a new branch	Demo dialogue: creator prompting the local model.
+470	18:43	Okay, that's been working for a minute.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	that's been working for a minute	-
+471	18:43	While that continues to work, let me show you the next thing.	Pivot:new topic	Re-hook:tease ahead	open loop	matter-of-fact	curious	2	let me show you the next thing	-
+472	18:47	Mirroring.	Continue:explain	Teach:framework name	-	matter-of-fact	curious	1	Mirroring	-
+473	18:47	Now, I understand that many of you may still want to use GitHub, not because you want to use it as your main way to do your coding and stuff,	Continue:explain	Viewer voice:empathy	direct you; named person or brand	empathetic	validated	2	many of you may still want to use	-
+474	18:47	but you may want to have it public.	Disagree:correct	Viewer voice:empathy	direct you	empathetic	validated	1	but you may want to have it public	-
+475	18:55	Maybe it's going to be part of your resume.	Continue:example-of	Viewer voice:empathy	direct you	empathetic	validated	1	part of your resume	-
+476	18:55	May maybe you want to have other people download the open source project you're working on,	Continue:add	Viewer voice:empathy	direct you	empathetic	validated	1	other people download the open source project	-
+477	18:55	but you still want to have something local and hosted.	Continue:add	Problem:obstacle	direct you	empathetic	validated	2	but you still want to have something local	-
+478	19:04	Can you have the best of both worlds?	Continue:add	Setup:rhetorical question	-	confident	curious	2	best of both worlds	-
+479	19:04	Yes, you can.	Answer:answers own question	Claim:assertion	short punch line after a long one	confident	hopeful	2	Yes, you can	-
+480	19:08	It's called mirroring.	Continue:explain	Solution:reveal	delayed reveal	confident	informed	2	It's called mirroring	-
+481	19:08	Let's set it up real quick.	Continue:add	Teach:step	participation	matter-of-fact	informed	1	Let's set it up real quick	-
+482	19:08	It's actually not that crazy.	Continue:add	Claim:assertion	-	calm teacher	relieved	1	not that crazy	-
+483	19:08	First, I'll have to go to GitHub because we are going to be mirroring to GitHub.	Continue:add	Teach:step	list counter; named person or brand	calm teacher	informed	1	First, I'll have to go to GitHub	-
+484	19:15	I'll go to my profile, go to settings, and developer settings, wherever they have that.	Continue:add	Teach:step	-	calm teacher	informed	1	go to settings, and developer settings	-
+485	19:20	I can't even find it.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	I can't even find it	-
+486	19:20	Oh, there it is at the very bottom.	Answer:closes a question	Teach:step	-	amused	informed	1	there it is at the very bottom	-
+487	19:20	We'll click on personal access tokens.	Continue:add	Teach:step	-	calm teacher	informed	1	click on personal access tokens	-
+488	19:20	No, let's do a classic.	Disagree:correct	Teach:step	-	matter-of-fact	informed	1	No, let's do a classic	-
+489	19:25	No expiration.	Continue:add	Teach:step	-	matter-of-fact	informed	1	No expiration	-
+490	19:25	We can't specify the repo.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	We can't specify the repo	-
+491	19:25	That's okay.	Agree:concede	Viewer voice:permission	-	calm teacher	relieved	1	That's okay	-
+492	19:25	Okay, got my token.	Continue:add	Teach:step	-	matter-of-fact	informed	1	got my token	-
+493	19:25	I'm going to go back to Gitea.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	go back to Gitea	-
+494	19:30	We're going to go to my little profile thing.	Continue:add	Teach:step	-	matter-of-fact	informed	1	my little profile thing	-
+495	19:30	Back in Gitea, here in our git good repo, we're going to go to settings.	Continue:add	Teach:step	-	calm teacher	informed	1	we're going to go to settings	-
+496	19:36	And under basic settings, we'll scroll down a bit until we see mirror settings.	Continue:add	Teach:step	-	calm teacher	informed	1	until we see mirror settings	-
+497	19:36	Now, right here we'll put our remote repository URL,	Continue:add	Teach:step	-	calm teacher	informed	1	put our remote repository URL	-
+498	19:36	but first I'm going to do authorization.	Disagree:correct	Teach:step	-	calm teacher	informed	1	but first I'm going to do authorization	-
+499	19:43	My username will be the network chuck.	Continue:add	Teach:step	named person or brand	calm teacher	informed	1	My username will be the network chuck	-
+500	19:43	That's the name of my account.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	That's the name of my account	-
+501	19:43	And the password will be that token.	Continue:add	Teach:step	-	calm teacher	informed	1	the password will be that token	-
+502	19:48	I'll check on sync when commits are pushed.	Continue:add	Teach:step	-	calm teacher	informed	1	sync when commits are pushed	-
+503a	19:48	The remote URL is	Continue:add	Teach:step	-	calm teacher	informed	1	The remote URL is	Split: caption runs two sentences together.
+503b	19:48	Let's go grab it.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's go grab it	-
+504a	19:53	This sucker right here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	This sucker right here	Split: two sentences in one caption.
+504b	19:53	.git and I'll add push mirror.	Continue:add	Teach:step	-	calm teacher	informed	1	I'll add push mirror	-
+505	19:53	Done.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	Done	-
+506	19:57	I'm going to synchronize now and see if it'll work.	Continue:add	Proof:demo	open loop	curious	curious	1	see if it'll work	-
+507	19:57	Synchronize.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Synchronize	-
+508	19:57	It's pushing changes to get good on GitHub.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	pushing changes to get good on GitHub	-
+509	20:03	Okay, it did it.	Answer:delivers a promise	Aside:demo reaction	-	matter-of-fact	relieved	1	Okay, it did it	-
+510	20:03	Let's go see if the changes are on GitHub.	Continue:add	Proof:demo	open loop; participation	curious	curious	1	see if the changes are on GitHub	-
+511	20:03	I refresh.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I refresh	-
+512	20:07	Ha, look at that.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	Ha, look at that	-
+513	20:07	Zombie story.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Zombie story	-
+514	20:07	It does have our latest stuff.	Answer:delivers a promise	Proof:demo	-	matter-of-fact	informed	1	It does have our latest stuff	-
+515	20:07	Yes.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	Yes	-
+516	20:11	Okay, it's now mirroring, which is perfect.	Judge:verdict	Payoff:conclusion	-	confident	impressed	2	now mirroring, which is perfect	-
+517	20:11	Best of both worlds.	Callback:repeats a phrase	Payoff:conclusion	rule of three or repetition	confident	validated	2	Best of both worlds	-
+518	20:15	Okay, and I think it's finally doing it.	Callback:returns to an earlier point	Proof:demo	-	excited	curious	1	I think it's finally doing it	-
+519	20:15	There it goes.	Continue:add	Aside:demo reaction	-	excited	curious	1	There it goes	-
+520	20:15	Local AI.	Continue:explain	Proof:demo	-	excited	curious	1	Local AI	-
+521	20:20	Let's go control O to see everything.	Continue:add	Teach:step	participation	calm teacher	informed	1	control O to see everything	-
+522	20:20	He's doing all the stuff.	Continue:add	Proof:demo	-	amused	informed	1	He's doing all the stuff	-
+523	20:20	This is set.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	This is set	Caption may be garbled.
+524	20:24	It's doing it.	Continue:add	Aside:demo reaction	-	excited	curious	1	It's doing it	-
+525	20:24	Uh I don't know why this makes me so excited and happy.	Continue:add	Aside:self-talk or meta	-	excited	amused	2	makes me so excited and happy	-
+526	20:28	It's just because it's not using any cloud resources right now.	Answer:answers own question	Solution:benefit	-	sincere	validated	2	not using any cloud resources	-
+527	20:28	It's all mine.	Escalate:sharper claim	Solution:benefit	short punch line after a long one	excited	wanting	2	It's all mine	-
+528	20:32	I mean except for the hosting your cloud,	Agree:concede	Aside:self-talk or meta	-	amused	amused	1	except for the hosting your cloud	-
+529	20:32	but I'm hosting that.	Disagree:rebut	Claim:assertion	short punch line after a long one	confident	validated	1	but I'm hosting that	-
+530	20:32	Ah it did it.	Answer:delivers a promise	Aside:demo reaction	-	excited	impressed	2	Ah it did it	-
+531	20:36	Let's go look at it.	Continue:add	Proof:demo	participation	excited	curious	1	Let's go look at it	-
+532	20:36	So this was the issue.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	this was the issue	-
+533	20:36	Fixed in PR number four.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Fixed in PR number four	-
+534	20:36	Let's look at that PR.	Continue:add	Proof:demo	participation	matter-of-fact	informed	1	Let's look at that PR	-
+535	20:40	What does it say?	Continue:add	Proof:demo	open loop	curious	curious	1	What does it say	-
+536	20:40	What does it stood up and it didn't groan.	Continue:example-of	Proof:demo	-	amused	curious	1	it didn't groan	Creator reading the story text the local model wrote; caption garbled.
+537	20:40	It spoke.	Continue:add	Proof:demo	short punch line after a long one	amused	surprised	2	It spoke	Creator reading the story text the local model wrote.
+538	20:40	Actually you know what?	Disagree:correct	Aside:self-talk or meta	pattern break	amused	curious	1	Actually you know what	-
+539	20:40	Let's not read it yet.	Continue:explain	Re-hook:tease ahead	delayed reveal	amused	curious	2	Let's not read it yet	-
+540	20:44	We're going to merge it.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We're going to merge it	-
+541	20:44	Merge.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Merge	-
+542	20:44	Now let's go look at the live code.	Continue:add	Proof:demo	participation	matter-of-fact	curious	1	let's go look at the live code	-
+543	20:44	Zombie story.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Zombie story	-
+544	20:49	The zombie groan on.	Continue:example-of	Proof:demo	-	amused	curious	1	The zombie groan on	Creator reading the story text the local model wrote.
+545	20:49	What does it stood up?	Continue:add	Proof:demo	-	amused	curious	1	What does it stood up	Creator reading the story text; caption garbled.
+546	20:49	It didn't groan.	Continue:add	Proof:demo	-	amused	curious	1	It didn't groan	Creator reading the story text the local model wrote.
+547	20:49	It spoken a voice that sounded exactly like Chuck's own,	Continue:add	Proof:demo	named person or brand	amused	surprised	2	sounded exactly like Chuck's own	Creator reading the story text the local model wrote.
+548	20:49	but distorted.	Escalate:sharper claim	Proof:demo	-	amused	surprised	2	but distorted	Creator reading the story text the local model wrote.
+549	20:55	It is spoken through a mouthful of wet gravel.	Continue:add	Proof:demo	-	amused	surprised	1	a mouthful of wet gravel	Creator reading the story text the local model wrote.
+550	20:55	Your coffee is cold, Chuck.	Continue:add	Proof:demo	named person or brand	amused	amused	2	Your coffee is cold, Chuck	Story line written by the model; it plays on the creator's coffee ritual.
+551	21:00	Chuck looked down at his cup.	Continue:add	Proof:demo	-	amused	curious	1	Chuck looked down at his cup	Creator reading the story text the local model wrote.
+552	21:00	The liquid wasn't coffee anymore.	Reverse:twist	Proof:demo	-	amused	surprised	2	wasn't coffee anymore	Creator reading the story text the local model wrote.
+553	21:04	It was a thick, pulsing, crimson sludge that whispered his name.	Escalate:sharper claim	Proof:demo	rule of three or repetition	amused	surprised	2	thick, pulsing, crimson sludge	Creator reading the story text the local model wrote.
+554	21:07	He looked at his reflection in the sludge and screamed.	Escalate:raise stakes	Proof:demo	-	amused	surprised	2	his reflection in the sludge and screamed	Creator reading the story text the local model wrote.
+555	21:07	His skin was translucent, sliding off his cheekbones like melted wax.	Continue:add	Proof:demo	-	amused	surprised	2	sliding off his cheekbones like melted wax	Creator reading the story text the local model wrote.
+556	21:14	He wasn't the hero of the story.	Reverse:reveal	Proof:demo	-	amused	surprised	2	He wasn't the hero of the story	Creator reading the story text the local model wrote.
+557	21:14	He wasn't the He was a the glitch in the system, a dead man walking in a loop of his own making.	Escalate:sharper claim	Proof:demo	-	amused	surprised	2	the glitch in the system	Creator reading the story text the local model wrote.
+558	21:21	And the zombie in the corner was the only thing left that was actually alive.	Reverse:twist	Proof:demo	-	amused	surprised	3	the only thing left that was actually alive	Creator reading the twist ending the local model wrote.
+559	21:26	Dang, Jemma.	Judge:praise	Aside:demo reaction	named person or brand	awed	impressed	2	Dang, Jemma	-
+560	21:26	Look at that.	Continue:add	Aside:demo reaction	-	excited	impressed	1	Look at that	-
+561	21:26	That was scary.	Judge:verdict	Aside:demo reaction	-	awed	impressed	2	That was scary	-
+562	21:26	That was pretty good.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	That was pretty good	-
+563	21:31	Boom.	Continue:add	Aside:demo reaction	-	excited	impressed	1	Boom	-
+564	21:31	Look away, I.	Continue:add	Aside:demo reaction	-	amused	amused	1	Look away, I	Caption looks garbled.
+565	21:31	It worked.	Answer:delivers a promise	Aside:demo reaction	-	excited	impressed	2	It worked	Closes the loop opened at line 459 (can local AI do this).
+566	21:31	Okay, time to lock down this VPS in the cloud.	Pivot:new topic	Setup:context	-	confident	informed	2	time to lock down this VPS	-
+567	21:35	It's going to be quick.	Continue:add	Re-hook:outcome promise	-	confident	relieved	1	It's going to be quick	-
+568	21:35	Just a few things we're going to do.	Continue:add	Setup:context	-	matter-of-fact	informed	1	Just a few things	-
+569	21:35	Knock out very fast.	Continue:add	Setup:context	rule of three or repetition	confident	motivated	1	Knock out very fast	-
+570	21:35	Ready, set.	Continue:add	Aside:self-talk or meta	pattern break	excited	motivated	2	Ready, set	-
+571	21:39	Let's go.	Continue:add	Aside:self-talk or meta	short punch line after a long one	excited	motivated	2	Let's go	-
+572	21:39	The first thing is an obvious win.	Continue:add	Claim:assertion	list counter	confident	informed	1	The first thing is an obvious win	-
+573	21:39	Right now your VPS in the cloud will allow anyone to try and connect to it over port 22 and also try the root password so they could try and boot uh brute force it.	Continue:explain	Problem:status quo	direct you	confident	anxious or FOMO	2	allow anyone to try and connect	-
+574	21:51	So what we'll do is actually remove password authentication and only use SSH authentication.	Continue:explain	Teach:step	-	calm teacher	informed	1	remove password authentication	-
+575	21:55	Let's work on that first.	Continue:add	Teach:step	participation	calm teacher	informed	1	Let's work on that first	-
+576	21:55	Now actually that's pretty easy.	Continue:add	Claim:assertion	-	calm teacher	relieved	1	that's pretty easy	-
+577	21:55	In a previous step we'd already set up an SSH key.	Callback:returns to an earlier point	Setup:context	-	calm teacher	informed	1	In a previous step	-
+578	22:00	So if I cat the one I have in my .ssh folder, this is my key and that's the one we're going to throw up there.	Continue:add	Teach:step	-	calm teacher	informed	1	this is my key	-
+579	22:05	Mac makes it pretty easy.	Continue:add	Claim:assertion	named person or brand	matter-of-fact	informed	1	Mac makes it pretty easy	-
+580	22:05	Windows makes it dumb.	Judge:criticize	Contrast:them vs us	named person or brand; short punch line after a long one	amused	amused	2	Windows makes it dumb	-
+581	22:05	There is one command on Mac we can use and I'll have a Windows one below.	Continue:add	CTA:link	named person or brand	calm teacher	informed	1	I'll have a Windows one below	Also a Teach:tip (the Mac command); the pointer to the description comes last.
+582	22:11	The command is ssh copy id and we'll specify our login for that server, which I forgot what it was.	Continue:add	Teach:step	-	calm teacher	informed	1	The command is ssh copy id	-
+583	22:17	Oh here it is, right here.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Oh here it is	-
+584	22:17	And we'll need to put our password one more time and boom, the keys are now copied.	Continue:add	Proof:demo	-	confident	informed	1	boom, the keys are now copied	-
+585	22:26	So, in theory, I should be able to do SSH root at that server.	Continue:add	Claim:prediction	open loop	calm teacher	curious	1	in theory, I should be able to	-
+586	22:32	It should not ask me for a password.	Continue:explain	Claim:prediction	-	matter-of-fact	curious	1	It should not ask me for a password	-
+587	22:32	We're in.	Answer:delivers a promise	Proof:demo	short punch line after a long one	confident	relieved	2	We're in	-
+588	22:32	It's authenticating us with our SSH key.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	authenticating us with our SSH key	-
+589	22:36	But that doesn't fix the password issue.	Disagree:correct	Problem:obstacle	-	confident	curious	2	But that doesn't fix the password issue	-
+590	22:36	You can still try and use a password.	Continue:explain	Problem:obstacle	direct you	matter-of-fact	informed	1	You can still try and use a password	-
+591	22:36	Let's change that.	Continue:add	Teach:step	participation	confident	motivated	1	Let's change that	-
+592	22:40	We're actually going to create a lockdown file.	Continue:add	Teach:step	-	calm teacher	informed	1	create a lockdown file	-
+593	22:40	Nano and create this file right here.	Continue:add	Teach:step	-	calm teacher	informed	1	Nano and create this file	-
+594	22:44	We're going to paste these things, these three lines.	Continue:add	Teach:step	specific number	calm teacher	informed	1	these three lines	-
+595	22:44	Password off, no.	Continue:add	Teach:step	-	calm teacher	informed	1	Password off, no	-
+596	22:49	Interactive authentication, no.	Continue:add	Teach:step	-	calm teacher	informed	1	Interactive authentication, no	-
+597	22:49	Permit root login, prohibit password.	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	Permit root login, prohibit password	-
+598	22:49	So root can only log in with an SSH key.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	root can only log in with	-
+599	22:54	Control X, Y, enter to save.	Continue:add	Teach:step	-	calm teacher	informed	1	Control X, Y, enter to save	-
+600	22:54	Then let's make this sucker active by reloading SSH.	Continue:add	Teach:step	-	calm teacher	informed	1	reloading SSH	-
+601	22:59	Done.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	Done	-
+602	22:59	And I'll try to log in real quick from this Windows PC I'm on right now cuz this is right here on my Mac.	Continue:add	Proof:demo	named person or brand	matter-of-fact	curious	1	log in real quick from this Windows PC	-
+603	23:04	Nope, denied.	Answer:delivers a promise	Proof:demo	short punch line after a long one	confident	relieved	2	Nope, denied	-
+604	23:04	Now let's do some firewall rules real quick with the built-in UFW in Ubuntu.	Pivot:new topic	Teach:step	named person or brand	calm teacher	informed	1	firewall rules real quick with the built-in UFW	-
+605	23:09	First we'll do some rate limiting so people can't just hit port 22 over and over and over when trying to log into your stuff.	Continue:explain	Teach:step	list counter; rule of three or repetition	calm teacher	informed	1	over and over and over	-
+606	23:15	UFW limit port 22 and that's going to be TCP.	Continue:add	Teach:step	-	calm teacher	informed	1	UFW limit port 22	-
+607	23:15	Boom.	Continue:add	Aside:demo reaction	-	confident	informed	1	Boom	-
+608	23:19	And then we'll tell it what ports are allowed to come in.	Continue:add	Teach:step	-	calm teacher	informed	1	what ports are allowed to come in	-
+609	23:19	So UFW allow and we'll do a comma separated list.	Continue:add	Teach:step	-	calm teacher	informed	1	a comma separated list	-
+610	23:25	Support 80, 443, 222 and that's all TCP.	Continue:explain	Teach:step	specific number	calm teacher	informed	1	80, 443, 222	-
+611	23:29	Now we'll enable UFW.	Continue:add	Teach:step	-	calm teacher	informed	1	we'll enable UFW	-
+612	23:29	Yes, we will do it.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Yes, we will do it	-
+613	23:29	Let's type in UFW status and we can see all of our rules right here.	Continue:add	Teach:step	participation	calm teacher	informed	1	we can see all of our rules	-
+614	23:35	Next thing we want to do is actually not server hardening at all.	Pivot:new topic	Setup:context	list counter	matter-of-fact	curious	1	actually not server hardening at all	-
+615	23:35	We want to add some 2FA to your Git T account.	Continue:explain	Teach:step	direct you; named person or brand	calm teacher	informed	1	add some 2FA to your Git T account	-
+616	23:41	I don't know why I just snapped and pointed at you.	Pivot:digression	Aside:self-talk or meta	direct you	amused	amused	1	snapped and pointed at you	-
+617	23:41	I just felt like it was necessary.	Continue:add	Aside:joke	-	amused	amused	1	I just felt like it was necessary	-
+618	23:41	So let's Git over to Git T.	Pivot:back to main topic	Teach:step	participation	amused	amused	1	let's Git over to Git T	Pun on Git.
+619a	23:47	Sorry, my my Texan's coming out with this one, man.	Pivot:digression	Aside:self-talk or meta	-	amused	amused	1	my Texan's coming out	Split: two sentences in one caption; [gasps] marker dropped.
+619b	23:47	We're going to go up to your profile, boop, and we're going to go to settings.	Pivot:back to main topic	Teach:step	direct you	calm teacher	informed	1	go up to your profile	-
+620	23:54	On the left we'll go to the security tab and we'll enroll in two-factor authentication right there.	Continue:add	Teach:step	-	calm teacher	informed	1	enroll in two-factor authentication	-
+621	23:59	Let's do it.	Continue:add	Teach:step	participation	confident	motivated	1	Let's do it	-
+622	23:59	And this is basic.	Continue:add	Claim:assertion	-	calm teacher	relieved	1	this is basic	-
+623	23:59	Use your favorite app, scan that sucker, and put your code in.	Continue:add	Teach:step	rule of three or repetition; direct you	calm teacher	informed	1	scan that sucker, and put your code in	-
+624	24:03	Verify.	Continue:add	Teach:step	-	calm teacher	informed	1	Verify	-
+625	24:03	Done.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	Done	-
+626	24:03	And make sure you store your single use recovery key somewhere safe just in case you lose that app or your phone or something.	Continue:add	Teach:warning	direct you	calm teacher	informed	2	store your single use recovery key somewhere safe	-
+627	24:10	Let's actually prove it works.	Continue:add	Proof:demo	open loop; participation	confident	curious	1	prove it works	-
+628	24:10	I'm going to sign out.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I'm going to sign out	-
+629	24:10	Sign in and what's my passcode?	Continue:add	Proof:demo	-	amused	informed	1	what's my passcode	-
+630	24:15	Looks like we can also add a pass key, which is pretty sick.	Continue:add	Solution:feature	-	excited	impressed	1	add a pass key, which is pretty sick	-
+631	24:15	A two-factor's a good start.	Judge:verdict	Claim:assertion	-	calm teacher	validated	1	a good start	-
+632	24:19	And we're in.	Answer:delivers a promise	Proof:demo	-	confident	informed	1	And we're in	-
+633	24:19	All right, let's land this plane.	Pivot:zoom out	Aside:self-talk or meta	-	amused	informed	1	let's land this plane	-
+634	24:19	We got to land this video.	Continue:explain	Aside:self-talk or meta	rule of three or repetition	amused	informed	1	land this video	-
+635	24:19	What do you think?	Pivot:to CTA	CTA:soft CTA	direct you	curious	motivated	2	What do you think	-
+636	24:23	Git T, you going to do it?	Continue:add	CTA:soft CTA	direct you; named person or brand	curious	motivated	2	you going to do it	-
+637	24:23	I know there's other self-hosting options.	Agree:concede	Viewer voice:voices an objection	-	humble	validated	1	there's other self-hosting options	-
+638	24:27	I went with this one because I've been using it for a long time and I trust it.	Continue:explain	Setup:credential	-	sincere	informed	1	using it for a long time	-
+639	24:27	I like it, and I wanted to give you something that I trust and I like.	Continue:add	Connect:care or values	rule of three or repetition; direct you	sincere	validated	2	something that I trust and I like	-
+640	24:32	I would love to hear in the comments as you get this sucker set up, how it's going for you, how much freedom you got now, how free you feel.	Pivot:to CTA	CTA:comment	direct you; rule of three or repetition	sincere	motivated	2	love to hear in the comments	-
+641	24:40	Let me know.	Continue:add	CTA:comment	-	sincere	motivated	1	Let me know	-
+642	24:40	That's all I got.	Continue:add	Connect:sign-off	-	matter-of-fact	informed	1	That's all I got	-
+643	24:40	I'll catch you guys next time.	Continue:add	Connect:sign-off	signature phrase or ritual	sincere	informed	1	I'll catch you guys next time	-
+644	24:40	Hey, you made it to the end of the video.	Pivot:new topic	Connect:greeting or series intro	direct you; signature phrase or ritual	sincere	validated	2	you made it to the end	-
+645	24:45	At the end of my videos, I like to pray for you, my audience.	Continue:explain	Connect:care or values	signature phrase or ritual	sincere	moved	2	I like to pray for you	-
+646	24:45	1 2 3 pray.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	1 2 3 pray	-
+647	24:49	God, I thank you for the person on the other side of this screen, of this camera.	Continue:add	Connect:gratitude	-	sincere	moved	2	the person on the other side	-
+648	24:53	I thank you for who they are.	Continue:add	Connect:gratitude	rule of three or repetition	sincere	moved	2	I thank you for who they are	-
+649	24:53	God, remind them that they are fearfully and wonderfully made, that they are valuable, that they are loved, that they're amazing, that they're gifted and talented, God.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	3	fearfully and wonderfully made	-
+650	25:02	Remind them that their value doesn't come from their job, doesn't come from what they do.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	value doesn't come from their job	-
+651	25:11	It comes from who they are in you.	Disagree:correct	Contrast:reframe	-	sincere	moved	3	It comes from who they are in you	-
+652	25:15	God, you made them.	Continue:explain	Connect:care or values	short punch line after a long one	sincere	moved	2	God, you made them	-
+653	25:15	And that's why they're valuable, because they are loved and treasured.	Continue:explain	Connect:care or values	-	sincere	moved	2	because they are loved and treasured	-
+654	25:23	Bless them today and bless their lives and their families.	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	bless their lives and their families	-
+655	25:23	Let them step forward with strength and confidence in this crazy AI world.	Continue:add	Connect:care or values	-	sincere	hopeful	2	step forward with strength and confidence	-
+656	25:32	And give them relentless optimism, God.	Continue:add	Connect:care or values	-	sincere	hopeful	2	relentless optimism	-
+657	25:32	I ask this in your name, Jesus.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	I ask this in your name, Jesus	-
+658	25:37	Amen.	Continue:add	Connect:care or values	signature phrase or ritual	sincere	moved	1	Amen	-
+659	25:37	Thank you for letting me do that.	Continue:add	Connect:gratitude	-	sincere	validated	1	Thank you for letting me do that	-
+660	25:37	I'll catch you guys next time.	Callback:repeats a phrase	Connect:sign-off	rule of three or repetition; signature phrase or ritual	sincere	informed	1	I'll catch you guys next time	-

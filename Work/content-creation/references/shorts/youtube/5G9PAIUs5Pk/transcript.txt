@@ -1,0 +1,9 @@
+[  0.00-  5.78] Everyone's using Claude code like it's a magic wand. They say make me a meditation app and wonder why
+[  5.78- 11.26] the output still feels like slop. Here's what you need to do instead. First, use the ask user
+[ 11.26- 16.72] question tool by copy pasting this prompt. This will force Claude to interrogate you about every
+[ 16.72- 22.36] single technical detail, trade-off and edge case before writing a single piece of code. Now that
+[ 22.36- 28.12] Claude knows what you want, don't simply say build me an app. Instead, break it into feature A, B,
+[ 28.12- 34.44] and c build and test each feature independently before moving on to the next finally watch your
+[ 34.44- 41.10] context window even if the model allows 200 000 tokens ai starts for getting your instructions at
+[ 41.10- 47.10] around 50 so whenever you hit the 40 to 50 mark start a new session and continue building feature
+[ 47.10- 49.88] by feature until you have a final product.

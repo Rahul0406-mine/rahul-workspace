@@ -1,0 +1,251 @@
+1	00:00	You need to learn Git right now.	Start:-	Hook:bold claim	direct you; named person or brand	urgent	called out	3	You need to learn Git right now	-
+2	00:00	It's that game save feature you need for all the code you're putting out there with AI.	Continue:explain	Setup:definition	direct you	confident	curious	2	that game save feature	-
+3	00:05	You know, so you can actually keep track of what you're doing, all the features you're adding.	Continue:explain	Stakes:gain	direct you	confident	hopeful	2	actually keep track of what you're doing	-
+4	00:05	And so you can go back in time and fix the stuff you're inevitably going to break, or your AI is.	Continue:add	Stakes:gain	direct you	amused	called out	2	stuff you're inevitably going to break	-
+5	00:12	But it's not just for code.	Pivot:zoom out	Hook:curiosity gap	open loop	confident	curious	2	it's not just for code	-
+6	00:12	I use Git to track everything.	Continue:add	Claim:assertion	superlative	confident	surprised	2	track everything	-
+7	00:12	From my harness to my health, I track it all.	Escalate:sharper claim	Hook:bold claim	rule of three or repetition	confident	surprised	2	From my harness to my health	-
+8	00:17	So get your coffee ready.	Pivot:new topic	Connect:greeting or series intro	signature phrase or ritual	excited	amused	2	get your coffee ready	-
+9	00:17	It's time for you to get good.	Continue:add	Connect:greeting or series intro	direct you; signature phrase or ritual	excited	motivated	2	time for you to get good	-
+10	00:17	And by the end of this video, you'll know Git better than your AI agent so it can't pull anything over on you.	Continue:add	Hook:outcome promise	direct you	confident	motivated	3	by the end of this video	-
+11	00:23	Let's go.	Continue:add	Connect:greeting or series intro	signature phrase or ritual	excited	motivated	1	Let's go	-
+12	00:23	Now first, I got to correct you on something.	Pivot:new topic	Hook:curiosity gap	direct you; open loop	confident	called out	2	I got to correct you	-
+13	00:27	Git is not GitHub.	Disagree:myth-bust	Contrast:myth vs truth	named person or brand	confident	surprised	3	Git is not GitHub	-
+14	00:27	Git is its own thing.	Continue:explain	Claim:assertion	-	confident	informed	1	Git is its own thing	-
+15	00:27	Get this in your head.	Continue:add	Aside:joke	direct you	amused	amused	1	Get this in your head	Pun on Git / get.
+16	00:33	And yes, there will be more puns like that.	Continue:explain	Aside:self-talk or meta	tease of what's coming	amused	amused	1	there will be more puns	-
+17	00:33	Buckle up.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Buckle up	-
+18	00:33	Git, however, is the open source technology that powers GitHub.	Pivot:back to main topic	Setup:definition	named person or brand	matter-of-fact	informed	1	open source technology that powers GitHub	-
+19	00:39	They work hand in hand.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	work hand in hand	-
+20	00:39	And what that means we'll cover later in this video.	Continue:add	Hook:curiosity gap	tease of what's coming; open loop	confident	curious	2	we'll cover later in this video	-
+21	00:39	Around right here.	Continue:explain	Hook:curiosity gap	tease of what's coming	amused	curious	1	Around right here	Points at a spot on the video timeline.
+22	00:44	Now as far as the Git origin story, Linus Torvalds made it.	Pivot:new topic	Setup:context	named person or brand	matter-of-fact	informed	1	Linus Torvalds made it	-
+23	00:47	Yeah, that Linux guy.	Continue:explain	Aside:joke	named person or brand	amused	amused	1	that Linux guy	-
+24	00:47	He essentially made it as the game save feature for code.	Callback:repeats a phrase	Setup:definition	rule of three or repetition	matter-of-fact	informed	1	game save feature for code	Repeats the line 2 phrase.
+25	00:51	It makes you think of Resident Evil.	Continue:example-of	Proof:analogy	named person or brand	excited	curious	1	Resident Evil	-
+26	00:51	I'm playing the newest one, Requiem, which is amazing.	Pivot:digression	Aside:tangent	named person or brand	excited	amused	1	Requiem, which is amazing	-
+27	00:51	And right before I go into a really scary area, I save my game on that typewriter.	Pivot:back to main topic	Proof:analogy	-	matter-of-fact	informed	1	save my game on that typewriter	-
+28	00:59	That's what Git is.	Continue:explain	Payoff:conclusion	short punch line after a long one	confident	informed	2	That's what Git is	-
+29	00:59	And that's what we're about to do with all that code your AI agent writes.	Continue:add	Hook:outcome promise	direct you	confident	motivated	2	that's what we're about to do	-
+30	00:59	And also your life.	Escalate:sharper claim	Hook:bold claim	short punch line after a long one	amused	surprised	2	And also your life	-
+31	01:03	Now this is not going to be one of those passive videos.	Pivot:new topic	Contrast:reframe	-	confident	curious	2	not going to be one of those passive	-
+32	01:03	You're going to be doing this.	Continue:explain	Contrast:reframe	direct you; participation	confident	motivated	2	You're going to be doing this	-
+33	01:03	That's why I said get that coffee ready.	Callback:repeats a phrase	Aside:self-talk or meta	signature phrase or ritual	amused	amused	1	get that coffee ready	Calls back to line 8.
+34	01:08	It's required.	Continue:add	Aside:joke	short punch line after a long one	amused	amused	1	It's required	-
+35	01:08	Everything in IT requires coffee.	Escalate:sharper claim	Aside:joke	superlative	amused	amused	1	Everything in IT requires coffee	-
+36	01:08	I didn't know I had this mug.	Pivot:digression	Aside:tangent	-	amused	amused	1	I didn't know I had this mug	-
+37	01:12	I'm going to walk you through everything and it's actually really fun.	Pivot:back to main topic	Re-hook:outcome promise	direct you	excited	hopeful	2	it's actually really fun	-
+38	01:12	Hey real quick, time for a coffee break.	Pivot:to offer or sponsor	Solution:sponsor read	signature phrase or ritual; pattern break	excited	informed	1	time for a coffee break	-
+39	01:16	This coffee break is sponsored by Codecademy.	Continue:explain	Solution:sponsor read	named person or brand	matter-of-fact	informed	1	sponsored by Codecademy	Caption says Codecademy, but the sponsor named from line 58 on is Code Rabbit (likely caption error).
+40	01:16	And I love it because it matches this video perfectly cuz you're about to learn about something called PRs or a pull request.	Continue:add	Setup:definition	tease of what's coming; direct you	excited	curious	1	something called PRs or a pull request	Line opens with praise of the sponsor; tagged the PR definition that ends it.
+41	01:23	Essentially when you or AI writes a bunch of code, it's that moment where you're like add the code to the main thing, to the app.	Continue:explain	Setup:definition	-	matter-of-fact	informed	1	add the code to the main thing	-
+42	01:30	Now the problem we have now is that nine times out of 10 AI is writing those PRs and all that code.	Pivot:zoom in	Problem:status quo	specific number	matter-of-fact	called out	2	nine times out of 10 AI is writing	-
+43	01:35	And in a production environment, when you click merge, that's a big deal.	Escalate:raise stakes	Stakes:fear	direct you	urgent	anxious or FOMO	2	that's a big deal	-
+44	01:35	That's on you.	Escalate:sharper claim	Stakes:fear	short punch line after a long one; direct you	urgent	anxious or FOMO	2	That's on you	-
+45	01:40	Like my app right here, GutenType.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	my app right here, GutenType	-
+46	01:40	By the way, this is a real app I'm building.	Pivot:digression	Aside:tangent	-	excited	curious	1	a real app I'm building	-
+47	01:40	It's not out yet,	Continue:add	Aside:tangent	-	matter-of-fact	informed	1	It's not out yet	-
+48	01:40	but it's very cool.	Judge:praise	Aside:tangent	-	excited	curious	1	it's very cool	-
+49	01:44	I've got a massive PR with a bunch of code I'm going to add to it the AI wrote for me.	Pivot:back to main topic	Problem:obstacle	-	matter-of-fact	informed	1	massive PR with a bunch of code	-
+50	01:48	43 files, 4,000 lines of code.	Escalate:bigger number	Proof:number	specific number	matter-of-fact	surprised	2	43 files, 4,000 lines of code	-
+51	01:48	I'm not going to read that,	Continue:add	Problem:pain	short punch line after a long one	matter-of-fact	validated	2	I'm not going to read that	-
+52	01:48	but I know it's going to make a big impact on my app.	Escalate:raise stakes	Stakes:fear	-	sincere	anxious or FOMO	2	going to make a big impact	-
+53	01:54	That's where Codecademy comes in.	Answer:closes a question	Solution:reveal	named person or brand	confident	hopeful	2	That's where Codecademy comes in	Caption says Codecademy; sponsor is Code Rabbit (likely caption error).
+54	01:54	I pointed Codecademy at it and I said, hey, you do it.	Continue:explain	Proof:personal story	-	amused	informed	1	hey, you do it	-
+55	01:57	And he started eating his carrot and going to town.	Continue:add	Aside:joke	-	amused	amused	1	eating his carrot and going to town	-
+56	01:57	It read every single stinking file and it told me that it would normally take a human two hours to review this.	Escalate:sharper claim	Proof:number	specific number; superlative	excited	impressed	2	normally take a human two hours	-
+57	02:05	Check this out.	Continue:add	Proof:demo	direct you	excited	curious	1	Check this out	-
+58	02:05	Notice Code Rabbit broke right inside my GitHub and I can click on, hey, explain the change.	Continue:explain	Solution:feature	named person or brand	excited	informed	1	hey, explain the change	-
+59	02:11	First it gives me a really great overview like, hey, what this change is, what are all the features it's messing with, what needs my attention before I read a single line of code.	Continue:explain	Solution:feature	rule of three or repetition	matter-of-fact	informed	1	before I read a single line of code	-
+60	02:18	Found some security issues.	Continue:add	Proof:demo	-	matter-of-fact	impressed	2	Found some security issues	-
+61	02:18	Then if I click on layers, check this out.	Continue:add	Proof:demo	direct you	excited	curious	1	check this out	-
+62	02:18	GitHub's going to hand you 43 files in alphabetical order.	Continue:explain	Contrast:old way vs new way	named person or brand; specific number	matter-of-fact	informed	1	43 files in alphabetical order	-
+63	02:24	Change stack puts them in order so you can actually see them.	Continue:add	Contrast:old way vs new way	-	matter-of-fact	informed	1	puts them in order	-
+64	02:24	So like sign in validation and confirmation.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	sign in validation and confirmation	-
+65	02:29	Let's see what that is.	Continue:add	Proof:demo	-	curious	curious	1	Let's see what that is	-
+66	02:29	I found a denial of service vulnerability here.	Answer:closes a question	Proof:demo	-	matter-of-fact	impressed	2	denial of service vulnerability	Reads the tool's output aloud ("I found" is the tool speaking).
+67	02:32	It even gives you a prompt for your AI agents.	Escalate:sharper claim	Solution:feature	direct you	excited	impressed	2	It even gives you a prompt	-
+68	02:32	That's so cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	That's so cool	-
+69	02:32	And a proposed direction.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	a proposed direction	Continues line 67 after the praise line.
+70	02:36	This is actually pretty sick.	Judge:praise	Aside:demo reaction	-	excited	impressed	2	pretty sick	-
+71	02:36	Let's try security blast radius.	Continue:add	Proof:demo	-	excited	curious	1	security blast radius	-
+72	02:36	Look at this.	Continue:add	Proof:demo	-	excited	curious	1	Look at this	-
+73	02:40	You get a bird's eye view of what your code's going to impact.	Continue:explain	Solution:benefit	direct you	matter-of-fact	informed	1	a bird's eye view	-
+74	02:40	I can click any function to see what it does.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	click any function	-
+75	02:44	So like this check sign in rate that has that stuff going on.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	check sign in rate	-
+76	02:44	You can also talk it out with Code Rabbit with agentic chat.	Continue:add	Solution:feature	named person or brand	matter-of-fact	informed	1	talk it out with Code Rabbit	-
+77	02:51	AI can write your code.	Pivot:zoom out	Claim:assertion	-	confident	informed	1	AI can write your code	-
+78	02:51	It probably should be writing your code at this point,	Escalate:sharper claim	Claim:assertion	direct you	confident	validated	1	probably should be writing your code	-
+79	02:51	but you have to trust it.	Reverse:twist	Problem:obstacle	direct you	sincere	called out	2	you have to trust it	-
+80	02:55	Do you trust it?	Continue:add	Setup:rhetorical question	direct you; unanswered question	sincere	doubtful	2	Do you trust it?	-
+81	02:55	Code Rabbit can help.	Answer:answers own question	Solution:reveal	named person or brand	confident	hopeful	2	Code Rabbit can help	-
+82	02:55	Check out the link below.	Pivot:to CTA	CTA:link	-	matter-of-fact	informed	1	Check out the link below	-
+83	02:55	Start a 14 day free trial, no credit card.	Continue:add	Solution:price or free or access	specific number	matter-of-fact	wanting	2	14 day free trial, no credit card	-
+84	03:00	It's a two click setup.	Continue:add	Solution:benefit	specific number	matter-of-fact	wanting	1	two click setup	-
+85	03:00	Now we're not wasting any time.	Pivot:back to main topic	Aside:self-talk or meta	pattern break	excited	motivated	1	we're not wasting any time	-
+86	03:00	It's time to get init.	Continue:add	Aside:joke	-	amused	amused	1	time to get init	Pun on get it / git init.
+87	03:00	Now, first of all, you can install git anywhere.	Pivot:zoom in	Setup:context	-	calm teacher	informed	1	install git anywhere	-
+88	03:06	In fact, on most systems it comes pre-installed.	Continue:add	Setup:context	-	calm teacher	informed	1	comes pre-installed	-
+89	03:06	Let's see if you have it.	Continue:add	Teach:step	direct you; participation	calm teacher	informed	1	Let's see if you have it	-
+90	03:06	Here on my Mac I'll type in git dash dash version.	Continue:explain	Teach:step	-	calm teacher	informed	1	git dash dash version	-
+91	03:11	I'm good.	Continue:add	Aside:demo reaction	short punch line after a long one	matter-of-fact	informed	1	I'm good	-
+92	03:11	If you see something like this, you're solid.	Continue:add	Teach:tip	direct you	calm teacher	relieved	1	you're solid	-
+93	03:11	If not, use these applicable commands and you'll be good to go.	Continue:add	Teach:step	direct you	calm teacher	informed	1	use these applicable commands	-
+94	03:16	The first thing we'll do is create a project that we're actually going to track.	Pivot:new topic	Teach:step	participation	calm teacher	informed	1	create a project	-
+95	03:16	So right here in our terminal, type in mkdir for make directory and we'll call this git good, just like that.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	mkdir for make directory	-
+96	03:25	And we'll jump in there. cd git good.	Continue:add	Teach:step	-	calm teacher	informed	1	cd git good	-
+97	03:25	And we'll create two files real quick. nano index.html.	Continue:add	Teach:step	specific number	calm teacher	informed	1	create two files	-
+98	03:29	This will be a basic website we're going to kind of track.	Continue:explain	Setup:context	-	calm teacher	informed	1	a basic website	-
+99	03:33	Hit enter to say, hey, it's a website.	Continue:add	Teach:step	-	calm teacher	informed	1	hey, it's a website	-
+100	03:33	Control X, Y, enter to save.	Continue:add	Teach:step	-	calm teacher	informed	1	Control X, Y, enter to save	-
+101	03:38	And then one more. nano zombie story dot md.	Continue:add	Teach:step	-	calm teacher	informed	1	nano zombie story dot md	-
+102	03:42	Hey, it's a zombie story.	Continue:add	Teach:step	-	calm teacher	amused	1	it's a zombie story	-
+103	03:42	Control X, Y, enter to save.	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	Control X, Y, enter to save	Word-for-word repeat of line 100.
+104	03:42	Not super important what you add here,	Continue:add	Viewer voice:permission	-	calm teacher	relieved	1	Not super important what you add	-
+105	03:42	but if you want to do the same, follow along, that's fine.	Continue:add	Viewer voice:permission	participation	calm teacher	relieved	1	follow along, that's fine	-
+106	03:49	If you type in ls, we can see our two files there.	Continue:add	Teach:step	direct you	calm teacher	informed	1	type in ls	-
+107	03:49	Perfect.	Judge:praise	Aside:demo reaction	short punch line after a long one	matter-of-fact	informed	1	Perfect	-
+108	03:49	And before we get this ready, we're going to change three global configuration settings for git.	Pivot:new topic	Teach:step	specific number; tease of what's coming	calm teacher	informed	1	three global configuration settings	-
+109	03:57	Very easy, very quick.	Continue:add	Viewer voice:empathy	rule of three or repetition	calm teacher	relieved	1	Very easy, very quick	-
+110	03:57	Ready?	Continue:add	Aside:self-talk or meta	participation	excited	motivated	1	Ready?	-
+111	03:57	First we'll set our username with git config dash dash global user dot name and then in parentheses your name.	Continue:add	Teach:step	list counter	calm teacher	informed	1	First we'll set our username	-
+112	04:05	Network.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	Network	Caption fragment: he types his own name.
+113	04:05	Hit enter and done.	Continue:add	Teach:step	-	calm teacher	informed	1	Hit enter and done	-
+114	04:05	Next one will be user. email.	Continue:add	Teach:step	list counter	calm teacher	informed	1	Next one will be user. email	-
+115	04:09	Put your email in and this one's a little weird.	Continue:add	Teach:warning	-	calm teacher	informed	1	this one's a little weird	Line also gives a step (put your email in); tagged the warning that ends it.
+116	04:09	Git config dash dash global init.defaultBranch main.	Continue:explain	Teach:step	-	calm teacher	informed	1	init.defaultBranch main	-
+117	04:16	I'll have all these commands below so you can copy and paste.	Continue:add	CTA:link	direct you	matter-of-fact	relieved	1	all these commands below	-
+118	04:16	And what these two right here are doing is telling git who you are so that when you're making changes to your code and you're about to do all the crazy stuff we're about to do, it knows that it's you.	Continue:explain	Setup:context	direct you	calm teacher	informed	1	telling git who you are	-
+119	04:24	It's like signing your name.	Continue:explain	Proof:analogy	short punch line after a long one	calm teacher	informed	1	like signing your name	-
+120	04:24	Now it's time.	Pivot:new topic	Re-hook:best part coming	pattern break	excited	curious	2	Now it's time	-
+121	04:29	We're going to turn this folder we're in, this git good folder into a git repo or git repository.	Continue:explain	Teach:step	-	calm teacher	informed	1	into a git repo	-
+122	04:35	To do that it's going to be one command.	Continue:add	Teach:step	specific number	calm teacher	informed	1	one command	-
+123	04:35	Git init and go.	Continue:add	Teach:step	-	excited	informed	1	Git init and go	-
+124	04:40	Kind of anti-climactic, right?	Judge:verdict	Aside:self-talk or meta	-	amused	amused	1	Kind of anti-climactic, right?	-
+125	04:40	It has officially initialized an empty git repository.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	initialized an empty git repository	-
+126	04:45	Wait, what?	Doubt:disbelief	Viewer voice:voices an objection	-	amused	confused	2	Wait, what?	-
+127	04:45	It's empty?	Continue:add	Viewer voice:voices an objection	-	amused	confused	2	It's empty?	-
+128	04:45	Yeah.	Answer:answers own question	Aside:self-talk or meta	short punch line after a long one	amused	amused	1	Yeah	-
+129	04:45	I'll show you why here in a second.	Continue:add	Re-hook:tease ahead	tease of what's coming; open loop	confident	curious	2	I'll show you why here in a second	-
+130	04:45	But if we type in ls -la so we can see hidden files inside this directory, you can see right here we have a new hidden folder .git.	Continue:add	Teach:step	-	calm teacher	informed	1	new hidden folder .git	-
+131	04:53	We'll get in there in a second.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	We'll get in there in a second	-
+132	04:58	But all the stuff we're doing is going to be inside there.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	all the stuff we're doing	-
+133	04:58	Now let's get our bearings.	Pivot:new topic	Teach:step	participation	calm teacher	informed	1	let's get our bearings	-
+134	04:58	Type in this command.	Continue:add	Teach:step	direct you	calm teacher	informed	1	Type in this command	-
+135	05:03	Git status.	Continue:add	Teach:step	-	calm teacher	informed	1	Git status	-
+136	05:03	Couple of things here to know.	Continue:add	Setup:context	-	calm teacher	informed	1	Couple of things here to know	-
+137	05:03	First we're on branch main.	Continue:add	Setup:context	list counter	calm teacher	informed	1	First we're on branch main	-
+138	05:08	That'll be important here in a moment.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	important here in a moment	-
+139	05:08	There are no commits yet and those two files we made, they are untracked, meaning they're not quite part of git yet.	Continue:add	Setup:definition	-	calm teacher	informed	1	they are untracked	-
+140	05:15	They only live here in our local folder.	Continue:explain	Setup:definition	-	calm teacher	informed	1	only live here in our local folder	-
+141	05:15	So let's start tracking them right now.	Continue:add	Teach:step	participation	calm teacher	informed	1	start tracking them right now	-
+142	05:19	To start tracking these bad boys we'll use the git add command.	Continue:explain	Teach:step	-	amused	informed	1	these bad boys	-
+143	05:19	Git add.	Continue:add	Teach:step	-	calm teacher	informed	1	Git add	-
+144	05:23	Now we can add one file at a time like git add index.html.	Continue:explain	Teach:step	-	calm teacher	informed	1	add one file at a time	-
+145	05:23	Boom.	Continue:add	Aside:demo reaction	-	excited	informed	1	Boom	-
+146	05:28	Or we can add all the files in this directory with git add and then just a dot, a space and a dot.	Continue:add	Teach:step	-	calm teacher	informed	1	just a dot	-
+147	05:34	Now what this just did right here is it moved these two files into kind of like a git limbo because we didn't really add them to anything.	Continue:explain	Setup:definition	-	calm teacher	informed	1	kind of like a git limbo	-
+148	05:40	They're kind of in like this staging area.	Continue:explain	Setup:definition	-	calm teacher	informed	1	staging area	-
+149	05:40	We're getting ready to add them.	Continue:explain	Setup:definition	-	calm teacher	informed	1	getting ready to add them	-
+150	05:45	Like you've written a letter, you put in the envelope, you put the stamp on,	Continue:example-of	Proof:analogy	rule of three or repetition	calm teacher	informed	1	put the stamp on	-
+151	05:45	but we haven't quite put it in the mailbox yet.	Continue:explain	Proof:analogy	-	calm teacher	informed	1	haven't quite put it in the mailbox	-
+152	05:49	Let's put it in the mailbox.	Continue:add	Teach:step	participation	excited	motivated	1	Let's put it in the mailbox	-
+153	05:49	And real quick I do want to type in git status once more.	Continue:add	Teach:step	-	calm teacher	informed	1	type in git status once more	-
+154	05:53	Git status.	Continue:add	Teach:step	-	calm teacher	informed	1	Git status	-
+155	05:53	And notice, hey, it's green.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	hey, it's green	-
+156	05:53	Green makes me feel a bit better about things,	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Green makes me feel a bit better	-
+157	05:53	but it's like, hey, we have two new files and they're to be committed.	Continue:explain	Setup:context	-	calm teacher	informed	1	they're to be committed	-
+158	06:01	What does that mean?	Continue:add	Setup:rhetorical question	unanswered question	curious	curious	1	What does that mean?	-
+159	06:01	Let's try it.	Continue:add	Teach:step	participation	excited	curious	1	Let's try it	-
+160	06:01	And this is going to be your first commit.	Continue:add	Setup:context	direct you	excited	motivated	2	your first commit	-
+161	06:01	Big Type in git commit and we'll type in -m to leave a message of like what we're doing.	Continue:add	Teach:step	-	calm teacher	informed	1	type in git commit	Starts with a stray word "Big" (likely a cut-off "Big moment").
+162	06:10	This is my first commit.	Continue:example-of	Teach:step	-	calm teacher	informed	1	This is my first commit	-
+163	06:10	Put that message in between parentheses.	Continue:add	Teach:step	-	calm teacher	informed	1	in between parentheses	-
+164	06:10	We're going to hit enter and watch what happens.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	1	watch what happens	-
+165	06:14	And boom.	Answer:delivers a promise	Aside:demo reaction	-	excited	informed	1	And boom	-
+166	06:14	What just happened is our files went from staging to committed.	Continue:explain	Payoff:reveal	-	calm teacher	informed	1	went from staging to committed	-
+167	06:19	They're live.	Continue:add	Payoff:reveal	short punch line after a long one	excited	informed	1	They're live	-
+168	06:19	They're part of it.	Continue:add	Payoff:reveal	rule of three or repetition	excited	informed	1	They're part of it	-
+169	06:19	The letter's in the mailbox now.	Callback:returns to an earlier point	Proof:analogy	-	calm teacher	informed	1	The letter's in the mailbox now	Returns to the mailbox analogy (lines 150 to 152).
+170	06:19	Two files changed, two insertions, create mode.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Two files changed, two insertions	-
+171	06:25	Just a lot of terms here.	Judge:verdict	Viewer voice:empathy	-	empathetic	validated	1	Just a lot of terms here	-
+172	06:25	All that means is the files are now part of our repo.	Continue:explain	Setup:definition	-	calm teacher	relieved	1	All that means	-
+173	06:29	Now type in this command.	Pivot:new topic	Teach:step	direct you	calm teacher	informed	1	type in this command	-
+174	06:29	Git log.	Continue:add	Teach:step	-	calm teacher	informed	1	Git log	-
+175	06:29	This is a log of what we've done.	Continue:explain	Setup:definition	-	calm teacher	informed	1	a log of what we've done	-
+176	06:32	Got a nice view here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Got a nice view here	-
+177	06:32	Here's the author information, the stuff we just made, the date when this actually happened, the message.	Continue:explain	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	the author information	-
+178	06:38	Hey, it's my first commit.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	it's my first commit	-
+179	06:38	And then let's actually type in this command.	Continue:add	Teach:step	participation	calm teacher	informed	1	let's actually type in this command	-
+180	06:38	Git log and we'll do dash dash one line for a very simple nice view.	Continue:explain	Teach:step	-	calm teacher	informed	1	dash dash one line	-
+181	06:45	Now we're going to come back here in a moment,	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	come back here in a moment	-
+182	06:45	but first let's make some changes.	Pivot:new topic	Teach:step	participation	calm teacher	informed	1	let's make some changes	-
+183	06:45	Let's watch git in action.	Continue:add	Re-hook:tease ahead	participation	excited	curious	2	watch git in action	-
+184	06:49	And this is going to be your like light bulb moment like, oh, I see why this is cool.	Escalate:sharper claim	Re-hook:outcome promise	direct you; tease of what's coming	excited	hopeful	2	your like light bulb moment	-
+185	06:53	So we're going to make some changes to our stuff.	Continue:add	Teach:step	-	calm teacher	informed	1	make some changes to our stuff	-
+186	06:53	First our story, so nano zombie story.	Continue:example-of	Teach:step	list counter	calm teacher	informed	1	nano zombie story	-
+187	06:58	I'll just add in some details.	Continue:add	Teach:step	-	calm teacher	informed	1	add in some details	-
+188	06:58	It was a dark stormy night in Resident Evil land.	Continue:example-of	Proof:demo	named person or brand	amused	amused	1	dark stormy night in Resident Evil land	-
+189	07:04	Oh, and also we'll take one thing away.	Continue:add	Teach:step	-	calm teacher	informed	1	take one thing away	-
+190	07:04	We'll take this comma away.	Continue:explain	Teach:step	-	calm teacher	informed	1	take this comma away	-
+191	07:04	No more comma.	Continue:add	Aside:self-talk or meta	short punch line after a long one	amused	amused	1	No more comma	-
+192	07:08	Control X Y enter to save.	Continue:add	Teach:step	-	calm teacher	informed	1	Control X Y enter to save	-
+193	07:08	And we'll do the same thing with our website.	Continue:add	Teach:step	-	calm teacher	informed	1	same thing with our website	-
+194	07:08	Nano index.html.	Continue:add	Teach:step	-	calm teacher	informed	1	Nano index.html	-
+195	07:14	This will be a document of why we love zombies.	Continue:example-of	Proof:demo	-	amused	amused	1	why we love zombies	-
+196	07:18	I don't know.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	I don't know	-
+197	07:18	And then also for our website we'll take away that comma.	Continue:add	Teach:step	-	calm teacher	informed	1	take away that comma	-
+198	07:18	Control X Y enter to save.	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	Control X Y enter to save	Word-for-word repeat of line 192.
+199	07:22	Now we changed our files and they're being tracked.	Pivot:zoom out	Setup:context	-	calm teacher	informed	1	they're being tracked	-
+200	07:22	Git is going to know.	Continue:add	Claim:assertion	-	confident	informed	1	Git is going to know	-
+201	07:22	It's going to get you.	Escalate:sharper claim	Aside:joke	short punch line after a long one	amused	amused	1	It's going to get you	Pun on Git / get.
+202	07:27	Sorry.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Sorry	-
+203	07:27	How can we tell?	Pivot:back to main topic	Setup:rhetorical question	unanswered question	curious	curious	1	How can we tell?	-
+204	07:27	With this command.	Answer:answers own question	Teach:step	-	calm teacher	informed	1	With this command	-
+205	07:27	Type in git diff.	Continue:add	Teach:step	direct you	calm teacher	informed	1	Type in git diff	-
+206	07:33	Look at this.	Continue:add	Proof:demo	-	excited	curious	1	Look at this	-
+207	07:33	First notice it's like, hey, hey, there's something different.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	there's something different	-
+208	07:38	There is a comma removed.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	There is a comma removed	-
+209	07:38	And then it's like, hey, you added a space and you added this new line of text.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	added this new line of text	-
+210	07:43	Same thing goes for the website.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Same thing goes for the website	-
+211	07:43	So currently, right now in git land, these changes, while they are being tracked, they're not live.	Continue:explain	Setup:definition	-	calm teacher	informed	1	they're not live	-
+212	07:50	The only place these changes actually live are just inside the local files.	Continue:explain	Setup:definition	-	calm teacher	informed	1	just inside the local files	-
+213	07:50	If we want to actually commit them and make them live as part as the official record of the git repo, we have to stage the changes and commit them.	Continue:explain	Teach:step	-	calm teacher	informed	1	stage the changes and commit them	-
+214	07:59	Let's do it.	Continue:add	Teach:step	participation	excited	motivated	1	Let's do it	-
+215	07:59	Remember how we do it?	Callback:returns to an earlier point	Setup:rhetorical question	unanswered question; participation	calm teacher	curious	1	Remember how we do it?	Recalls git add from lines 142 to 146.
+216	08:02	Git add.	Answer:answers own question	Teach:step	-	calm teacher	informed	1	Git add	-
+217	08:02	We can add one file at at time.	Continue:explain	Teach:step	-	calm teacher	informed	1	add one file at at time	-
+218	08:02	We can add one file and its changes or we can add them all.	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	or we can add them all	-
+219	08:08	So, we'll just do git add dot.	Continue:add	Teach:step	-	calm teacher	informed	1	git add dot	-
+220	08:08	Now, watch when I type in git diff.	Continue:add	Teach:step	-	calm teacher	curious	1	watch when I type in git diff	-
+221	08:08	It's not there anymore.	Reverse:reveal	Proof:demo	short punch line after a long one	matter-of-fact	surprised	2	It's not there anymore	-
+222	08:12	That's because those files, those changes, have been moved to the staging area.	Continue:explain	Setup:context	-	calm teacher	informed	1	moved to the staging area	-
+223	08:12	So, we have to type in git diff dash dash stage dot.	Continue:add	Teach:step	-	calm teacher	informed	1	git diff dash dash stage	-
+224	08:20	There they are.	Answer:delivers a promise	Proof:demo	-	matter-of-fact	relieved	1	There they are	-
+225	08:20	So, now with them staged, let's commit it.	Continue:add	Teach:step	participation	calm teacher	informed	1	let's commit it	-
+226	08:20	Git commit, do our message.	Continue:add	Teach:step	-	calm teacher	informed	1	Git commit, do our message	-
+227	08:24	Hey, it's our first change.	Continue:example-of	Teach:step	-	calm teacher	informed	1	it's our first change	-
+228	08:24	Hit enter, and they're changed.	Continue:add	Teach:step	-	calm teacher	informed	1	Hit enter, and they're changed	-
+229	08:28	Or rather, they've been committed.	Disagree:correct	Aside:self-talk or meta	-	matter-of-fact	informed	1	Or rather, they've been committed	Self-correction of line 228.
+230	08:28	They are part of the official record.	Continue:explain	Setup:definition	-	calm teacher	informed	1	part of the official record	-
+231	08:28	And now this command's going to become a lot more cool.	Escalate:sharper claim	Re-hook:best part coming	tease of what's coming	excited	curious	2	going to become a lot more cool	-
+232	08:33	Type in git log dash dash one line.	Continue:add	Teach:step	direct you	calm teacher	informed	1	git log dash dash one line	-
+233	08:33	Look at that.	Continue:add	Proof:demo	-	excited	curious	1	Look at that	-
+234	08:37	We now have two commits or two save points in our game.	Callback:repeats a phrase	Payoff:reveal	specific number	excited	impressed	2	two save points in our game	Calls back to the game save analogy (lines 2, 24 to 28).
+235	08:37	The first one, the OG, and then this commit right here, our first change.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	the OG	-
+236	08:45	And in case you're wondering, this right here where it's like head pointing at main, what does that mean?	Pivot:zoom in	Setup:rhetorical question	direct you; unanswered question	curious	curious	1	what does that mean?	-
+237	08:49	What that means, when you see head like this, it's like the you are here on a map at the mall.	Answer:answers own question	Proof:analogy	-	calm teacher	informed	1	you are here on a map	-
+238	08:54	It's just telling you where you are.	Continue:explain	Setup:definition	-	calm teacher	informed	1	telling you where you are	-
+239	08:54	You're on this commit.	Continue:add	Setup:definition	short punch line after a long one	calm teacher	informed	1	You're on this commit	-
+240	08:54	And by the way, these hashes right here, these do identify the commit, which you'll see later.	Pivot:digression	Setup:definition	tease of what's coming	calm teacher	informed	1	these do identify the commit	-
+241	09:00	Now, let's say we get in there and make a change.	Pivot:new topic	Setup:scene	-	calm teacher	informed	1	let's say we get in there	-
+242	09:00	Let's go to our zombie story.	Continue:add	Teach:step	-	calm teacher	informed	1	go to our zombie story	-
+243	09:00	And let's say we removed the line it was dark.	Continue:add	Setup:scene	-	calm teacher	informed	1	removed the line it was dark	-
+244	09:06	Ctrl X Y enter to save.	Continue:add	Teach:step	rule of three or repetition	calm teacher	informed	1	Ctrl X Y enter to save	Near repeat of the save step (lines 192, 198).
+245	09:06	Now our story's broken.	Escalate:raise stakes	Problem:mistake	short punch line after a long one	matter-of-fact	anxious or FOMO	2	Now our story's broken	-
+246	09:06	But we know we have a save point.	Reverse:twist	Solution:benefit	-	confident	relieved	2	we know we have a save point	-
+247	09:11	It's this one right here.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	It's this one right here	-
+248	09:11	And if we type in the command git restore zombie story dot md, it takes the last save point and restores us.	Continue:add	Teach:step	-	calm teacher	informed	1	takes the last save point and restores us	-
+249	09:19	Let's get in there and see what happened.	Continue:add	Proof:demo	participation	curious	curious	1	see what happened	-
+250	09:19	Ah, we're back to normal.	Answer:delivers a promise	Payoff:reveal	-	excited	relieved	2	we're back to normal	-
+251	09:19	Now let's make one more change just for fun to practice what we did.	Pivot:new topic	Teach:step	participation	calm teacher	informed	1	one more change just for fun	-

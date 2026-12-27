@@ -1,0 +1,283 @@
+[00:00] You need to self-host Google Photos right now. And all you'll need is a spare laptop and a hard drive, because [music] I realized, Google has pretty much every moment of
+[00:08] my life. Every photo and video from birthdays, holidays, [music] trips, silly moments with my kids, they have it all up on their servers and they can look at it anytime they want.
+[00:17] Do they look at it? I don't know, but I know they can. So I'm done.
+[00:21] I'm taking them back and I think you should too. So in this video we are going to self-host our very own Google Photos with a free open source tool called Immich.
+[00:29] Not Image, [music] Immich. No cloud, all of our stuff safely stored on things that you can hold, things that you own, your stuff.
+[00:37] And let me tell you, Immich does way more than I expected. Of course we'll have things like automatic phone backup, access from anywhere [music] thanks to Twilio, memories and moments, face and
+[00:45] object detection. It uses local AI to do all the things that Google Photos [music] does.
+[00:49] It also does all this. Plus it has an API, so I custom built it into my family's [music] portal and it's amazing.
+[00:56] Look at this. Get your copy ready. It's time to take back your stinking photos Google and Apple and all those places.
+[01:01] You're going to host it on your own stuff and we're going to make it awesome with local AI.
+[01:05] If you're not sold with that, why are you even here? It's okay, stick around.
+[01:08] You'll be convinced. Let's go. Now as funny as I've known about Immich for a long time [music] and I've known I've needed to do this, but it took my wife asking me while we
+[01:17] were shopping one day, hey honey, do we have any of our photos and videos backed up locally anywhere?
+[01:21] And I'm like, [music] no. No, it's on my list, but it's pretty far down.
+[01:25] So right then there I'm like, you know what hon, prior one. Our memories are too important and I'm tired of Google looking at them.
+[01:30] Let's get started and let's talk about what you need for this. [music] And by the way, at times in this tutorial I will move kind of fast.
+[01:36] Feel free to pause, slow me down or check out the documentation below. Now two things we got to figure out real quick.
+[01:40] First, where are you going to store all your photos and videos?
+[01:44] And second, where are you going to run the Immich app? You'll need some kind of computer to run it on.
+[01:49] And actually third, I lied. There's one more. How are you going to access it wherever you go?
+[01:53] Because I mean think about it. Most of our photos and and videos are taken from our phones.
+[01:57] You want that stuff to be auto backed up to your Immich server and you it be able to do that from anywhere.
+[02:02] And you want to access all those memories from anywhere. This is actually the easiest one out of all of them.
+[02:06] We're going to use a thing called TwinGate. They are the sponsor of this video and the sponsor of making sure you can access every single stinking thing in your home lab for free from anywhere.
+[02:13] I've been using it for like ever. We'll talk more about them here in a minute. So where are you going to put your photos and videos?
+[02:18] It can just be this. An external hard drive. Simple as that.
+[02:22] If you have a lot of stuff like me, get a few. If you want to go to the next level, get a NAS or a network attached storage.
+[02:27] Now I'm not going to go into that in this video. Just know all of those are an option, but the thing I want you to take away from this is just put your photos and videos somewhere.
+[02:35] Also, you want to back them up. 3 2 1. We'll talk about that later in the video.
+[02:39] Then where are you going to put that stinking image app? This can be as simple as a spare laptop laying around.
+[02:43] You don't need a ton of stuff. In fact, here's the minimum requirements for what you need.
+[02:47] Can be a VM, it can even be an app running on your NAS. But for our demo, we're going to take a spare laptop.
+[02:52] We're going to install Ubuntu Server on this. And this will be our image server, our Google Photos replacement or Apple Photos replacement, whatever.
+[03:00] Now a little asterisk on the hardware requirements. This sucker does have a GPU. And the reason I love that is because it makes your machine learning and local AI things go faster.
+[03:08] It's also going to open up some amazing possibilities for us in part two of this video.
+[03:12] So just kind of keep that in mind. But CPU stuff is going to work just fine. You'll be fine. I just dropped that laptop.
+[03:19] You okay, buddy? He seems to be okay. Hope he's okay. You're our demo.
+[03:23] Let's take a sip of coffee real quick. You and me. [sighs] Networkchuck.coffee.
+[03:28] Now let's go. First thing we'll do is get Ubuntu Server 26.04 on our machine.
+[03:33] Whatever it's going to be for you. Get that USB drive, flash it on there, install it on your computer.
+[03:38] Make sure you enable open SSH so we can log into it. Find that IP address and you'll arrive with me right here where we're going to remote into it.
+[03:45] I'll log into mine. SSH networkchuck at my laptop's IP address.
+[03:49] 10.70.7.114. I almost forgot the IP address.
+[03:53] Accept all fingerprints, put your password in, and we're in. Woo, I love being in the terminal.
+[03:59] And I'm not exaggerating. Now quick note, if you're a GPU person like me, later in the video we're going to optimize Immich with some fun stuff.
+[04:06] But for now we're not going to worry about that. This part is for everyone, including people with CPUs only.
+[04:11] I'll also have a portion of the video later on as well for people with NAS. First thing we'll do is get Docker set up.
+[04:17] Immich will be run inside a Docker container, actually Docker containers. We'll run this command curling the Docker setup stuff here on Ubuntu ready set go.
+[04:26] Put your sudo password in and let it do its thing.
+[04:30] Coffee break. And then we'll run this one command to make our lives a bit easier.
+[04:34] Again, all this stuff will be below so all you got to do is copy and paste. This is adding our user to the Docker group so we can use it without sudo.
+[04:40] Go. I'm just going to log out, exit, log back in, and now time to connect our storage.
+[04:44] Now at this point I'm hoping that you have your photos and everything on an external hard drive.
+[04:48] Now for many of you, me included, you might have more photos in Google Photos than you do at home, meaning like you backed it up and you don't have a local copy.
+[04:57] How do you get your photos out of Google Photos so you can host them locally? They actually have a solution for that.
+[05:02] It's called Google Takeout. Now I started that process. It's a it's a process.
+[05:06] You have to request it. It gives it takes a few days and you'll download your gigabytes and gigabytes of stuff, but you do have a way out.
+[05:13] Let's plug it in. Now with the drive plugged in, you may have noticed that nothing happened.
+[05:21] It's not as straightforward on Linux as it is on Windows or Mac. We have to make sure our machine's going to see it all the time and every time it boots up.
+[05:27] So let's make that happen right now. First we're going to find it. So type in lsblk and then space - f.
+[05:33] And I know that my drive is actually right here. It's named Untitled.
+[05:36] It's formatted with exFAT and this is the name SDA2. Nothing you want to pay attention to is right here, the UUID.
+[05:43] We're going to use that in a command right after this. Next we're going to create a new directory. Sudo mkdir for make directory.
+[05:49] We'll do - p and we'll do /mnt/photos. This is creating a space for your drive to be mounted into.
+[05:57] I told you Linux is weird. And then we're going to copy and paste this command. It looks scary. It kind of is.
+[06:01] No, I'm just kidding. It's doing a lot, but it's simple to understand. Here it is. All it's doing here is writing to this file, your fstab file, which is where Linux looks, where
+[06:09] Ubuntu looks to mount drives when it boots up. We're saying, hey, dude, when you boot up, I want you to mount this drive right here.
+[06:15] There's a few things we have to change. First, our UUID. We're going to remove this filler and put in our actual UUID, which is up there, 6 AF 7
+[06:25] 4F 22. So we're saying here's our drive and I want you to mount it in this directory you just made.
+[06:30] Also notice that I'm specifying ext4, which is my format. If yours is different, fill that in.
+[06:35] That's all I got to do. All this is doing right now though is writing into a file. Next, we're going to reload our daemon to let Linux know that we changed that file.
+[06:40] sudo systemctl daemon-reload and it will tell Ubuntu here to go ahead and mount it.
+[06:46] sudo mount -a. That should be it. Now if we type in ls /mnt/photos, we should see our drive and you'll
+[06:54] see your photos there. Immich demo is what I have. If I list that as well, to add the / Immich demo, there's all my stuff.
+[07:01] Now we got to do one more thing with storage. We're going to create a directory where our new uploads will go.
+[07:05] So like when you have your phone and you have Immich on it, it's going to upload all your new stuff there.
+[07:09] This is the easiest thing. sudo mkdir for make directory. We'll do -p and we'll put that inside mnt photos and we'll call it Immich upload.
+[07:18] Done. Now we're almost done with storage, but we're going to do two things and it's Docker related. We're going to tell Docker, hey, don't even think about bringing up my containers until my storage is ready.
+[07:26] That way it doesn't break anything. So we're going to run this command to create a directory for our custom Docker rules.
+[07:30] Go again all below and then we'll run this command to write that rule in there.
+[07:34] Notice we're specifying, hey, wait for this directory to be mounted and go.
+[07:39] Then we'll do one more daemon reload. sudo systemctl daemon-reload and now it's time to install Immich, which is
+[07:47] actually going to be pretty fast and fun to watch. First, we'll make a directory for Immich, a home it can live in.
+[07:52] We'll put this in our home directory, so we'll say tilde / Immich -app and then we'll jump in there.
+[07:58] cd Immich app. Then we're going to use this command to wget the Docker compose file from Immich.
+[08:05] This will tell us or tell Ubuntu, hey, this is how you're going to build out image. So go ahead and grab that.
+[08:09] Boom, it's there. If you type in LS, there it is. And then we're going to grab one more file from image.
+[08:16] We're going to Wget this example.env file and we're going to store it as .env, which is what image looks for.
+[08:22] Go ahead and grab that. We type in LS, you're not going to see it because it's hidden. It had a dot before it.
+[08:26] We type in LS-ALT, there that sucker is. And with that sucker there, we're now going to edit a few things in there.
+[08:32] So we're going to type in Nano, the simplest text editor inside of Linux, .env.
+[08:37] And we're going to change just a few things. One of the main things is our upload location. So when you have new photos being added to image, where is it going to go?
+[08:43] What directory? We want it to go into that directory that we just created on our external drive.
+[08:47] So I'm going to remove . /library and replace it with /mnt/photos/image upload or whatever you named
+[08:56] yours. Next thing, we'll change our time zone. We're going to go down there, scroll down there.
+[08:59] We're going to remove the hashtag, which will uncomment that line, making the config line, and change it to your time zone.
+[09:04] Mine will be America, Chicago. And then finally, let's change your database password to be secure.
+[09:10] So I'm going to change mine to something random. And that's all you got to do.
+[09:14] Control X, Y, enter to save. And we're almost there.
+[09:18] We just have to change a few things inside the Docker Compose file. So we're going to do Nano Docker-Compose.
+[09:23] We're in, and we're only going to do one thing. Notice under our image container server here, we have volumes.
+[09:29] This is going to tell it, hey, what storage are we looking at for the things we're going to be using?
+[09:33] By default, it already has the upload location, which this right here we don't have to change.
+[09:36] It's looking at that location we added inside our .env file. But we do need to add one more because we have existing photos we want to pull into it.
+[09:43] So just underneath this time zone line, I'm going to press enter, space over, make sure everything's lined up just so.
+[09:50] It's very picky. On the left side, we're going to specify where our actual photos are on the operating system.
+[09:55] mnt, photos. And mine was called image demo. Yours will probably be different.
+[10:00] And then we'll put a colon and we'll tell it where it's going to be mounted inside the container. And we'll make this /mnt/media and we'll say /usb.
+[10:08] That's all we got to do. This is it. Keeping in mind, GPU people, we're going to come back here later.
+[10:12] Control X, Y, enter to save, and we're ready to bring up image.
+[10:16] Are you ready? One command. Docker compose up -d.
+[10:21] Get your coffee stinking ready. Go. Now right now it's bringing in four images to create four containers, and it's done.
+[10:28] And some highlights here. You have your image server, the actual app. You got your image Postgres database.
+[10:32] Got your machine learning for fun AI stuff and some Redis for some quick memory things.
+[10:36] Don't worry about it. Now at this point, it's ready. We can log in. Let's go to the website.
+[10:39] We're going to put in our IP address. Mine was 10.70.7.114 and it was port 2283.
+[10:46] Oh, we're so close. Click on getting started. We'll set up our account and by default the first one will be the admin.
+[10:51] Click on sign up and then we'll have to log in again because I don't know why.
+[10:55] And we're here. Now couple of things. Theme, dark mode obviously.
+[10:59] Language, English. Server privacy. This is kind of what I love about image.
+[11:03] It's like we're so private. Do you even want to include map data or version checks?
+[11:07] I appreciate that, dude. I'm fine, but I don't want Google Cast. What the heck has Google in it?
+[11:11] No. Storage template, year month date. That's great. That's how your stuff's going to be uploaded and organized.
+[11:16] And then it's like, hey, we appreciate you using image. Have a good backup plan. We're going to cover that here in a moment.
+[11:21] You can download the mobile app. We'll do that here in a moment. And we're here and nothing's here.
+[11:25] [laughter] It's kind of anticlimactic, right? It's like where's my stuff? Like I know we're taking up space down here.
+[11:31] There's 17 gigs being used or 18 gigs. Where they at? Well, we have to tell it.
+[11:34] Let's do that right now actually. I don't want to wait anymore. At the top right, you'll see your profile photo.
+[11:39] Click on that and then click on administration. On the left here you'll see an option for external libraries.
+[11:43] Click on that and then you get this giant button in the middle. You want to click it to add an external library.
+[11:48] We are the owner. Create it. It's created. Now we have to tell it what folders to look at. This giant button right here.
+[11:52] Let's add a folder. Boom. Let's tell it the path. This will be the path on that Docker container.
+[11:57] So it's going to be /mnt/media. Having to try to think about it.
+[12:02] /USB. Now we don't have to add our upload folder. That's considered like an internal folder.
+[12:07] We're adding in another folder with the external option here. Click on add and it should start finding some things for us.
+[12:12] No, it won't because I didn't click on scan, which is right here. Let's go and click on scan, and now it's going to find things for us.
+[12:18] There we go. 25 photos, 57 videos, and I think it's still looking for stuff.
+[12:22] Now, while we're here, I want to go over here to job queues. Let's click on that. And notice we have a bunch of active jobs going, like generating thumbnails, extracting metadata, facial recognition.
+[12:30] Clicking on that, we'll see it's actually running some jobs here. Nine waiting, one active.
+[12:34] And it's going to run through a bunch of these machine learning options to get our photos ready.
+[12:37] I can hear the jet plane taking off over here. You want to hear it? Yep, it's going.
+[12:43] And now that it's doing some stuff, we can click on the image at the top left, and we'll start to see some stuff come in.
+[12:47] Look, photos! Ah! We got some errors here because it's still processing things.
+[12:51] It's actually going to use FFmpeg to create clean versions for us so we can play here easily.
+[12:55] Let me refresh it just to get a clean version of this. And like watch this.
+[12:59] I mean, look at this. This is so cool. Now, it might seem like we only have a few things we can actually look at.
+[13:07] Not true. If we go over here on the top right again and go to account settings instead of administration, you can say things like, yeah, bring in my memories in the sidebar.
+[13:14] And for people, I want people to be in the sidebar. And we'll click on save for that.
+[13:18] So when we get back to our main page, if they click on people, oh, it's already found some people.
+[13:22] Look at that! Yes. It chooses the most cursed version. So there's me, there's Alex and Nick.
+[13:28] And when we click on them, it will show them. Of course, it's still processing things right now.
+[13:35] There's me back. It also finds things in videos, too. There's me back in my CBTNuggets days.
+[13:39] So it's going to pull in all this stuff, but this is our old photos. What about new ones? What about things we're constantly capturing?
+[13:43] How do we add these? Let's talk about that. Okay, time to get the image app on our devices.
+[13:48] I have an iPad here. It's available across the board. And I'll go find it on the App Store, get it installed, and we're met with this.
+[13:53] We have to point it at our server. And this is going to work on our local network as long as you're connected to it right here.
+[13:58] http:// colon whack whack your IP address. And you will need to specify your port.
+[14:02] So colon 2283. We'll click on next. And if you get to this point, it did see your server.
+[14:07] Let's put our login information in, that same account you just created. Get logged in.
+[14:11] Now, we can allow full access here. It doesn't mean that all of that stuff's going to be uploaded. You're just kind of giving access to your photos right now.
+[14:16] Now at this point, nothing's backing up, but we can see everything that we already have.
+[14:20] Let's back it up. At the top right, you'll see a cloud option. Boom. We'll select the albums we want to back up.
+[14:25] I'm going to find one that I have here. Actually, I'll just search for it. There it is.
+[14:28] I've selected it. I'll go back. I'll enable backup and that was it.
+[14:32] It should be backing up right now. There it is. It's already there. On the desktop, I should see him pop up here.
+[14:38] There it is, very quick. I took those yesterday. I look so bad. That's so cringe.
+[14:42] Why did I do that? And it's that easy. But again, this works great when we're here.
+[14:46] If I were to go off my Wi-Fi and connect to like cellular, for example, my phone here, it is not going to work like these videos I will not be able to play.
+[14:54] Notice they have a cloud icon next to them and not local here. This is all just cached information from my previous connection.
+[14:59] Now to solve that, we're going to use Tailscale. Now check this up. This is free and it shouldn't be.
+[15:03] It's crazy. We're going to go out to tailscale.com/networkcheck. Try for free.
+[15:09] It'll be free forever. We're doing home, two to four people. Who'd you hear it from?
+[15:13] Network Chuck, of course. Now we'll get started. We'll name our network the Ranos. I just saw that movie as on the top of my head.
+[15:18] We'll sign in with Google. You can go through the onboarding. I'm going to skip to admin console. Now to add my home network is a place I can access wherever I want to be.
+[15:25] I'm going to add a remote network here. Add remote network. This is on premise. I'll name it home.
+[15:29] Add it. I'll deploy a connector and I'll use Docker and I'll simply run this command on that image server we have.
+[15:36] And what this is doing is putting a secure resource inside your network that'll give you access to it from everywhere.
+[15:41] I can see it is connected. I can now access my home from anywhere, but Tailscale is a zero trust thing, so it won't just unlock everything.
+[15:47] It's not a VPN. You have to be very specific. It's very secure, so we're going to add a resource.
+[15:51] Call this image. Put in the IP address. I can even add an alias and call it photos.awesome.
+[15:57] Create that resource. Give access to the everyone group for now, which I'm part of, and then we'll download the Tailscale app on this iPad.
+[16:04] Notice I'm still connected to cellular. I cannot go to that web page, nothing. But if I download Tailscale and sign into my Tailscale account, so now I'm going to go to photos.
+[16:11] I'll do http photos.awesome, port 2283 and boom, I'm hitting image, which means the app should be working.
+[16:19] [laughter] There it goes. The photo shows up. All the other stuff that I had in here that wasn't working before, like videos, are now working.
+[16:25] This is all over TwinGate. Makes it super easy. Okay, cool. Google Photos is replaced.
+[16:30] But how's the AI? Like can you actually search things? Can you find things? Let's test it out.
+[16:33] So here we are in our app. And I'm going to search for Bear Cave. Now check this out.
+[16:38] It found a photo with text in it. So it's using OCR. Fantastic.
+[16:42] If we go back to people, we should have more people here now. We got Anthony. Let's click on Anthony and see where he's at.
+[16:46] Okay, got him in all these photos here. Let's find me. There's me in all these photos. Let's search for, I don't know, Raspberry Pi.
+[16:52] It found that in a video. It found the video where I was teaching my daughter how to use a Raspberry Pi computer.
+[16:58] There's the 500, I think. QR code. Let's search for me with the QR code.
+[17:02] Fold it up. That's great. I want to add some more photos from my NAS. I want to test some stuff here.
+[17:06] So for you NAS folks, it's pretty easy. You just got to mount your NAS. I'm not going to walk through every step.
+[17:10] I'm just going to show you the commands real quick. I'll have a detailed walkthrough below. It's kind of the same steps except for you're connecting to something over the network.
+[17:16] Keep in mind, if you want to add more volumes, you will have to edit your Docker Compose file and make sure they show up.
+[17:26] And I'll bring my containers down and then back up and then select it in my external library.
+[17:30] Add a new path. Those ingestions actually taking a long time because I have a lot of stuff.
+[17:36] This might be a perfect time to enable GPU. So I'm actually going to do that. I'm going to stop my containers, bring it down.
+[17:43] Now this is for you GPU people. I'm going to be quick though. First we need to install NVIDIA drivers.
+[17:48] We'll do a reboot. We'll link up the NVIDIA container runtime setup so we can have our containers actually see the GPU.
+[17:58] Get it hooked in the Docker, restart Docker, make sure it worked. It did.
+[18:03] And then download some special things from image to make sure our GPU works.
+[18:07] And edit our Docker Compose file to make sure it's going to use all that stuff.
+[18:15] And then bring everything back up. And very quickly, back in image, I'm going to make sure that when I go into administration, I go to settings, video transcoding settings, make sure we're using hardware
+[18:24] acceleration. Save that. And then while we're here, under settings and machine learning settings, under smart search, we've got this model that works pretty well, but
+[18:32] we can do a better model. And they have options here. Let's open a new tab. I'm going to grab this bigger one, which does require a bigger GPU.
+[18:39] Just going to grab that model name and paste that in here.
+[18:49] And it's going, man. Look at the NVIDIA-SMI. All right, it did some work and ingested everything, and now it's using the smarter searching.
+[18:56] So I can search for things like FIFA. And it finds a lot of things with FIFA from like texts to contacts.
+[19:01] Search for soccer ball. Soccer ball. Search for glasses. Yeah, there's got glasses, glasses, glasses.
+[19:06] Perfect. Let's see a blue shirt. I mean, it does a fantastic job.
+[19:11] I wonder if it will find furry. [laughter] [gasps] That's fun.
+[19:20] Mike hated this. Austin loved it. But just sit back and think about this for a moment.
+[19:24] Like this is all happening on this laptop behind me. All that power, all that searching ability, no cloud.
+[19:30] And for the longest time, like that was something I was so amazed at with Google Photos. We're doing it right here.
+[19:35] Now I got a confession. This is not my main system. This is not where I'm running Image.
+[19:40] Probably already guessed that cuz it's all demo stuff. My main family stuff is actually this one.
+[19:45] You want to see it? Check it out. Now this is my box that I'm running here at my house.
+[19:49] This is also a spare gaming PC I had. Used to belong to an editor, but we replaced those with Macs, so I had this laying around and a 3090.
+[19:55] Now why am I doing that? It's kind of overkill because obviously we did that with a laptop. The laptop was doing some amazing stuff.
+[19:59] Why this? Because we're going to be doing some crazy stuff in part two. But anyways, check this out.
+[20:03] I've got 19 terabytes of stuff here. Memories that span back to 2006.
+[20:08] Oh man, look at my senior photos. Oh no. Now you'll notice that I'm called Daddy.
+[20:14] [laughter] It's because our family shares everything. Now I do want to point this out.
+[20:17] Image does support multiple users. So you could have a user with their own account, separate photos, separate upload, and no other people
+[20:26] could see it. So you can support multiple users. Now the problem for me is that not everyone could see those photos unless you shared the photos.
+[20:30] And I wanted to have a joint family pot. Also, the faces that you decide are people, that you label, that's all unique between each person, each user account.
+[20:38] So I wanted one family pot. So I created a a shared family account that we all log into and all of our photos back up to.
+[20:44] Now like watch what I can search here. This is so crazy, but I can say daddy riding a bike.
+[20:51] Again, I'm daddy. And I mean, look at this. The first thing is me legit riding a bike in New York.
+[20:56] I can search mommy at Christmas. My mom, wow, she's going to hate this.
+[21:01] And my wife's mom and Abby. But like are you seeing this?
+[21:05] How cool is this? Oh, there's my mama. She doesn't like photos. Memories are the thing that's coolest.
+[21:10] Like look at this. Take a trip down memory lane. The map. The map is fun.
+[21:14] Got all my stuff here in Japan. All of our adventures. That was all of us asleep on the plane.
+[21:19] Oh, that was Addie, my second oldest daughter trying to make an exit eight movie.
+[21:23] She's getting frustrated. But now I have control. But it is also kind of scary cuz now if you're in charge of your photos, you're in charge of like if something goes down, if your hard drives
+[21:32] fail, and they they can fail. The one saving grace of having your stuff in Google Photos or Apple or whatever is that they have multiple servers and I I assume they're backing up your stuff.
+[21:41] They don't want to lose your stuff. They want to keep you paying as long as you can.
+[21:44] So the backup's on you. What do you do? So for me right now, this is my strategy.
+[21:48] I have my main NAS that has all my family photos and this is where image is running.
+[21:52] Actually, that's my gaming PC is connected to it. And my, you know, right now 20 terabytes of stuff is stored there.
+[21:58] So I have a backup that runs to my studio, which is where I'm recording this video right now.
+[22:02] And it's backing up to more storage I have here. That's my second backup. And then I also back up to the cloud.
+[22:06] Now I know you're like, Chuck, the cloud, you're you're letting your stuff be stolen again.
+[22:10] No. It's not what you think. I'm backing up to Backblaze, Backblaze B2. It's a cloud storage option.
+[22:15] One of the cheaper options, so I'm not breaking the bank here. But I 'm also using Arq to back it up, which encrypts my stuff.
+[22:21] Now I do this because again, my family's videos and my memories, that's one of the most things I have.
+[22:27] So please, if you gain anything from this video, it's just that, you know what? Have another external hard drive with your stuff saved.
+[22:32] Put that at your parents' house or your friends' house. Like have an offsite backup. You always want to be prepared to have your stuff protected.
+[22:38] Now, there's one thing that's super fun about Immich, and it's that it has an API key, which means it opens up so many things like, hey,
+[22:47] give the API key to one of your local AI agents and it can talk to stuff.
+[22:51] Not going to show you that right now, but another thing you can do is once you get the API key enabled, you can build that into any anything you're doing.
+[22:57] So now me, I have a family portal. Let me show you what I'm talking about. It's a portal that we use to like share our our prayers.
+[23:02] We can pray for each other. We have built-in music, Home Assistant kind of tied into this.
+[23:05] I'm not going to show you too much of this cuz it's going to be another video. But one thing we did bake in is Immich.
+[23:11] So every day when we come into our shared portal, we have, hey, on this day, I call it the pensive.
+[23:17] On this day, what happened? Daniel Miesler and me talked this day in 2025.
+[23:21] 2020 we went to LA, I think it was. In 2020 I was on a vacation with my kids, I guess.
+[23:26] Oh my gosh, that little kid. But it's just incredibly cool to be able to do this, build into my stuff.
+[23:31] So I can search crocodile. Found a crocodile, look at that. Or family, Japan, bikes.
+[23:36] And we rode bikes a lot while we were in Kyoto. This is so cool. And just this morning I came into the kitchen and the kids were like looking at all our old old photos and like found mine
+[23:45] and my wife's like wedding photos and like, oh my gosh, dad, you look so crazy. Like it's so fun.
+[23:49] And now we have control and we can do a bunch of fun things with it. So what do you think? Are you going to install Immich?
+[23:55] It's not that crazy, not that hard. You do have to do a few things, a few steps, but I think it's worth it for what you get.
+[24:00] It's incredibly powerful. And in part two, I'm going to unlock some pretty crazy things with local AI, which is why I have that GPU on there, that 3090.
+[24:08] It does the great things it already does with machine learning, but I'm going to unlock some AI edit.
+[24:13] Meaning I could say things like, you know what? Listen AI, can you edit together a montage of the last seven Christmases or the last seven birthdays of my middle child?
+[24:22] Or hey, we went to the zoo on Friday. Can you put together a a vlog of that so we can put it on our personal media here.
+[24:28] Like just, the possibilities. All right, that's it. That's all I got. I'll catch you guys next time.
+[24:33] You made it to the end of the video. At the end of my videos, I like to pray for you, my audience. And uh it is weird, but you're here, so why not stay?
+[24:41] Yeah, so let's pray. God, I thank you for this person on the other side of the screen.
+[24:45] I thank you that they're here learning about memories, how to capture them and keep them and and keep them secure.
+[24:53] And also just like I'm hoping that through this video they will be able to look back on their lives and
+[25:02] just be filled with gratitude for where they've come.
+[25:08] Like God, you've been so good to so many of us. Uh all the blessings that we we often forget.
+[25:15] Like our brains are forgetting machines, but God, I pray that these memories will flood into our mind as we look back on where you brought us.
+[25:23] And let them encourage us and inspire us for the steps forward that we're going to take.
+[25:30] Fill us with gratitude today. Thank you, Lord, for everything.
+[25:37] You're so good. In your name I pray. Amen.
+[25:41] Hey, thank you for letting me do that. I hope you get this set up. I'm so excited to hear what you think about it.
+[25:46] I'll catch you guys next time.

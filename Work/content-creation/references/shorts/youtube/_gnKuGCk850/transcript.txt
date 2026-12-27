@@ -1,0 +1,24 @@
+[  0.00-  0.98] Well, I built the scheduling tool
+[  0.98-  2.84] that my business actually needed with Codex
+[  2.84-  4.60] running on GPT-6-2 Astra.
+[  4.80-  6.30] It has my branding, my booking flow,
+[  6.48-  7.62] full control on both sides.
+[  7.62-  9.82] So for me and for everyone who books with me,
+[  9.90- 11.76] and I didn't write the code at all.
+[ 11.86- 13.66] I tried every scheduling tool that I could find
+[ 13.66- 15.18] and none of them worked the way that I needed.
+[ 15.34- 16.42] So I basically just stopped looking
+[ 16.42- 17.52] and I started building myself.
+[ 17.70- 18.94] And I just gave Codex one goal,
+[ 19.14- 21.12] which was to research the best scheduling tools out there,
+[ 21.34- 23.60] put together a plan, build it, and then test it on its own.
+[ 23.70- 25.86] So the agents tested everything like the signup flow,
+[ 26.02- 27.48] the event creation, and the booking links.
+[ 27.62- 29.00] And once it passed all those checks,
+[ 29.00- 34.46] I just tried the flow myself and the booking page was a little bit laggy still and the progress steps at the top weren't even clickable
+[ 34.46- 38.12] So I just went back and gave my own human feedback into Codex about what felt wrong
+[ 38.12- 40.66] I reviewed the changes that it made and then when I ran it again
+[ 40.66- 43.54] The buttons were actually clickable and the page felt way more responsive
+[ 43.54- 47.18] So instead of adapting to someone else's tools, you can just describe the one that you need
+[ 47.18- 51.46] Plus you can fully own it and Codex is built right into the chat gbt desktop app
+[ 51.46- 56.44] So there's no terminal and there's no code necessary. So just download it and build the software that your business actually needs

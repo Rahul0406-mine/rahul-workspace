@@ -1,0 +1,37 @@
+{
+ "id": "print_red",
+ "picture_file": "hokusai-real-1.jpg",
+ "picture_size": "1920x1282",
+ "patch_box": [
+  1130,
+  600,
+  420,
+  320
+ ],
+ "tile": "print_red_tile.png",
+ "tile_size": 608,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#9C2D1C",
+   "share": 0.41
+  },
+  {
+   "hex": "#A43524",
+   "share": 0.28
+  },
+  {
+   "hex": "#942514",
+   "share": 0.22
+  },
+  {
+   "hex": "#AF3F2D",
+   "share": 0.09
+  },
+  {
+   "hex": "#D97360",
+   "share": 0.0
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+[  0.00-  4.56] You can use Cloud Code to launch 100 Facebook ads in under 30 minutes.
+[  4.88- 10.92] First, build a React-based ad generator that turns raw data into perfectly formatted Facebook ad creatives.
+[ 11.06- 16.36] Then generate an infinite number of variations to find the one ad that actually converts.
+[ 17.12- 25.48] Next, use the Perplexity API to scan Reddit and YouTube for the exact pain points and outcomes your target audience is obsessing over right now.
+[ 25.48- 31.52] Then feed those insights directly into your agent to bulk generate headlines and body copy that actually resonates.
+[ 32.30- 38.72] Finally, use the Facebook Ads API to push all 100 variations into your ad set as drafts,
+[ 38.76- 42.74] and then simply deploy a tracking dashboard using Railway to monitor the winners.
+[ 43.00- 48.88] From here, the agent will handle the scraping, the formatting, and the uploading, leaving you to simply polish the end product.

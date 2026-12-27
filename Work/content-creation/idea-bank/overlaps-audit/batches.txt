@@ -1,0 +1,17 @@
+ai-assistants-in-outbound: AI assistants in outbound
+gtm-engineering: GTM engineering + RevOps role
+careers: Career development + Hiring and job search + Managing up + AI and jobs
+speakers-and-business: Speaker background + Creator business model
+offers: Offer creation + Offer testing + Lead magnets + Winning first clients + Service business models
+data: Data enrichment + Contact data quality + Email verification + Web scraping tools + Sales intelligence platforms
+targeting: Buying signals + Account scoring + Market segmentation + Ideal customer profile
+systems: Outbound system architecture + Workflow automation + Outbound programme design + Work logging and handoff
+messages: Personalization + Follow-up strategy + Reply handling + Pain research + Account research
+sending-results: Cold email results + Cold email deliverability + Email warm-up + Email sequencers + Cold email workload + Is cold email dead
+channels: Video in outreach + Cold calling + LinkedIn outreach + Cold SMS outreach + Gifting + Multichannel outreach + Outbound channel fit + Cold email versus cold calling and ads + Outreach legal rules
+tools-and-spend: Build versus buy + GTM tool spend + AI adoption + Evaluating AI tools + Choosing an AI model for writing + Coding agents versus business agents + AI company competition
+agents: Managing AI agents + Automated experimentation + Company context for agents + Outbound metrics + Campaign monitoring + Campaign briefs + Lean AI-native company design
+accounts: Account-based marketing + Stakeholder mapping + CRM and pipeline management + Account management + Closed-lost reactivation + Moving upmarket to enterprise + Event marketing + Event-based outreach
+sales: Sales enablement + Sales call support + Relationship selling + Objections and price questions + Business case selling + Sales team management + Discovery and qualification + Meeting show rates + Sales process and operations design + Sales experience design + Buyer behaviour and sales climate
+marketing: Marketing analytics + Product marketing role + Positioning and differentiation + Product marketing measurement + Launches and product messaging + Sales and marketing alignment + Marketing planning and goals + Marketing team design and leadership + Demand generation + AI search visibility + SEO content + Paid advertising + Market and competitor monitoring + Creator and content research + Influencer marketing + Content creation + Inbound lead capture and routing
+companies: Growing a software company + Venture capital and investors + Mergers and acquisitions + Global hiring and payroll + Remote teams + Customer support + Product onboarding

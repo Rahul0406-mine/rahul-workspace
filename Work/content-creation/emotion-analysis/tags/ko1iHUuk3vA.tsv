@@ -1,0 +1,93 @@
+n	ts	move	function	devices	stance	feeling	intensity
+1	00:00:00	Start:-	Hook:call-out	tease of what's coming	excited	curious	3
+2	00:00:21	Escalate:sharper claim	Hook:bold claim	named person or brand	excited	curious	3
+3	00:00:28	Answer:delivers a promise	Solution:reveal	named person or brand; direct "you"	calm teacher	informed	2
+4	00:00:48	Continue:explain	Solution:how it works	-	calm teacher	informed	1
+5	00:00:54	Continue:explain	Solution:how it works	direct "you"	calm teacher	informed	1
+6	00:01:05	Judge:verdict	Payoff:conclusion	short punch line after a long one	matter-of-fact	informed	1
+7	00:01:05	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	excited	curious	2
+8	00:01:16	Pivot:zoom in	Solution:feature	list counter	calm teacher	informed	1
+9	00:01:21	Judge:praise	Claim:assertion	superlative	confident	informed	2
+10	00:01:23	Continue:example-of	Proof:example	direct "you"	calm teacher	informed	1
+11	00:01:28	Continue:add	Proof:example	direct "you"	calm teacher	informed	1
+12	00:01:32	Continue:add	Proof:example	-	calm teacher	informed	1
+13	00:01:34	Continue:add	Aside:demo reaction	pattern break	excited	impressed	2
+14	00:01:34	Answer:closes a question	Solution:benefit	direct "you"; rule of three or repetition	excited	impressed	2
+15	00:01:41	Continue:add	Solution:benefit	direct "you"	confident	motivated	1
+16	00:01:46	Continue:add	Solution:feature	direct "you"	calm teacher	informed	1
+17	00:01:49	Continue:explain	Solution:how it works	-	calm teacher	informed	1
+18	00:02:00	Continue:example-of	Proof:example	-	matter-of-fact	informed	1
+19	00:02:06	Continue:add	Solution:feature	named person or brand	matter-of-fact	informed	1
+20	00:02:12	Continue:add	Solution:feature	direct "you"	excited	impressed	2
+21	00:02:14	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	2
+22	00:02:19	Continue:add	Solution:feature	direct "you"	calm teacher	informed	1
+23	00:02:27	Continue:add	Solution:feature	-	matter-of-fact	informed	1
+24	00:02:34	Judge:criticize	Aside:self-talk or meta	-	amused	amused	2
+25	00:02:34	Disagree:rebut	Solution:how it works	direct "you"	calm teacher	informed	1
+26	00:02:43	Continue:add	Solution:benefit	-	calm teacher	motivated	1
+27	00:02:51	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+28	00:02:51	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	excited	curious	2
+29	00:03:00	Pivot:zoom in	Setup:context	named person or brand	matter-of-fact	curious	1
+30	00:03:12	Continue:explain	Re-hook:tease ahead	open loop	curious	curious	1
+31	00:03:16	Continue:add	Teach:step	direct "you"	calm teacher	informed	1
+32	00:03:28	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+33	00:03:33	Continue:add	Re-hook:tease ahead	open loop	curious	curious	1
+34	00:03:39	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1
+35	00:03:39	Answer:delivers a promise	Proof:demo	-	skeptical	informed	2
+36	00:03:53	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+37	00:04:02	Judge:verdict	Payoff:conclusion	named person or brand	matter-of-fact	informed	2
+38	00:04:12	Pivot:new topic	Teach:tip	-	calm teacher	informed	1
+39	00:04:22	Continue:explain	Proof:demo	-	matter-of-fact	informed	1
+40	00:04:35	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1
+41	00:04:40	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+42	00:04:46	Continue:add	Problem:obstacle	-	matter-of-fact	doubtful	1
+43	00:04:50	Agree:concede	Problem:obstacle	-	humble	doubtful	1
+44	00:04:53	Reverse:twist	Proof:demo	-	confident	relieved	2
+45	00:04:55	Continue:add	Re-hook:tease ahead	open loop	curious	curious	1
+46	00:04:57	Answer:delivers a promise	Aside:demo reaction	-	matter-of-fact	impressed	2
+47	00:05:00	Continue:add	Proof:demo	named person or brand	excited	impressed	2
+48	00:05:00	Continue:add	Aside:demo reaction	short punch line after a long one	excited	amused	2
+49	00:05:03	Continue:add	Proof:demo	named person or brand	matter-of-fact	impressed	1
+50	00:05:08	Judge:praise	Payoff:conclusion	named person or brand	sincere	impressed	2
+51	00:05:16	Pivot:new topic	Teach:step	direct "you"	calm teacher	informed	1
+52	00:05:28	Continue:explain	Teach:step	-	calm teacher	informed	1
+53	00:05:42	Continue:add	Teach:step	-	calm teacher	informed	1
+54	00:05:52	Continue:add	Aside:demo reaction	pattern break	excited	amused	1
+55	00:05:52	Continue:add	Re-hook:tease ahead	open loop	curious	curious	1
+56	00:05:57	Judge:praise	Aside:demo reaction	-	confident	curious	1
+57	00:06:03	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+58	00:06:03	Answer:delivers a promise	Proof:demo	specific number; named person or brand	matter-of-fact	informed	2
+59	00:06:10	Continue:add	Proof:demo	short punch line after a long one	matter-of-fact	informed	1
+60	00:06:10	Doubt:disbelief	Aside:demo reaction	rule of three or repetition	skeptical	amused	2
+61	00:06:12	Judge:criticize	Aside:demo reaction	-	skeptical	amused	2
+62	00:06:15	Disagree:rebut	Aside:demo reaction	short punch line after a long one	matter-of-fact	informed	1
+63	00:06:15	Continue:add	Teach:framework name	-	calm teacher	curious	1
+64	00:06:17	Continue:example-of	Proof:demo	direct "you"	matter-of-fact	informed	1
+65	00:06:19	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+66	00:06:26	Judge:praise	Aside:demo reaction	-	sincere	validated	1
+67	00:06:28	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+68	00:06:36	Continue:add	Proof:demo	direct "you"	matter-of-fact	informed	1
+69	00:06:39	Continue:add	Proof:demo	short punch line after a long one	matter-of-fact	informed	1
+70	00:06:39	Judge:praise	Payoff:conclusion	-	excited	impressed	2
+71	00:06:41	Continue:explain	Payoff:lesson	-	calm teacher	informed	1
+72	00:06:50	Continue:add	Payoff:lesson	rule of three or repetition	calm teacher	informed	2
+73	00:07:08	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+74	00:07:08	Continue:add	Proof:demo	-	matter-of-fact	informed	1
+75	00:07:20	Callback:recap	Payoff:conclusion	rule of three or repetition	calm teacher	informed	1
+76	00:07:22	Continue:add	Payoff:conclusion	rule of three or repetition	calm teacher	informed	1
+77	00:07:25	Continue:add	Payoff:conclusion	rule of three or repetition	calm teacher	informed	1
+78	00:07:25	Continue:add	Proof:demo	-	confident	informed	1
+79	00:07:33	Answer:delivers a promise	Aside:demo reaction	-	confident	impressed	2
+80	00:07:34	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1
+81	00:07:34	Pivot:zoom out	Payoff:conclusion	-	matter-of-fact	informed	1
+82	00:07:38	Judge:verdict	Payoff:conclusion	superlative	confident	informed	2
+83	00:07:42	Callback:returns to the hook	Claim:assertion	-	matter-of-fact	informed	1
+84	00:07:47	Disagree:rebut	Claim:assertion	-	sincere	validated	1
+85	00:07:50	Continue:add	Claim:prediction	-	confident	hopeful	1
+86	00:07:55	Escalate:sharper claim	Solution:benefit	direct "you"; rule of three or repetition	confident	motivated	3
+87	00:08:13	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+88	00:08:17	Pivot:to CTA	CTA:comment	direct "you"	sincere	motivated	2
+89	00:08:18	Judge:verdict	Claim:assertion	-	sincere	validated	1
+90	00:08:18	Pivot:to CTA	CTA:soft CTA	direct "you"	sincere	wanting	2
+91	00:08:30	Pivot:new topic	Connect:sign-off	signature phrase or ritual	sincere	informed	1
+92	00:08:32	Continue:add	Connect:sign-off	signature phrase or ritual	sincere	informed	1

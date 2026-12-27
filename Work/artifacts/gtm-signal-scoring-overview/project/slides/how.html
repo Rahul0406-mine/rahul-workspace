@@ -1,0 +1,48 @@
+<section id="how" data-transition="fade" style="background:#141B24; color:#F1EEE6; font-family:'IBM Plex Sans', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:32px">
+<p style="font-size:24px; font-weight:600; letter-spacing:4px; text-transform:uppercase; color:#D9A441">How it works</p>
+<h2 style="font-size:60px; font-weight:600; line-height:1.1">Two pipelines: find and qualify, then reply and send</h2>
+<div style="display:grid; grid-template-columns:repeat(5, 1fr); gap:20px">
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#D9A441">1 · Enrich</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">Deepline writes company and contact data to Postgres.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#D9A441">2 · Score</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">Rule-based score, 0 to 100, from YAML weights.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#D9A441">3 · Qualify</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">LLM reads the website and checks the ICP.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#D9A441">4 · Route</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">Round-robin to a rep. Sync to Attio and HubSpot.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#4FBFAE">5 · Reply in</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">Lemlist webhook, or polling for the other providers.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#4FBFAE">6 · Draft</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">LLM drafts a reply from company context.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#4FBFAE">7 · Approve</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">A person clicks Approve, Edit or Reject in Slack.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#4FBFAE">8 · Undo window</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">Held 60 seconds in a QStash queue.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; background:#22303F; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#4FBFAE">9 · Send, sync</p>
+<p style="font-size:24px; line-height:1.3; color:#F1EEE6">Sent through the provider, then the CRM updates.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px; border:2px dashed #4B5866; border-radius:14px; padding:24px">
+<p style="font-size:24px; font-weight:600; color:#B7C2CC">Key</p>
+<p style="font-size:24px; line-height:1.3; color:#B7C2CC"><span style="color:#D9A441">Amber</span>: lead side. <span style="color:#4FBFAE">Teal</span>: reply side.</p>
+</div>
+</div>
+<p style="position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; color:#8C98A4">Flow from README and code paths under lib/ · reply model in code: gpt-5-mini · 6 / 10</p>
+<aside>Steps 1 to 4 are the lead side: get data, score it, qualify, route. Steps 5 to 9 are the reply side: receive, draft, approve, delay, send. Human approval sits between the LLM and the outside world. The reply model default in lib/outbound/llm.ts is gpt-5-mini; the README describes the same flow.</aside>
+</section>
