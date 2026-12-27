@@ -35,3 +35,6 @@ One page for the whole product. Each pull request keeps its own handoff with the
 
 ## For Rahul
 Open questions are in section 16 of each pull request handoff. Right now: which Secfix version is live, then phase 1 approval; `secfix/handoffs/handoff-05.md` section 16.
+
+## Latest (2026-12-27)
+Secfix newer method approved as the live run; grouping and offer drafts in `Work/gtm/runs/secfix/handoffs/handoff-06.md` (pull request open, not merged).
