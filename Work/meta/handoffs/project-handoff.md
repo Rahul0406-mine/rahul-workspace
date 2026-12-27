@@ -19,6 +19,9 @@ One page for the whole product. Each pull request keeps its own handoff with the
 | sync | Laptop-only files, NOW.md | `Work/meta/runs/laptop-sync/handoffs/handoff-00.md` | merged 2026-12-27 |
 | elements | ChatGPT element styles, batch 1 | `Work/content-creation/runs/chatgpt-element-styles/handoffs/handoff-00.md` | merged 2026-12-27 |
 | elements | ChatGPT task runner and Notion fill script | `Work/content-creation/runs/chatgpt-element-task/handoffs/handoff-00.md` | merged 2026-12-27 |
+| merge | Video list for the 67 YouTube channels | `Work/content-creation/runs/youtube-video-list/handoffs/handoff-00.md` | merged 2026-12-27 |
+| merge | ChatGPT test instructions and comparison method | `Work/content-creation/runs/chatgpt-test-3/handoffs/handoff-00.md` | merged 2026-12-27 |
+| merge | Graphics sources fetch script | `Work/content-creation/runs/graphics-fetch-script/handoffs/handoff-00.md` | merged 2026-12-27 |
 | earlier | GTM pipeline framework | `Work/gtm/runs/pipeline/handoffs/` | see that folder |
 
 ## State of the work
