@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=block"><style>*{box-sizing:border-box;margin:0;padding:0}html,body{width:1280px;height:720px;overflow:hidden}body{position:relative}
+body{background:#FFE9C7}text{font:700 34px Poppins}
+</style></head><body><svg id="g" width="1280" height="720"></svg><script>const C=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,s,d)=>C((t-s)/d),L=(a,b,k)=>a+(b-a)*k;
+const out=x=>1-(1-x)**4,inn=x=>x**3,io=x=>x<.5?8*x**4:1-(-2*x+2)**4/2,back=x=>1+2.2*(x-1)**3+1.2*(x-1)**2,spring=x=>x<=0?0:x>=1?1:1-Math.exp(-6*x)*Math.cos(11*x);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// camera keys: [time, x, y, scale]
+const keys=(t,ks,e=io)=>{if(t<=ks[0][0])return ks[0].slice(1);for(let i=1;i<ks.length;i++)if(t<ks[i][0]){const k=e((t-ks[i-1][0])/(ks[i][0]-ks[i-1][0]));return ks[i].slice(1).map((v,j)=>L(ks[i-1][j+1],v,k))}return ks.at(-1).slice(1)};
+
+window.DURATION=5;const N='#25315B',R='#FF6B57',Y='#FFC54A',M='#3FB69A',W='#FFF9EE';
+window.seek=t=>{let s='';const T=(x,y,sx,sy,r,h)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${sx} ${sy})">${h}</g>`;const up=(a,d=.6)=>spring(P(t,a,d));const cx=io(P(t,2.6,.7));
+s+=`<circle cx="${1010-cx*60}" cy="${L(760,170,out(P(t,0,.8)))}" r="92" fill="${Y}"/>`;
+[[40,250],[210,330],[930,300],[1110,230],[1290,340]].forEach(([x,h],i)=>{const k=up(.08+i*.06);let w='';for(let a=0;a<3;a++)for(let b=0;b<Math.floor(h/70)-1;b++)w+=`<rect x="${22+a*42}" y="${-h+28+b*62}" width="24" height="32" fill="#FFE9C7"/>`;s+=T(x-cx*90,600,1,k,0,`<rect y="${-h}" width="150" height="${h}" fill="#F8CF93"/>${w}`)});
+s+=`<rect y="600" width="1280" height="120" fill="${M}"/><rect y="600" width="1280" height="14" fill="#2F9880"/>`;
+const b=up(.35,.7),X=L(640,820,cx);let aw='';for(let i=0;i<7;i++)aw+=`<path d="M${-196+i*56} -200h56v44a28 28 0 0 1 -56 0z" fill="${i%2?W:R}"/>`;
+s+=T(X,600,2-b,b,0,`<rect x="-180" y="-340" width="360" height="340" fill="${N}"/><rect x="0" y="-340" width="180" height="340" fill="#1C2648"/><rect x="-150" y="-140" width="160" height="96" fill="#9ADBE8"/><path d="M-150 -44L-60 -140H-10L-100 -44Z" fill="#C6EEF4"/><rect x="50" y="-146" width="96" height="146" fill="${Y}"/><circle cx="130" cy="-70" r="7" fill="${N}"/>${aw}`);
+const k=P(t,.95,1.2),dr=back(P(t,.95,.35)),sw=Math.sin(k*17)*13*(1-k);s+=T(X,L(-120,196,dr),1,1,sw,`<path d="M-90 0V26M90 0V26" stroke="${N}" stroke-width="6"/><rect x="-165" y="24" width="330" height="66" rx="12" fill="${W}"/><text x="0" y="70" text-anchor="middle" fill="${R}">First sales job</text>`);
+[0,1,2].forEach(i=>{const q=P(t,1.45+i*.16,.8);if(q>0&&q<1)s+=`<circle cx="${X}" cy="255" r="${190+out(q)*190}" fill="none" stroke="${R}" stroke-width="${12*(1-q)}"/>`});
+const w=out(P(t,1.75,.8)),px=L(-160,300,w),st=(1-P(t,1.75,.8))*Math.sin(t*26),bl=Math.abs(Math.sin(t*3))*3;const arm=L(20,-38,back(P(t,2.35,.4)));
+s+=T(px,600,1,1,0,`<g transform="translate(0 ${-Math.abs(st)*12})"><path d="M-20 -120L${-24-st*30} -4M20 -120L${24+st*30} -4" stroke="${N}" stroke-width="30" stroke-linecap="round"/><rect x="-52" y="${-268-bl}" width="104" height="${160+bl}" rx="44" fill="${R}"/><circle cy="${-316-bl}" r="46" fill="#B9714B"/><path d="M-48 ${-316-bl}a48 48 0 0 1 96 -10q-50 6 -96 10z" fill="${N}"/><g transform="translate(26 ${-226-bl}) rotate(${arm})"><path d="M0 0H96" stroke="#E4533F" stroke-width="28" stroke-linecap="round"/><circle cx="104" r="16" fill="#B9714B"/>${t<3?`<rect x="104" y="-6" width="40" height="12" fill="${N}"/><circle cx="180" r="40" fill="#C6EEF4" stroke="${N}" stroke-width="12"/>`:''}</g></g>`);
+const e=P(t,3,.95),ek=io(e),ex=L(430,X+98,ek),ey=L(300,520,ek)-Math.sin(ek*3.14)*190;for(let i=1;i<9;i++){const q=ek-i*.05;if(q>0&&e<1)s+=`<circle cx="${L(430,X+98,q)}" cy="${L(300,520,q)-Math.sin(q*3.14)*190}" r="${8-i*.7}" fill="${W}"/>`}
+if(t>2.95&&e<1){const z=back(P(t,2.98,.2))*L(1,.5,inn(e));s+=T(ex,ey,z,z,L(-14,20,ek),`<rect x="-62" y="-42" width="124" height="84" rx="8" fill="${W}"/><path d="M-62 -36L0 14L62 -36" fill="none" stroke="${N}" stroke-width="8"/>`)}
+const c=back(P(t,3.98,.4));if(t>3.98)s+=T(X+98,430,c,c,(1-c)*-40,`<circle r="58" fill="${M}" stroke="${W}" stroke-width="10"/><path d="M-26 2L-7 21L27 -18" fill="none" stroke="${W}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>`);$('#g').innerHTML=s};seek(0)</script></body></html>

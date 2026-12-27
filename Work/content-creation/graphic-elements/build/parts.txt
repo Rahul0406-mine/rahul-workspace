@@ -1,0 +1,76 @@
+# code|family|name|drawing|what it does|how it moves|parts
+=P
+ln|Lines|Straight line|l 15 40 105 40|Divides, joins or carries a scale|Draws from one end to the other
+dl|Lines|Dashed line|l 12 40 108 40 d|Marks something planned, weak or not solid|Draws, or a dot travels along it
+cu|Lines|Curved line|p M12,62_C40,8_80,72_108,18|Joins two things without a hard corner|Draws along the curve
+elb|Lines|Elbow line|p M16,20_H60_V60_H104|Joins boxes with square corners|Draws from the parent to each child
+ar|Lines|Straight arrow|a 14 40 104 40|Shows direction or what comes next|Draws, then the head lands
+ca|Lines|Curved arrow|p M14,60_Q55,4_100,46;p M88,44_L101,48_L103,34|Points at something or hands it over|Draws along the curve
+sline|Lines|Chart line|p M10,64_L34,50_L56,54_L80,28_L110,12 o3|Shows a value over time|Draws from left to right
+ul|Lines|Underline|t 60 42 word T;p M34,52_Q60,46_88,53 o3|Stresses a word|Draws under the word
+st|Lines|Strike-through|t 60 48 word T;l 30 42 90 40 o3|Shows the old or wrong option|Draws across the word
+tk|Lines|Tick marks|l 12 50 108 50;l 24 44 24 50;l 42 44 42 50;l 60 38 60 50;l 78 44 78 50;l 96 44 96 50|Marks the steps on a scale|Fades in with the scale
+gl|Lines|Chart grid lines|l 14 18 106 18 g;l 14 34 106 34 g;l 14 50 106 50 g;l 14 66 106 66|Helps read a value off a chart|Fades in before the data
+brk|Lines|Corner brackets|p M28,26_V14_H42;p M78,14_H92_V26;p M92,54_V66_H78;p M42,66_H28_V54|Frames the thing to look at|Closes in on the target
+circ|Lines|Hand-drawn circle|x 42 38 36;p M34,42_C30,16_92,14_92,38_C92,66_30,64_36,36 o3|Rings one detail on a picture|Draws round the detail
+obox|Lines|Outline box round a detail|x 24 22 60;x 40 40 40;x 24 58 50;r 32 32 56 18 5 o3|Picks out one phrase, row or button|Draws round it, or jumps to the next one
+db|Lines|Dashed box|r 24 16 72 48 6 d|An empty slot, or something still missing|Fills when the item lands
+wavl|Lines|Sound arcs|c 30 40 7 f;p M46,26_Q58,40_46,54;p M58,18_Q76,40_58,62;p M70,10_Q94,40_70,70|Shows a sound or a call|Pulses outward
+bx|Shapes|Box|r 24 16 72 48 7|Holds almost everything else|Pops, slides or rises in
+pil|Shapes|Pill shape|r 20 28 80 24 12|Base of labels, chips and buttons|Pops in, or opens from a dot
+sqc|Shapes|Small square or cell|r 30 16 14 14 2 b;r 47 16 14 14 2 b;r 64 16 14 14 2 m;r 30 33 14 14 2 b;r 47 33 14 14 2 m;r 64 33 14 14 2 m;r 30 50 14 14 2 k;r 47 50 14 14 2 m;r 64 50 14 14 2 m|One unit in a grid, month or meter|Fills one after another
+bar|Shapes|Bar|r 18 30 84 18 3 b|Length shows the amount|Grows from its base
+trk|Shapes|Empty track behind a bar|r 14 32 92 14 7 m;r 14 32 40 14 7 b|Shows the full amount behind the part|Stays still while the bar fills
+ci|Shapes|Circle|c 60 40 26|Holds a number, icon, person or idea|Pops in from its centre
+dot|Shapes|Dot|c 60 40 7 f|A data point, a list mark or a moving token|Travels, lights up or pops
+el|Shapes|Oval|e 60 40 40 22|A start point or an actor in a flow|Not seen moving
+rg|Shapes|Ring|c 60 40 25 k9|Base of a donut or timer, or a pulse|Fills round, or spreads outward
+dia|Shapes|Diamond|p M60,12_L98,40_L60,68_L22,40_Z|A decision in a flow|Not seen moving
+tri|Shapes|Triangle|p M60,12_L98,66_H22_Z|Base of a pyramid or a play mark|Builds level by level
+tz|Shapes|Trapezoid|p M20,22_H100_L82,58_H38_Z|One stage of a funnel|Drops in under the last one
+wg|Shapes|Wedge|p M60,62_L30,18_A52,52_0_0,1_92,20_Z b|One slice of a pie or wheel|Not seen moving
+slab|Shapes|Step or slab with depth|p M20,34_L50,22_L100,30_L70,44_Z b;p M20,34_V48_L70,60_V44_Z m;p M70,60_L100,44_V30_L70,44_Z|A level that feels solid|Stacks or lights up
+poly|Shapes|Many-sided shape|p M60,12_L92,32_L82,64_L38,66_L26,34_Z g;p M60,24_L82,36_L70,58_L46,56_L40,38_Z b5|The outline inside a radar chart|Not seen moving
+area|Shapes|Filled area under a line|p M12,64_L34,46_L58,52_L82,26_L108,16_V66_H12_Z b5;p M12,64_L34,46_L58,52_L82,26_L108,16|Gives a chart line more weight|Fills in behind the line
+bubs|Shapes|Speech bubble shape|p M24,18_H96_V52_H54_L40,66_V52_H24_Z|Turns words into speech|Pops in, then its words type
+band|Shapes|Thick arrow piece|p M20,26_H80_L100,40_L80,54_H20_L36,40_Z k|Carries a number and points on to the next|Not seen moving
+burst|Shapes|Burst or star|p M60,8_L67,28_L88,20_L78,38_L100,46_L78,50_L84,70_L64,58_L52,74_L50,55_L28,60_L42,44_L22,32_L44,31_L40,12_L54,26_Z k|Makes a result feel big|Spins or bursts out
+pin|Shapes|Map pin|p M60,68_C40,44_40,16_60,14_C80,16_80,44_60,68_Z k;c 60 32 7 w|Marks a place|Drops onto the map
+star|Shapes|Star or sparkle|p M60,12_Q64,36_90,40_Q64,44_60,68_Q56,44_30,40_Q56,36_60,12_Z k|A rating or a small bullet mark|Glints or fades in
+flag|Shapes|Flag|l 42 12 42 70;p M42,14_L86,26_L42,40_Z k|A goal or a deadline|Arrives with its card
+ck|Marks and signs|Check mark|p M34,42_L52,60_L88,20 g3|Done, right or included|Draws or pops on a row
+xx|Marks and signs|Cross|p M40,20_L80,60 o3;p M80,20_L40,60 o3|Wrong, missing or cancelled|Draws over the thing
+qm|Marks and signs|Question mark|t 60 58 ? X|Something unknown or still to answer|Pops, then gives way to the answer
+ex|Marks and signs|Warning mark|p M60,12_L96,66_H24_Z k;t 60 59 ! TW|A risk or a disclaimer|Pops in
+sign|Marks and signs|Greater or less than sign|p M42,18_L82,40_L42,62|Says which side wins|Pops between two cards
+cur|Marks and signs|Cursor|p M48,14_L48,62_L60,51_L68,68_L76,64_L68,48_L84,47_Z f|Shows who acts, or where to look|Moves, then clicks
+mk|Marks and signs|Marker swipe|p M20,32_L98,28_L104,50_L24,54_Z h;t 60 48 word T|Hand-made stress on a key word|Swipes across from the left
+hl|Marks and signs|Highlight block behind words|r 24 26 72 28 2 h;t 60 47 word T|Stresses a word, phrase or sentence|Sweeps along the line
+sel|Marks and signs|Selection box with handles|r 22 24 76 32 0 b1;c 22 24 4 b;c 98 56 4 b;t 60 47 word T|Makes a word look selected|Drags open over the word
+hd|Text|Headline text|t 60 50 Headline H|The line read first|Types, blurs in or slides up
+lb|Text|Small label text|t 60 44 label L|Names a part|Fades in after its part
+kw|Text|One word in the accent colour|t 38 46 one L;t 78 46 word LK|Pulls the eye to the point|Changes colour as it is said
+num|Text|Number|t 60 60 3 X|Gives the order or the amount|Pops, or counts up
+mono|Text|Code-style text|t 60 45 >_run_plan M|Looks like a tool or a terminal|Types letter by letter
+ital|Text|Slanted serif text|t 60 48 so_much I|Adds a softer second voice|Builds word by word
+hw|Text|Handwritten text|t 60 48 by_hand W|Feels personal and quick|Writes on
+pix|Text|Pixel lettering|r 26 28 6 24 0 f;r 32 28 12 6 0 f;r 32 46 12 6 0 f;r 52 28 6 24 0 f;r 58 46 12 6 0 f;r 78 28 6 24 0 f;r 84 28 8 6 0 f;r 84 46 8 6 0 f;r 90 28 6 24 0 f|Old computer look|Assembles from blocks
+cut|Pictures and figures|Cut-out person|c 60 26 12 m;p M34,72_Q36,42_60,42_Q84,42_86,72_Z m|Puts a face in front of the design|Slides in or shrinks to a circle
+ph|Pictures and figures|Photo or picture|r 22 14 76 52 4;c 42 30 6 k;p M22,58_L46,40_L62,52_L78,36_L98,54_V66_H22_Z m|Shows the real thing|Zooms, slides or swaps
+av|Pictures and figures|Round person picture|c 60 40 26;c 60 33 9 f;p M42,58_Q60,38_78,58_Z f|Stands for a person or an owner|Pops in beside a row
+stick|Pictures and figures|Stick figure|c 60 20 9;l 60 29 60 50;l 42 38 78 38;l 60 50 46 70;l 60 50 74 70|Plays the customer, owner or user|Pops in and changes pose
+masc|Pictures and figures|Mascot|r 38 22 44 34 8 k;r 48 32 6 9 0 w;r 66 32 6 9 0 w;r 44 56 7 10 0 k;r 69 56 7 10 0 k|A repeating character that carries the story|Pops, walks or peeks over a card
+ic|Pictures and figures|Icon|c 60 40 11;l 60 18 60 25;l 60 55 60 62;l 38 40 45 40;l 75 40 82 40;l 44 24 49 29;l 71 51 76 56;l 76 24 71 29;l 49 51 44 56|Says a word without writing it|Pops in one by one
+lg|Pictures and figures|Logo|r 40 20 40 40 10 b;t 60 48 A TW|Names a tool or company|Pops in
+emo|Pictures and figures|Emoji|c 60 40 25 h;c 51 34 3 f;c 69 34 3 f;p M47,46_Q60,60_73,46|A quick mood or topic sign|Not seen moving alone
+obj|Pictures and figures|Drawn object|p M28,40_L60,16_L92,40_V68_H28_Z;r 52 48 16 20 0 k|A thing that stands for the idea, like a house or a key|Grows, falls, breaks or is carried over
+o3d|Pictures and figures|3D object|p M60,10_L94,26_L60,42_L26,26_Z m;p M26,26_V56_L60,72_V42_Z b;p M94,26_V56_L60,72_V42_Z|Adds depth and weight|Turns, or the camera flies past
+land|Pictures and figures|Map shape|p M18,28_L40,16_L62,24_L88,14_L104,32_L96,56_L66,66_L40,58_L20,54_Z m|Ground for places|Slides in before the pins
+coin|Pictures and figures|Coin|c 60 40 24 h;c 60 40 24;t 60 50 $ T|Money, in a small moving form|Pops, stacks or travels
+glow|Surface effects|Glow|c 60 40 34 k1;c 60 40 24 k2;c 60 40 12 k|Pulls the eye on a dark ground|Swells behind the object
+light|Surface effects|Light running round a border|r 22 16 76 48 8;p M50,16_H90_Q98,16_98,26 o5|Keeps a still card alive|Travels round the edge
+grad|Surface effects|Colour fade|r 16 14 88 52 6 G|Gives a flat ground depth|Stays still behind the content
+blur|Surface effects|Blurred ground|r 18 14 84 52 6 B;r 40 28 40 24 4 w|Pushes the back away from the point|Blurs as the card lands
+dim|Surface effects|Dimmed rest|x 24 16 60 g;x 24 28 50 g;r 20 36 80 14 3 k;x 24 58 56 g|Leaves one item lit|The rest fades down
+grid|Surface effects|Grid or dot ground|p M20,12_V68_M36,12_V68_M52,12_V68_M68,12_V68_M84,12_V68_M100,12_V68_M12,20_H108_M12,36_H108_M12,52_H108_M12,66_H108 g|Makes the ground feel like a canvas|Drifts slowly
+paper|Surface effects|Paper ground|p M24,8_H88_L100,20_V72_H24_Z;p M88,8_V20_H100|Makes digital text feel printed|Not seen moving

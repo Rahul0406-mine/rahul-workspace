@@ -1,0 +1,37 @@
+{
+ "id": "vermeer_net",
+ "picture_file": "vermeer-real-2.jpg",
+ "picture_size": "3840x4548",
+ "patch_box": [
+  1610,
+  1900,
+  370,
+  420
+ ],
+ "tile": "vermeer_net_tile.png",
+ "tile_size": 580,
+ "pixels_per_post_pixel": 1.4,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#D2AF93",
+   "share": 0.29
+  },
+  {
+   "hex": "#E6BDA4",
+   "share": 0.28
+  },
+  {
+   "hex": "#BD9C81",
+   "share": 0.2
+  },
+  {
+   "hex": "#A5866A",
+   "share": 0.16
+  },
+  {
+   "hex": "#856A53",
+   "share": 0.07
+  }
+ ]
+}

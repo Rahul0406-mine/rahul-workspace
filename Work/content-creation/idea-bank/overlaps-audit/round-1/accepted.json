@@ -1,0 +1,4 @@
+{"note":"Rahul's coordinator read every ChatGPT find against the points, Dec 25 2026. Numbers are those of each topic's audit file; -ids.json maps them to bank ids. W checked separately.",
+"cold-email-copy":{"D":[[97,68],[76,103],[46,131],[40,119],[78,128]],"M":[[128,132],[99,148]],"X_ok":[[125,12],[134,112]],"rejected":{"D":[[4,13]],"M":[[27,102],[13,4]],"X":[[47,65],[46,87],[97,136],[131,106]]}},
+"sending-infrastructure":{"D":[[57,58],[61,84],[63,64]],"M":[[70,75],[70,73],[20,24]],"X_ok":[[31,15],[102,126]],"rejected":{"D":[[2,61]]}},
+"list-building":{"D":[[35,157],[123,170]],"M":[[57,84],[86,167],[83,147]],"X_ok":[[4,146],[45,106],[102,104],[102,140],[127,129],[156,175]],"rejected":{"X":[[23,106]]}}}

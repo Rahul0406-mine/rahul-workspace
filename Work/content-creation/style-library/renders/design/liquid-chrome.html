@@ -1,0 +1,45 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&display=swap" rel=stylesheet>
+<style>*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden;background:#d9dcef;font-family:Unbounded;color:#0c0d22}canvas{position:absolute;left:0;top:0;width:1080px;height:1350px}
+h1{position:absolute;left:60px;top:912px;width:980px;font-weight:800;font-size:70px;line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
+p,b{position:absolute;bottom:58px;font-weight:500;font-size:28px;line-height:1.4;letter-spacing:-.02em}p{left:62px}b{right:60px;font-weight:700}</style>
+<canvas id=c width=1080 height=1350></canvas><h1>Find the buying signal before you write the email</h1><p>Watch: a company posts<br>its first sales job.</p><b>Rahul on GTM</b>
+<script>
+const W=1080,H=1350,x=c.getContext('2d'),I=x.createImageData(W,H),D=I.data;
+const {sin,cos,sqrt,abs,max,min,exp,atan2,hypot,PI}=Math;
+const sm=(a,b,k)=>{const h=max(k-abs(a-b),0)/k;return min(a,b)-h*h*h*k/6};
+const arc=(px,py,pz,R,r,a0,a1)=>{let a=atan2(py,px);if(a<a0)a+=2*PI;if(a>a1){const m=(a0+a1)/2+PI;a=a>m?a0:a1}return hypot(px-R*cos(a),py-R*sin(a),pz)-r};
+const drops=[[-1.25,-.62,.1,.15],[-1.42,-.98,0,.075],[1.38,.88,.1,.17],[1.13,1.2,0,.08],[-.98,1.13,.1,.11]];
+function f(X,Y,Z){ // y up
+ const w=.035*sin(X*3.1+1)*cos(Y*2.7)+.02*sin(Y*6+X*3);
+ let d=arc(X,Y,Z,.43,.165,-PI,PI);
+ // right stem of the a
+ {const y=max(-.36,min(.42,Y));d=sm(d,hypot(X-.47,Y-y,Z)-.15,.16)}
+ // hook from stem to outer ring
+ d=sm(d,arc(X-.745,Y+.36,Z,.275,.135,PI,2*PI),.2);
+ // outer ring, open at lower right
+ d=sm(d,arc(X,Y,Z,1.02,.15,-.33,PI*2-.92),.2);
+ for(const[a,b,e,r]of drops)d=sm(d,hypot(X-a,Y-b,Z-e)-r,.22);
+ return (d+w)*.8}
+const cy=.75;const ca=cos(-.32),sa=sin(-.32),cb=cos(.2),sb=sin(.2);
+const rot=(X,Y,Z)=>{const a=X*ca+Z*sa,b=-X*sa+Z*ca;return[a,Y*cb-b*sb,Y*sb+b*cb]};
+const mix=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t],ss=(a,b,v)=>{v=min(1,max(0,(v-a)/(b-a)));return v*v*(3-2*v)};
+function env(X,Y,Z){ // studio: dark floor, bright horizon, softboxes, colour tint
+ const wv=Y+.10*sin(X*4+Z*3)+.05*sin(X*9);let k;
+ if(wv<0)k=mix([14,14,34],[88,84,150],ss(-.75,-.05,wv));else k=mix([255,255,255],[120,134,190],ss(.0,.55,wv));
+ k=mix(k,[16,17,40],ss(.42,.52,wv)*(1-ss(.62,.74,wv)));k=mix(k,[250,252,255],ss(.72,.8,wv));
+ k=mix(k,[255,150,190],.42*exp(-((X+.65)**2+(Y-.1)**2)*7));k=mix(k,[110,215,255],.5*exp(-((X-.7)**2+(Y+.12)**2)*6));k=mix(k,[255,196,120],.4*exp(-((X-.1)**2+(Y+.55)**2)*9));
+ return k}
+function shade(px,py){const u=(px-540)/330,v=-(py-450)/330;let ro=rot(u*.0,v*.0,5),t;const l=hypot(u,v,5);let rd=rot(u/l,v/l,-5/l);
+ // bounding
+ let T=3.2,h=1;for(let i=0;i<90&&T<7.2;i++){h=f(ro[0]+rd[0]*T,ro[1]+rd[1]*T,ro[2]+rd[2]*T);if(h<.0012)break;T+=h}
+ if(h>=.004)return null;const p=[ro[0]+rd[0]*T,ro[1]+rd[1]*T,ro[2]+rd[2]*T],e=.0015;
+ let n=[f(p[0]+e,p[1],p[2])-f(p[0]-e,p[1],p[2]),f(p[0],p[1]+e,p[2])-f(p[0],p[1]-e,p[2]),f(p[0],p[1],p[2]+e)-f(p[0],p[1],p[2]-e)];const L=hypot(...n);n=n.map(q=>q/L);
+ const dn=rd[0]*n[0]+rd[1]*n[1]+rd[2]*n[2],r=rd.map((q,i)=>q-2*dn*n[i]);
+ let hit=0,tt=.04;for(let i=0;i<26;i++){const q=f(p[0]+r[0]*tt,p[1]+r[1]*tt,p[2]+r[2]*tt);if(q<.003){hit=1;break}tt+=q;if(tt>2.4)break}
+ let k=env(...r);if(hit){const q=[p[0]+r[0]*tt,p[1]+r[1]*tt,p[2]+r[2]*tt];let m=[f(q[0]+e,q[1],q[2])-f(q[0]-e,q[1],q[2]),f(q[0],q[1]+e,q[2])-f(q[0],q[1]-e,q[2]),f(q[0],q[1],q[2]+e)-f(q[0],q[1],q[2]-e)];const M=hypot(...m);m=m.map(z=>z/M);const g=r[0]*m[0]+r[1]*m[1]+r[2]*m[2];k=env(...r.map((z,i)=>z-2*g*m[i])).map(z=>z*.72)}
+ const fr=(1+dn)**4;return mix(k,[235,238,255],fr*.55)}
+for(let j=0;j<H;j++)for(let i=0;i<W;i++){
+ const q=(j*W+i)*4,gx=(i-540)/760,gy=(j-430)/760;let bg=mix([246,247,255],[196,200,232],ss(0,1.15,hypot(gx,gy)));bg=mix(bg,[255,205,222],.5*exp(-((gx+.62)**2+(gy-.35)**2)*5));bg=mix(bg,[176,226,255],.6*exp(-((gx-.62)**2+(gy+.35)**2)*5));
+ let s=[0,0,0];if(j<905){for(const[a,b]of[[.25,.25],[.75,.25],[.25,.75],[.75,.75]]){const k=shade(i+a,j+b)||bg;s[0]+=k[0]/4;s[1]+=k[1]/4;s[2]+=k[2]/4}}else s=bg;
+ D[q]=s[0];D[q+1]=s[1];D[q+2]=s[2];D[q+3]=255}
+x.putImageData(I,0,0)</script>

@@ -1,0 +1,26 @@
+<section id="best-2" data-transition="fade" style="background:#F5F3EC; color:#16202B; font-family:'IBM Plex Sans', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:36px">
+<p style="font-size:24px; font-weight:600; letter-spacing:4px; text-transform:uppercase; color:#8A5A00">Best parts · 2 of 2 · Routing, replies, safety</p>
+<h2 style="font-size:60px; font-weight:600; line-height:1.1">Where the AI stops and a human decides</h2>
+<div style="display:flex; flex-direction:row; gap:32px">
+<div style="flex:1; display:flex; flex-direction:column; gap:14px; background:#FCFBF7; border:1px solid #DDD8CB; border-radius:16px; padding:36px">
+<p style="font-size:24px; font-family:'JetBrains Mono', monospace; color:#5F6B76">lib/outbound/engine/</p>
+<p style="font-size:30px; font-weight:600; font-family:'JetBrains Mono', monospace"><a href="https://github.com/getaero-io/gtm-signal-scoring/blob/9b89a18/lib/outbound/engine/router.ts"><span style="color:#8A5A00">router.ts</span></a></p>
+<p style="font-size:26px; line-height:1.35">436 lines. Sends qualified leads to reps round-robin and syncs the CRM.</p>
+<p style="font-size:26px; line-height:1.35; color:#4B5866"><b>Why it helps:</b> a full routing decision with an audit trail.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:14px; background:#FCFBF7; border:1px solid #DDD8CB; border-radius:16px; padding:36px">
+<p style="font-size:24px; font-family:'JetBrains Mono', monospace; color:#5F6B76">lib/outbound/safety/</p>
+<p style="font-size:30px; font-weight:600; font-family:'JetBrains Mono', monospace"><a href="https://github.com/getaero-io/gtm-signal-scoring/blob/9b89a18/lib/outbound/safety/message-queue.ts"><span style="color:#8A5A00">message-queue.ts</span></a></p>
+<p style="font-size:26px; line-height:1.35">222 lines. Holds each approved reply for 60 seconds so a human can undo it.</p>
+<p style="font-size:26px; line-height:1.35; color:#4B5866"><b>Why it helps:</b> the pattern for never sending something a person cannot stop.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:14px; background:#FCFBF7; border:1px solid #DDD8CB; border-radius:16px; padding:36px">
+<p style="font-size:24px; font-family:'JetBrains Mono', monospace; color:#5F6B76">lib/outbound/lemlist/</p>
+<p style="font-size:30px; font-weight:600; font-family:'JetBrains Mono', monospace"><a href="https://github.com/getaero-io/gtm-signal-scoring/blob/9b89a18/lib/outbound/lemlist/draft-reply.ts"><span style="color:#8A5A00">draft-reply.ts</span></a></p>
+<p style="font-size:26px; line-height:1.35">Marks the prospect's reply as untrusted input before the LLM sees it (lines 84 and 254).</p>
+<p style="font-size:26px; line-height:1.35; color:#4B5866"><b>Why it helps:</b> a small, copyable defense against prompt injection.</p>
+</div>
+</div>
+<p style="position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; color:#5F6B76">Line counts and contents checked on disk · 5 / 10</p>
+<aside>These three are the safety story. The queue and the untrusted-input rule are the two ideas most worth copying into any outbound workflow that has an LLM writing to real people.</aside>
+</section>

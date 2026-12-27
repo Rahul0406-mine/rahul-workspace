@@ -1,0 +1,37 @@
+{
+ "id": "greek_clay",
+ "picture_file": "greek-vase-real-1.jpg",
+ "picture_size": "1920x1815",
+ "patch_box": [
+  620,
+  1230,
+  300,
+  110
+ ],
+ "tile": "greek_clay_tile.png",
+ "tile_size": 560,
+ "pixels_per_post_pixel": 2,
+ "picture_scale": 1.0,
+ "palette": [
+  {
+   "hex": "#CE6438",
+   "share": 0.43
+  },
+  {
+   "hex": "#DC7140",
+   "share": 0.23
+  },
+  {
+   "hex": "#D86534",
+   "share": 0.19
+  },
+  {
+   "hex": "#F1834B",
+   "share": 0.11
+  },
+  {
+   "hex": "#FDA061",
+   "share": 0.04
+  }
+ ]
+}

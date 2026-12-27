@@ -1,0 +1,2381 @@
+[
+ {
+  "id": "clean-neutral",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Clean neutral",
+  "oneLine": "The honest look: correct white balance, a touch of contrast, nothing else. Sometimes called a Rec. 709 look after the video standard.",
+  "recognize": {
+   "color": "True whites, natural skin, about 5% extra saturation",
+   "type": "Any typeface works because the image stays out of the way",
+   "light": "Gentle contrast, detail kept in shadows and highlights",
+   "shape": "Suits plain framing and screen recordings side by side"
+  },
+  "usedWell": "Product demos, software tutorials, interviews and news",
+  "gtm": "You at a desk explaining a workflow, then a cut to the screen recording. Whites match in both, so the cut feels smooth.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Natural color video still of a person speaking at a desk, correct white balance, true to life skin, clean whites, gentle contrast, detail in shadows and highlights, no color tint, modern tutorial look",
+  "recipe": "Load luts/clean-neutral.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Set white balance on a white sheet first. Contrast +10, saturation +5. Use at 100%.",
+  "watchOut": "Looks like no choice was made at all. It needs strong framing or graphics to be remembered.",
+  "related": [
+   "bright-airy",
+   "kodak-2383"
+  ],
+  "links": [],
+  "lut": "luts/clean-neutral.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Clean neutral on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Natural skin and white walls with slightly deeper blacks than the original",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/clean-neutral-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Clean neutral on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Blue and green stay true, only a little more contrast",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/clean-neutral-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "teal-orange",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Teal and orange",
+  "oneLine": "The blockbuster grade: skin pushed warm, everything else pushed toward teal so people stand out.",
+  "recognize": {
+   "color": "Shadows toward #0A5A6A, skin and lights toward #FFA257, greens muted",
+   "type": "Bold condensed sans captions in white, one orange word",
+   "light": "Medium high contrast, rich shadows",
+   "shape": "Works best with one person against a cooler background"
+  },
+  "usedWell": "Big studio action films such as Transformers and Mad Max: Fury Road",
+  "gtm": "A talking head against a blue-lit wall. Your face reads warm and near, the background falls away.",
+  "effort": {
+   "score": 2,
+   "why": "LUT plus a check that skin is not too orange"
+  },
+  "prompt": "Cinematic video still of a person in a city street, warm orange skin against teal shadows and teal background, medium high contrast, muted greens, soft practical lights, blockbuster color grade",
+  "recipe": "Load luts/teal-orange.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Set intensity to 40 to 60% for talking heads. Wear navy or gray, and light the wall with a cool lamp.",
+  "watchOut": "At full strength skin looks like fake tan. It is also the most used grade on YouTube.",
+  "related": [
+   "kodak-2383",
+   "cinestill-800t"
+  ],
+  "links": [],
+  "lut": "luts/teal-orange.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Teal and orange on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Skin and wood turn warmer while shadows in the street turn teal",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/teal-orange-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Teal and orange on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The deep blue lake shifts clearly to teal",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/teal-orange-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "kodak-2383",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Kodak 2383 cinema print",
+  "oneLine": "The look of the Kodak film stock that cinema prints were made on: rich, slightly warm highlights and cool deep shadows.",
+  "recognize": {
+   "color": "Warm cream highlights, blue-green shadows, dense blues",
+   "type": "Small clean sans or elegant serif titles with wide margins",
+   "light": "S-shaped contrast: soft highlight roll-off and deep but not empty blacks",
+   "shape": "Widescreen framing, slow shots"
+  },
+  "usedWell": "Cinema prints for decades. DaVinci Resolve ships its own 2383 film look",
+  "gtm": "Opening shots of an article video: the notebook, the street, your hands typing, then the title.",
+  "effort": {
+   "score": 2,
+   "why": "Needs well exposed footage before the LUT"
+  },
+  "prompt": "Cinema print look, warm creamy highlights, deep blue-green shadows, dense blue sky, soft highlight roll-off, rich contrast, natural skin, 35 mm motion picture still",
+  "recipe": "Load luts/kodak-2383.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Expose a little bright, then apply at 60 to 80%. DaVinci Resolve also has a built-in Kodak 2383 film look for log footage.",
+  "watchOut": "On dark footage it crushes faces. Lift exposure first.",
+  "related": [
+   "teal-orange",
+   "fuji-eterna"
+  ],
+  "links": [
+   {
+    "label": "Kodak: motion picture print film",
+    "url": "https://www.kodak.com/en/motion/product/post/print-films/vision-color-2383-3383/"
+   }
+  ],
+  "lut": "luts/kodak-2383.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Kodak 2383 cinema print on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Creamy walls, dense blacks in the jacket straps, natural skin",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/kodak-2383-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Kodak 2383 cinema print on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Blue becomes denser and leans to cyan, shadows go deep",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/kodak-2383-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "portra-400",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Kodak Portra 400",
+  "oneLine": "The portrait and wedding favorite: soft contrast, warm light and gentle, flattering skin.",
+  "recognize": {
+   "color": "Creamy warm highlights, calm greens, slightly pale blues",
+   "type": "Quiet serif or light sans, cream #FBF3E6 backgrounds",
+   "light": "Low contrast, open shadows, bright midtones",
+   "shape": "Portraits near windows, soft backgrounds"
+  },
+  "usedWell": "Portrait, wedding and lifestyle photography",
+  "gtm": "Your profile photo, carousel covers and behind the scenes shots all share this warm, human tone.",
+  "effort": {
+   "score": 2,
+   "why": "LUT plus fine grain and good soft light"
+  },
+  "prompt": "Portrait on Kodak Portra 400 film, soft contrast, creamy warm highlights, flattering skin, muted greens, fine grain, window light, slightly overexposed, calm natural mood",
+  "recipe": "Load luts/portra-400.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Expose one stop bright, use at 70 to 100%, add 10 to 15% fine grain in the editor.",
+  "watchOut": "Too much fade makes it look like an old phone filter.",
+  "related": [
+   "fuji-pro-400h",
+   "kodak-gold-200"
+  ],
+  "links": [
+   {
+    "label": "Wikipedia: Kodak Portra",
+    "url": "https://en.wikipedia.org/wiki/Kodak_Portra"
+   }
+  ],
+  "lut": "luts/portra-400.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Kodak Portra 400 on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Open shadows in the face and creamy walls",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/portra-400-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Kodak Portra 400 on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Greens calm down and blue turns softer and grayer",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/portra-400-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "kodak-gold-200",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Kodak Gold 200",
+  "oneLine": "The family holiday film: sunny, yellow-warm and nostalgic.",
+  "recognize": {
+   "color": "Yellow highlights #FFC83A, warm reds, olive greens",
+   "type": "Rounded friendly sans or handwriting",
+   "light": "Medium contrast, slightly lifted blacks, visible grain",
+   "shape": "Snapshots, sun, casual framing"
+  },
+  "usedWell": "Everyday family photography since the 1980s and today's film revival",
+  "gtm": "A story post about how you began learning GTM, with casual photos of your desk and walks.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Kodak Gold 200 film snapshot, sunny yellow warmth, olive greens, warm reds, visible grain, slightly lifted blacks, casual nostalgic afternoon light",
+  "recipe": "Load luts/kodak-gold-200.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 50 to 80% on daylight shots. Add 20% grain.",
+  "watchOut": "Indoor lamps are already yellow, so correct white balance first.",
+  "related": [
+   "portra-400",
+   "golden-warm"
+  ],
+  "links": [],
+  "lut": "luts/kodak-gold-200.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Kodak Gold 200 on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Walls and skin glow yellow-warm",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/kodak-gold-200-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Kodak Gold 200 on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Sky and hills take a yellow cast, water turns olive-gray",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/kodak-gold-200-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "fuji-pro-400h",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Fuji Pro 400H",
+  "oneLine": "A cool, airy portrait film loved for mint greens and pale skin. Fujifilm stopped making it in 2021.",
+  "recognize": {
+   "color": "Mint greens, pale cyan shadows, light pink skin",
+   "type": "Thin serif, lots of white space",
+   "light": "Bright, low contrast, open shadows",
+   "shape": "Light clothes, plants, soft backgrounds"
+  },
+  "usedWell": "Fine art wedding and fashion photography",
+  "gtm": "A calm carousel about focus: pale desk, one plant, short serif lines.",
+  "effort": {
+   "score": 2,
+   "why": "Needs bright soft light to work"
+  },
+  "prompt": "Fuji Pro 400H film portrait, bright and airy, mint green foliage, pale cyan shadows, delicate skin, low contrast, overexposed by one stop, soft daylight",
+  "recipe": "Load luts/fuji-pro-400h.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Overexpose by one stop. Use at 80%. Keep props pale.",
+  "watchOut": "Dull rooms turn gray and flat with it.",
+  "related": [
+   "bright-airy",
+   "portra-400"
+  ],
+  "links": [
+   {
+    "label": "Wikipedia: list of photographic films",
+    "url": "https://en.wikipedia.org/wiki/List_of_photographic_films"
+   }
+  ],
+  "lut": "luts/fuji-pro-400h.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Fuji Pro 400H on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Paler skin, cooler shadows, bright walls",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/fuji-pro-400h-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Fuji Pro 400H on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Greens shift toward mint and shadows open up",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/fuji-pro-400h-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "classic-chrome",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Fuji Classic Chrome",
+  "oneLine": "A Fujifilm camera setting that looks like photos in old documentary magazines: muted color, firm contrast.",
+  "recognize": {
+   "color": "Low saturation, cyan-leaning sky, dry reds",
+   "type": "Magazine serif headline with small caption text",
+   "light": "Hard midtones, deep but readable shadows",
+   "shape": "Street, work and travel scenes"
+  },
+  "usedWell": "Documentary style street and travel photos on Fujifilm cameras",
+  "gtm": "A build log series: screen, notebook, coffee, street, each with a caption like a magazine story.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Documentary magazine photograph, muted colors, cyan-leaning sky, dry reds, firm midtone contrast, deep readable shadows, reportage mood, 35 mm lens",
+  "recipe": "Load luts/classic-chrome.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 100%. On a Fujifilm camera pick the Classic Chrome film simulation instead.",
+  "watchOut": "Skin can look lifeless. Raise warmth slightly for faces.",
+  "related": [
+   "fuji-eterna",
+   "dark-moody"
+  ],
+  "links": [
+   {
+    "label": "Fujifilm film simulation",
+    "url": "https://fujifilm-x.com/global/products/film-simulation/classic-chrome/"
+   }
+  ],
+  "lut": "luts/classic-chrome.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Fuji Classic Chrome on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Muted jacket and walls, firm contrast",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/classic-chrome-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Fuji Classic Chrome on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Blue loses strength and leans to dark cyan",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/classic-chrome-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "fuji-eterna",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Fuji Eterna",
+  "oneLine": "A soft cinema look with low color and gentle contrast, named after Fujifilm motion picture film.",
+  "recognize": {
+   "color": "Quiet, slightly green-gray shadows, pale cream highlights",
+   "type": "Small spaced sans subtitles",
+   "light": "Very soft contrast, no hard whites or blacks",
+   "shape": "Slow handheld shots, natural light"
+  },
+  "usedWell": "Quiet drama films and calm vlogs",
+  "gtm": "A slow \"day of building\" video with subtitles and room sound.",
+  "effort": {
+   "score": 2,
+   "why": "Soft footage needs good light to avoid looking dull"
+  },
+  "prompt": "Soft cinematic film still, low saturation, gentle contrast, greenish gray shadows, pale cream highlights, natural light, quiet drama mood",
+  "recipe": "Load luts/fuji-eterna.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 100% and add a little contrast only on faces.",
+  "watchOut": "On a phone screen in a bright feed it can look washed out.",
+  "related": [
+   "classic-chrome",
+   "faded-matte"
+  ],
+  "links": [
+   {
+    "label": "Fujifilm film simulation",
+    "url": "https://fujifilm-x.com/global/products/film-simulation/eterna/"
+   }
+  ],
+  "lut": "luts/fuji-eterna.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Fuji Eterna on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Soft gray whites and calm skin",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/fuji-eterna-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Fuji Eterna on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Contrast flattens and the blue becomes slate",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/fuji-eterna-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cinestill-800t",
+  "group": "color",
+  "family": "Film stock",
+  "name": "CineStill 800T",
+  "oneLine": "Cinema film made for lamp light, sold for still cameras. Night scenes turn blue and lamps get a red glow.",
+  "recognize": {
+   "color": "Blue shadows #103A6A, warm lamps, red halo around lights",
+   "type": "Neon-like thin sans or mono in white",
+   "light": "High contrast, glowing highlights",
+   "shape": "Night streets, signs, windows, screens in dark rooms"
+  },
+  "usedWell": "Night street photography, gas stations, neon signs",
+  "gtm": "A late night build session: screen glow, one lamp, city window, short text on black.",
+  "effort": {
+   "score": 3,
+   "why": "You need night light sources. The red glow is a separate effect"
+  },
+  "prompt": "Night street on CineStill 800T film, blue shadows, warm lamps with red halation glow, visible grain, reflections, one person under a sign, cinematic",
+  "recipe": "Load luts/cinestill-800t.cube in DaVinci Resolve or CapCut after basic exposure and white balance. The LUT gives color only. For the red glow, copy the clip, keep only the brightest parts, blur 30 px, tint #FF3A1E, blend Screen at 40%.",
+  "watchOut": "By day it just looks too blue. Our two test photos are daylight, so this preview is weaker than the real look.",
+  "related": [
+   "neon-night",
+   "teal-orange"
+  ],
+  "links": [
+   {
+    "label": "CineStill 800T",
+    "url": "https://cinestillfilm.com/"
+   }
+  ],
+  "lut": "luts/cinestill-800t.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "CineStill 800T on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "White street turns cool and blue, a faint red glow at the edges",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/cinestill-800t-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "CineStill 800T on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Lake goes electric blue, lights would glow at night",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/cinestill-800t-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ektar-100",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Kodak Ektar 100",
+  "oneLine": "Very fine grain and loud, clean color. Good for products and landscapes, hard on skin.",
+  "recognize": {
+   "color": "Strong reds and blues, clean whites",
+   "type": "Heavy grotesque sans in white",
+   "light": "High contrast and crisp detail",
+   "shape": "Objects, architecture, bold single colors"
+  },
+  "usedWell": "Landscape, travel and product photography",
+  "gtm": "A flat lay of your tools on one bold paper color for a carousel cover.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Kodak Ektar 100 photograph, vivid clean reds and deep blues, very fine grain, crisp detail, high contrast, bright daylight, bold single color background",
+  "recipe": "Load luts/ektar-100.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 60 to 100% on objects, under 40% on faces.",
+  "watchOut": "Turns skin red.",
+  "related": [
+   "velvia-50",
+   "kodachrome-64"
+  ],
+  "links": [
+   {
+    "label": "Wikipedia: Kodak Ektar",
+    "url": "https://en.wikipedia.org/wiki/Kodak_Ektar"
+   }
+  ],
+  "lut": "luts/ektar-100.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Kodak Ektar 100 on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Skin goes redder, reds in the shirt jump",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/ektar-100-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Kodak Ektar 100 on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Strong deep blue and fresh green",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/ektar-100-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "kodachrome-64",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Kodachrome 64",
+  "oneLine": "The slide film of 1970s and 1980s magazines: deep reds, dense shadows, warm clean light. Kodak ended it in 2009.",
+  "recognize": {
+   "color": "Rich brick red, dense blue, golden skin",
+   "type": "1950s and 60s magazine type: bold serif or gothic",
+   "light": "High contrast, dark rich shadows",
+   "shape": "Clear subject, bright sun, strong color blocks"
+  },
+  "usedWell": "National Geographic covers and stories, such as Steve McCurry's work",
+  "gtm": "A \"history of sales\" thread or video where new photos sit beside old archive images.",
+  "effort": {
+   "score": 2,
+   "why": "Best with hard sun and planned red objects"
+  },
+  "prompt": "Kodachrome slide photograph, rich brick reds, dense blue sky, golden skin, deep shadows, hard sunlight, mid-century magazine look, fine grain",
+  "recipe": "Load luts/kodachrome-64.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 70% in direct sun. Put one red object in the frame.",
+  "watchOut": "Hides detail in dark areas of a face.",
+  "related": [
+   "technicolor",
+   "ektar-100"
+  ],
+  "links": [
+   {
+    "label": "Kodachrome, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kodachrome"
+   }
+  ],
+  "lut": "luts/kodachrome-64.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Kodachrome 64 on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Golden skin, deep blacks, warm wood",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/kodachrome-64-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Kodachrome 64 on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Dense blue leaning to teal, near black hills",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/kodachrome-64-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "velvia-50",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Fuji Velvia 50",
+  "oneLine": "The landscape slide film: extreme color and contrast.",
+  "recognize": {
+   "color": "Electric greens, blues and purples",
+   "type": "Large simple sans, few words",
+   "light": "Very high contrast",
+   "shape": "Wide nature shots, simple shapes"
+  },
+  "usedWell": "Nature and landscape photography",
+  "gtm": "Rare use: one striking landscape as the opening image of an essay.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Fuji Velvia 50 landscape slide, extremely saturated greens and blues, magenta dusk sky, very high contrast, sharp detail, wide view",
+  "recipe": "Load luts/velvia-50.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 50% for places only. Never on a face.",
+  "watchOut": "Looks like an over-edited phone photo and ruins skin.",
+  "related": [
+   "ektar-100",
+   "technicolor"
+  ],
+  "links": [],
+  "lut": "luts/velvia-50.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Fuji Velvia 50 on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Shown on purpose: skin turns heavy and red, so avoid it for faces",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/velvia-50-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Fuji Velvia 50 on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Electric blue lake and vivid greens, what the film is known for",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/velvia-50-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "instant-film",
+  "group": "color",
+  "family": "Film stock",
+  "name": "Instant film",
+  "oneLine": "The Polaroid look: soft, faded, slightly yellow with blue-green shadows and darker corners.",
+  "recognize": {
+   "color": "Cream highlights, blue-green shadows, low color",
+   "type": "Handwritten marker captions on the white frame",
+   "light": "Low contrast, soft focus, dark corners",
+   "shape": "Square image in a white frame with a deep lower edge"
+  },
+  "usedWell": "Personal snapshots, and Andy Warhol's Polaroid portraits",
+  "gtm": "People you learned from as a wall of framed snapshots with marker names.",
+  "effort": {
+   "score": 2,
+   "why": "LUT plus a frame and handwriting template"
+  },
+  "prompt": "Instant film snapshot in a white frame, faded cream highlights, blue-green shadows, soft focus, dark corners, low contrast, direct flash, casual moment",
+  "recipe": "Load luts/instant-film.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Crop square, add a white frame with a deep lower edge, write the caption with Caveat or Permanent Marker.",
+  "watchOut": "The frame is a cliche when the photo itself is a stock image.",
+  "related": [
+   "faded-matte",
+   "kodak-gold-200"
+  ],
+  "links": [
+   {
+    "label": "Instant film, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Instant_film"
+   }
+  ],
+  "lut": "luts/instant-film.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Instant film on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Cream walls, faded blacks, darker corners",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/instant-film-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Instant film on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Yellowed sky, gray-blue water, dark corners",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/instant-film-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "tri-x-400",
+  "group": "color",
+  "family": "Black and white",
+  "name": "Kodak Tri-X 400",
+  "oneLine": "The classic press film: gritty black and white with strong grain.",
+  "recognize": {
+   "color": "Black, white and full grays",
+   "type": "Bold condensed sans or typewriter",
+   "light": "Strong contrast with visible grain",
+   "shape": "Candid moments, close and direct"
+  },
+  "usedWell": "Newspaper and street photography for decades",
+  "gtm": "Honest posts about failure: one grainy portrait and one sentence.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Black and white Tri-X 400 press photograph, visible grain, strong contrast, bright whites, candid moment, available light, 35 mm lens",
+  "recipe": "Load luts/tri-x-400.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 100% and add 30 to 40% grain.",
+  "watchOut": "Grain gets smeared by video compression. Use less grain in video than in photos.",
+  "related": [
+   "silver-noir",
+   "soft-mono"
+  ],
+  "links": [
+   {
+    "label": "Wikipedia: Kodak Tri-X",
+    "url": "https://en.wikipedia.org/wiki/Kodak_Tri-X"
+   }
+  ],
+  "lut": "luts/tri-x-400.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Kodak Tri-X 400 on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Visible grain, bright street, clear face",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/tri-x-400-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Kodak Tri-X 400 on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Grain in the water and near black hills",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/tri-x-400-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "silver-noir",
+  "group": "color",
+  "family": "Black and white",
+  "name": "High contrast noir",
+  "oneLine": "Black and white with blacks that swallow the background, like 1940s crime films.",
+  "recognize": {
+   "color": "Near pure black and white, few grays",
+   "type": "Tall condensed sans or sharp serif in white",
+   "light": "Hard side light, deep black, darker corners",
+   "shape": "One lit subject in a black frame"
+  },
+  "usedWell": "Film noir such as The Third Man and Double Indemnity",
+  "gtm": "A series cover: half your face lit, a big white title in the black half.",
+  "effort": {
+   "score": 2,
+   "why": "The LUT is easy, the hard side light needs setup"
+  },
+  "prompt": "Film noir portrait, black and white, single hard side light, background falling to pure black, sharp highlights, window blind shadows, high contrast, dramatic",
+  "recipe": "Load luts/silver-noir.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Shoot with one lamp at the side and the room lights off. Use at 100%.",
+  "watchOut": "Flat lighting plus this LUT gives mud. It also hides dark skin and dark clothes, so lift the face.",
+  "related": [
+   "tri-x-400",
+   "bleach-bypass"
+  ],
+  "links": [],
+  "lut": "luts/silver-noir.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "High contrast noir on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Deep blacks, bright street, dark corners",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/silver-noir-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "High contrast noir on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Water falls to black with one bright band",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/silver-noir-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "soft-mono",
+  "group": "color",
+  "family": "Black and white",
+  "name": "Soft monochrome",
+  "oneLine": "Gentle black and white with lifted blacks and a slight warm tone.",
+  "recognize": {
+   "color": "Warm grays, no pure black",
+   "type": "Light serif, generous spacing",
+   "light": "Low contrast, soft",
+   "shape": "Calm portraits, still objects"
+  },
+  "usedWell": "Book author portraits and quiet fashion editorials",
+  "gtm": "All your article portraits in one soft gray style, so any accent color works with them.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Soft black and white portrait, warm gray tones, lifted blacks, low contrast, window light, calm expression, fine grain, book author photo",
+  "recipe": "Load luts/soft-mono.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 100%. Good for making mixed photos match.",
+  "watchOut": "Can look sleepy in a feed without a strong headline.",
+  "related": [
+   "tri-x-400",
+   "faded-matte"
+  ],
+  "links": [],
+  "lut": "luts/soft-mono.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Soft monochrome on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Gentle grays in the face, no pure black",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/soft-mono-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Soft monochrome on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Even warm grays across the lake",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/soft-mono-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "golden-warm",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Golden warm",
+  "oneLine": "Late sun on everything: amber light and friendly skin.",
+  "recognize": {
+   "color": "Amber highlights #FFB040, brown shadows",
+   "type": "Warm serif or soft rounded sans",
+   "light": "Medium contrast, glowing highlights",
+   "shape": "Backlit people, long shadows"
+  },
+  "usedWell": "Travel, food and lifestyle ads",
+  "gtm": "A walk and talk video at 5 pm about one lesson from the week.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Golden hour video still, amber sunlight, warm brown shadows, glowing backlight, friendly skin tones, gentle flare, relaxed outdoor mood",
+  "recipe": "Load luts/golden-warm.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Shoot in the last hour of sun and use at 40 to 60%.",
+  "watchOut": "On indoor footage it looks like a yellow stain.",
+  "related": [
+   "kodak-gold-200",
+   "portra-400"
+  ],
+  "links": [],
+  "lut": "luts/golden-warm.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Golden warm on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Amber street light and warm skin",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/golden-warm-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Golden warm on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Yellow-green hills and a golden sky edge",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/golden-warm-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cool-steel",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Cool steel",
+  "oneLine": "Low color, blue-gray and sharp. The look of serious tech and finance stories.",
+  "recognize": {
+   "color": "Blue-gray #0A3050 shadows, pale blue whites, low saturation",
+   "type": "Neutral grotesque sans, thin rules, numbers in mono",
+   "light": "Firm contrast, clean highlights",
+   "shape": "Glass, metal, screens, straight lines"
+  },
+  "usedWell": "David Fincher style dramas and technology thrillers",
+  "gtm": "A teardown video of how a company sells: screens, charts, one calm voice.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Cool desaturated tech thriller still, blue-gray shadows, pale blue whites, firm contrast, glass office at dusk, screen light on a face, precise straight lines",
+  "recipe": "Load luts/cool-steel.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 50 to 70%. Keep one warm lamp in the frame so faces stay alive.",
+  "watchOut": "Makes a person look cold or unwell at full strength.",
+  "related": [
+   "bleach-bypass",
+   "teal-orange"
+  ],
+  "links": [],
+  "lut": "luts/cool-steel.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Cool steel on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "White walls turn cold blue-gray",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/cool-steel-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Cool steel on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Steel blue water, colder greens",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/cool-steel-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "bright-airy",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Bright and airy",
+  "oneLine": "Lifted, clean and light. Common in lifestyle and wellness posts.",
+  "recognize": {
+   "color": "Near white backgrounds, pale color, soft greens",
+   "type": "Thin sans or delicate serif in dark gray",
+   "light": "High exposure, very soft shadows",
+   "shape": "White space, pale props"
+  },
+  "usedWell": "Interior, wellness and lifestyle brands",
+  "gtm": "A tidy desk carousel with checklists on white.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Bright airy lifestyle photo, white room, soft shadows, pale colors, light wood desk, large window light, high exposure, clean and fresh",
+  "recipe": "Load luts/bright-airy.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Overexpose by one stop near a window. Use at 80%.",
+  "watchOut": "Whites blow out and the feed swallows the image, since LinkedIn is white too.",
+  "related": [
+   "fuji-pro-400h",
+   "clean-neutral"
+  ],
+  "links": [],
+  "lut": "luts/bright-airy.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Bright and airy on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Open face, almost white street",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/bright-airy-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Bright and airy on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Sky nearly white, water several steps lighter",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/bright-airy-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "dark-moody",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Dark and moody",
+  "oneLine": "Low light, dull greens and warm skin. Quiet and serious.",
+  "recognize": {
+   "color": "Brown-gray shadows, greens near gray, small warm highlights",
+   "type": "Classic serif in cream",
+   "light": "Dark midtones, detail kept only near the light",
+   "shape": "One lit area in a dark frame"
+  },
+  "usedWell": "Food, coffee and craft photography",
+  "gtm": "Night desk scenes for posts about deep work.",
+  "effort": {
+   "score": 2,
+   "why": "Needs controlled light or it is only dark"
+  },
+  "prompt": "Dark moody photograph, single soft window light, brown-gray shadows, desaturated greens, warm highlights on skin and wood, quiet serious mood, deep background",
+  "recipe": "Load luts/dark-moody.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Expose for the bright side of the face, use at 60%, mute greens.",
+  "watchOut": "On phones in daylight the image reads as black.",
+  "related": [
+   "classic-chrome",
+   "silver-noir"
+  ],
+  "links": [],
+  "lut": "luts/dark-moody.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Dark and moody on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Muted street, darker frame, warm skin kept",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/dark-moody-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Dark and moody on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Greens almost gray and the lake near black",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/dark-moody-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "faded-matte",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Faded matte",
+  "oneLine": "Lifted blacks and low color, the 2010s film-app look.",
+  "recognize": {
+   "color": "Gray-blue blacks, cream whites, muted color",
+   "type": "Simple sans or typewriter",
+   "light": "No true black, no true white",
+   "shape": "Casual lifestyle framing"
+  },
+  "usedWell": "Film-style app presets and indie music covers",
+  "gtm": "Old project screenshots and photos made to match in one carousel.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Matte faded film look, lifted gray-blue blacks, cream whites, muted colors, low contrast, casual lifestyle moment, soft daylight",
+  "recipe": "Load luts/faded-matte.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 50 to 80%. Good for making mixed photos match.",
+  "watchOut": "Looks dated, as if from 2014, when it is too strong.",
+  "related": [
+   "fuji-eterna",
+   "instant-film"
+  ],
+  "links": [],
+  "lut": "luts/faded-matte.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Faded matte on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Blacks in the jacket turn dark gray",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/faded-matte-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Faded matte on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Flat slate blue water, no deep black",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/faded-matte-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "pastel-candy",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Pastel candy",
+  "oneLine": "Sweet pink-cream light and powder colors, like a storybook film.",
+  "recognize": {
+   "color": "Pink-cream highlights, powder teal, no black",
+   "type": "Futura-like sans or playful serif, centered",
+   "light": "Flat even light, lifted shadows",
+   "shape": "Symmetry, front-on views, tidy props"
+  },
+  "usedWell": "Films such as The Grand Budapest Hotel",
+  "gtm": "Your sales process as small props on pastel paper, filmed straight from above.",
+  "effort": {
+   "score": 3,
+   "why": "The grade is easy, the matching props and symmetry take planning"
+  },
+  "prompt": "Pastel storybook film still, pink-cream light, powder teal and peach, perfectly symmetrical front view, tidy props, flat even light, no deep blacks, whimsical",
+  "recipe": "Load luts/pastel-candy.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Choose two pastel papers and matching props, light evenly, then use at 80%.",
+  "watchOut": "Without planned colors in the scene it only looks washed out.",
+  "related": [
+   "bright-airy",
+   "fuji-pro-400h"
+  ],
+  "links": [],
+  "lut": "luts/pastel-candy.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Pastel candy on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Pink-cream walls and soft skin",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/pastel-candy-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Pastel candy on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Blue lake becomes powder teal",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/pastel-candy-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "bleach-bypass",
+  "group": "color",
+  "family": "Strong effect grade",
+  "name": "Bleach bypass",
+  "oneLine": "A lab trick that keeps silver in the film: hard contrast with most color removed.",
+  "recognize": {
+   "color": "About 40% color, metallic grays",
+   "type": "Heavy condensed sans or stencil",
+   "light": "Very hard contrast, bright metal-like highlights",
+   "shape": "Texture, dust, faces with character"
+  },
+  "usedWell": "Saving Private Ryan and Three Kings",
+  "gtm": "A hard truth video about why cold email fails, with tight crops and big type.",
+  "effort": {
+   "score": 2,
+   "why": "Watch faces, contrast is brutal"
+  },
+  "prompt": "Bleach bypass film still, harsh contrast, mostly desaturated color, silvery highlights, black shadows, gritty texture, serious documentary mood",
+  "recipe": "Load luts/bleach-bypass.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 40 to 60%, then lift the shadows on the face.",
+  "watchOut": "Faces lose all shadow detail.",
+  "related": [
+   "cool-steel",
+   "silver-noir"
+  ],
+  "links": [
+   {
+    "label": "Bleach bypass, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bleach_bypass"
+   }
+  ],
+  "lut": "luts/bleach-bypass.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Bleach bypass on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Low color with harsh blacks and white street",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/bleach-bypass-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Bleach bypass on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Black water with a hard bright band",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/bleach-bypass-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cross-process",
+  "group": "color",
+  "family": "Strong effect grade",
+  "name": "Cross process",
+  "oneLine": "Film developed in the wrong chemicals: yellow-green highlights and blue shadows. Big in 1990s fashion.",
+  "recognize": {
+   "color": "Yellow highlights, blue-violet shadows",
+   "type": "90s grotesque sans, tight spacing",
+   "light": "High contrast with tinted black",
+   "shape": "Fashion poses, odd angles"
+  },
+  "usedWell": "1990s fashion and music magazines, early Instagram filters",
+  "gtm": "A flashback post on how outreach looked in the 1990s.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Cross processed film photo, yellow-green highlights, blue-violet shadows, high contrast, 1990s fashion magazine mood, unnatural color shift",
+  "recipe": "Load luts/cross-process.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 40 to 70%.",
+  "watchOut": "Looks like an accident when used on only one image.",
+  "related": [
+   "faded-matte",
+   "neon-night"
+  ],
+  "links": [
+   {
+    "label": "Cross processing, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cross_processing"
+   }
+  ],
+  "lut": "luts/cross-process.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Cross process on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Yellow street and blue-violet blacks",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/cross-process-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Cross process on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Mint water fading into violet-blue",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/cross-process-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "code-green",
+  "group": "color",
+  "family": "Strong effect grade",
+  "name": "Code green",
+  "oneLine": "Green over everything, as inside The Matrix: screens, machines, unease.",
+  "recognize": {
+   "color": "Green midtones #0A4A20, pale green highlights",
+   "type": "Monospace in light green",
+   "light": "Deep contrast, dull skin",
+   "shape": "Screens, server racks, corridors"
+  },
+  "usedWell": "The Matrix",
+  "gtm": "Terminal scenes in an automation build video, then back to normal color for the result.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Green tinted tech thriller still, sickly green midtones, deep black shadows, pale green highlights, person lit by computer screen, dark room, digital unease",
+  "recipe": "Load luts/code-green.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 30 to 60% and only for screen scenes.",
+  "watchOut": "Skin looks sick, and the hacker joke is old.",
+  "related": [
+   "neon-night",
+   "cool-steel"
+  ],
+  "links": [],
+  "lut": "luts/code-green.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Code green on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Green walls and dull skin",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/code-green-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Code green on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "The entire lake turns deep green",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/code-green-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "neon-night",
+  "group": "color",
+  "family": "Strong effect grade",
+  "name": "Neon night",
+  "oneLine": "Purple, magenta and blue as in cyberpunk films and games.",
+  "recognize": {
+   "color": "Violet shadows #2A0A8A, magenta highlights #FF4AD0",
+   "type": "Wide or glitchy sans, glowing outlines",
+   "light": "High contrast, glowing lights",
+   "shape": "Signs, screens, wet streets"
+  },
+  "usedWell": "Blade Runner 2049 and Cyberpunk 2077",
+  "gtm": "A dark intro for a series on AI agents.",
+  "effort": {
+   "score": 3,
+   "why": "Only convincing with real colored lights at night"
+  },
+  "prompt": "Neon night city still, violet shadows, magenta and cyan lights, wet reflective street, high contrast, glowing signs, person lit from two sides, futuristic",
+  "recipe": "Load luts/neon-night.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use two cheap color lamps, magenta left and blue right. LUT at 50%.",
+  "watchOut": "Every AI post already uses purple neon.",
+  "related": [
+   "cinestill-800t",
+   "code-green"
+  ],
+  "links": [],
+  "lut": "luts/neon-night.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Neon night on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Magenta walls and violet jacket",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/neon-night-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Neon night on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Violet-blue lake, pink-white sky",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/neon-night-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "day-for-night",
+  "group": "color",
+  "family": "Strong effect grade",
+  "name": "Day for night",
+  "oneLine": "An old film trick: shoot by day, darken and turn it blue so it reads as night.",
+  "recognize": {
+   "color": "Deep blue, very low color",
+   "type": "White or pale yellow titles",
+   "light": "Dark midtones, no bright whites",
+   "shape": "Avoid sky in the frame, keep the sun behind"
+  },
+  "usedWell": "Classic westerns, and Mad Max: Fury Road night scenes",
+  "gtm": "A short \"3 am idea\" joke scene filmed in the afternoon.",
+  "effort": {
+   "score": 2,
+   "why": "Needs planned framing without sky or lamps"
+  },
+  "prompt": "Day for night film still, deep blue low saturation, dark midtones, moonlit feel, silhouettes, no bright sky, classic western night scene",
+  "recipe": "Load luts/day-for-night.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Underexpose, avoid the sky, use at 100%, then brighten a lamp or screen by hand.",
+  "watchOut": "White sky gives the trick away at once.",
+  "related": [
+   "cool-steel",
+   "cinestill-800t"
+  ],
+  "links": [
+   {
+    "label": "Day for night, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Day_for_night"
+   }
+  ],
+  "lut": "luts/day-for-night.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Day for night on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Dark blue frame with a readable smile",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/day-for-night-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Day for night on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Reads as a moonlit lake",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/day-for-night-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "technicolor",
+  "group": "color",
+  "family": "Strong effect grade",
+  "name": "Technicolor",
+  "oneLine": "The three-strip color of old Hollywood: pure, bright and separate colors.",
+  "recognize": {
+   "color": "Candy red, emerald, royal blue, peach skin",
+   "type": "Hand lettered script or bold 1940s title type",
+   "light": "Bright even light, solid contrast",
+   "shape": "Stage-like sets, clear color blocks"
+  },
+  "usedWell": "The Wizard of Oz and Singin' in the Rain",
+  "gtm": "A playful mini musical style opener for a video about finding buyers.",
+  "effort": {
+   "score": 2,
+   "why": "Needs strong colors in clothes and set"
+  },
+  "prompt": "Three-strip Technicolor film still, pure candy reds, emerald greens, royal blues, peach skin, bright stage lighting, painted backdrop, 1940s Hollywood",
+  "recipe": "Load luts/technicolor.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Wear one pure color, light evenly, use at 70%.",
+  "watchOut": "Cheap LED light makes the colors look like a cartoon.",
+  "related": [
+   "kodachrome-64",
+   "velvia-50"
+  ],
+  "links": [
+   {
+    "label": "Technicolor, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Technicolor"
+   }
+  ],
+  "lut": "luts/technicolor.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Technicolor on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Pure warm colors, bright denim, red-brown skin",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/technicolor-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Technicolor on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Pure blue and strong separate greens",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/technicolor-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sepia",
+  "group": "color",
+  "family": "Strong effect grade",
+  "name": "Sepia",
+  "oneLine": "The brown tone of nineteenth century prints.",
+  "recognize": {
+   "color": "Brown scale from #1C0F06 to #FFF3DA",
+   "type": "Old style serif, slab or engraved letters",
+   "light": "Soft contrast, dark corners, grain",
+   "shape": "Posed portraits, documents, maps"
+  },
+  "usedWell": "Old photo albums and museum displays",
+  "gtm": "The history part of a video: how traveling salesmen worked, then cut to color for today.",
+  "effort": {
+   "score": 1,
+   "why": "One LUT on every clip, minutes per video"
+  },
+  "prompt": "Sepia toned antique photograph, brown scale, soft contrast, dark corners, paper texture, posed portrait, nineteenth century album",
+  "recipe": "Load luts/sepia.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Use at 100% with 20% grain and a paper texture on Multiply.",
+  "watchOut": "On a modern scene it looks like a phone filter joke.",
+  "related": [
+   "soft-mono",
+   "instant-film"
+  ],
+  "links": [
+   {
+    "label": "Sepia (color), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sepia_(color)"
+   }
+  ],
+  "lut": "luts/sepia.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Sepia on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Whole frame in brown tones with dark corners",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/sepia-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Sepia on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Reads like an old travel print",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/sepia-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "duotone",
+  "group": "color",
+  "family": "Strong effect grade",
+  "name": "Duotone",
+  "oneLine": "Photo reduced to two ink colors. Any photo becomes brand colored.",
+  "recognize": {
+   "color": "Here navy to blue to coral to cream. Swap for your own pair",
+   "type": "Heavy sans in white on the dark color",
+   "light": "Contrast becomes color: dark is one ink, light is the other",
+   "shape": "Simple subject, plain background"
+  },
+  "usedWell": "Spotify campaigns from about 2015 on",
+  "gtm": "Guest quotes, article covers and video thumbnails all in the same two colors.",
+  "effort": {
+   "score": 1,
+   "why": "A template once the two colors are chosen"
+  },
+  "prompt": "Duotone portrait, two ink colors only, deep blue shadows and coral highlights, simple background, high contrast, bold graphic poster look",
+  "recipe": "Load luts/duotone.cube in DaVinci Resolve or CapCut after basic exposure and white balance. Edit the four hex values in tools/luts.py to make your own pair. In Canva or Figma use a gradient map.",
+  "watchOut": "Muddy when both colors have the same brightness.",
+  "related": [
+   "silver-noir",
+   "sepia"
+  ],
+  "links": [
+   {
+    "label": "Duotone, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Duotone"
+   }
+  ],
+  "lut": "luts/duotone.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Duotone on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Blue face, coral and cream street",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/duotone-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Duotone on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Purple water, coral band of light",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/duotone-scene.jpg"
+   }
+  ]
+ },
+ {
+  "id": "flat-log",
+  "group": "color",
+  "family": "Everyday grade",
+  "name": "Flat log",
+  "oneLine": "Ungraded camera footage: gray and flat. A starting point, not a finished look.",
+  "recognize": {
+   "color": "Gray, about half color, no black or white",
+   "type": "Avoid text on top, contrast is too low",
+   "light": "Very low contrast that holds all detail",
+   "shape": "Any framing, meant to be graded after"
+  },
+  "usedWell": "Behind the scenes and before and after clips from film crews",
+  "gtm": "A before and after wipe in a video on how you make your content.",
+  "effort": {
+   "score": 1,
+   "why": "It is only the state before grading"
+  },
+  "prompt": "Ungraded log footage still, flat gray low contrast image, half saturation, lifted blacks, dim whites, all detail kept, before color grading",
+  "recipe": "Load luts/flat-log.cube in DaVinci Resolve or CapCut after basic exposure and white balance. This LUT only imitates the look for before and after shots. Real log is a camera setting.",
+  "watchOut": "Posting it as a finished look reads as a mistake.",
+  "related": [
+   "clean-neutral",
+   "faded-matte"
+  ],
+  "links": [
+   {
+    "label": "Log profile, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Log_profile"
+   }
+  ],
+  "lut": "luts/flat-log.cube",
+  "examples": [
+   {
+    "kind": "approximation",
+    "title": "Flat log on a face",
+    "author": "Style library, from a free photo by Yingchou Han hyingchou",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Gray whites and lifted blacks",
+    "uses": [
+     {
+      "file": "images/color/base-portrait-1.jpg",
+      "title": "Stockholm man with headphones (Unsplash)",
+      "author": "Yingchou Han hyingchou",
+      "date": "2017-04-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/flat-log-portrait.jpg"
+   },
+   {
+    "kind": "approximation",
+    "title": "Flat log on a landscape",
+    "author": "Style library, from a free photo by Barb Canale bardcanele",
+    "date": "2026",
+    "source": "tools/luts.py",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Dull gray-blue lake with no black",
+    "uses": [
+     {
+      "file": "images/color/base-scene-1.jpg",
+      "title": "Barb Canale 2015 (Unsplash)",
+      "author": "Barb Canale bardcanele",
+      "date": "2015-10-08",
+      "source": "https://commons.wikimedia.org/wiki/File:Barb_Canale_2015_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "file": "images/color/flat-log-scene.jpg"
+   }
+  ]
+ }
+]

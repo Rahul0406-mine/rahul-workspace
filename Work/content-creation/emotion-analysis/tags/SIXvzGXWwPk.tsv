@@ -1,0 +1,290 @@
+n	ts	move	function	devices	stance	feeling	intensity
+1	00:00:00	Start:-	Setup:context	specific number; named person or brand	matter-of-fact	informed	1
+2	00:00:00	Pivot:new topic	Hook:cold open	named person or brand	confident	surprised	3
+3	00:00:26	Continue:explain	Hook:cold open	-	confident	curious	2
+4	00:00:26	Continue:add	Hook:cold open	named person or brand	confident	curious	3
+5	00:00:26	Continue:explain	Hook:cold open	direct "you"	confident	informed	2
+6	00:00:26	Continue:example-of	Hook:cold open	rule of three or repetition	matter-of-fact	informed	2
+7	00:00:26	Pivot:new topic	Hook:cold open	unanswered question; named person or brand	curious	curious	2
+8	00:00:26	Answer:closes a question	Hook:cold open	named person or brand	humble	informed	2
+9	00:00:26	Continue:add	Hook:cold open	named person or brand	matter-of-fact	informed	2
+10	00:00:26	Continue:add	Hook:cold open	-	matter-of-fact	informed	2
+11	00:00:54	Continue:add	Hook:cold open	-	matter-of-fact	informed	2
+12	00:00:54	Pivot:new topic	Hook:cold open	unanswered question; open loop	curious	curious	3
+13	00:00:54	Pivot:new topic	Setup:credential	named person or brand	matter-of-fact	informed	1
+14	00:00:54	Continue:add	Setup:credential	-	confident	informed	1
+15	00:00:54	Judge:praise	Setup:credential	direct "you"	confident	impressed	2
+16	00:00:54	Continue:add	Setup:credential	-	sincere	informed	1
+17	00:00:54	Judge:praise	CTA:soft CTA	short punch line after a long one	sincere	wanting	1
+18	00:00:54	Continue:add	Setup:context	named person or brand	sincere	informed	1
+19	00:00:54	Continue:add	Connect:greeting or series intro	-	sincere	informed	1
+20	00:00:54	Agree:confirm	Connect:greeting or series intro	-	sincere	informed	1
+21	00:00:54	Judge:praise	Aside:demo reaction	-	excited	informed	1
+22	00:00:54	Continue:add	Aside:joke	-	amused	amused	2
+23	00:01:39	Agree:yes-and	Aside:joke	-	amused	amused	1
+24	00:01:39	Continue:add	Aside:joke	specific number	amused	amused	1
+25	00:01:39	Judge:praise	Proof:example	superlative; direct "you"	amused	amused	2
+26	00:01:39	Continue:add	Aside:joke	-	amused	amused	2
+27	00:01:39	Agree:confirm	Aside:demo reaction	-	amused	amused	1
+28	00:01:39	Judge:praise	Aside:demo reaction	-	amused	amused	1
+29	00:01:39	Judge:praise	Aside:demo reaction	-	amused	amused	1
+30	00:01:39	Pivot:digression	Aside:self-talk or meta	-	matter-of-fact	informed	1
+31	00:01:39	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+32	00:01:39	Answer:closes a question	Aside:self-talk or meta	-	matter-of-fact	informed	1
+33	00:01:39	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1
+34	00:01:39	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+35	00:01:39	Judge:praise	Aside:demo reaction	-	excited	informed	1
+36	00:01:39	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1
+37	00:02:04	Continue:add	Setup:context	-	matter-of-fact	informed	1
+38	00:02:04	Continue:explain	Setup:context	unanswered question; named person or brand	curious	curious	1
+39	00:02:04	Answer:closes a question	Solution:reveal	named person or brand	confident	informed	2
+40	00:02:04	Continue:explain	Solution:how it works	direct "you"	confident	informed	1
+41	00:02:04	Continue:example-of	Solution:feature	rule of three or repetition; named person or brand	matter-of-fact	informed	1
+42	00:02:04	Continue:add	Solution:how it works	-	confident	informed	1
+43	00:02:04	Continue:add	Solution:feature	rule of three or repetition	confident	informed	1
+44	00:02:04	Continue:add	Solution:feature	rule of three or repetition	confident	informed	1
+45	00:02:04	Continue:add	Solution:feature	rule of three or repetition	confident	informed	1
+46	00:02:04	Continue:add	Solution:feature	rule of three or repetition	confident	informed	1
+47	00:02:04	Escalate:sharper claim	Solution:benefit	-	confident	impressed	2
+48	00:02:04	Continue:add	Solution:benefit	specific number	confident	impressed	1
+49	00:02:33	Continue:example-of	Proof:example	direct "you"	amused	impressed	2
+50	00:02:33	Continue:add	Claim:generalization	-	confident	impressed	1
+51	00:02:33	Continue:example-of	Proof:example	-	matter-of-fact	informed	1
+52	00:02:33	Continue:add	Proof:case study	rule of three or repetition; named person or brand	confident	impressed	2
+53	00:02:33	Escalate:sharper claim	Claim:assertion	-	confident	surprised	2
+54	00:02:33	Escalate:sharper claim	Proof:number	specific number; short punch line after a long one	confident	impressed	3
+55	00:02:33	Pivot:new topic	Setup:credential	named person or brand	matter-of-fact	informed	1
+56	00:02:33	Continue:explain	Setup:credential	-	matter-of-fact	informed	1
+57	00:02:33	Continue:add	Setup:credential	specific number	matter-of-fact	informed	1
+58	00:02:33	Escalate:bigger number	Setup:credential	specific number	confident	impressed	2
+59	00:02:33	Escalate:raise stakes	Contrast:old way vs new way	specific number	defiant	curious	3
+60	00:03:02	Continue:add	Aside:self-talk or meta	open loop	confident	curious	1
+61	00:03:02	Judge:praise	Aside:demo reaction	-	excited	impressed	1
+62	00:03:02	Pivot:new topic	Setup:context	unanswered question; named person or brand	curious	curious	1
+63	00:03:02	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+64	00:03:02	Answer:closes a question	Claim:assertion	named person or brand	humble	informed	1
+65	00:03:02	Continue:add	Claim:assertion	named person or brand	matter-of-fact	informed	1
+66	00:03:02	Continue:add	Claim:assertion	-	matter-of-fact	informed	1
+67	00:03:27	Continue:add	Problem:pain	named person or brand	amused	called out	2
+68	00:03:27	Continue:explain	Claim:generalization	rule of three or repetition	amused	amused	2
+69	00:03:27	Continue:explain	Claim:generalization	superlative	amused	validated	1
+70	00:03:27	Reverse:twist	Contrast:them vs us	specific number	confident	surprised	2
+71	00:03:27	Continue:example-of	Problem:status quo	-	matter-of-fact	informed	1
+72	00:03:48	Continue:example-of	Proof:example	-	amused	amused	1
+73	00:03:48	Continue:explain	Proof:analogy	-	calm teacher	informed	1
+74	00:03:48	Continue:explain	Proof:analogy	named person or brand	calm teacher	informed	1
+75	00:04:17	Continue:add	Proof:analogy	specific number	calm teacher	informed	1
+76	00:04:17	Judge:verdict	Payoff:conclusion	short punch line after a long one; named person or brand	confident	informed	2
+77	00:04:17	Continue:add	Solution:benefit	specific number; named person or brand	confident	hopeful	2
+78	00:04:17	Reverse:twist	Contrast:them vs us	short punch line after a long one	confident	validated	2
+79	00:04:17	Callback:repeats a phrase	Setup:context	-	curious	informed	1
+80	00:04:17	Continue:add	Claim:assertion	specific number	matter-of-fact	informed	1
+81	00:04:17	Continue:add	Setup:context	unanswered question; rule of three or repetition	curious	curious	2
+82	00:04:45	Callback:returns to an earlier point	Setup:context	direct "you"	matter-of-fact	informed	1
+83	00:04:45	Pivot:zoom in	Claim:assertion	-	confident	informed	1
+84	00:04:45	Continue:explain	Contrast:them vs us	-	confident	informed	2
+85	00:04:45	Continue:example-of	Proof:example	specific number	matter-of-fact	informed	1
+86	00:04:45	Continue:add	Setup:context	-	calm teacher	informed	1
+87	00:04:45	Continue:explain	Setup:context	short punch line after a long one	calm teacher	informed	1
+88	00:04:45	Continue:add	Setup:context	-	calm teacher	informed	1
+89	00:04:45	Continue:add	Setup:context	-	matter-of-fact	informed	1
+90	00:04:45	Continue:add	Claim:assertion	-	matter-of-fact	informed	1
+91	00:05:14	Continue:add	Contrast:them vs us	-	confident	informed	2
+92	00:05:14	Continue:example-of	Proof:example	named person or brand	amused	validated	1
+93	00:05:28	Judge:criticize	Problem:pain	rule of three or repetition	frustrated	validated	2
+94	00:05:28	Continue:explain	Setup:rhetorical question	short punch line after a long one; unanswered question	curious	curious	2
+95	00:05:28	Answer:answers own question	Claim:assertion	-	calm teacher	informed	1
+96	00:05:28	Continue:explain	Contrast:them vs us	-	calm teacher	informed	1
+97	00:05:28	Continue:explain	Claim:assertion	rule of three or repetition	confident	informed	1
+98	00:05:28	Continue:add	Claim:generalization	-	matter-of-fact	informed	1
+99	00:05:28	Continue:explain	Setup:context	direct "you"; rule of three or repetition	calm teacher	informed	1
+100	00:05:54	Continue:add	Claim:generalization	-	matter-of-fact	informed	1
+101	00:05:54	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1
+102	00:05:54	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1
+103	00:05:54	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1
+104	00:05:54	Continue:explain	Problem:obstacle	-	confident	informed	2
+105	00:05:54	Continue:explain	Claim:rule	-	confident	informed	2
+106	00:05:54	Continue:example-of	Contrast:them vs us	direct "you"; named person or brand	matter-of-fact	informed	1
+107	00:05:54	Judge:verdict	Claim:assertion	-	matter-of-fact	informed	1
+108	00:05:54	Callback:returns to an earlier point	Payoff:conclusion	-	matter-of-fact	informed	1
+109	00:06:23	Pivot:new topic	Setup:context	-	curious	informed	1
+110	00:06:23	Continue:add	Setup:context	unanswered question	curious	curious	1
+111	00:06:23	Continue:add	Setup:context	unanswered question	curious	curious	1
+112	00:06:23	Answer:closes a question	Connect:personal backstory	-	matter-of-fact	informed	1
+113	00:06:23	Continue:add	Connect:personal backstory	specific number	matter-of-fact	informed	1
+114	00:06:23	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1
+115	00:06:23	Reverse:plot turn	Connect:personal backstory	superlative	sincere	informed	2
+116	00:06:48	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1
+117	00:06:48	Continue:add	Proof:number	specific number	matter-of-fact	impressed	1
+118	00:06:48	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1
+119	00:06:48	Continue:add	Connect:personal backstory	-	matter-of-fact	informed	1
+120	00:06:48	Callback:returns to an earlier point	Claim:assertion	specific number	confident	informed	2
+121	00:07:18	Continue:explain	Problem:pain	-	sincere	validated	2
+122	00:07:18	Agree:concede	Claim:assertion	-	calm teacher	hopeful	1
+123	00:07:18	Continue:add	Claim:assertion	rule of three or repetition	calm teacher	hopeful	1
+124	00:07:18	Continue:add	Claim:assertion	rule of three or repetition	calm teacher	hopeful	1
+125	00:07:18	Continue:add	Claim:assertion	rule of three or repetition	calm teacher	hopeful	1
+126	00:07:18	Reverse:twist	Problem:status quo	-	sincere	informed	2
+127	00:07:34	Pivot:new topic	Setup:context	open loop	curious	curious	2
+128	00:07:34	Callback:repeats a phrase	Setup:context	specific number	curious	informed	1
+129	00:07:34	Pivot:zoom in	Setup:context	unanswered question	curious	curious	2
+130	00:07:34	Continue:add	Setup:context	-	matter-of-fact	informed	1
+131	00:07:34	Continue:explain	Claim:assertion	-	amused	validated	1
+132	00:07:34	Continue:add	Setup:context	unanswered question	curious	curious	2
+133	00:07:54	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+134	00:07:54	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1
+135	00:07:54	Callback:repeats a phrase	Setup:rhetorical question	-	calm teacher	curious	1
+136	00:07:54	Answer:answers own question	Claim:assertion	list counter	confident	informed	1
+137	00:07:54	Continue:explain	Claim:generalization	rule of three or repetition	calm teacher	informed	1
+138	00:07:54	Continue:add	Claim:assertion	named person or brand	matter-of-fact	informed	1
+139	00:07:54	Continue:add	Claim:assertion	-	matter-of-fact	informed	1
+140	00:07:54	Continue:add	Contrast:them vs us	rule of three or repetition	calm teacher	informed	1
+141	00:07:54	Continue:add	Claim:assertion	superlative	confident	informed	1
+142	00:08:23	Continue:example-of	Contrast:them vs us	named person or brand	defiant	amused	2
+143	00:08:23	Continue:add	Aside:joke	named person or brand	amused	amused	2
+144	00:08:23	Judge:verdict	Payoff:conclusion	-	confident	informed	1
+145	00:08:23	Pivot:new topic	Setup:definition	-	matter-of-fact	informed	1
+146	00:08:49	Continue:add	Claim:assertion	-	matter-of-fact	informed	1
+147	00:08:49	Continue:add	Claim:hypothetical	-	matter-of-fact	curious	1
+148	00:08:49	Continue:explain	Problem:status quo	rule of three or repetition	frustrated	called out	2
+149	00:09:16	Continue:explain	Contrast:old way vs new way	rule of three or repetition	confident	called out	2
+150	00:09:35	Continue:add	Solution:benefit	-	confident	hopeful	1
+151	00:09:35	Continue:example-of	Proof:number	specific number	confident	impressed	2
+152	00:09:35	Continue:add	Proof:personal story	-	confident	impressed	1
+153	00:09:35	Continue:example-of	Proof:example	specific number	confident	wanting	2
+154	00:09:35	Agree:confirm	Payoff:conclusion	short punch line after a long one	confident	wanting	2
+155	00:09:35	Continue:explain	Stakes:gain	specific number; direct "you"	amused	wanting	2
+156	00:09:35	Agree:yes-and	Aside:joke	short punch line after a long one	amused	amused	2
+157	00:09:56	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1
+158	00:09:56	Continue:explain	Contrast:before/after	-	matter-of-fact	informed	1
+159	00:09:56	Pivot:zoom in	Setup:context	unanswered question; specific number	curious	curious	1
+160	00:09:56	Answer:closes a question	Claim:assertion	-	confident	informed	1
+161	00:09:56	Continue:add	Setup:context	-	matter-of-fact	informed	1
+162	00:09:56	Escalate:sharper claim	Claim:generalization	rule of three or repetition	confident	validated	2
+163	00:09:56	Pivot:zoom in	Setup:definition	-	matter-of-fact	informed	1
+164	00:10:25	Continue:explain	Setup:definition	rule of three or repetition	calm teacher	informed	2
+165	00:10:25	Judge:verdict	Payoff:conclusion	-	matter-of-fact	informed	1
+166	00:10:25	Continue:add	Claim:assertion	named person or brand	confident	curious	2
+167	00:10:25	Continue:explain	Setup:rhetorical question	unanswered question	calm teacher	curious	1
+168	00:10:25	Answer:answers own question	Setup:context	named person or brand	matter-of-fact	informed	1
+169	00:10:25	Continue:explain	Setup:scene	direct "you"	matter-of-fact	informed	1
+170	00:10:49	Continue:add	Problem:obstacle	rule of three or repetition	matter-of-fact	informed	2
+171	00:10:49	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1
+172	00:10:49	Reverse:plot turn	Contrast:before/after	named person or brand; rule of three or repetition	excited	surprised	3
+173	00:11:17	Continue:add	Proof:example	short punch line after a long one	confident	impressed	2
+174	00:11:17	Callback:returns to an earlier point	Payoff:conclusion	-	excited	informed	2
+175	00:11:17	Escalate:sharper claim	Contrast:reframe	named person or brand	confident	surprised	3
+176	00:11:17	Continue:explain	Claim:assertion	short punch line after a long one	confident	informed	1
+177	00:11:17	Continue:explain	Proof:analogy	rule of three or repetition	confident	informed	1
+178	00:11:17	Reverse:twist	Contrast:reframe	-	confident	curious	2
+179	00:11:17	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1
+180	00:11:17	Continue:add	Setup:context	-	curious	curious	1
+181	00:11:17	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1
+182	00:11:47	Continue:add	Setup:context	unanswered question	curious	curious	2
+183	00:11:47	Continue:add	Setup:context	unanswered question	curious	curious	1
+184	00:11:47	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+185	00:11:47	Disagree:rebut	Claim:assertion	specific number	humble	amused	2
+186	00:11:47	Pivot:back to main topic	Claim:prediction	open loop	matter-of-fact	curious	1
+187	00:12:05	Continue:explain	Claim:prediction	-	confident	called out	2
+188	00:12:05	Continue:add	Claim:prediction	-	confident	informed	1
+189	00:12:05	Continue:explain	Claim:prediction	direct "you"; rule of three or repetition	confident	curious	2
+190	00:12:05	Escalate:sharper claim	Claim:prediction	direct "you"	confident	curious	2
+191	00:12:31	Agree:concede	Claim:assertion	-	matter-of-fact	informed	1
+192	00:12:31	Disagree:rebut	Contrast:expectation vs reality	-	matter-of-fact	informed	1
+193	00:12:31	Continue:example-of	Proof:example	-	calm teacher	informed	1
+194	00:12:48	Continue:add	Proof:example	rule of three or repetition	calm teacher	informed	1
+195	00:12:48	Continue:explain	Payoff:conclusion	specific number	calm teacher	informed	1
+196	00:12:48	Escalate:bigger number	Claim:hypothetical	direct "you"; rule of three or repetition	excited	curious	2
+197	00:12:48	Continue:explain	Claim:prediction	specific number; open loop	excited	curious	2
+198	00:13:06	Reverse:twist	Claim:prediction	specific number; direct "you"	confident	called out	3
+199	00:13:29	Continue:add	Problem:obstacle	-	empathetic	called out	2
+200	00:13:29	Continue:explain	Setup:context	direct "you"; rule of three or repetition	calm teacher	validated	1
+201	00:13:29	Continue:explain	Contrast:them vs us	-	empathetic	called out	2
+202	00:13:29	Continue:explain	Viewer voice:empathy	direct "you"; unanswered question	empathetic	called out	2
+203	00:13:50	Answer:answers own question	Payoff:lesson	-	humble	motivated	2
+204	00:13:50	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1
+205	00:13:50	Pivot:zoom in	Setup:context	unanswered question	curious	curious	1
+206	00:13:50	Answer:closes a question	Teach:tip	specific number	confident	informed	2
+207	00:13:50	Pivot:zoom in	Setup:context	-	matter-of-fact	curious	1
+208	00:14:19	Continue:add	Setup:scene	open loop	matter-of-fact	curious	1
+209	00:14:19	Escalate:bigger number	Proof:case study	specific number	excited	surprised	2
+210	00:14:19	Escalate:sharper claim	Proof:case study	short punch line after a long one	excited	impressed	2
+211	00:14:19	Continue:add	Proof:case study	specific number	excited	impressed	2
+212	00:14:19	Agree:concede	Teach:warning	-	calm teacher	relieved	1
+213	00:14:19	Escalate:sharper claim	Proof:case study	-	amused	amused	2
+214	00:14:19	Continue:add	Aside:self-talk or meta	-	matter-of-fact	curious	1
+215	00:14:19	Continue:add	Proof:personal story	-	amused	curious	1
+216	00:14:19	Reverse:plot turn	Proof:personal story	pattern break	amused	surprised	2
+217	00:14:19	Reverse:reveal	Payoff:reveal	short punch line after a long one	excited	amused	3
+218	00:14:19	Judge:praise	Aside:demo reaction	specific number	amused	amused	2
+219	00:14:44	Continue:add	Proof:case study	-	matter-of-fact	impressed	1
+220	00:14:44	Pivot:new topic	Teach:tip	specific number; direct "you"	confident	informed	2
+221	00:14:56	Continue:explain	Claim:generalization	rule of three or repetition	confident	curious	1
+222	00:14:56	Continue:example-of	Proof:personal story	specific number	matter-of-fact	informed	1
+223	00:15:18	Escalate:bigger number	Proof:personal story	specific number	confident	impressed	2
+224	00:15:18	Continue:example-of	Proof:personal story	open loop	matter-of-fact	curious	1
+225	00:15:18	Pivot:digression	Aside:self-talk or meta	participation	amused	curious	1
+226	00:15:18	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1
+227	00:15:18	Continue:add	Re-hook:tease ahead	participation; direct "you"	amused	curious	2
+228	00:15:18	Continue:add	Aside:self-talk or meta	-	matter-of-fact	curious	1
+229	00:15:33	Callback:returns to an earlier point	Setup:scene	named person or brand	matter-of-fact	informed	1
+230	00:15:33	Continue:add	Proof:case study	-	matter-of-fact	impressed	1
+231	00:15:33	Continue:example-of	Proof:personal story	direct "you"; open loop	matter-of-fact	curious	1
+232	00:15:33	Reverse:reveal	Payoff:reveal	short punch line after a long one	amused	surprised	3
+233	00:15:33	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	impressed	1
+234	00:15:33	Continue:explain	Proof:case study	-	matter-of-fact	informed	1
+235	00:15:33	Continue:add	Proof:case study	open loop	excited	impressed	2
+236	00:16:03	Continue:add	Proof:case study	named person or brand	amused	amused	1
+237	00:16:03	Continue:explain	Proof:case study	-	matter-of-fact	informed	1
+238	00:16:03	Continue:add	Setup:context	-	matter-of-fact	informed	1
+239	00:16:03	Continue:explain	Proof:case study	rule of three or repetition	confident	impressed	1
+240	00:16:03	Continue:explain	Solution:benefit	-	confident	wanting	2
+241	00:16:03	Continue:add	Solution:how it works	-	matter-of-fact	informed	1
+242	00:16:03	Continue:add	Solution:how it works	-	matter-of-fact	informed	1
+243	00:16:03	Continue:explain	Contrast:reframe	-	matter-of-fact	informed	1
+244	00:16:03	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+245	00:16:03	Continue:add	Payoff:conclusion	specific number	confident	impressed	1
+246	00:16:03	Reverse:twist	Payoff:conclusion	specific number; short punch line after a long one	confident	surprised	2
+247	00:16:30	Judge:verdict	Proof:analogy	-	amused	validated	2
+248	00:16:30	Agree:confirm	Proof:analogy	rule of three or repetition	confident	validated	1
+249	00:16:30	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1
+250	00:16:30	Callback:repeats a phrase	Proof:personal story	-	excited	curious	1
+251	00:16:30	Continue:add	Proof:personal story	named person or brand	amused	amused	1
+252	00:16:30	Continue:add	Setup:scene	open loop	excited	curious	1
+253	00:16:30	Continue:add	Re-hook:tease ahead	delayed reveal	excited	curious	2
+254	00:16:30	Answer:delivers a promise	Proof:personal story	named person or brand	amused	surprised	2
+255	00:16:30	Continue:add	Proof:personal story	-	matter-of-fact	informed	1
+256	00:16:58	Continue:add	Proof:personal story	-	matter-of-fact	impressed	1
+257	00:16:58	Continue:add	Proof:personal story	-	matter-of-fact	impressed	2
+258	00:16:58	Continue:add	Proof:personal story	-	sincere	impressed	1
+259	00:16:58	Pivot:zoom in	Aside:tangent	-	curious	curious	1
+260	00:16:58	Agree:confirm	Aside:tangent	-	matter-of-fact	informed	1
+261	00:16:58	Disagree:correct	Aside:tangent	-	matter-of-fact	informed	1
+262	00:16:58	Agree:confirm	Aside:tangent	rule of three or repetition	amused	amused	1
+263	00:16:58	Agree:confirm	Aside:tangent	rule of three or repetition	matter-of-fact	informed	1
+264	00:16:58	Pivot:to offer or sponsor	Solution:price or free or access	named person or brand; specific number	excited	wanting	2
+265	00:17:25	Answer:closes a question	Solution:feature	-	confident	wanting	2
+266	00:17:25	Pivot:to CTA	CTA:link	named person or brand; direct "you"	excited	wanting	2
+267	00:17:52	Continue:explain	Solution:how it works	direct "you"	calm teacher	informed	1
+268	00:17:52	Continue:add	Solution:benefit	direct "you"	confident	wanting	1
+269	00:17:52	Callback:repeats a phrase	CTA:link	rule of three or repetition; named person or brand	confident	motivated	2
+270	00:17:52	Callback:returns to an earlier point	Setup:context	named person or brand	amused	curious	1
+271	00:17:52	Agree:confirm	Proof:personal story	-	amused	amused	1
+272	00:17:52	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1
+273	00:17:52	Continue:add	Proof:personal story	-	matter-of-fact	informed	1
+274	00:18:19	Continue:add	Proof:personal story	-	matter-of-fact	informed	1
+275	00:18:19	Continue:explain	Payoff:conclusion	-	sincere	impressed	2
+276	00:18:19	Judge:verdict	Aside:self-talk or meta	-	amused	amused	1
+277	00:18:19	Judge:praise	Aside:demo reaction	-	excited	amused	1
+278	00:18:19	Judge:praise	Aside:demo reaction	-	excited	amused	1
+279	00:18:19	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1
+280	00:18:19	Judge:praise	Aside:demo reaction	-	excited	amused	1
+281	00:18:19	Pivot:new topic	Connect:gratitude	named person or brand	sincere	informed	1
+282	00:18:19	Pivot:to CTA	CTA:link	-	matter-of-fact	curious	1
+283	00:18:19	Continue:add	CTA:link	unanswered question	curious	curious	1
+284	00:18:19	Answer:closes a question	CTA:link	named person or brand	matter-of-fact	informed	1
+285	00:18:19	Escalate:sharper claim	Solution:price or free or access	direct "you"	confident	wanting	2
+286	00:18:19	Continue:add	Aside:joke	-	amused	amused	1
+287	00:18:19	Continue:add	Aside:joke	short punch line after a long one	amused	amused	2
+288	00:18:19	Continue:add	Stakes:scarcity	direct "you"	amused	validated	1
+289	00:18:19	Pivot:new topic	Connect:sign-off	named person or brand; superlative	sincere	validated	2

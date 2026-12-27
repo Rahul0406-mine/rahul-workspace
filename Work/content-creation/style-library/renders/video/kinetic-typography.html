@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=block"><style>*{box-sizing:border-box;margin:0;padding:0}html,body{width:1280px;height:720px;overflow:hidden}body{position:relative}
+body{font-family:Archivo;background:#111;color:#fff}
+.s{position:absolute;inset:0;overflow:hidden}.w{position:absolute;white-space:nowrap;line-height:.8;font-weight:900;letter-spacing:-.03em;transform-origin:0 0}
+#a{background:#111}#b{background:#FF4B1F;color:#111}#c{background:#F4EFE6;color:#111}#d{background:#111}#e{background:#FF4B1F;color:#111}
+.ring{position:absolute;border:14px solid #F4EFE6;border-radius:50%;transform:translate(-50%,-50%)}
+</style></head><body>
+<div class="s" id="a"><div class="w" id="find">FIND</div><div class="w" id="the" style="font-weight:300">the</div></div>
+<div class="s" id="b"><div id="rings"></div><div class="w" id="buy">BUYING</div><div class="w" id="sig">SIGNAL</div></div>
+<div class="s" id="c"><div class="w" id="bef">BEFORE</div><div class="w" id="you" style="font-weight:300">you</div></div>
+<div class="s" id="d"><div class="w" id="wri"></div><div class="w" id="ema" style="font-weight:300">the email</div><div id="bar" style="position:absolute;background:#FF4B1F"></div></div>
+<div class="s" id="e"></div>
+<script>const C=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,s,d)=>C((t-s)/d),L=(a,b,k)=>a+(b-a)*k;
+const out=x=>1-(1-x)**4,inn=x=>x**3,io=x=>x<.5?8*x**4:1-(-2*x+2)**4/2,back=x=>1+2.2*(x-1)**3+1.2*(x-1)**2,spring=x=>x<=0?0:x>=1?1:1-Math.exp(-6*x)*Math.cos(11*x);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// camera keys: [time, x, y, scale]
+const keys=(t,ks,e=io)=>{if(t<=ks[0][0])return ks[0].slice(1);for(let i=1;i<ks.length;i++)if(t<ks[i][0]){const k=e((t-ks[i-1][0])/(ks[i][0]-ks[i-1][0]));return ks[i].slice(1).map((v,j)=>L(ks[i-1][j+1],v,k))}return ks.at(-1).slice(1)};
+
+window.DURATION=5;
+const fit={};function set(id,x,y,size,wd,o={}){const e=$(id);e.style.fontSize=size+'px';e.style.fontStretch=wd+'%';e.style.fontVariationSettings=`"wdth" ${wd}`;e.style.left=x+'px';e.style.top=y+'px';e.style.transform=`scale(${o.s??1},${o.sy??o.s??1}) skewX(${o.k||0}deg)`;e.style.opacity=o.o??1;e.style.filter=o.b>.3?`blur(${o.b}px)`:'none'}
+for(let i=0;i<4;i++){const r=document.createElement('div');r.className='ring';$('#rings').append(r)}
+const fin=[['Find the',300],['buying signal',900],['before you',300],['write the email',900]];
+$('#e').innerHTML=fin.map(([x,w],i)=>`<div style="position:absolute;left:80px;top:${66+i*146}px;height:160px;overflow:hidden;width:1180px"><div class="fl" style="font-weight:${w};font-size:146px;line-height:150px;letter-spacing:-.04em;white-space:nowrap;font-stretch:85%">${x}</div></div>`).join('');
+const clip=(id,k,dir)=>{const v=(1-k)*100;$(id).style.clipPath=dir=='up'?`inset(${v}% 0 0 0)`:dir=='left'?`inset(0 0 0 ${v}%)`:`inset(0 ${v}% 0 0)`};
+window.seek=t=>{
+ let k=out(P(t,0,.32)),x=io(P(t,.3,.4));
+ set('#find',L(-500,60,k),L(-160,L(130,76,x),k),440,L(125,L(125,76,x),k),{s:L(2.1,1,k),b:(1-k)*16});
+ k=out(P(t,.42,.35));set('#the',L(1300,905,k),L(345,345,k),230,100,{k:(1-k)*-25});
+ $('#a').style.transform=`scale(${1+t*.03})`;
+ clip('#b',io(P(t,.85,.35)),'left');
+ k=out(P(t,1,.42));let k2=out(P(t,1.12,.42)),st=io(P(t,1.5,.45));
+ set('#buy',L(-1300,56,k),L(80,70,st),L(222,215,st),L(118,82,st),{k:(1-k)*30,b:(1-k)*10});
+ set('#sig',L(1400,56,k2),L(400,322,st),L(222,330,st),L(118,84,st),{k:(1-k2)*-30,b:(1-k2)*10});
+ $$('.ring').forEach((r,i)=>{const q=P(t,1.62+i*.16,.95),d=out(q)*1500;r.style.cssText+=`;left:640px;top:360px;width:${d}px;height:${d}px;opacity:${q>0?(1-q)*.9:0}`});
+ clip('#c',io(P(t,2.35,.32)),'up');
+ k=out(P(t,2.45,.45));x=io(P(t,2.85,.4));
+ set('#bef',L(-1100,56,k),190,L(300,380,x),L(80,100,x)*.86,{k:(1-k)*28});
+ $('#bef').style.fontSize=L(290,300,x)+'px';
+ k=out(P(t,2.6,.3));set('#you',L(L(1300,980,k),1400,inn(P(t,2.86,.3))),230,190,100,{k:x*-20});
+ clip('#d',io(P(t,3.15,.3)),'left');
+ const n=C(Math.floor((t-3.32)/.085)+1,0,5);$('#wri').textContent='WRITE'.slice(0,n);set('#wri',60,90,360,92);
+ const ww=n?$('#wri').offsetWidth:0;k=out(P(t,3.84,.3));$('#bar').style.cssText+=`;left:${L(70+ww,60,k)}px;top:${L(86,620,k)}px;width:${L(26,1160*k,k)}px;height:${L(292,26,k)}px`;
+ set('#ema',60,L(760,416,out(P(t,3.86,.32))),210,100);
+ clip('#e',io(P(t,4.2,.28)),'up');
+ $$('.fl').forEach((f,i)=>{f.style.transform=`translateY(${(1-out(P(t,4.28+i*.05,.32)))*165}px)`});
+};seek(0)</script></body></html>

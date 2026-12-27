@@ -1,0 +1,126 @@
+[
+ {
+  "Name": "Gesture drawing",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Very quick drawing of a pose, usually in under two minutes, to catch the movement.",
+  "How to spot it": "Color: Brown or grey line on plain paper<br />Type: Loose brush script, few words; pair with Covered By Your Grace<br />Light: Hardly any<br />Shape: Long sweeping lines through the body, many searching strokes, no detail",
+  "In a GTM post or video": "Three fast poses for the three moods in a sales call: open, bored, closed.",
+  "Works well in": "Animation planning, storyboards, a sense of life.",
+  "Effort": 2,
+  "Recipe": "Set a timer for 60 seconds. Draw the line of the spine first, then hips and shoulders. Do ten and keep two.",
+  "Prompt": "standing person drawn in thirty seconds, long flowing pencil lines through the body, many loose searching strokes, no face detail, brown line on cream paper, strong movement",
+  "Watch out": "Tracing the outside edge. Draw the movement, not the border.",
+  "Pictures": [
+   "https://upload.wikimedia.org/wikipedia/commons/f/f2/Rembrandt.fallhut.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Gesture_Drawing_Pose-_What_is_Line_of_Action.jpg/960px-Gesture_Drawing_Pose-_What_is_Line_of_Action.jpg"
+  ],
+  "Source and license": "A child held in a storm cap (study), Rembrandt van Rijn, Public domain, https://commons.wikimedia.org/wiki/File:Rembrandt.fallhut.jpg; Gesture drawing pose, the line of action, Umangzart, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gesture_Drawing_Pose-_What_is_Line_of_Action.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Gesture_drawing",
+  "Style id": "gesture-drawing",
+  "Order": 230
+ },
+ {
+  "Name": "Etching with aquatint",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "A print from a metal plate bitten by acid: fine scratchy lines plus grainy grey areas.",
+  "How to spot it": "Color: Black #1C1916, grain greys, cream paper<br />Type: Old hand-cut serif; pair with IM Fell English<br />Light: Dark grainy air around one pale figure<br />Shape: Scratchy lines, flat grainy shadows, plate edge pressed in the paper",
+  "In a GTM post or video": "Someone asleep on a desk while owls and bats made of unread alerts gather behind.",
+  "Works well in": "Dark stories, satire and warnings.",
+  "Effort": 4,
+  "Recipe": "In Krita draw with a thin scratchy pen. For the greys, fill flat areas and add film grain, then threshold softly. Put it on cream paper.",
+  "Prompt": "person asleep on a desk while owls and bats gather in the dark behind, etching with grainy grey aquatint background, scratchy black lines, pale figure, cream paper, plate edge visible, 1790s satirical print",
+  "Watch out": "Smooth grey gradients. The grain in flat steps is the sign of aquatint.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Francisco_Jos%C3%A9_de_Goya_y_Lucientes_-_The_sleep_of_reason_produces_monsters_%28No._43%29%2C_from_Los_Caprichos_-_Google_Art_Project.jpg/960px-Francisco_Jos%C3%A9_de_Goya_y_Lucientes_-_The_sleep_of_reason_produces_monsters_%28No._43%29%2C_from_Los_Caprichos_-_Google_Art_Project.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Capricho_40%2C_Of_what_ill_will_he_die%2C_by_Francisco_de_Goya_y_Lucientes%2C_1797-1798%2C_etching_and_aquatint_-_Museum_Berggruen_-_DSC03777.JPG/960px-Capricho_40%2C_Of_what_ill_will_he_die%2C_by_Francisco_de_Goya_y_Lucientes%2C_1797-1798%2C_etching_and_aquatint_-_Museum_Berggruen_-_DSC03777.JPG"
+  ],
+  "Source and license": "The Sleep of Reason Produces Monsters, Francisco de Goya, Public domain, https://commons.wikimedia.org/wiki/File:Francisco_Jos%C3%A9_de_Goya_y_Lucientes_-_The_sleep_of_reason_produces_monsters_(No._43),_from_Los_Caprichos_-_Google_Art_Project.jpg; Of What Ill Will He Die?, Francisco de Goya, Public domain, https://commons.wikimedia.org/wiki/File:Capricho_40,_Of_what_ill_will_he_die,_by_Francisco_de_Goya_y_Lucientes,_1797-1798,_etching_and_aquatint_-_Museum_Berggruen_-_DSC03777.JPG",
+  "See more": "https://en.wikipedia.org/wiki/Aquatint",
+  "Style id": "etching-aquatint",
+  "Order": 231
+ },
+ {
+  "Name": "Scratchboard",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "White lines scratched out of a black surface, so you draw the light and not the shadow.",
+  "How to spot it": "Color: White on black #0E0E0E, one color added later if needed<br />Type: Condensed bold sans in white; pair with League Gothic<br />Light: You draw only what the light touches<br />Shape: Fine white strokes, solid black everywhere else, crisp points",
+  "In a GTM post or video": "A lighthouse in fine white lines on black, its beam falling on one single ship.",
+  "Works well in": "Night scenes, animals, product labels and book covers.",
+  "Effort": 3,
+  "Recipe": "In Krita fill a layer black and erase with a 2 px hard brush. Strokes follow the form and get closer where it is bright.",
+  "Prompt": "lighthouse at night, scratchboard drawing, fine white scratched lines on solid black, beam of light made of long thin strokes, small waves, one small ship, no grey, sharp high contrast",
+  "Watch out": "Drawing a white outline around everything. Leave the dark side fully lost.",
+  "Pictures": [
+   "https://raw.githubusercontent.com/Rahul0406-mine/rahul-workspace/ebc27d3af556a8f1ef1d5e7a10c9ba76e407ae54/Work/content-creation/style-library/images/art/scratchboard-made.jpg"
+  ],
+  "Source and license": "A lighthouse scratched from black, Style library, Made for this library",
+  "See more": "https://en.wikipedia.org/wiki/Scratchboard",
+  "Style id": "scratchboard",
+  "Order": 232
+ },
+ {
+  "Name": "Chalkboard drawing",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "White and colored chalk on a dark board, the look of a lesson or a cafe menu.",
+  "How to spot it": "Color: Slate #2B2F2E or green #2F4A3E, dusty white, soft yellow and pink<br />Type: Hand chalk capitals; pair with Fredericka the Great or Cabin Sketch<br />Light: Dusty glow where chalk is rubbed<br />Shape: Broken dry lines, smudges, frames and arrows",
+  "In a GTM post or video": "One board per video chapter, with the last word half wiped away.",
+  "Works well in": "Lessons, menus and friendly explainers.",
+  "Effort": 1,
+  "Recipe": "Draw on a real board and photograph it straight on. Or use a CC0 slate photo in Photopea with a chalk brush and rub parts with the smudge tool.",
+  "Prompt": "chalkboard drawing of mountains with trees and hand-lettered words, white, yellow and blue chalk, dusty smudges, dry broken lines, dark slate board, wooden frame, soft daylight",
+  "Watch out": "Neat vector lines on a fake board. The dust and the wiped parts make it real.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/JVIPA_chalkboard_1_%289667989889%29.jpg/960px-JVIPA_chalkboard_1_%289667989889%29.jpg"
+  ],
+  "Source and license": "Visitor center chalkboard, Mount Rainier, Mount Rainier National Park, CC BY 2.0, https://commons.wikimedia.org/wiki/File:JVIPA_chalkboard_1_(9667989889).jpg",
+  "See more": "https://en.wikipedia.org/wiki/Blackboard",
+  "Style id": "chalkboard",
+  "Order": 233
+ },
+ {
+  "Name": "Graffiti lettering",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "Letters sprayed as big shapes that bend, lock into each other and glow.",
+  "How to spot it": "Color: Two bright fills, dark outline, light outer line<br />Type: The letters are the art; for small text use a plain bold sans such as Rubik<br />Light: Highlights and a deep 3D side<br />Shape: Arrows, joined letters, thick outline, soft spray fade inside",
+  "In a GTM post or video": "One word such as REPLY in full graffiti across a video cover, everything else plain.",
+  "Works well in": "Street energy, music and youth brands.",
+  "Effort": 4,
+  "Recipe": "Write the word in fat letters, push them until they overlap, outline 20 px, add a 3D side in one direction in Figma. Keep one letter easy to read.",
+  "Prompt": "one word in large interlocking graffiti letters with arrows, purple to pink spray fade, thick black outline, white highlights, deep blue 3D side, soft paint mist, concrete wall",
+  "Watch out": "Nobody can read it. For a cover, stay near bubble letters. Pay or credit a real writer when you use their wall.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Wildstyle_graffiti.JPG/960px-Wildstyle_graffiti.JPG",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Wildstyle_graffiti_from_cali.jpg/960px-Wildstyle_graffiti_from_cali.jpg"
+  ],
+  "Source and license": "Wildstyle graffiti, KOchstudiO (photo), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Wildstyle_graffiti.JPG; Wildstyle graffiti from California, Defame (photo), CC BY 2.0, https://commons.wikimedia.org/wiki/File:Wildstyle_graffiti_from_cali.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Graffiti",
+  "Style id": "graffiti-lettering",
+  "Order": 234
+ },
+ {
+  "Name": "Cut silhouette",
+  "Group": "Art and illustration",
+  "Family": "Tool and material",
+  "What it is": "People shown only by their outline, cut from black paper.",
+  "How to spot it": "Color: Solid black #111111 on cream<br />Type: Old copperplate script; pair with Pinyon Script or a plain serif<br />Light: None, only the edge speaks<br />Shape: Side view, clear gaps between arms and body, fine cut details",
+  "In a GTM post or video": "Three silhouettes with job titles: buyer, blocker, champion.",
+  "Works well in": "Shadow scenes, covers, and showing a type of person without a face.",
+  "Effort": 1,
+  "Recipe": "Take a side photo against a bright wall. In Photopea select the person, fill with black, and clean the edge with the pen tool.",
+  "Prompt": "full length side view of a girl jumping rope, solid black paper silhouette, crisp cut edges, clear gap between arms and body, cream background, 1840s cut paper portrait",
+  "Watch out": "A front view. From the front everyone is the same blob.",
+  "Pictures": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Silhouette%2C_Portrait_of_Mary_Chambers_Jumping_Rope%2C_1844_%28CH_18184901%29.jpg/960px-Silhouette%2C_Portrait_of_Mary_Chambers_Jumping_Rope%2C_1844_%28CH_18184901%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/d/dd/Brooklyn_Museum_-_Cut_Silhouette_of_Four_Full_Figures_-_August_Edouart.jpg"
+  ],
+  "Source and license": "Mary Chambers Jumping Rope, Auguste Edouart, Public domain, https://commons.wikimedia.org/wiki/File:Silhouette,_Portrait_of_Mary_Chambers_Jumping_Rope,_1844_(CH_18184901).jpg; Four Full Figures, Auguste Edouart, Public domain, https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Cut_Silhouette_of_Four_Full_Figures_-_August_Edouart.jpg",
+  "See more": "https://en.wikipedia.org/wiki/Silhouette",
+  "Style id": "silhouette",
+  "Order": 235
+ }
+]

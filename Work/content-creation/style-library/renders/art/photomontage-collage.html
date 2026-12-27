@@ -1,0 +1,30 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?display=block&family=Abril+Fatface&family=Anton&family=Special+Elite&family=Alfa+Slab+One" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#E9DEC4;color:#171513}canvas,p{position:absolute}canvas{left:0;top:0}
+p{white-space:nowrap;filter:drop-shadow(3px 5px 3px #0006)}p span{display:block}</style>
+<canvas id=c width=1080 height=1350></canvas>
+<p style="left:34px;top:44px;transform:rotate(-3deg)"><span style="font:400 104px/112px Anton;background:#F7F1E1;padding:0 24px 6px;clip-path:polygon(0 5%,97% 0,100% 94%,2% 100%)">FIND THE</span></p>
+<p style="left:52px;top:176px;transform:rotate(2deg)"><span style="font:400 128px/142px 'Abril Fatface';background:#171513;color:#F7F1E1;padding:0 24px 12px;clip-path:polygon(1% 0,100% 6%,98% 100%,0 95%)">buying</span></p>
+<p style="left:28px;top:338px;transform:rotate(-2deg)"><span style="font:400 112px/124px 'Alfa Slab One';background:#E2B21E;padding:0 22px 8px;clip-path:polygon(0 3%,99% 0,100% 97%,1% 100%)">signal</span></p>
+<p style="left:60px;top:484px;transform:rotate(1deg)"><span style="font:400 40px/58px 'Special Elite';background:#F7F1E1;padding:6px 18px 0">before you write<br>the email</span></p>
+<p class=b style="left:26px;top:1062px;transform:rotate(-2deg)"><span style="font:400 38px/56px 'Special Elite';background:#F7F1E1;padding:5px 18px 0"><b style="color:#C93A1E">Watch:</b> a first sales job.</span></p>
+<p style="left:44px;top:1144px;transform:rotate(1deg)"><span style="font:400 38px/56px 'Special Elite';background:#F7F1E1;padding:5px 18px 0"><b style="color:#C93A1E">Check:</b> can you help?</span></p>
+<p style="left:30px;top:1224px;transform:rotate(-1deg)"><span style="font:400 38px/56px 'Special Elite';background:#F7F1E1;padding:5px 18px 0"><b style="color:#C93A1E">Write:</b> one email.</span></p>
+<p style="right:30px;top:1280px;filter:none"><span style="font:400 32px/44px 'Special Elite';background:#171513;color:#F7F1E1;padding:4px 14px 0">Rahul on GTM</span></p>
+<script>
+const x=c.getContext('2d');let s=5;const R=()=>(s=s*16807%2147483647)/2147483647;const load=n=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=`../../images/art/photomontage-collage-${n}.jpg`});
+// cut(photo, hand made outline in photo pixels, place, tone)
+const cut=(im,P,ox,oy,k,flip,rot,tone,hole)=>{const o=document.createElement('canvas');o.width=1080;o.height=1350;const q=o.getContext('2d');const path=()=>{q.beginPath();P.forEach((p,i)=>q[i?'lineTo':'moveTo'](...p));q.closePath();if(hole){hole.forEach((p,i)=>q[i?'lineTo':'moveTo'](...p));q.closePath()}};
+q.translate(ox,oy);q.rotate(rot);q.scale(flip?-k:k,k);path();q.lineJoin='round';q.lineWidth=11/k;q.strokeStyle='#F7F1E1';q.stroke();q.save();path();q.clip('evenodd');q.filter=tone;q.drawImage(im,0,0);q.restore();
+x.save();x.shadowColor='rgba(20,12,0,.5)';x.shadowBlur=16;x.shadowOffsetX=8;x.shadowOffsetY=12;x.drawImage(o,0,0);x.restore()};
+(async()=>{const[ty,bu,te]=await Promise.all([load(3),load(4),load(5)]);
+x.fillStyle='#2F6F78';x.beginPath();x.moveTo(500,0);x.lineTo(1080,0);x.lineTo(1080,905);x.lineTo(0,1010);x.lineTo(0,640);x.lineTo(430,600);x.fill();
+x.fillStyle='#E4572C';x.beginPath();x.arc(735,480,318,0,7);x.fill();
+x.strokeStyle='#F7F1E1';x.lineWidth=5;for(let i=0;i<48;i++){const a=i/48*6.283;x.beginPath();x.moveTo(735+Math.cos(a)*334,480+Math.sin(a)*334);x.lineTo(735+Math.cos(a)*(i%2?352:376),480+Math.sin(a)*(i%2?352:376));x.stroke()}
+const m=(a,X,Y,f)=>a.map(p=>[(p[0]-X)*f,(p[1]-Y)*f]);
+cut(bu,m([[1530,752],[1530,478],[1580,330],[1632,110],[1654,60],[1672,17],[1690,19],[1760,60],[1830,120],[1888,190],[1914,240],[1962,410],[2026,488],[2026,752]],1528,4,1.334),438,140,.84,0,.0,'grayscale(1) contrast(1.35) brightness(1.02)');
+x.strokeStyle='#C93A1E';x.lineWidth=11;x.lineCap='round';x.beginPath();x.ellipse(647,638,50,66,-.15,-.4,6.2);x.stroke();
+cut(te,m([[2308,262],[2350,260],[2388,253],[2442,260],[2480,303],[2478,336],[2508,360],[2509,386],[2492,407],[2466,412],[2448,406],[2449,458],[2458,476],[2450,490],[2449,543],[2376,543],[2372,480],[2382,460],[2383,425],[2343,376],[2333,330],[2310,300]],2036,212,1.92),1250,560,1.18,1,0,'contrast(1.15) saturate(1.2)');
+cut(ty,m([[1144,308],[1156,293],[1172,293],[1174,283],[1185,283],[1186,320],[1349,320],[1350,283],[1366,289],[1377,292],[1383,310],[1388,372],[1389,450],[1387,530],[1379,540],[1199,540],[1183,527],[1181,462],[1171,452],[1172,380],[1177,340],[1158,331],[1156,352],[1146,351]],1020,12,1.364),50,90,2.05,0,.0,'grayscale(1) contrast(1.2)');
+// paper grain and print dust
+const d=x.getImageData(0,0,1080,1350);for(let i=0;i<d.data.length;i+=4){const n=(R()-.5)*22;d.data[i]+=n;d.data[i+1]+=n;d.data[i+2]+=n}x.putImageData(d,0,0)})()
+</script>
