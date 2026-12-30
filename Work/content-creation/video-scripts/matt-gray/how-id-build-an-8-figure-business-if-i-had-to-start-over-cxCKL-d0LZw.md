@@ -20,16 +20,16 @@ Matt tells his story from Bitmaker to Herb to Founder OS. His conclusion: his pe
 - Highs are followed by lows: front page then raid, $50 million offers then layoffs.
 - One action repeats: he emails hundreds or thousands of people and one reply changes everything.
 - Pictures act as proof: news articles, his brain scan, top posts.
-- A free playbook is pitched after the Bitmaker sale, and Founder OS near the end.
+- A free playbook is pitched after the Bitmaker sale, and Founder OS near the end. The playbook has founders grade seven steps from 1 to 5, out of 35, to find the weak one.
 
 ## Condensed script
 ### 0:00 The story behind my businesses
 - He will open up about his businesses, health and family. In a short clip, someone (?) tells him to spend time with what he has instead of chasing the next thing.
 
 ### 0:52 Growing up in small-town Canada
-- He grew up in New Market (?), near Toronto, then Sharon, a town of 5,000. He is the oldest of five. His sister Claire is now his chief of staff.
+- He grew up in New Market (?), near Toronto, then Sharon, a town of 5,000. He is the oldest of five, with three sisters and a brother. His oldest sister, Claire, is now his chief of staff.
 - He wanted to be a dentist like his father, Ian. In grade 8 he watched an 80-year-old patient take out her dentures and changed his mind.
-- He ran a landscaping business for about four years in high school and loved it.
+- He ran a landscaping business for about four years in high school and loved working outside with his hands.
 - He went to Ivy Business School, and worked summers at Craft Foods (?) to learn sales.
 
 ### 2:37 Leaving corporate life and starting Bitmaker
@@ -40,11 +40,11 @@ Matt tells his story from Bitmaker to Herb to Founder OS. His conclusion: his pe
 - It ran on passion and long hours, not systems. He made the front page of the Globe and Mail (?), his best and worst moment so far.
 
 ### 4:38 The government raid that nearly shut us down
-- **Raid:** regulators saw the article and thought Bitmaker was an illegal university. Two enforcement agents came to the office.
-- **Threat:** one month left in business, up to a year in jail, a million dollar fine, and up to $10,000 a day while the website stayed up. He was about 22, a year and a half in.
+- **Raid:** Ontario's Ministry of Training, Colleges and Universities saw the article and thought Bitmaker was an illegal, unregistered university. Two enforcement agents came to the office.
+- **Threat:** one month left in business, up to a year in jail, a million dollar fine, and up to $10,000 a day while the website stayed up. He was about 22, a year and a half in, and had expected a straight path to a sale. He calls it his biggest leadership test.
 - **Response:** that night he emailed over 5,000 people he had met or could think of: engineers, instructors, investors, reporters, entrepreneurs. Within 24 hours it was trending on Twitter in Canada, and Wired covered it. He later says "10,000 emails" (?) saved his life.
-- **Lucky reply:** Chamath Palihapitiya (?), who helped Facebook grow from a million to a billion users, invited him to a conference in Ottawa. Matt took a 2-hour train and approached him after a talk. Over breakfast, Chamath passed him an unnamed contact's card.
-- **Result:** Matt called the contact. Two days later the minister, Brad Doo (?), phoned to help. Bitmaker got the only exemption of its kind to run a coding boot camp in Canada, and trained over 2,000 engineers.
+- **Lucky reply:** Chamath Palihapitiya (?), who helped Facebook grow from a million to a billion users and is now known for the All-In podcast, invited him to a conference in Ottawa. Matt took a 2-hour train and approached him after a talk. Over breakfast, Chamath passed him an unnamed contact's card.
+- **Result:** Matt called the contact. Two days later the minister, Brad Doo (?), phoned to help, blaming heavy-handed regulators. Two days after that Matt met a senior official, and Bitmaker got the only exemption of its kind to run a coding boot camp in Canada, and trained over 2,000 engineers.
 
 ### 9:34 Selling Bitmaker and what came next
 - It sold in 2014 for a life-changing sum, when he was 23.
@@ -56,29 +56,29 @@ Matt tells his story from Bitmaker to Herb to Founder OS. His conclusion: his pe
 - He also emailed an author called Tucker (?), a stranger, on a "screw it" impulse, which is how he makes most decisions. That led, through another contact, to the founders of the Stoners Cookbook.
 - The site looked terrible but had a real community: about 80,000 people sharing cannabis recipes, and 80,000 on Facebook.
 - He backpacked in New Zealand with the founders for 2 months. They did not want to continue, so he agreed to buy it.
-- **His bet:** cannabis would become legal in more places, and he could be early with the largest community and media platform linking consumers and brands.
+- **His bet:** cannabis would become legal in Canada and more of America, and he could be early with the largest community and media platform linking consumers and brands.
 - He renamed it Herb, bought herb.co, and widened it from recipes to dispensaries, products, brands and culture.
 - It grew to over 11 million on Facebook, 1.5 million on Instagram and over 4 million on the website.
 
 ### 13:39 Raising investment for Herb
 - Around 2015 he lived in a friend's garage in San Francisco, with a mattress and some mold.
 - He emailed about 1,400 investors and got about 140 calls and one yes: Lerer Hippeau (?), the firm of Ken Lerer (?), whom he links to Viacom, BuzzFeed and Huffington Post.
-- It led the round with $1.5 million. That one believer brought in others, for $4.1 million total.
-- They included Tobi Lütke (?) and Harley Finkelstein of Shopify, early Facebook employees Kevin Colleran (?) (number 8) and Dave Morin (number 20), and quarterback Joe Montana. None were cannabis investors.
+- His pitch was a one-stop shop for all things cannabis. The firm led the series A with $1.5 million. That one believer brought in others, for $4.1 million total.
+- They included Tobi Lütke (?), founder of Shopify, Harley Finkelstein, its president, early Facebook employees Kevin Colleran (?) (number 8) and Dave Morin (number 20), and quarterback Joe Montana. None were cannabis investors.
 
 ### 15:20 Turning down the $50 million offers
-- A year later Canopy Growth and Aurora each offered about $50 million. Cannabis was not yet legal in Canada.
+- A year later Canopy Growth and Aurora, both multi-billion dollar public companies, each offered about $50 million. Cannabis was not yet legal in Canada.
 - An adviser told him to "put on freaking blinders". He barely looked at the offers and said no.
 - About 3 months later, when the industry was meant to take off, it turned.
 
 ### 16:19 Layoffs, regret and burnout
 - The industry "fell off a cliff" and he let 23 people go in one day.
-- **Perhaps his worst advice ever:** a friend said to tell everyone at once in one room. He held 20-minute talks one by one instead. It was the worst day of his life.
-- He could hardly get out of bed, and watched Netflix and David Dobrik (?) videos to escape.
+- **Perhaps his worst advice ever:** a friend said to tell everyone at once in one room. He trusted his own judgment and held 20-minute talks one by one instead. It was the worst day of his life.
+- Very stressed, he gained weight, could hardly get out of bed, and watched Netflix and David Dobrik (?) videos to escape.
 - He reopened the offers hundreds of times, stuck in regret for 3 to 4 months, and used more substances to calm his mind.
 - He had daily suicidal thoughts. After a panic attack in a Los Angeles hotel, he called his father in tears.
 - He cites a UC Berkeley survey: 72% of founders report some mental illness. Founders in this state are not alone.
-- His father got him a brain scan with Dr. Amen, a brain health expert. It showed a dent at the front, which he blames on 15 years of hockey. He says this damage hurt his control of emotions, and with the substances it was ruining his life.
+- His father got him a brain scan with Dr. Amen, a brain health expert. It showed a dent at the front, which he blames on 15 years of hockey. He says this damage hurt his control of emotions, with regular rage and looping thoughts, and with the substances it was ruining his life.
 - Jay (?), apparently a doctor there, told him: "Get a coach." It sounded strange but changed his life.
 
 ### 20:28 Getting sober and finding my direction
@@ -94,8 +94,8 @@ Matt tells his story from Bitmaker to Herb to Founder OS. His conclusion: his pe
 - **New name:** Alex Lieberman (?) of Morning Brew said the old one sounded "like a yoga studio". Greg Isenberg (?) suggested Founder OS. The person who got x.com for Elon Musk found him founder.com (?) for about $560 (?).
 - OS means operating systems, and openly sharing the systems from 13 years of building.
 - **Growth:** over 400,000 on X. He reused his best X posts on LinkedIn, now over 900,000, then moved to Instagram, YouTube and TikTok.
-- **More art, more growth:** he is an "artist with an autonomous engine". For Instagram he recorded his voice, a designer drew and an animator animated. Some videos got 1 to 2.5 million views. He made them because he found them cool, not knowing they would work.
-- He ran Herb too. It became a "Google for weed", with analytics linking brands and consumers, and passed about $10 million a year. His brand passed 2 million people.
+- **More art, more growth:** he is an "artist with an autonomous engine". For Instagram he recorded himself on a Shure mic (?), a designer drew and an animator animated. Some videos got 1 to 2.5 million views. He made them, like his infographics, because he found them cool, not knowing they would work.
+- He ran Herb too. It became a "Google for weed", with analytics linking brands and consumers, mainly in the US, and passed about $10 million a year. His brand passed 2 million people.
 - His old YouTube videos were just him talking in a backyard in Mexico. The channel is returning to that, like talking to a friend.
 - **Top X posts:** the best Christmas ads (2022) got over 258,000 likes, 13,000 saves and about 20 million impressions. Another got 21,000 saves.
 
@@ -107,18 +107,18 @@ Matt tells his story from Bitmaker to Herb to Founder OS. His conclusion: his pe
 - His brand opened doors to Ali Abdaal, Alex Hermozi (?) and Blake Roa (?).
 - His businesses make over $15 million a year, and his brand is over 3 million. The vision: an operating system so founders' businesses run without them.
 - Its parts: a clear message, a content waterfall, a content ritual, a bigger team, and processes so not everything falls on the founder.
-- **Distribution:** many founders are "invisible", with a great product that rests on hustle. Products get cloned, ads get expensive, referrals dry up. An audience keeps compounding. He calls distribution "the last competitive advantage", and also values founders supporting each other.
+- **Distribution:** many founders are "invisible", with a great product that rests on hustle. Products get cloned, ads get expensive, referrals dry up. An audience keeps compounding. He calls distribution "the last competitive advantage", and also values founders supporting each other: coaches, consultants, service providers, software and e-commerce founders.
 
 ### 30:31 Three lessons I'd pass on
 1. **Build your audience with content.** His brought lucky chances and, he says, saved him in the raid.
-2. **On big decisions, just go for it.** You have nothing to lose.
+2. **On big decisions, just go for it.** You have nothing to lose, and we all die.
 3. **Find your tribe.** Hundreds of mentors and advisers helped him. He could not have done it alone.
 
 ## Doubtful words
 Usual public spelling used, not confirmed by the description (captions in quotes):
 - 3:43 Hootsuite "Hootsweet"; 4:15 Globe and Mail "Glo Mail"; 6:52 Chamath Palihapitiya "Polyhapatia"
 - 14:13 Lerer Hippeau "Larair Hippo", Ken Lerer "Ken Lair"; 14:47 Tobi Lütke "Toby Lucky", Kevin Colleran "Collerin"
-- 23:18 Alex Lieberman "Liberman", Greg Isenberg "Eisenberg"; 28:14 Alex Hermozi "Hermoszi"
+- 23:18 Alex Lieberman "Liberman", Greg Isenberg "Eisenberg"; 24:59 Shure mic "Sure Mic"; 28:14 Alex Hermozi "Hermoszi"
 
 Guesses:
 - 16:51 David Dobrik "David Dori"; 21:03 Ikigai "Icky"; 27:08 Mark MacLeod "Mark Mloud"
