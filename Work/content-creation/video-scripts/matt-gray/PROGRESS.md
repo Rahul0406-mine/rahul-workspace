@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**40 of 80 done.** Category: content creation (not GTM).
+**41 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -58,7 +58,7 @@
 | 38 | oOQQP5Yi6Yg | [how to plan a whole month of content (in 7 steps)](how-to-plan-a-whole-month-of-content-in-7-steps-oOQQP5Yi6Yg.md) | done |
 | 39 | se4rp_VAUMk | [how I’m automating 97% of my business with AI](how-im-automating-97-of-my-business-with-ai-se4rp_VAUMk.md) | done |
 | 40 | 6AAjWeffBdI | [if you think I have it “figured out”, watch this](if-you-think-i-have-it-figured-out-watch-this-6AAjWeffBdI.md) | done |
-| 41 | 5BDL8VHp2W0 | how to build a marketing team in 2026 (personal media company playbook) | to do |
+| 41 | 5BDL8VHp2W0 | [how to build a marketing team in 2026 (personal media company playbook)](how-to-build-a-marketing-team-in-2026-personal-media-company-5BDL8VHp2W0.md) | done |
 | 42 | g_5tVc9koJI | how to turn views into clients so fast it feels illegal | to do |
 | 43 | 7c_vMHVq6io | the psychology of selling anything | to do |
 | 44 | q7PGsuqjQdE | 5 Levels Of Discipline (Most People Stop at Level 1) | to do |
