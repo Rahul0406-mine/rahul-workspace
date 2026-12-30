@@ -2,7 +2,7 @@
 
 **Category: content creation (not GTM).** Do not add these to the GTM idea bank or any GTM run.
 
-62 of 62 videos condensed.
+65 of 87 videos condensed.
 
 ## FIXED (only Rahul changes this section)
 
@@ -13,9 +13,9 @@
 ## What is here
 
 - One file per video: main point, hook and structure, the condensed script by chapter, and words the captions may have wrong.
-- 29 different Kallaway videos. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
+- 32 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
 - 33 long Daniel Priestley videos, everything on his videos page on Dec 30, 2026. His Shorts are not included.
-- Source is YouTube's own captions. No audio was transcribed. All 62 had captions that run from start to end.
+- Source is YouTube's own captions. No audio was transcribed. All 65 had captions that run from start to end.
 - The full captions are not in this repo, because it is public. They are in the project's private files under `content/yt-scripts-2026-12-30/captions/`.
 - A "(?)" marks a word or number the captions may have wrong. The last column counts the entries in each file's "Doubtful words" section, which holds misheard words and also numbers that disagree inside the video. Check those against the video before quoting them.
 
@@ -52,6 +52,9 @@
 | 27 | [I Cracked The Social Media Algorithm (Full Formula Explained)](kallaway/i-cracked-the-social-media-algorithm-full-formula-explained-ECQB_attJUg.md) | [watch](https://www.youtube.com/watch?v=ECQB_attJUg) | 13:03 | 2024-10-07 | Content Fundamentals | content creation (not GTM) | 3 |
 | 28 | [How to Master the Art of Speaking (and blow up your content)](kallaway/how-to-master-the-art-of-speaking-and-blow-up-your-content-35SPFdc1eXY.md) | [watch](https://www.youtube.com/watch?v=35SPFdc1eXY) | 20:03 | 2025-02-12 | Content Fundamentals | content creation (not GTM) | 3 |
 | 29 | [How to Edit VIRAL Short-Form Videos (Step by Step)](kallaway/how-to-edit-viral-short-form-videos-step-by-step-YmeqSYQi7g0.md) | [watch](https://www.youtube.com/watch?v=YmeqSYQi7g0) | 22:21 | 2024-11-11 | Content Fundamentals | content creation (not GTM) | 6 |
+| 30 | [How to DOMINATE on YouTube in 2027 (Everything I Learned)](kallaway/how-to-dominate-on-youtube-in-2027-everything-i-learned-AHzSF2hXwps.md) | [watch](https://www.youtube.com/watch?v=AHzSF2hXwps) | 32:31 | 2026-12-24 | none | content creation (not GTM) | 8 |
+| 31 | [How to Make $1,000,000 From Social Media in 2027 (Complete Guide)](kallaway/how-to-make-1-000-000-from-social-media-in-2027-complete-gui-kZF011Sn6Jc.md) | [watch](https://www.youtube.com/watch?v=kZF011Sn6Jc) | 37:07 | 2026-12-16 | none | content creation (not GTM) | 5 |
+| 32 | [Only 6 Types of Personal Brands Will Survive AI](kallaway/only-6-types-of-personal-brands-will-survive-ai-f69ZH_2jgHI.md) | [watch](https://www.youtube.com/watch?v=f69ZH_2jgHI) | 20:15 | 2026-11-25 | none | content creation (not GTM) | 5 |
 
 ## Daniel Priestley
 
