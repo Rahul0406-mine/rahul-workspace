@@ -2,7 +2,7 @@
 
 **Category: content creation (not GTM).** Do not add these to the GTM idea bank or any GTM run.
 
-77 of 87 videos condensed.
+81 of 87 videos condensed.
 
 ## FIXED (only Rahul changes this section)
 
@@ -13,9 +13,9 @@
 ## What is here
 
 - One file per video: main point, hook and structure, the condensed script by chapter, and words the captions may have wrong.
-- 44 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
+- 48 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
 - 33 long Daniel Priestley videos, everything on his videos page on Dec 30, 2026. His Shorts are not included.
-- Source is YouTube's own captions. No audio was transcribed. All 77 had captions that run from start to end.
+- Source is YouTube's own captions. No audio was transcribed. All 81 had captions that run from start to end.
 - The full captions are not in this repo, because it is public. They are in the project's private files under `content/yt-scripts-2026-12-30/captions/`.
 - A "(?)" marks a word or number the captions may have wrong. The last column counts the entries in each file's "Doubtful words" section, which holds misheard words and also numbers that disagree inside the video. Check those against the video before quoting them.
 
@@ -67,6 +67,10 @@
 | 42 | [I Reversed Engineered Social Media Algorithms](kallaway/i-reversed-engineered-social-media-algorithms-94ezZMYPzls.md) | [watch](https://www.youtube.com/watch?v=94ezZMYPzls) | 19:38 | 2026-09-16 | none | content creation (not GTM) | 9 |
 | 43 | [How to Become A Master Storyteller (It'll Blow Up Your Business)](kallaway/how-to-become-a-master-storyteller-itll-blow-up-your-busines-W--tE9w_N_A.md) | [watch](https://www.youtube.com/watch?v=W--tE9w_N_A) | 20:36 | 2026-09-09 | none | content creation (not GTM) | 1 |
 | 44 | [The BEST & WORST Advice for Growing on Social Media](kallaway/the-best-worst-advice-for-growing-on-social-media-SJ0OtNuUzls.md) | [watch](https://www.youtube.com/watch?v=SJ0OtNuUzls) | 25:34 | 2026-09-03 | none | content creation (not GTM) | 3 |
+| 45 | [How to Use Claude To Grow From 0 to 100K Followers (Full Course)](kallaway/how-to-use-claude-to-grow-from-0-to-100k-followers-full-cour-vwlK6MbdAto.md) | [watch](https://www.youtube.com/watch?v=vwlK6MbdAto) | 49:10 | 2026-08-27 | none | content creation (not GTM) | 10 |
+| 46 | [I Blew Up On Social Media in 100 Days to Prove It's Not Luck (Again)](kallaway/i-blew-up-on-social-media-in-100-days-to-prove-its-not-luck-TNEyZxihwno.md) | [watch](https://www.youtube.com/watch?v=TNEyZxihwno) | 37:44 | 2026-08-19 | none | content creation (not GTM) | 8 |
+| 47 | [The NEW Personal Brand Strategy Dominating Social Media in 2026](kallaway/the-new-personal-brand-strategy-dominating-social-media-in-2-1ilMGCxJBQY.md) | [watch](https://www.youtube.com/watch?v=1ilMGCxJBQY) | 29:29 | 2026-08-12 | none | content creation (not GTM) | 6 |
+| 48 | [The Psychology of Killer Hooks](kallaway/the-psychology-of-killer-hooks-pNIYikmYsyw.md) | [watch](https://www.youtube.com/watch?v=pNIYikmYsyw) | 31:30 | 2026-08-05 | none | content creation (not GTM) | 8 |
 
 ## Daniel Priestley
 
