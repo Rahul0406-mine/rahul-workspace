@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**8 of 80 done.** Category: content creation (not GTM).
+**9 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -24,7 +24,7 @@
 | 5 | a1sXrYYxIfY | [Watch This and You'll Never Chase Clients Again](watch-this-and-youll-never-chase-clients-again-a1sXrYYxIfY.md) | done |
 | 6 | GiX2mtzpFyc | [The Most Valuable Systems Building Training You'll Ever Watch](the-most-valuable-systems-building-training-youll-ever-watch-GiX2mtzpFyc.md) | done |
 | 7 | hA76diFbriw | [The Art of Doing Less](the-art-of-doing-less-hA76diFbriw.md) | done |
-| 8 | o0I9xD4xndE | The Most Valuable Personal Brand Training You'll Ever Watch | to do |
+| 8 | o0I9xD4xndE | [The Most Valuable Personal Brand Training You'll Ever Watch](the-most-valuable-personal-brand-training-youll-ever-watch-o0I9xD4xndE.md) | done |
 | 9 | 410-REGNYOk | [My Honest Advice to Anyone Who Wants to Be an Entrepreneur](my-honest-advice-to-anyone-who-wants-to-be-an-entrepreneur-410-REGNYOk.md) | done |
 | 10 | zlXflYRvg0k | Life Is Hard Until You Design It Like This | to do |
 | 11 | PEHFGg1s-QA | Once You Build Systems Like This, Scaling Becomes Too Easy | to do |
@@ -58,8 +58,8 @@
 | 39 | se4rp_VAUMk | how I’m automating 97% of my business with AI | to do |
 | 40 | 6AAjWeffBdI | if you think I have it “figured out”, watch this | to do |
 | 41 | 5BDL8VHp2W0 | how to build a marketing team in 2026 (personal media company playbook) | to do |
-| 42 | g_5tVc9koJI |  | to do |
-| 43 | 7c_vMHVq6io |  | to do |
+| 42 | g_5tVc9koJI | how to turn views into clients so fast it feels illegal | to do |
+| 43 | 7c_vMHVq6io | the psychology of selling anything | to do |
 | 44 | q7PGsuqjQdE |  | to do |
 | 45 | 7KnIaB5GTDA |  | to do |
 | 46 | s97eNGNLLmQ |  | to do |
