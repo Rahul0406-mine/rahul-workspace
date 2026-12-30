@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**31 of 80 done.** Category: content creation (not GTM).
+**32 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -48,7 +48,7 @@
 | 28 | b1Z2nl9vIik | [how to build a brand AI can't copy](how-to-build-a-brand-ai-cant-copy-b1Z2nl9vIik.md) | done |
 | 29 | iPBVAKDa7FA | [I built a complete operating system for a $4M business (copy this)](i-built-a-complete-operating-system-for-a-4m-business-copy-t-iPBVAKDa7FA.md) | done |
 | 30 | kCSV-WZEu9s | [how to build a personal brand so powerful people beg to buy](how-to-build-a-personal-brand-so-powerful-people-beg-to-buy-kCSV-WZEu9s.md) | done |
-| 31 | WA3xMnN8kA0 | I built a social media machine for a $7M roofing founder | to do |
+| 31 | WA3xMnN8kA0 | [I built a social media machine for a $7M roofing founder](i-built-a-social-media-machine-for-a-7m-roofing-founder-WA3xMnN8kA0.md) | done |
 | 32 | XWOsLExQeVM | [how to become so magnetic your clients chase you](how-to-become-so-magnetic-your-clients-chase-you-XWOsLExQeVM.md) | done |
 | 33 | 3Bfx4osqbfE | I built a complete “business operating system” using claude code | to do |
 | 34 | I4WNDfPf1_Y | if your content gets views but no clients, do this | to do |
