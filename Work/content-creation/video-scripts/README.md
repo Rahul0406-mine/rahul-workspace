@@ -2,7 +2,7 @@
 
 **Category: content creation (not GTM).** Do not add these to the GTM idea bank or any GTM run.
 
-29 of 62 videos condensed.
+45 of 62 videos condensed.
 
 ## FIXED (only Rahul changes this section)
 
@@ -23,34 +23,34 @@
 
 | # | Video | Link | Length | Published | Playlists | Category | Doubtful |
 |---|---|---|---|---|---|---|---|
-| 1 | How to Build an Audience That's Obsessed With You (The Power of Suggestion) (not condensed yet) | [watch](https://www.youtube.com/watch?v=cuVyTmbOZjk) | 23:31 | 2026-04-15 | Personal Branding | content creation (not GTM) |  |
-| 2 | How to Build a Cult-Like Personal Brand on Social Media (not condensed yet) | [watch](https://www.youtube.com/watch?v=auPtvaoibgk) | 26:21 | 2025-08-13 | Personal Branding | content creation (not GTM) |  |
-| 3 | The NEW Era of Personal Brands is Here (and you're not ready) (not condensed yet) | [watch](https://www.youtube.com/watch?v=46t_cn0lx2E) | 19:59 | 2026-05-14 | Personal Branding | content creation (not GTM) |  |
+| 1 | [How to Build an Audience That's Obsessed With You (The Power of Suggestion)](kallaway/how-to-build-an-audience-thats-obsessed-with-you-the-power-o-cuVyTmbOZjk.md) | [watch](https://www.youtube.com/watch?v=cuVyTmbOZjk) | 23:31 | 2026-04-15 | Personal Branding | content creation (not GTM) | 5 |
+| 2 | [How to Build a Cult-Like Personal Brand on Social Media](kallaway/how-to-build-a-cult-like-personal-brand-on-social-media-auPtvaoibgk.md) | [watch](https://www.youtube.com/watch?v=auPtvaoibgk) | 26:21 | 2025-08-13 | Personal Branding | content creation (not GTM) | 6 |
+| 3 | [The NEW Era of Personal Brands is Here (and you're not ready)](kallaway/the-new-era-of-personal-brands-is-here-and-youre-not-ready-46t_cn0lx2E.md) | [watch](https://www.youtube.com/watch?v=46t_cn0lx2E) | 19:59 | 2026-05-14 | Personal Branding | content creation (not GTM) | 6 |
 | 4 | [How To Build a Personal Brand That's Magnetic As F*ck](kallaway/how-to-build-a-personal-brand-thats-magnetic-as-fck-xw_hhw1V1A8.md) | [watch](https://www.youtube.com/watch?v=xw_hhw1V1A8) | 18:40 | 2026-03-12 | Personal Branding | content creation (not GTM) | 2 |
-| 5 | BY FAR, The Smartest Way to Build A Personal Brand in 2026 (not condensed yet) | [watch](https://www.youtube.com/watch?v=6G1wIdxWF5w) | 24:21 | 2026-06-10 | Personal Branding | content creation (not GTM) |  |
+| 5 | [BY FAR, The Smartest Way to Build A Personal Brand in 2026](kallaway/by-far-the-smartest-way-to-build-a-personal-brand-in-2026-6G1wIdxWF5w.md) | [watch](https://www.youtube.com/watch?v=6G1wIdxWF5w) | 24:21 | 2026-06-10 | Personal Branding | content creation (not GTM) | 1 |
 | 6 | [How I Got 46 Million Views From ONE Short-Form Video (Copy Me)](kallaway/how-i-got-46-million-views-from-one-short-form-video-copy-me-VEcU_VnlX7c.md) | [watch](https://www.youtube.com/watch?v=VEcU_VnlX7c) | 32:30 | 2024-10-25 | Breakdowns, Storytelling | content creation (not GTM) | 6 |
 | 7 | [Watch Me Write a VIRAL Tiktok Script (Full Breakdown)](kallaway/watch-me-write-a-viral-tiktok-script-full-breakdown-_GGVRM0nQy8.md) | [watch](https://www.youtube.com/watch?v=_GGVRM0nQy8) | 48:42 | 2024-11-18 | Breakdowns, Storytelling | content creation (not GTM) | 6 |
 | 8 | [How Steven Bartlett Built a Content Machine That Makes $25M/Year](kallaway/how-steven-bartlett-built-a-content-machine-that-makes-25m-y-wjQpFgLRSCw.md) | [watch](https://www.youtube.com/watch?v=wjQpFgLRSCw) | 19:49 | 2024-11-14 | Breakdowns | content creation (not GTM) | 8 |
 | 9 | [Social Media Expert Breaks Down $100M Content Strategy (Full Case Study)](kallaway/social-media-expert-breaks-down-100m-content-strategy-full-c-8Js_X-64JSM.md) | [watch](https://www.youtube.com/watch?v=8Js_X-64JSM) | 24:45 | 2024-11-28 | Breakdowns | content creation (not GTM) | 7 |
-| 10 | 18 Psychology Tricks to Get Viewers Addicted to Your Videos (not condensed yet) | [watch](https://www.youtube.com/watch?v=g_6TIu7zHDw) | 29:28 | 2025-01-28 | Psychology, Content Fundamentals | content creation (not GTM) |  |
+| 10 | [18 Psychology Tricks to Get Viewers Addicted to Your Videos](kallaway/18-psychology-tricks-to-get-viewers-addicted-to-your-videos-g_6TIu7zHDw.md) | [watch](https://www.youtube.com/watch?v=g_6TIu7zHDw) | 29:28 | 2025-01-28 | Psychology, Content Fundamentals | content creation (not GTM) | 6 |
 | 11 | [How to use psychology to hack viewers brains (& make more money)](kallaway/how-to-use-psychology-to-hack-viewers-brains-make-more-money-IywTdYKncqY.md) | [watch](https://www.youtube.com/watch?v=IywTdYKncqY) | 12:00 | 2024-10-29 | Psychology | content creation (not GTM) | 5 |
 | 12 | [How to Create Irresistible Hooks (and blow up your content)](kallaway/how-to-create-irresistible-hooks-and-blow-up-your-content-LmXpbP7dD48.md) | [watch](https://www.youtube.com/watch?v=LmXpbP7dD48) | 16:35 | 2024-12-19 | Psychology, Storytelling, Content Fundamentals | content creation (not GTM) | 5 |
-| 13 | The NEW Way to Win On Social Media in 2025 (not condensed yet) | [watch](https://www.youtube.com/watch?v=maS69HnjXME) | 19:43 | 2024-11-07 | Content Tips & Cheat Codes | content creation (not GTM) |  |
-| 14 | Social Media Is Now On 'Easy Mode' (Anyone Can Blow Up in 2025) (not condensed yet) | [watch](https://www.youtube.com/watch?v=I4bES-sGzdM) | 14:07 | 2024-11-22 | Content Tips & Cheat Codes | content creation (not GTM) |  |
+| 13 | [The NEW Way to Win On Social Media in 2025](kallaway/the-new-way-to-win-on-social-media-in-2025-maS69HnjXME.md) | [watch](https://www.youtube.com/watch?v=maS69HnjXME) | 19:43 | 2024-11-07 | Content Tips & Cheat Codes | content creation (not GTM) | 4 |
+| 14 | [Social Media Is Now On 'Easy Mode' (Anyone Can Blow Up in 2025)](kallaway/social-media-is-now-on-easy-mode-anyone-can-blow-up-in-2025-I4bES-sGzdM.md) | [watch](https://www.youtube.com/watch?v=I4bES-sGzdM) | 14:07 | 2024-11-22 | Content Tips & Cheat Codes | content creation (not GTM) | 6 |
 | 15 | [Stop Playing Social Media on 'Hard Mode' (6 Cheat Codes to Win in 2025)](kallaway/stop-playing-social-media-on-hard-mode-6-cheat-codes-to-win-YQeC4SXBqP4.md) | [watch](https://www.youtube.com/watch?v=YQeC4SXBqP4) | 19:08 | 2025-01-16 | Content Tips & Cheat Codes | content creation (not GTM) | 4 |
-| 16 | Social Media Is A Video Game (Here Are The Cheat Codes) (not condensed yet) | [watch](https://www.youtube.com/watch?v=sCcU6eKY8iQ) | 23:45 | 2025-01-30 | Content Tips & Cheat Codes | content creation (not GTM) |  |
-| 17 | THIS is how social media will change in 2025 (not condensed yet) | [watch](https://www.youtube.com/watch?v=ONquL-tGn-M) | 17:30 | 2025-01-02 | Content Tips & Cheat Codes | content creation (not GTM) |  |
+| 16 | [Social Media Is A Video Game (Here Are The Cheat Codes)](kallaway/social-media-is-a-video-game-here-are-the-cheat-codes-sCcU6eKY8iQ.md) | [watch](https://www.youtube.com/watch?v=sCcU6eKY8iQ) | 23:45 | 2025-01-30 | Content Tips & Cheat Codes | content creation (not GTM) | 1 |
+| 17 | [THIS is how social media will change in 2025](kallaway/this-is-how-social-media-will-change-in-2025-ONquL-tGn-M.md) | [watch](https://www.youtube.com/watch?v=ONquL-tGn-M) | 17:30 | 2025-01-02 | Content Tips & Cheat Codes | content creation (not GTM) | 3 |
 | 18 | [I Made 367 Videos and Here's What I Discovered](kallaway/i-made-367-videos-and-heres-what-i-discovered-yrqysKjqtfw.md) | [watch](https://www.youtube.com/watch?v=yrqysKjqtfw) | 15:06 | 2024-12-12 | Content Tips & Cheat Codes | content creation (not GTM) | 5 |
 | 19 | [Linkedin Shorts Is A Cheat Code For Fast Growth & More Leads](kallaway/linkedin-shorts-is-a-cheat-code-for-fast-growth-more-leads-3Do4jRaVq40.md) | [watch](https://www.youtube.com/watch?v=3Do4jRaVq40) | 19:14 | 2024-10-10 | Content Tips & Cheat Codes | content creation (not GTM) | 6 |
 | 20 | [What I Learned After 1 Year Of Being A Full-Time Creator](kallaway/what-i-learned-after-1-year-of-being-a-full-time-creator-urR7yqZ6iDA.md) | [watch](https://www.youtube.com/watch?v=urR7yqZ6iDA) | 17:00 | 2025-01-09 | Content Tips & Cheat Codes | content creation (not GTM) | 7 |
-| 21 | How To Become A Master Storyteller (not condensed yet) | [watch](https://www.youtube.com/watch?v=t5Z-Q1bg1tU) | 11:14 | 2024-11-04 | Storytelling, Content Fundamentals | content creation (not GTM) |  |
-| 22 | How to Become a Storytelling Genius (Dopamine Ladders) (not condensed yet) | [watch](https://www.youtube.com/watch?v=jtmstMt4WLc) | 22:26 | 2025-11-20 | Storytelling | content creation (not GTM) |  |
+| 21 | [How To Become A Master Storyteller](kallaway/how-to-become-a-master-storyteller-t5Z-Q1bg1tU.md) | [watch](https://www.youtube.com/watch?v=t5Z-Q1bg1tU) | 11:14 | 2024-11-04 | Storytelling, Content Fundamentals | content creation (not GTM) | 1 |
+| 22 | [How to Become a Storytelling Genius (Dopamine Ladders)](kallaway/how-to-become-a-storytelling-genius-dopamine-ladders-jtmstMt4WLc.md) | [watch](https://www.youtube.com/watch?v=jtmstMt4WLc) | 22:26 | 2025-11-20 | Storytelling | content creation (not GTM) | 6 |
 | 23 | [The Neuroscience of Addictive Storytelling (And How to Master It)](kallaway/the-neuroscience-of-addictive-storytelling-and-how-to-master-KyC8r-zitVE.md) | [watch](https://www.youtube.com/watch?v=KyC8r-zitVE) | 21:48 | 2026-04-22 | Storytelling | content creation (not GTM) | 1 |
-| 24 | The ONLY 6 Words You Need to Hook ANY Viewer (not condensed yet) | [watch](https://www.youtube.com/watch?v=S9FlxFv9dxg) | 16:37 | 2025-10-01 | Storytelling | content creation (not GTM) |  |
-| 25 | 7 Storytelling Mistakes That Are KILLING Small Creators (not condensed yet) | [watch](https://www.youtube.com/watch?v=wgXGimZvDa4) | 13:38 | 2025-02-06 | Storytelling | content creation (not GTM) |  |
-| 26 | Say This in Your Videos, It'll Improve Your Storytelling by 10x (not condensed yet) | [watch](https://www.youtube.com/watch?v=pcnrzBwoVUk) | 19:13 | 2026-02-25 | Storytelling | content creation (not GTM) |  |
+| 24 | [The ONLY 6 Words You Need to Hook ANY Viewer](kallaway/the-only-6-words-you-need-to-hook-any-viewer-S9FlxFv9dxg.md) | [watch](https://www.youtube.com/watch?v=S9FlxFv9dxg) | 16:37 | 2025-10-01 | Storytelling | content creation (not GTM) | 7 |
+| 25 | [7 Storytelling Mistakes That Are KILLING Small Creators](kallaway/7-storytelling-mistakes-that-are-killing-small-creators-wgXGimZvDa4.md) | [watch](https://www.youtube.com/watch?v=wgXGimZvDa4) | 13:38 | 2025-02-06 | Storytelling | content creation (not GTM) | 4 |
+| 26 | [Say This in Your Videos, It'll Improve Your Storytelling by 10x](kallaway/say-this-in-your-videos-itll-improve-your-storytelling-by-10-pcnrzBwoVUk.md) | [watch](https://www.youtube.com/watch?v=pcnrzBwoVUk) | 19:13 | 2026-02-25 | Storytelling | content creation (not GTM) | 3 |
 | 27 | [I Cracked The Social Media Algorithm (Full Formula Explained)](kallaway/i-cracked-the-social-media-algorithm-full-formula-explained-ECQB_attJUg.md) | [watch](https://www.youtube.com/watch?v=ECQB_attJUg) | 13:03 | 2024-10-07 | Content Fundamentals | content creation (not GTM) | 3 |
-| 28 | How to Master the Art of Speaking (and blow up your content) (not condensed yet) | [watch](https://www.youtube.com/watch?v=35SPFdc1eXY) | 20:03 | 2025-02-12 | Content Fundamentals | content creation (not GTM) |  |
+| 28 | [How to Master the Art of Speaking (and blow up your content)](kallaway/how-to-master-the-art-of-speaking-and-blow-up-your-content-35SPFdc1eXY.md) | [watch](https://www.youtube.com/watch?v=35SPFdc1eXY) | 20:03 | 2025-02-12 | Content Fundamentals | content creation (not GTM) | 3 |
 | 29 | [How to Edit VIRAL Short-Form Videos (Step by Step)](kallaway/how-to-edit-viral-short-form-videos-step-by-step-YmeqSYQi7g0.md) | [watch](https://www.youtube.com/watch?v=YmeqSYQi7g0) | 22:21 | 2024-11-11 | Content Fundamentals | content creation (not GTM) | 6 |
 
 ## Daniel Priestley
@@ -77,7 +77,7 @@
 | 18 | [The Marketing Strategy for $1 Million in 2026](daniel-priestley/the-marketing-strategy-for-1-million-in-2026-pzmItMP1UwE.md) | [watch](https://www.youtube.com/watch?v=pzmItMP1UwE) | 10:01 | 2026-01-10 | content creation (not GTM) | 4 |
 | 19 | [Don't Set a Business Goal For 2026 (Until You Watch This)](daniel-priestley/dont-set-a-business-goal-for-2026-until-you-watch-this-Od6CKJLfezU.md) | [watch](https://www.youtube.com/watch?v=Od6CKJLfezU) | 18:22 | 2025-12-30 | content creation (not GTM) | 3 |
 | 20 | Exactly How to Build a Highly Profitable Lifestyle Business (not condensed yet) | [watch](https://www.youtube.com/watch?v=DgQHG0Ej91Q) | 17:21 | 2025-12-21 | content creation (not GTM) |  |
-| 21 | 25 Years of Sales Knowledge in 34 Minutes (not condensed yet) | [watch](https://www.youtube.com/watch?v=tVLnzcoM5LE) | 34:02 | 2025-12-08 | content creation (not GTM) |  |
+| 21 | [25 Years of Sales Knowledge in 34 Minutes](daniel-priestley/25-years-of-sales-knowledge-in-34-minutes-tVLnzcoM5LE.md) | [watch](https://www.youtube.com/watch?v=tVLnzcoM5LE) | 34:02 | 2025-12-08 | content creation (not GTM) | 4 |
 | 22 | How to Get Attention from Rich People (not condensed yet) | [watch](https://www.youtube.com/watch?v=m_D2yOUapNQ) | 19:25 | 2025-11-28 | content creation (not GTM) |  |
 | 23 | How to Become Famous in Your Industry (and Make $1 Million) (not condensed yet) | [watch](https://www.youtube.com/watch?v=QI_aGzPUOK8) | 15:49 | 2025-11-18 | content creation (not GTM) |  |
 | 24 | How to Generate So Many Leads, You Can Double Your Prices (not condensed yet) | [watch](https://www.youtube.com/watch?v=cOBCjNXl4LE) | 20:58 | 2025-11-08 | content creation (not GTM) |  |
