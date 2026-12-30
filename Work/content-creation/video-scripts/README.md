@@ -2,7 +2,7 @@
 
 **Category: content creation (not GTM).** Do not add these to the GTM idea bank or any GTM run.
 
-81 of 87 videos condensed.
+87 of 87 videos condensed.
 
 ## FIXED (only Rahul changes this section)
 
@@ -13,9 +13,9 @@
 ## What is here
 
 - One file per video: main point, hook and structure, the condensed script by chapter, and words the captions may have wrong.
-- 48 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
+- 54 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
 - 33 long Daniel Priestley videos, everything on his videos page on Dec 30, 2026. His Shorts are not included.
-- Source is YouTube's own captions. No audio was transcribed. All 81 had captions that run from start to end.
+- Source is YouTube's own captions. No audio was transcribed. All 87 had captions that run from start to end.
 - The full captions are not in this repo, because it is public. They are in the project's private files under `content/yt-scripts-2026-12-30/captions/`.
 - A "(?)" marks a word or number the captions may have wrong. The last column counts the entries in each file's "Doubtful words" section, which holds misheard words and also numbers that disagree inside the video. Check those against the video before quoting them.
 
@@ -71,6 +71,12 @@
 | 46 | [I Blew Up On Social Media in 100 Days to Prove It's Not Luck (Again)](kallaway/i-blew-up-on-social-media-in-100-days-to-prove-its-not-luck-TNEyZxihwno.md) | [watch](https://www.youtube.com/watch?v=TNEyZxihwno) | 37:44 | 2026-08-19 | none | content creation (not GTM) | 8 |
 | 47 | [The NEW Personal Brand Strategy Dominating Social Media in 2026](kallaway/the-new-personal-brand-strategy-dominating-social-media-in-2-1ilMGCxJBQY.md) | [watch](https://www.youtube.com/watch?v=1ilMGCxJBQY) | 29:29 | 2026-08-12 | none | content creation (not GTM) | 6 |
 | 48 | [The Psychology of Killer Hooks](kallaway/the-psychology-of-killer-hooks-pNIYikmYsyw.md) | [watch](https://www.youtube.com/watch?v=pNIYikmYsyw) | 31:30 | 2026-08-05 | none | content creation (not GTM) | 8 |
+| 49 | [Everything I Learned Growing From 0 to 2M+ Followers in 3 Years](kallaway/everything-i-learned-growing-from-0-to-2m-followers-in-3-yea-fVsl4ZKCPik.md) | [watch](https://www.youtube.com/watch?v=fVsl4ZKCPik) | 27:01 | 2026-07-23 | none | content creation (not GTM) | 6 |
+| 50 | [The Art of Personal Branding](kallaway/the-art-of-personal-branding-wKdElDeMXR0.md) | [watch](https://www.youtube.com/watch?v=wKdElDeMXR0) | 30:31 | 2026-07-16 | none | content creation (not GTM) | 3 |
+| 51 | [5 Claude Skills To Grow Faster Than 99% of People on Social Media](kallaway/5-claude-skills-to-grow-faster-than-99-of-people-on-social-m-Cnk9NQ8JpCs.md) | [watch](https://www.youtube.com/watch?v=Cnk9NQ8JpCs) | 23:14 | 2026-07-08 | none | content creation (not GTM) | 3 |
+| 52 | [The NEW Rules of Social Media in the Age of AI](kallaway/the-new-rules-of-social-media-in-the-age-of-ai-ceRZVxO8KF8.md) | [watch](https://www.youtube.com/watch?v=ceRZVxO8KF8) | 22:00 | 2026-07-01 | none | content creation (not GTM) | 5 |
+| 53 | [The ONLY 4 Things You Need to Make Sales from EVERY Video](kallaway/the-only-4-things-you-need-to-make-sales-from-every-video-pSIY9ngEZC8.md) | [watch](https://www.youtube.com/watch?v=pSIY9ngEZC8) | 26:40 | 2026-06-24 | none | content creation (not GTM) | 4 |
+| 54 | [How to Make ANY Topic Addictive on Social Media (The Illusion of Novelty)](kallaway/how-to-make-any-topic-addictive-on-social-media-the-illusion-LvuoNlYRs7g.md) | [watch](https://www.youtube.com/watch?v=LvuoNlYRs7g) | 27:39 | 2026-06-18 | none | content creation (not GTM) | 3 |
 
 ## Daniel Priestley
 

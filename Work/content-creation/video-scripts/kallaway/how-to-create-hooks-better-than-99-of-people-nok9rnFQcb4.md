@@ -79,7 +79,7 @@ A hook works when it makes the topic clear at once, then opens a curiosity loop 
 - **The visual:** choose the most compelling one, with just enough motion to hold attention, like a deer noticing something in the corner of its eye.
   - Too much motion overwhelms and hides the context. Too little bores.
   - Small motion can be enough: someone in a "get ready with me" video putting their hair up and leaning forward and back.
-  - Colin and Samir's Ray-Ban Meta video (60 million views (?)) went viral, in his opinion, because the first clip has the right amount of rapid motion, then Samir in the mirror. That holds people long enough to hear the point.
+  - Colin and Samir's Ray-Ban Meta video (60 million views (?)) went viral, in his opinion, because the first clip has the right amount of rapid motion, then him in the mirror. That holds people long enough to hear the point.
 - Text, motion and spoken word together beat spoken word alone.
 
 **Tip 3: lead with a benefit or pain point**
@@ -158,7 +158,7 @@ He says he analysed thousands of top hooks and these six kept coming up in every
 
 **His five steps**
 1. **Look at your visuals.** Find what could fill the first three to five seconds. The better the visual, the easier the contrast. If you have none, question whether to make the video. If you go ahead, plan how to make one with motion graphics or stock footage.
-2. **List the most interesting facts and angles.** The one with the biggest contrast decides the format.
+2. **List the most interesting facts and angles.** The one with the biggest contrast decides the format, which must also match what the key visual shows.
 3. **Write the spoken hook.** Two to four lines: context lean, contrast, contrarian snapback.
 4. **Choose on-screen text** that supports the first visual and the look back after the speech.
 5. **Watch it back and gut check.** Going visual, speech, visual, is the topic very clear, and does it match the rest of the video? If not, stop and rework the hook.
@@ -184,7 +184,7 @@ He says he analysed thousands of top hooks and these six kept coming up in every
 ### 34:45 6 hook power words
 These are the structural pieces inside the best hooks. Each can be a word or a phrase, stacked like chunks. The first four are core, the last two optional.
 
-Working example: how he would grow a YouTube channel from zero to 100,000 subscribers if he had to start again.
+Working example: if he had to grow from zero to 100k subs on YouTube, here is how he would do it.
 
 | Word | Meaning | In the example |
 |---|---|---|
@@ -242,7 +242,7 @@ He reviews dozens and dozens of videos a week from business owners in his academ
 
 **Mistake 2: confusion** (comprehension loss)
 - The delay is gone, but the wording is unclear. If viewers understand only half the words, they cannot tell if the video is for them.
-- *Bad (exaggerated):* a claim that these guys built a $30 million empire online, and that you will struggle to do the same without their journaling habit.
+- *Bad (exaggerated):* he names a $30 million empire, then says "the online money they made is most difficult to earn" without a journaling practice like theirs. You catch online business and journaling, but struggle to connect them.
 - *Good:* "These guys built a $30 million empire." Their secret for earning money online was their insane journaling practice. Same idea, small changes in words and order.
 - *Better writing:*
   - Use fewer words, but enough that nobody can misunderstand.
