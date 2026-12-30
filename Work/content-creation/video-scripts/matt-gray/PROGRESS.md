@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**36 of 80 done.** Category: content creation (not GTM).
+**37 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -54,7 +54,7 @@
 | 34 | I4WNDfPf1_Y | [if your content gets views but no clients, do this](if-your-content-gets-views-but-no-clients-do-this-I4WNDfPf1_Y.md) | done |
 | 35 | NMQ8CkBXrSA | [if you think like an artist, you will become impossible to ignore](if-you-think-like-an-artist-you-will-become-impossible-to-ig-NMQ8CkBXrSA.md) | done |
 | 36 | rkGLJybQDq4 | [how I became consistently profitable (the founder OS code)](how-i-became-consistently-profitable-the-founder-os-code-rkGLJybQDq4.md) | done |
-| 37 | mUBomP0Kpcg | why your content gets views but makes $0.00 (learn how to fix it) | to do |
+| 37 | mUBomP0Kpcg | [why your content gets views but makes $0.00 (learn how to fix it)](why-your-content-gets-views-but-makes-0-00-learn-how-to-fix-mUBomP0Kpcg.md) | done |
 | 38 | oOQQP5Yi6Yg | how to plan a whole month of content (in 7 steps) | to do |
 | 39 | se4rp_VAUMk | how I’m automating 97% of my business with AI | to do |
 | 40 | 6AAjWeffBdI | if you think I have it “figured out”, watch this | to do |
