@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**38 of 80 done.** Category: content creation (not GTM).
+**39 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -55,7 +55,7 @@
 | 35 | NMQ8CkBXrSA | [if you think like an artist, you will become impossible to ignore](if-you-think-like-an-artist-you-will-become-impossible-to-ig-NMQ8CkBXrSA.md) | done |
 | 36 | rkGLJybQDq4 | [how I became consistently profitable (the founder OS code)](how-i-became-consistently-profitable-the-founder-os-code-rkGLJybQDq4.md) | done |
 | 37 | mUBomP0Kpcg | [why your content gets views but makes $0.00 (learn how to fix it)](why-your-content-gets-views-but-makes-0-00-learn-how-to-fix-mUBomP0Kpcg.md) | done |
-| 38 | oOQQP5Yi6Yg | how to plan a whole month of content (in 7 steps) | to do |
+| 38 | oOQQP5Yi6Yg | [how to plan a whole month of content (in 7 steps)](how-to-plan-a-whole-month-of-content-in-7-steps-oOQQP5Yi6Yg.md) | done |
 | 39 | se4rp_VAUMk | [how I’m automating 97% of my business with AI](how-im-automating-97-of-my-business-with-ai-se4rp_VAUMk.md) | done |
 | 40 | 6AAjWeffBdI | if you think I have it “figured out”, watch this | to do |
 | 41 | 5BDL8VHp2W0 | how to build a marketing team in 2026 (personal media company playbook) | to do |
