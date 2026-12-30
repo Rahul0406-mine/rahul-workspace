@@ -2,7 +2,7 @@
 
 **Category: content creation (not GTM).** Do not add these to the GTM idea bank or any GTM run.
 
-69 of 87 videos condensed.
+74 of 87 videos condensed.
 
 ## FIXED (only Rahul changes this section)
 
@@ -13,9 +13,9 @@
 ## What is here
 
 - One file per video: main point, hook and structure, the condensed script by chapter, and words the captions may have wrong.
-- 36 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
+- 41 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
 - 33 long Daniel Priestley videos, everything on his videos page on Dec 30, 2026. His Shorts are not included.
-- Source is YouTube's own captions. No audio was transcribed. All 69 had captions that run from start to end.
+- Source is YouTube's own captions. No audio was transcribed. All 74 had captions that run from start to end.
 - The full captions are not in this repo, because it is public. They are in the project's private files under `content/yt-scripts-2026-12-30/captions/`.
 - A "(?)" marks a word or number the captions may have wrong. The last column counts the entries in each file's "Doubtful words" section, which holds misheard words and also numbers that disagree inside the video. Check those against the video before quoting them.
 
@@ -59,6 +59,11 @@
 | 34 | [The Dark Psychology of Cult Personal Brands (And How to Build One)](kallaway/the-dark-psychology-of-cult-personal-brands-and-how-to-build-5u26_Y9Y8c4.md) | [watch](https://www.youtube.com/watch?v=5u26_Y9Y8c4) | 25:39 | 2026-11-18 | none | content creation (not GTM) | 4 |
 | 35 | [How to create hooks better than 99% of people](kallaway/how-to-create-hooks-better-than-99-of-people-nok9rnFQcb4.md) | [watch](https://www.youtube.com/watch?v=nok9rnFQcb4) | 1:01:30 | 2026-11-04 | none | content creation (not GTM) | 8 |
 | 36 | [You Will Hate This, But It’ll Grow Your Social Media 10x Faster](kallaway/you-will-hate-this-but-itll-grow-your-social-media-10x-faste-tKRDZqXgLcQ.md) | [watch](https://www.youtube.com/watch?v=tKRDZqXgLcQ) | 20:28 | 2026-10-29 | none | content creation (not GTM) | 5 |
+| 37 | [Give Me 24 Minutes, I'll Give You 10,000 Hours of Content Strategy](kallaway/give-me-24-minutes-ill-give-you-10-000-hours-of-content-stra-w-RgtfUnYVo.md) | [watch](https://www.youtube.com/watch?v=w-RgtfUnYVo) | 24:18 | 2026-10-22 | none | content creation (not GTM) | 5 |
+| 38 | [How to Master Storytelling (Beginner to Advanced)](kallaway/how-to-master-storytelling-beginner-to-advanced-WluuZB_ck9Q.md) | [watch](https://www.youtube.com/watch?v=WluuZB_ck9Q) | 1:06:53 | 2026-10-14 | none | content creation (not GTM) | 7 |
+| 39 | [7 Claude Skills So Powerful They Feel Illegal (It'll Blow Up Your Social Media)](kallaway/7-claude-skills-so-powerful-they-feel-illegal-itll-blow-up-y-gEdt3AGLWjI.md) | [watch](https://www.youtube.com/watch?v=gEdt3AGLWjI) | 24:17 | 2026-10-08 | none | content creation (not GTM) | 4 |
+| 40 | [The ‘Invisible’ Hook That Makes Your Videos Impossible to Skip (Subliminal Influence)](kallaway/the-invisible-hook-that-makes-your-videos-impossible-to-skip-vmsDhY9ITlI.md) | [watch](https://www.youtube.com/watch?v=vmsDhY9ITlI) | 22:04 | 2026-09-30 | none | content creation (not GTM) | 5 |
+| 41 | [If I only had 90 days to build a personal brand, I’d do this](kallaway/if-i-only-had-90-days-to-build-a-personal-brand-id-do-this-S-7VkwSU0gs.md) | [watch](https://www.youtube.com/watch?v=S-7VkwSU0gs) | 27:12 | 2026-09-23 | none | content creation (not GTM) | 7 |
 
 ## Daniel Priestley
 
