@@ -78,7 +78,7 @@ A great social media manager is the "chief distribution officer" of your media c
 **Part four: the weekly meeting.** Manager, producer editor and designer review a scoreboard for the team and each person.
 1. **Winners.** Celebrate to lift the mood, then find patterns: outfit, camera, subject, hook, setting, natural or scripted feel.
 2. **Losers.** Decide what to stop.
-3. **Customer signals** from direct messages, sales calls and weekly Slack notes. Collect exact words on why people buy: the business feels "duct taped together", they are tired of being the bottleneck, they want an extra $500K a month.
+3. **Customer signals** from direct messages, sales calls and weekly Slack notes. Collect exact words on why people buy: the business feels "duct taped together", they are tired of being the bottleneck, they want to go from seven to eight figures with an extra $500K a month.
 4. **Next week's bets**, chosen like an investment committee by people with good judgment.
 
 - Client words become video titles, email subject lines, reels and carousels. "How to make damn good content" came from a client call and became the hook of a carousel that blew up.
@@ -93,7 +93,7 @@ A great social media manager is the "chief distribution officer" of your media c
 - Do not build a 14 person team. Small teams are a badge of honor.
 - Before any hire, ask: Can AI do this? Can software automate it? Can an existing person own it? Three noes justify the hire. For a founder media company, this one is a must-have.
 - **The right question** is not "can I afford this?" but what you will do with the time you buy back, such as sales, product and partnerships.
-- **Break-even:** a starting manager costs $5K a month. A $5K product at a 50% margin makes $2,500 a sale, so two deals cover the cost.
+- **Break-even:** say a starting manager costs $5K a month, and you scale with them over time. A $5K product at a 50% margin makes $2,500 a sale, so two deals cover the cost.
 - **Fuller example:** save 7 hours a week, 28 a month. Spend half on sales calls at a 50% close rate and you close seven deals, worth about $17K to $18K. That leaves $12K to $13K after the cost. He calls it about a 3 times return.
 - If your average order is $25K or $50K, one client every 3 months pays for the role. Your math depends on your margins.
 - **His cost:** a bit over $15K a month for the whole team of producer editor, designer and manager. It also powers his other business, Herb.
@@ -116,7 +116,7 @@ A great social media manager is the "chief distribution officer" of your media c
 **Captions and links**
 - The first 5 seconds of a short video mean everything. The manager gets the hook right and adds a matching caption, often leading to a ManyChat (?) message.
 - YouTube descriptions: newsletter first, then a conversion step such as a video sales letter (?) apply page or webinar, then search-friendly copy.
-- His brand uses no hashtags, emojis or exclamation points. He suggests you adopt "those two" without saying which.
+- His brand uses no hashtags, emojis or exclamation points. He suggests you adopt those too (?).
 - Captions starting with "I've" (?) beat everything else they have tried.
 - One promotion per post at most.
 - Most carousels end with a trigger word that starts a direct message. The manager keeps that system running.
@@ -163,7 +163,7 @@ Peace of mind is the number one metric as you scale. Decide where you sit betwee
 3. **Designer** makes the visuals: decks, workshop slides, LinkedIn infographics. His designer actually runs Instagram, which is why it looks good.
 4. **Social media manager** gets everything distributed correctly.
 
-- AI makes this fast. His company has about 32 AI systems, from lead magnets to the waterfall. They cannot replace taste, so feed them your real voice and let them format your best takes.
+- AI makes this fast. His company has about 32 AI systems, from lead magnets to the waterfall. They cannot replace taste, so feed them your real voice and let them put your best takes into proven formats for each platform.
 - Data then picks the next batch.
 - You do not need every role on day one, but this is one of the first he would hire. He says these three roles can build a million dollar a month organic content engine.
 - The goal is not a massive team. It is a machine that lets you leave for 4 days.
@@ -191,4 +191,5 @@ None of these appear in the title, description or chapters.
 - 11:01 AI: captions wrote "II".
 - 28:19 video sales letter: captions wrote "VSSL".
 - 28:19 "I've": captions wrote "IV".
+- 28:19 "those too": captions wrote "those two". Three things were listed, so "too" fits better.
 - 13:48 Rick Rubin reel: captions give "over a million viewers", then "over 5 million views".
