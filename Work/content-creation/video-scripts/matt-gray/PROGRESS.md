@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**20 of 80 done.** Category: content creation (not GTM).
+**21 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -37,7 +37,7 @@
 | 18 | -8J5MBHz_fU | [How To Turn Your Passion Into a High Ticket Offer](how-to-turn-your-passion-into-a-high-ticket-offer--8J5MBHz_fU.md) | done |
 | 19 | 12MVv0PxFgI | [Personal Branding Is Hard Until You Build Systems Like This](personal-branding-is-hard-until-you-build-systems-like-this-12MVv0PxFgI.md) | done |
 | 20 | OarEwyrcc68 | [The 7 Laws of a Personal Brand Everyone Loves](the-7-laws-of-a-personal-brand-everyone-loves-OarEwyrcc68.md) | done |
-| 21 | RMdcJt9gM7A | If I Wanted to Build a Personal Brand, I'd Do This | to do |
+| 21 | RMdcJt9gM7A | [If I Wanted to Build a Personal Brand, I'd Do This](if-i-wanted-to-build-a-personal-brand-id-do-this-RMdcJt9gM7A.md) | done |
 | 22 | lRe3iKyAXQA | If You Only Watch One Personal Brand Video, Make It This | to do |
 | 23 | wSCsr4gN9ug | why grinding harder won't build you wealth | to do |
 | 24 | SNgjjhQElq0 | your goals keep failing until you run this meeting | to do |
@@ -93,7 +93,7 @@
 | 74 | 1EOUCW_Pdag | how to build a high-performing sales team in 2026 | to do |
 | 75 | nDr4al8hnec | AI CEO: how I design a business that runs itself | to do |
 | 76 | Q62D9NepSmE | how to make 2026 the best year: reset with a FULL SYSTEM for 2026 | to do |
-| 77 | XjS9UMMS0X0 |  | to do |
-| 78 | jfk79DkNksw |  | to do |
-| 79 | 313KqLZzlM8 |  | to do |
+| 77 | XjS9UMMS0X0 | how to think like a top 1% CEO | to do |
+| 78 | jfk79DkNksw | how to REINVENT your identity for 2026 (the COMPLETE life audit) | to do |
+| 79 | 313KqLZzlM8 | the smartest way to make money on instagram in 2026 | to do |
 | 80 | IqSPqECzHCk |  | to do |
