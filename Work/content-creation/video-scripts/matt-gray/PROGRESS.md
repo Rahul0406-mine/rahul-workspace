@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**4 of 80 done.** Category: content creation (not GTM).
+**5 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -21,7 +21,7 @@
 | 2 | 7cQoFzeD5Fk | [The Next Wave of Personal Brands Is Already Here (with Ali Abdaal)](the-next-wave-of-personal-brands-is-already-here-with-ali-ab-7cQoFzeD5Fk.md) | done |
 | 3 | j_WEwjmzCIU | [If You Only Watch One Personal Brand Video Before 2027, Make it This](if-you-only-watch-one-personal-brand-video-before-2027-make-j_WEwjmzCIU.md) | done |
 | 4 | P9JsYVojM9U | [The New Era of Personal Brands Has Just Begun](the-new-era-of-personal-brands-has-just-begun-P9JsYVojM9U.md) | done |
-| 5 | a1sXrYYxIfY | Watch This and You'll Never Chase Clients Again | to do |
+| 5 | a1sXrYYxIfY | [Watch This and You'll Never Chase Clients Again](watch-this-and-youll-never-chase-clients-again-a1sXrYYxIfY.md) | done |
 | 6 | GiX2mtzpFyc | The Most Valuable Systems Building Training You'll Ever Watch | to do |
 | 7 | hA76diFbriw | The Art of Doing Less | to do |
 | 8 | o0I9xD4xndE | The Most Valuable Personal Brand Training You'll Ever Watch | to do |
