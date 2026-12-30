@@ -2,7 +2,7 @@
 
 **Category: content creation (not GTM).** Do not add these to the GTM idea bank or any GTM run.
 
-65 of 87 videos condensed.
+69 of 87 videos condensed.
 
 ## FIXED (only Rahul changes this section)
 
@@ -13,9 +13,9 @@
 ## What is here
 
 - One file per video: main point, hook and structure, the condensed script by chapter, and words the captions may have wrong.
-- 32 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
+- 36 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
 - 33 long Daniel Priestley videos, everything on his videos page on Dec 30, 2026. His Shorts are not included.
-- Source is YouTube's own captions. No audio was transcribed. All 65 had captions that run from start to end.
+- Source is YouTube's own captions. No audio was transcribed. All 69 had captions that run from start to end.
 - The full captions are not in this repo, because it is public. They are in the project's private files under `content/yt-scripts-2026-12-30/captions/`.
 - A "(?)" marks a word or number the captions may have wrong. The last column counts the entries in each file's "Doubtful words" section, which holds misheard words and also numbers that disagree inside the video. Check those against the video before quoting them.
 
@@ -54,7 +54,11 @@
 | 29 | [How to Edit VIRAL Short-Form Videos (Step by Step)](kallaway/how-to-edit-viral-short-form-videos-step-by-step-YmeqSYQi7g0.md) | [watch](https://www.youtube.com/watch?v=YmeqSYQi7g0) | 22:21 | 2024-11-11 | Content Fundamentals | content creation (not GTM) | 6 |
 | 30 | [How to DOMINATE on YouTube in 2027 (Everything I Learned)](kallaway/how-to-dominate-on-youtube-in-2027-everything-i-learned-AHzSF2hXwps.md) | [watch](https://www.youtube.com/watch?v=AHzSF2hXwps) | 32:31 | 2026-12-24 | none | content creation (not GTM) | 8 |
 | 31 | [How to Make $1,000,000 From Social Media in 2027 (Complete Guide)](kallaway/how-to-make-1-000-000-from-social-media-in-2027-complete-gui-kZF011Sn6Jc.md) | [watch](https://www.youtube.com/watch?v=kZF011Sn6Jc) | 37:07 | 2026-12-16 | none | content creation (not GTM) | 5 |
-| 32 | [Only 6 Types of Personal Brands Will Survive AI](kallaway/only-6-types-of-personal-brands-will-survive-ai-f69ZH_2jgHI.md) | [watch](https://www.youtube.com/watch?v=f69ZH_2jgHI) | 20:15 | 2026-11-25 | none | content creation (not GTM) | 5 |
+| 32 | [Unfortunately, Building a Personal Brand Really Is This Simple](kallaway/unfortunately-building-a-personal-brand-really-is-this-simpl-UNC3GFL7iFI.md) | [watch](https://www.youtube.com/watch?v=UNC3GFL7iFI) | 26:30 | 2026-12-10 | none | content creation (not GTM) | 4 |
+| 33 | [Only 6 Types of Personal Brands Will Survive AI](kallaway/only-6-types-of-personal-brands-will-survive-ai-f69ZH_2jgHI.md) | [watch](https://www.youtube.com/watch?v=f69ZH_2jgHI) | 20:15 | 2026-11-25 | none | content creation (not GTM) | 5 |
+| 34 | [The Dark Psychology of Cult Personal Brands (And How to Build One)](kallaway/the-dark-psychology-of-cult-personal-brands-and-how-to-build-5u26_Y9Y8c4.md) | [watch](https://www.youtube.com/watch?v=5u26_Y9Y8c4) | 25:39 | 2026-11-18 | none | content creation (not GTM) | 4 |
+| 35 | [How to create hooks better than 99% of people](kallaway/how-to-create-hooks-better-than-99-of-people-nok9rnFQcb4.md) | [watch](https://www.youtube.com/watch?v=nok9rnFQcb4) | 1:01:30 | 2026-11-04 | none | content creation (not GTM) | 8 |
+| 36 | [You Will Hate This, But It’ll Grow Your Social Media 10x Faster](kallaway/you-will-hate-this-but-itll-grow-your-social-media-10x-faste-tKRDZqXgLcQ.md) | [watch](https://www.youtube.com/watch?v=tKRDZqXgLcQ) | 20:28 | 2026-10-29 | none | content creation (not GTM) | 5 |
 
 ## Daniel Priestley
 
