@@ -27,7 +27,7 @@ A profitable personal brand rests on five levers: zone of brilliance, brand DNA,
 
 ### 0:37 Find Your Zone of Brilliance
 - The psychological foundation of every profitable personal brand he has seen.
-- **Story:** after BitMaker (a coding school) and Herb, he knew systems, scaling and content, but not what to talk about or what people would care about. Three circles answered it:
+- **Story:** after Bitmaker (a coding school) and Herb, he knew systems, scaling and content, but not what to talk about or what people would care about. Three circles answered it:
   1. **What feels fun:** enjoyment makes you stick with it, and big returns are long term.
   2. **What makes you money:** it funds a team, the product and your own profit.
   3. **What customers want:** as with products, make what people pull from you.
@@ -35,7 +35,7 @@ A profitable personal brand rests on five levers: zone of brilliance, brand DNA,
 
 ### 2:31 Define Your Brand DNA
 - Messaging, visuals and positioning separate you from 10,000 others in your niche.
-- **His messaging:** at 22 he worked 15-hour days at BitMaker on everything from marketing to legal, thinking that was the price of building something real. At Herb he made money but wrecked his nervous system. So he now helps founders work less and earn more, because the alternative "almost killed me". All content ties to one promise: "More money, less time, actual freedom."
+- **His messaging:** at 22 he worked 15-hour days at Bitmaker on everything from marketing to legal, thinking that was the price of building something real. At Herb he made money but wrecked his nervous system. So he now helps founders work less and earn more, because the alternative "almost killed me". All content ties to one promise: "More money, less time, actual freedom."
 - **His visuals:** one look across Instagram, LinkedIn, X and YouTube, known within 3 seconds. Cinematic design, clean graphics worth sharing with 20 people in a company Slack, intentional shots beyond talking heads, and content as mini films, not disposable posts.
 - **His positioning:** the future of online business is personal brands that are systemized, profitable and beautiful, all three. Freedom or money, creativity or systems, millions or a life are false choices.
 - **Why:** strong DNA brings instant recognition and trust; weak DNA is forgettable. People buy from those they know, like and trust, but in 2026 that takes about 4 seconds of scrolling. If any part is unclear, you are invisible.
