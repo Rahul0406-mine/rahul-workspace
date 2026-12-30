@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**17 of 80 done.** Category: content creation (not GTM).
+**18 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -34,7 +34,7 @@
 | 15 | nSCOuKz7F7g | [This $6M Business Owner Asked Me How To Hit $10M With Content](this-6m-business-owner-asked-me-how-to-hit-10m-with-content-nSCOuKz7F7g.md) | done |
 | 16 | oeOyZo71zwU | [give me 14 minutes and I'll fix the reason your brand makes no money](give-me-14-minutes-and-ill-fix-the-reason-your-brand-makes-n-oeOyZo71zwU.md) | done |
 | 17 | ongt5tdwz38 | [How To Get Everything You Know Into Everything You Publish](how-to-get-everything-you-know-into-everything-you-publish-ongt5tdwz38.md) | done |
-| 18 | -8J5MBHz_fU | How To Turn Your Passion Into a High Ticket Offer | to do |
+| 18 | -8J5MBHz_fU | [How To Turn Your Passion Into a High Ticket Offer](how-to-turn-your-passion-into-a-high-ticket-offer--8J5MBHz_fU.md) | done |
 | 19 | 12MVv0PxFgI | Personal Branding Is Hard Until You Build Systems Like This | to do |
 | 20 | OarEwyrcc68 | The 7 Laws of a Personal Brand Everyone Loves | to do |
 | 21 | RMdcJt9gM7A | If I Wanted to Build a Personal Brand, I'd Do This | to do |
@@ -86,7 +86,7 @@
 | 67 | Ehi4jDM0FqY | how to make millions on social media (in 5 simple steps) | to do |
 | 68 | BDkA0xnVht4 | I helped Sam Kolder turn his creative genius into a scalable business | to do |
 | 69 | tyOrpQelKUA | money habits I stole from 7 billionaires (that made me rich) | to do |
-| 70 | 9oRWxopIQ9o |  | to do |
+| 70 | 9oRWxopIQ9o | if you don’t understand Elon Musk, you don’t understand business | to do |
 | 71 | Tk-qgosjoYM |  | to do |
 | 72 | CQVBR5oVc-A |  | to do |
 | 73 | aJjZGCiJhzo |  | to do |
