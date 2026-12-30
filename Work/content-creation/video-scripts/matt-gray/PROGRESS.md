@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**56 of 80 done.** Category: content creation (not GTM).
+**57 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -75,7 +75,7 @@
 | 55 | _5KFYDTDVNI | [why the smartest creators focus on packaging first](why-the-smartest-creators-focus-on-packaging-first-_5KFYDTDVNI.md) | done |
 | 56 | lkvwy0QNf18 | [once you understand this, you’ll get more done with less effort](once-you-understand-this-youll-get-more-done-with-less-effor-lkvwy0QNf18.md) | done |
 | 57 | RwMtod7yfqA | how to make millions from content without going viral | to do |
-| 58 | KNFKvvcbjR8 | 2026 viral Instagram blueprint (for growth + conversions) | to do |
+| 58 | KNFKvvcbjR8 | [2026 viral Instagram blueprint (for growth + conversions)](2026-viral-instagram-blueprint-for-growth-conversions-KNFKvvcbjR8.md) | done |
 | 59 | Jp91F_Opl7E | become addicted to discipline in 14 minutes | to do |
 | 60 | yId2fdenjK4 | the AI system that replaced my to-do lists | to do |
 | 61 | Zv7wsu6n7Pw | how to become a storytelling genius (the addiction framework) | cloud |
