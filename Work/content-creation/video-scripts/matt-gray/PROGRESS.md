@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**16 of 80 done.** Category: content creation (not GTM).
+**17 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -33,7 +33,7 @@
 | 14 | cxCKL-d0LZw | [How I’d Build an 8 Figure Business (If I Had to Start Over)](how-id-build-an-8-figure-business-if-i-had-to-start-over-cxCKL-d0LZw.md) | done |
 | 15 | nSCOuKz7F7g | [This $6M Business Owner Asked Me How To Hit $10M With Content](this-6m-business-owner-asked-me-how-to-hit-10m-with-content-nSCOuKz7F7g.md) | done |
 | 16 | oeOyZo71zwU | [give me 14 minutes and I'll fix the reason your brand makes no money](give-me-14-minutes-and-ill-fix-the-reason-your-brand-makes-n-oeOyZo71zwU.md) | done |
-| 17 | ongt5tdwz38 | How To Get Everything You Know Into Everything You Publish | to do |
+| 17 | ongt5tdwz38 | [How To Get Everything You Know Into Everything You Publish](how-to-get-everything-you-know-into-everything-you-publish-ongt5tdwz38.md) | done |
 | 18 | -8J5MBHz_fU | How To Turn Your Passion Into a High Ticket Offer | to do |
 | 19 | 12MVv0PxFgI | Personal Branding Is Hard Until You Build Systems Like This | to do |
 | 20 | OarEwyrcc68 | The 7 Laws of a Personal Brand Everyone Loves | to do |
@@ -80,12 +80,12 @@
 | 61 | Zv7wsu6n7Pw | how to become a storytelling genius (the addiction framework) | to do |
 | 62 | mQKYrljc5pg | how to package your expertise for premium pricing | to do |
 | 63 | L0hb2o3X7Dg | how to build a personal brand so magnetic they beg to buy | to do |
-| 64 | y5qOMlrpyis |  | to do |
-| 65 | uyeRi2Lc954 |  | to do |
-| 66 | QFJQ5yuj7f4 |  | to do |
-| 67 | Ehi4jDM0FqY |  | to do |
-| 68 | BDkA0xnVht4 |  | to do |
-| 69 | tyOrpQelKUA |  | to do |
+| 64 | y5qOMlrpyis | how to build a brand that becomes impossible to ignore | to do |
+| 65 | uyeRi2Lc954 | The 5 levels of business in 12 minutes | to do |
+| 66 | QFJQ5yuj7f4 | once you clone yourself with AI, everything changes | to do |
+| 67 | Ehi4jDM0FqY | how to make millions on social media (in 5 simple steps) | to do |
+| 68 | BDkA0xnVht4 | I helped Sam Kolder turn his creative genius into a scalable business | to do |
+| 69 | tyOrpQelKUA | money habits I stole from 7 billionaires (that made me rich) | to do |
 | 70 | 9oRWxopIQ9o |  | to do |
 | 71 | Tk-qgosjoYM |  | to do |
 | 72 | CQVBR5oVc-A |  | to do |
