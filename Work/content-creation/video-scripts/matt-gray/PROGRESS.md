@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**28 of 80 done.** Category: content creation (not GTM).
+**29 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -45,7 +45,7 @@
 | 25 | 5_EGJ1pcRkU | [I built a content machine that runs itself with Claude Code](i-built-a-content-machine-that-runs-itself-with-claude-code-5_EGJ1pcRkU.md) | done |
 | 26 | Hd7zlV0sDXU | [How I gained 914,000 LinkedIn followers (and made $1.2M/month)](how-i-gained-914-000-linkedin-followers-and-made-1-2m-month-Hd7zlV0sDXU.md) | done |
 | 27 | dY3c8YNe2Vg | [how to manage your health like a CEO](how-to-manage-your-health-like-a-ceo-dY3c8YNe2Vg.md) | done |
-| 28 | b1Z2nl9vIik | how to build a brand AI can't copy | to do |
+| 28 | b1Z2nl9vIik | [how to build a brand AI can't copy](how-to-build-a-brand-ai-cant-copy-b1Z2nl9vIik.md) | done |
 | 29 | iPBVAKDa7FA | [I built a complete operating system for a $4M business (copy this)](i-built-a-complete-operating-system-for-a-4m-business-copy-t-iPBVAKDa7FA.md) | done |
 | 30 | kCSV-WZEu9s | how to build a personal brand so powerful people beg to buy | to do |
 | 31 | WA3xMnN8kA0 | I built a social media machine for a $7M roofing founder | to do |
