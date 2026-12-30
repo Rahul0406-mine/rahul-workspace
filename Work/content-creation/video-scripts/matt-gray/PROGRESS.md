@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**5 of 80 done.** Category: content creation (not GTM).
+**7 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -22,8 +22,8 @@
 | 3 | j_WEwjmzCIU | [If You Only Watch One Personal Brand Video Before 2027, Make it This](if-you-only-watch-one-personal-brand-video-before-2027-make-j_WEwjmzCIU.md) | done |
 | 4 | P9JsYVojM9U | [The New Era of Personal Brands Has Just Begun](the-new-era-of-personal-brands-has-just-begun-P9JsYVojM9U.md) | done |
 | 5 | a1sXrYYxIfY | [Watch This and You'll Never Chase Clients Again](watch-this-and-youll-never-chase-clients-again-a1sXrYYxIfY.md) | done |
-| 6 | GiX2mtzpFyc | The Most Valuable Systems Building Training You'll Ever Watch | to do |
-| 7 | hA76diFbriw | The Art of Doing Less | to do |
+| 6 | GiX2mtzpFyc | [The Most Valuable Systems Building Training You'll Ever Watch](the-most-valuable-systems-building-training-youll-ever-watch-GiX2mtzpFyc.md) | done |
+| 7 | hA76diFbriw | [The Art of Doing Less](the-art-of-doing-less-hA76diFbriw.md) | done |
 | 8 | o0I9xD4xndE | The Most Valuable Personal Brand Training You'll Ever Watch | to do |
 | 9 | 410-REGNYOk | My Honest Advice to Anyone Who Wants to Be an Entrepreneur | to do |
 | 10 | zlXflYRvg0k | Life Is Hard Until You Design It Like This | to do |
@@ -38,15 +38,15 @@
 | 19 | 12MVv0PxFgI | Personal Branding Is Hard Until You Build Systems Like This | to do |
 | 20 | OarEwyrcc68 | The 7 Laws of a Personal Brand Everyone Loves | to do |
 | 21 | RMdcJt9gM7A | If I Wanted to Build a Personal Brand, I'd Do This | to do |
-| 22 | lRe3iKyAXQA |  | to do |
-| 23 | wSCsr4gN9ug |  | to do |
-| 24 | SNgjjhQElq0 |  | to do |
-| 25 | 5_EGJ1pcRkU |  | to do |
-| 26 | Hd7zlV0sDXU |  | to do |
-| 27 | dY3c8YNe2Vg |  | to do |
-| 28 | b1Z2nl9vIik |  | to do |
-| 29 | iPBVAKDa7FA |  | to do |
-| 30 | kCSV-WZEu9s |  | to do |
+| 22 | lRe3iKyAXQA | If You Only Watch One Personal Brand Video, Make It This | to do |
+| 23 | wSCsr4gN9ug | why grinding harder won't build you wealth | to do |
+| 24 | SNgjjhQElq0 | your goals keep failing until you run this meeting | to do |
+| 25 | 5_EGJ1pcRkU | I built a content machine that runs itself with Claude Code | to do |
+| 26 | Hd7zlV0sDXU | How I gained 914,000 LinkedIn followers (and made $1.2M/month) | to do |
+| 27 | dY3c8YNe2Vg | how to manage your health like a CEO | to do |
+| 28 | b1Z2nl9vIik | how to build a brand AI can't copy | to do |
+| 29 | iPBVAKDa7FA | I built a complete operating system for a $4M business (copy this) | to do |
+| 30 | kCSV-WZEu9s | how to build a personal brand so powerful people beg to buy | to do |
 | 31 | WA3xMnN8kA0 |  | to do |
 | 32 | XWOsLExQeVM |  | to do |
 | 33 | 3Bfx4osqbfE |  | to do |
