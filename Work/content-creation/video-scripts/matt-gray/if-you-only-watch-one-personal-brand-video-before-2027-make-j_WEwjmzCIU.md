@@ -29,7 +29,7 @@ Do not see yourself as a creator who lives off views. See yourself as the head o
   1. Steve Jobs: product and design thinking.
   2. Rick Rubin: spiritual presence.
   3. Anthony Bourdain: "renegade travel essence".
-- Daniel lives in Mid-Levels, in the middle of the city. Under pressure and constantly stimulated, he may move closer to nature.
+- Daniel lives in Mid-Levels, in the middle of the city. His home office is also "a bit of a cave", so he goes "from cave to cave". Under pressure and constantly stimulated, he may move closer to nature, which makes living in Hong Kong more doable.
 - **Daniel's idea for filming their hike:** wear microphones, make the viewer feel they have joined, and mix in beautiful footage. Hong Kong's unique blend of nature and concrete links two things they both value: business and nature.
 
 ### 4:15 When documenting becomes performing
@@ -45,12 +45,12 @@ Do not see yourself as a creator who lives off views. See yourself as the head o
 - **Matt's answer:**
   - Do not view yourself as a creator. Aim to build your own Disney or ESPN.
   - Spend about 10 times more time on the business than on content.
-  - Business and infrastructure come first. Daniel's company Ecom Flow (?) is the main thing, and he happens to document the journey.
+  - Business and infrastructure come first. Daniel's company Ecom Flow (?) is the main thing, and he happens to document the journey. Matt says 100 times more effort goes into that business than the content.
   - The number one mistake is ignoring the infrastructure, relying on AdSense and wondering why YouTube does not pay.
   - The right order: set up the infrastructure, then bring it views from people who fit.
 - **Daniel** never thought of himself as a YouTuber. He started from what he wanted: exposure that brings leads, talent and a network. He and Matt met through each other's content.
 - **His comparison:** a personal brand is like standing in Times Square every week, talking about something you love, while a crowd that agrees slowly grows. Only the reach has changed. The internet lets you do it in front of millions.
-- You are an entrepreneur, or you can be a team member or creative director. He sees more teams doing this. His example is the head of creative direction at Whisper Flow (?), Hector (?), whose videos about the team's strategies did well on Twitter.
+- You are an entrepreneur, or you can be a team member or creative director. He sees more teams doing this. His example is the head of creative direction at Whisper Flow (?), Hector (?), whose videos about the team's strategies did well on Twitter. Done with balance, this reflects well on you and the team you built.
 - **The risk:** team members who get exposure may get shiny object syndrome as other doors open. Loyalty matters a lot here.
 
 ### 13:47 Personal brands in 2027
@@ -66,7 +66,7 @@ Do not see yourself as a creator who lives off views. See yourself as the head o
 - Keep raising the level of taste. In early 2026 they tried rawer content, including green screen videos on Instagram. It was easy, but they "lost the thread of taste". He had taken taste for granted, when it was a core pillar that built trust.
 
 **Mixing polished and raw**
-- **Daniel** suggests combining the two. Polished footage shows effort and intention. One iPhone scene of the two of them discussing how the talk went, over coffee, would break that impression. Playing with the exact opposite of your brand is powerful.
+- **Daniel** has also wondered whether to just use an iPhone. He suggests combining the two. Polished footage shows effort and intention. One iPhone scene of the two of them discussing how the talk went, over coffee, would break that impression. Playing with the exact opposite of your brand is powerful.
 
 **Matt on formats**
 - Work backward from the vision to now. Daniel already does this with hour-long, self-contained episodes joined by a thread.
@@ -77,7 +77,7 @@ Do not see yourself as a creator who lives off views. See yourself as the head o
 - **Matt:** people are more interested in a founder's whole "wheel of life": health, relationships, family, business, creativity, perhaps a spiritual side. Most content only shows growth, vision and tactics.
 - **Daniel:** prepared formats rarely go deep into the spiritual, mental, physical and financial sides. For him, "no one's trained me for success". It was difficult and strange, and people have no empathy because you are successful.
 - **Choose who you ask for what.** Daniel knows quite a few billionaires. He would ask them some things, but not relationship advice from someone married about eight times. He has met very few extremely wealthy people who seem really happy.
-- **Matt** also takes small pieces from many people, like a collage, not one role model. He often looks to artists, such as the Grateful Dead.
+- **Matt** also takes small pieces from many people, like a collage, not one role model. He often looks to artists, such as the Grateful Dead, and watches many music documentaries.
 - **His example is Bob Dylan:** at the peak of his folk career he went electric and people hated him for it. He did it anyway and refused to explain its meaning. Matt admires the courage, doing the thing for its own sake, and the long career.
 - **Daniel** adds the Rolling Stones. He took his father to a concert and saw Mick Jagger still jumping around the stage at his age.
 - **Daniel's lesson:** good pattern interruption is not being different to spark something new. You change because you feel it is the right move. People can sense that confidence.
@@ -109,7 +109,7 @@ Do not see yourself as a creator who lives off views. See yourself as the head o
 - **The price that widened his horizon:** at 18 or 19, freelancing, he asked a man building a bank on contract what he charged. It was about 120,000 a month, in US dollars, not Hong Kong dollars. Daniel was charging $1,200.
 - He raised his rates and nobody bought. If you ask for more, you must be good enough to live up to it.
 - **When he did get the price:** he closed a project of about $10,000 but felt he had dug his own grave. Three close friends modelled and another ran the cameras. They delivered, but he refunded half because he had not met the expectation he set.
-- **Matt:** he was thinking of $200 or $300 for consulting, then met someone charging $5,000 an hour. He tried the same price and it worked. Much of pricing is confidence, almost self-esteem, but you still have to live up to it.
+- **Matt:** he was thinking of $200 or $300 for consulting, then met someone charging $5,000 an hour. He tried the same price and it worked. Much of pricing is confidence, almost self-esteem: if you think you are worth $100,000 or $10 million, you are. But you still have to live up to it.
 - Big cities help because you are exposed to big thinking and wealth.
 
 ### 38:16 Journaling, clarity and better relationships
@@ -136,13 +136,14 @@ Do not see yourself as a creator who lives off views. See yourself as the head o
 **Daniel**
 - This year was about making it through. His health and mental state suffered. Ending with energy, motivation and clarity for 2027 is the goal, and it is going well.
 - He wants the team ready for a "second run", with a few ideas he has not used yet.
-- **Content in Chinese:** he speaks it but has never used it, and plans to hire someone for this. Daniel thinks clips with money behind them could be one of the most effective clipping strategies ever. His only reference is Xiao Ma, another white man speaking Chinese, who gets billions of views.
+- **Content in Chinese:** he speaks it but has never used it, and plans to hire someone for this. Matt jokes that his market "just triples overnight". Daniel thinks clips with money behind them could be one of the most effective clipping strategies ever. His only reference is Xiao Ma, another white man speaking Chinese, who gets billions of views.
 - His conversations in Chinese are often warm. One example is a gas station worker of almost 80, met between Shanghai and Ningbo. He still calls her and sends money at Chinese New Year. His viewers know her.
 
 **Matt**
 - In the Dolomites he worked four days a week and spent three hiking from hut to hut. The business had its best month ever. Nature calmed his nervous system, so he was more inspired and decisive, and could tell at once if something fit.
 - He will continue in Los Angeles, which he chose over New York for this reason. He plans three-day weekend trips to Joshua Tree, Big Sur, Yosemite, the Channel Islands and Ojai, plus more trail running.
 - He also wants to find a wife and maybe have a child. He once needed three or four years to be sure. Now he is clear on what he wants. Daniel proposed after one year.
+- **Gyms:** Daniel says Hong Kong lacks really nice ones. Matt found Japan's worse: he had to rent indoor shoes, and a Gold's Gym sat in a mall with a low ceiling, unlike the one in Los Angeles.
 
 ### 52:22 Building useful tools with AI
 **Daniel's own tools**
@@ -160,11 +161,11 @@ Do not see yourself as a creator who lives off views. See yourself as the head o
 
 **Matt: software as content**
 - He recalls a quote, he thinks from Bill Gates in the 1980s, that software will end up as the ultimate form of content.
-- Someone may watch a video for 15 minutes, but spend 30 minutes over six months on the product that came with it.
+- Someone may watch a video for 15 minutes, but spend 30 minutes over six months on the product that came with it, as with a video where Daniel built a product.
 - Example: a personal branding video, plus a small product that helps viewers define their own brand guidelines. They may engage with it far more than the video. Small products are now easy to build.
 
 ### 57:30 AI editing, taste and timing
-- **Matt** thinks his team could do much more with AI editing. A format such as the vlog has a rough pattern: montage, entertainment, montage, education, montage, final moment, montage. (?) Film with the needed cuts in mind, then upload to an editing system that knows how to make each part.
+- **Matt** thinks his team could do much more with AI editing. A format such as the vlog has a rough pattern: montage, entertainment, montage, education, final moment, montage. (?) Film with the needed cuts in mind, then upload to an editing system that knows how to make each part.
 - **Daniel:** if you have 10 editors, ask how one could produce the output of 10. Keep the best one. Taste is the only thing AI lacks and cannot replace, so find the person with the best taste and give them the tools.
 - He first says companies go as far as their founder is committed, and die "when the founder's lights go off". Then he corrects himself: timing matters most. The right product at the wrong time fails, however dedicated you are. Right timing plus commitment can build some of the largest companies.
 - **Matt:** it is a toss-up between team talent and the market. The market is the waves. With none, you cannot surf. With great ones, even a decent surfer catches a few. But talent can also find the market: Instagram began as Bourbon (?), which had no market fit, and the team saw that photos did.
@@ -176,14 +177,14 @@ Do not see yourself as a creator who lives off views. See yourself as the head o
   2. *Who you are.* When people say they want a personal brand, he asks: who are you? What significant thing have you done? What do you know exceptionally well? What can you contribute?
 - Founders must keep innovating, learning and doing hard things to be worth having a brand.
 - **His test:** suppose the two of them built a perfect system in a weekend. It makes a world-class video within an hour from your brand guide. If 1,000 people had it, what would set anyone apart?
-- **Matt's answer is access:** being in rooms with people such as Neil Patel or Brett Adcock (?). They have their own audiences and share the content too, so you beat people filming basic videos alone.
+- **Matt's answer is access:** being in rooms with people such as Neil Patel, Brett Adcock (?) or someone from Whisper Flow (?). They have their own audiences and share the content too, so you beat people filming basic videos alone.
 - **Daniel** agrees, but says you get into those rooms because of who you are. Keep investing in yourself, become better, attract better people, and repeat. That is never-ending leverage.
 - It includes the emotional, physical and spiritual sides: being a good person, friend, partner and business partner, because relationships are mutual.
 - They then joke with a passer-by who turns out to be 73. Daniel says he has lived in Hong Kong for 10 years.
 
 ### 1:05:07 Hong Kong’s hidden wealth
 - **Daniel:** Chinese wealth is very hidden. It is usually the second or third generation that shows it, with a driver, a Rolls-Royce Cullinan (?) and 500,000 spent on a Sunday.
-- The contrast is large. At one of his favourite local food courts, in Shanghai, about "five bucks" buys one of the best meals ever, and you could be next to a billionaire without knowing. Some wear flip-flops or miss a tooth, yet have ten-figure wealth.
+- The contrast is large. In some restaurants about "five bucks" buys the best meal ever. At one of his favourite local food courts, in Shanghai, you could be next to a billionaire without knowing. Some wear flip-flops or miss a tooth, yet have ten-figure wealth.
 - What strikes him is how grounded they are.
 
 ## Doubtful words
