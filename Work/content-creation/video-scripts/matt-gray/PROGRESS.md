@@ -1,0 +1,99 @@
+# Progress: Matt Gray condensed scripts
+
+**1 of 80 done.** Category: content creation (not GTM).
+
+## FIXED (only Rahul changes this section)
+
+- "launch another set of subagents 2 at a time time, with each one video" (Rahul, Dec 30, 2026)
+- "dont run the wisper transcriber untill i say so" (Rahul, Dec 30, 2026)
+
+## How to carry on
+
+1. On vicky, the full captions, the brief for subagents and the check scripts are in `~/Work/matt-gray-captions/` (outside git). The worktree is `~/Work/matt-gray-scripts`, branch `content/matt-gray-scripts-2026-12-30`.
+2. Take the next 2 videos marked "to do". Give each to one subagent with `BRIEF.md`.
+3. Check each file against its captions with `bin/check.py <id>` and by reading, then run `bin/save.sh <id> <id>`.
+
+## List
+
+| # | Video id | Title | State |
+|---|---|---|---|
+| 1 | xA_j35JRYQU | I Prepared Ali Abdaal’s Team for the New Rules of Social Media | to do |
+| 2 | 7cQoFzeD5Fk | [The Next Wave of Personal Brands Is Already Here (with Ali Abdaal)](the-next-wave-of-personal-brands-is-already-here-with-ali-ab-7cQoFzeD5Fk.md) | done |
+| 3 | j_WEwjmzCIU | If You Only Watch One Personal Brand Video Before 2027, Make it This | to do |
+| 4 | P9JsYVojM9U | The New Era of Personal Brands Has Just Begun | to do |
+| 5 | a1sXrYYxIfY | Watch This and You'll Never Chase Clients Again | to do |
+| 6 | GiX2mtzpFyc | The Most Valuable Systems Building Training You'll Ever Watch | to do |
+| 7 | hA76diFbriw | The Art of Doing Less | to do |
+| 8 | o0I9xD4xndE | The Most Valuable Personal Brand Training You'll Ever Watch | to do |
+| 9 | 410-REGNYOk | My Honest Advice to Anyone Who Wants to Be an Entrepreneur | to do |
+| 10 | zlXflYRvg0k | Life Is Hard Until You Design It Like This | to do |
+| 11 | PEHFGg1s-QA | Once You Build Systems Like This, Scaling Becomes Too Easy | to do |
+| 12 | YO1NAuy5G9c |  | to do |
+| 13 | e03FXSvKFbE |  | to do |
+| 14 | cxCKL-d0LZw |  | to do |
+| 15 | nSCOuKz7F7g |  | to do |
+| 16 | oeOyZo71zwU |  | to do |
+| 17 | ongt5tdwz38 |  | to do |
+| 18 | -8J5MBHz_fU |  | to do |
+| 19 | 12MVv0PxFgI |  | to do |
+| 20 | OarEwyrcc68 |  | to do |
+| 21 | RMdcJt9gM7A |  | to do |
+| 22 | lRe3iKyAXQA |  | to do |
+| 23 | wSCsr4gN9ug |  | to do |
+| 24 | SNgjjhQElq0 |  | to do |
+| 25 | 5_EGJ1pcRkU |  | to do |
+| 26 | Hd7zlV0sDXU |  | to do |
+| 27 | dY3c8YNe2Vg |  | to do |
+| 28 | b1Z2nl9vIik |  | to do |
+| 29 | iPBVAKDa7FA |  | to do |
+| 30 | kCSV-WZEu9s |  | to do |
+| 31 | WA3xMnN8kA0 |  | to do |
+| 32 | XWOsLExQeVM |  | to do |
+| 33 | 3Bfx4osqbfE |  | to do |
+| 34 | I4WNDfPf1_Y |  | to do |
+| 35 | NMQ8CkBXrSA |  | to do |
+| 36 | rkGLJybQDq4 |  | to do |
+| 37 | mUBomP0Kpcg |  | to do |
+| 38 | oOQQP5Yi6Yg |  | to do |
+| 39 | se4rp_VAUMk |  | to do |
+| 40 | 6AAjWeffBdI |  | to do |
+| 41 | 5BDL8VHp2W0 |  | to do |
+| 42 | g_5tVc9koJI |  | to do |
+| 43 | 7c_vMHVq6io |  | to do |
+| 44 | q7PGsuqjQdE |  | to do |
+| 45 | 7KnIaB5GTDA |  | to do |
+| 46 | s97eNGNLLmQ |  | to do |
+| 47 | ohqjbfLj-6o |  | to do |
+| 48 | Pv-Bi6etxr0 |  | to do |
+| 49 | GxR4JS5nE0U |  | to do |
+| 50 | kb8ev3x6Kf0 |  | to do |
+| 51 | 7rdhtqSz0O8 |  | to do |
+| 52 | 5Gbkd7xp6Mg |  | to do |
+| 53 | 9TLsmDBh6lU |  | to do |
+| 54 | 2zkjWl6WaGQ |  | to do |
+| 55 | _5KFYDTDVNI |  | to do |
+| 56 | lkvwy0QNf18 |  | to do |
+| 57 | RwMtod7yfqA |  | to do |
+| 58 | KNFKvvcbjR8 |  | to do |
+| 59 | Jp91F_Opl7E |  | to do |
+| 60 | yId2fdenjK4 |  | to do |
+| 61 | Zv7wsu6n7Pw |  | to do |
+| 62 | mQKYrljc5pg |  | to do |
+| 63 | L0hb2o3X7Dg |  | to do |
+| 64 | y5qOMlrpyis |  | to do |
+| 65 | uyeRi2Lc954 |  | to do |
+| 66 | QFJQ5yuj7f4 |  | to do |
+| 67 | Ehi4jDM0FqY |  | to do |
+| 68 | BDkA0xnVht4 |  | to do |
+| 69 | tyOrpQelKUA |  | to do |
+| 70 | 9oRWxopIQ9o |  | to do |
+| 71 | Tk-qgosjoYM |  | to do |
+| 72 | CQVBR5oVc-A |  | to do |
+| 73 | aJjZGCiJhzo |  | to do |
+| 74 | 1EOUCW_Pdag |  | to do |
+| 75 | nDr4al8hnec |  | to do |
+| 76 | Q62D9NepSmE |  | to do |
+| 77 | XjS9UMMS0X0 |  | to do |
+| 78 | jfk79DkNksw |  | to do |
+| 79 | 313KqLZzlM8 |  | to do |
+| 80 | IqSPqECzHCk |  | to do |
