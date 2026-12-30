@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**22 of 80 done.** Category: content creation (not GTM).
+**23 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -39,7 +39,7 @@
 | 20 | OarEwyrcc68 | [The 7 Laws of a Personal Brand Everyone Loves](the-7-laws-of-a-personal-brand-everyone-loves-OarEwyrcc68.md) | done |
 | 21 | RMdcJt9gM7A | [If I Wanted to Build a Personal Brand, I'd Do This](if-i-wanted-to-build-a-personal-brand-id-do-this-RMdcJt9gM7A.md) | done |
 | 22 | lRe3iKyAXQA | [If You Only Watch One Personal Brand Video, Make It This](if-you-only-watch-one-personal-brand-video-make-it-this-lRe3iKyAXQA.md) | done |
-| 23 | wSCsr4gN9ug | why grinding harder won't build you wealth | to do |
+| 23 | wSCsr4gN9ug | [why grinding harder won't build you wealth](why-grinding-harder-wont-build-you-wealth-wSCsr4gN9ug.md) | done |
 | 24 | SNgjjhQElq0 | your goals keep failing until you run this meeting | to do |
 | 25 | 5_EGJ1pcRkU | I built a content machine that runs itself with Claude Code | to do |
 | 26 | Hd7zlV0sDXU | How I gained 914,000 LinkedIn followers (and made $1.2M/month) | to do |
