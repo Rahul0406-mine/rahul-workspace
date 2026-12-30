@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**39 of 80 done.** Category: content creation (not GTM).
+**40 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -57,7 +57,7 @@
 | 37 | mUBomP0Kpcg | [why your content gets views but makes $0.00 (learn how to fix it)](why-your-content-gets-views-but-makes-0-00-learn-how-to-fix-mUBomP0Kpcg.md) | done |
 | 38 | oOQQP5Yi6Yg | [how to plan a whole month of content (in 7 steps)](how-to-plan-a-whole-month-of-content-in-7-steps-oOQQP5Yi6Yg.md) | done |
 | 39 | se4rp_VAUMk | [how I’m automating 97% of my business with AI](how-im-automating-97-of-my-business-with-ai-se4rp_VAUMk.md) | done |
-| 40 | 6AAjWeffBdI | if you think I have it “figured out”, watch this | to do |
+| 40 | 6AAjWeffBdI | [if you think I have it “figured out”, watch this](if-you-think-i-have-it-figured-out-watch-this-6AAjWeffBdI.md) | done |
 | 41 | 5BDL8VHp2W0 | how to build a marketing team in 2026 (personal media company playbook) | to do |
 | 42 | g_5tVc9koJI | how to turn views into clients so fast it feels illegal | to do |
 | 43 | 7c_vMHVq6io | the psychology of selling anything | to do |
