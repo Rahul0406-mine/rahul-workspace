@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Matt Gray runs his body as a system, like his companies: a morning "abundance hour", simple eating, supplements, eight hours of sleep and tracking without a wearable. His reason: "healthy founders build healthy businesses".

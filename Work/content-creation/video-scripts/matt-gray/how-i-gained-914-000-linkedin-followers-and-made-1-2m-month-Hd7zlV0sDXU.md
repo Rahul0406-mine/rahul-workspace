@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 LinkedIn reach pays only when it moves people onto your email list. The five steps: stop optimizing for reach, become more human, write resonant copy, use value-dense images, and become the category champion through your point of view.

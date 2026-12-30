@@ -1,18 +1,18 @@
 # Progress: Matt Gray condensed scripts
 
-**60 of 80 done.** Category: content creation (not GTM).
+**80 of 80 done.** Category: content creation (not GTM). Start from [README.md](README.md).
 
 ## FIXED (only Rahul changes this section)
 
 - "launch another set of subagents 2 at a time time, with each one video" (Rahul, Dec 30, 2026)
 - "dont run the wisper transcriber untill i say so" (Rahul, Dec 30, 2026)
 
-## How to carry on
+## How it was done
 
-1. On vicky, the full captions, the brief for subagents and the check scripts are in `~/Work/matt-gray-captions/` (outside git). The worktree is `~/Work/matt-gray-scripts`, branch `content/matt-gray-scripts-2026-12-30`.
-2. Numbers 61 to 80, marked "cloud", are done by a separate cloud session on its own branch (Rahul, Dec 30, 2026). Leave them out here.
-3. Take the next 2 videos marked "to do". Give each to one subagent with `BRIEF.md`.
-4. Check each file against its captions with `bin/check.py <id>` and by reading, then run `bin/save.sh <id> <id>`.
+- Numbers 1 to 60 were condensed on vicky, numbers 61 to 80 in a cloud session, all on Dec 30, 2026.
+- vicky ran 2 subagents at a time, then 4 at a time from 22:04 IST on Rahul's word. The cloud ran 2 at a time. Each subagent had one video.
+- Numbers 18 and 43 got their second read against the captions in the cloud session.
+- Nothing is left to condense. The names and numbers still to check by ear are in README.md.
 
 ## List
 
@@ -78,23 +78,23 @@
 | 58 | KNFKvvcbjR8 | [2026 viral Instagram blueprint (for growth + conversions)](2026-viral-instagram-blueprint-for-growth-conversions-KNFKvvcbjR8.md) | done |
 | 59 | Jp91F_Opl7E | [become addicted to discipline in 14 minutes](become-addicted-to-discipline-in-14-minutes-Jp91F_Opl7E.md) | done |
 | 60 | yId2fdenjK4 | [the AI system that replaced my to-do lists](the-ai-system-that-replaced-my-to-do-lists-yId2fdenjK4.md) | done |
-| 61 | Zv7wsu6n7Pw | how to become a storytelling genius (the addiction framework) | cloud |
-| 62 | mQKYrljc5pg | how to package your expertise for premium pricing | cloud |
-| 63 | L0hb2o3X7Dg | how to build a personal brand so magnetic they beg to buy | cloud |
-| 64 | y5qOMlrpyis | how to build a brand that becomes impossible to ignore | cloud |
-| 65 | uyeRi2Lc954 | The 5 levels of business in 12 minutes | cloud |
-| 66 | QFJQ5yuj7f4 | once you clone yourself with AI, everything changes | cloud |
-| 67 | Ehi4jDM0FqY | how to make millions on social media (in 5 simple steps) | cloud |
-| 68 | BDkA0xnVht4 | I helped Sam Kolder turn his creative genius into a scalable business | cloud |
-| 69 | tyOrpQelKUA | money habits I stole from 7 billionaires (that made me rich) | cloud |
-| 70 | 9oRWxopIQ9o | if you don’t understand Elon Musk, you don’t understand business | cloud |
-| 71 | Tk-qgosjoYM | copy this X posting strategy, it’ll get you 368,000 followers | cloud |
-| 72 | CQVBR5oVc-A | business is hard until you design it like this | cloud |
-| 73 | aJjZGCiJhzo | give me 15min and I'll teach you how to make $1M with content | cloud |
-| 74 | 1EOUCW_Pdag | how to build a high-performing sales team in 2026 | cloud |
-| 75 | nDr4al8hnec | AI CEO: how I design a business that runs itself | cloud |
-| 76 | Q62D9NepSmE | how to make 2026 the best year: reset with a FULL SYSTEM for 2026 | cloud |
-| 77 | XjS9UMMS0X0 | how to think like a top 1% CEO | cloud |
-| 78 | jfk79DkNksw | how to REINVENT your identity for 2026 (the COMPLETE life audit) | cloud |
-| 79 | 313KqLZzlM8 | the smartest way to make money on instagram in 2026 | cloud |
-| 80 | IqSPqECzHCk | how I use AI to run my company (in just 7 steps) | cloud |
+| 61 | Zv7wsu6n7Pw | [how to become a storytelling genius (the addiction framework)](how-to-become-a-storytelling-genius-the-addiction-framework-Zv7wsu6n7Pw.md) | done |
+| 62 | mQKYrljc5pg | [how to package your expertise for premium pricing](how-to-package-your-expertise-for-premium-pricing-mQKYrljc5pg.md) | done |
+| 63 | L0hb2o3X7Dg | [how to build a personal brand so magnetic they beg to buy](how-to-build-a-personal-brand-so-magnetic-they-beg-to-buy-L0hb2o3X7Dg.md) | done |
+| 64 | y5qOMlrpyis | [how to build a brand that becomes impossible to ignore](how-to-build-a-brand-that-becomes-impossible-to-ignore-y5qOMlrpyis.md) | done |
+| 65 | uyeRi2Lc954 | [The 5 levels of business in 12 minutes](the-5-levels-of-business-in-12-minutes-uyeRi2Lc954.md) | done |
+| 66 | QFJQ5yuj7f4 | [once you clone yourself with AI, everything changes](once-you-clone-yourself-with-ai-everything-changes-QFJQ5yuj7f4.md) | done |
+| 67 | Ehi4jDM0FqY | [how to make millions on social media (in 5 simple steps)](how-to-make-millions-on-social-media-in-5-simple-steps-Ehi4jDM0FqY.md) | done |
+| 68 | BDkA0xnVht4 | [I helped Sam Kolder turn his creative genius into a scalable business](i-helped-sam-kolder-turn-his-creative-genius-into-a-scalable-BDkA0xnVht4.md) | done |
+| 69 | tyOrpQelKUA | [money habits I stole from 7 billionaires (that made me rich)](money-habits-i-stole-from-7-billionaires-that-made-me-rich-tyOrpQelKUA.md) | done |
+| 70 | 9oRWxopIQ9o | [if you don't understand Elon Musk, you don't understand business](if-you-dont-understand-elon-musk-you-dont-understand-busines-9oRWxopIQ9o.md) | done |
+| 71 | Tk-qgosjoYM | [copy this X posting strategy, it'll get you 368,000 followers](copy-this-x-posting-strategy-itll-get-you-368-000-followers-Tk-qgosjoYM.md) | done |
+| 72 | CQVBR5oVc-A | [business is hard until you design it like this](business-is-hard-until-you-design-it-like-this-CQVBR5oVc-A.md) | done |
+| 73 | aJjZGCiJhzo | [give me 15min and I'll teach you how to make $1M with content](give-me-15min-and-ill-teach-you-how-to-make-1m-with-content-aJjZGCiJhzo.md) | done |
+| 74 | 1EOUCW_Pdag | [how to build a high-performing sales team in 2026](how-to-build-a-high-performing-sales-team-in-2026-1EOUCW_Pdag.md) | done |
+| 75 | nDr4al8hnec | [AI CEO: how I design a business that runs itself](ai-ceo-how-i-design-a-business-that-runs-itself-nDr4al8hnec.md) | done |
+| 76 | Q62D9NepSmE | [how to make 2026 the best year: reset with a FULL SYSTEM for 2026](how-to-make-2026-the-best-year-reset-with-a-full-system-for-Q62D9NepSmE.md) | done |
+| 77 | XjS9UMMS0X0 | [how to think like a top 1% CEO](how-to-think-like-a-top-1-ceo-XjS9UMMS0X0.md) | done |
+| 78 | jfk79DkNksw | [how to REINVENT your identity for 2026 (the COMPLETE life audit)](how-to-reinvent-your-identity-for-2026-the-complete-life-aud-jfk79DkNksw.md) | done |
+| 79 | 313KqLZzlM8 | [the smartest way to make money on instagram in 2026](the-smartest-way-to-make-money-on-instagram-in-2026-313KqLZzlM8.md) | done |
+| 80 | IqSPqECzHCk | [how I use AI to run my company (in just 7 steps)](how-i-use-ai-to-run-my-company-in-just-7-steps-IqSPqECzHCk.md) | done |

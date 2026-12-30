@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Put your own time where your humanity and taste are needed, and let AI agents do the rest. Matt Gray and his friend John, from Stan (?), apply this to five layers of a business: awareness, inquiry, sales, delivery and automation. The people who win will own their distribution, act like entrepreneurs, and direct work instead of doing it.

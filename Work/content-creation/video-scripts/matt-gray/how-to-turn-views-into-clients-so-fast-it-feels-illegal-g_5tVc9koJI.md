@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Content that gets views but no clients has an architecture problem, not a content problem. Build each piece from buyers' real words, attach a lead magnet, and judge it by qualified conversations, applications and cash collected.

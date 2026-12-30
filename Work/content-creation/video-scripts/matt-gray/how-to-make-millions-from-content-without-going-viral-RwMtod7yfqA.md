@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Boring, repeatable content earns more than viral content. Teach valuable things with proof, rotate a few formats, post consistently, spread each idea widely, and build an email path that turns attention into sales.

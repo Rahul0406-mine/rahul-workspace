@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Matt first thought entrepreneurship was about money, then about freedom. After 18 years he sees freedom as six parts: to create, choose, explore, love, become and be alive. Building a company your own way, with systems that give you time back, is what makes them possible. Making all the money and ending up miserable is the failure to avoid.

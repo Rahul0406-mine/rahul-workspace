@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 More sales and staff do not guarantee profit. Know what it costs to win and serve a client, and when the money arrives. Fix the stuck process before spending more on growth.

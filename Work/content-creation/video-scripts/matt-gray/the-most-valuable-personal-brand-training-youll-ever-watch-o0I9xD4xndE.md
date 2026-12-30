@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Act as the CEO of a personal media company, not a creator. Build content around who you are and the buyer you want, not views. Record on a monthly rhythm, let a small team and AI turn each pillar piece into 30 or more, and move followers to a newsletter that leads to an offer. Find your stage out of five and make only the next move.

@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 "Your brain is a compass, not a hard drive." Let AI store your goals and context, filter your decisions and run repeated tasks, so you keep only what needs you. The biggest gain is clarity, not efficiency.

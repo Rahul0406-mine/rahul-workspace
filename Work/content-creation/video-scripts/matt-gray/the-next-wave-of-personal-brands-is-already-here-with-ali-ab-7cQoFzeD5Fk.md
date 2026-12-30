@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A founder with a personal brand is bound to become the bottleneck. A personal media company fixes that by putting systems, people and AI around the founder's own ideas. Matt's plan for Ali Abdaal has four parts: one monthly recorded "content ritual" that feeds every platform, titles built from proven outliers, posting split off from creating, and one clear owner for each step.

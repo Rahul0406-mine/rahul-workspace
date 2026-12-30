@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Run a personal brand like a small media company, not like a lone creator. Matt's core system for Ali's team is the "content ritual": about one hour a month, ideally on a walk or hike, where the team pulls ideas, lists and stories out of the founder on audio and video. AI skills and clear role owners then turn it into about a month of posts, carousels, stories, emails and lead magnets. The founder's time is the scarce resource, so every hour of it must have leverage. The people who matter most on the team use judgment and taste, find the 20% that counts, and bring the founder a finished plan.

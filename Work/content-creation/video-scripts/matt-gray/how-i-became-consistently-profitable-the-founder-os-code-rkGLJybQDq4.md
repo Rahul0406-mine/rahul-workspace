@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Ten principles Matt Gray tries to live by as a founder: move with confidence, stay simple and focused, work daily, guard your peace, make content only you could make, and give generously. The business should serve your life.

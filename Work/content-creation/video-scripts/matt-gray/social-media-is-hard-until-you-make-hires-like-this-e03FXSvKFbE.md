@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A great social media manager is the "chief distribution officer" of your media company, not just a poster. You supply raw material for about 60 minutes a month. They own the calendar, quality, distribution and results, and recommend what to make next. Hire for judgment, give them playbooks, then test whether the brand runs a month without you.

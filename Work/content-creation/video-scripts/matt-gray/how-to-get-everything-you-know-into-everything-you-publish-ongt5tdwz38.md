@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A brand needs two layers. The foundation is the founder's own values, pushed to a 10x version. The leverage is a Claude project loaded with those values, your best work and your audience, plus a long prompt. It drafts in your voice, and you stay the creative director.

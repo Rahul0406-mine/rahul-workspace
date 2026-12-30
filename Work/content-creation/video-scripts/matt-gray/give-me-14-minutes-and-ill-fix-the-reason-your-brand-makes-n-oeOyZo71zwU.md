@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A known brand makes no money when every decision that turns attention into revenue must pass through the founder. Fix it in order: price your hour, ask your team "What do you recommend?", then hire in the order your time audit shows.

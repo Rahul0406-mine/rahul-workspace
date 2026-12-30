@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Do not see yourself as a creator who lives off views. See yourself as the head of a media company, and put far more time into the business than the content. For 2027, both men want content that is fun, tasteful and set in the real world. As AI makes good production easy for everyone, what sets a brand apart is who you are, what you have done, and which rooms you get into.

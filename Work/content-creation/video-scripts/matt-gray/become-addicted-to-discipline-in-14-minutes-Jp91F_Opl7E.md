@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Discipline is not forcing yourself to do hard things. It is making good choices automatic, in three levels: architect the day, execute on a schedule that removes choice, and come back fast when you slip.

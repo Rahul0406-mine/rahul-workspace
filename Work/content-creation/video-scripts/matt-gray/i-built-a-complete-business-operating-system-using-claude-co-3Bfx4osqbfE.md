@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Founders burn out because they hold the whole company in their head, and "your head is not a system". Matt Gray runs his company from one dashboard built with Claude Code. It rests on three things: the dashboard, a weekly meeting rhythm, and clear objectives and key results for the team.

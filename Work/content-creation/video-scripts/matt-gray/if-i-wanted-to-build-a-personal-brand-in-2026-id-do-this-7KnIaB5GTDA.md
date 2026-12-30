@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Build a personal brand as a system, not by becoming a creator. Day one settles what the brand stands for. Day two hands it to a team that runs content and monetization without the founder in every step.

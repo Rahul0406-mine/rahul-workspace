@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 An article imagines June 2028, after abundant AI has broken the economy. Even if it is only partly right, founders should automate now and become "intelligence companies". What rivals cannot copy is your distribution, trust and personal brand.

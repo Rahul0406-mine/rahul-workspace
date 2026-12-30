@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Most businesses fail because the founder built a trap, not because the idea was bad. Six decisions prevent that: pick an easy model you love, skip the co-founder, aim for peace, profit and purpose, build distribution, systemize, and keep standards high.

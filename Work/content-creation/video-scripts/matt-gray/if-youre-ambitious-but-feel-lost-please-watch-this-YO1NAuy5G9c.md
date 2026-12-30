@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 When you lose your fire, you may not need another funnel or content strategy. Matt goes back to six things: belief, vision, values, focus, motion, and not judging yourself. Feeling off may be a sign that a new version of you is emerging, not that something is wrong.

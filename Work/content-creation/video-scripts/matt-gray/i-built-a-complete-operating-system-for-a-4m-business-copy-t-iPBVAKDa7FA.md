@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A founder stops being the bottleneck when everyone knows what they own. Matt shows the leadership blueprint he built for one client: fewer direct reports, clear decision rights, role scorecards, a meeting rhythm, quarterly goals and one dashboard.

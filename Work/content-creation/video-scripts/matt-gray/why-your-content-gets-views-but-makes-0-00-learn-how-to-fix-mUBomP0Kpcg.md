@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Views do not equal cash. Matt Gray's team tracks each YouTube video through to applications and cash collected, then uses that to decide what to make next. His best earners are not his most viewed videos. They are simple, unpolished ones where he shares what fascinates him or shows his own systems.

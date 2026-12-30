@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Strategy, color grades and sound do not protect a brand. Five layers underneath do, and he says AI cannot copy them: your taste (aesthetic), your ideas, your voice, your proven structures and your vulnerability. He shows the tool or habit he uses for each one.

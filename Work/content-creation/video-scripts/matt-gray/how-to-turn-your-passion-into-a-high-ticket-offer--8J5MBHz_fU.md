@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A solo founder should not run many offers at once. Keep one cheap or free workshop for leads and one high ticket offer. If a buyer cannot afford it, shorten that offer instead of pitching others. Then test many messages for it.
@@ -129,7 +129,7 @@ Amy wants at least $50K a month by the end of 2026.
 - Matt's workshops are free. Test it, and look for good math behind getting about 100 people there.
 - Amy had 80 people in June. July had about 150 sign-ups and 70 attending, but most were not entrepreneurs. Matt: she had no clear offer, and the market is speaking there too.
 - People join his program every month after paying little or nothing. Many watch free content for one to six months, then get on a call.
-- He rarely does $3K or $5K offers. A buyer may spend nothing with someone, then decide they need that mentor and pay $50,000.
+- He buys this way himself. He rarely buys $3K or $5K things, but may spend nothing with someone, then decide he needs that mentor and pay about $50,000.
 - **Amy's takeaway:** she will cut the middle of the funnel, go from master class to offer, and shorten the term when needed. Breath work events stop and move into the retreat. She feels clearer.
 
 ### 30:21 how to install this in your business
@@ -143,5 +143,5 @@ Amy wants at least $50K a month by the end of 2026.
 - 18:08 Expensive health spots (?): captions are garbled, "hanging out at like a hacking". Possibly biohacking and a cold plunge.
 - 18:41 Neil Patel (?): the captions' spelling, not in the description.
 - 19:06 The $70 million sale (?): captions wrote "wanted say exited for $70 million". It is unclear who this is.
-- 28:07 The $50,000 purchase: the speaker may be Matt describing his own buying (?).
+- 27:55 The $50,000 purchase: read as Matt describing his own buying, since he says "my purchase history".
 - The description says YouTube brings four times more leads than all other platforms and calls cold ads a hamster wheel. The captions do not.

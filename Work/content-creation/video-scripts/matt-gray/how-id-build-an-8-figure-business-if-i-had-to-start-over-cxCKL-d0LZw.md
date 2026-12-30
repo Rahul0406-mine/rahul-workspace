@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Matt tells his story from Bitmaker to Herb to Founder OS. His conclusion: his personal brand is the best asset he has built, because a founder with an audience never starts from zero.

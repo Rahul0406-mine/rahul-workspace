@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Doing more does not create more. Matt gives five levels of doing less: delete before you optimize, protect your genius zone, find your one domino, make one decision that removes 100 future ones, and become the least important person in your business. The goal is a company that runs without you and a life you enjoy.

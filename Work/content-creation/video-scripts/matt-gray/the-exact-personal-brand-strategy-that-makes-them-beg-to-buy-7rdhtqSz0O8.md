@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A lasting personal brand comes from six psychological shifts, not from looks. Three are about who you become: values and conviction, becoming the niche, authenticity and vulnerability. Three are about how you make people feel: trust and credibility, aspiration and status, connection and resonance.

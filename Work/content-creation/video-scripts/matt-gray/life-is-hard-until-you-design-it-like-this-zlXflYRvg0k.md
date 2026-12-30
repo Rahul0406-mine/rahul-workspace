@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 You can hit every goal and still have played the wrong game. Be the architect of your life, not the operator: choose the right business, design an ordinary day you like, look after every part of life, define enough, review yourself weekly and stop waiting for someday.

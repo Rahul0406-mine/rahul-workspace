@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A profitable personal brand grows through five levels, and posting more is not the answer. Most people get stuck at level three, where everything depends on them. The way out is to become the CEO of a media company run on systems.

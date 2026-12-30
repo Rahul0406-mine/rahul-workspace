@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Content wins clients when it is built from what buyers say, measured by cash instead of views, and run as a media company that does not depend on the founder. The aim is an asset that compounds.

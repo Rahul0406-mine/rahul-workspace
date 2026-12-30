@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 A business that cannot run without its founder has a design problem, not an effort problem. Matt Gray's method is to stop being the engine and become the architect. Map the business on one page, find the weakest part, then eliminate, automate or delegate the work in it. Document each system with Loom or AI, give it one clear owner, keep everything in one place, review it weekly, and then turn the systems into AI systems. The measure of success is peace and freedom for the founder.

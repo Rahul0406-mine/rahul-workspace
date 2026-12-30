@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Running out of ideas is not a creativity problem. Sales calls, analytics and honest frustrations should feed your content, but they have nowhere to go. Collect ideas there, use performance and sales data to find winners, then turn each winner into many pieces and schedule them.

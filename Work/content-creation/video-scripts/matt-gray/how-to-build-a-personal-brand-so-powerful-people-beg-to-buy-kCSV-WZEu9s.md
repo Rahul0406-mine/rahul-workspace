@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Settle your brand positioning before making content, emails or funnels: your why, niche of one, core customer, voice and connected offers. Then pick channels you can stick with and treat every step from post to sales call as an offer.

@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 AI prompts make every post look the same. Stand out with what is hard to copy: your taste, your own stories and knowledge, proof of results, and content judged by the money it brings in. The aim is a "personal media company" that runs without using up your time.

@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 One defining decision separates founders who build empires from those who stay stuck. Five founders each made a choice that looked wrong at the time and put long-term alignment over short-term comfort.

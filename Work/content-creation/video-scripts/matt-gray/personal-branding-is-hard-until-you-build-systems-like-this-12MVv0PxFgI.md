@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Run a personal brand like a machine, not a performance. Five systems do it: own one word, mine your last five years, give your best work away, aim it at what buyers want, and remove yourself from the work.

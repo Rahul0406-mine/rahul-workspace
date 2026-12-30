@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Once a month, Matt runs a personal board meeting in one private document. It links his 10-year vision to this month's tasks, advisors, personal goals and a look back. Planning matters more than the plan. A weekly team meeting turns it into team goals.

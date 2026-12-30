@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 "Views don't equal cash." A founder should turn content into money through a simple machine: the right platforms, ideas the buyer cares about, calls to action that fit each piece, generous lead magnets, and only one or two paths to buy. Matt Gray maps this for Zach, a Sydney roofing founder, so that Zach's personal brand feeds both the construction company and a new education business.

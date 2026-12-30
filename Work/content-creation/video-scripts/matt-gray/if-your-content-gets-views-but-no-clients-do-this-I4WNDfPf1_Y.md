@@ -9,7 +9,7 @@
 
 ## FIXED (only Rahul changes this section)
 
-- "These are content creation, not GTM." (Rahul, Dec 30, 2026)
+- "these videos fall under content creation and not in GTM, so make sure you note that point" (Rahul, Dec 30, 2026)
 
 ## Main point
 Founders should post "like an architect", not like creators. Social media should lead to a lead magnet, then an email list, then one apply page, then a sales call. Gray calls this map the Content GPS.
