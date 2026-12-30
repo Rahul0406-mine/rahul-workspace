@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**13 of 80 done.** Category: content creation (not GTM).
+**14 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -30,7 +30,7 @@
 | 11 | PEHFGg1s-QA | [Once You Build Systems Like This, Scaling Becomes Too Easy](once-you-build-systems-like-this-scaling-becomes-too-easy-PEHFGg1s-QA.md) | done |
 | 12 | YO1NAuy5G9c | [If you’re ambitious but feel lost, please watch this](if-youre-ambitious-but-feel-lost-please-watch-this-YO1NAuy5G9c.md) | done |
 | 13 | e03FXSvKFbE | [Social Media Is Hard Until You Make Hires Like This](social-media-is-hard-until-you-make-hires-like-this-e03FXSvKFbE.md) | done |
-| 14 | cxCKL-d0LZw | How I’d Build an 8 Figure Business (If I Had to Start Over) | to do |
+| 14 | cxCKL-d0LZw | [How I’d Build an 8 Figure Business (If I Had to Start Over)](how-id-build-an-8-figure-business-if-i-had-to-start-over-cxCKL-d0LZw.md) | done |
 | 15 | nSCOuKz7F7g | This $6M Business Owner Asked Me How To Hit $10M With Content | to do |
 | 16 | oeOyZo71zwU | give me 14 minutes and I'll fix the reason your brand makes no money | to do |
 | 17 | ongt5tdwz38 | How To Get Everything You Know Into Everything You Publish | to do |
@@ -72,10 +72,10 @@
 | 53 | 9TLsmDBh6lU | how to manage your time like a CEO | to do |
 | 54 | 2zkjWl6WaGQ | I posted 3,000+ times on social media (here’s what actually works) | to do |
 | 55 | _5KFYDTDVNI | why the smartest creators focus on packaging first | to do |
-| 56 | lkvwy0QNf18 |  | to do |
-| 57 | RwMtod7yfqA |  | to do |
-| 58 | KNFKvvcbjR8 |  | to do |
-| 59 | Jp91F_Opl7E |  | to do |
+| 56 | lkvwy0QNf18 | once you understand this, you’ll get more done with less effort | to do |
+| 57 | RwMtod7yfqA | how to make millions from content without going viral | to do |
+| 58 | KNFKvvcbjR8 | 2026 viral Instagram blueprint (for growth + conversions) | to do |
+| 59 | Jp91F_Opl7E | become addicted to discipline in 14 minutes | to do |
 | 60 | yId2fdenjK4 |  | to do |
 | 61 | Zv7wsu6n7Pw |  | to do |
 | 62 | mQKYrljc5pg |  | to do |
