@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**25 of 80 done.** Category: content creation (not GTM).
+**26 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -43,7 +43,7 @@
 | 23 | wSCsr4gN9ug | [why grinding harder won't build you wealth](why-grinding-harder-wont-build-you-wealth-wSCsr4gN9ug.md) | done |
 | 24 | SNgjjhQElq0 | [your goals keep failing until you run this meeting](your-goals-keep-failing-until-you-run-this-meeting-SNgjjhQElq0.md) | done |
 | 25 | 5_EGJ1pcRkU | [I built a content machine that runs itself with Claude Code](i-built-a-content-machine-that-runs-itself-with-claude-code-5_EGJ1pcRkU.md) | done |
-| 26 | Hd7zlV0sDXU | How I gained 914,000 LinkedIn followers (and made $1.2M/month) | to do |
+| 26 | Hd7zlV0sDXU | [How I gained 914,000 LinkedIn followers (and made $1.2M/month)](how-i-gained-914-000-linkedin-followers-and-made-1-2m-month-Hd7zlV0sDXU.md) | done |
 | 27 | dY3c8YNe2Vg | how to manage your health like a CEO | to do |
 | 28 | b1Z2nl9vIik | how to build a brand AI can't copy | to do |
 | 29 | iPBVAKDa7FA | I built a complete operating system for a $4M business (copy this) | to do |
