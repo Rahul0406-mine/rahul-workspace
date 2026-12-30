@@ -10,8 +10,9 @@
 ## How to carry on
 
 1. On vicky, the full captions, the brief for subagents and the check scripts are in `~/Work/matt-gray-captions/` (outside git). The worktree is `~/Work/matt-gray-scripts`, branch `content/matt-gray-scripts-2026-12-30`.
-2. Take the next 2 videos marked "to do". Give each to one subagent with `BRIEF.md`.
-3. Check each file against its captions with `bin/check.py <id>` and by reading, then run `bin/save.sh <id> <id>`.
+2. Numbers 61 to 80, marked "cloud", are done by a separate cloud session on its own branch (Rahul, Dec 30, 2026). Leave them out here.
+3. Take the next 2 videos marked "to do". Give each to one subagent with `BRIEF.md`.
+4. Check each file against its captions with `bin/check.py <id>` and by reading, then run `bin/save.sh <id> <id>`.
 
 ## List
 
@@ -77,23 +78,23 @@
 | 58 | KNFKvvcbjR8 | 2026 viral Instagram blueprint (for growth + conversions) | to do |
 | 59 | Jp91F_Opl7E | become addicted to discipline in 14 minutes | to do |
 | 60 | yId2fdenjK4 | the AI system that replaced my to-do lists | to do |
-| 61 | Zv7wsu6n7Pw | how to become a storytelling genius (the addiction framework) | to do |
-| 62 | mQKYrljc5pg | how to package your expertise for premium pricing | to do |
-| 63 | L0hb2o3X7Dg | how to build a personal brand so magnetic they beg to buy | to do |
-| 64 | y5qOMlrpyis | how to build a brand that becomes impossible to ignore | to do |
-| 65 | uyeRi2Lc954 | The 5 levels of business in 12 minutes | to do |
-| 66 | QFJQ5yuj7f4 | once you clone yourself with AI, everything changes | to do |
-| 67 | Ehi4jDM0FqY | how to make millions on social media (in 5 simple steps) | to do |
-| 68 | BDkA0xnVht4 | I helped Sam Kolder turn his creative genius into a scalable business | to do |
-| 69 | tyOrpQelKUA | money habits I stole from 7 billionaires (that made me rich) | to do |
-| 70 | 9oRWxopIQ9o | if you don’t understand Elon Musk, you don’t understand business | to do |
-| 71 | Tk-qgosjoYM | copy this X posting strategy, it’ll get you 368,000 followers | to do |
-| 72 | CQVBR5oVc-A | business is hard until you design it like this | to do |
-| 73 | aJjZGCiJhzo | give me 15min and I'll teach you how to make $1M with content | to do |
-| 74 | 1EOUCW_Pdag | how to build a high-performing sales team in 2026 | to do |
-| 75 | nDr4al8hnec | AI CEO: how I design a business that runs itself | to do |
-| 76 | Q62D9NepSmE | how to make 2026 the best year: reset with a FULL SYSTEM for 2026 | to do |
-| 77 | XjS9UMMS0X0 | how to think like a top 1% CEO | to do |
-| 78 | jfk79DkNksw | how to REINVENT your identity for 2026 (the COMPLETE life audit) | to do |
-| 79 | 313KqLZzlM8 | the smartest way to make money on instagram in 2026 | to do |
-| 80 | IqSPqECzHCk | how I use AI to run my company (in just 7 steps) | to do |
+| 61 | Zv7wsu6n7Pw | how to become a storytelling genius (the addiction framework) | cloud |
+| 62 | mQKYrljc5pg | how to package your expertise for premium pricing | cloud |
+| 63 | L0hb2o3X7Dg | how to build a personal brand so magnetic they beg to buy | cloud |
+| 64 | y5qOMlrpyis | how to build a brand that becomes impossible to ignore | cloud |
+| 65 | uyeRi2Lc954 | The 5 levels of business in 12 minutes | cloud |
+| 66 | QFJQ5yuj7f4 | once you clone yourself with AI, everything changes | cloud |
+| 67 | Ehi4jDM0FqY | how to make millions on social media (in 5 simple steps) | cloud |
+| 68 | BDkA0xnVht4 | I helped Sam Kolder turn his creative genius into a scalable business | cloud |
+| 69 | tyOrpQelKUA | money habits I stole from 7 billionaires (that made me rich) | cloud |
+| 70 | 9oRWxopIQ9o | if you don’t understand Elon Musk, you don’t understand business | cloud |
+| 71 | Tk-qgosjoYM | copy this X posting strategy, it’ll get you 368,000 followers | cloud |
+| 72 | CQVBR5oVc-A | business is hard until you design it like this | cloud |
+| 73 | aJjZGCiJhzo | give me 15min and I'll teach you how to make $1M with content | cloud |
+| 74 | 1EOUCW_Pdag | how to build a high-performing sales team in 2026 | cloud |
+| 75 | nDr4al8hnec | AI CEO: how I design a business that runs itself | cloud |
+| 76 | Q62D9NepSmE | how to make 2026 the best year: reset with a FULL SYSTEM for 2026 | cloud |
+| 77 | XjS9UMMS0X0 | how to think like a top 1% CEO | cloud |
+| 78 | jfk79DkNksw | how to REINVENT your identity for 2026 (the COMPLETE life audit) | cloud |
+| 79 | 313KqLZzlM8 | the smartest way to make money on instagram in 2026 | cloud |
+| 80 | IqSPqECzHCk | how I use AI to run my company (in just 7 steps) | cloud |
