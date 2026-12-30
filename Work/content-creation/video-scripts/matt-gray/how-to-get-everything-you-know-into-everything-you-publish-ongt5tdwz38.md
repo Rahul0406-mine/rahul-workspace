@@ -26,7 +26,7 @@ A brand needs two layers. The foundation is the founder's own values, pushed to 
 - Matt: Mark's mastermind helps fitness coaches like Mark 7 years ago scale up. It still makes around 300k a month, but the brand has drifted from what Mark is about. The goal is a brand Mark enjoys and is proud of.
 
 ### 0:38 Identifying branding issues
-- Mark has 25 years in fitness, mostly coaching, guided by excellence and mastery. It began as a 10-person, in-person mastermind.
+- Mark has 25 years in fitness, mostly coaching, guided by excellence and mastery rather than a method. As online coaching took off, Mark kept to a 10-person, in-person mastermind built on service delivery and standards.
 - Mark moved online in the middle to late part of COVID and studied how others grew masterminds. That is where it "started to feel leaky".
 - The marketing became how to make 10k or 20k. Speaking to the coach on four to five k suppresses Mark's emotion and caps the energy. Mark would rather talk about being better in all areas of life.
 
@@ -43,7 +43,7 @@ A brand needs two layers. The foundation is the founder's own values, pushed to 
 4. Simplicity. Mark is stripping back modules so they are easier to consume.
 5. Community.
 
-- Mark: high-ticket sellers ask how to deliver more by delivering less. People said many calls are too much, but pulling back felt "icky".
+- Mark: high-ticket sellers ask how to deliver more by delivering less. Mark was struck by how many calls Matt's program offers. People said Mark's own program gives too much, but pulling back felt "icky".
 - A five-star hotel would not limit you to one conversation per stay. People on a journey of self-discovery need touchpoints, and meaningful ones, not calls for the sake of it.
 - **Look outside the industry.** The norm is a one-to-one call every 2 weeks. Mark asks what the board of the Mandarin Oriental or Four Seasons would design. A book Matt shared opened up this idea of "unreasonable hospitality".
 
@@ -54,7 +54,7 @@ A brand needs two layers. The foundation is the founder's own values, pushed to 
 ### 8:01 Refining service and care
 - Matt: copying other fitness businesses is 2x thinking. The 10x version borrows from places like the Mandarin Oriental and asks, "how crazy could I make this?"
 - **Exercise:** describe the 10x version of each value, using references or what it means to you.
-- Matt visits luxury hotels mainly to study how they work. For design, the reference is Apple: Jobs cared about the inside of computers, which no one would see.
+- Matt visits luxury hotels mainly to study how they work. For design, the reference is Apple: Jobs cared about the inside of computers, which no one would see. That obsession with quality made Apple different.
 
 **Service, from Mark:**
 - In five-star Dubai, where Mark lives, help and a fast answer are never far away.
@@ -66,7 +66,7 @@ A brand needs two layers. The foundation is the founder's own values, pushed to 
 
 **Care, from Mark:**
 - Ask how the client needs to feel after your answer. Mark's father taught this about letters: think how the reader feels on receiving it. Matt: "start with the end in mind."
-- If your brain says it needs a call, make the call, even when inconvenient.
+- If your brain says it needs a call, make the call, even when inconvenient. It is non-negotiable. Matt: "go the extra mile."
 - Exceed expectations. This needs people with it in their DNA, who ask if they did what was necessary.
 
 ### 12:49 Redefining community
@@ -84,7 +84,7 @@ A brand needs two layers. The foundation is the founder's own values, pushed to 
 2. **Amazing references:** for example, 10 Instagram carousels that set the bar. Screenshot them into a Google Doc, download it and upload it.
 3. **Your offers.** Do not target the minimum. If the threshold is 30K, aim at people who want to reach 100 to 200K, which is more aspirational.
 4. **Your target market.** Matt uses a dream client document with profit, revenue, industry, current reality and the story in their head. Examples: they want to buy their life back, not hustle harder; everything stalls if they stop for one week; they are tired of solving every problem. Content should feel like "this person is reading my mind".
-5. **Your brand personality.** Put the values from this session in a Google Doc, expand them and upload it.
+5. **Your brand personality.** Put the values from this session in a Google Doc, expand them and upload it, so everything Claude makes keeps them in mind.
 
 - Matt's free playbook has you grade seven steps from one to five, out of 35, to see which is leaking.
 
@@ -97,7 +97,7 @@ A brand needs two layers. The foundation is the founder's own values, pushed to 
 5. **Audience pain points.** About 15 is perfect, such as stuck in operations, long hours, overwhelm, and wanting 20 hours a week back. Ask your sales team what keeps coming up.
 6. **The audience's dream.**
    - Matt's founders want a community they love, work that feels like play, freedom to work anywhere, and great money from something real they would do till they die.
-   - Mark's clients want a coaching business built on results and service, with independence and time. They do not want to lose their love for coaching or leave the business.
+   - Mark's clients want a coaching business built on results and service, with independence and time. They do not want to lose their love for coaching or leave the business. Matt(?) adds: "Yet."
 7. **Your own brand words.** They create a "brand universe". People start using them, and they lead back to you.
    - Matt's: "building a personal media company" and the "content GPS".
    - Mark's: a personal brand authority system(?), coaching excellence, the life anchor method (values, vision, identity) and the identity ladder (scaling up that identity).
@@ -124,5 +124,6 @@ A brand needs two layers. The foundation is the founder's own values, pushed to 
 - 7:36 Ben Hardy: as captioned, not in the description.
 - 13:55 "fun": the captions say "funnel over funnels", just after Mark contrasts fun with the next funnel.
 - 18:41 "infographics": the captions say "biographics".
+- 20:18 "Yet.": the captions mark a change of speaker, so it seems to be Matt.
 - 20:51 "personal brand authority system": the speaker is unclear. It seems to be Mark listing Mark's own terms.
 - 23:56 "3 million words": as captioned. The two sources named cover only a small part of it.
