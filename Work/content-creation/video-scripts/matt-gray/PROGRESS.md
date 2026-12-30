@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**3 of 80 done.** Category: content creation (not GTM).
+**4 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -20,7 +20,7 @@
 | 1 | xA_j35JRYQU | [I Prepared Ali Abdaal’s Team for the New Rules of Social Media](i-prepared-ali-abdaals-team-for-the-new-rules-of-social-medi-xA_j35JRYQU.md) | done |
 | 2 | 7cQoFzeD5Fk | [The Next Wave of Personal Brands Is Already Here (with Ali Abdaal)](the-next-wave-of-personal-brands-is-already-here-with-ali-ab-7cQoFzeD5Fk.md) | done |
 | 3 | j_WEwjmzCIU | [If You Only Watch One Personal Brand Video Before 2027, Make it This](if-you-only-watch-one-personal-brand-video-before-2027-make-j_WEwjmzCIU.md) | done |
-| 4 | P9JsYVojM9U | The New Era of Personal Brands Has Just Begun | to do |
+| 4 | P9JsYVojM9U | [The New Era of Personal Brands Has Just Begun](the-new-era-of-personal-brands-has-just-begun-P9JsYVojM9U.md) | done |
 | 5 | a1sXrYYxIfY | Watch This and You'll Never Chase Clients Again | to do |
 | 6 | GiX2mtzpFyc | The Most Valuable Systems Building Training You'll Ever Watch | to do |
 | 7 | hA76diFbriw | The Art of Doing Less | to do |
@@ -35,9 +35,9 @@
 | 16 | oeOyZo71zwU | give me 14 minutes and I'll fix the reason your brand makes no money | to do |
 | 17 | ongt5tdwz38 | How To Get Everything You Know Into Everything You Publish | to do |
 | 18 | -8J5MBHz_fU | How To Turn Your Passion Into a High Ticket Offer | to do |
-| 19 | 12MVv0PxFgI |  | to do |
-| 20 | OarEwyrcc68 |  | to do |
-| 21 | RMdcJt9gM7A |  | to do |
+| 19 | 12MVv0PxFgI | Personal Branding Is Hard Until You Build Systems Like This | to do |
+| 20 | OarEwyrcc68 | The 7 Laws of a Personal Brand Everyone Loves | to do |
+| 21 | RMdcJt9gM7A | If I Wanted to Build a Personal Brand, I'd Do This | to do |
 | 22 | lRe3iKyAXQA |  | to do |
 | 23 | wSCsr4gN9ug |  | to do |
 | 24 | SNgjjhQElq0 |  | to do |
