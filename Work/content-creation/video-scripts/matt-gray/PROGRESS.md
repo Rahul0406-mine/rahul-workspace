@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**44 of 80 done.** Category: content creation (not GTM).
+**45 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -62,7 +62,7 @@
 | 42 | g_5tVc9koJI | [how to turn views into clients so fast it feels illegal](how-to-turn-views-into-clients-so-fast-it-feels-illegal-g_5tVc9koJI.md) | done |
 | 43 | 7c_vMHVq6io | [the psychology of selling anything](the-psychology-of-selling-anything-7c_vMHVq6io.md) | done |
 | 44 | q7PGsuqjQdE | [5 Levels Of Discipline (Most People Stop at Level 1)](5-levels-of-discipline-most-people-stop-at-level-1-q7PGsuqjQdE.md) | done |
-| 45 | 7KnIaB5GTDA | If I Wanted to Build a Personal Brand In 2026, I’d Do This | to do |
+| 45 | 7KnIaB5GTDA | [If I Wanted to Build a Personal Brand In 2026, I’d Do This](if-i-wanted-to-build-a-personal-brand-in-2026-id-do-this-7KnIaB5GTDA.md) | done |
 | 46 | s97eNGNLLmQ | 90% of you are not ready to compete with AI | to do |
 | 47 | ohqjbfLj-6o | the genius decision most founders are too scared to make | to do |
 | 48 | Pv-Bi6etxr0 | the secret to scaling a business without losing yourself | to do |
