@@ -16,7 +16,7 @@
 - 54 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
 - 33 long Daniel Priestley videos, everything on his videos page on Dec 30, 2026. His Shorts are not included.
 - Source is YouTube's own captions. No audio was transcribed. All 87 had captions that run from start to end.
-- The full captions are not in this repo, because it is public. They are in the project's private files under `content/yt-scripts-2026-12-30/captions/`.
+- The full captions are not in this repo, because it is public. They are in the project's private files under `content/yt-scripts-2026-12-30/captions/`. For Kallaway numbers 30 to 54 they are in the Notion database "Video scripts library".
 - A "(?)" marks a word or number the captions may have wrong. The last column counts the entries in each file's "Doubtful words" section, which holds misheard words and also numbers that disagree inside the video. Check those against the video before quoting them.
 
 ## Kallaway
