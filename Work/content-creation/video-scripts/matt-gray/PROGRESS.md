@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**55 of 80 done.** Category: content creation (not GTM).
+**56 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -73,7 +73,7 @@
 | 53 | 9TLsmDBh6lU | [how to manage your time like a CEO](how-to-manage-your-time-like-a-ceo-9TLsmDBh6lU.md) | done |
 | 54 | 2zkjWl6WaGQ | [I posted 3,000+ times on social media (here’s what actually works)](i-posted-3-000-times-on-social-media-heres-what-actually-wor-2zkjWl6WaGQ.md) | done |
 | 55 | _5KFYDTDVNI | [why the smartest creators focus on packaging first](why-the-smartest-creators-focus-on-packaging-first-_5KFYDTDVNI.md) | done |
-| 56 | lkvwy0QNf18 | once you understand this, you’ll get more done with less effort | to do |
+| 56 | lkvwy0QNf18 | [once you understand this, you’ll get more done with less effort](once-you-understand-this-youll-get-more-done-with-less-effor-lkvwy0QNf18.md) | done |
 | 57 | RwMtod7yfqA | how to make millions from content without going viral | to do |
 | 58 | KNFKvvcbjR8 | 2026 viral Instagram blueprint (for growth + conversions) | to do |
 | 59 | Jp91F_Opl7E | become addicted to discipline in 14 minutes | to do |
