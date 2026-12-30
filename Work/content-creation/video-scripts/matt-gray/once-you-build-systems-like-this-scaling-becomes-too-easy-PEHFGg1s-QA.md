@@ -25,7 +25,7 @@ More sales and staff do not guarantee profit. Know what it costs to win and serv
 - Profit depends on the cost to win and to deliver. Also know when you get paid.
 
 ### 0:35 Part 1: Win the client
-- A system is "a repeatable way to get a result". The result must be worth its cost.
+- A system is "a repeatable way to get a result". The result must be worth its cost. Ask if paid work helps the right people decide to buy.
 - Every Friday Daniel, his sales lead, posts a short Slack note on which content helped people buy. Sales hears struggles, useful content and buying reasons, and the content team uses them.
 - Hot buttons from calls become YouTube titles and email subjects, so people arrive pre-sold.
 - Study the founders you serve (his do eight to 10 figures). The best copy uses customers' own language.
@@ -40,10 +40,10 @@ More sales and staff do not guarantee profit. Know what it costs to win and serv
 - Do not tie every sale to one video. Clients may watch for 6 months or a year across X, LinkedIn and Instagram before a last YouTube video. Last touch attribution misses that journey.
 - Ask which main piece of content convinced them. Use business numbers to judge whether work pays off overall.
 - Give the content planner access to sales conversations. Each piece should answer a named client concern.
-- If content is stuck, grade its parts, fix the lowest first, schedule the work (his workbook uses a 30-day plan) and name an owner.
+- If content is stuck, grade its parts (his workbook has six), fix the lowest first, schedule the work (his workbook uses a 30-day plan) and name an owner. Start with one gap, not a full rebuild.
 
 ### 5:04 Part 2: Deliver the work
-- Sales can outrun delivery. If the promise, owner and standard live in your head, everything returns to you.
+- Sales can outrun delivery. If the promise, owner and standard live in your head, everything returns to you and each sale adds to your load.
 - **Before handing over a task, in order:** delete, simplify, automate, delegate. Do not pay for work that need not happen.
 - **For what remains:**
   1. Write the steps and record yourself in Loom.
@@ -51,28 +51,28 @@ More sales and staff do not guarantee profit. Know what it costs to win and serv
   3. Add a finished example as the bar. "In business, you get what you tolerate."
   4. Make one person responsible for finishing.
   5. Define what they can decide, and who is responsible, accountable, consulted and informed.
-  6. Agree when to ask for help, such as requests outside the agreement.
+  6. Agree when to ask for help, such as requests outside the agreement. Ordinary work continues without your approval.
 - Work returning over unclear instructions means a poor handoff. Work awaiting approval probably means poor delegation of the decision.
-- He watches closely and gives feedback for about a month, then gradually steps back. Check that later jobs need fewer corrections.
-- If the same team finishes earlier, it can take more off your plate, serve more clients or improve the product.
+- He watches closely, answers questions and gives feedback for about a month, then gradually steps back. The goal is a team that runs it better than he can. Check that later jobs need fewer corrections.
+- If the same team finishes earlier, it can take more off your plate, serve more clients or improve the product. You get room for work only you should do.
 - He keeps filming, new offers, helping founders grow from seven figures up to exit, and guarding the brand. Delegating the rest frees him to think, create, hire and grow.
 - Many businesses are "duct taped together" without systems or owners. Founders decide everything early on, but must pass authority to system owners as they scale.
 - Good delivery is consistent and avoids mistakes that add cost.
 
 ### 9:37 Part 3: Get paid
-- Herb had almost a million dollars in the bank and a million owed by clients. Focused on hiring, growth and brand, he lost sight of collection.
+- Herb had almost a million dollars in the bank and a million owed by clients. Focused on hiring, growth, brand and creative, he lost sight of collection.
 - The fix: new terms, more up front, better finance systems, and on-time monthly delivery so clients would not push back billing.
 - Profit is not cash. If you bill after delivery, delays hold up payment while staff and suppliers still need paying.
 - **Cash conversion cycle:** how fast you collect what you are owed. Faster collection may not raise a job's profit, but frees cash for growth and product.
-- Have sales collect more up front. Prefer 1, 2 or 3 months over 12.
+- Have sales collect more up front. Prefer 1, 2 or 3 months over 12, and avoid needless long plans. Clients who know what they are buying should be able to pay more up front.
 - Assign who invoices and chases. Set escalation steps for a missed payment or 2 weeks of silence.
 - Find what is holding up one overdue payment. Audit the process about every 3 months.
 - Compare client groups. If, say, 6-month plans default at 12% and 3-month plans never do, cap plans at three months.
-- Write this into client agreements. Do not tie payment to client approval or let revisions delay it. Use one to three payments over the first one to three months, and deliver well.
-- Payment dates that fall after you need the cash cause headaches. Contracted revenue looked amazing, but receivables grew faster than cash.
+- Write this into client agreements. Do not tie payment to client approval, since a slow client then delays your cash, or let revisions delay it. Use one to three payments over the first one to three months, and deliver well.
+- Payment dates that fall after you need the cash cause headaches. Contracted revenue looked amazing, but receivables grew faster than cash. The sales number alone hid the problem.
 
 ### 13:23 Building a weekly CEO scorecard
-- Since about age 24, his CFO has texted him every Friday: cash in bank, accounts receivable, profit margins and other core metrics.
+- Since about age 24, his CFO has texted him every Friday: cash in bank, accounts receivable, profit margins and other core metrics. A finance manager can send it too.
 - At 21 and 22, monthly finance checks and quarterly goals were too slow a feedback loop.
 - A CEO must know the numbers, manage people and build a high-performance culture.
 - Each week, look for delays, needed changes and whether last week's fix worked.

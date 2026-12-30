@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**25 of 80 done.** Category: content creation (not GTM).
+**60 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -43,41 +43,41 @@
 | 23 | wSCsr4gN9ug | [why grinding harder won't build you wealth](why-grinding-harder-wont-build-you-wealth-wSCsr4gN9ug.md) | done |
 | 24 | SNgjjhQElq0 | [your goals keep failing until you run this meeting](your-goals-keep-failing-until-you-run-this-meeting-SNgjjhQElq0.md) | done |
 | 25 | 5_EGJ1pcRkU | [I built a content machine that runs itself with Claude Code](i-built-a-content-machine-that-runs-itself-with-claude-code-5_EGJ1pcRkU.md) | done |
-| 26 | Hd7zlV0sDXU | How I gained 914,000 LinkedIn followers (and made $1.2M/month) | to do |
-| 27 | dY3c8YNe2Vg | how to manage your health like a CEO | to do |
-| 28 | b1Z2nl9vIik | how to build a brand AI can't copy | to do |
-| 29 | iPBVAKDa7FA | I built a complete operating system for a $4M business (copy this) | to do |
-| 30 | kCSV-WZEu9s | how to build a personal brand so powerful people beg to buy | to do |
-| 31 | WA3xMnN8kA0 | I built a social media machine for a $7M roofing founder | to do |
-| 32 | XWOsLExQeVM | how to become so magnetic your clients chase you | to do |
-| 33 | 3Bfx4osqbfE | I built a complete “business operating system” using claude code | to do |
-| 34 | I4WNDfPf1_Y | if your content gets views but no clients, do this | to do |
-| 35 | NMQ8CkBXrSA | if you think like an artist, you will become impossible to ignore | to do |
-| 36 | rkGLJybQDq4 | how I became consistently profitable (the founder OS code) | to do |
-| 37 | mUBomP0Kpcg | why your content gets views but makes $0.00 (learn how to fix it) | to do |
-| 38 | oOQQP5Yi6Yg | how to plan a whole month of content (in 7 steps) | to do |
-| 39 | se4rp_VAUMk | how I’m automating 97% of my business with AI | to do |
-| 40 | 6AAjWeffBdI | if you think I have it “figured out”, watch this | to do |
-| 41 | 5BDL8VHp2W0 | how to build a marketing team in 2026 (personal media company playbook) | to do |
-| 42 | g_5tVc9koJI | how to turn views into clients so fast it feels illegal | to do |
-| 43 | 7c_vMHVq6io | the psychology of selling anything | to do |
-| 44 | q7PGsuqjQdE | 5 Levels Of Discipline (Most People Stop at Level 1) | to do |
-| 45 | 7KnIaB5GTDA | If I Wanted to Build a Personal Brand In 2026, I’d Do This | to do |
-| 46 | s97eNGNLLmQ | 90% of you are not ready to compete with AI | to do |
-| 47 | ohqjbfLj-6o | the genius decision most founders are too scared to make | to do |
-| 48 | Pv-Bi6etxr0 | the secret to scaling a business without losing yourself | to do |
-| 49 | GxR4JS5nE0U | how i'd start and scale a profitable business in 2026 | to do |
-| 50 | kb8ev3x6Kf0 | how to grow your business with a personal brand | to do |
-| 51 | 7rdhtqSz0O8 | the exact personal brand strategy that makes them beg to buy | to do |
-| 52 | 5Gbkd7xp6Mg | what makes you irreplaceable when AI kills most businesses? | to do |
-| 53 | 9TLsmDBh6lU | how to manage your time like a CEO | to do |
-| 54 | 2zkjWl6WaGQ | I posted 3,000+ times on social media (here’s what actually works) | to do |
-| 55 | _5KFYDTDVNI | why the smartest creators focus on packaging first | to do |
-| 56 | lkvwy0QNf18 | once you understand this, you’ll get more done with less effort | to do |
-| 57 | RwMtod7yfqA | how to make millions from content without going viral | to do |
-| 58 | KNFKvvcbjR8 | 2026 viral Instagram blueprint (for growth + conversions) | to do |
-| 59 | Jp91F_Opl7E | become addicted to discipline in 14 minutes | to do |
-| 60 | yId2fdenjK4 | the AI system that replaced my to-do lists | to do |
+| 26 | Hd7zlV0sDXU | [How I gained 914,000 LinkedIn followers (and made $1.2M/month)](how-i-gained-914-000-linkedin-followers-and-made-1-2m-month-Hd7zlV0sDXU.md) | done |
+| 27 | dY3c8YNe2Vg | [how to manage your health like a CEO](how-to-manage-your-health-like-a-ceo-dY3c8YNe2Vg.md) | done |
+| 28 | b1Z2nl9vIik | [how to build a brand AI can't copy](how-to-build-a-brand-ai-cant-copy-b1Z2nl9vIik.md) | done |
+| 29 | iPBVAKDa7FA | [I built a complete operating system for a $4M business (copy this)](i-built-a-complete-operating-system-for-a-4m-business-copy-t-iPBVAKDa7FA.md) | done |
+| 30 | kCSV-WZEu9s | [how to build a personal brand so powerful people beg to buy](how-to-build-a-personal-brand-so-powerful-people-beg-to-buy-kCSV-WZEu9s.md) | done |
+| 31 | WA3xMnN8kA0 | [I built a social media machine for a $7M roofing founder](i-built-a-social-media-machine-for-a-7m-roofing-founder-WA3xMnN8kA0.md) | done |
+| 32 | XWOsLExQeVM | [how to become so magnetic your clients chase you](how-to-become-so-magnetic-your-clients-chase-you-XWOsLExQeVM.md) | done |
+| 33 | 3Bfx4osqbfE | [I built a complete “business operating system” using claude code](i-built-a-complete-business-operating-system-using-claude-co-3Bfx4osqbfE.md) | done |
+| 34 | I4WNDfPf1_Y | [if your content gets views but no clients, do this](if-your-content-gets-views-but-no-clients-do-this-I4WNDfPf1_Y.md) | done |
+| 35 | NMQ8CkBXrSA | [if you think like an artist, you will become impossible to ignore](if-you-think-like-an-artist-you-will-become-impossible-to-ig-NMQ8CkBXrSA.md) | done |
+| 36 | rkGLJybQDq4 | [how I became consistently profitable (the founder OS code)](how-i-became-consistently-profitable-the-founder-os-code-rkGLJybQDq4.md) | done |
+| 37 | mUBomP0Kpcg | [why your content gets views but makes $0.00 (learn how to fix it)](why-your-content-gets-views-but-makes-0-00-learn-how-to-fix-mUBomP0Kpcg.md) | done |
+| 38 | oOQQP5Yi6Yg | [how to plan a whole month of content (in 7 steps)](how-to-plan-a-whole-month-of-content-in-7-steps-oOQQP5Yi6Yg.md) | done |
+| 39 | se4rp_VAUMk | [how I’m automating 97% of my business with AI](how-im-automating-97-of-my-business-with-ai-se4rp_VAUMk.md) | done |
+| 40 | 6AAjWeffBdI | [if you think I have it “figured out”, watch this](if-you-think-i-have-it-figured-out-watch-this-6AAjWeffBdI.md) | done |
+| 41 | 5BDL8VHp2W0 | [how to build a marketing team in 2026 (personal media company playbook)](how-to-build-a-marketing-team-in-2026-personal-media-company-5BDL8VHp2W0.md) | done |
+| 42 | g_5tVc9koJI | [how to turn views into clients so fast it feels illegal](how-to-turn-views-into-clients-so-fast-it-feels-illegal-g_5tVc9koJI.md) | done |
+| 43 | 7c_vMHVq6io | [the psychology of selling anything](the-psychology-of-selling-anything-7c_vMHVq6io.md) | done |
+| 44 | q7PGsuqjQdE | [5 Levels Of Discipline (Most People Stop at Level 1)](5-levels-of-discipline-most-people-stop-at-level-1-q7PGsuqjQdE.md) | done |
+| 45 | 7KnIaB5GTDA | [If I Wanted to Build a Personal Brand In 2026, I’d Do This](if-i-wanted-to-build-a-personal-brand-in-2026-id-do-this-7KnIaB5GTDA.md) | done |
+| 46 | s97eNGNLLmQ | [90% of you are not ready to compete with AI](90-of-you-are-not-ready-to-compete-with-ai-s97eNGNLLmQ.md) | done |
+| 47 | ohqjbfLj-6o | [the genius decision most founders are too scared to make](the-genius-decision-most-founders-are-too-scared-to-make-ohqjbfLj-6o.md) | done |
+| 48 | Pv-Bi6etxr0 | [the secret to scaling a business without losing yourself](the-secret-to-scaling-a-business-without-losing-yourself-Pv-Bi6etxr0.md) | done |
+| 49 | GxR4JS5nE0U | [how i'd start and scale a profitable business in 2026](how-id-start-and-scale-a-profitable-business-in-2026-GxR4JS5nE0U.md) | done |
+| 50 | kb8ev3x6Kf0 | [how to grow your business with a personal brand](how-to-grow-your-business-with-a-personal-brand-kb8ev3x6Kf0.md) | done |
+| 51 | 7rdhtqSz0O8 | [the exact personal brand strategy that makes them beg to buy](the-exact-personal-brand-strategy-that-makes-them-beg-to-buy-7rdhtqSz0O8.md) | done |
+| 52 | 5Gbkd7xp6Mg | [what makes you irreplaceable when AI kills most businesses?](what-makes-you-irreplaceable-when-ai-kills-most-businesses-5Gbkd7xp6Mg.md) | done |
+| 53 | 9TLsmDBh6lU | [how to manage your time like a CEO](how-to-manage-your-time-like-a-ceo-9TLsmDBh6lU.md) | done |
+| 54 | 2zkjWl6WaGQ | [I posted 3,000+ times on social media (here’s what actually works)](i-posted-3-000-times-on-social-media-heres-what-actually-wor-2zkjWl6WaGQ.md) | done |
+| 55 | _5KFYDTDVNI | [why the smartest creators focus on packaging first](why-the-smartest-creators-focus-on-packaging-first-_5KFYDTDVNI.md) | done |
+| 56 | lkvwy0QNf18 | [once you understand this, you’ll get more done with less effort](once-you-understand-this-youll-get-more-done-with-less-effor-lkvwy0QNf18.md) | done |
+| 57 | RwMtod7yfqA | [how to make millions from content without going viral](how-to-make-millions-from-content-without-going-viral-RwMtod7yfqA.md) | done |
+| 58 | KNFKvvcbjR8 | [2026 viral Instagram blueprint (for growth + conversions)](2026-viral-instagram-blueprint-for-growth-conversions-KNFKvvcbjR8.md) | done |
+| 59 | Jp91F_Opl7E | [become addicted to discipline in 14 minutes](become-addicted-to-discipline-in-14-minutes-Jp91F_Opl7E.md) | done |
+| 60 | yId2fdenjK4 | [the AI system that replaced my to-do lists](the-ai-system-that-replaced-my-to-do-lists-yId2fdenjK4.md) | done |
 | 61 | Zv7wsu6n7Pw | how to become a storytelling genius (the addiction framework) | cloud |
 | 62 | mQKYrljc5pg | how to package your expertise for premium pricing | cloud |
 | 63 | L0hb2o3X7Dg | how to build a personal brand so magnetic they beg to buy | cloud |
