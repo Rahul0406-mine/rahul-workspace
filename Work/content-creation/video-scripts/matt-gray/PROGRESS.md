@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**7 of 80 done.** Category: content creation (not GTM).
+**8 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -25,7 +25,7 @@
 | 6 | GiX2mtzpFyc | [The Most Valuable Systems Building Training You'll Ever Watch](the-most-valuable-systems-building-training-youll-ever-watch-GiX2mtzpFyc.md) | done |
 | 7 | hA76diFbriw | [The Art of Doing Less](the-art-of-doing-less-hA76diFbriw.md) | done |
 | 8 | o0I9xD4xndE | The Most Valuable Personal Brand Training You'll Ever Watch | to do |
-| 9 | 410-REGNYOk | My Honest Advice to Anyone Who Wants to Be an Entrepreneur | to do |
+| 9 | 410-REGNYOk | [My Honest Advice to Anyone Who Wants to Be an Entrepreneur](my-honest-advice-to-anyone-who-wants-to-be-an-entrepreneur-410-REGNYOk.md) | done |
 | 10 | zlXflYRvg0k | Life Is Hard Until You Design It Like This | to do |
 | 11 | PEHFGg1s-QA | Once You Build Systems Like This, Scaling Becomes Too Easy | to do |
 | 12 | YO1NAuy5G9c | If you’re ambitious but feel lost, please watch this | to do |
@@ -47,17 +47,17 @@
 | 28 | b1Z2nl9vIik | how to build a brand AI can't copy | to do |
 | 29 | iPBVAKDa7FA | I built a complete operating system for a $4M business (copy this) | to do |
 | 30 | kCSV-WZEu9s | how to build a personal brand so powerful people beg to buy | to do |
-| 31 | WA3xMnN8kA0 |  | to do |
-| 32 | XWOsLExQeVM |  | to do |
-| 33 | 3Bfx4osqbfE |  | to do |
-| 34 | I4WNDfPf1_Y |  | to do |
-| 35 | NMQ8CkBXrSA |  | to do |
-| 36 | rkGLJybQDq4 |  | to do |
-| 37 | mUBomP0Kpcg |  | to do |
-| 38 | oOQQP5Yi6Yg |  | to do |
-| 39 | se4rp_VAUMk |  | to do |
-| 40 | 6AAjWeffBdI |  | to do |
-| 41 | 5BDL8VHp2W0 |  | to do |
+| 31 | WA3xMnN8kA0 | I built a social media machine for a $7M roofing founder | to do |
+| 32 | XWOsLExQeVM | how to become so magnetic your clients chase you | to do |
+| 33 | 3Bfx4osqbfE | I built a complete “business operating system” using claude code | to do |
+| 34 | I4WNDfPf1_Y | if your content gets views but no clients, do this | to do |
+| 35 | NMQ8CkBXrSA | if you think like an artist, you will become impossible to ignore | to do |
+| 36 | rkGLJybQDq4 | how I became consistently profitable (the founder OS code) | to do |
+| 37 | mUBomP0Kpcg | why your content gets views but makes $0.00 (learn how to fix it) | to do |
+| 38 | oOQQP5Yi6Yg | how to plan a whole month of content (in 7 steps) | to do |
+| 39 | se4rp_VAUMk | how I’m automating 97% of my business with AI | to do |
+| 40 | 6AAjWeffBdI | if you think I have it “figured out”, watch this | to do |
+| 41 | 5BDL8VHp2W0 | how to build a marketing team in 2026 (personal media company playbook) | to do |
 | 42 | g_5tVc9koJI |  | to do |
 | 43 | 7c_vMHVq6io |  | to do |
 | 44 | q7PGsuqjQdE |  | to do |
