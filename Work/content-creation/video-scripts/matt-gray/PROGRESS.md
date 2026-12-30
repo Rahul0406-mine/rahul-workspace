@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**1 of 80 done.** Category: content creation (not GTM).
+**2 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -17,7 +17,7 @@
 
 | # | Video id | Title | State |
 |---|---|---|---|
-| 1 | xA_j35JRYQU | I Prepared Ali Abdaal’s Team for the New Rules of Social Media | to do |
+| 1 | xA_j35JRYQU | [I Prepared Ali Abdaal’s Team for the New Rules of Social Media](i-prepared-ali-abdaals-team-for-the-new-rules-of-social-medi-xA_j35JRYQU.md) | done |
 | 2 | 7cQoFzeD5Fk | [The Next Wave of Personal Brands Is Already Here (with Ali Abdaal)](the-next-wave-of-personal-brands-is-already-here-with-ali-ab-7cQoFzeD5Fk.md) | done |
 | 3 | j_WEwjmzCIU | If You Only Watch One Personal Brand Video Before 2027, Make it This | to do |
 | 4 | P9JsYVojM9U | The New Era of Personal Brands Has Just Begun | to do |
@@ -28,12 +28,12 @@
 | 9 | 410-REGNYOk | My Honest Advice to Anyone Who Wants to Be an Entrepreneur | to do |
 | 10 | zlXflYRvg0k | Life Is Hard Until You Design It Like This | to do |
 | 11 | PEHFGg1s-QA | Once You Build Systems Like This, Scaling Becomes Too Easy | to do |
-| 12 | YO1NAuy5G9c |  | to do |
-| 13 | e03FXSvKFbE |  | to do |
-| 14 | cxCKL-d0LZw |  | to do |
-| 15 | nSCOuKz7F7g |  | to do |
-| 16 | oeOyZo71zwU |  | to do |
-| 17 | ongt5tdwz38 |  | to do |
+| 12 | YO1NAuy5G9c | If you’re ambitious but feel lost, please watch this | to do |
+| 13 | e03FXSvKFbE | Social Media Is Hard Until You Make Hires Like This | to do |
+| 14 | cxCKL-d0LZw | How I’d Build an 8 Figure Business (If I Had to Start Over) | to do |
+| 15 | nSCOuKz7F7g | This $6M Business Owner Asked Me How To Hit $10M With Content | to do |
+| 16 | oeOyZo71zwU | give me 14 minutes and I'll fix the reason your brand makes no money | to do |
+| 17 | ongt5tdwz38 | How To Get Everything You Know Into Everything You Publish | to do |
 | 18 | -8J5MBHz_fU |  | to do |
 | 19 | 12MVv0PxFgI |  | to do |
 | 20 | OarEwyrcc68 |  | to do |
