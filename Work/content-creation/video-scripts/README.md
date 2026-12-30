@@ -2,7 +2,7 @@
 
 **Category: content creation (not GTM).** Do not add these to the GTM idea bank or any GTM run.
 
-74 of 87 videos condensed.
+77 of 87 videos condensed.
 
 ## FIXED (only Rahul changes this section)
 
@@ -13,9 +13,9 @@
 ## What is here
 
 - One file per video: main point, hook and structure, the condensed script by chapter, and words the captions may have wrong.
-- 41 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
+- 44 different Kallaway videos. Numbers 1 to 29 come from his playlists. Numbers 30 on are the long videos posted after June 10, 2026, newest first, as listed on Dec 30, 2026. They are in no playlist, and his Shorts are not included. His five playlists hold 35 entries, because 5 videos sit in more than one. Each is condensed once, with all its playlists listed.
 - 33 long Daniel Priestley videos, everything on his videos page on Dec 30, 2026. His Shorts are not included.
-- Source is YouTube's own captions. No audio was transcribed. All 74 had captions that run from start to end.
+- Source is YouTube's own captions. No audio was transcribed. All 77 had captions that run from start to end.
 - The full captions are not in this repo, because it is public. They are in the project's private files under `content/yt-scripts-2026-12-30/captions/`.
 - A "(?)" marks a word or number the captions may have wrong. The last column counts the entries in each file's "Doubtful words" section, which holds misheard words and also numbers that disagree inside the video. Check those against the video before quoting them.
 
@@ -64,6 +64,9 @@
 | 39 | [7 Claude Skills So Powerful They Feel Illegal (It'll Blow Up Your Social Media)](kallaway/7-claude-skills-so-powerful-they-feel-illegal-itll-blow-up-y-gEdt3AGLWjI.md) | [watch](https://www.youtube.com/watch?v=gEdt3AGLWjI) | 24:17 | 2026-10-08 | none | content creation (not GTM) | 4 |
 | 40 | [The ‘Invisible’ Hook That Makes Your Videos Impossible to Skip (Subliminal Influence)](kallaway/the-invisible-hook-that-makes-your-videos-impossible-to-skip-vmsDhY9ITlI.md) | [watch](https://www.youtube.com/watch?v=vmsDhY9ITlI) | 22:04 | 2026-09-30 | none | content creation (not GTM) | 5 |
 | 41 | [If I only had 90 days to build a personal brand, I’d do this](kallaway/if-i-only-had-90-days-to-build-a-personal-brand-id-do-this-S-7VkwSU0gs.md) | [watch](https://www.youtube.com/watch?v=S-7VkwSU0gs) | 27:12 | 2026-09-23 | none | content creation (not GTM) | 7 |
+| 42 | [I Reversed Engineered Social Media Algorithms](kallaway/i-reversed-engineered-social-media-algorithms-94ezZMYPzls.md) | [watch](https://www.youtube.com/watch?v=94ezZMYPzls) | 19:38 | 2026-09-16 | none | content creation (not GTM) | 9 |
+| 43 | [How to Become A Master Storyteller (It'll Blow Up Your Business)](kallaway/how-to-become-a-master-storyteller-itll-blow-up-your-busines-W--tE9w_N_A.md) | [watch](https://www.youtube.com/watch?v=W--tE9w_N_A) | 20:36 | 2026-09-09 | none | content creation (not GTM) | 1 |
+| 44 | [The BEST & WORST Advice for Growing on Social Media](kallaway/the-best-worst-advice-for-growing-on-social-media-SJ0OtNuUzls.md) | [watch](https://www.youtube.com/watch?v=SJ0OtNuUzls) | 25:34 | 2026-09-03 | none | content creation (not GTM) | 3 |
 
 ## Daniel Priestley
 
