@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**21 of 80 done.** Category: content creation (not GTM).
+**22 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -38,7 +38,7 @@
 | 19 | 12MVv0PxFgI | [Personal Branding Is Hard Until You Build Systems Like This](personal-branding-is-hard-until-you-build-systems-like-this-12MVv0PxFgI.md) | done |
 | 20 | OarEwyrcc68 | [The 7 Laws of a Personal Brand Everyone Loves](the-7-laws-of-a-personal-brand-everyone-loves-OarEwyrcc68.md) | done |
 | 21 | RMdcJt9gM7A | [If I Wanted to Build a Personal Brand, I'd Do This](if-i-wanted-to-build-a-personal-brand-id-do-this-RMdcJt9gM7A.md) | done |
-| 22 | lRe3iKyAXQA | If You Only Watch One Personal Brand Video, Make It This | to do |
+| 22 | lRe3iKyAXQA | [If You Only Watch One Personal Brand Video, Make It This](if-you-only-watch-one-personal-brand-video-make-it-this-lRe3iKyAXQA.md) | done |
 | 23 | wSCsr4gN9ug | why grinding harder won't build you wealth | to do |
 | 24 | SNgjjhQElq0 | your goals keep failing until you run this meeting | to do |
 | 25 | 5_EGJ1pcRkU | I built a content machine that runs itself with Claude Code | to do |
@@ -96,4 +96,4 @@
 | 77 | XjS9UMMS0X0 | how to think like a top 1% CEO | to do |
 | 78 | jfk79DkNksw | how to REINVENT your identity for 2026 (the COMPLETE life audit) | to do |
 | 79 | 313KqLZzlM8 | the smartest way to make money on instagram in 2026 | to do |
-| 80 | IqSPqECzHCk |  | to do |
+| 80 | IqSPqECzHCk | how I use AI to run my company (in just 7 steps) | to do |
