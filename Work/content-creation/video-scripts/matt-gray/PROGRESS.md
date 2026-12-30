@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**45 of 80 done.** Category: content creation (not GTM).
+**46 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -64,7 +64,7 @@
 | 44 | q7PGsuqjQdE | [5 Levels Of Discipline (Most People Stop at Level 1)](5-levels-of-discipline-most-people-stop-at-level-1-q7PGsuqjQdE.md) | done |
 | 45 | 7KnIaB5GTDA | [If I Wanted to Build a Personal Brand In 2026, I’d Do This](if-i-wanted-to-build-a-personal-brand-in-2026-id-do-this-7KnIaB5GTDA.md) | done |
 | 46 | s97eNGNLLmQ | 90% of you are not ready to compete with AI | to do |
-| 47 | ohqjbfLj-6o | the genius decision most founders are too scared to make | to do |
+| 47 | ohqjbfLj-6o | [the genius decision most founders are too scared to make](the-genius-decision-most-founders-are-too-scared-to-make-ohqjbfLj-6o.md) | done |
 | 48 | Pv-Bi6etxr0 | the secret to scaling a business without losing yourself | to do |
 | 49 | GxR4JS5nE0U | how i'd start and scale a profitable business in 2026 | to do |
 | 50 | kb8ev3x6Kf0 | how to grow your business with a personal brand | to do |
