@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**32 of 80 done.** Category: content creation (not GTM).
+**33 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -50,7 +50,7 @@
 | 30 | kCSV-WZEu9s | [how to build a personal brand so powerful people beg to buy](how-to-build-a-personal-brand-so-powerful-people-beg-to-buy-kCSV-WZEu9s.md) | done |
 | 31 | WA3xMnN8kA0 | [I built a social media machine for a $7M roofing founder](i-built-a-social-media-machine-for-a-7m-roofing-founder-WA3xMnN8kA0.md) | done |
 | 32 | XWOsLExQeVM | [how to become so magnetic your clients chase you](how-to-become-so-magnetic-your-clients-chase-you-XWOsLExQeVM.md) | done |
-| 33 | 3Bfx4osqbfE | I built a complete “business operating system” using claude code | to do |
+| 33 | 3Bfx4osqbfE | [I built a complete “business operating system” using claude code](i-built-a-complete-business-operating-system-using-claude-co-3Bfx4osqbfE.md) | done |
 | 34 | I4WNDfPf1_Y | if your content gets views but no clients, do this | to do |
 | 35 | NMQ8CkBXrSA | if you think like an artist, you will become impossible to ignore | to do |
 | 36 | rkGLJybQDq4 | how I became consistently profitable (the founder OS code) | to do |
