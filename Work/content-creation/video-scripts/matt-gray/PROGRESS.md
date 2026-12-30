@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**10 of 80 done.** Category: content creation (not GTM).
+**11 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -27,7 +27,7 @@
 | 8 | o0I9xD4xndE | [The Most Valuable Personal Brand Training You'll Ever Watch](the-most-valuable-personal-brand-training-youll-ever-watch-o0I9xD4xndE.md) | done |
 | 9 | 410-REGNYOk | [My Honest Advice to Anyone Who Wants to Be an Entrepreneur](my-honest-advice-to-anyone-who-wants-to-be-an-entrepreneur-410-REGNYOk.md) | done |
 | 10 | zlXflYRvg0k | [Life Is Hard Until You Design It Like This](life-is-hard-until-you-design-it-like-this-zlXflYRvg0k.md) | done |
-| 11 | PEHFGg1s-QA | Once You Build Systems Like This, Scaling Becomes Too Easy | to do |
+| 11 | PEHFGg1s-QA | [Once You Build Systems Like This, Scaling Becomes Too Easy](once-you-build-systems-like-this-scaling-becomes-too-easy-PEHFGg1s-QA.md) | done |
 | 12 | YO1NAuy5G9c | If you’re ambitious but feel lost, please watch this | to do |
 | 13 | e03FXSvKFbE | Social Media Is Hard Until You Make Hires Like This | to do |
 | 14 | cxCKL-d0LZw | How I’d Build an 8 Figure Business (If I Had to Start Over) | to do |
@@ -63,7 +63,7 @@
 | 44 | q7PGsuqjQdE | 5 Levels Of Discipline (Most People Stop at Level 1) | to do |
 | 45 | 7KnIaB5GTDA | If I Wanted to Build a Personal Brand In 2026, I’d Do This | to do |
 | 46 | s97eNGNLLmQ | 90% of you are not ready to compete with AI | to do |
-| 47 | ohqjbfLj-6o |  | to do |
+| 47 | ohqjbfLj-6o | the genius decision most founders are too scared to make | to do |
 | 48 | Pv-Bi6etxr0 |  | to do |
 | 49 | GxR4JS5nE0U |  | to do |
 | 50 | kb8ev3x6Kf0 |  | to do |
