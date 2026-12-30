@@ -1,6 +1,6 @@
 # Progress: Matt Gray condensed scripts
 
-**49 of 80 done.** Category: content creation (not GTM).
+**50 of 80 done.** Category: content creation (not GTM).
 
 ## FIXED (only Rahul changes this section)
 
@@ -67,7 +67,7 @@
 | 47 | ohqjbfLj-6o | [the genius decision most founders are too scared to make](the-genius-decision-most-founders-are-too-scared-to-make-ohqjbfLj-6o.md) | done |
 | 48 | Pv-Bi6etxr0 | [the secret to scaling a business without losing yourself](the-secret-to-scaling-a-business-without-losing-yourself-Pv-Bi6etxr0.md) | done |
 | 49 | GxR4JS5nE0U | [how i'd start and scale a profitable business in 2026](how-id-start-and-scale-a-profitable-business-in-2026-GxR4JS5nE0U.md) | done |
-| 50 | kb8ev3x6Kf0 | how to grow your business with a personal brand | to do |
+| 50 | kb8ev3x6Kf0 | [how to grow your business with a personal brand](how-to-grow-your-business-with-a-personal-brand-kb8ev3x6Kf0.md) | done |
 | 51 | 7rdhtqSz0O8 | the exact personal brand strategy that makes them beg to buy | to do |
 | 52 | 5Gbkd7xp6Mg | what makes you irreplaceable when AI kills most businesses? | to do |
 | 53 | 9TLsmDBh6lU | how to manage your time like a CEO | to do |
